@@ -2,9 +2,9 @@
 titel: Schwellen für Totholz, Bestandesalter und Ausbreitung nach Artengruppen
 thema: oekologie
 status: belegt
-stand: 2026-12-21
+stand: 2026-12-23
 geltung: Mitteleuropäische Buchen- und Bergmischwälder; einzelne Werte aus den Biodiversitäts-Exploratorien einschließlich Hainich-Dün
-quellen: [moning-mueller-2010-schluesselwerte-bergmischwald, moning-2009-bestandesalter-buche, gossner-2013-buchenwald-xylobionte-kaefer-merkmale, doerfler-2020-totholzanreicherung-ebrach, doerfler-weisser-2019-mehr-totholz-artenvielfalt, haeler-2021-totholz-menge-isolation-sihlwald, komonen-mueller-2018-ausbreitung-totholzorganismen, gossner-2016-totholzanreicherung-baumarten-kaefer, friess-2019-zunderschwamm-arthropoden, ainsworth-2004-indikatorpilze-buchenwald, schmidt-meyer-langer-2012-holzpilze-naturnaehezeiger, boch-2013-flechten-bewirtschaftung-exploratorien, mueller-boch-2019-moose-bewirtschaftung, kraus-krumm-2013-integrative-ansaetze]
+quellen: [moning-mueller-2010-schluesselwerte-bergmischwald, moning-2009-bestandesalter-buche, gossner-2013-buchenwald-xylobionte-kaefer-merkmale, doerfler-2020-totholzanreicherung-ebrach, doerfler-weisser-2019-mehr-totholz-artenvielfalt, haeler-2021-totholz-menge-isolation-sihlwald, komonen-mueller-2018-ausbreitung-totholzorganismen, gossner-2016-totholzanreicherung-baumarten-kaefer, friess-2019-zunderschwamm-arthropoden, ainsworth-2004-indikatorpilze-buchenwald, schmidt-meyer-langer-2012-holzpilze-naturnaehezeiger, boch-2013-flechten-bewirtschaftung-exploratorien, mueller-boch-2019-moose-bewirtschaftung, kraus-krumm-2013-integrative-ansaetze, roth-2019-totholzanreicherung-ebrach]
 ---
 
 # Schwellen für Totholz, Bestandesalter und Ausbreitung nach Artengruppen
@@ -28,6 +28,8 @@ Gemessene Totholzschwellen für anspruchsvolle Totholzkäfer liegen meist zwisch
 **Epiphyten.** In unbewirtschafteten Wäldern der Exploratorien fanden sich 22 % mehr gefährdete Flechtenarten als in Altersklassenwäldern; in Hainich-Dün 1,2 gegenüber 0,4 gefährdete Arten je Plot [boch-2013-flechten-bewirtschaftung-exploratorien, Results; Tab. 5]. Bei Moosen dagegen war der Buchen-Plenterwald am artenreichsten und unbewirtschaftete Buchenwälder lagen unter den Altersklassenwäldern – die Autoren erklären das mit der kurzen Zeit seit Nutzungsaufgabe (meist etwa 20 Jahre) [mueller-boch-2019-moose-bewirtschaftung, Abstract; Diskussion].
 
 **Ausbreitung und Zeitverzug.** Fang-Wiederfang-Studien an Totholzinsekten ergeben im Median 1.000 m maximale Distanz (59–5.300 m), der Eremit in Schweden höchstens 330 m; genetisch zeigt sich dagegen Austausch über große Distanzen; begrenzend seien Besiedlung und Etablierung [komonen-mueller-2018-ausbreitung-totholzorganismen, Ergebnisse; Abstract]. Nach der Totholzanreicherung im Steigerwald (seit 2006) verschoben sich die Käfergemeinschaften nach acht Jahren, die Pilzartenzahl stieg [doerfler-2020-totholzanreicherung-ebrach, Abstract; Diskussion]. Biotopbäume zeigten dort keinen nachweisbaren Effekt [doerfler-weisser-2019-mehr-totholz-artenvielfalt].
+
+**Wie schnell die Arten zurückkommen (Ergänzung 23.12.2026).** Im selben Forstbetrieb stieg das Totholz im Wirtschaftswald in zehn Jahren von 18,9 auf 49,1 m³/ha [roth-2019-totholzanreicherung-ebrach, Abschn. 2.1]. Vorher war die Vielfalt der typischen und häufigen Totholzkäfer in den früher intensiv genutzten Beständen geringer als in den Naturwaldreservaten, nach zehn Jahren gleich; dasselbe gilt für die Artenzahl der Altholz-Spezialisten unter den Käfern, die anspruchsvollsten Arten blieben dort aber sehr selten [ebd., Abschn. 3.1–3.2, Tab. 1]. Die Artenzahl der Pilze glich sich an, ihre Zusammensetzung blieb verschieden [ebd., Abschn. 3.5]. Reservate lagen in der Nähe; ohne solche Lieferbiotope ist langsamere Rückkehr zu erwarten (eigene Folgerung).
 
 ## Zahlen
 

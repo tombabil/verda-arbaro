@@ -2,9 +2,9 @@
 titel: Offenland in und am Waldbesitz – Recht (Biotopschutz, Grünlanderhalt, Wald oder Nichtwald) und Förderung der Pflege in Thüringen
 thema: offenland
 status: belegt
-stand: 2026-12-22
+stand: 2026-12-23
 geltung: Thüringen; Bundesrecht und EU-Recht, soweit es dort gilt
-quellen: [bnatschg-2026, thuernatg-2019, tlt-2018-drs-6-6500-thuernatg, thuerwaldg-2026-amtlich, gapkondg-2026, gapkondv-2026, eugh-2024-c-47-23-maehwiesen, dvs-2023-massnahmensteckbriefe-agrarumwelt, tlt-2023-drs-7-7997-kulap-ganzjahresweide, tlt-2023-drs-7-8933-schafhaltung, tlt-2024-drs-7-10508-kulap-biotopgruenland, tlt-2024-drs-7-10507-natura2000-stationen, add-rlp-2026-merkblatt-oer4, add-rlp-2026-merkblatt-oer5, tmuen-2023-frl-enl, tmuen-2024-lage-der-natur-thueringen, tmuenf-2025-frl-forst, trostorff-2025-pepl-ngp-thueringer-wald]
+quellen: [bnatschg-2026, thuernatg-2019, tlt-2018-drs-6-6500-thuernatg, thuerwaldg-2026-amtlich, gapkondg-2026, gapkondv-2026, eugh-2024-c-47-23-maehwiesen, dvs-2023-massnahmensteckbriefe-agrarumwelt, tlt-2023-drs-7-7997-kulap-ganzjahresweide, tlt-2023-drs-7-8933-schafhaltung, tlt-2024-drs-7-10508-kulap-biotopgruenland, tlt-2024-drs-7-10507-natura2000-stationen, add-rlp-2026-merkblatt-oer4, add-rlp-2026-merkblatt-oer5, tmuen-2023-frl-enl, tmuen-2024-lage-der-natur-thueringen, tmuenf-2025-frl-forst, trostorff-2025-pepl-ngp-thueringer-wald, tmuen-2023-nalap-richtlinie]
 ---
 
 # Offenland: Recht und Förderung
@@ -67,6 +67,8 @@ Belegt aus Landtagsantworten: Die neue Maßnahme Ganzjahresbeweidung (Rinder ode
 
 **Investive Naturschutzmaßnahmen (ENL 2023)**: Ersteinrichtung, Entbuschung, Biotopanlage; 80–100 % der Ausgaben, Mindestvolumen 25.000 € je Vorhaben, gültig bis 2029 [tmuen-2023-frl-enl]. Im Wald werden investive Biotopmaßnahmen über Teil G der forstlichen Förderrichtlinie bis 100 % gefördert; Waldrandgestaltung ist Teil der Kulturbegründung [tmuenf-2025-frl-forst, S. 4, 16–17] (siehe `../verfahren/waldrand-lichtung-waldwiese.md`).
 
+**Vertragsnaturschutz NALAP 2023–2026** (Ergänzung 23.12.2026; für Flächen und Personen außerhalb der landwirtschaftlichen Förderung, nachrangig zum KULAP) [tmuen-2023-nalap-richtlinie, Nr. 5.3]: Mager-, Feucht-, Berg-, Wiesenbrüter- und Streuobstwiesen je Hektar und Jahr einschürige Mahd 335 € (mit Erschwernis bis 1.105 €), zweischürige Mahd 395 € (bis 1.165 €), Beweidung 260 € (bis 1.030 €), Mulchen 130 € (bis 490 €); einmalige Erstpflege 950, 1.500 oder 2.400 €/ha. Teiche und andere Stillgewässer 395 €/ha, Kopfbaumschnitt 35 € (bis 180 €) je Baum, Obstbaumpflanzung 100 € und Schnitt 10 € je Baum, mehrjährige Blühflächen 848 €/ha. Auflagen: keine Düngung, kein Umbruch, höchstens 1 GVE/ha im Jahresmittel [ebd., Anlage Nr. 1–2]. Investive Vorhaben: 80–100 %, im Wald höchstens 50.000 €, in der Agrarlandschaft höchstens 500.000 € [ebd., Nr. 5.1.3, 5.3]. Die Richtlinie ist am 31.05.2026 ausgelaufen; eine Nachfolge wurde am 23.12.2026 nicht gefunden.
+
 **Träger der Pflege**: Neben Landwirten und Schäfern unterstützen nichtstaatliche Natura-2000-Stationen in gemeinnütziger Trägerschaft die Maßnahmen in den rund 270.000 ha Natura-2000-Gebieten; ihr Personal wird ausschließlich aus Landesmitteln und befristet bezahlt [tlt-2024-drs-7-10507-natura2000-stationen, S. 1, 3–4]. Das Naturschutzgroßprojekt „Bäche, Moore und Bergwiesen im Thüringer Wald“ (Planungsphase 2021–2025, 1,88 Mio. €) umfasst laut Lagebericht 1.500 ha Bergwiesen [tmuen-2024-lage-der-natur-thueringen, S. 100]. Der Pflege- und Entwicklungsplan nennt genauer etwa 952 ha Bergwiesen im Fördergebiet, dazu rund 79 ha Borstgrasrasen, 177 ha Feucht- und Nasswiesen und 237 ha mesophiles Grünland [trostorff-2025-pepl-ngp-thueringer-wald, S. 7]; zusammen rund 1.445 ha Grünland (eigene Summe). Die 1.500 ha des Lageberichts meinen daher vermutlich das gesamte Grünland, nicht nur Bergwiesen (berichtigt 22.12.2026).
 
 ## Zahlen
@@ -87,7 +89,9 @@ Belegt aus Landtagsantworten: Die neue Maßnahme Ganzjahresbeweidung (Rinder ode
 | KULAP artenreiches Grünland | 60 / 120 €/ha·a | ebd., S. 28 |
 | Öko-Regelung 4 / 5 (2026) | ≈ 100 / ≈ 210 €/ha·a | [add-rlp-2026-merkblatt-oer4]; [add-rlp-2026-merkblatt-oer5] |
 | KULAP-Biotopgrünland schafhaltender Betriebe | 21.088 ha (2020) → 18.833 ha (2022) | [tlt-2023-drs-7-8933-schafhaltung, S. 3] |
-| Schafe in Thüringen (Schätzung 2020) | 83.000 Haupterwerb + 34.000 Nebenerwerb | ebd., S. 1 |
+| NALAP Mahd ein-/zweischürig (bis 31.05.2026) | 335 / 395 €/ha·a, mit Erschwernis bis 1.105 / 1.165 | [tmuen-2023-nalap-richtlinie, Nr. 5.3] |
+| NALAP Beweidung / Stillgewässer | 260 (bis 1.030) / 395 €/ha·a | ebd. |
+| Schafe in Thüringen (Schätzung 2020) | 83.000 Haupterwerb + 34.000 Nebenerwerb | [tlt-2023-drs-7-8933-schafhaltung, S. 1] |
 | ENL Förderquote / Mindestvolumen | 80–100 % / 25.000 € | [tmuen-2023-frl-enl] |
 
 Kennzahlen: `olr-…` in `../zahlen/offenland.json`.
@@ -114,6 +118,7 @@ Kennzahlen: `olr-…` in `../zahlen/offenland.json`.
 
 ## Offene Fragen
 
+- Nachfolge der am 31.05.2026 ausgelaufenen NALAP-Richtlinie und ihre Sätze.
 - Wortlaut und Anlagen der Förderrichtlinie KULAP 2022 einschließlich späterer Änderungen (Sätze 2024–2027, Kombinationsregeln, Schnittzeitpunkte) – auf Landesseiten hinter Captcha.
 - Ob Thüringen nach dem EuGH-Urteil C-47/23 verbindliche Regeln für 6510/6520 erlassen hat.
 - Ob und wie Waldwiesen in Thüringen als Dauergrünland gefördert werden können.

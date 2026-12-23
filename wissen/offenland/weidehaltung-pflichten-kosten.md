@@ -2,9 +2,9 @@
 titel: Weidetierhaltung durch Flächeneigentümer – Halterpflichten, Verpachtung, Zaun und Infrastruktur, Tierseuchen- und Beseitigungsrecht, Haftung, Herdenschutz und laufende Kosten in Thüringen
 thema: offenland
 status: umstritten
-stand: 2026-12-21
+stand: 2026-12-23
 geltung: Thüringen; Bundes- und EU-Recht, soweit es dort gilt; Vergleichswerte aus Bayern, Hessen, Niedersachsen und Baden-Württemberg gekennzeichnet
-quellen: [tierschg-2026, tierschnutztv-2026, viehverkv-2026, tiergesg-2026, tsk-th-2025-beitragssatzung-2026, eu-2004-vo-853-hygiene-tierische-lebensmittel, tier-lmhv-2026, eu-2009-1069-tierische-nebenprodukte, tiernebg-2026, tlt-2024-drs-7-9421-tierkoerperbeseitigung, tmsgaf-2026-merkblatt-kremierung-equiden, rp-hessen-2025-entgeltliste-tierkoerper-2026-2028, bgb-2026, lpachtvg-2026, bgh-2009-vi-zr-266-08, bgh-2017-vi-zr-434-15, bgh-2010-vi-zr-312-09, olg-schleswig-2026-7-u-65-26, lg-neubrandenburg-2024-4-o-356-23, bnatschg-2026, tls-2024-pachtentgelte-2023, ml-nds-2000-weidehaltung-rinder, lbt-bw-2025-witterungsschutz-weidetiere, tvt-naturstiftung-david-2025-leitlinien-ganzjahresweide, stmuv-2024-foerihw-herdenschutz-bayern, tmuenf-2025-managementplan-wolf, ktbl-2026-landschaftspflege-mutterkuehe, ktbl-2025-landschaftspflege-schafe, dvs-2023-massnahmensteckbriefe-agrarumwelt, got-2022-tieraerztegebuehrenordnung, fli-2026-blauzunge]
+quellen: [tierschg-2026, tierschnutztv-2026, viehverkv-2026, tiergesg-2026, tsk-th-2025-beitragssatzung-2026, eu-2004-vo-853-hygiene-tierische-lebensmittel, tier-lmhv-2026, eu-2009-1069-tierische-nebenprodukte, tiernebg-2026, tlt-2024-drs-7-9421-tierkoerperbeseitigung, tmsgaf-2026-merkblatt-kremierung-equiden, rp-hessen-2025-entgeltliste-tierkoerper-2026-2028, bgb-2026, lpachtvg-2026, bgh-2009-vi-zr-266-08, bgh-2017-vi-zr-434-15, bgh-2010-vi-zr-312-09, olg-schleswig-2026-7-u-65-26, lg-neubrandenburg-2024-4-o-356-23, bnatschg-2026, tls-2024-pachtentgelte-2023, ml-nds-2000-weidehaltung-rinder, lbt-bw-2025-witterungsschutz-weidetiere, tvt-naturstiftung-david-2025-leitlinien-ganzjahresweide, stmuv-2024-foerihw-herdenschutz-bayern, tmuenf-2025-managementplan-wolf, ktbl-2026-landschaftspflege-mutterkuehe, ktbl-2025-landschaftspflege-schafe, dvs-2023-massnahmensteckbriefe-agrarumwelt, got-2022-tieraerztegebuehrenordnung, fli-2026-blauzunge, lfl-2017-weidezaeune-wolfsabwehr]
 ---
 
 # Weidehaltung: Pflichten und Kosten für den Flächeneigentümer
@@ -146,7 +146,7 @@ Kennzahlen: `zahlen/weidehaltung-pflichten-kosten.json` (Präfix `wt-pk-`).
 - (c) **Überlassen:** 0 € Einnahme, keine Kosten; Pflegeerfolg hängt vom Halter ab.
 - (d) **Pflegevertrag:** Ausgabe für den Eigentümer (Höhe offen); Steuerung von Besatz und Zeiten möglich.
 
-**Rechenwerte Zaun (Spielvorschlag, Status `schaetzung` außer den Quellenwerten):** Festzaun 13 €/lfm, Elektro-Litze 3,50 €/lfm, Netz 3,80–4,60 €/lfm [stmuv-2024-foerihw-herdenschutz-bayern]. Ein quadratischer Schlag von 10 ha hat rund 1.265 m Umfang; Festzaun also rund 16.400 €. Lebensdauer ist nicht belegt; als Platzhalter 15–20 Jahre Festzaun, 5–8 Jahre Mobilnetz (`offen`).
+**Rechenwerte Zaun (Spielvorschlag, Status `schaetzung` außer den Quellenwerten):** Festzaun 13 €/lfm, Elektro-Litze 3,50 €/lfm, Netz 3,80–4,60 €/lfm [stmuv-2024-foerihw-herdenschutz-bayern]. Ein quadratischer Schlag von 10 ha hat rund 1.265 m Umfang; Festzaun also rund 16.400 €. Lebensdauer: Eine bayerische Kalkulation schreibt Festzäune über 15 und mobile Elektrozäune über 8 Jahre ab und rechnet mit 1 % Unterhalt im Jahr; zusammen mit Zins sind das 9 bzw. 15 % der Investition je Jahr [lfl-2017-weidezaeune-wolfsabwehr, Kap. 7]. Das ist eine Rechenannahme, keine gemessene Haltbarkeit; im Spiel 15 und 8 Jahre (`schaetzung`). Ein Elektrofestzaun mit fünf Drähten kostete 2017 4,20–7,37 €/m mit Montage [ebd., Kap. 6.1], Ausmähen von Hand 9–18 ct/m [ebd., Kap. 8].
 
 **Laufende Kosten je Tier und Jahr** (Thüringen, belegt): TSK 2,00–6,50 €; Tierkörperbeseitigung im Todesfall 13–169 € je nach Tier und Halteranteil; Herdenschutz laufend bis 1.405 €/km Zaun und 2.386 €/Hund, gefördert.
 
@@ -162,7 +162,7 @@ Kennzahlen: `zahlen/weidehaltung-pflichten-kosten.json` (Präfix `wt-pk-`).
 
 - Thüringer Entgelte der Tierkörperbeseitigung ab 2026 und Fortgeltung des Landesdrittels nach dem 31.12.2026.
 - Pflegeentgelte und Musterverträge für Beweidung auf Naturschutzflächen in Thüringen (DVL, Landschaftspflegeverbände, Stiftung Naturschutz Thüringen); ebenso Musterpachtverträge mit Naturschutzauflagen.
-- Marktpreise für Weidezäune, Tränken (Weidepumpe, Solarpumpe, Quellfassung) und Unterstände mit Nutzungsdauer (KTBL-Datensammlung nicht frei).
+- Marktpreise für Weidezäune, Tränken (Weidepumpe, Solarpumpe, Quellfassung) und Unterstände; gemessene Haltbarkeit von Weidezäunen (KTBL-Datensammlung nicht frei).
 - Thüringer Erlasse oder Merkblätter zur ganzjährigen Freilandhaltung; Thüringer Ausführung des Betretungsrechts auf Weiden (Landesrecht nicht lesbar).
 - Kosten eines Weideschusses je Tier und Thüringer Genehmigungspraxis.
 - Prämien der Tierhalterhaftpflicht für Rinder, Pferde, Schafe.

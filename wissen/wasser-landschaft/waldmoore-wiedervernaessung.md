@@ -2,9 +2,9 @@
 titel: Waldmoore – Wiedervernässung, Treibhausgase, Bäume, Kosten und Thüringer Projekte
 thema: wasser-landschaft
 status: umstritten
-stand: 2026-12-20
+stand: 2026-12-23
 geltung: Deutschland (Inventar, Bundesförderung); Mittelgebirge (Erzgebirge, Bayerischer Wald, Hunsrück, Thüringer Wald); Tier-1-Werte gemäßigte Zone
-quellen: [ipcc-2014-wetlands-supplement, tiemeyer-2020-organische-boeden-thg, uba-2025-nir-organische-boeden, wellbrock-2025-waldmoore-thuenen, reichelt-couwenberg-2022-gest-waldmoore, guenther-2020-prompt-rewetting, dunger-2023-baumarteneignung-organische-boeden, mueller-kroehling-2024-moorwaelder, dbu-2015-ab-29743-erzgebirgsmoore, sachsenforst-2025-mooresax, nlp-bw-2018-life-moore, zemke-2021-hangmoore-hunsrueck, demartin-2020-klip-moore, orh-bayern-2021-moorrenaturierung, scheffler-2026-uba-lulucf-kosten, ag-doc-2024-moorrevitalisierung-doc, bmukn-2026-frl-palu, bmuv-2024-frl-1000-moore, bundesregierung-2022-moorschutzstrategie, trostorff-2025-pepl-ngp-thueringer-wald, naturstiftung-david-2025-moore-thueringer-wald, bmukn-2026-pm-ngp-thueringer-wald, dbu-naturerbe-2024-pm-137-poellwitz]
+quellen: [ipcc-2014-wetlands-supplement, tiemeyer-2020-organische-boeden-thg, uba-2025-nir-organische-boeden, wellbrock-2025-waldmoore-thuenen, reichelt-couwenberg-2022-gest-waldmoore, guenther-2020-prompt-rewetting, dunger-2023-baumarteneignung-organische-boeden, mueller-kroehling-2024-moorwaelder, dbu-2015-ab-29743-erzgebirgsmoore, sachsenforst-2025-mooresax, nlp-bw-2018-life-moore, zemke-2021-hangmoore-hunsrueck, demartin-2020-klip-moore, orh-bayern-2021-moorrenaturierung, scheffler-2026-uba-lulucf-kosten, ag-doc-2024-moorrevitalisierung-doc, bmukn-2026-frl-palu, bmuv-2024-frl-1000-moore, bundesregierung-2022-moorschutzstrategie, trostorff-2025-pepl-ngp-thueringer-wald, naturstiftung-david-2025-moore-thueringer-wald, bmukn-2026-pm-ngp-thueringer-wald, dbu-naturerbe-2024-pm-137-poellwitz, rattay-2016-eschengrundmoos, schindler-2020-ueberflutung-saemlinge, percival-keary-2008-staunaesse-buche-eiche]
 ---
 
 # Waldmoore – Wiedervernässung
@@ -21,6 +21,8 @@ Entwässerte Moorböden unter Wald setzen Kohlendioxid frei, weil der Torf an de
 
 **Bäume.**
 - Fichte: Zuwachseinbruch bis Absterben bei 5–10 cm unter Flur; bei Überstau nach 1–2 Wochen kritisch; auf nassen Böden selten Wurzeln tiefer als 40 cm [dunger-2023-baumarteneignung-organische-boeden, S. 14 und 19, nach Grauer 2000, Burkhardt 2022 und Baumgart 2013; Primärquellen nicht gelesen].
+- Junge Laubbäume (Gefäßversuch, sechs Wochen alte Sämlinge, 3–9 Wochen Überflutung): Nach einem Jahr lebten 73 % der Pflanzen toleranter Arten wie Stieleiche und Esche, aber nur 33 % der empfindlichen; signifikant schlechter als die Kontrolle waren nur Bergahorn und Eberesche [schindler-2020-ueberflutung-saemlinge, Results]. Schäden zeigen sich also erst in der Folgezeit. Buche und Fichte wurden nicht geprüft.
+- Junge Buche: Fünfjährige Topfbäume überlebten 18 Tage Staunässe im Mai ohne Ausfall, waren aber stärker geschädigt als Stieleichen [percival-keary-2008-staunaesse-buche-eiche, Ergebnisse]. Ab welcher Dauer Buchen absterben, zeigt der Versuch nicht.
 - Moorbirke: stirbt bei 10–20 cm unter Flur [mueller-kroehling-2024-moorwaelder, S. 81]. Bäume siedeln, wo das Wasser nicht dauerhaft höher als 10–15 cm unter Flur steht [ebenda, S. 77].
 - Kiefer: Endhöhen im Moorzentrum unter 5 m, im Übergang 1–8 m, am Rand 8–11 m [dunger-2023-baumarteneignung-organische-boeden, S. 19, nach Landgraf & Riek 2007].
 - Nur die Schwarzerle taugt auf ganz nassen Standorten noch für forstliche Nutzung [dunger-2023-baumarteneignung-organische-boeden, Zusammenfassung].
@@ -50,6 +52,7 @@ Eigene Umrechnung (keine Quellenaussage): Die IPCC-Methanwerte für wiedervernä
 - Moor Kleine Au (Bayerischer Wald, etwa 10 ha, 46 Dämme): Wasserstand bis 66 cm höher, recht schnell nach dem Bau; Vegetation kurz danach noch kaum verändert [nlp-bw-2018-life-moore, S. 9 und 23–24; Eigenangabe].
 - Hangmoore Hunsrück: höhere und stabilere Wasserführung ab dem 2. Jahr [zemke-2021-hangmoore-hunsrueck].
 - Fichtelseemoor: flächig Torfmoos auf dem verfüllten Graben vier Jahre nach dem Bau [demartin-2020-klip-moore, S. 26].
+- Eschengrundmoos (Schwarzwald, 21 Sperren 1983): Rund 30 Jahre später lag das Wasser im vernässten Nordteil 0–3 cm unter Flur und das Moor wuchs wieder, im nicht vernässten Hangteil 20–27 cm unter Flur [rattay-2016-eschengrundmoos, Tab. 1; Abschn. 5.7]. Der Zuwachs der Moorkiefern brach binnen fünf Jahren nach dem Einstau ein [ebd., Abschn. 5.6]. Gemessen wurde nur im Frühjahr 2015.
 - Spundwände sind nach über 20 Jahren nur noch teilweise wirksam [nlp-bw-2018-life-moore, S. 10].
 
 **Kosten.**
@@ -88,6 +91,6 @@ Eigene Umrechnung (keine Quellenaussage): Die IPCC-Methanwerte für wiedervernä
 ## Offene Fragen
 
 - Thüringer Moorflächen und Zustand: Landesseiten (TLUBN) gesperrt.
-- Torfmoos-Zeitreihen nach Vernässung im Mittelgebirge fehlen.
-- Fichtensterben in Tagen bei Dauerstau: nur Sekundärangabe.
+- Torfmoos-Zeitreihen nach Vernässung im Mittelgebirge fehlen weiter; belegt sind nur Einzelzeitpunkte nach vier und rund 30 Jahren (siehe Wirkung und Zeitverlauf).
+- Fichtensterben in Tagen bei Dauerstau: nur Sekundärangabe; für Altbuchen fehlt eine Dauer bis zum Absterben ganz.
 - Kosten je Stau und je Plombe fehlen.

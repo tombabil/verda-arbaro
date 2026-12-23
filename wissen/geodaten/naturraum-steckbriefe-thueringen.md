@@ -2,7 +2,7 @@
 titel: Naturraum-Steckbriefe Thüringen – Gestein, Böden, Wald und Arten je Naturraum
 thema: geodaten-standort
 status: belegt
-stand: 2026-12-21
+stand: 2026-12-23
 geltung: Thüringen, 45 Naturräume und Untereinheiten (Beschreibungsstand 2002–2004)
 quellen: [hiekel-2004-naturraeume-thueringens, tlubn-2022-naturraeume-datensatz, bushart-suck-2008-pnv-thueringen]
 ---
@@ -79,7 +79,7 @@ Die Kennwerte stehen in `naturraeumliche-gliederung-thueringen.md` (Tabellen je 
 - Gestein und Böden: Schiefer; je nach Hang steinige Lehme [ebd., S. 80].
 - Wald heute: 60 % Landwirtschaft, viele kleine, fichtenreiche Wälder; Laubwald nur auf Kuppen und warmen Talhängen [ebd., S. 78–79].
 - Naturnahe Waldtypen: Reste bodensaurer Buchen- und Eichenmischwälder [ebd., S. 83].
-- Arten: Pöllwitzer und Greiz-Werdauer Wald gehören zu den wichtigsten Kreuzotter-Gebieten Thüringens; einziger Thüringer Fortpflanzungsnachweis der Großen Moosjungfer; Moorfrosch im Teichgebiet „Poser“ [ebd., S. 85].
+- Arten: Pöllwitzer und Greiz-Werdauer Wald gehören zu den wichtigsten Kreuzotter-Gebieten Thüringens; damals einziger Thüringer Fortpflanzungsnachweis der Großen Moosjungfer (Stand 2004; in der Roten Liste 2021 nur noch auf der Vorwarnliste, siehe `../arten/zeigerarten-libellen-tagfalter-heuschrecken.md`); Moorfrosch im Teichgebiet „Poser“ [ebd., S. 85].
 
 **1.3.7 Plothener Teichplatte**
 - Gestein und Böden: Tonschieferzersatz mit schweren, wasserstauenden Tonen [ebd., S. 87].

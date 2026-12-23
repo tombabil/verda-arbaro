@@ -2,9 +2,9 @@
 titel: Wasser und Landschaft – Überblick über die Eingriffe eines Waldbesitzers (Recht, Förderung, Spieleignung)
 thema: wasser-landschaft
 status: schaetzung
-stand: 2026-12-21
+stand: 2026-12-23
 geltung: Thüringen; Deutschland (Bundesrecht und Bundesförderung); Vergleichswerte aus Bayern, Sachsen, Hessen, Baden-Württemberg und der Schweiz
-quellen: [whg-2026, thuerwg-2021-juris-gesamtausgabe, bnatschg-2026, thuerwg-2026-gewaesserunterhaltung, thuerwaldg-2026-amtlich, tmuenf-2025-frl-forst, bmuv-2024-rl-kwm-plus, bmukn-2026-frl-ank-auen, bmukn-2026-frl-palu, bmuv-2024-frl-1000-moore, tmuen-2023-frl-enl, tmuenf-2026-frl-aktion-fluss, tmuenf-frl-fliessgewaesserdurchgaengigkeit-dritte, tlt-2025-drs-8-2329-richtlinie-biber, bundesregierung-2022-moorschutzstrategie]
+quellen: [whg-2026, thuerwg-2021-juris-gesamtausgabe, bnatschg-2026, thuerwg-2026-gewaesserunterhaltung, thuerwaldg-2026-amtlich, tmuenf-2025-frl-forst, bmuv-2024-rl-kwm-plus, bmukn-2026-frl-ank-auen, bmukn-2026-frl-palu, bmuv-2024-frl-1000-moore, tmuen-2023-frl-enl, tmuenf-2026-frl-aktion-fluss, tmuenf-frl-fliessgewaesserdurchgaengigkeit-dritte, tlt-2025-drs-8-2329-richtlinie-biber, bundesregierung-2022-moorschutzstrategie, tmuen-2023-nalap-richtlinie]
 ---
 
 # Wasser und Landschaft – Überblick
@@ -85,6 +85,6 @@ Die Zahlen stehen mit Fundstelle in den Einzeleinträgen und in der Kennzahlenda
 
 ## Offene Fragen
 
-- Thüringer Fördersätze für KULAP-Biotopgrünland, NALAP und Waldumweltmaßnahmen sind nicht frei zugänglich (Bot-Schutz und Captcha).
+- Fördersätze: NALAP liegt im Wortlaut vor (Stillgewässer 395 €/ha·a, investiv im Wald 80–100 %), ist aber am 31.05.2026 ausgelaufen [tmuen-2023-nalap-richtlinie, Nr. 5.3, 8]; Nachfolge offen. Die KULAP-Richtlinie ist im Original weiter nicht zugänglich (Captcha).
 - Ob die angekündigte Thüringer Förderrichtlinie Biber erlassen wurde, ist offen.
 - Genehmigungspflicht von Himmelsteichen nach ThürWG wurde nicht geklärt.

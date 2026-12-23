@@ -2,9 +2,9 @@
 titel: Feucht- und Nasswiesen, Pfeifengras- und Brenndoldenwiesen, feuchte Hochstaudenfluren und Neophyten an Bächen
 thema: wasser-landschaft
 status: belegt
-stand: 2026-12-22
+stand: 2026-12-23
 geltung: Thüringen (Biotoptypen, Rote Liste, Flächen, Schutz, Förderstand); Bayern und Norddeutschland für Pflege und Sukzession; kontinentale Region Deutschlands für den Erhaltungszustand
-quellen: [tlubn-2021-rote-listen-thueringen, tmuen-2024-lage-der-natur-thueringen, bnatschg-2026, thuernatg-2019, lfu-lwf-2022-handbuch-lrt-bayern, bfn-2025-ffh-bericht-lrt-kon, hiekel-2004-naturraeume-thueringens, mueller-1992-feuchtgruenlandbrachen, anl-1994-lpk-feuchtwiesen-pflege, anl-1995-lpk-streuwiesen-pflege, bohner-starlinger-2012-nutzungsaufgabe-gruenland, beiersdorf-ullmann-2011-kostendatei-landschaftspflege, tlt-2023-drs-7-7997-kulap-ganzjahresweide, tlt-2024-drs-7-10508-kulap-biotopgruenland, eu-2016-1141-unionsliste, thuerwaldg-2026-amtlich]
+quellen: [tlubn-2021-rote-listen-thueringen, tmuen-2024-lage-der-natur-thueringen, bnatschg-2026, thuernatg-2019, lfu-lwf-2022-handbuch-lrt-bayern, bfn-2025-ffh-bericht-lrt-kon, hiekel-2004-naturraeume-thueringens, mueller-1992-feuchtgruenlandbrachen, anl-1994-lpk-feuchtwiesen-pflege, anl-1995-lpk-streuwiesen-pflege, bohner-starlinger-2012-nutzungsaufgabe-gruenland, beiersdorf-ullmann-2011-kostendatei-landschaftspflege, tlt-2023-drs-7-7997-kulap-ganzjahresweide, tlt-2024-drs-7-10508-kulap-biotopgruenland, eu-2016-1141-unionsliste, thuerwaldg-2026-amtlich, tmuen-2023-nalap-richtlinie]
 ---
 
 # Feuchtwiesen und feuchte Hochstaudenfluren
@@ -104,7 +104,7 @@ Eine Nasswiese im oder am Wald ist geschützt, bringt aber ohne Tierhalter kaum 
 
 ## Offene Fragen
 
-- KULAP-2022- und NALAP-Sätze je ha für Feuchtwiesenmahd (Landesseiten mit Bot-Prüfung).
+- KULAP-2022-Sätze im Original. NALAP zahlte bis 31.05.2026 für Feuchtwiesen 335 €/ha (einschürig), 395 €/ha (zweischürig) und 260 €/ha (Beweidung), mit Erschwernis bis 1.105, 1.165 und 1.030 €/ha; Besatzdichte bis 1. Juli höchstens 1,5 GVE/ha [tmuen-2023-nalap-richtlinie, Nr. 5.3; Anlage Nr. 2.6]. Nachfolge offen.
 - Thüringer Erhaltungszustand 2025 für 6410, 6430, 6440.
 - Gemessene Wirkung von Waldrandschatten auf Feuchtwiesen.
 - Kosten und Erfolg der Neophytenbekämpfung an Thüringer Bächen.

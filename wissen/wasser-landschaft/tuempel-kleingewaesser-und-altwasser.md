@@ -2,9 +2,9 @@
 titel: Tümpel, Kleingewässer und Altwasser in und an Thüringer Wäldern – Lebensraum, Gefährdung, Zustände
 thema: wasser-landschaft
 status: schaetzung
-stand: 2026-12-21
+stand: 2026-12-23
 geltung: Thüringen (Gefährdung, Recht, Verbreitung); Bayern (Lebensraumbeschreibung, Verlandung)
-quellen: [tlubn-2021-rote-listen-thueringen, bnatschg-2026, thuernatg-2019, ffh-richtlinie-2025, lfu-2007-lrt-stillgewaesser-bayern, anl-1994-lpk-stehende-kleingewaesser, anl-1995-lpk-teiche-pflegekonzept, tlt-2022-drs-7-6221-altarme, tlt-2022-drs-7-6322-verschlammung, tls-2025-pm-211-flaechennutzung, planetwissen-2020-erdfaelle-thueringen, dpa-2026-trockenheit-amphibien-fische, tmuen-2024-lage-der-natur-thueringen, lfu-2018-biber-wasserrueckhalt]
+quellen: [tlubn-2021-rote-listen-thueringen, bnatschg-2026, thuernatg-2019, ffh-richtlinie-2025, lfu-2007-lrt-stillgewaesser-bayern, anl-1994-lpk-stehende-kleingewaesser, anl-1995-lpk-teiche-pflegekonzept, tlt-2022-drs-7-6221-altarme, tlt-2022-drs-7-6322-verschlammung, tls-2025-pm-211-flaechennutzung, planetwissen-2020-erdfaelle-thueringen, dpa-2026-trockenheit-amphibien-fische, tmuen-2024-lage-der-natur-thueringen, lfu-2018-biber-wasserrueckhalt, hlnug-2025-lrt-vergleich-he-de]
 ---
 
 # Tümpel, Kleingewässer und Altwasser
@@ -104,6 +104,6 @@ Kennzahlen in `../zahlen/gewaesser-still.json` (Präfix `gw-st-`).
 ## Offene Fragen
 
 - Legende der Thüringer Biotopcodes (Kartieranleitung Offenlandbiotopkartierung).
-- Fläche und Erhaltungszustand der LRT 3130, 3140, 3150, 3160 in Thüringen (FFH-Monitoring); die Seiten des Bundesamts für Naturschutz antworteten am 21.12.2026 nicht.
+- Fläche und Erhaltungszustand der LRT 3130, 3140, 3150, 3160 in Thüringen (FFH-Monitoring, unveröffentlicht). Bundeswerte 2025, kontinentale Region: 3130 und 3150 schlecht (U2), 3160 unzureichend (U1), alle sich verschlechternd [hlnug-2025-lrt-vergleich-he-de].
 - Thüringer Zahlen zu Laichgewässerverlusten in den Dürrejahren 2018–2020 und 2022.
 - Verlandungsrate kleiner Stillgewässer in cm je Jahr.

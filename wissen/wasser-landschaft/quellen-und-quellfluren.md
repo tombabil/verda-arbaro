@@ -2,9 +2,9 @@
 titel: Quellen und Quellfluren im Thüringer Wald und Waldbesitz – Typen, Schutz, Arten, Wald und Dürre
 thema: wasser-landschaft
 status: schaetzung
-stand: 2026-12-21
+stand: 2026-12-23
 geltung: Thüringen; Vergleichswerte aus Bayern (Quellschutz) und den silikatischen Mittelgebirgen Ostdeutschlands und Nordbayerns (Quellchemie)
-quellen: [tlubn-2021-rote-listen-thueringen, tmuen-2024-lage-der-natur-thueringen, tmuen-2019-arbeitspapier-ffh-wrrl, bnatschg-2026, thuernatg-2019, ffh-richtlinie-2025, lfu-lbv-2023-quellbroschuere, lbv-2011-quellschutz-staatsforst, naturstiftung-david-2020-steckbriefe-waldbach, beierkuhnlein-1999-waldquellen-chemie, pottgiesser-2018-steckbriefe-fliessgewaessertypen, tmuen-2022-niedrigwasserstrategie, tmuen-2022-landesprogramm-gewaesserschutz, tlt-2018-drs-6-5692-wasserrecht-gesetzentwurf]
+quellen: [tlubn-2021-rote-listen-thueringen, tmuen-2024-lage-der-natur-thueringen, tmuen-2019-arbeitspapier-ffh-wrrl, bnatschg-2026, thuernatg-2019, ffh-richtlinie-2025, lfu-lbv-2023-quellbroschuere, lbv-2011-quellschutz-staatsforst, naturstiftung-david-2020-steckbriefe-waldbach, beierkuhnlein-1999-waldquellen-chemie, pottgiesser-2018-steckbriefe-fliessgewaessertypen, tmuen-2022-niedrigwasserstrategie, tmuen-2022-landesprogramm-gewaesserschutz, tlt-2018-drs-6-5692-wasserrecht-gesetzentwurf, hlnug-2025-lrt-vergleich-he-de]
 ---
 
 # Quellen und Quellfluren
@@ -30,7 +30,7 @@ Quellen sind punktförmige Austritte von Grundwasser mit kleinem Umfeld (Quellfl
 
 Kalktuffquellen sind in der Biotoptypenliste nicht als eigener Typ geführt; ihre Vegetation steckt in der Starknervmoos-Gesellschaft (*Cratoneuretum commutati*, RL 2, selten, starker Rückgang) [ebenda, Pflanzengesellschaften].
 
-**FFH-Lebensraumtyp.** Kalktuffquellen (Cratoneurion) sind prioritärer Lebensraumtyp 7220* [ffh-richtlinie-2025, Anhang I]. Andere Quelltypen haben keinen eigenen LRT. Der Erhaltungszustand von 7220 in Thüringen und Deutschland wurde nicht gelesen (BfN-Tabelle 2025 war nicht erreichbar, siehe Offene Fragen).
+**FFH-Lebensraumtyp.** Kalktuffquellen (Cratoneurion) sind prioritärer Lebensraumtyp 7220* [ffh-richtlinie-2025, Anhang I]. Andere Quelltypen haben keinen eigenen LRT. In Deutschland (kontinentale Region) ist 7220 im Bericht 2025 mit 361 ha ungünstig-unzureichend (U1) und verschlechtert sich; 2019 galt er noch als günstig [hlnug-2025-lrt-vergleich-he-de]. Der Thüringer Zustand ist nicht veröffentlicht.
 
 **Schutz.** Quellbereiche und Binnenlandsalzstellen sind gesetzlich geschützte Biotope; verboten sind Handlungen, die sie zerstören oder erheblich beeinträchtigen können [bnatschg-2026, § 30 Abs. 2 Nr. 2]. Thüringen ergänzt die Liste unter anderem um Erdfälle und Dolinen (Karst), führt Quellen aber nicht gesondert; Ausnahmen erteilt die untere Naturschutzbehörde, die auf Anfrage auch Auskunft gibt, ob ein Biotop auf dem Grundstück liegt [thuernatg-2019, § 15 Abs. 1, 3, 6]. Wasserrechtlich gilt das Thüringer Wassergesetz auch für das „nicht aus Quellen wild abfließende Wasser“; für Quellwasser selbst gilt das WHG [tlt-2018-drs-6-5692-wasserrecht-gesetzentwurf, Begründung zu § 1]. Eigentum am Quellwasser und Wasserrecht: siehe Eintrag „Gewässer im Waldbesitz – Eigentum, Ordnung, Randstreifen, Unterhaltung, Fischereirecht und Jagd am Gewässer“.
 
@@ -118,7 +118,7 @@ Kennzahlen: `gw-fl-quellbereiche-flaeche`, `gw-fl-grundwasser-niedrig-2021`, `gw
 ## Offene Fragen
 
 - Zahl der Quellen und Anteil gefasster Quellen in Thüringen (Biotopkartierung, TLUBN-Daten).
-- LRT 7220 in Thüringen: Zahl, Fläche, Erhaltungszustand (FFH-Bericht 2025; BfN-Tabelle nicht erreichbar).
+- LRT 7220 in Thüringen: Zahl, Fläche, Erhaltungszustand (Bundeswert siehe Grundlagen).
 - Kalktuffquellen im Eichsfeld (Aufsatz in den Veröffentlichungen des Naturkundemuseums Erfurt 39, S. 133–152; Bot-Prüfung bei zobodat, auf die Wunschliste gesetzt).
 - Belegte Beobachtungen versiegter Quellen 2018–2020 und 2022 in Thüringen.
 - Thüringer Regeln zu Kirrungen und Fütterungen an Quellen.

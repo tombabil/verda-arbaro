@@ -2,16 +2,16 @@
 titel: Auerhuhn (Thüringen)
 thema: arten
 status: belegt
-stand: 2026-12-21
+stand: 2026-12-23
 geltung: Thüringen; Habitatschwellen Bayern
-quellen: [tlubn-2021-rote-listen-thueringen, baines-1997-vogelkollision-wildzaeune, lwf-2014-kartieranleitung-auerhuhn, tlt-2023-drs-7-7080-auerwild, thueringenforst-2017-raufusshuhnbericht-mi, thueringenforst-2023-geschaeftsbericht-2022, thueringenforst-2024-geschaeftsbericht-2023, tlt-2026-drs-8-3458-auerwild-antrag, lauterbach-2010-waldnaturschutz-vogelschutzgebiete, bnatschg-2026, thueringenforst-2016-geschaeftsbericht-2015, thueringenforst-2017-geschaeftsbericht-2016, thueringenforst-2018-geschaeftsbericht-2017, djv-2018-wild-bericht-2016, kaemmerle-2019-fuchsbejagung-kunstnester]
+quellen: [tlubn-2021-rote-listen-thueringen, baines-1997-vogelkollision-wildzaeune, lwf-2014-kartieranleitung-auerhuhn, tlt-2023-drs-7-7080-auerwild, thueringenforst-2017-raufusshuhnbericht-mi, thueringenforst-2023-geschaeftsbericht-2022, thueringenforst-2024-geschaeftsbericht-2023, tlt-2026-drs-8-3458-auerwild-antrag, lauterbach-2010-waldnaturschutz-vogelschutzgebiete, bnatschg-2026, thueringenforst-2016-geschaeftsbericht-2015, thueringenforst-2017-geschaeftsbericht-2016, thueringenforst-2018-geschaeftsbericht-2017, djv-2018-wild-bericht-2016, kaemmerle-2019-fuchsbejagung-kunstnester, tlt-2026-plpr-8-45-auerwild]
 ---
 
 # Auerhuhn (Thüringen)
 
 ## Kurzfassung
 
-Das Auerhuhn (*Tetrao urogallus*) ist der größte heimische Waldhuhn-Vertreter und lebt in lichten, alten Nadelmischwäldern mit reichlich Beersträuchern am Boden. In Thüringen wurde der Bestand 2014 auf 4–5 Tiere geschätzt. Seitdem wird er durch Auswilderung von Vögeln aus der Aufzuchtstation Langenschade und aus Schweden, durch Auflichtung von Fichtenbeständen und durch Bejagung von Fressfeinden gestützt. Nach Auskunft der Landesregierung von 2023 trägt sich die Population noch nicht selbst. Die Art steht in Anhang I der Vogelschutzrichtlinie.
+Das Auerhuhn (*Tetrao urogallus*) ist der größte heimische Waldhuhn-Vertreter und lebt in lichten, alten Nadelmischwäldern mit reichlich Beersträuchern am Boden. In Thüringen wurde der Bestand 2014 auf 4–5 Tiere geschätzt. Seitdem wird er durch Auswilderung von Vögeln aus der Aufzuchtstation Langenschade und aus Schweden, durch Auflichtung von Fichtenbeständen und durch Bejagung von Fressfeinden gestützt. Trotz 520 ausgewilderter Vögel (2010–2025) pendelt der Bestand seit Jahren bei 20–30 Tieren und trägt sich nicht selbst [tlt-2026-plpr-8-45-auerwild, S. 3576]. Die Art steht in Anhang I der Vogelschutzrichtlinie.
 
 ## Ansprüche (messbar)
 
@@ -36,6 +36,7 @@ Nach der bayerischen Kartieranleitung [lwf-2014-kartieranleitung-auerhuhn, S. 3�
 - Die mittlere Überlebensdauer betrug rund 22 Monate, einzelne Hähne wurden bis 1.048 Tage alt; aus dem Zusammenhang geht es um ausgewilderte Zuchtvögel [thueringenforst-2017-raufusshuhnbericht-mi, S. 1–2].
 - Lebensraummaßnahmen 2016 in den betroffenen Ostthüringer Forstämtern: Entnahme von Fichten zur Schaffung von Sommerlebensräumen auf etwa 170 ha (2015: 97 ha), Durchforstung auf 526 ha (2015: 110 ha) [thueringenforst-2017-raufusshuhnbericht-mi, S. 1].
 - Ergänzt 20.12.2026: Laut Geschäftsberichten der Landesforstanstalt wurden 2022 37 Tiere aus der Station Langenschade ausgewildert und 40 Hennen aus Schweden im Schiefergebirge freigelassen [thueringenforst-2023-geschaeftsbericht-2022, PDF-S. 11]; 2023 27 Volierenvögel und 50 schwedische Wildfang-Hennen [thueringenforst-2024-geschaeftsbericht-2023, PDF-S. 15]. Ein Fraktionsantrag von 2026 behauptet, der Bestand trage sich weiter nicht selbst (keine Regierungsangabe) [tlt-2026-drs-8-3458-auerwild-antrag, S. 1].
+- **Stand Mai 2026 (Ergänzung 23.12.2026):** 20–30 Tiere seit Jahren, keine selbsttragende Population; 2010–2025 wurden 520 Hennen und Hähne ausgewildert; 76 Fallensysteme, ein Drittel mehr Arbeitsstunden für die Bejagung der Raubsäuger; seit 2020 keine Auflichtungen mehr, damit die geschädigten Wälder nicht weiter destabilisiert werden [tlt-2026-plpr-8-45-auerwild, S. 3576]. Nach Anfragen, die in der Debatte zitiert wurden, waren es 25 Tiere (2019), 34 (2022), 44 (2023) und 25 (2025) [tlt-2026-plpr-8-45-auerwild, S. 3571]. Die Zunahme nach den Auswilderungen von 2022 und 2023 hielt demnach nicht an (eigene Lesart).
 - 2022 wurden Vögel aus Schweden und aus Langenschade ausgewildert; nach jüngstem Monitoring ist eine sich selbst tragende Population noch nicht erreicht; Maßnahmen der letzten zehn Jahre: Habitatkartierung und -verbesserung, Auswilderung, Umsiedlung schwedischer Wildvögel, Schalenwild- und Raubwildmanagement, Monitoring; die Maßnahmen konzentrieren sich auf EU-Vogelschutzgebiete [tlt-2023-drs-7-7080-auerwild, S. 1–2].
 
 ### Prädatorenmanagement (Ergänzung 21.12.2026)
@@ -55,6 +56,7 @@ Die bayerische Anleitung beschreibt als natürliche Lebensräume Nadelmischwäld
 
 ## Bedeutung für Waldbesitzer
 
+- Zielkonflikt: Naturnahe, schattige Laub- und Mischwälder sind nach Darstellung der Landesregierung für das Auerhuhn weniger geeignet [tlt-2026-plpr-8-45-auerwild, S. 3576].
 - Lebensraum entsteht durch lichte, alte Nadelmischwälder mit Beersträuchern; dichte junge Fichtenbestände sind ungeeignet.
 - Störungen an Balzplätzen im Frühjahr vermeiden; Zäune, Wanderwege und Loipen gelten als Beeinträchtigung [lwf-2014-kartieranleitung-auerhuhn, S. 5].
 - Wildschutzzäune sind für Auerhühner eine messbare Todesursache: In schottischen Kiefernwäldern prallten im Mittel 1,8 Auerhühner je km Zaun und Jahr an, vor allem wo viel Heidelbeere wuchs und mit Gipfel im September; Maschen- oder Spanndraht machte keinen Unterschied [baines-1997-vogelkollision-wildzaeune, S. 944–946, Tab. 2]. In Auerhuhngebieten ist Verjüngung ohne Zaun (über die Wilddichte) daher vorzuziehen.
@@ -62,10 +64,10 @@ Die bayerische Anleitung beschreibt als natürliche Lebensräume Nadelmischwäld
 ## Bedeutung für die Simulation
 
 - Habitateignung aus Überschirmung (unter 70 %), Beerstrauchdeckung (über 20 %, gut über 50 %) und Anteil alter Nadelbestände (über 20 %, gut über 30 %).
-- Population im Spiel abhängig von Auswilderung (Thüringer Startwert 2014: 4–5 Tiere) und Fressfeinddruck; Überlebensdauer ausgewilderter Tiere im Mittel rund 22 Monate. Fressfeinddruck als Nestraubrate im Bergwald rund 40 % in drei Wochen (Kunstnester Schwarzwald, davon Fuchs 43 %, Marder rund 38 %); intensives Prädatorenmanagement mit 3–4 Fallen je 100 ha kostet Personal und Fallen, seine Wirkung bleibt im Spiel unsicher (Spielannahme, siehe `../wild-jagd/praedatorenbejagung-wirkung.md`).
+- Population im Spiel abhängig von Auswilderung (Thüringen 2014: 4–5 Tiere, heute 20–30 bei rechnerisch rund 33 ausgewilderten Vögeln je Jahr; ohne Auswilderung Rückgang) und Fressfeinddruck; Überlebensdauer ausgewilderter Tiere im Mittel rund 22 Monate. Fressfeinddruck als Nestraubrate im Bergwald rund 40 % in drei Wochen (Kunstnester Schwarzwald, davon Fuchs 43 %, Marder rund 38 %); intensives Prädatorenmanagement mit 3–4 Fallen je 100 ha kostet Personal und Fallen, seine Wirkung bleibt im Spiel unsicher (Spielannahme, siehe `../wild-jagd/praedatorenbejagung-wirkung.md`).
 
 ## Offene Fragen
 
-- Aktuelle Bestandszahlen nach 2016. Das Schiefergebirge als Auswilderungsraum nennt der Geschäftsbericht 2022 der Landesforstanstalt (PDF-S. 11); genauere Lagen werden hier bewusst nicht angegeben.
+- Zählverfahren und Unsicherheit der Bestandszahlen 2019–2025; Bruterfolg im Freiland. Das Schiefergebirge als Auswilderungsraum nennt der Geschäftsbericht 2022 der Landesforstanstalt (PDF-S. 11); genauere Lagen werden hier bewusst nicht angegeben.
 - Der vollständige Raufußhuhnbericht von ThüringenForst wurde nicht gefunden.
 - Frühere Auswilderungsprogramme (Angaben in Suchergebnissen über Vögel aus Russland um 1999–2003) wurden nicht geprüft.

@@ -2,9 +2,9 @@
 titel: Tümpel und Kleingewässer im Wald anlegen und pflegen
 thema: verfahren
 status: schaetzung
-stand: 2026-12-22
+stand: 2026-12-23
 geltung: Deutschland (Sachsen, Bayern, Rheinland-Pfalz, Baden-Württemberg); Schweiz (Maße, Preise); Thüringen für Förderung
-quellen: [krueger-2024-amphibien-privatwald-sachsen, idelberger-hopf-2014-life-soonwald-stillgewaesser, ag-pioniergewaesser-merkblatt-4410, franz-2021-gelbbauchunke-lwf, pellet-2014-temporaere-gewaesser-karch, schrell-2023-gelbbauchunke-wirtschaftswald, bilan-2024-lwf-merkblatt-49-amphibien, ullrich-kleingewaesser-im-wald-sachsenforst, bergonzoli-2016-amphibien-muecken, kellner-jedicke-2025-wasserrueckhalt-forst-rheingau, tmuen-2023-frl-enl, stmuv-2022-lnpr, tmuenf-2025-frl-forst, lfu-bayern-2025-hygieneprotokoll, karch-2011-praxismerkblatt-gelbbauchunke]
+quellen: [krueger-2024-amphibien-privatwald-sachsen, idelberger-hopf-2014-life-soonwald-stillgewaesser, ag-pioniergewaesser-merkblatt-4410, franz-2021-gelbbauchunke-lwf, pellet-2014-temporaere-gewaesser-karch, schrell-2023-gelbbauchunke-wirtschaftswald, bilan-2024-lwf-merkblatt-49-amphibien, ullrich-kleingewaesser-im-wald-sachsenforst, bergonzoli-2016-amphibien-muecken, kellner-jedicke-2025-wasserrueckhalt-forst-rheingau, tmuen-2023-frl-enl, stmuv-2022-lnpr, tmuenf-2025-frl-forst, lfu-bayern-2025-hygieneprotokoll, karch-2011-praxismerkblatt-gelbbauchunke, tmuen-2023-nalap-richtlinie]
 ---
 
 # Tümpel und Kleingewässer im Wald
@@ -28,7 +28,7 @@ Kleine, besonnte und fischfreie Gewässer sind Laichplätze für Molche, Frösch
 
 **Recht (Lesart).** Einen Tümpel herzustellen kann Gewässerausbau sein; kein Ausbau liegt vor, wenn ein Gewässer nur für begrenzte Zeit entsteht und den Wasserhaushalt nicht erheblich beeinträchtigt (siehe Recht-Eintrag „Wasserrecht für Wiedervernässung, Grabenverschluss, Tümpel und Biberdämme“). In Sachsen gilt ein Himmelsteich ohne Grundwasseranschluss und ohne Zulauf in der Praxis als genehmigungsfrei [krueger-2024-amphibien-privatwald-sachsen]; für Thüringen wurde das nicht geklärt.
 
-**Förderung.** ENL Thüringen 80–100 %, aber erst ab 25.000 € Ausgaben [tmuen-2023-frl-enl]; Teil G der FRL Forst bis 100 % mit Fachkonzept [tmuenf-2025-frl-forst, S. 16–17]. Zum Vergleich Bayern: bis 70 bzw. 90 %, ab 5.000 € [stmuv-2022-lnpr].
+**Förderung.** ENL Thüringen 80–100 %, aber erst ab 25.000 € Ausgaben [tmuen-2023-frl-enl]; Teil G der FRL Forst bis 100 % mit Fachkonzept [tmuenf-2025-frl-forst, S. 16–17]. Das Thüringer Vertragsnaturschutzprogramm NALAP förderte bis 31.05.2026 kleine investive Vorhaben im Wald ab 500 € und bis 50.000 € mit 80–100 % sowie die Pflege von Stillgewässern mit 395 €/ha·a [tmuen-2023-nalap-richtlinie, Nr. 5.1.3, 5.3]; für einen einzelnen Tümpel passte das besser als die ENL mit ihrem Mindestbetrag. Zum Vergleich Bayern: bis 70 bzw. 90 %, ab 5.000 € [stmuv-2022-lnpr].
 
 ## Zahlen
 
@@ -62,11 +62,11 @@ Eigene Rechnung: 5–10 Baggerstunden zu 90–120 € ergeben 450–1.200 € f�
 ## Bedeutung für die Simulation
 
 - **Belegt:** Kosten 240 € (effektiv 480 €), Erfolgsquote etwa 50 %; Fahrspuren knapp 60 %; Erstbesiedlung im ersten Jahr; Pflege alle 3–5 Jahre.
-- **Spielannahme:** Ohne Pflege verlandet ein Tümpel in etwa 10 Jahren; Amphibien-Index steigt im 1. Jahr auf 50 % und im 3. Jahr auf 100 %; Mückenplage tritt nicht auf.
+- **Spielannahme:** Ohne Pflege verlandet ein Tümpel in 10–20 Jahren (vereinheitlicht 23.12.2026, `gw-st-tuempel-verlandung-spiel`); Amphibien-Index steigt im 1. Jahr auf 50 % und im 3. Jahr auf 100 %; Mückenplage tritt nicht auf.
 - Kennzahlen: `wl-tuempel-…` in `wasser-landschaft.json`.
 
 ## Offene Fragen
 
-- Thüringen: Genehmigungspflicht von Himmelsteichen nach ThürWG und ThürNatG; NALAP-Sätze.
+- Thüringen: Genehmigungspflicht von Himmelsteichen nach ThürWG und ThürNatG; Nachfolge der NALAP-Richtlinie nach dem 31.05.2026.
 - Zeitreihe der Artenzahl nach Neuanlage (Höpstein & Bellstedt 2009, Thüringen, nicht zugänglich).
 - Pflegekosten je Tümpel in Euro.

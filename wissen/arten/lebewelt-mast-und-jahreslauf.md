@@ -4,7 +4,7 @@ thema: arten
 status: belegt
 stand: 2026-12-23
 geltung: Thüringen (Phänologie, eigene Auswertung DWD); Mast: Sachsen-Anhalt, Deutschland, Mittel- und Nordeuropa
-quellen: [nussbaumer-2020-hitze-buchenmast, dwd-2026-phaenologie-jahresmelder, nwfva-2024-waldzustandsbericht-st, nussbaumer-2016-mastjahre-europa, hacket-pain-2021-mast-klimawandel, szymkowiak-2026-buchenmast-duerre, foest-2024-mastzusammenbruch-buche, reil-2015-buchenmast-roetelmaus, lanz-godt-2018-klimwald-wildbiologie, bmleh-2026-wze-2025, gethoeffer-2023-gewicht-bachen, nussbaumer-2020-dissertation-mast]
+quellen: [nussbaumer-2020-hitze-buchenmast, dwd-2026-phaenologie-jahresmelder, nwfva-2024-waldzustandsbericht-st, nussbaumer-2016-mastjahre-europa, hacket-pain-2021-mast-klimawandel, szymkowiak-2026-buchenmast-duerre, foest-2024-mastzusammenbruch-buche, reil-2015-buchenmast-roetelmaus, lanz-godt-2018-klimwald-wildbiologie, bmleh-2026-wze-2025, gethoeffer-2023-gewicht-bachen, nussbaumer-2020-dissertation-mast, tmuenf-2025-waldzustandsbericht-thueringen]
 ---
 
 # Mast und Jahreslauf im Wald
@@ -119,6 +119,6 @@ Kennzahlen in `../zahlen/lebewelt.json`, Kennungen `lw-mast-*` und `lw-phaeno-*`
 
 ## Offene Fragen
 
-- Thüringer Fruktifikationsreihe der Waldzustandserhebung seit 1991 (Bericht auf gesperrtem Landesportal; nicht gelesen).
+- Thüringer Fruktifikationsreihe der Waldzustandserhebung seit 1991: Der Bericht 2025 nennt für 2025 bei Buche und Fichte im Mittel eine sehr geringe Fruktifikation, bei einzelnen Bäumen auffällig starke [tmuenf-2025-waldzustandsbericht-thueringen, Abschn. 1.1.5, PDF-S. 9]; eine Zeitreihe in Prozent enthält er nicht.
 - Eichenmast in Thüringen und Folgen für Eichelhäher, Gelbhalsmaus und Schwarzwild als Zahlenreihe.
 - Keimfähigkeit und Verjüngungserfolg nach Mastjahren auf Thüringer Flächen.

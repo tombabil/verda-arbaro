@@ -2,9 +2,9 @@
 titel: Entstehung von Baummikrohabitaten und Dynamik stehenden und liegenden Totholzes
 thema: oekologie
 status: belegt
-stand: 2026-12-20
+stand: 2026-12-23
 geltung: Mitteleuropa und Frankreich (Mikrohabitate); Niedersachsen, Solling und Schweiz (Totholzdynamik); Bezug zum Simulationskern
-quellen: [paillet-2019-mikrohabitate-durchmesser-lebensstatus, grossmann-2018-mikrohabitate-bergmischwald-schwarzwald, spinu-2024-mikrohabitate-zeitliche-entwicklung, vuidot-2011-mikrohabitate-baummerkmale-bewirtschaftung, meyer-2009-managementmodul-totholz, hararuk-2020-totholzzersetzung-schweiz, mueller-using-bartsch-2009-totholzabbau-buche-solling, herrmann-2015-totholzabbau-buche-fichte-kiefer, kahl-2017-zersetzungsraten-13-baumarten, buetler-2020-taschenfuehrer-baummikrohabitate]
+quellen: [paillet-2019-mikrohabitate-durchmesser-lebensstatus, grossmann-2018-mikrohabitate-bergmischwald-schwarzwald, spinu-2024-mikrohabitate-zeitliche-entwicklung, vuidot-2011-mikrohabitate-baummerkmale-bewirtschaftung, meyer-2009-managementmodul-totholz, hararuk-2020-totholzzersetzung-schweiz, mueller-using-bartsch-2009-totholzabbau-buche-solling, herrmann-2015-totholzabbau-buche-fichte-kiefer, kahl-2017-zersetzungsraten-13-baumarten, buetler-2020-taschenfuehrer-baummikrohabitate, kraus-2022-trems-datensatz]
 ---
 
 # Entstehung von Baummikrohabitaten und Dynamik stehenden und liegenden Totholzes
@@ -20,6 +20,28 @@ Die Zahl der Mikrohabitate je Baum hängt vor allem am Durchmesser und daran, ob
 **Durchmesser und Lebensstatus.** Französische Reservate, 22.307 Bäume: tote Bäume tragen bei gleichem BHD 11–22 % mehr Mikrohabitate; Spechtfraßlöcher, Pilzkonsolen und Rindenstrukturen sind an toten Bäumen viel häufiger, Verletzungen an lebenden [paillet-2019-mikrohabitate-durchmesser-lebensstatus, Tab. 3]. Laubbäume akkumulieren mit dem BHD schneller als Nadelbäume [paillet-2019-mikrohabitate-durchmesser-lebensstatus, Discussion]. Im Südschwarzwald trugen ausgewiesene Habitatbäume im Mittel 7,9, Vergleichsbäume 3,3 Mikrohabitate; die Typenvielfalt an Buche sättigt ab etwa 70 cm, die Anzahl nicht [grossmann-2018-mikrohabitate-bergmischwald-schwarzwald, Tab. 3; Abb. 2].
 
 **Bewirtschaftung.** Auf Baumebene fand sich nach Korrektur für Baummerkmale kein signifikanter Bewirtschaftungseffekt (p = 0,18); unbewirtschaftete Bestände haben mehr Mikrohabitatträger, weil sie mehr Dürrständer und mehr Bäume ab 62,5 cm BHD haben [vuidot-2011-mikrohabitate-baummerkmale-bewirtschaftung, Abschn. 3.2; Tab. 2]. Für die Simulation heißt das: Wenn das Modell Durchmesser, Art und Lebensstatus der Bäume kennt, braucht es keinen eigenen Bewirtschaftungsfaktor je Baum – die Wirkung der Bewirtschaftung läuft über Durchmesserverteilung und Dürrständer.
+
+**Häufigkeit an deutschen Bäumen (Ergänzung 23.12.2026).** Eigene Auswertung eines frei lizenzierten Datensatzes von Übungsflächen: 15.627 deutsche Bäume auf 46 Flächen [kraus-2022-trems-datensatz, eigene Auswertung]. Anteil lebender Bäume in Prozent, in Klammern der 95-%-Bereich bei Wiederholungsziehung ganzer Flächen:
+
+| Buche (8.819 Bäume) | 7–20 cm | 20–35 cm | 35–50 cm | 50–65 cm | ab 65 cm |
+|---|---|---|---|---|---|
+| mindestens eine von zwölf Gruppen | 18 (12–24) | 29 (21–37) | 41 (33–51) | 54 (45–64) | 73 (60–86) |
+| Spechthöhle | 0,2 | 0,4 | 0,5 (0,2–0,9) | 1,0 (0,3–1,6) | 5,1 (2,2–8,1) |
+| Mulmhöhle | 1,8 | 3,9 | 3,9 (1,1–7,8) | 4,6 (3,1–7,1) | 10 (6–15) |
+| Astloch | 2,5 | 3,8 | 6,3 (4,1–9,6) | 9,6 (7–13) | 21 (12–30) |
+| wassergefüllte Höhlung | 0,7 | 1,6 | 3,3 (2,2–4,7) | 5,7 (3,7–8,2) | 14 (7–23) |
+| Rindenverlust | 6,2 | 4,9 | 7,2 (4,4–11) | 9,2 (6–13) | 16 (11–23) |
+| Kronentotholz | 5,9 | 12 | 16 (11–23) | 21 (14–29) | 26 (18–37) |
+| Stammfußhöhle | 0,8 | 3,8 | 13 (7–20) | 26 (14–41) | 48 (28–65) |
+
+| andere Arten, mindestens eine Gruppe | 20–35 cm | 35–50 cm | 50–65 cm | ab 65 cm |
+|---|---|---|---|---|
+| Eiche (1.140) | 24 (16–57) | 55 (40–72) | 82 (73–88) | 83 (69–93) |
+| Fichte (1.156) | 11 (3–17) | 19 (14–26) | 32 (27–48) | – |
+| Kiefer (1.640) | 9 (1–31) | 32 (9–63) | 90 (53–97) | – |
+| Esche und Ahorn (493) | 17 (4–35) | 33 (17–43) | 48 (31–67) | – |
+
+Spechthöhlen trugen 9,6 % der Eichen von 50–65 cm und 13,8 % ab 65 cm, also deutlich mehr als gleich dicke Buchen. Die Flächen sind ausgesuchte Übungsflächen, keine Stichprobe; die Werte sind Zustände und keine Bildungsraten.
 
 **Persistenz.** Wiederholungsaufnahmen an 11.569 lebenden Bäumen: etwa 40 % Verlust- und 60 % Persistenzereignisse auf Baumebene; je Gruppe Verluste von 52 % (Konkavitäten) bis 88 % (Hexenbesen); Kronentotholz und Saftfluss sehr kurzlebig; etwa 60 % der Laubbäume verloren Spechthöhlen innerhalb von 12 Jahren [spinu-2024-mikrohabitate-zeitliche-entwicklung, Results; Discussion]. Beobachtereffekte können diese Raten erhöhen. Ähnlich wachsen Schwarzspecht-Fluglöcher spätestens in 20 Jahren zu (siehe Eintrag Schwarzspecht).
 
@@ -54,9 +76,10 @@ Mikrohabitate sammeln sich an starken Bäumen und an Dürrständern; wer wenige 
 
 ## Bedeutung für die Simulation
 
-Siehe Abgleich oben. Entstehungsraten je Mikrohabitattyp und Jahr wurden in frei zugänglichen Primärquellen nur als Abstract gefunden (siehe Offene Fragen); für das Spiel müssen sie zunächst als Annahme gesetzt und an den Bestandeswerten (Zahl je Baum nach BHD) geeicht werden.
+Siehe Abgleich oben. Entstehungsraten je Mikrohabitattyp und Jahr wurden in frei zugänglichen Primärquellen nur als Abstract gefunden (siehe Offene Fragen); für das Spiel müssen sie zunächst als Annahme gesetzt und an den Bestandeswerten geeicht werden. Als Zielgröße der Eichung dient jetzt die Tabelle „Häufigkeit an deutschen Bäumen“ nach Art und Durchmesserklasse; der Übergang von Klasse zu Klasse ergibt nur eine Nettozunahme (Bildung abzüglich Verlust und Auswahl durch Nutzung).
 
 ## Offene Fragen
 
-- Bildungsraten je Mikrohabitattyp und Durchmesser liegen nur in nicht frei zugänglichen Arbeiten vor.
+- Bildungsraten je Mikrohabitattyp, Durchmesser und Jahr liegen nur in nicht frei zugänglichen Arbeiten vor; die frei lesbaren Daten geben Zustände.
+- Mikrohabitate an starken stehenden toten Bäumen in Deutschland: der Datensatz enthält dafür zu wenige Bäume.
 - Standzeiten toter Buchen für Thüringen fehlen; die niedersächsischen Werte werden übertragen.

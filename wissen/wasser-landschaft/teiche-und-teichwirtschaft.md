@@ -2,9 +2,9 @@
 titel: Teiche und Teichwirtschaft in Thüringen – Waldteiche, Karpfenteiche, Himmelsteiche, Erträge, Kosten, Förderung
 thema: wasser-landschaft
 status: belegt
-stand: 2026-12-21
+stand: 2026-12-23
 geltung: Thüringen (Statistik, Förderung, Teichgebiete); Sachsen und Bayern (Bewirtschaftung, Ertrag, Kosten)
-quellen: [bundestag-2025-drs-21-613-teichwirtschaft, tls-2026-aquakultur-thueringen-2025, tls-2026-pm-138-speisefisch, destatis-2026-pm-188-aquakultur, tlt-2025-drs-8-1334-fischfauna, tlt-2025-drs-8-2388-emfaf, tmuenf-2026-emfaf-projektbericht-untermassfeld, naturpark-2023-plothen-broschuere, ibis-2014-managementplan-dreba-plothen, fuellner-2007-karpfenteichwirtschaft-gfp, oberle-2022-oekonomik-karpfenteichwirtschaft, oberle-2020-teichboeden, anl-1995-lpk-teiche-pflegekonzept, tlubn-2021-rote-listen-thueringen, lfu-2007-lrt-stillgewaesser-bayern, tlt-2022-drs-7-6322-verschlammung, tlt-2022-drs-7-6725-stauanlagen, thuerfischg-2014, tlt-2025-drs-8-2183-kormoranbericht]
+quellen: [bundestag-2025-drs-21-613-teichwirtschaft, tls-2026-aquakultur-thueringen-2025, tls-2026-pm-138-speisefisch, destatis-2026-pm-188-aquakultur, tlt-2025-drs-8-1334-fischfauna, tlt-2025-drs-8-2388-emfaf, tmuenf-2026-emfaf-projektbericht-untermassfeld, naturpark-2023-plothen-broschuere, ibis-2014-managementplan-dreba-plothen, fuellner-2007-karpfenteichwirtschaft-gfp, oberle-2022-oekonomik-karpfenteichwirtschaft, oberle-2020-teichboeden, anl-1995-lpk-teiche-pflegekonzept, tlubn-2021-rote-listen-thueringen, lfu-2007-lrt-stillgewaesser-bayern, tlt-2022-drs-7-6322-verschlammung, tlt-2022-drs-7-6725-stauanlagen, thuerfischg-2014, tlt-2025-drs-8-2183-kormoranbericht, tmuen-2023-nalap-richtlinie]
 ---
 
 # Teiche und Teichwirtschaft
@@ -121,4 +121,4 @@ Kennzahlen in `../zahlen/gewaesser-still.json`.
 - Fördersätze je ha der ThürFRL-EMFAF, Nr. 4.2 (Staatsanzeiger 42/2024).
 - Gesamtzahl und Fläche aller Teiche in Thüringen, auch außerhalb der Statistik.
 - Kosten für Teichbau, Mönch und Entschlammung kleiner Teiche in Euro.
-- Gibt es im KULAP 2023 oder im Naturschutzprogramm NALAP eine Teichmaßnahme?
+- NALAP enthielt eine Teichmaßnahme (395 €/ha·a, ohne Düngung, Fütterung und Angeln, Fischbesatz nur nach Vertrag) [tmuen-2023-nalap-richtlinie, Nr. 5.3; Anlage Nr. 3], lief aber am 31.05.2026 aus; Nachfolge und eine mögliche KULAP-Teichmaßnahme sind offen.

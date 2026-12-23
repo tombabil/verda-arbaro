@@ -582,5 +582,65 @@
     "fundstelle": "Rn. 28",
     "status": "belegt",
     "anmerkung": "LRT 6520: 88 Gebiete; Vorbringen der Kommission"
+  },
+  {
+    "id": "olu-nalap-mahd-einschuerig",
+    "groesse": "NALAP Mahd einschürig",
+    "spanne": [
+      335,
+      1105
+    ],
+    "einheit": "€/ha·a",
+    "bezugsjahr": 2023,
+    "geltung": "Thüringen; Richtlinie bis 31.05.2026",
+    "quelle": "tmuen-2023-nalap-richtlinie",
+    "fundstelle": "Nr. 5.3",
+    "status": "belegt",
+    "anmerkung": "Grundsatz 335, Obergrenze mit Erschwernis"
+  },
+  {
+    "id": "olu-nalap-mahd-zweischuerig",
+    "groesse": "NALAP Mahd zweischürig",
+    "spanne": [
+      395,
+      1165
+    ],
+    "einheit": "€/ha·a",
+    "bezugsjahr": 2023,
+    "geltung": "Thüringen; Richtlinie bis 31.05.2026",
+    "quelle": "tmuen-2023-nalap-richtlinie",
+    "fundstelle": "Nr. 5.3",
+    "status": "belegt",
+    "anmerkung": "Grundsatz 395, Obergrenze mit Erschwernis"
+  },
+  {
+    "id": "olu-nalap-beweidung",
+    "groesse": "NALAP Beweidung",
+    "spanne": [
+      260,
+      1030
+    ],
+    "einheit": "€/ha·a",
+    "bezugsjahr": 2023,
+    "geltung": "Thüringen; Richtlinie bis 31.05.2026",
+    "quelle": "tmuen-2023-nalap-richtlinie",
+    "fundstelle": "Nr. 5.3",
+    "status": "belegt",
+    "anmerkung": "Grundsatz 260, Obergrenze mit Erschwernis"
+  },
+  {
+    "id": "olu-nalap-erstpflege",
+    "groesse": "NALAP Erstpflege, einmalig",
+    "spanne": [
+      950,
+      2400
+    ],
+    "einheit": "€/ha",
+    "bezugsjahr": 2023,
+    "geltung": "Thüringen; Richtlinie bis 31.05.2026",
+    "quelle": "tmuen-2023-nalap-richtlinie",
+    "fundstelle": "Nr. 5.3",
+    "status": "belegt",
+    "anmerkung": "drei Stufen: 950, 1.500, 2.400"
   }
 ]
