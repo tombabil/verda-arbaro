@@ -69,7 +69,7 @@ bestimmt, dass das Volumen vom Boden bis zum Durchmesser 7 cm mit Rinde gleich d
 Form V(h₁, h₂) = π/4 · (BHD/100)² · (H − 1,3) · (u₁^(2p+1) − u₂^(2p+1))/(2p+1) mit u = (H − h)/(H − 1,3).
 Liegt das Kernvolumen außerhalb der Kurvenschar, werden alle Teilvolumen gleich skaliert. Das ist eine eigene
 Näherung, kein BDAT (siehe `LIZENZEN-DRITTER.md`). Mit Zusatzmodul Schaftform gilt stattdessen die Schaftkurve von
-TapeS (FVA Baden-Württemberg), falls nötig auf das übergebene Volumen skaliert; auch das Kernvolumen kommt dann von dort,
+TapeS (FVA Baden-Württemberg), auf das Volumen des Kerns skaliert (ab 20 cm BHD Faktor 0,83 bis 1,09); der Vorrat bleibt gleich,
 und die Stammholzausbeute hat einen eigenen Satz. Der Rindenabzug beim Verkauf bleibt der vertragliche (AVZB); die
 biologische Rindenstärke liefert `schaftform(art, bhd, hoehe).rinde(h)` als Auskunft.
 
@@ -99,11 +99,11 @@ eigenen Näherung über Alter/Umtriebszeit an die seit 01.04.2019 geltenden Fakt
 3. Durchmesser ohne Rinde = mit Rinde minus doppelte Rindenstärke nach AVZB je Stärkeklasse
    (`wm-avzb-rindenabzug`); Volumen ohne Rinde numerisch (Simpson).
    Stammholzausbeute (Stand 4, Stand 5 neu eingestellt; `sa-stammholzausbeute`, Feld `ausbeute_prozent`): Von jedem
-   maßgerechten Abschnitt wird nur dieser Anteil Stammholz (Fichte-Gruppe 85,1 %, Kiefer/Lärche 91,1 %, Buche/ALH/ALN
-   62,6 %, Eiche 100 %), der Rest Raumholz (Schritt 5). Die Anteile sind so eingestellt, dass das Modul auf der
+   maßgerechten Abschnitt wird nur dieser Anteil Stammholz (Fichte-Gruppe 84,6 %, Kiefer/Lärche 93,6 %, Buche/ALH/ALN
+   60,8 %, Eiche 100 %; neu eingestellt am 23.12.2026), der Rest Raumholz (Schritt 5). Die Anteile sind so eingestellt, dass das Modul auf der
    verdichteten Durchmesserverteilung der in der BWI 2012–2022 genutzten Thüringer Probebäume den Stammholzanteil der
    Thüringer Einschlagsstatistik 2013–2022 trifft (`wm-bwi-th-nutzung-bhd-verteilung`, `wm-th-stammholzanteil-*-2013-2022`;
-   Eiche erreicht auch mit 100 % nur 33,75 statt 34,1 %). Die Kennzahlen `wm-th-stammholzausbeute-*` (Stand 4: 84,2 /
+   Eiche erreicht auch mit 100 % nur 33,6 statt 34,1 %). Die Kennzahlen `wm-th-stammholzausbeute-*` (Stand 4: 84,2 /
    87,4 / 61,3 / 96,6 %) sind laut Gegenprüfung vom 20.12.2026 veraltet und werden nicht mehr gelesen. Sie stehen für alles, was einen
    maßgerechten Abschnitt nicht zu Stammholz macht (Güte, Fäule, Krümmung, Schadholz, Absatz, Brennholz), und gelten
    nur zusammen mit den Aushaltungsregeln der Schritte 1–2.
@@ -395,8 +395,8 @@ außerhalb des Waldes (23.12.2026).
 ## Grenzen
 
 - Zusatzmodul Schaftform: Mit ihm liefert Eiche weniger Stammholz als die Statistik (31 statt 34 %), auch ohne
-  Ausbeuteabzug; der Erlös der Eiche liegt 16 % unter dem Tafelerlös (ohne Modul 10 %). Vorräte und Erlöse mit und ohne
-  Modul sind nicht vergleichbar.
+  Ausbeuteabzug; der Erlös der Eiche liegt 16 % unter dem Tafelerlös (ohne Modul 10 %). Der Vorrat ist mit
+  und ohne Modul gleich, die Erlöse sind es nicht.
 - Erntezeiten: an deutschen Erhebungen geprüft. Der einzige Thüringer Messfall (Schiefergebirge, 18 cm BHD) brauchte beim
   Harvester 0,21 statt 0,13 h/Efm. Beim Laubholz bis 35 cm BHD widersprechen sich die Belege; das Zusatzmodul liegt dort im
   unteren Bereich.

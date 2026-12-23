@@ -1,9 +1,9 @@
 {
  "_lizenz": "CC BY-SA 4.0. Abgeleitet aus den Rohdaten der Bundeswaldinventur (BWI 2002, 2012, 2022, Kohlenstoffinventur 2017), Thünen-Institut, CC BY-SA 4.0, sowie aus den NW-FVA-Ertragstafeln 2024 (Albert u. a., CC BY 4.0) und weiteren Kennzahlen der Wissensbasis (Kennungen je Wert). Weitergabe nur unter gleicher Lizenz mit Namensnennung. Stand 2 enthält zusätzlich aus den Biodiversitäts-Exploratorien abgeleitete Werte (CC BY 4.0, Datensätze im Feld exploratorien.zitate); die Gesamtdatei bleibt wegen der BWI-Anteile CC BY-SA 4.0. Abgeleitet aus Daten der Biodiversitäts-Exploratorien (DFG-Schwerpunktprogramm 1374), lizenziert CC BY 4.0. Die Datenvereinbarung der Exploratorien (Namensnennung, Zitat der Datensätze, Dank) gilt auch für abgeleitete Daten wie die Koeffizienten in dieser Datei.",
- "_namensnennung": "Datenquelle: Thünen-Institut, Bundeswaldinventur, Rohdaten über die Web-API https://ci.thuenen.de/rest/v1/ (CC BY-SA 4.0, https://bwi.info/Download/de/); NW-FVA-Ertragstafeln 2024, Albert, Nagel, Schmidt, Nagel, Spellmann (CC BY 4.0). Biodiversitäts-Exploratorien: Peter Schall, Christian Ammer: 2nd forest inventory, single tree data, V.2 on all forest EPs, 2014 - 2018. Version 4. Biodiversity Exploratories Information System (BExIS), Datensatz 21426. https://www.bexis.uni-jena.de/; Christian Ammer, Peter Schall: Growth, harvests, deadwood and mortality from forest inventories on all forest EPs, 2008 – 2018. Version 4. Biodiversity Exploratories Information System (BExIS), Datensatz 22846. https://www.bexis.uni-jena.de/; Peter Schall, Christian Ammer: 2nd forest inventory, dead trees, on 138 forest EPs, 2014 - 2018. Version 3. Biodiversity Exploratories Information System (BExIS), Datensatz 23368. https://www.bexis.uni-jena.de/; Peter Schall, Christian Ammer: 3rd forest inventory, single tree data, on all forest EPs, 2020 - 2023. Version 8. Biodiversity Exploratories Information System (BExIS), Datensatz 31487. https://www.bexis.uni-jena.de/; Peter Schall: Revised 1st forest inventory on all forest EPs, single tree data, 2008 - 2014. Version 5. Biodiversity Exploratories Information System (BExIS), Datensatz 31718. https://www.bexis.uni-jena.de/; Peter Schall: Growth, harvests, deadwood and mortality from forest inventories on all forest plots, 2015 – 2022. Version 7. Biodiversity Exploratories Information System (BExIS), Datensatz 32375. https://www.bexis.uni-jena.de/",
+ "_namensnennung": "Datenquelle: Thünen-Institut, Bundeswaldinventur, Rohdaten über die Web-API https://ci.thuenen.de/rest/v1/ (CC BY-SA 4.0, https://bwi.info/Download/de/); NW-FVA-Ertragstafeln 2024, Albert, Nagel, Schmidt, Nagel, Spellmann (CC BY 4.0). Volumenfunktionen: NW-FVA, TreeGrOSS-Modelleinstellungen 2019, Sprauer, Nagel (CC BY 4.0, https://nw-fva.de/TgRest/api.html), auf Formzahlen umgeschrieben. Biodiversitäts-Exploratorien: Peter Schall, Christian Ammer: 2nd forest inventory, single tree data, V.2 on all forest EPs, 2014 - 2018. Version 4. Biodiversity Exploratories Information System (BExIS), Datensatz 21426. https://www.bexis.uni-jena.de/; Christian Ammer, Peter Schall: Growth, harvests, deadwood and mortality from forest inventories on all forest EPs, 2008 – 2018. Version 4. Biodiversity Exploratories Information System (BExIS), Datensatz 22846. https://www.bexis.uni-jena.de/; Peter Schall, Christian Ammer: 2nd forest inventory, dead trees, on 138 forest EPs, 2014 - 2018. Version 3. Biodiversity Exploratories Information System (BExIS), Datensatz 23368. https://www.bexis.uni-jena.de/; Peter Schall, Christian Ammer: 3rd forest inventory, single tree data, on all forest EPs, 2020 - 2023. Version 8. Biodiversity Exploratories Information System (BExIS), Datensatz 31487. https://www.bexis.uni-jena.de/; Peter Schall: Revised 1st forest inventory on all forest EPs, single tree data, 2008 - 2014. Version 5. Biodiversity Exploratories Information System (BExIS), Datensatz 31718. https://www.bexis.uni-jena.de/; Peter Schall: Growth, harvests, deadwood and mortality from forest inventories on all forest plots, 2015 – 2022. Version 7. Biodiversity Exploratories Information System (BExIS), Datensatz 32375. https://www.bexis.uni-jena.de/",
  "erzeugt": {
   "skript": "werkzeuge/kalibrierung/kalibriere_kern.py",
-  "datum": "2026-12-22",
+  "datum": "2026-12-23",
   "laender": [
    "16",
    "6",
@@ -11747,293 +11747,420 @@
   }
  },
  "volumen": {
-  "bu": {
-   "form": "f = b0 + b1/BHD + b2/H + b3·BHD/H; V = f·g·H (Derbholz mit Rinde, m³)",
-   "b": [
-    0.504159,
-    4.81574,
-    -7.66111,
-    0.104029
-   ],
-   "se": [
-    0.0240767,
-    0.800868,
-    1.15088,
-    0.019221
-   ],
-   "rmse_formzahl": 0.0251402,
-   "n_tafelwerte": 107,
-   "fehler_formzahl": {
-    "n": 107,
-    "mittel_beob": 0.497677,
-    "mittel_vorh": 0.497677,
-    "bias": 5.12923e-14,
-    "rmse": 0.0246658,
-    "r2": 0.571613,
-    "bias_prozent": 1.03064e-11
+  "form": "V = f·g·H (Derbholz mit Rinde, m³), g = π/4·(BHD/100)², f = Summe b_i·x_i mit d = BHD (cm), h = Höhe (m), h in f mindestens hoehe_min_m, f mindestens 0",
+  "funktionen": {
+   "buche": {
+    "herkunft": "Buche, Bergel 1973",
+    "b": {
+     "konstante": 0.4039,
+     "h": 0.0017335,
+     "1/h": 1.1267,
+     "1/d3": -118.188,
+     "d2": 4.2e-06
+    }
    },
-   "gueltigkeit": {
-    "dg_cm": [
-     6.1,
-     62.6
+   "eiche": {
+    "herkunft": "Eiche, Bergel 1974",
+    "b": {
+     "konstante": 0.4786,
+     "1/d": -1.011176,
+     "1/h": 2.10428,
+     "1/(d·h2)": -203.1997
+    }
+   },
+   "fichte": {
+    "herkunft": "Fichte, Bergel 1987",
+    "b": {
+     "konstante": 0.04016,
+     "1/d2": -27.56211,
+     "1/ln(d)": 1.36195,
+     "h/d": 0.057654
+    }
+   },
+   "douglasie": {
+    "herkunft": "Douglasie, Bergel 1987",
+    "b": {
+     "konstante": 0.46155,
+     "1/(h·d2)": -200.31914,
+     "1/d": 0.8734,
+     "ln(d)2": -0.0052,
+     "1/(h·d)": 7.3594
+    }
+   },
+   "kiefer": {
+    "herkunft": "Kiefer, Bergel 1987",
+    "b": {
+     "konstante": 0.40804,
+     "1/(h·d2)": -318.3342,
+     "1/(h·d)": 36.90522,
+     "1/d2": -4.05292
+    }
+   },
+   "laerche": {
+    "herkunft": "Europäische Lärche, Bergel 1974",
+    "b": {
+     "konstante": 0.583,
+     "1/h2": 4.52132,
+     "1/(h·d)": -5.59827,
+     "lg(d)": -0.2101,
+     "lg(h)": 0.12363,
+     "1/(d·h2)": 21.92938
+    }
+   },
+   "birke": {
+    "herkunft": "Birke, Gerold",
+    "b": {
+     "konstante": 0.42416,
+     "1/h": -0.42416,
+     "(d-12)/(1,8·d-10)": 0.10076
+    }
+   }
+  },
+  "zuordnung": {
+   "buche": "buche",
+   "fichte": "fichte",
+   "kiefer": "kiefer",
+   "eiche": "eiche",
+   "laerche": "laerche",
+   "douglasie": "douglasie",
+   "tanne": "fichte",
+   "alh": "buche",
+   "aln": "birke"
+  },
+  "zuordnung_begruendung": "Tanne ohne eigene Funktion der Quelle, wie Fichte. ALH wie Buche: an 1.461 Thüringer Probebäumen der BWI 2022 +5,7 % gegen +10,7 % mit der Eichengleichung, die die Quelle für Esche und Ahorn führt. ALN wie Birke: +0,4 % an 900 Bäumen (Spielannahme).",
+  "hoehe_min_m": {
+   "buche": 8.3,
+   "fichte": 9.5,
+   "kiefer": 10.1,
+   "eiche": 8.4,
+   "laerche": 10.1,
+   "douglasie": 6.2,
+   "tanne": 9.5,
+   "alh": 8.3,
+   "aln": 10.1
+  },
+  "vergleich_ertragstafel_mittelstamm_prozent": {
+   "buche": {
+    "n": 97,
+    "mittel": -2.8741,
+    "min": -22.9285,
+    "max": 2.34343
+   },
+   "fichte": {
+    "n": 79,
+    "mittel": 4.51287,
+    "min": -10.3664,
+    "max": 9.64177
+   },
+   "kiefer": {
+    "n": 88,
+    "mittel": -0.45412,
+    "min": -21.4326,
+    "max": 10.9306
+   },
+   "eiche": {
+    "n": 153,
+    "mittel": 1.22898,
+    "min": -15.114,
+    "max": 35.8362
+   },
+   "douglasie": {
+    "n": 77,
+    "mittel": -1.38908,
+    "min": -15.2107,
+    "max": 9.83435
+   }
+  },
+  "tafelformzahl": {
+   "zweck": "Volumenmaß der Ertragstafeln, nur für die Tafelprüfungen (Auslese der Durchforstung); der Kern rechnet nicht damit",
+   "bu": {
+    "form": "f = b0 + b1/BHD + b2/H + b3·BHD/H; V = f·g·H (Derbholz mit Rinde, m³)",
+    "b": [
+     0.504159,
+     4.81574,
+     -7.66111,
+     0.104029
     ],
-    "hg_m": [
-     8.3,
-     41.2
+    "se": [
+     0.0240767,
+     0.800868,
+     1.15088,
+     0.019221
+    ],
+    "rmse_formzahl": 0.0251402,
+    "n_tafelwerte": 107,
+    "fehler_formzahl": {
+     "n": 107,
+     "mittel_beob": 0.497677,
+     "mittel_vorh": 0.497677,
+     "bias": 5.12923e-14,
+     "rmse": 0.0246658,
+     "r2": 0.571613,
+     "bias_prozent": 1.03064e-11
+    },
+    "gueltigkeit": {
+     "dg_cm": [
+      6.1,
+      62.6
+     ],
+     "hg_m": [
+      8.3,
+      41.2
+     ]
+    },
+    "kennzahlen": [
+     "et-bu-h245-vorrat",
+     "et-bu-h245-grundflaeche",
+     "et-bu-h245-mittelhoehe",
+     "et-bu-h245-dg",
+     "et-bu-h285-vorrat",
+     "et-bu-h285-grundflaeche",
+     "et-bu-h285-mittelhoehe",
+     "et-bu-h285-dg",
+     "et-bu-h325-vorrat",
+     "et-bu-h325-grundflaeche",
+     "et-bu-h325-mittelhoehe",
+     "et-bu-h325-dg",
+     "et-bu-h365-vorrat",
+     "et-bu-h365-grundflaeche",
+     "et-bu-h365-mittelhoehe",
+     "et-bu-h365-dg",
+     "et-bu-h405-vorrat",
+     "et-bu-h405-grundflaeche",
+     "et-bu-h405-mittelhoehe",
+     "et-bu-h405-dg"
     ]
    },
-   "kennzahlen": [
-    "et-bu-h245-vorrat",
-    "et-bu-h245-grundflaeche",
-    "et-bu-h245-mittelhoehe",
-    "et-bu-h245-dg",
-    "et-bu-h285-vorrat",
-    "et-bu-h285-grundflaeche",
-    "et-bu-h285-mittelhoehe",
-    "et-bu-h285-dg",
-    "et-bu-h325-vorrat",
-    "et-bu-h325-grundflaeche",
-    "et-bu-h325-mittelhoehe",
-    "et-bu-h325-dg",
-    "et-bu-h365-vorrat",
-    "et-bu-h365-grundflaeche",
-    "et-bu-h365-mittelhoehe",
-    "et-bu-h365-dg",
-    "et-bu-h405-vorrat",
-    "et-bu-h405-grundflaeche",
-    "et-bu-h405-mittelhoehe",
-    "et-bu-h405-dg"
-   ]
-  },
-  "fi": {
-   "form": "f = b0 + b1/BHD + b2/H + b3·BHD/H; V = f·g·H (Derbholz mit Rinde, m³)",
-   "b": [
-    0.578534,
-    -7.26658,
-    8.07599,
-    -0.181205
-   ],
-   "se": [
-    0.0414994,
-    0.944885,
-    0.940752,
-    0.0361701
-   ],
-   "rmse_formzahl": 0.0126341,
-   "n_tafelwerte": 82,
-   "fehler_formzahl": {
-    "n": 82,
-    "mittel_beob": 0.440152,
-    "mittel_vorh": 0.440152,
-    "bias": -2.04281e-14,
-    "rmse": 0.0123221,
-    "r2": 0.705021,
-    "bias_prozent": -4.64115e-12
-   },
-   "gueltigkeit": {
-    "dg_cm": [
-     9.0,
-     46.3
+   "fi": {
+    "form": "f = b0 + b1/BHD + b2/H + b3·BHD/H; V = f·g·H (Derbholz mit Rinde, m³)",
+    "b": [
+     0.578534,
+     -7.26658,
+     8.07599,
+     -0.181205
     ],
-    "hg_m": [
-     9.5,
-     38.0
+    "se": [
+     0.0414994,
+     0.944885,
+     0.940752,
+     0.0361701
+    ],
+    "rmse_formzahl": 0.0126341,
+    "n_tafelwerte": 82,
+    "fehler_formzahl": {
+     "n": 82,
+     "mittel_beob": 0.440152,
+     "mittel_vorh": 0.440152,
+     "bias": -2.04281e-14,
+     "rmse": 0.0123221,
+     "r2": 0.705021,
+     "bias_prozent": -4.64115e-12
+    },
+    "gueltigkeit": {
+     "dg_cm": [
+      9.0,
+      46.3
+     ],
+     "hg_m": [
+      9.5,
+      38.0
+     ]
+    },
+    "kennzahlen": [
+     "et-fi-h27-vorrat",
+     "et-fi-h27-grundflaeche",
+     "et-fi-h27-mittelhoehe",
+     "et-fi-h27-dg",
+     "et-fi-h31-vorrat",
+     "et-fi-h31-grundflaeche",
+     "et-fi-h31-mittelhoehe",
+     "et-fi-h31-dg",
+     "et-fi-h35-vorrat",
+     "et-fi-h35-grundflaeche",
+     "et-fi-h35-mittelhoehe",
+     "et-fi-h35-dg",
+     "et-fi-h39-vorrat",
+     "et-fi-h39-grundflaeche",
+     "et-fi-h39-mittelhoehe",
+     "et-fi-h39-dg",
+     "et-fi-h43-vorrat",
+     "et-fi-h43-grundflaeche",
+     "et-fi-h43-mittelhoehe",
+     "et-fi-h43-dg"
     ]
    },
-   "kennzahlen": [
-    "et-fi-h27-vorrat",
-    "et-fi-h27-grundflaeche",
-    "et-fi-h27-mittelhoehe",
-    "et-fi-h27-dg",
-    "et-fi-h31-vorrat",
-    "et-fi-h31-grundflaeche",
-    "et-fi-h31-mittelhoehe",
-    "et-fi-h31-dg",
-    "et-fi-h35-vorrat",
-    "et-fi-h35-grundflaeche",
-    "et-fi-h35-mittelhoehe",
-    "et-fi-h35-dg",
-    "et-fi-h39-vorrat",
-    "et-fi-h39-grundflaeche",
-    "et-fi-h39-mittelhoehe",
-    "et-fi-h39-dg",
-    "et-fi-h43-vorrat",
-    "et-fi-h43-grundflaeche",
-    "et-fi-h43-mittelhoehe",
-    "et-fi-h43-dg"
-   ]
-  },
-  "ki": {
-   "form": "f = b0 + b1/BHD + b2/H + b3·BHD/H; V = f·g·H (Derbholz mit Rinde, m³)",
-   "b": [
-    -0.0872618,
-    1.6545,
-    2.01096,
-    0.312435
-   ],
-   "se": [
-    0.0606017,
-    0.694616,
-    0.826449,
-    0.042974
-   ],
-   "rmse_formzahl": 0.0174984,
-   "n_tafelwerte": 92,
-   "fehler_formzahl": {
-    "n": 92,
-    "mittel_beob": 0.45122,
-    "mittel_vorh": 0.45122,
-    "bias": -6.73905e-14,
-    "rmse": 0.0171137,
-    "r2": 0.805037,
-    "bias_prozent": -1.49352e-11
-   },
-   "gueltigkeit": {
-    "dg_cm": [
-     8.5,
-     45.0
+   "ki": {
+    "form": "f = b0 + b1/BHD + b2/H + b3·BHD/H; V = f·g·H (Derbholz mit Rinde, m³)",
+    "b": [
+     -0.0872618,
+     1.6545,
+     2.01096,
+     0.312435
     ],
-    "hg_m": [
-     10.1,
-     34.4
+    "se": [
+     0.0606017,
+     0.694616,
+     0.826449,
+     0.042974
+    ],
+    "rmse_formzahl": 0.0174984,
+    "n_tafelwerte": 92,
+    "fehler_formzahl": {
+     "n": 92,
+     "mittel_beob": 0.45122,
+     "mittel_vorh": 0.45122,
+     "bias": -6.73905e-14,
+     "rmse": 0.0171137,
+     "r2": 0.805037,
+     "bias_prozent": -1.49352e-11
+    },
+    "gueltigkeit": {
+     "dg_cm": [
+      8.5,
+      45.0
+     ],
+     "hg_m": [
+      10.1,
+      34.4
+     ]
+    },
+    "kennzahlen": [
+     "et-ki-h21-vorrat",
+     "et-ki-h21-grundflaeche",
+     "et-ki-h21-mittelhoehe",
+     "et-ki-h21-dg",
+     "et-ki-h25-vorrat",
+     "et-ki-h25-grundflaeche",
+     "et-ki-h25-mittelhoehe",
+     "et-ki-h25-dg",
+     "et-ki-h29-vorrat",
+     "et-ki-h29-grundflaeche",
+     "et-ki-h29-mittelhoehe",
+     "et-ki-h29-dg",
+     "et-ki-h33-vorrat",
+     "et-ki-h33-grundflaeche",
+     "et-ki-h33-mittelhoehe",
+     "et-ki-h33-dg",
+     "et-ki-h37-vorrat",
+     "et-ki-h37-grundflaeche",
+     "et-ki-h37-mittelhoehe",
+     "et-ki-h37-dg"
     ]
    },
-   "kennzahlen": [
-    "et-ki-h21-vorrat",
-    "et-ki-h21-grundflaeche",
-    "et-ki-h21-mittelhoehe",
-    "et-ki-h21-dg",
-    "et-ki-h25-vorrat",
-    "et-ki-h25-grundflaeche",
-    "et-ki-h25-mittelhoehe",
-    "et-ki-h25-dg",
-    "et-ki-h29-vorrat",
-    "et-ki-h29-grundflaeche",
-    "et-ki-h29-mittelhoehe",
-    "et-ki-h29-dg",
-    "et-ki-h33-vorrat",
-    "et-ki-h33-grundflaeche",
-    "et-ki-h33-mittelhoehe",
-    "et-ki-h33-dg",
-    "et-ki-h37-vorrat",
-    "et-ki-h37-grundflaeche",
-    "et-ki-h37-mittelhoehe",
-    "et-ki-h37-dg"
-   ]
-  },
-  "ei": {
-   "form": "f = b0 + b1/BHD + b2/H + b3·BHD/H; V = f·g·H (Derbholz mit Rinde, m³)",
-   "b": [
-    0.655946,
-    -0.200766,
-    -1.88103,
-    -0.0382168
-   ],
-   "se": [
-    0.0214259,
-    0.506245,
-    0.562067,
-    0.0132564
-   ],
-   "rmse_formzahl": 0.0306138,
-   "n_tafelwerte": 158,
-   "fehler_formzahl": {
-    "n": 158,
-    "mittel_beob": 0.50821,
-    "mittel_vorh": 0.50821,
-    "bias": -7.66054e-15,
-    "rmse": 0.0302238,
-    "r2": 0.53026,
-    "bias_prozent": -1.50736e-12
-   },
-   "gueltigkeit": {
-    "dg_cm": [
-     6.7,
-     70.9
+   "ei": {
+    "form": "f = b0 + b1/BHD + b2/H + b3·BHD/H; V = f·g·H (Derbholz mit Rinde, m³)",
+    "b": [
+     0.655946,
+     -0.200766,
+     -1.88103,
+     -0.0382168
     ],
-    "hg_m": [
-     8.4,
-     38.0
+    "se": [
+     0.0214259,
+     0.506245,
+     0.562067,
+     0.0132564
+    ],
+    "rmse_formzahl": 0.0306138,
+    "n_tafelwerte": 158,
+    "fehler_formzahl": {
+     "n": 158,
+     "mittel_beob": 0.50821,
+     "mittel_vorh": 0.50821,
+     "bias": -7.66054e-15,
+     "rmse": 0.0302238,
+     "r2": 0.53026,
+     "bias_prozent": -1.50736e-12
+    },
+    "gueltigkeit": {
+     "dg_cm": [
+      6.7,
+      70.9
+     ],
+     "hg_m": [
+      8.4,
+      38.0
+     ]
+    },
+    "kennzahlen": [
+     "et-ei-h21-vorrat",
+     "et-ei-h21-grundflaeche",
+     "et-ei-h21-mittelhoehe",
+     "et-ei-h21-dg",
+     "et-ei-h24-vorrat",
+     "et-ei-h24-grundflaeche",
+     "et-ei-h24-mittelhoehe",
+     "et-ei-h24-dg",
+     "et-ei-h27-vorrat",
+     "et-ei-h27-grundflaeche",
+     "et-ei-h27-mittelhoehe",
+     "et-ei-h27-dg",
+     "et-ei-h30-vorrat",
+     "et-ei-h30-grundflaeche",
+     "et-ei-h30-mittelhoehe",
+     "et-ei-h30-dg",
+     "et-ei-h33-vorrat",
+     "et-ei-h33-grundflaeche",
+     "et-ei-h33-mittelhoehe",
+     "et-ei-h33-dg"
     ]
    },
-   "kennzahlen": [
-    "et-ei-h21-vorrat",
-    "et-ei-h21-grundflaeche",
-    "et-ei-h21-mittelhoehe",
-    "et-ei-h21-dg",
-    "et-ei-h24-vorrat",
-    "et-ei-h24-grundflaeche",
-    "et-ei-h24-mittelhoehe",
-    "et-ei-h24-dg",
-    "et-ei-h27-vorrat",
-    "et-ei-h27-grundflaeche",
-    "et-ei-h27-mittelhoehe",
-    "et-ei-h27-dg",
-    "et-ei-h30-vorrat",
-    "et-ei-h30-grundflaeche",
-    "et-ei-h30-mittelhoehe",
-    "et-ei-h30-dg",
-    "et-ei-h33-vorrat",
-    "et-ei-h33-grundflaeche",
-    "et-ei-h33-mittelhoehe",
-    "et-ei-h33-dg"
-   ]
-  },
-  "dgl": {
-   "form": "f = b0 + b1/BHD + b2/H + b3·BHD/H; V = f·g·H (Derbholz mit Rinde, m³)",
-   "b": [
-    0.540211,
-    3.07443,
-    -2.80275,
-    -0.0864863
-   ],
-   "se": [
-    0.038937,
-    1.92104,
-    1.76366,
-    0.0332372
-   ],
-   "rmse_formzahl": 0.0181457,
-   "n_tafelwerte": 80,
-   "fehler_formzahl": {
-    "n": 80,
-    "mittel_beob": 0.423626,
-    "mittel_vorh": 0.423626,
-    "bias": -2.46081e-13,
-    "rmse": 0.0176863,
-    "r2": 0.414943,
-    "bias_prozent": -5.80892e-11
-   },
-   "gueltigkeit": {
-    "dg_cm": [
-     6.8,
-     71.3
+   "dgl": {
+    "form": "f = b0 + b1/BHD + b2/H + b3·BHD/H; V = f·g·H (Derbholz mit Rinde, m³)",
+    "b": [
+     0.540211,
+     3.07443,
+     -2.80275,
+     -0.0864863
     ],
-    "hg_m": [
-     6.2,
-     46.3
+    "se": [
+     0.038937,
+     1.92104,
+     1.76366,
+     0.0332372
+    ],
+    "rmse_formzahl": 0.0181457,
+    "n_tafelwerte": 80,
+    "fehler_formzahl": {
+     "n": 80,
+     "mittel_beob": 0.423626,
+     "mittel_vorh": 0.423626,
+     "bias": -2.46081e-13,
+     "rmse": 0.0176863,
+     "r2": 0.414943,
+     "bias_prozent": -5.80892e-11
+    },
+    "gueltigkeit": {
+     "dg_cm": [
+      6.8,
+      71.3
+     ],
+     "hg_m": [
+      6.2,
+      46.3
+     ]
+    },
+    "kennzahlen": [
+     "et-dgl-h35-vorrat",
+     "et-dgl-h35-grundflaeche",
+     "et-dgl-h35-mittelhoehe",
+     "et-dgl-h35-dg",
+     "et-dgl-h40-vorrat",
+     "et-dgl-h40-grundflaeche",
+     "et-dgl-h40-mittelhoehe",
+     "et-dgl-h40-dg",
+     "et-dgl-h45-vorrat",
+     "et-dgl-h45-grundflaeche",
+     "et-dgl-h45-mittelhoehe",
+     "et-dgl-h45-dg",
+     "et-dgl-h50-vorrat",
+     "et-dgl-h50-grundflaeche",
+     "et-dgl-h50-mittelhoehe",
+     "et-dgl-h50-dg"
     ]
-   },
-   "kennzahlen": [
-    "et-dgl-h35-vorrat",
-    "et-dgl-h35-grundflaeche",
-    "et-dgl-h35-mittelhoehe",
-    "et-dgl-h35-dg",
-    "et-dgl-h40-vorrat",
-    "et-dgl-h40-grundflaeche",
-    "et-dgl-h40-mittelhoehe",
-    "et-dgl-h40-dg",
-    "et-dgl-h45-vorrat",
-    "et-dgl-h45-grundflaeche",
-    "et-dgl-h45-mittelhoehe",
-    "et-dgl-h45-dg",
-    "et-dgl-h50-vorrat",
-    "et-dgl-h50-grundflaeche",
-    "et-dgl-h50-mittelhoehe",
-    "et-dgl-h50-dg"
-   ]
+   }
   },
-  "datenquelle": "NW-FVA-Ertragstafeln 2024 (Kennzahlen et-*)",
+  "datenquelle": "NW-FVA, TreeGrOSS-Modelleinstellungen Nordwestdeutschland, S. Sprauer und J. Nagel, Fassung 19.12.2019 (nwfva-2019-treegross-modelleinstellungen); Höhengrenze und Vergleich: NW-FVA-Ertragstafeln 2024 (Kennzahlen et-*)",
   "lizenz": "CC BY 4.0"
  },
  "literatur": {
@@ -12602,7 +12729,9 @@
    "Dq": 30.0,
    "ig": 3.82809,
    "hoehe": 12.7909,
-   "p_tod": 0.00453744
+   "p_tod": 0.00453744,
+   "volumen_hoehe": 12.7909,
+   "volumen": 0.0645723
   },
   {
    "art": "buche",
@@ -12614,7 +12743,9 @@
    "Dq": 32.0,
    "ig": 20.0389,
    "hoehe": 25.8421,
-   "p_tod": 0.00108156
+   "p_tod": 0.00108156,
+   "volumen_hoehe": 25.8421,
+   "volumen": 1.22993
   },
   {
    "art": "buche",
@@ -12626,7 +12757,9 @@
    "Dq": 40.0,
    "ig": 40.4552,
    "hoehe": 35.6356,
-   "p_tod": 0.00121793
+   "p_tod": 0.00121793,
+   "volumen_hoehe": 35.6356,
+   "volumen": 5.1574
   },
   {
    "art": "fichte",
@@ -12638,7 +12771,9 @@
    "Dq": 30.0,
    "ig": 4.66511,
    "hoehe": 11.386,
-   "p_tod": 0.00898487
+   "p_tod": 0.00898487,
+   "volumen_hoehe": 11.386,
+   "volumen": 0.0581474
   },
   {
    "art": "fichte",
@@ -12650,7 +12785,9 @@
    "Dq": 32.0,
    "ig": 27.4956,
    "hoehe": 25.0275,
-   "p_tod": 0.00214532
+   "p_tod": 0.00214532,
+   "volumen_hoehe": 25.0275,
+   "volumen": 1.0642
   },
   {
    "art": "fichte",
@@ -12662,7 +12799,9 @@
    "Dq": 40.0,
    "ig": 66.6501,
    "hoehe": 34.3766,
-   "p_tod": 0.00241566
+   "p_tod": 0.00241566,
+   "volumen_hoehe": 34.3766,
+   "volumen": 3.87019
   },
   {
    "art": "kiefer",
@@ -12674,7 +12813,9 @@
    "Dq": 30.0,
    "ig": 3.2939,
    "hoehe": 17.2463,
-   "p_tod": 0.00852969
+   "p_tod": 0.00852969,
+   "volumen_hoehe": 17.2463,
+   "volumen": 0.0838792
   },
   {
    "art": "kiefer",
@@ -12686,7 +12827,9 @@
    "Dq": 32.0,
    "ig": 17.0693,
    "hoehe": 24.4707,
-   "p_tod": 0.00203629
+   "p_tod": 0.00203629,
+   "volumen_hoehe": 24.4707,
+   "volumen": 1.02933
   },
   {
    "art": "kiefer",
@@ -12698,7 +12841,9 @@
    "Dq": 40.0,
    "ig": 27.9193,
    "hoehe": 33.8689,
-   "p_tod": 0.0022929
+   "p_tod": 0.0022929,
+   "volumen_hoehe": 33.8689,
+   "volumen": 4.04561
   },
   {
    "art": "eiche",
@@ -12710,7 +12855,9 @@
    "Dq": 30.0,
    "ig": 1.95761,
    "hoehe": 12.9127,
-   "p_tod": 0.00614805
+   "p_tod": 0.00614805,
+   "volumen_hoehe": 12.9127,
+   "volumen": 0.0665562
   },
   {
    "art": "eiche",
@@ -12722,7 +12869,9 @@
    "Dq": 32.0,
    "ig": 18.192,
    "hoehe": 22.5804,
-   "p_tod": 0.00146638
+   "p_tod": 0.00146638,
+   "volumen_hoehe": 22.5804,
+   "volumen": 1.15471
   },
   {
    "art": "eiche",
@@ -12734,7 +12883,9 @@
    "Dq": 40.0,
    "ig": 53.2662,
    "hoehe": 30.9006,
-   "p_tod": 0.00165123
+   "p_tod": 0.00165123,
+   "volumen_hoehe": 30.9006,
+   "volumen": 4.59824
   },
   {
    "art": "laerche",
@@ -12746,7 +12897,9 @@
    "Dq": 30.0,
    "ig": 1.56908,
    "hoehe": 17.364,
-   "p_tod": 0.00315649
+   "p_tod": 0.00315649,
+   "volumen_hoehe": 17.364,
+   "volumen": 0.0989198
   },
   {
    "art": "laerche",
@@ -12758,7 +12911,9 @@
    "Dq": 32.0,
    "ig": 22.4363,
    "hoehe": 26.0755,
-   "p_tod": 0.000751998
+   "p_tod": 0.000751998,
+   "volumen_hoehe": 26.0755,
+   "volumen": 1.0916
   },
   {
    "art": "laerche",
@@ -12770,7 +12925,9 @@
    "Dq": 40.0,
    "ig": 65.7243,
    "hoehe": 35.2741,
-   "p_tod": 0.000846832
+   "p_tod": 0.000846832,
+   "volumen_hoehe": 35.2741,
+   "volumen": 4.00941
   },
   {
    "art": "douglasie",
@@ -12782,7 +12939,9 @@
    "Dq": 30.0,
    "ig": 5.49255,
    "hoehe": 13.8031,
-   "p_tod": 0.00282641
+   "p_tod": 0.00282641,
+   "volumen_hoehe": 13.8031,
+   "volumen": 0.0696051
   },
   {
    "art": "douglasie",
@@ -12794,7 +12953,9 @@
    "Dq": 32.0,
    "ig": 41.4323,
    "hoehe": 25.1252,
-   "p_tod": 0.000673274
+   "p_tod": 0.000673274,
+   "volumen_hoehe": 25.1252,
+   "volumen": 1.02165
   },
   {
    "art": "douglasie",
@@ -12806,7 +12967,9 @@
    "Dq": 40.0,
    "ig": 109.573,
    "hoehe": 34.9533,
-   "p_tod": 0.000758184
+   "p_tod": 0.000758184,
+   "volumen_hoehe": 34.9533,
+   "volumen": 3.86272
   },
   {
    "art": "tanne",
@@ -12818,7 +12981,9 @@
    "Dq": 30.0,
    "ig": 7.17393,
    "hoehe": 9.72469,
-   "p_tod": 0.00361046
+   "p_tod": 0.00361046,
+   "volumen_hoehe": 9.72469,
+   "volumen": 0.0487852
   },
   {
    "art": "tanne",
@@ -12830,7 +12995,9 @@
    "Dq": 32.0,
    "ig": 34.8248,
    "hoehe": 23.1398,
-   "p_tod": 0.0008603
+   "p_tod": 0.0008603,
+   "volumen_hoehe": 23.1398,
+   "volumen": 0.977013
   },
   {
    "art": "tanne",
@@ -12842,7 +13009,9 @@
    "Dq": 40.0,
    "ig": 67.9692,
    "hoehe": 33.4561,
-   "p_tod": 0.000968786
+   "p_tod": 0.000968786,
+   "volumen_hoehe": 33.4561,
+   "volumen": 3.7582
   },
   {
    "art": "alh",
@@ -12854,7 +13023,9 @@
    "Dq": 30.0,
    "ig": 2.82148,
    "hoehe": 11.5243,
-   "p_tod": 0.00658229
+   "p_tod": 0.00658229,
+   "volumen_hoehe": 11.5243,
+   "volumen": 0.059154
   },
   {
    "art": "alh",
@@ -12866,7 +13037,9 @@
    "Dq": 32.0,
    "ig": 22.2406,
    "hoehe": 24.2456,
-   "p_tod": 0.00157021
+   "p_tod": 0.00157021,
+   "volumen_hoehe": 24.2456,
+   "volumen": 1.15419
   },
   {
    "art": "alh",
@@ -12878,7 +13051,9 @@
    "Dq": 40.0,
    "ig": 57.1834,
    "hoehe": 31.3525,
-   "p_tod": 0.00176814
+   "p_tod": 0.00176814,
+   "volumen_hoehe": 31.3525,
+   "volumen": 4.51
   },
   {
    "art": "aln",
@@ -12890,7 +13065,9 @@
    "Dq": 30.0,
    "ig": 2.43186,
    "hoehe": 12.8293,
-   "p_tod": 0.0180253
+   "p_tod": 0.0180253,
+   "volumen_hoehe": 12.8293,
+   "volumen": 0.0567468
   },
   {
    "art": "aln",
@@ -12902,7 +13079,9 @@
    "Dq": 32.0,
    "ig": 21.2173,
    "hoehe": 21.8535,
-   "p_tod": 0.00431892
+   "p_tod": 0.00431892,
+   "volumen_hoehe": 21.8535,
+   "volumen": 0.942945
   },
   {
    "art": "aln",
@@ -12914,7 +13093,9 @@
    "Dq": 40.0,
    "ig": 46.9574,
    "hoehe": 27.5349,
-   "p_tod": 0.00486248
+   "p_tod": 0.00486248,
+   "volumen_hoehe": 27.5349,
+   "volumen": 3.5665
   }
  ],
  "exploratorien": {

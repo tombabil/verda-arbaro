@@ -91,50 +91,47 @@ test('Schaftform: Raster für den Kern weicht ab 15 cm BHD höchstens 3 %, ab 20
   }
 });
 
-test('Schaftform: Kern und Sortierung rechnen mit demselben Volumen; Volumen bleibt bei der Sortierung erhalten', fehlt('schaftform'), () => {
+test('Schaftform: das Volumen bleibt das des Kerns, auch bei der Sortierung', fehlt('schaftform'), () => {
   const z = W.standardZahlen();
-  try {
-    W.aktiviereZusatzmodule({ zahlen: z, kern: K }, { schaftform: alle.schaftform });
-    for (const art of ['fichte', 'kiefer', 'buche', 'eiche', 'douglasie', 'tanne', 'laerche', 'alh', 'aln']) {
-      for (const bhd of [9, 20, 45, 75]) {
-        const hoehe = K.hoehenkurve(art, bhd, { bonitaet: 28, G: 30, Dq: bhd });
-        const volumen = K.volumen(art, bhd, hoehe);
-        assert.equal(volumen, alle.schaftform.derbholzvolumen(art, bhd, hoehe));
-        nah(W.summen(W.sortiereBaum({ art, bhd, hoehe, volumen }, { zahlen: z })).derbholz, volumen, 1e-6 * volumen, `${art} ${bhd}`);
-      }
+  const probe = [];
+  for (const art of ['fichte', 'kiefer', 'buche', 'eiche', 'douglasie', 'tanne', 'laerche', 'alh', 'aln']) {
+    for (const bhd of [9, 20, 45, 75]) {
+      const hoehe = K.hoehenkurve(art, bhd, { bonitaet: 28, G: 30, Dq: bhd });
+      probe.push({ art, bhd, hoehe, volumen: K.volumen(art, bhd, hoehe) });
     }
-  } finally {
-    K.setzeVolumenmodell();
+  }
+  W.aktiviereZusatzmodule({ zahlen: z, kern: K }, { schaftform: alle.schaftform });
+  for (const b of probe) {
+    assert.equal(K.volumen(b.art, b.bhd, b.hoehe), b.volumen, 'Kern unverändert');
+    nah(W.summen(W.sortiereBaum(b, { zahlen: z })).derbholz, b.volumen, 1e-6 * b.volumen, `${b.art} ${b.bhd}`);
+    // Die Schaftkurve wird auf das Volumen des Kerns skaliert; ab 20 cm bleibt der Faktor nahe 1 (Tanne, ALN am weitesten).
+    const s = W.schaftFuer(z, b.art, b.bhd, b.hoehe, b.volumen).skalierung;
+    if (b.bhd >= 20) assert.ok(s > 0.8 && s < 1.12, `${b.art} ${b.bhd}: Faktor ${s.toFixed(3)}`);
   }
 });
 
 test('Schaftform: Ausbeute neu eingestellt – Stammholzanteil der Thüringer Nutzung wie Einschlagsstatistik (Eiche: Modellgrenze)', fehlt('schaftform'), (t) => {
   const z = W.standardZahlen({ zusatz: { schaftform: alle.schaftform } });
   const tafel = z.eintrag('wm-bwi-th-nutzung-bhd-verteilung').tabelle;
-  try {
-    K.setzeVolumenmodell(alle.schaftform.derbholzvolumen);
-    for (const g of ['fichte', 'kiefer', 'buche', 'eiche']) {
-      let st = 0;
-      let ve = 0;
-      for (const [art, anteil] of Object.entries(tafel.artenanteil_volumen_prozent[g])) {
-        tafel.klassen_cm.forEach(([lo, hi], i) => {
-          const w = anteil * tafel.anteil_volumen_prozent[g][i];
-          const bhd = hi == null ? lo + 5 : (lo + hi) / 2;
-          if (!(w > 0) || bhd <= 7.5) return;
-          const hoehe = K.hoehenkurve(art, bhd, { bonitaet: 28, G: 30, Dq: bhd });
-          const volumen = K.volumen(art, bhd, hoehe);
-          const s = W.summen(W.sortiereBaum({ art, bhd, hoehe, volumen }, { zahlen: z, anzahl: w / volumen }));
-          st += s.stammholz;
-          ve += s.verkauf;
-        });
-      }
-      const soll = z.wert(`wm-th-stammholzanteil-${g}-2013-2022`);
-      t.diagnostic(`${g}: ${((100 * st) / ve).toFixed(1)} %, Statistik ${soll} %`);
-      // Eiche: auch ohne Ausbeuteabzug nur 31 % – die Kurve ist schlanker, mehr als alles Maßgerechte geht nicht.
-      nah((100 * st) / ve, soll, g === 'eiche' ? 5 : 0.2, g);
+  for (const g of ['fichte', 'kiefer', 'buche', 'eiche']) {
+    let st = 0;
+    let ve = 0;
+    for (const [art, anteil] of Object.entries(tafel.artenanteil_volumen_prozent[g])) {
+      tafel.klassen_cm.forEach(([lo, hi], i) => {
+        const w = anteil * tafel.anteil_volumen_prozent[g][i];
+        const bhd = hi == null ? lo + 5 : (lo + hi) / 2;
+        if (!(w > 0) || bhd <= 7.5) return;
+        const hoehe = K.hoehenkurve(art, bhd, { bonitaet: 28, G: 30, Dq: bhd });
+        const volumen = K.volumen(art, bhd, hoehe);
+        const s = W.summen(W.sortiereBaum({ art, bhd, hoehe, volumen }, { zahlen: z, anzahl: w / volumen }));
+        st += s.stammholz;
+        ve += s.verkauf;
+      });
     }
-  } finally {
-    K.setzeVolumenmodell();
+    const soll = z.wert(`wm-th-stammholzanteil-${g}-2013-2022`);
+    t.diagnostic(`${g}: ${((100 * st) / ve).toFixed(1)} %, Statistik ${soll} %`);
+    // Eiche: auch ohne Ausbeuteabzug nur 31 % – die Kurve ist schlanker, mehr als alles Maßgerechte geht nicht.
+    nah((100 * st) / ve, soll, g === 'eiche' ? 5 : 0.2, g);
   }
 });
 

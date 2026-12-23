@@ -319,11 +319,13 @@ Nachtrag vom 20.12.2026 aus dem Faktencheck der Praxisstimmen.
 
 **Ursache:** Verschiedene Größen. Der Faktor 0,68 vergleicht zwei Perioden je Hektar, der NW-FVA-Faktor den Zuwachs mit der Tafel. Eine eigene Auswertung der BWI-Einzelbäume findet bei gleichem BHD, Alter und gleicher Dichte nur Faktor 0,88 (0,85–0,92) zwischen den Perioden und 2012–2022 gegenüber der Tafel 1,10 (0,94–1,26) [thuenen-2026-bwi-rohdaten-api, eigene Auswertung]. Woher der übrige Rückgang je Hektar kommt, ist nicht geprüft.
 
-**Entscheidung:** Der Rechenwert 1,0 bleibt. 0,68 taugt nicht als Faktor auf die Tafel. Die Auswertung betrifft nur Grundfläche und überlebende Bäume, daher Status `schaetzung`.
+**Entscheidung:** Der Rechenwert 1,0 bleibt. 0,68 taugt nicht als Faktor auf die Tafel. Die Auswertung betrifft nur überlebende Bäume, daher Status `schaetzung`.
+
+**Nachtrag 23.12.2026 (Volumen statt Grundfläche):** Mit der Volumenfunktion der NW-FVA gerechnet liegt der Zuwachs der Thüringer Eichen 2012–2022 beim 0,95-Fachen der Tafel (0,75–1,14; 38 Traktecken), niedriger als bei der Grundfläche. Der Rechenwert 1,0 liegt im Bereich und bleibt; die Untergrenze der Spanne steigt von 0,68 auf 0,77, nicht auf 0,85, wie es die Grundfläche allein nahelegt. Für die Kiefer ergibt das Volumen 1,11 (0,98–1,18), für die Buche 0,70 (0,59–0,76), für die Fichte 0,84 (0,78–0,88). Der Faktor der Kiefer steigt deshalb von 0,80 auf 0,88 (Spanne 0,80–1,0); Buche und Fichte sind gestützt.
 
 **Geänderte Dateien:**
 - Eintrag: `waldbau/wachstumsmodelle-ertragstafeln.md`.
-- Kennzahlen: `zahlen/ertragstafeln-wachstum.json` (`et-zuwachsverhaeltnis-bwi-einzelbaum-th-*`, `et-tafelverhaeltnis-bwi-g-th-*`).
+- Kennzahlen: `zahlen/ertragstafeln-wachstum.json` (`et-zuwachsverhaeltnis-bwi-einzelbaum-th-*`, `et-tafelverhaeltnis-bwi-g-th-*`, `et-tafelverhaeltnis-bwi-v-th-*`, `et-zuwachskorrektur-klima-th-ei`, `et-zuwachskorrektur-klima-th-ki`).
 
 ## An den Themenblock Recht abgegeben
 

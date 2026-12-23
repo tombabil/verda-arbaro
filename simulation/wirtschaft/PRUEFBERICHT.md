@@ -1,5 +1,41 @@
 # Prüfbericht Wirtschaftsmodul
 
+## Volumenfunktion der NW-FVA im Kern (23.12.2026)
+
+Der Kern rechnet das Derbholz jetzt mit den Gleichungen der NW-FVA (`../kern/PRUEFBERICHT.md`, Abschnitt 24). Die eigene
+Schaftkurve leitet ihre Form aus diesem Volumen ab, deshalb ist die Stammholzausbeute neu eingestellt
+(`werkzeug/stammholzausbeute.mjs`).
+
+| Gruppe | Ausbeute alt → neu % | Stammholzanteil Modell / Statistik % | Erlös alt → neu €/Fm | gegen Tafelerlös |
+|---|---|---|---|---|
+| Fichte | 85,1 → 84,6 | 75,3 / 75,3 | 79,75 → 79,49 | 0,92 |
+| Kiefer | 91,1 → 93,6 | 69,0 / 69,0 | 67,20 → 66,97 | 1,00 |
+| Buche | 62,6 → 60,8 | 34,5 / 34,5 | 75,07 → 74,83 | 0,91 |
+| Eiche | 100 → 100 | 33,6 / 34,1 | 138,25 → 137,68 | 0,903 → **0,899** |
+
+- Eiche liegt damit um 0,1 Punkte unter dem Soll von 0,90 und steht als bekannte Abweichung im Test. Preise und Güten sind
+  unverändert.
+- Sortentafel: Lärche 25 und 60 cm liegen jetzt in der Hülle. Ohne Modul 23 von 40 Stützstellen in der Hülle.
+- Erntekostenfreier Erlös der Mischung 57,76 → 57,36 €/Fm. Prüfbetrieb 250 ha: Reinertrag I 31 → 28 €/ha
+  (Testbetriebsnetz 55); 200–500 ha 225 → 220 (266), 500–1.000 ha 85 → 82 (51), ab 1.000 ha 70 → 67 (74).
+
+**Zusatzmodul Schaftform.** Es ersetzt das Volumen des Kerns nicht mehr, sondern verteilt es auf den Stamm. Damit sind die
+vier Abweichungen von den Ertragstafeln aus dem Abschnitt „Zusatzmodule“ gegenstandslos: Vorrat und Zuwachs sind mit und ohne
+Modul gleich. Der Faktor zwischen Kern und TapeS liegt ab 20 cm BHD bei Kiefer 0,98–1,01, Buche 0,95–1,06, Eiche 0,99–1,09,
+Fichte 0,88–0,92, Tanne und übrigem Laubholz kurzer Lebensdauer 0,83–0,88. Die Ausbeute des Moduls (84,2 / 94,1 / 66,4 / 100 %)
+bestätigt sich unverändert.
+
+| Prüfung mit Modul | Ergebnis |
+|---|---|
+| Stammholzanteil Fichte / Kiefer / Buche | 75,3 / 69,0 / 34,5 %, wie Statistik |
+| Stammholzanteil Eiche | **30,9 statt 34,1 %**, auch ohne Ausbeuteabzug |
+| Erlös gegen Tafelerlös Fichte / Kiefer / Buche | 0,92 / 0,99 / 0,91 |
+| Erlös gegen Tafelerlös Eiche (Soll 0,90–1,10) | **0,84, verfehlt** (128,30 statt 137,68 €/Fm) |
+| Sortentafel | 22 von 40 Stützstellen in der Hülle (ohne Modul 23) |
+
+Das Modul bleibt deshalb in der Vorgabe aus. Mit besser belegten Aushaltungsmaßen für Eiche (Mindestklasse,
+Kronenansatz, Güte) ist das neu zu prüfen; bei allen anderen Arten spricht nichts gegen das Einschalten.
+
 ## Nachrecherche Holz und Betriebswirtschaft (23.12.2026)
 
 Grundlage sind die Kennzahlen `nh-*`, `nhb-*` und `nhv-*`. Prüfungen in `test/stand11.test.js`.
