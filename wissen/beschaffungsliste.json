@@ -17400,5 +17400,56 @@
     "nachweis": "unbestaetigt",
     "nachweis_quelle": "Stiftung belegt durch PEFC-Pressemitteilung vom 13.10.2014; Bericht selbst nicht nachgewiesen",
     "anmerkung": "Titel und Jahr sind zu ermitteln."
+  },
+  {
+    "id": "leder-2017-verjuengungspotenzial-windwurf",
+    "abschnitt": "waldbau",
+    "vorrang": true,
+    "autoren": [
+      "Leder, Bertram"
+    ],
+    "jahr": 2017,
+    "titel": "Verjüngungspotenzial auf ehemaligen Windwurfflächen – Dokumentation einer 10-jährigen Beobachtungsreihe",
+    "typ": "zeitschriftenartikel",
+    "zeitschrift": "Forstarchiv",
+    "band": "88",
+    "heft": "3",
+    "seiten": "136 ff.",
+    "doi": "10.4432/0300-4112-88-136",
+    "sprache": "de",
+    "hindernis": "unbekannt",
+    "hindernis_detail": "Freie Fassung beim Landesbetrieb Wald und Holz NRW nicht erreichbar (Zeitüberschreitung am 23.12.2026)",
+    "wofuer": "Zehnjährige Zeitreihe der Dichte und Höhe je Baumart auf Kyrill-Flächen; unabhängige Prüfung der Freiflächen-Verjüngung im Kern.",
+    "suchhilfe": "\"Verjüngungspotenzial auf ehemaligen Windwurfflächen\" Leder Forstarchiv 88",
+    "nachweis": "teilweise",
+    "nachweis_quelle": "Titel, Heft und DOI aus einem Suchergebnis; DOI bei Crossref nicht verzeichnet"
+  },
+  {
+    "id": "tiebel-2019-salweide-samenausbreitung",
+    "abschnitt": "waldbau",
+    "vorrang": false,
+    "autoren": [
+      "Tiebel, K.",
+      "Leinemann, L.",
+      "Hosius, B.",
+      "Schlicht, R.",
+      "Frischbier, N.",
+      "Wagner, S."
+    ],
+    "jahr": 2019,
+    "titel": "Seed dispersal capacity of Salix caprea L. assessed by seed trapping and parentage analysis",
+    "typ": "zeitschriftenartikel",
+    "zeitschrift": "European Journal of Forest Research",
+    "doi": "10.1007/s10342-019-01186-2",
+    "sprache": "en",
+    "hindernis": "unbekannt",
+    "hindernis_detail": "Abruf der PDF-Fassung lieferte eine Webseite statt des Volltexts",
+    "wofuer": "Samenflug der Salweide je Abstand auf Thüringer Sturmflächen; Grundlage der abstandsunabhängigen Ansamung.",
+    "suchhilfe": "\"Seed dispersal capacity of Salix caprea\"",
+    "nachweis": "verifiziert",
+    "nachweis_quelle": "Crossref https://api.crossref.org/works/10.1007/s10342-019-01186-2",
+    "band": "138",
+    "heft": "3",
+    "seiten": "495–511"
   }
 ]

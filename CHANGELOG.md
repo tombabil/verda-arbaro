@@ -6,6 +6,7 @@ Das Format folgt [Keep a Changelog](https://keepachangelog.com/de/1.1.0/), die V
 
 ### Hinzugefügt
 
+- Kern: Verjüngung am Ort als zuschaltbare Option (`verjuengungsraster`): Zellen von rund 10 m, Vorausverjüngung und Ansamung nach Öffnung, Pioniere nach Höhenlage und Samenbaumabstand, Adlerfarn als Hemmnis; ohne Option unverändert (Kalibrierstand 6). Dazu Eintrag und Kennzahlen `vlf-*` zur Verjüngung in Lücken und auf Freiflächen.
 - Wissen: Stiftungswald – Flächengrößen, Personal je 1.000 ha, Einnahmen und Ausgaben, steuerliche Einordnung des Forstbetriebs gemeinnütziger Stiftungen (36 Kennzahlen `stw-*`).
 - Wissen für den Spieleinstieg: Wald erben (Ausschlagung, Erbschein, Grundbuch), Kleinprivatwald in Thüringen und seine Geschichte, Kaufangebot des Nachbarn für 1 ha, Erkennungsrate der Käferkontrolle; ergänzt: Grenzen und Vermessungskosten, Notwegrente, Jagdpacht (43 Kennzahlen `pe-*`).
 - Wirtschaftsmodul: Beitrag zur landwirtschaftlichen Berufsgenossenschaft über 5 ha nach der Satzungsformel (vorher zu hoch); Personalkosten großer Betriebe als Auskunft.

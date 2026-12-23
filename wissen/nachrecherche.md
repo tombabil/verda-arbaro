@@ -1163,3 +1163,18 @@ Offen:
 - Kosten von Wald ohne Nutzung allein (die Vergleichsstiftungen besitzen auch viel Offenland).
 - Betreuungssatz der Landesforstanstalt für ungenutzten Wald (belegt ist nur ein Satz von 2014).
 - Fläche des DBU Naturerbes: 70.000 oder 63.058 ha.
+
+## Verjüngung in Lücken und auf Freiflächen (23.12.2026)
+
+Eingearbeitet: Verjüngungsdichten, Höhenzuwachs und Pionieranteile nach Sturm- und Käferflächen-Inventuren; im Kern als zuschaltbare Verjüngung am Ort umgesetzt.
+
+Offen:
+
+- Eigene Ansamungsrate für kleine Lücken fehlt; das Modell nutzt die Rate von Sturmflächen und ist dort vermutlich zu dicht und zu schnell (Vergleichswert Bayerischer Wald: 2.740 ± 4.300 je ha nach fünf Jahren).
+- Höhe auf Freiflächen nach zehn Jahren liegt im Modell bei 3,2 m, belegt sind 2,3 bis 2,5 m.
+- Dichte und Zuwachs stammen aus Aufnahmen desselben Sturms und sind nicht unabhängig geprüft.
+- Brombeere und Reitgras als Hemmnis: nur die Richtung ist belegt, nicht umgesetzt.
+- Freiflächenzuwachs für Kiefer, Lärche und Douglasie fehlt; Samenbaumabstand der Eberesche nur aus einem Vortrag.
+- Mit eingeschalteter Option ist die Kalibrierung leicht verschoben und nicht nachkalibriert; Exploratorien-Devianz und BWI-Einwuchs sind mit Option nicht gerechnet.
+- Eingewachsene Bäume in Lücken konkurrieren weiter im Bestandesmittel und wachsen deshalb zu langsam; Lücken unter etwa 0,05 ha werden nur teilweise erkannt.
+- Betriebsmodul reicht die Option noch nicht durch; Zusammenspiel mit Verbiss und Äsungsangebot ungeprüft.

@@ -19,11 +19,11 @@ Diese Liste nennt alle Werke, die für die Wissensbasis gebraucht werden, dem Pr
 
 ## Zählung
 
-**Werke gesamt: 729**, davon 237 mit Vorrang; 304 mit DOI, 80 mit ISBN, 102 mit freier Fassung.
+**Werke gesamt: 731**, davon 238 mit Vorrang; 306 mit DOI, 80 mit ISBN, 102 mit freier Fassung.
 
 | Abschnitt | Werke | davon Vorrang |
 |---|---:|---:|
-| Waldbau, Dauerwald und Plenterwald | 35 | 8 |
+| Waldbau, Dauerwald und Plenterwald | 37 | 9 |
 | Wachstum, Ertrag, Standort und Relief | 29 | 2 |
 | Boden, Wasser und Kohlenstoff | 35 | 11 |
 | Störungen: Käfer, Sturm, Dürre, Klima | 38 | 13 |
@@ -36,8 +36,8 @@ Diese Liste nennt alle Werke, die für die Wissensbasis gebraucht werden, dem Pr
 
 | Nachweis | Werke |
 |---|---:|
-| verifiziert | 402 |
-| teilweise bestätigt | 238 |
+| verifiziert | 403 |
+| teilweise bestätigt | 239 |
 | unbestätigt | 89 |
 
 | Hindernis | Werke |
@@ -46,7 +46,7 @@ Diese Liste nennt alle Werke, die für die Wissensbasis gebraucht werden, dem Pr
 | nur gedruckt | 135 |
 | frei, von Hand abrufbar | 212 |
 | nicht veröffentlicht | 43 |
-| Zugang ungeklärt | 118 |
+| Zugang ungeklärt | 120 |
 
 | Typ | Werke |
 |---|---:|
@@ -57,7 +57,7 @@ Diese Liste nennt alle Werke, die für die Wissensbasis gebraucht werden, dem Pr
 | datensatz | 14 |
 | dissertation | 19 |
 | sonstiges | 43 |
-| zeitschriftenartikel | 378 |
+| zeitschriftenartikel | 380 |
 
 ## Legende
 
@@ -116,6 +116,11 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Nachweis: verifiziert – DNB-Katalog (SRU-Abfrage) https://d-nb.info/1392223156; OpenAlex https://api.openalex.org/works/doi:10.34657/25425.
   Anmerkung: Frei abrufbar (Open Access). Förderkennzeichen laut Faktencheck 2218WK14A4 (im Katalog nicht geprüft); Verbund u. a. mit ThüringenForst. Reihenfolge der Mitautoren nach DNB-Datensatz.
   Suche: `"sensFORclim" Schlussbericht Klimasensitivität von Forstgenressourcen 2024 TIB` · Kennung: `janssen-2024-sensforclim-schlussbericht`
+- **Leder, Bertram (2017):** Verjüngungspotenzial auf ehemaligen Windwurfflächen – Dokumentation einer 10-jährigen Beobachtungsreihe. *Forstarchiv* 88(3): 136 ff.
+  DOI [10.4432/0300-4112-88-136](<https://doi.org/10.4432/0300-4112-88-136>)
+  Hindernis: Zugang ungeklärt (Freie Fassung beim Landesbetrieb Wald und Holz NRW nicht erreichbar (Zeitüberschreitung am 23.12.2026)). Wofür: Zehnjährige Zeitreihe der Dichte und Höhe je Baumart auf Kyrill-Flächen; unabhängige Prüfung der Freiflächen-Verjüngung im Kern.
+  Nachweis: teilweise bestätigt – Titel, Heft und DOI aus einem Suchergebnis; DOI bei Crossref nicht verzeichnet.
+  Suche: `"Verjüngungspotenzial auf ehemaligen Windwurfflächen" Leder Forstarchiv 88` · Kennung: `leder-2017-verjuengungspotenzial-windwurf`
 - **Rozenbergar, Dušan; Mikac, Stjepan; Anić, Igor; Diaci, Jurij (2007):** Gap regeneration patterns in relationship to light heterogeneity in two old-growth beech–fir forest reserves in South East Europe. *Forestry* 80(4): 431–443.
   DOI [10.1093/forestry/cpm037](<https://doi.org/10.1093/forestry/cpm037>) · ISSN 0015-752X · Fundort <https://doi.org/10.1093/forestry/cpm037>
   Hindernis: Bezahlschranke (Oxford Academic; Kopie im Repositorium der Universität Zagreb hinter Bot-Prüfung). Wofür: Gemessene Lichtverteilung (Hemisphärenfotos) in Lücken und unter geschlossenem Dach der Buchen-Tannen-Urwälder Rajhenavski Rog und Čorkova Uvala; Lichtwerte unter Tannen-Buchen-Schirm für den Tannenkoeffizienten.
@@ -1429,6 +1434,11 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Nachweis: unbestätigt.
   Anmerkung: Arbeitstitel aus der bisherigen Liste. Gesucht: Crossref (Suchomel 2013 coppice biodiversity), Websuche. „Suchomel et al. 2013“ wird bei Mölder & Schmidt 2023 (NW-FVA, Nieder- und Mittelwälder) zitiert; dort Vollzitat nachschlagen. Kandidaten ohne Biodiversitätsbezug: Pyttel, Fischer, Suchomel u. a. 2013, Forest Ecology and Management 289: 18–27 (DOI 10.1016/j.foreco.2012.09.046, Stockausschlag). Steckbrief moelder-schmidt-2023-nieder-mittelwaelder-hessen vorhanden.
   Suche: `Suchomel 2013 Niederwald coppice biodiversity` · Kennung: `suchomel-2013-niederwald-artenvielfalt`
+- **Tiebel, K.; Leinemann, L.; Hosius, B.; Schlicht, R.; Frischbier, N.; Wagner, S. (2019):** Seed dispersal capacity of Salix caprea L. assessed by seed trapping and parentage analysis. *European Journal of Forest Research* 138(3): 495–511.
+  DOI [10.1007/s10342-019-01186-2](<https://doi.org/10.1007/s10342-019-01186-2>)
+  Hindernis: Zugang ungeklärt (Abruf der PDF-Fassung lieferte eine Webseite statt des Volltexts). Wofür: Samenflug der Salweide je Abstand auf Thüringer Sturmflächen; Grundlage der abstandsunabhängigen Ansamung.
+  Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.1007/s10342-019-01186-2.
+  Suche: `"Seed dispersal capacity of Salix caprea"` · Kennung: `tiebel-2019-salweide-samenausbreitung`
 - **Welle, Torsten; Kreft, Stefan; Sturm, Knut; Katz, C. (2022):** Ökonomische Aspekte des naturnahen Waldumbaus. Naturwald Akademie; Stadtwald Lübeck; diversu e. V. (Gutachten im Auftrag des Büros für Technikfolgen-Abschätzung beim Deutschen Bundestag, TAB). Lübeck/Lüneburg.
   Hindernis: nicht veröffentlicht (Gutachten für das TAB, nicht veröffentlicht; ggf. Anfrage beim TAB). Wofür: Kennzahlen der Betriebssimulation Dauerwald gegen Altersklassenwald.
   Nachweis: teilweise bestätigt – TAB-Arbeitsbericht Nr. 212 (Kehl, Revermann 2024), Kap. 7.1 „In Auftrag gegebene Gutachten“, https://publikationen.bibliothek.kit.edu/1000176608.
