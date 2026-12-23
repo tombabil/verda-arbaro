@@ -30,3 +30,5 @@ Tägliche WBI-Stufen (Tageshöchstwert der Tageslichtstunden) ab 1961, nachberec
 ## Grenzen
 
 Nachberechnung mit heutigem Modell, keine damals ausgegebenen Warnstufen. Stationswerte sind keine Flächenmittel; die großen Unterschiede zwischen Ost- und Westthüringen bei ähnlicher Höhe deuten darauf hin, dass die Stationen verschiedenen Gefährdungsregionen (Kiefer, Misch-, Laubwald) zugeordnet sind. Die Zuordnung je Station steht nicht in den Dateien (eigene Deutung). Zählungen eigene Rechnung.
+
+Ergänzung 23.12.2026 (eigene Rechnung): Tageswerte von 30 Stationen, 2008–2024, mit dem kanadischen Feuerwetterindex (FWI) verglichen. Der FWI-Wert, ab dem gleich viele Tage gezählt werden wie mit WBI ab Stufe 4, liegt an den neun Stationen der Kreise mit mittlerem bis hohem Waldbrandrisiko bei 18,0–21,3 (dazu Görlitz 18,8 und Hof 18,9), an allen übrigen, auch Plauen, bei 26,1–30,9. Beide Gruppen überschneiden sich nicht. Das spricht dafür, dass diese Kreise in der Gefährdungsregion mit der höchsten Zündneigung liegen; die Stationsdateien nennen die Region nicht (Rückschluss).

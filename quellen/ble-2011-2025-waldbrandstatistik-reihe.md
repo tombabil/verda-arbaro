@@ -42,3 +42,5 @@ Thüringen, alle Waldbesitzarten einschließlich Bundeswald (jeweils Übersicht 
 Die Länder melden selbst; kleine Brände und Brände im Offenland außerhalb des Waldes sind uneinheitlich erfasst. Die Dateien nennen keine Lizenz. Die Werte bis 2016 sind in den Heften auf eine Nachkommastelle gerundet.
 
 Ergänzung 21.12.2026: Zusätzlich gelesen je Jahrgang die Übersichten 5B (Waldbrände nach Monaten, Anzahl) und 6B (nach Monaten, Fläche), Länderzeile Thüringen. Thüringen 2010–2025 zusammen 499 Brände; die Monatssummen stimmen in allen Jahren mit Übersicht 1B überein. Auf April entfallen 77, Mai 63, Juni 73, Juli 113, August 110 Brände (eigene Summen).
+
+Ergänzung 23.12.2026: Monatssummen März bis Oktober 2010–2025 in Thüringen 23, 77, 63, 73, 113, 110, 26 und 6 Brände (eigene Summen aus Übersicht 5B; 2025 aus `ble-2026-waldbrandstatistik-2025`).

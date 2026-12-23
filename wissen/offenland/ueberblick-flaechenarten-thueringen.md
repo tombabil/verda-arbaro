@@ -11,7 +11,7 @@ quellen: [tlubn-2026-offenlandbiotopkartierung-datensatz, tlubn-2021-rote-listen
 
 ## Kurzfassung
 
-Neben dem Wald soll das Spiel alle naturnahen Flächenarten enthalten, die in und an einem Thüringer Waldbesitz vorkommen; Siedlung bleibt außen vor. Dieser Eintrag stellt die **vollständige Liste** der trockenen und frischen Nichtwaldflächen auf. Er begründet sie mit der Thüringer Offenlandbiotopkartierung (OBK), der Roten Liste der Biotoptypen Thüringens 2021, den FFH-Lebensraumtypen (Anhang I) und den gesetzlich geschützten Biotopen (§ 30 BNatSchG, § 15 ThürNatG). Für das Spiel gruppiert er sie in 37 Flächenarten in fünf Gruppen und schlägt eine **Übergangstabelle** vor: was wird woraus bei welcher Nutzung, in welchen Zeiträumen. Die Steckbriefe stehen in fünf Gruppeneinträgen dieses Ordners, Recht und Förderung in `pflege-foerderung-recht-offenland.md`, Anlage und Pflege von Waldrand, Lichtung und Waldwiese in `../verfahren/waldrand-lichtung-waldwiese.md`. Gewässer und Feuchtgebiete (Quellen, Bäche, Teiche, Röhricht, Seggenriede, Moore, Feucht- und Nasswiesen, Sumpfhochstauden) werden in einem eigenen Bereich behandelt und hier nur als Nachbarn genannt.
+Neben dem Wald soll das Spiel alle naturnahen Flächenarten enthalten, die in und an einem Thüringer Waldbesitz vorkommen; Siedlung bleibt außen vor. Dieser Eintrag stellt die **vollständige Liste** der trockenen und frischen Nichtwaldflächen auf. Er begründet sie mit der Thüringer Offenlandbiotopkartierung (OBK), der Roten Liste der Biotoptypen Thüringens 2021, den FFH-Lebensraumtypen (Anhang I) und den gesetzlich geschützten Biotopen (§ 30 BNatSchG, § 15 ThürNatG). Für das Spiel gruppiert er sie in 38 Flächenarten in fünf Gruppen und schlägt eine **Übergangstabelle** vor: was wird woraus bei welcher Nutzung, in welchen Zeiträumen. Die Steckbriefe stehen in fünf Gruppeneinträgen dieses Ordners, Recht und Förderung in `pflege-foerderung-recht-offenland.md`, Anlage und Pflege von Waldrand, Lichtung und Waldwiese in `../verfahren/waldrand-lichtung-waldwiese.md`. Gewässer und Feuchtgebiete (Quellen, Bäche, Teiche, Röhricht, Seggenriede, Moore, Feucht- und Nasswiesen, Sumpfhochstauden) werden in einem eigenen Bereich behandelt und hier nur als Nachbarn genannt.
 
 Die OBK erfasste 63.917 ha wertvolle und geschützte Offenlandbiotope als Flächen, davon 48.019 ha gesetzlich geschützt. Die Erfassung lief von 1996 bis 2014 [tlubn-2026-offenlandbiotopkartierung-datensatz, eigene Auswertung]. Die größten trockenen und frischen Typen sind:
 
@@ -187,7 +187,7 @@ Fast jeder Thüringer Waldbesitz grenzt an Offenland oder schließt es ein: Wald
 
 ## Bedeutung für die Simulation
 
-- **Flächenartenkatalog:** die 37 Arten der Tabellen A–E als Zelltypen. Attribute: Rechtsstatus (Wald, Offenland, geschützt, FFH), Bodentiefe, Nässe, Nutzung, Jahre seit der letzten Nutzung, Gehölzdeckung.
+- **Flächenartenkatalog:** die 38 Arten der Tabellen A–E als Zelltypen. Attribute: Rechtsstatus (Wald, Offenland, geschützt, FFH), Bodentiefe, Nässe, Nutzung, Jahre seit der letzten Nutzung, Gehölzdeckung.
 - **Kern-Automat:** Die Gehölzdeckung wächst ohne Nutzung jedes Jahr um einen Betrag, der vom Standort abhängt; abgeleitet wird er aus den Zeiträumen der Übergangstabelle (Schlehe rückt am Rand 0,3–1 m je Jahr vor). Nutzung setzt die Deckung zurück. Der Artenwert fällt mit den Brachejahren und der Gehölzdeckung.
 - **Startwerte für Szenarien:** Anteile je Naturraum aus der OBK; die Geometrien sind unter CC BY 4.0 nutzbar.
 
