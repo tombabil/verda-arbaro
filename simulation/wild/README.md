@@ -309,7 +309,7 @@ Erwartete Strecke: `min(Besatz der bejagten Fläche, Schützen · 2 · Herbstdic
 
 **Kirrung** (`kirrungenZulaessig(flaecheHa)`, `pruefeKirrung(e)` in `jagd.js`): zwei Kirrungen auf den ersten 150 ha, je weitere volle 150 ha eine mehr; 100 m zur Reviergrenze; 1 kg Getreide am Tag, 5 kg andere Kirrmittel; keine Kirrung in Schutzgebieten (`jv-kirrung-*`, ThJGAVO §§ 15–16).
 
-## Schwarzwildstand und Zusatzmodule (Stand 23.12.2026)
+## Schwarzwildstand, Zuwachsfassung und Zusatzmodule (Stand 23.12.2026)
 
 **Schwarzwild.** Die Referenzdichte ist 2,31 Stück/100 ha im Frühjahr, begründete Spanne 1,3–4,7 (`sa-schwarz-stand`). Zwei ältere Stände bleiben für gespeicherte Spiele wählbar und rechnen bitgleich wie damals. Ihre Zahlen sind in `annahmen.json` eingefroren und folgen den Kennzahlen nicht mehr. Sie umfassen auch die Rehstrecke und die Jagdfläche von damals:
 
@@ -323,6 +323,24 @@ const P = erzeugeParameter({}, { schwarzwildStand: '2013' }); // als letztes Arg
 | `'2024-alt'` | `sa-altstand-2024-alt` | 6,28 | 2,09 | vom 23.12.2026, vor der Berichtigung der Jagdfläche |
 | `'2013'` | `sa-altstand-2013` | 6,28 | 0,84 | vor dem 23.12.2026 |
 
+**Zuwachsfassung.** Ohne Angabe rechnet das Modul mit dem Zuwachs der Jagdverordnung und ohne unbemerkte Verluste (`'verordnung'`). Die zweite Fassung nimmt gemessenen Zuwachs und zählt Tiere mit, die sterben, ohne je in einer Strecke zu erscheinen. Bestand und Verluste sind gemeinsam geeicht; die Strecke bleibt gleich (`sa-fassung-gemessen`, PRUEFBERICHT 21).
+
+```js
+const P = erzeugeParameter({}, { zuwachsfassung: 'gemessen' }); // als letztes Argument an alle Funktionen geben
+erzeugeParameter({}, { zuwachsfassung: 'gemessen', unbemerkteVerluste: 'hoch' });       // 'niedrig' | 'mittel' | 'hoch'
+erzeugeParameter({}, { zuwachsfassung: 'gemessen', unbemerkteVerluste: { reh: 0.25 } }); // Anteil je Art, übrige Arten 'mittel'
+```
+
+`S = (1 − u) · Z` und `N = S / ((1 − u) · z)`: S Strecke mit Fallwild, Z Zuwachs bis zum Beginn der Jagdzeit, z = Z je Stück im Frühjahr, u Anteil der Todesfälle nach Beginn der Jagdzeit, die niemand bemerkt. Im Modell steckt u in der sonstigen Sterblichkeit: `m/(1 − m) = u · z`.
+
+| Frühjahrsdichte je 100 ha | Zuwachs | u niedrig / mittel / hoch | `'verordnung'` | `'gemessen'` niedrig / mittel / hoch |
+|---|---|---|---|---|
+| Reh | 90 % der weiblichen Tiere (Verordnung 120 %) | 0 / 0,17 / 0,335 | 5,51 | 6,53 / 7,87 / 9,82 |
+| Rotwild | 60 % der weiblichen Tiere (Verordnung 75 %) | 0 / 0,175 / 0,44 | 4,23 | 4,70 / 5,70 / 8,39 |
+| Schwarzwild | 115 % netto, 262 % brutto | 0,535 / 0,56 / 0,587 | 2,31 | 2,31 / 2,31 / 2,31 |
+
+Beim Schwarzwild ist der gemessene Zuwachs schon um die unbemerkten Verluste gekürzt. Der Regler ändert dort nur, wie schnell sich der Bestand umsetzt. Dam- und Muffelwild bleiben unverändert. Mit den älteren Schwarzwildständen lässt sich die Fassung nicht verbinden. Verbiss, Schäle und Ansitz sind auf die Referenzdichte bezogen und ändern sich im Landesmittel nicht; eine feste Dichte wirkt in der zweiten Fassung schwächer.
+
 **Zusatzmodule** liegen unter `zusatz/`. Das Wildmodul bindet sie nicht ein; wer eines nutzt, lädt es selbst und übergibt es. Ohne Ordner läuft alles wie bisher. Übersicht mit Lizenzen: `../ZUSATZMODULE.md`.
 
 *Rehbestand in Altersklassen* (`zusatz/rehbestand`):
@@ -333,7 +351,7 @@ wildJahr(revier, { rehbestand: REHKLASSEN, abschuss: { reh: { kitz: 3, schmalreh
 const { klassen, kitze, erlegt, verluste } = rehbestand(klassenVorher, abschuss, luchseJe100km2, 'streng');   // für sich allein
 ```
 
-Gezählt wird am 1. April: `schmalreh`, `geissErst` (vor dem ersten Setzen), `geiss`, `jaehrling`, `bock`. Gekoppelt steht der Stand in `revier.rehklassen`; Fallwild, Wolf, Luchs und Austausch rechnet weiter das Wildmodul. Der Satz „thueringen“ ist auf Strecke und Dichte des Wildmoduls geeicht, einzige Eichgröße ist das Kitzüberleben bis zur Jagdzeit. Der Satz „norwegen“ enthält gemessene Raten und dient nur dem Vergleich.
+Gezählt wird am 1. April: `schmalreh`, `geissErst` (vor dem ersten Setzen), `geiss`, `jaehrling`, `bock`. Gekoppelt steht der Stand in `revier.rehklassen`; Fallwild, Wolf, Luchs und Austausch rechnet weiter das Wildmodul. Der Satz „thueringen“ ist auf Strecke und Dichte des Wildmoduls geeicht, einzige Eichgröße ist das Kitzüberleben bis zur Jagdzeit: 0,95 in der Vorgabe, 0,73 mit der Zuwachsfassung `'gemessen'` (gemessen 0,66–0,78). Der Satz „norwegen“ enthält gemessene Raten und dient nur dem Vergleich.
 
 *Wahrnehmung* (`zusatz/wahrnehmung`):
 
@@ -362,7 +380,7 @@ Alle in `annahmen.json` mit Begründung und dem, was sie ersetzen würde. Die wi
 2. Form `p = 1 − exp(−λ · B^ε)` der Dichte-Verbiss-Beziehung mit flachem ε = 0,15 (`sa-dichte-verbiss-form`, `sa-verbiss-dichte-exponent`); Verbissgewicht nach Körpermasse^0,75; Höhenverlust und Zusatzsterben artweise (`sa-hoehenverlust-artweise`, `sa-zusatzsterben-artfaktor`). In einer Öffnung (`ort: 'oeffnung'`) wird λ bei Buche mit 1,3, Tanne 1,2, Eiche 1,15 und Edellaub 1,1 malgenommen, sonst mit 1 (`sa-verbiss-oeffnung`).
 3. Austauschform `e = A_s/(A_s + A)` mit Kernel-95-Streifgebieten je Geschlecht und Abwanderung junger Rehe (`sa-austausch-form`, `sa-austausch-abwanderung`, `sa-austauschflaeche-reh-landschaft`, `sa-austauschflaeche-dam`).
 4. Kapazität = 3 × Referenzdichte × Äsungsindex, θ = 2.
-5. Keine unerfasste Sterblichkeit (m = 0); Wolf und Luchs nur als gewählte Stufe (`sa-praedation-stufen`, `sa-praedation-wolf-stueckanteil`, `sa-praedation-luchs-flaeche-je-tier`), Verlagerung des Verbisses nur als Wahl (`sa-praedation-wolf-verbiss-verlagerung`).
+5. Keine unerfasste Sterblichkeit (m = 0), außer in der Zuwachsfassung `'gemessen'` (`sa-fassung-*`); Wolf und Luchs nur als gewählte Stufe (`sa-praedation-stufen`, `sa-praedation-wolf-stueckanteil`, `sa-praedation-luchs-flaeche-je-tier`), Verlagerung des Verbisses nur als Wahl (`sa-praedation-wolf-verbiss-verlagerung`).
 6. Verdünnung: δ aus der BWI-Elastizität übertragen (`sa-verduennung-form-bwi`), Grenzen 0,25–4; Pflanzen, die die Kernschicht nicht führt, zählen als Äsung (`sa-aesung-verborgene-pflanzen`); Winterfaktoren; Schwerpunktbejagung 0,8.
 7. Zaun verliert ohne Wartung jährlich 13 % seiner Wirksamkeit (aus Versuch, BWI 3 und Standdauer), mit Wartung 1 %; Einzelschutz 95 %.
 8. Fegen 2 %/a im Fegebereich bei Referenzdruck, 30 % der gefegten Pflanzen sterben.

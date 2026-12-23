@@ -518,6 +518,8 @@ export function zaehlWaermebild(o, zufall = null) {
  * mit der Zuwachsrate r der Verordnung je weibliches Stück und dem Weibchenanteil w (README Gl. P5 ohne
  * Dämpfung). Der Fehler ist nicht als Zahl angesetzt, er ergibt sich aus dem Modell: Dämpfung des Zuwachses,
  * Prädation, Austausch und nicht erfasste Sterblichkeit machen den Wert zu einem Mindestbestand.
+ * In der Zuwachsfassung 'gemessen' teilt die Rechnung durch den nutzbaren Zuwachs, von dem die unbemerkten Verluste schon
+ * abgezogen sind (parameter.js, nutzbarerZuwachs).
  * @param {object} o
  * @param {string} o.art
  * @param {number[]} [o.strecken] Strecke (Stück im Revier, mit Fallwild) der letzten Jahre
@@ -538,7 +540,7 @@ export function zaehlStreckenrueckrechnung(o, P = PARAMETER) {
   const hinweise = [];
   const gueltig = reihe.length > 0;
   if (!gueltig) hinweise.push('Ohne Strecke keine Rückrechnung.');
-  const zuwachsJeStueck = a.zuwachsrate * P.population.weibchenanteilZuwachs;
+  const zuwachsJeStueck = a.nutzbarerZuwachs ?? a.zuwachsrate * P.population.weibchenanteilZuwachs;
   const mittel = gueltig ? reihe.reduce((s, x) => s + x, 0) / reihe.length : 0;
   const messwert = gueltig ? mittel / (F / 100) / zuwachsJeStueck : null;
   let cvReihe = null;
@@ -547,9 +549,11 @@ export function zaehlStreckenrueckrechnung(o, P = PARAMETER) {
     cvReihe = Math.sqrt(v) / mittel;
   }
   if (F < STRECKE.mindestflaeche) hinweise.push(`Empfohlen sind etwa ${STRECKE.mindestflaeche} ha; auf kleiner Fläche verfälschen Wechselwild und Zufall die Strecke.`);
-  hinweise.push('Die Rechnung „Strecke = Zuwachs“ ergibt einen Mindestbestand: Was nicht in der Strecke erscheint (Prädation, unentdecktes Fallwild, Abwanderung), fehlt.');
+  hinweise.push(a.nutzbarerZuwachs == null
+    ? 'Die Rechnung „Strecke = Zuwachs“ ergibt einen Mindestbestand: Was nicht in der Strecke erscheint (Prädation, unentdecktes Fallwild, Abwanderung), fehlt.'
+    : 'Unbemerkte Verluste sind mit einem Durchschnitt eingerechnet. Risse durch Wolf und Luchs und Abwanderung fehlen.');
   hinweise.push(`Eine Kohortenanalyse mit Altersansprache folgt dem Bestand verlässlich erst etwa ${STRECKE.verzug} Jahre rückwirkend.`);
-  const s = { fehler: new Set([...ST.fehler, a.kennungen?.zuwachs ?? STRECKE.zuwachsKennung[art]]), aufwand: ST.aufwand };
+  const s = { fehler: new Set([...ST.fehler, a.kennungen?.zuwachs ?? STRECKE.zuwachsKennung[art], ...(a.kennungen?.unbemerkt ? [a.kennungen.unbemerkt] : [])]), aufwand: ST.aufwand };
   return {
     verfahren: 'streckenrueckrechnung',
     art,

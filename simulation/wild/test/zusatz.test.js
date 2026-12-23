@@ -36,6 +36,89 @@ test('Ältere Stände rechnen bitgleich wie die Fassung, mit der die Spielständ
   assert.throws(() => W.erzeugeParameter({}, { schwarzwildStand: '1990' }));
 });
 
+test('Vorgabe bitgleich: Die Zuwachsfassung ändert ohne Schalter nichts', () => {
+  // Prüfsumme der Fassung vor dem Einbau der Zuwachsfassungen (PRUEFBERICHT 21); ändert sich nur mit den Kennzahlen der Vorgabe
+  assert.equal(lauf(P), '36f02bfbb64acba68b0f991406901b08c4901d4e82775ef3b678857f114abfe8');
+  assert.deepEqual(W.erzeugeParameter({}, { zuwachsfassung: 'verordnung' }), P);
+});
+
+const gemessen = (unbemerkteVerluste) => W.erzeugeParameter({}, { zuwachsfassung: 'gemessen', ...(unbemerkteVerluste ? { unbemerkteVerluste } : {}) });
+
+test('Zuwachsfassung gemessen: gleiche Strecke, stabiler Bestand, jeder Todesfall genau einmal', () => {
+  for (const u of W.VERLUSTSTUFEN) {
+    const Q = gemessen(u);
+    for (const art of ['reh', 'rot', 'schwarz']) {
+      const a = Q.arten[art];
+      nah(a.streckendichte, P.arten[art].streckendichte);
+      const r = W.erzeugeRevier({ flaeche_ha: 100, rotwildgebiet: 'harz' }, Q);
+      const e = W.wildJahr(r, {}, null, Q).arten[art];
+      nah(e.streckeJe100ha, a.streckendichte, 1e-9);
+      nah(e.dichteNachher, a.referenzdichte, 1e-9);
+      nah(e.fallwild / e.strecke, a.fallwildAnteil, 1e-9);
+      // Zuwachs = Strecke + unbemerkte Verluste; deren Anteil an allen Todesfällen ist der Regler
+      const unbemerkt = a.referenzdichte * a.sterblichkeit / (1 - a.sterblichkeit);
+      nah(e.zuwachs, e.streckeJe100ha + unbemerkt, 1e-9);
+      const { wert, spanne } = kz(a.kennungen.unbemerkt);
+      nah(unbemerkt / e.zuwachs, { niedrig: spanne[0], mittel: wert, hoch: spanne[1] }[u], 1e-9);
+      nah(a.nutzbarerZuwachs, a.streckendichte / a.referenzdichte, 1e-9);
+    }
+  }
+});
+
+test('Zuwachsfassung gemessen: Zuwachs, Bestand und Schwarzwildumsatz in den belegten Bereichen', () => {
+  const Q = gemessen();
+  const [n, m, h] = W.VERLUSTSTUFEN.map((u) => gemessen(u).arten);
+  assert.ok(n.reh.referenzdichte < m.reh.referenzdichte && m.reh.referenzdichte < h.reh.referenzdichte);
+  assert.ok(n.rot.referenzdichte < m.rot.referenzdichte && m.rot.referenzdichte < h.rot.referenzdichte);
+  // Zuwachs je weibliches Stück bei Referenzdichte = Messwert, nicht noch einmal gedämpft
+  const k0 = 1 - (1 / P.population.kapazitaetVielfaches) ** P.population.kapazitaetExponent;
+  nah(Q.arten.reh.zuwachsrate * k0, kz('sa-fassung-zuwachs-reh').wert / 100);
+  nah(Q.arten.rot.zuwachsrate * k0, kz('wd-rot-zuwachs-nutzbar-th').wert / 100);
+  const [zu, zo] = [kz('wd-reh-zuwachs-zielonka').wert / 100, kz('wd-reh-kitze-je-weibchen-borgerhau').wert];
+  assert.ok(kz('sa-fassung-zuwachs-reh').wert / 100 > zu && kz('sa-fassung-zuwachs-reh').wert / 100 < zo);
+  // Schwarzwild: Der Messwert ist netto; Dichte wie in der Vorgabe, Bruttozuwachs in der Spanne des möglichen
+  for (const x of [n, m, h]) nah(x.schwarz.referenzdichte, P.arten.schwarz.referenzdichte);
+  const [bu, bo] = kz('wd-schwarz-zuwachs-potenzial-niedersachsen').spanne;
+  const brutto = 100 * Q.arten.schwarz.zuwachsrate * P.population.weibchenanteilZuwachs;
+  assert.ok(brutto > bu && brutto < bo, `${brutto}`);
+  for (const a of ['dam', 'muffel']) assert.deepEqual(Q.arten[a], P.arten[a]);
+  // Verbiss, Schäle und Prädation: Rechenwerte unverändert, nur der Bezug auf den Bestand verschiebt sich
+  for (const b of ['verbiss', 'schaele', 'praedation', 'population', 'schutz', 'recht']) assert.deepEqual(Q[b], P[b]);
+});
+
+test('Zuwachsfassung gemessen: Regler, Kombinationen und falsche Eingaben', () => {
+  const eigen = gemessen({ reh: 0.25 });
+  assert.ok(eigen.arten.reh.referenzdichte > gemessen().arten.reh.referenzdichte);
+  assert.deepEqual(eigen.arten.rot, gemessen().arten.rot);
+  for (const o of [
+    { zuwachsfassung: 'geschätzt' }, { zuwachsfassung: 'gemessen', schwarzwildStand: '2013' }, { unbemerkteVerluste: 'mittel' },
+    { zuwachsfassung: 'gemessen', unbemerkteVerluste: 'egal' }, { zuwachsfassung: 'gemessen', unbemerkteVerluste: { reh: 0.6 } },
+    { zuwachsfassung: 'gemessen', unbemerkteVerluste: { dam: 0.1 } }, { zuwachsfassung: 'gemessen', unbemerkteVerluste: { reh: NaN } },
+  ]) assert.throws(() => W.erzeugeParameter({}, o), /Wildmodul/, JSON.stringify(o));
+});
+
+test('Zuwachsfassung gemessen: Die Streckenrückrechnung trifft den Bestand und nennt ihre Kennzahlen', () => {
+  const Q = gemessen();
+  for (const art of ['reh', 'rot', 'schwarz']) {
+    const r = W.zaehlStreckenrueckrechnung({ art, strecken: [10 * Q.arten[art].streckendichte], flaeche_ha: 1000 }, Q);
+    nah(r.messwert, Q.arten[art].referenzdichte, 1e-9);
+    for (const id of [Q.arten[art].kennungen.zuwachs, Q.arten[art].kennungen.unbemerkt]) assert.ok(r.kennungen.some((k) => k.id === id), id);
+  }
+});
+
+test('Zuwachsfassung gemessen: Das Zusatzmodul rehbestand kommt mit gemessenem Kitzüberleben aus', { skip: !R }, () => {
+  const bereich = [1 - kz('wd-reh-kitzverlust-norwegen-jagdzeit').wert / 100, kz('wd-reh-kitzueberleben-borgerhau-markiert').wert / 100];
+  assert.ok(R.eichung(P).kitzueberleben > bereich[1]); // Vorgabe: zu hoch
+  for (const u of W.VERLUSTSTUFEN) {
+    const Q = gemessen(u);
+    const k = R.eichung(Q).kitzueberleben;
+    assert.ok(k > bereich[0] && k < bereich[1], `${u} ${k}`);
+    const r = W.erzeugeRevier({ flaeche_ha: 200 }, Q);
+    for (let i = 0; i < 10; i++) W.wildJahr(r, { rehbestand: R.REHKLASSEN }, null, Q);
+    nah(W.dichten(r).reh, Q.arten.reh.referenzdichte, 0.02 * Q.arten.reh.referenzdichte);
+  }
+});
+
 test('Jagdfläche und Streckendichten passen zusammen (Strecke / Fläche)', () => {
   const A = kz('wi-jagdflaeche-th-summe-drs-7-8489');
   // Fläche unabhängig: Summe aller Jagdbezirke der amtlichen Liste, höchstens 5 % daneben
