@@ -1303,3 +1303,12 @@ Verjüngung in Lücken und Betriebsmodul: Erledigt sind die Höhe auf Freifläch
 - Ausgebrachte Kirrmengen in Thüringen (bisher nur eine Befragung aus Bayern, 2012).
 - Einordnung von Lichtungen und Blößen bei der Grundsteuer (Wald, Geringstland oder Grünland).
 - Im Modul umgesetzt und damit erledigt: Beitragsformel über 100 ha, Alterswertfaktoren 2019, Bewertungsfaktoren für Nichtwald, Jahresstunden je Arbeitskraft. Noch nicht umgesetzt: Standkontrolle bei der Gesellschaftsjagd (doppelt gezählt), Übergabe von Nutzungssatz und Offenflächen aus dem Betriebsmodul.
+
+## Nach der Neueichung von Käfer und Brandzahl (24.12.2026), offen
+
+- Anteil besonnter Fichten je Höhenstufe in Thüringen.
+- Beobachtete (nicht gerechnete) dritte Generationen des Buchdruckers, vor allem in Kammlagen 2018.
+- Vermehrung des Buchdruckers je Generation im Freiland; die Eichung liegt fast immer an der Laborgrenze an.
+- Amtliche Karte der Waldbrand-Gefährdungsregionen in Thüringen; Nadelholzanteil in Ostthüringen und im übrigen Land.
+- Tageswetter-Erzeugung: Extremsommer fallen zu mild aus (2022: 55 statt 72 Brände).
+- Die Käfergenerationen aus dem Tageswetter bleiben ein Versuch: An zurückgehaltenen Jahren eher besser, an der Eichreihe etwas schlechter als der Weg über die Sommertemperatur, der Vorteil ist nicht robust.
