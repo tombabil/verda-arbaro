@@ -53,6 +53,5 @@ Keine inhaltlichen Widersprüche in den gelesenen Quellen. Ob der Notweg nach §
 ## Offene Fragen
 
 - Urteile zu Notwegrenten im Wald (Maßstab geklärt, Beträge nicht) und Entschädigungen für Leitungsschutzstreifen im Wald (keine frei zugängliche belastbare Quelle gelesen).
-- Baulasten (öffentlich-rechtliche Pflichten nach Landesbauordnung) und ihre Bedeutung für Wald nicht recherchiert.
-- Widmung von Wirtschaftswegen nach Thüringer Straßengesetz nicht gelesen.
+- Baulasten und die Widmung von Wirtschaftswegen behandeln eigene Einträge: `baulasten-grunddienstbarkeiten.md` und `wirtschaftswege-widmung-unterhaltung.md`.
 - Rechtsstellung von Rückegassen (Fahrlinien für Erntemaschinen im Bestand) gegenüber Nachbarn nicht recherchiert.

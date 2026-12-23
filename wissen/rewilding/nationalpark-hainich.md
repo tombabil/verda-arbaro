@@ -2,7 +2,7 @@
 titel: Referenzprojekt Nationalpark Hainich (Thüringen)
 thema: rewilding
 status: belegt
-stand: 2026-12-20
+stand: 2026-12-23
 geltung: Thüringen
 quellen: [thuernphg-1997-hainich, nlp-hainich-2026-website, bundesregierung-2024-nbs-2030, gvbl-th-2019-nr9-naturschutzrecht, tlubn-2026-schutzgebiete-datensatz, uni-goettingen-2026-hainich-untersuchungsgebiet, nlp-hainich-2023-nationalparkplan, nlp-hainich-2013-pm-waldentwicklung, nlp-hainich-2020-disput-waldinventur, tmuen-2024-lage-der-natur-thueringen, naturstiftung-david-2018-militaerwildnis]
 ---
@@ -60,4 +60,4 @@ Referenz für großflächigen Buchen-Prozessschutz auf Muschelkalk in Thüringen
 
 - Aktuelle Fassung des ThürNPHG und der Zonenverordnung 2009 (Flächenanteil Zone 1).
 - Ergebnisse der zweiten Wiederholungsinventur (2019–2023), insbesondere Totholz nach der Dürre.
-- Wildtiermanagement (Abschusszahlen, Jagdruhezonen) und Forschungsergebnisse (Totholz, Artenvielfalt).
+- Jährliche Abschusszahlen; Totholzvorrat nach 2010.

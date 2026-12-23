@@ -2,7 +2,7 @@
 titel: Wildbret – Direktvermarktung durch Waldbesitzer und Jäger
 thema: oekonomie
 status: belegt
-stand: 2026-12-21
+stand: 2026-12-23
 geltung: Deutschland (Hygienerecht, Aneignungsrecht); Sachsen/Erzgebirge (Preisliste 2026); Thüringen (Staatswald)
 quellen: [tier-lmhv-2026, bjagdg-2026, sachsenforst-2026-wildpreise-eibenstock, thueringenforst-2020-geschaeftsbericht-2019, thueringenforst-geschaeftsberichte-2015-2024, borchers-2008-wildbret-wertschoepfung]
 ---
@@ -39,7 +39,7 @@ Das Recht, sich erlegtes Wild anzueignen, gehört zum Jagdrecht [bjagdg-2026, §
 ## Bedeutung für Waldbesitzer
 
 - Wer selbst jagt oder einen Regiejagdbetrieb hat, kann Wildbret selbst vermarkten. Bei verpachteter Jagd gehört das Wildbret dem Pächter.
-- Direktvermarktung braucht Kühlung, Trichinenuntersuchung beim Schwarzwild und Kundschaft. Die Kosten dafür sind hier nicht belegt.
+- Direktvermarktung braucht Kühlung, Trichinenuntersuchung beim Schwarzwild und Kundschaft. Belegte Teilkosten stehen unter „Offene Fragen“.
 - Die Preise für ganze Stücke liegen bei wenigen Euro je kg. Mehr bringt das Zerlegen, dafür gelten dann weitere Hygienepflichten.
 
 ## Bedeutung für die Simulation

@@ -2,7 +2,7 @@
 titel: Totholz – Schwellenwerte und Qualitäten (Dimension, Zersetzung, Baumart, Besonnung)
 thema: oekologie
 status: umstritten
-stand: 2026-12-21
+stand: 2026-12-23
 geltung: Mitteleuropa; Verwaltungsvorgaben Hessen
 quellen: [kraus-krumm-2013-integrative-ansaetze, mueller-2010-totholz-schwellen, moning-2008-schwellen-avifauna, moning-mueller-2010-schluesselwerte-bergmischwald, baessler-2010-antrodiella-citrinella, seibold-2016-mikroklima-totholzkaefer, hmluv-2025-naturschutzleitlinie-staatswald, pefc-thueringen-2025-waldbericht, schall-2018-bewirtschaftung-biodiversitaet-buche, bauhus-2024-einordnung-bwi-2022]
 ---
@@ -70,4 +70,4 @@ Zum Vergleich: Der Mittelwert des deutschen Waldes liegt bei 29,4 m³/ha (BWI 20
 ## Offene Fragen
 
 - Stellungnahme der Wissenschaftlichen Beiräte 2020 zum effizienten Waldnaturschutz: nicht gelesen.
-- Thüringen-spezifische Totholzziele für den Staatswald: nicht gefunden.
+- Thüringer Totholzziel für den Staatswald (mindestens 22 m³/ha): siehe `totholz-mengen.md`; ob es nach 2015 weiter gilt, ist offen.

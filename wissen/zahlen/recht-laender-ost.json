@@ -488,15 +488,19 @@
   {
     "id": "rlo-st-jagd-gemeinschaft-mindestgroesse",
     "groesse": "Mindestgröße gemeinschaftlicher Jagdbezirk",
-    "wert": 150,
+    "wert": 250,
     "einheit": "ha",
     "bezugsjahr": 2026,
     "geltung": "Sachsen-Anhalt",
     "land": "Sachsen-Anhalt",
-    "quelle": "bjagdg-2026",
-    "fundstelle": "§ 8 Abs. 1 BJagdG",
-    "status": "offen",
-    "anmerkung": "nur Bundeswert; laut Steckbrief ljagdg-lsa-2026 (anderer Bearbeiter, 19.12.2026) setzt § 10 Abs. 1 LJagdG LSA 250 ha, Ausnahmen ab 200 ha – hier nicht selbst nachgeprüft"
+    "quelle": "ljagdg-lsa-2026",
+    "fundstelle": "§ 10 Abs. 1 LJagdG LSA",
+    "status": "belegt",
+    "anmerkung": "Ausnahmen ab 200 ha. Am amtlichen Portal gelesen 19.12.2026 (Gesamtausgabe Stand 13.5.2026). Bis 23.12.2026 stand hier der Bundeswert 150 ha.",
+    "spanne": [
+      200,
+      250
+    ]
   },
   {
     "id": "rlo-st-jagd-pacht-mindestdauer",
@@ -506,9 +510,9 @@
     "bezugsjahr": 2026,
     "geltung": "Sachsen-Anhalt",
     "land": "Sachsen-Anhalt",
-    "quelle": "bjagdg-2026",
-    "fundstelle": "§ 11 Abs. 4 BJagdG",
-    "status": "offen",
-    "anmerkung": "Bundeswert; laut Steckbrief ljagdg-lsa-2026 (anderer Bearbeiter) verweist § 5 LJagdG LSA auf § 11 Abs. 4 BJagdG ohne eigene Mindestpachtzeit – hier nicht selbst nachgeprüft"
+    "quelle": "ljagdg-lsa-2026",
+    "fundstelle": "§ 5 LJagdG LSA in Verbindung mit § 11 Abs. 4 BJagdG",
+    "status": "belegt",
+    "anmerkung": "Das Landesgesetz verweist auf § 11 Abs. 4 BJagdG und nennt keine eigene Mindestpachtzeit. Am amtlichen Portal gelesen 19.12.2026."
   }
 ]

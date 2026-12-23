@@ -2,7 +2,7 @@
 titel: Kosten von Holzernte, Rücken und Kulturbegründung
 thema: oekonomie
 status: schaetzung
-stand: 2026-12-20
+stand: 2026-12-23
 geltung: Deutschland (Referenzstudien überwiegend aus Süddeutschland, Bayern als Datengrundlage für Kulturkosten); Thüringer Förderpauschalen als Richtwerte; Thüringer Vergabepreise 2023–2025 für Seilkran, Gebirgsharvester und Kulturpflege; sächsische Festbeträge nach Baumart
 quellen: [fva-2025-bewertungsmatrix-holzernte, lwf-2012-vollmechanisierte-nadelholzernte, lwf-2020-rechengrundlagen-baumarten, tmuenf-2025-frl-forst, bmleh-2026-tbn-forst-2024, ted-2023-2025-thueringenforst-vergaben, tlt-2023-drs-7-8373-saatgut, smul-2026-festbetraege-frl-wuf, wbv-thueringen-2022-2024-der-waldbesitzer, thueringenforst-geschaeftsberichte-2015-2024]
 ---
@@ -112,5 +112,4 @@ Heutige Holzerntekosten, die Berichtigung der LWF-Lohnsätze und ein belegter Ko
 
 - Thüringer Unternehmerpreise für normale Harvesterhiebe, Pflanzung und Zaunbau wurden nicht gefunden. Die europaweiten Vergaben der Landesforstanstalt nennen Werte nur für Seilkran- und Gebirgsharvesterlose und für die Kulturpflege; Pflanzungsverträge (z. B. Forstamt Bad Salzungen 2022) haben einen Gesamtwert, aber keine Mengen.
 - Thüringer Pflanzenpreise (Forstbaumschule Breitenworbis, Zukauf) sind nicht veröffentlicht.
-- Kosten der Jungbestandspflege und Wertästung sind nicht belegt.
 - Kosten der Holzernte im Dauerwald (Einzelstammnutzung) im Vergleich zu Schlagverfahren wurden nicht eigens belegt.

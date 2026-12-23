@@ -2,7 +2,7 @@
 titel: Schneebruch, Duftbruch und Eisanhang – Lagen, gefährdete Bestände, H/D-Wert, Vorbeugung
 thema: klima-schaeden
 status: belegt
-stand: 2026-12-19
+stand: 2026-12-23
 geltung: Mittelgebirge allgemein (Bayern, Baden-Württemberg); Thüringer Ereignisse siehe sturm-schneebruch.md; Vergleich Brandenburg
 quellen: [fva-2019-dufteis-schneebruch, kohnle-2014-hd-wert-schnee, lfe-2024-waldschutzbericht-brandenburg-2023, arenhoevel-2017-fichte-thueringen, tls-2026-schadholz-ursachen]
 ---
@@ -59,6 +59,6 @@ In Thüringer Mittelgebirgslagen über 350 m (Thüringer Wald, Schiefergebirge) 
 
 ## Offene Fragen
 
-- Thüringer Zeitreihe Schnee- und Duftbruch 1990–2019 weiterhin nicht gefunden (Landesstatistik ab 2020).
+- Thüringer Zeitreihe Schnee- und Duftbruch 1990–2005 nicht gefunden (ab 2006: `sturm-schneebruch.md`).
 - Konkrete H/D-Schwellenwerte je Baumart wurden nicht als Zahlen notiert.
 - Eisanhang-Ereignisse in Thüringen nicht ausdrücklich belegt; im Dezember 1981 fiel in der angrenzenden hessischen Rhön Schnee im Wechsel mit Eisregen (siehe `../ereignisse/ereignis-schneebruch-1980-1981.md`).

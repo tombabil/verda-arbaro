@@ -5405,6 +5405,134 @@
     "anmerkung": "Eigene Rechnung 8,5 ÷ 10,6 m³/ha/a. Kein Klimafaktor im Sinne der NW-FVA: Die Inventurwerte vermischen Klima, Altersverschiebung, Baumartenumbau und Kalamitätsnutzung; Fehlerangaben fehlen. Taugt als Thüringer Plausibilitätsprüfung der Faktoren aus den Nachbarländern."
   },
   {
+    "id": "et-zuwachsverhaeltnis-bwi-einzelbaum-th-ei",
+    "groesse": "Verhältnis des Grundflächenzuwachses je überlebendem Baum 2012–2022 zu 2002–2012, um BHD, Alter und Dichte bereinigt, Thüringen, Eiche",
+    "wert": 0.884,
+    "spanne": [
+      0.849,
+      0.917
+    ],
+    "einheit": "Faktor",
+    "bezugsjahr": 2022,
+    "geltung": "Thüringen, alle Eigentumsarten",
+    "quelle": "thuenen-2026-bwi-rohdaten-api",
+    "fundstelle": "Baumdaten der Inventuren 2002, 2012 und 2022 (eigene Auswertung)",
+    "status": "schaetzung",
+    "anmerkung": "Eigene Auswertung: Quasi-Poisson-Modell, Spanne = 90 %-Bootstrap über Trakte. Nur Hauptbestandsbäume, die in beiden Aufnahmen lebten; Grundfläche statt Volumen, Höhenzuwachs fehlt. Kein Klimafaktor auf die Tafel, sondern Vergleich zweier Perioden."
+  },
+  {
+    "id": "et-zuwachsverhaeltnis-bwi-einzelbaum-th-bu",
+    "groesse": "Verhältnis des Grundflächenzuwachses je überlebendem Baum 2012–2022 zu 2002–2012, um BHD, Alter und Dichte bereinigt, Thüringen, Buche",
+    "wert": 0.933,
+    "spanne": [
+      0.905,
+      0.957
+    ],
+    "einheit": "Faktor",
+    "bezugsjahr": 2022,
+    "geltung": "Thüringen, alle Eigentumsarten",
+    "quelle": "thuenen-2026-bwi-rohdaten-api",
+    "fundstelle": "Baumdaten der Inventuren 2002, 2012 und 2022 (eigene Auswertung)",
+    "status": "schaetzung",
+    "anmerkung": "Eigene Auswertung: Quasi-Poisson-Modell, Spanne = 90 %-Bootstrap über Trakte. Nur Hauptbestandsbäume, die in beiden Aufnahmen lebten; Grundfläche statt Volumen, Höhenzuwachs fehlt. Kein Klimafaktor auf die Tafel, sondern Vergleich zweier Perioden."
+  },
+  {
+    "id": "et-zuwachsverhaeltnis-bwi-einzelbaum-th-fi",
+    "groesse": "Verhältnis des Grundflächenzuwachses je überlebendem Baum 2012–2022 zu 2002–2012, um BHD, Alter und Dichte bereinigt, Thüringen, Fichte",
+    "wert": 0.779,
+    "spanne": [
+      0.75,
+      0.808
+    ],
+    "einheit": "Faktor",
+    "bezugsjahr": 2022,
+    "geltung": "Thüringen, alle Eigentumsarten",
+    "quelle": "thuenen-2026-bwi-rohdaten-api",
+    "fundstelle": "Baumdaten der Inventuren 2002, 2012 und 2022 (eigene Auswertung)",
+    "status": "schaetzung",
+    "anmerkung": "Eigene Auswertung: Quasi-Poisson-Modell, Spanne = 90 %-Bootstrap über Trakte. Nur Hauptbestandsbäume, die in beiden Aufnahmen lebten; Grundfläche statt Volumen, Höhenzuwachs fehlt. Kein Klimafaktor auf die Tafel, sondern Vergleich zweier Perioden."
+  },
+  {
+    "id": "et-zuwachsverhaeltnis-bwi-einzelbaum-th-ki",
+    "groesse": "Verhältnis des Grundflächenzuwachses je überlebendem Baum 2012–2022 zu 2002–2012, um BHD, Alter und Dichte bereinigt, Thüringen, Kiefer",
+    "wert": 0.96,
+    "spanne": [
+      0.926,
+      1.001
+    ],
+    "einheit": "Faktor",
+    "bezugsjahr": 2022,
+    "geltung": "Thüringen, alle Eigentumsarten",
+    "quelle": "thuenen-2026-bwi-rohdaten-api",
+    "fundstelle": "Baumdaten der Inventuren 2002, 2012 und 2022 (eigene Auswertung)",
+    "status": "schaetzung",
+    "anmerkung": "Eigene Auswertung: Quasi-Poisson-Modell, Spanne = 90 %-Bootstrap über Trakte. Nur Hauptbestandsbäume, die in beiden Aufnahmen lebten; Grundfläche statt Volumen, Höhenzuwachs fehlt. Kein Klimafaktor auf die Tafel, sondern Vergleich zweier Perioden."
+  },
+  {
+    "id": "et-tafelverhaeltnis-bwi-g-th-ei",
+    "groesse": "Verhältnis des gemessenen Grundflächenzuwachses 2012–2022 zum Tafelwert (NW-FVA 2024, nach Bestockungsgrad korrigiert), Thüringen, Eiche",
+    "wert": 1.1,
+    "spanne": [
+      0.94,
+      1.26
+    ],
+    "einheit": "Faktor",
+    "bezugsjahr": 2022,
+    "geltung": "Thüringen, annähernd reine und gleichaltrige Traktecken",
+    "quelle": "thuenen-2026-bwi-rohdaten-api",
+    "fundstelle": "Baumdaten der Inventuren 2012 und 2022, 38 Traktecken (eigene Auswertung gegen albert-2024-ertragstafeln-nwfva)",
+    "status": "schaetzung",
+    "anmerkung": "Eigene Auswertung; Spanne = 90 %-Bootstrap über Trakte und zwei Deutungen der gemessenen Höhe (Ober- oder Mittelhöhe). Grundfläche statt Volumen. Gegenprobe mit den NW-FVA-Faktoren (Praxistest 2025, Tab. 2): Fichte in Niedersachsen und Sachsen-Anhalt fast gleich (0,92 gegen 0,89; 0,80 gegen 0,80), Kiefer 0,07–0,11 höher, Buche 0,17–0,26 höher. Das Verfahren überschätzt also vermutlich Buche und Kiefer."
+  },
+  {
+    "id": "et-tafelverhaeltnis-bwi-g-th-bu",
+    "groesse": "Verhältnis des gemessenen Grundflächenzuwachses 2012–2022 zum Tafelwert (NW-FVA 2024, nach Bestockungsgrad korrigiert), Thüringen, Buche",
+    "wert": 0.8,
+    "spanne": [
+      0.75,
+      0.86
+    ],
+    "einheit": "Faktor",
+    "bezugsjahr": 2022,
+    "geltung": "Thüringen, annähernd reine und gleichaltrige Traktecken",
+    "quelle": "thuenen-2026-bwi-rohdaten-api",
+    "fundstelle": "Baumdaten der Inventuren 2012 und 2022, 175 Traktecken (eigene Auswertung gegen albert-2024-ertragstafeln-nwfva)",
+    "status": "schaetzung",
+    "anmerkung": "Eigene Auswertung; Spanne = 90 %-Bootstrap über Trakte und zwei Deutungen der gemessenen Höhe (Ober- oder Mittelhöhe). Grundfläche statt Volumen. Gegenprobe mit den NW-FVA-Faktoren (Praxistest 2025, Tab. 2): Fichte in Niedersachsen und Sachsen-Anhalt fast gleich (0,92 gegen 0,89; 0,80 gegen 0,80), Kiefer 0,07–0,11 höher, Buche 0,17–0,26 höher. Das Verfahren überschätzt also vermutlich Buche und Kiefer."
+  },
+  {
+    "id": "et-tafelverhaeltnis-bwi-g-th-fi",
+    "groesse": "Verhältnis des gemessenen Grundflächenzuwachses 2012–2022 zum Tafelwert (NW-FVA 2024, nach Bestockungsgrad korrigiert), Thüringen, Fichte",
+    "wert": 0.83,
+    "spanne": [
+      0.79,
+      0.88
+    ],
+    "einheit": "Faktor",
+    "bezugsjahr": 2022,
+    "geltung": "Thüringen, annähernd reine und gleichaltrige Traktecken",
+    "quelle": "thuenen-2026-bwi-rohdaten-api",
+    "fundstelle": "Baumdaten der Inventuren 2012 und 2022, 216 Traktecken (eigene Auswertung gegen albert-2024-ertragstafeln-nwfva)",
+    "status": "schaetzung",
+    "anmerkung": "Eigene Auswertung; Spanne = 90 %-Bootstrap über Trakte und zwei Deutungen der gemessenen Höhe (Ober- oder Mittelhöhe). Grundfläche statt Volumen. Gegenprobe mit den NW-FVA-Faktoren (Praxistest 2025, Tab. 2): Fichte in Niedersachsen und Sachsen-Anhalt fast gleich (0,92 gegen 0,89; 0,80 gegen 0,80), Kiefer 0,07–0,11 höher, Buche 0,17–0,26 höher. Das Verfahren überschätzt also vermutlich Buche und Kiefer."
+  },
+  {
+    "id": "et-tafelverhaeltnis-bwi-g-th-ki",
+    "groesse": "Verhältnis des gemessenen Grundflächenzuwachses 2012–2022 zum Tafelwert (NW-FVA 2024, nach Bestockungsgrad korrigiert), Thüringen, Kiefer",
+    "wert": 1.0,
+    "spanne": [
+      0.93,
+      1.09
+    ],
+    "einheit": "Faktor",
+    "bezugsjahr": 2022,
+    "geltung": "Thüringen, annähernd reine und gleichaltrige Traktecken",
+    "quelle": "thuenen-2026-bwi-rohdaten-api",
+    "fundstelle": "Baumdaten der Inventuren 2012 und 2022, 127 Traktecken (eigene Auswertung gegen albert-2024-ertragstafeln-nwfva)",
+    "status": "schaetzung",
+    "anmerkung": "Eigene Auswertung; Spanne = 90 %-Bootstrap über Trakte und zwei Deutungen der gemessenen Höhe (Ober- oder Mittelhöhe). Grundfläche statt Volumen. Gegenprobe mit den NW-FVA-Faktoren (Praxistest 2025, Tab. 2): Fichte in Niedersachsen und Sachsen-Anhalt fast gleich (0,92 gegen 0,89; 0,80 gegen 0,80), Kiefer 0,07–0,11 höher, Buche 0,17–0,26 höher. Das Verfahren überschätzt also vermutlich Buche und Kiefer."
+  },
+  {
     "id": "et-zuwachsverhaeltnis-bwi-he-alle",
     "groesse": "Verhältnis des laufenden Zuwachses 2012–2022 zu 2002–2012 laut BWI, Hessen, alle Baumarten",
     "wert": 0.82,

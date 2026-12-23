@@ -2,7 +2,7 @@
 titel: Schlucht- und Hangmischwälder (FFH-Lebensraumtyp 9180*)
 thema: waldtypen
 status: belegt
-stand: 2026-12-21
+stand: 2026-12-23
 geltung: Thüringen (Ansprache, Arten, Hainich-Fläche); Bewertungsschwellen Sachsen; Tierarten Bayern; Erhaltungszustand kontinentale Region Deutschlands
 quellen: [bfn-2025-ffh-bericht-lrt-kon, bfn-2019-ffh-bericht-berichtsdaten-wald-lrt, tlubn-2021-rote-listen-thueringen, tlwjf-2003-steckbriefe-wald-lrt-thueringen, lfulg-2009-kbs-wald-lrt-sachsen, lfu-lwf-2022-handbuch-lrt-bayern, hlnug-2025-lrt-vergleich-he-de, bmu-2020-ffh-bericht-2019-lrt, nlp-hainich-2023-nationalparkplan, tmuen-2024-lage-der-natur-thueringen, bnatschg-2026, thueringenforst-2024-waldschutzinfo-eschentriebsterben, franz-2023-feuersalamander-blw, droessler-2025-bergahorn-thueringen, bushart-suck-2008-pnv-thueringen, tlwjf-2004-bewertung-ehz-wald-lrt-thueringen, dengler-2023-eive, schmidt-2011-waldartenliste-gefaesspflanzen, kutscheidt-martens-2023-pilzwurzeln]
 ---
@@ -111,5 +111,4 @@ Wer einen Schluchtwald besitzt, besitzt ein gesetzlich geschütztes Biotop. Holz
 
 - Thüringer Gesamtfläche und Erhaltungszustand von 9180 (FFH-Bericht 2025, Landesbeitrag).
 - Thüringer Tierartenlisten für 9180; Moose und Pilze mit wissenschaftlichem Namen.
-- Rote-Liste-Status der Pflanzengesellschaften nach der aktuellen Thüringer Liste (2021) statt Stand 2003.
 - Welche Holznutzung in 9180 als erhebliche Beeinträchtigung nach § 30 BNatSchG gilt.

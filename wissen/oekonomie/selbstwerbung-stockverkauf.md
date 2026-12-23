@@ -2,7 +2,7 @@
 titel: Stockverkauf und Selbstwerbung – Anteil am Einschlag und Stockpreise
 thema: oekonomie
 status: schaetzung
-stand: 2026-12-22
+stand: 2026-12-23
 geltung: Deutschland, Privat-, Körperschafts- und Staatswald ab 200 ha (Testbetriebsnetz Forst 2020–2024); Brennholz-Selbstwerbung Staatswald Bayern 2025 und Sachsen-Anhalt 2026; Thüringen nur Abgrenzung
 quellen: [bmel-2021-tbn-forst-2020-tabellen, bmel-2022-tbn-forst-2021-tabellen, bmel-2024-tbn-forst-2022-tabellen, bmel-2025-tbn-forst-2023-tabellen, bmleh-2026-tbn-forst-2024-tabellen, bmel-2023-tbn-ausfuehrungsanweisung, baysf-2025-brennholz-hammelburg, baysf-2025-brennholz-arnstein, dpa-2026-brennholz-sachsen-anhalt, dpa-2026-brennholz-thueringen, thueringenforst-geschaeftsberichte-2015-2024, hastreiter-2024-tbn-kleinprivatwald-bayern]
 ---
@@ -98,4 +98,4 @@ Für den Kleinprivatwald sollte Stockverkauf eine Entscheidung des Spielers blei
 - Anteil von Stockverkauf und Selbstwerbung im Thüringer Privat- und Körperschaftswald sowie dessen Aufteilung nach Hiebsart und Sortiment. Die Holzeinschlagsstatistik und Thüringer Clusterstudien wurden dafür nicht ausgewertet.
 - Stockpreise der Thüringer Forstämter und Forstbetriebsgemeinschaften (Preislisten werden nur örtlich ausgegeben).
 - Eine bevölkerungsweite Befragung von Kleinwaldbesitzern zum Verkaufsweg war nicht abrufbar (Server nicht erreichbar).
-- Umrechnung Rm ↔ Fm für Brennholz-Selbstwerbung aus einer Fachquelle.
+- Umrechnungszahlen Rm und Fm stehen in `holzsortierung-rvr.md`; ob sie für Kronenholz der Selbstwerber passen, ist nicht belegt.

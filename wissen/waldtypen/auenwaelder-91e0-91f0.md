@@ -2,7 +2,7 @@
 titel: Auenwälder – Erlen-Eschen- und Weichholzauen (91E0*) sowie Hartholzauen (91F0)
 thema: waldtypen
 status: belegt
-stand: 2026-12-21
+stand: 2026-12-23
 geltung: Thüringen (Ansprache, Arten, Hainich-Fläche); Erfassung und Wasserhaushalt Sachsen; Tierarten Bayern; Erhaltungszustand kontinentale Region Deutschlands
 quellen: [bfn-2025-ffh-bericht-lrt-kon, bfn-2019-ffh-bericht-berichtsdaten-wald-lrt, tlubn-2021-rote-listen-thueringen, tlwjf-2003-steckbriefe-wald-lrt-thueringen, lfulg-2009-kbs-wald-lrt-sachsen, lfu-lwf-2022-handbuch-lrt-bayern, hlnug-2025-lrt-vergleich-he-de, nlp-hainich-2023-nationalparkplan, tmuen-2024-lage-der-natur-thueringen, bnatschg-2026, thueringenforst-2024-waldschutzinfo-eschentriebsterben, bushart-suck-2008-pnv-thueringen, pefc-thueringen-2015-waldbericht, tlwjf-2004-bewertung-ehz-wald-lrt-thueringen, dengler-2023-eive, schmidt-2011-waldartenliste-gefaesspflanzen, wartena-ewald-2020-sonderstandorte-hainich, utschick-2004-leitarten-waldvoegel, djv-2026-jahresstrecken-raubwild-feldhase, tlt-2024-drs-7-10467-waschbaer, kutscheidt-martens-2023-pilzwurzeln]
 ---
@@ -136,4 +136,3 @@ Auenwälder sind geschützte Biotope; Eingriffe in den Wasserhaushalt sind tabu,
 - Thüringer Flächen und Erhaltungszustände von 91E0 und 91F0; Lage der Hartholzauen in Thüringen (Naturräume D18, D19, D36, D56 sind nur als Nebenvorkommen genannt).
 - Tierarten Thüringer Auenwälder mit wissenschaftlichem Namen aus Thüringer Managementplänen.
 - Grundwasserflurabstände (in Metern), ab denen 91E0/91F0 nicht mehr erfasst werden: in den gelesenen Quellen nicht beziffert.
-- Rote-Liste-Status der Auenwald-Gesellschaften nach der Thüringer Liste 2021.

@@ -2,7 +2,7 @@
 titel: Mäuse in Forstkulturen – Erd-, Feld-, Rötel- und Schermaus
 thema: klima-schaeden
 status: belegt
-stand: 2026-12-19
+stand: 2026-12-23
 geltung: Thüringen; Vergleich Brandenburg
 quellen: [thueringenforst-2024-waldschutzinfo-maeuse, lfe-2024-waldschutzbericht-brandenburg-2023, pflschg-2012, frischbier-2019-anwuchs-baumarten]
 ---
@@ -64,4 +64,4 @@ Auf Kalamitätsflächen mit Laubholzpflanzung ab Ende September Stichproben mach
 
 - Thüringer Winterschäden und vollständige Zeitreihe als Zahlen.
 - Kosten von Köderausbringung und Nachbesserung.
-- Einfluss von Mastjahren und milden Wintern auf Mäusegradationen (nicht gelesen).
+- Einfluss milder Winter auf Mäusegradationen (Mastjahre: siehe `../arten/lebewelt-mast-und-jahreslauf.md`).
