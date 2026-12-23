@@ -3799,5 +3799,113 @@
   "fundstelle": "Tabelle 4, PDF-S. 9, Zeile „Verkaufserlös Selbstwerberholz“, Spalte Sonstige",
   "status": "belegt",
   "anmerkung": "Holzertrag 273 €/ha, davon Selbstwerberholz 104 €/ha (gleiche Tabelle)."
+ },
+ {
+  "id": "wm-kalamitaet-preis-sturm-nadel",
+  "groesse": "Mittlere Preisänderung durch Qualitätsverlust: Sturm, Nadelholz",
+  "wert": -15.2,
+  "einheit": "%",
+  "bezugsjahr": 2015,
+  "geltung": "Deutschland, Befragung von 142 Forstleuten",
+  "quelle": "moellmann-2017-risiko-holzernte",
+  "fundstelle": "Tab. 2, Mean",
+  "status": "belegt",
+  "anmerkung": "Ohne Wirkung des Holzmarkts; Einschätzung, keine Messung."
+ },
+ {
+  "id": "wm-kalamitaet-preis-sturm-laub",
+  "groesse": "Mittlere Preisänderung durch Qualitätsverlust: Sturm, Laubholz",
+  "wert": -21.3,
+  "einheit": "%",
+  "bezugsjahr": 2015,
+  "geltung": "Deutschland, Befragung von 142 Forstleuten",
+  "quelle": "moellmann-2017-risiko-holzernte",
+  "fundstelle": "Tab. 2, Mean",
+  "status": "belegt",
+  "anmerkung": "Ohne Wirkung des Holzmarkts; Einschätzung, keine Messung."
+ },
+ {
+  "id": "wm-kalamitaet-preis-feuer-nadel",
+  "groesse": "Mittlere Preisänderung durch Qualitätsverlust: Feuer, Nadelholz",
+  "wert": -44.1,
+  "einheit": "%",
+  "bezugsjahr": 2015,
+  "geltung": "Deutschland, Befragung von 142 Forstleuten",
+  "quelle": "moellmann-2017-risiko-holzernte",
+  "fundstelle": "Tab. 2, Mean",
+  "status": "belegt",
+  "anmerkung": "Ohne Wirkung des Holzmarkts; Einschätzung, keine Messung."
+ },
+ {
+  "id": "wm-kalamitaet-preis-insekten-nadel",
+  "groesse": "Mittlere Preisänderung durch Qualitätsverlust: Insektenbefall, Nadelholz",
+  "wert": -22.4,
+  "einheit": "%",
+  "bezugsjahr": 2015,
+  "geltung": "Deutschland, Befragung von 142 Forstleuten",
+  "quelle": "moellmann-2017-risiko-holzernte",
+  "fundstelle": "Tab. 2, Mean",
+  "status": "belegt",
+  "anmerkung": "Ohne Wirkung des Holzmarkts; Einschätzung, keine Messung."
+ },
+ {
+  "id": "wm-kalamitaet-erntekosten-sturm-klein-nadel",
+  "groesse": "Mittlere Änderung der Erntekosten: Sturm, einzelne Bäume, Nadelholz",
+  "wert": 20.9,
+  "einheit": "%",
+  "bezugsjahr": 2015,
+  "geltung": "Deutschland, Befragung von 142 Forstleuten",
+  "quelle": "moellmann-2017-risiko-holzernte",
+  "fundstelle": "Tab. 2, Mean",
+  "status": "belegt",
+  "anmerkung": "Einschätzung, keine Messung."
+ },
+ {
+  "id": "wm-kalamitaet-erntekosten-sturm-gross-nadel",
+  "groesse": "Mittlere Änderung der Erntekosten: Sturm, mindestens eine Abteilung, Nadelholz",
+  "wert": 9.5,
+  "einheit": "%",
+  "bezugsjahr": 2015,
+  "geltung": "Deutschland, Befragung von 142 Forstleuten",
+  "quelle": "moellmann-2017-risiko-holzernte",
+  "fundstelle": "Tab. 2, Mean",
+  "status": "belegt",
+  "anmerkung": "Einschätzung, keine Messung."
+ },
+ {
+  "id": "wm-kalamitaet-erntekosten-sturm-klein-laub",
+  "groesse": "Mittlere Änderung der Erntekosten: Sturm, einzelne Bäume, Laubholz",
+  "wert": 23.7,
+  "einheit": "%",
+  "bezugsjahr": 2015,
+  "geltung": "Deutschland, Befragung von 142 Forstleuten",
+  "quelle": "moellmann-2017-risiko-holzernte",
+  "fundstelle": "Tab. 2, Mean",
+  "status": "belegt",
+  "anmerkung": "Einschätzung, keine Messung."
+ },
+ {
+  "id": "wm-kalamitaet-erntekosten-sturm-gross-laub",
+  "groesse": "Mittlere Änderung der Erntekosten: Sturm, mindestens eine Abteilung, Laubholz",
+  "wert": 11.9,
+  "einheit": "%",
+  "bezugsjahr": 2015,
+  "geltung": "Deutschland, Befragung von 142 Forstleuten",
+  "quelle": "moellmann-2017-risiko-holzernte",
+  "fundstelle": "Tab. 2, Mean",
+  "status": "belegt",
+  "anmerkung": "Einschätzung, keine Messung."
+ },
+ {
+  "id": "wm-kalamitaet-erntekostenfaktor-bestand",
+  "groesse": "Faktor auf die Erntekosten bei Schaden an einem Bestand, Nadel- und Laubholz",
+  "wert": 1.15,
+  "einheit": "Faktor (dimensionslos)",
+  "bezugsjahr": 2022,
+  "geltung": "Deutschland (Daten HessenForst)",
+  "quelle": "fuchs-2024-woodvaluationde",
+  "fundstelle": "data-raw/paramsWoodValue.R, calamity.factors, stand.damage.fuchs.2022b",
+  "status": "schaetzung",
+  "anmerkung": "Aus zweiter Hand; Original Fuchs u. a. 2022b nicht gelesen."
  }
 ]

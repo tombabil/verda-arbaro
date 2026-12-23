@@ -164,7 +164,7 @@ Optionale Eingänge für das Betriebsmodul (ohne sie rechnet der Kern wie bisher
 
 `kenngroessen(bestand)` liefert je ha: Stammzahl N, Grundfläche G, Vorrat V (Derbholz mit Rinde), Dg, Oberhöhe (mittlere Höhe der 100 stärksten Stämme je ha), Werte je Art, Durchmesserverteilung (5-cm-Klassen), Schichtung (Ober-, Mittel-, Unterschicht nach ≥ 2/3, 1/3–2/3, < 1/3 der Oberhöhe, übliche Dreiteilung der IUFRO-Baumklassen), Zuwachs des letzten Jahres, Totholz und Verjüngung.
 
-Volumen je Stamm: `V = f·g·H` mit der Derbholzformzahl `f = b0 + b1/BHD + b2/H + b3·BHD/H`, angepasst an V/(G·Hg) der NW-FVA-Ertragstafeln (`volumen.<tafel>`); BHD und H werden auf den Dg- und Hg-Bereich der Tafeln begrenzt. Die BWI-Rohdaten enthalten keine Einzelbaumvolumen; ein Nachbau von BDAT ist nicht vorgesehen.
+Volumen je Stamm: `V = f·g·H` mit der Derbholzformzahl `f = b0 + b1/BHD + b2/H + b3·BHD/H`, angepasst an V/(G·Hg) der NW-FVA-Ertragstafeln (`volumen.<tafel>`); BHD und H werden auf den Dg- und Hg-Bereich der Tafeln begrenzt. Die BWI-Rohdaten enthalten keine Einzelbaumvolumen; ein Nachbau von BDAT ist nicht vorgesehen. `setzeVolumenmodell(funktion)` ersetzt die Formel durch ein anderes Volumenmodell gleicher Signatur, `setzeVolumenmodell()` stellt sie wieder her (Zusatzmodul Schaftform, siehe `simulation/ZUSATZMODULE.md`); der Kern ist nur mit der eigenen Formel eingestellt.
 
 ## Erzeuger
 

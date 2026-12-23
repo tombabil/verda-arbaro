@@ -84,6 +84,34 @@ export function passeSchaftform(bhd, hoehe, volumen) {
 }
 
 /**
+ * Schaftkurve eines Baums: mit eingeschaltetem Zusatzmodul Schaftform dessen Kurve, sonst die eigene Potenzkurve
+ * (passeSchaftform). Beide haben dieselben Felder. Auch die Kurve des Zusatzmoduls wird auf das übergebene Volumen
+ * skaliert, damit das Derbholz des Kerns erhalten bleibt (mit dem Volumen desselben Zusatzmoduls im Kern weicht der
+ * Faktor nur wenig von 1 ab: Rechenregel mit 2-m-Abschnitten gegen genaues Integral).
+ */
+export function schaftFuer(zahlen, art, bhd, hoehe, volumen) {
+  const z = zahlen.zusatzmodul?.('schaftform');
+  if (!z || !z.ARTEN.includes(art)) return passeSchaftform(bhd, hoehe, volumen);
+  if (!(bhd > DERBHOLZGRENZE_CM)) throw new Error(`Schaftform: BHD ${bhd} cm liegt nicht über der Derbholzgrenze.`);
+  if (!(volumen > 0)) throw new Error('Schaftform: Derbholzvolumen fehlt oder ist nicht positiv.');
+  const s = z.schaftform(art, bhd, hoehe);
+  const derbholzhoehe = s.hoeheBei(DERBHOLZGRENZE_CM);
+  const skalierung = volumen / s.volumen(0, derbholzhoehe);
+  return {
+    bhd,
+    hoehe,
+    p: null,
+    angepasst: false,
+    modell: z.FASSUNG,
+    skalierung,
+    derbholzhoehe,
+    d: s.durchmesser,
+    h: s.hoeheBei,
+    volumen: (h1, h2) => skalierung * s.volumen(h1, h2),
+  };
+}
+
+/**
  * Volumen eines Abschnitts ohne Rinde: numerisch (Simpson), weil der Rindenabzug je Stärkeklasse springt.
  * @param {object} schaft Ergebnis von passeSchaftform
  * @param {(dmr: number) => number} rindenabzug doppelte Rindenstärke in cm zum Durchmesser mit Rinde

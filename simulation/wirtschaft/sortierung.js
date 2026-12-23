@@ -37,7 +37,7 @@
 // wm-th-stammholzausbeute-* laut Gegenprüfung vom 20.12.2026 veraltet sind). Der nicht ausgebeutete Teil wird
 // Raumholz (mit NVD, Raumübermaß und Aufteilung in Industrie- und Energieholz).
 
-import { passeSchaftform, volumenOhneRinde } from './schaftform.js';
+import { schaftFuer, volumenOhneRinde } from './schaftform.js';
 
 export const KLASSEN = ['1a', '1b', '2a', '2b', '3a', '3b', '4', '5', '6', '7'];
 const GUETEN = ['A', 'B', 'C', 'D'];
@@ -239,7 +239,9 @@ export function stammholzausbeute(zahlen, art) {
   const a = zahlen.eintrag('sa-stammholzausbeute');
   const gruppe = a.wert[art];
   if (!gruppe) throw new Error(`Wirtschaftsmodul: Baumart „${art}“ ist in sa-stammholzausbeute keiner Holzartengruppe zugeordnet.`);
-  const p = a.ausbeute_prozent?.[gruppe];
+  // Mit dem Zusatzmodul Schaftform gilt der eigens dafür eingestellte Satz (Schaftkurve und Volumen sind andere).
+  const satz = zahlen.zusatzmodul?.('schaftform') ? a.ausbeute_prozent_zusatz_schaftform : a.ausbeute_prozent;
+  const p = satz?.[gruppe];
   if (typeof p !== 'number') throw new Error(`Wirtschaftsmodul: sa-stammholzausbeute nennt keine Ausbeute für die Gruppe „${gruppe}“.`);
   return p / 100;
 }
@@ -330,7 +332,7 @@ function laengen(lMax, lMin) {
 export function sortiereBaum(baum, { zahlen, kontext = {}, anzahl = 1, schadursache = null, kaeferstadium = null } = {}) {
   const { art, bhd, hoehe, volumen } = baum;
   const info = artInfo(zahlen, art);
-  const schaft = passeSchaftform(bhd, hoehe, volumen);
+  const schaft = schaftFuer(zahlen, art, bhd, hoehe, volumen);
   const rinde = rindenabzugFunktion(zahlen, art);
   const g = klassengrenzen(zahlen);
   const hStock = Math.min(zahlen.wert('sa-stockhoehe'), schaft.derbholzhoehe);

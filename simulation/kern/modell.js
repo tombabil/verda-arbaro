@@ -259,9 +259,20 @@ export function formzahl(art, d, h) {
   return b[0] + b[1] / dd + b[2] / hh + (b[3] * dd) / hh;
 }
 
+// Anschluss für ein Zusatzmodul (simulation/ZUSATZMODULE.md): Volumenfunktion (art, BHD cm, Höhe m) → m³ oder null.
+let volumenmodell = null;
+
+/** Setzt eine andere Volumenfunktion für volumen(); null = eigene Formzahlgleichung (Vorgabe). Gibt die vorige zurück. */
+export function setzeVolumenmodell(funktion = null) {
+  const vorher = volumenmodell;
+  volumenmodell = funktion;
+  return vorher;
+}
+
 /** Derbholzvolumen (m³ mit Rinde) eines Stamms. */
 export function volumen(art, d, h) {
   if (d < DERBHOLZSCHWELLE_CM || h <= 1.3) return 0;
+  if (volumenmodell) return volumenmodell(art, d, h);
   return Math.max(0, formzahl(art, d, h)) * kreisflaeche(d) * h;
 }
 

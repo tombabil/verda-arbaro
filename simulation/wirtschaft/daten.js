@@ -85,10 +85,10 @@ export const KENNZAHLENDATEIEN = {
   'betrieb-organisation.json': betriebOrganisation,
 };
 
-/** Zahlenzugriff mit Parametersatz Thüringen, Kennzahlen und Spielannahmen. */
-export function standardZahlen() {
+/** Zahlenzugriff mit Parametersatz Thüringen, Kennzahlen und Spielannahmen; `zusatz` siehe zusatz.js (Vorgabe: keines). */
+export function standardZahlen({ zusatz = {} } = {}) {
   const kennzahlen = Object.values(KENNZAHLENDATEIEN).flat();
-  return erzeugeZahlen({ parametersatz, kennzahlen, annahmen });
+  return erzeugeZahlen({ parametersatz, kennzahlen, annahmen, zusatz });
 }
 
 export { parametersatz, annahmen };

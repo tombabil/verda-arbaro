@@ -10,6 +10,7 @@ export {
   konkurrenz, grundflaechenzuwachs, hoehenkurve, sterbewahrscheinlichkeit, volumen, formzahl, bodenlicht, kreisflaeche,
   unterdrueckung, mischC, baumKontext, neuerBhd, hoehenkurveVorbereitet,
 } from './modell.js';
+export { setzeVolumenmodell } from './modell.js';
 export { schritt, simuliere, verjuengungInsGleichgewicht, ansamungsrate, verjuengungReferenzAesung } from './schritt.js';
 export { wendeAbgaengeAn, markiereSchaele } from './kopplung.js';
 export { HOEHENKLASSEN, verjuengungSumme, belegung } from './verjuengung.js';

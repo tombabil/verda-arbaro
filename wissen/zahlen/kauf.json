@@ -506,6 +506,30 @@
     "anmerkung": "Faktorenreihe der AG Waldbewertung, bestätigt durch Länderforstchefkonferenz 14.4.1999; Blume'sche Formel Ha = [(Au − c)·f + c]·B"
   },
   {
+    "id": "kauf-alterswertfaktor-kiefer-u120-a40",
+    "groesse": "Alterswertfaktor Kiefer, Umtriebszeit 120 J., Alter 40",
+    "wert": 0.322,
+    "einheit": "Faktor (0–1)",
+    "bezugsjahr": 1999,
+    "geltung": "Deutschland",
+    "quelle": "smul-2000-waldwertr-sachsen",
+    "fundstelle": "Anlage 8, Tabelle Kiefer",
+    "status": "belegt",
+    "anmerkung": "Faktorenreihe der AG Waldbewertung, bestätigt durch Länderforstchefkonferenz 14.4.1999; Blume'sche Formel Ha = [(Au − c)·f + c]·B"
+  },
+  {
+    "id": "kauf-alterswertfaktor-kiefer-u120-a80",
+    "groesse": "Alterswertfaktor Kiefer, Umtriebszeit 120 J., Alter 80",
+    "wert": 0.714,
+    "einheit": "Faktor (0–1)",
+    "bezugsjahr": 1999,
+    "geltung": "Deutschland",
+    "quelle": "smul-2000-waldwertr-sachsen",
+    "fundstelle": "Anlage 8, Tabelle Kiefer",
+    "status": "belegt",
+    "anmerkung": "Faktorenreihe der AG Waldbewertung, bestätigt durch Länderforstchefkonferenz 14.4.1999; Blume'sche Formel Ha = [(Au − c)·f + c]·B"
+  },
+  {
     "id": "kauf-alterswertfaktor-eiche-u180-a100",
     "groesse": "Alterswertfaktor Eiche, Umtriebszeit 180 J., Alter 100",
     "wert": 0.631,
