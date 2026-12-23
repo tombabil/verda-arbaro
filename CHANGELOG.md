@@ -6,6 +6,7 @@ Das Format folgt [Keep a Changelog](https://keepachangelog.com/de/1.1.0/), die V
 
 ### Hinzugefügt
 
+- Betriebsmodul: reicht die Zusatzmodule durch (Erntezeit je Hieb im Protokoll, Schadausmaß im Plan, Rehwild in Altersklassen, Schwarzwildstand, Käfergenerationen aus dem Tageswetter); alles wahlweise, ohne Angaben unveränderte Ergebnisse.
 - Zusatzmodule: fremde, frei lizenzierte Modelle und Daten als austauschbare Teile hinter festen Schnittstellen (Vorgabe aus, Ergebnisse ohne sie unverändert); Übersicht in `simulation/ZUSATZMODULE.md`.
 - Wirtschaftsmodul: Zusatzmodule Schaftform, Rinde und Derbholz nach TapeS der FVA Baden-Württemberg, Ernte- und Rückezeiten nach HeProMo der WSL, Mehrkosten bei Schadholz nach woodValuationDE; Bestandeswert nach dem Alterswertfaktorenverfahren als Auskunft. Kern: `setzeVolumenmodell`.
 - Ereignisse: Schwärm- und Befallsbeginn des Buchdruckers zählen Tageshöchstwerte (Befall 23–31 Tage früher, nur mit Tageswerten). Neu und wahlweise: Tageswetter je Region aus DWD-Daten, Brandwetter (FWI), Schneedecke, Wasserbilanz, Käfergenerationen aus Tageswetter (Versuch). Gelände: Zeiten von Sonne und Mond.

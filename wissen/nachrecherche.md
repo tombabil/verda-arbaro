@@ -1247,3 +1247,10 @@ Verjüngung und Verbiss:
 - Verjüngungsdichte in Lücken: Die Belege reichen von 400 bis rund 60.000 je ha. Gesucht: Thüringer Aufnahmen mit Zählschwelle, Vorausverjüngung und Mastjahr.
 - Trockenjahre, Brombeere und Reitgras wirken im Modell nicht auf die Ansamung am Ort.
 - Höhenverteilung: Im Modell überschreiten in Lücken zu viele Pflanzen früh 1,3 m.
+
+Tageswetter im Spielablauf (23.12.2026), offen:
+
+- Bohrmehl und Regen: Ab welcher Regenmenge ist Bohrmehl am Stammfuß nicht mehr zu finden, und wie lange dauert es, bis neues liegt?
+- Büchsenlicht: Helligkeit oder Sonnenstand, bis zu dem sicheres Ansprechen möglich ist, mit Mondphase und Schneelage.
+- Dauer der Käferstadien (Bohrmehl, Spechtabschläge, Nadelfall) in Abhängigkeit von der Temperatur.
+- Arbeitszeit für Fällen und Aufarbeiten unter 15 cm Brusthöhendurchmesser.
