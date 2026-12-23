@@ -1294,3 +1294,12 @@ Stiftungswald:
 - Gemessene Kosten von Wald ohne Nutzung; Grund der Abweichung 70.000 gegen 63.058 ha beim DBU Naturerbe.
 
 Verjüngung in Lücken und Betriebsmodul: Erledigt sind die Höhe auf Freiflächen, das Durchreichen der Option im Betriebsmodul, das Licht im kleinen Loch und der Umriss je Bestand.
+
+## Nach der Berichtigung des Wirtschaftsmoduls (24.12.2026), offen
+
+- Unternehmerpreise der Holzernte in Thüringen nach Durchmesser. Im schwachen Nadelholz (20 cm) liegen Modell und Niedersachsen fast um den Faktor zwei auseinander (42 gegen 23 €/Fm).
+- Arbeitszeit für motormanuelle Ernte von Laubholz bis 35 cm Brusthöhendurchmesser: Belege zwischen 0,12 und 0,9 h/Efm.
+- Üblicher Hiebsatz je ha, den Thüringer Privatwaldbetriebe über 100 ha der Berufsgenossenschaft melden.
+- Ausgebrachte Kirrmengen in Thüringen (bisher nur eine Befragung aus Bayern, 2012).
+- Einordnung von Lichtungen und Blößen bei der Grundsteuer (Wald, Geringstland oder Grünland).
+- Im Modul umgesetzt und damit erledigt: Beitragsformel über 100 ha, Alterswertfaktoren 2019, Bewertungsfaktoren für Nichtwald, Jahresstunden je Arbeitskraft. Noch nicht umgesetzt: Standkontrolle bei der Gesellschaftsjagd (doppelt gezählt), Übergabe von Nutzungssatz und Offenflächen aus dem Betriebsmodul.
