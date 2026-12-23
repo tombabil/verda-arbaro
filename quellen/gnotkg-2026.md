@@ -29,3 +29,12 @@ Berechnung von Notar- und Grundbuchgebühren beim Grundstückskauf.
 ## Grenzen
 
 Weitere Gebühren (Betreuung, Treuhand, Auslagen, Umsatzsteuer auf Notargebühren, Löschung von Rechten, Vormerkung) nicht vollständig ausgewertet. Tabelle B für Werte über 500.000 EUR nur bis 5 Mio. EUR wiedergegeben.
+
+**Ergänzung Themenblock „Wald erben“ (gelesen 23.12.2026 über eine Rechtsdatenbank mit dem Text von gesetze-im-internet.de); Kostenverzeichnis auf gesetze-im-internet.de:**
+
+- § 40 Abs. 1: Geschäftswert des Erbscheins und der eidesstattlichen Versicherung ist der Wert des gesamten Nachlasses nach Abzug der Schulden des Erblassers.
+- § 103: Geschäftswert der Ausschlagung ist das betroffene Vermögen nach Abzug der Verbindlichkeiten.
+- Nr. 12101: Testamentseröffnung 109 €. Nr. 12210: Erbschein 1,0-fache Gebühr nach Tabelle B; Nr. 23300 mit Vorbemerkung 1 Abs. 2: eidesstattliche Versicherung gesondert 1,0.
+- Nr. 21201: Erklärung gegenüber dem Nachlassgericht (Ausschlagung) 0,5-fache Gebühr, mindestens 30 €; nach Vorbemerkung 1 Abs. 2 gilt das auch für die Niederschrift beim Gericht.
+- Nr. 14110: keine Gebühr für Erben bei Antrag binnen zwei Jahren seit dem Erbfall, auch nach einer Erbauseinandersetzung. Nr. 14111: Berichtigung von Amts wegen nach § 82a GBO 2,0-fach.
+- Anlage 2, Tabelle B: bis 6.000 € 51 €; bis 110.000 € 273 €.

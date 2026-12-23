@@ -34,7 +34,7 @@ Der Verkäufer muss den Berechtigten unverzüglich über den Vertrag informieren
 - **Ausnahmen (Abs. 4):** Verkauf an Ehegatten und nahe Verwandte; Verkauf zusammen mit einem landwirtschaftlichen Betrieb, mit dem eine wirtschaftliche Einheit besteht.
 - **Gemeinschaftswald (Abs. 5):** Gilt auch für Anteile an Gemeinschaftswald, soweit die Satzung nichts anderes bestimmt.
 - **Rang (Abs. 6):** Keine Grundbucheintragung nötig; Vorrang vor vertraglich vereinbarten Vorkaufsrechten.
-- Ein früheres Vorkaufsrecht **angrenzender Privatwaldbesitzer** ist seit 1.7.2008 entfallen [dnoti-2026-vorkaufsrechte, S. 3].
+- Ein früheres Vorkaufsrecht **angrenzender Privatwaldbesitzer** ist seit 1.7.2008 entfallen [dnoti-2026-vorkaufsrechte, S. 3]. Beispiel für 1 ha: `nachbar-will-kaufen-1-ha.md`.
 
 ### Naturschutzrechtliches Vorkaufsrecht
 

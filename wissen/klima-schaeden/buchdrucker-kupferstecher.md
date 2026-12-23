@@ -92,6 +92,8 @@ Alle Werte stehen in `wissen/zahlen/klima-schaeden.json` (Kennungen `buchdrucker
 
 Von April bis September sollten Fichtenbestände regelmäßig auf Bohrmehl am Stammfuß und Harzfluss kontrolliert werden. Befallene Bäume müssen vor dem Ausflug der Jungkäfer raus; das bleibt der wirksamste Hebel [lwf-2025-merkblatt-14-borkenkaefer, S. 4]. Meldepflicht und mögliche Ersatzvornahme ergeben sich aus § 11 ThürWaldG; die Kosten tragen grundsätzlich die Waldbesitzer, seit 2026 kann das Land sie teilweise oder ganz übernehmen [thuerwaldg-2026-amtlich, § 11 Abs. 5].
 
+Wie viele befallene Bäume eine Begehung, ein Hund oder eine Drohne findet, steht in `kaeferkontrolle-erkennungsrate.md`.
+
 ## Bedeutung für die Simulation
 
 - Ein Generationsmodell nach PHENIPS: Wärmesumme über 8,3 °C ab 1. April; Schwärmen ab etwa 60 Gradtagen, Befall ab 140 Gradtagen, jeweils über 16,5 °C, ohne Tageslängenbedingung im Frühjahr [baier-2007-phenips, Tab. 3]; eine Generation braucht 557 Gradtage, Geschwisterbruten ab etwa der Hälfte (Status belegt; ein früherer Wert von 1.114 Gradtagen war falsch verdoppelt); Stopp unter 14,5 h Tageslänge (PHENIPS, Bergland); Tieflandpopulationen gehen schon um 15 h in Winterruhe [schebeck-2017-diapause-fichtenborkenkaefer] – im Kalender als Höhenstufenregel verwendbar (Becken 15 h, Kammlage 14,5 h; eigene Zuordnung). Kontrolle in der Hauptaktivitätsphase möglichst wöchentlich [lwf-2025-merkblatt-14-borkenkaefer, PDF-S. 5]; Bohrmehl ist nur etwa zwei Wochen nach dem Einbohren zu finden, Käferholz binnen ein bis zwei Wochen abfahren oder mindestens 500 m entfernt lagern [triebenbacher-2023-befallssuche-borkenkaefer]. Schwärmbeginn je Höhenstufe aus Thüringer Stationen in `../betrieb/jahreslauf-arbeiten-und-fristen.md`.

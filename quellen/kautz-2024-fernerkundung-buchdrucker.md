@@ -27,3 +27,5 @@ Begutachtete Übersicht (26 Studien 2000–2022) zur Früherkennung von Buchdruc
 ## Grenzen
 
 Lizenz CC BY-NC: nur Zusammenfassung.
+
+**Ergänzung 23.12.2026 (Abschnitt 6.4, Abb. 4):** Von den befallenen Bäumen fanden multispektrale Sensoren im Mittel 64 ± 25 % (10 Studien), hyperspektrale 50 ± 19 % (3 Studien); von den als befallen gemeldeten Bäumen stimmten 60 ± 23 % bzw. 62 ± 8 %. Nur drei Studien erreichten in beiden Maßen mindestens 70 %. Zum Vergleich nennt die Übersicht für häufige Begehungen 93 % und 91 %.

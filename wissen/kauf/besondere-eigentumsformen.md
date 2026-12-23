@@ -2,9 +2,9 @@
 titel: Besondere Eigentumsformen – Kleinstparzellen, Erbengemeinschaften, Waldgenossenschaften und Anteile in Thüringen
 thema: kauf
 status: belegt
-stand: 2026-12-20
+stand: 2026-12-23
 geltung: Thüringen
-quellen: [thuerwaldg-2026-amtlich, pefc-thueringen-2025-waldbericht, pefc-thueringen-2015-waldbericht, grdstvg-2026, grestg-2026, gutachterausschuss-th-2020-immobilienmarktbericht, feil-2019-privatwaldeigentuemer, destatis-2022-strukturerhebung-forstbetriebe, tls-2017-agrarstruktur-betriebe-wald-2016, thueringenforst-2015-mi-waldbesitz, kirchen-th-2019-zuschrift-6-3270, harnischfeger-2021-waldgenossenschaft-trusen, tlt-2023-drs-7-8424-waldinteressentengemeinschaft]
+quellen: [thuerwaldg-2026-amtlich, pefc-thueringen-2025-waldbericht, pefc-thueringen-2015-waldbericht, grdstvg-2026, grestg-2026, gutachterausschuss-th-2020-immobilienmarktbericht, feil-2019-privatwaldeigentuemer, destatis-2022-strukturerhebung-forstbetriebe, tls-2017-agrarstruktur-betriebe-wald-2016, thueringenforst-2015-mi-waldbesitz, kirchen-th-2019-zuschrift-6-3270, harnischfeger-2021-waldgenossenschaft-trusen, tlt-2023-drs-7-8424-waldinteressentengemeinschaft, tlt-2019-drs-6-7613-grundeigentum, bauernzeitung-2026-erbschein-waldparzellen, bgb-2026]
 ---
 
 # Besondere Eigentumsformen
@@ -23,7 +23,7 @@ Laut regionalem PEFC-Waldbericht nach Zahlen der Bundeswaldinventur 4 [pefc-thue
 
 ### Kleinstparzellen und Realteilung
 
-**Realteilung** bedeutet die Aufteilung von Grundbesitz unter allen Erben; sie führt zu immer kleineren Flurstücken. Wie verbreitet sie in Thüringen war, wurde nicht aus einer Quelle belegt. Rechtlich wichtig:
+**Realteilung** bedeutet die Aufteilung von Grundbesitz unter allen Erben; sie führt zu immer kleineren Flurstücken. In Thüringen herrschte sie nach Angabe der Landesregierung vor [tlt-2019-drs-6-7613-grundeigentum, S. 27]; Einzelheiten in `kleinprivatwald-geschichte-thueringen.md`. Rechtlich wichtig:
 
 - Teilungen, die Waldflächen unter 3,5 ha entstehen lassen, gelten bei der Genehmigung in der Regel als unwirtschaftliche Verkleinerung [grdstvg-2026, § 9 Abs. 3 Nr. 3]; der Zukauf kleiner Flächen zur Vergrößerung ist dagegen unproblematisch.
 - Unter 0,25 ha entfällt in Thüringen die Genehmigung (siehe `grundstueckverkehr-genehmigung.md`), unter 2.500 EUR Kaufpreis die Grunderwerbsteuer [grestg-2026, § 3 Nr. 1].
@@ -33,7 +33,7 @@ Laut regionalem PEFC-Waldbericht nach Zahlen der Bundeswaldinventur 4 [pefc-thue
 
 - Verkauft ein Miterbe seinen Erbanteil an einen Nichtmiterben, ist das wie ein Grundstücksverkauf genehmigungspflichtig, wenn der Nachlass im Wesentlichen aus einem land- oder forstwirtschaftlichen Betrieb besteht [grdstvg-2026, § 2 Abs. 2 Nr. 2].
 - Grundstückserwerbe von Todes wegen und durch Miterben bei der Teilung des Nachlasses sind grunderwerbsteuerfrei [grestg-2026, § 3 Nr. 2, 3].
-- Die BGB-Regeln zur gemeinschaftlichen Verwaltung und Auseinandersetzung der Erbengemeinschaft (§§ 2032 ff. BGB) wurden für diesen Eintrag nicht gelesen.
+- Verwalten können die Erben mit Mehrheit, verkaufen nur gemeinsam; jeder kann die Auseinandersetzung verlangen, notfalls durch Versteigerung [bgb-2026, §§ 2038, 2040, 2042, 753]. Einzelheiten in `../alltag/wald-erben-ablauf.md`.
 
 ### Waldgenossenschaften (§§ 38–56 ThürWaldG)
 
@@ -77,7 +77,7 @@ Laut regionalem PEFC-Waldbericht nach Zahlen der Bundeswaldinventur 4 [pefc-thue
 ## Streitpunkte
 
 - Die Tabelle der Privatwald-Größenklassen ist im PEFC-Bericht mit „Anzahl“ beschriftet, die Werte sind aber Hektar (sie summieren sich auf die Privatwaldfläche). Hier als Hektar gelesen.
-- Eine Fachpressemeldung spricht von 40.000 ha Thüringer Privatwald mit ungeklärten Eigentumsverhältnissen; der Artikel wurde nicht gelesen, die Zahl ist daher nicht belegt.
+- Zum Umfang ungeklärten Eigentums stehen 28.000, 30.000–40.000 [bauernzeitung-2026-erbschein-waldparzellen] und 56.000 ha nebeneinander; Vergleich in `kleinprivatwald-geschichte-thueringen.md`.
 
 ## Bedeutung für Waldbesitzer
 
@@ -91,7 +91,6 @@ Wer in Thüringen Waldflächen zusammenkaufen will, hat es mit vielen Kleinstbes
 
 ## Offene Fragen
 
-- Erbengemeinschaft nach BGB (§§ 2032 ff., Auseinandersetzung) und ihre Folgen für Waldverkäufe.
-- Umfang ungeklärter Eigentumsverhältnisse: 28.000 ha laut Fachartikel (siehe Ergänzung); amtliche aktuelle Zahl nicht gelesen.
+- Umfang ungeklärter Eigentumsverhältnisse: Es gibt nur Schätzungen, keine veröffentlichte Erhebung.
 - Typische Preise für Anteile an Waldgenossenschaften.
 - §§ 44–56 ThürWaldG (Organe, Aufsicht, Auflösung) nicht ausgewertet; amtliches Landesrechtsportal am 20.12.2026 nicht erreichbar.

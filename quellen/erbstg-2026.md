@@ -35,3 +35,9 @@ Abzugsbetrag (§ 13a Abs. 2), Lohnsummen-Staffeln für kleine Betriebe im Einzel
 
 - § 1 Abs. 1 Nr. 4: Der Erbschaftsteuer unterliegt auch das Vermögen einer Stiftung, die wesentlich im Interesse einer oder bestimmter Familien errichtet ist (Familienstiftung), in Abständen von je 30 Jahren (Erbersatzsteuer).
 - § 9 Abs. 1 Nr. 4: Die 30 Jahre laufen ab dem ersten Vermögensübergang auf die Stiftung; bei Übergang bis 1.1.1954 entstand die Steuer erstmals am 1.1.1984.
+
+**Ergänzung Themenblock „Wald erben“ (gelesen 23.12.2026 über eine Rechtsdatenbank mit dem Text von gesetze-im-internet.de):**
+
+- § 16 Abs. 1: Freibeträge 500.000 € (Ehegatte), 400.000 € (Kinder), 200.000 € (Enkel), 100.000 € (übrige Steuerklasse I), 20.000 € (Steuerklassen II und III, etwa Neffen oder Nichtverwandte).
+- § 19 Abs. 1: Steuersatz bis 75.000 € steuerpflichtigem Erwerb 7, 15 oder 30 % (Steuerklasse I, II, III).
+- § 30: Der Erwerb ist dem Finanzamt binnen drei Monaten anzuzeigen; die Ausnahme bei gerichtlich eröffneter Verfügung gilt nicht, wenn Grundbesitz dazugehört.

@@ -2,9 +2,9 @@
 titel: Grenzen, Grenzsteine, Vermessungskosten und Grenzabstände in Thüringen
 thema: alltag
 status: belegt
-stand: 2026-12-19
+stand: 2026-12-23
 geltung: Thüringen (ThürVermGeoG, ThürVwKostOVerm, ThürNRG, ThürWaldG); BGB bundesweit
-quellen: [bgb-2026, thuervermgeog-2018, thuervwkostoverm-2016, thuernrg-2024-tmmjv-broschuere, thuerwaldg-2026-amtlich]
+quellen: [bgb-2026, thuervermgeog-2018, thuervwkostoverm-2016, thuernrg-2024-tmmjv-broschuere, thuerwaldg-2026-amtlich, gvbl-th-2024-nr10-kostenordnung]
 ---
 
 # Grenzen, Grenzsteine, Vermessungskosten und Grenzabstände in Thüringen
@@ -24,6 +24,8 @@ Im Wald sind Grenzen oft verwachsen oder Grenzsteine verschwunden. Thüringen un
 **Wald an der Grenze (§ 49 ThürNRG).** Bei Neuanlage oder Verjüngung von Wald gelten eigene Abstände (siehe Tabelle). Im Abstandsstreifen dürfen Laubgehölze stehen, die bis 3 m vor der Grenze höchstens 6 m und bis 1 m vor der Grenze höchstens 2 m hoch werden [thuernrg-2024-tmmjv-broschuere, § 49 Abs. 3]. Gegenüber Hutungen, Heiden und ungenutzten Flächen außerhalb bebauter Gebiete gelten die Abstände nicht [thuernrg-2024-tmmjv-broschuere, § 49 Abs. 2 i. V. m. § 46 Abs. 2]. Für Wald, der schon vor der ersten Gesetzesänderung bestand, gilt bei Verjüngung die alte Fassung von § 49 [thuernrg-2024-tmmjv-broschuere, § 54 Abs. 6]; deren Wortlaut lag nicht vor.
 
 **Fristen.** Der Anspruch auf Beseitigung zu nah gepflanzter Gehölze ist ausgeschlossen, wenn nicht bis zum Ende des fünften Kalenderjahres nach der Pflanzung geklagt wird [thuernrg-2024-tmmjv-broschuere, § 51 Abs. 3]. Diese Frist gilt nicht für Anpflanzungen an der Grenze zu Wirtschaftswegen; dort bleibt der Anspruch also unbefristet [thuernrg-2024-tmmjv-broschuere, § 51 Abs. 4]. Das Ministerium empfiehlt vor einer Klage einen Schlichtungsversuch bei der gemeindlichen Schiedsstelle; die Gebühren und Auslagen betragen dort in der Regel etwa 50 € [thuernrg-2024-tmmjv-broschuere, S. 21 f.].
+
+**Überfall (§ 911 BGB, Ergänzung 23.12.2026).** Früchte, die von einem Baum auf das Nachbargrundstück fallen, gehören dem Nachbarn. Das gilt nicht, wenn dieses Grundstück dem öffentlichen Gebrauch dient, etwa als Straße [bgb-2026, § 911]. Bucheckern oder Esskastanien jenseits der Grenze darf der Baumeigentümer also nicht einsammeln.
 
 ## Zahlen
 
@@ -53,6 +55,8 @@ Dazu: Messungsvorbereitung 132 € je Antrag (Nr. 9.1.1), Abmarkung 25 € je Pu
 
 **Rechenbeispiel (eigene Rechnung, Status schaetzung):** Waldgrenze von 180 m mit 4 Grenzpunkten im herkömmlichen Kataster, Bodenrichtwert unter 5 €/m², alle Punkte abgemarkt: 540 + 3 × 140 + 4 × 210 = 1.800 € nach Staffel C; dazu 132 € Vorbereitung, 4 × 25 € Abmarkung und 15 % Katasterübernahme (270 €), zusammen rund 2.300 € netto, rund 2.740 € mit 19 % USt. Fahrt- und Zeitgebühren und die Änderung der Verordnung von 2024 sind nicht berücksichtigt; nach § 919 BGB trägt jeder Nachbar die Hälfte der Abmarkungskosten.
 
+**Ganzes Waldstück von 1 ha (Ergänzung 23.12.2026, eigene Rechnung, Status schaetzung).** Gleicher Rechenweg, vier Eckpunkte, Bodenrichtwert unter 5 €/m²: Ein Quadrat mit 400 m Grenze kostet rund 3.270 € netto (3.890 € brutto), ein Streifen von 20 × 500 m mit 1.040 m Grenze rund 6.410 € netto (7.620 € brutto). Brutto sind das rund 70 bis 140 % dessen, was das Waldstück selbst wert ist (Median 5.500 €/ha, siehe `../kauf/waldpreise.md`). Meist genügt es, einen einzelnen strittigen Punkt suchen zu lassen.
+
 ## Streitpunkte
 
 Die Ministeriumsbroschüre spricht im Erläuterungsteil von einer „Verdoppelung“ der Abstände gegenüber Agrarflächen [thuernrg-2024-tmmjv-broschuere, S. 11]; der Gesetzestext sieht für einen Teil der Baumgruppen nur das Anderthalbfache vor [thuernrg-2024-tmmjv-broschuere, § 46 Abs. 1]. Maßgeblich ist der Gesetzestext.
@@ -72,5 +76,5 @@ Die Ministeriumsbroschüre spricht im Erläuterungsteil von einer „Verdoppelun
 ## Offene Fragen
 
 - Wortlaut des alten § 49 ThürNRG (für Verjüngung von Altwald maßgeblich) nicht gelesen.
-- Änderung der ThürVwKostOVerm durch Verordnung vom 8. April 2024 (GVBl. S. 77) nicht gelesen; die Gebührentabelle kann veraltet sein. Das neue ÖbVI-Berufsrecht 2024 und Änderungen des ThürVermGeoG nach 2024 nicht geprüft.
+- Die Änderung vom 20.06.2024 lässt die Gebühren für Grenzen und Abmarkung unberührt [gvbl-th-2024-nr10-kostenordnung]. Die frühere Änderung der ThürVwKostOVerm durch Verordnung vom 8. April 2024 (GVBl. S. 77) ist weiter nicht gelesen; die Gebührentabelle kann veraltet sein. Das neue ÖbVI-Berufsrecht 2024 und Änderungen des ThürVermGeoG nach 2024 nicht geprüft.
 - Typische tatsächliche Rechnungen für Waldgrenzen in Thüringen (Erfahrungswerte) nicht gefunden.

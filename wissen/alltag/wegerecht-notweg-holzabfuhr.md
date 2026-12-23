@@ -2,9 +2,9 @@
 titel: Zufahrt, Notweg, Dienstbarkeiten und Holzabfuhr über fremde Grundstücke
 thema: alltag
 status: belegt
-stand: 2026-12-19
+stand: 2026-12-23
 geltung: Deutschland (BGB), Thüringen (ThürWaldG)
-quellen: [bgb-2026, thuerwaldg-2026-amtlich, bgh-2012-vi-zr-311-11]
+quellen: [bgb-2026, thuerwaldg-2026-amtlich, bgh-2012-vi-zr-311-11, bgh-2010-v-zr-207-09, olg-stuttgart-2022-4-u-229-21, bgh-2013-v-zr-278-12]
 ---
 
 # Zufahrt, Notweg, Dienstbarkeiten und Holzabfuhr über fremde Grundstücke
@@ -29,9 +29,13 @@ Viele kleine Waldstücke haben keinen eigenen Anschluss an einen öffentlichen W
 
 Das Gesetz nennt keine Beträge. Die Höhe der Notwegrente richtet sich nach dem Einzelfall. Eine Kennzahl für die Simulation gibt es deshalb nur als Bußgeldrahmen: Wer Wegebau nicht anzeigt, riskiert bis 12.500 € [thuerwaldg-2026-amtlich, § 66 Abs. 1 Nr. 20, Abs. 2].
 
+**Notwegrente (Ergänzung 23.12.2026).** Maßstab ist, um wie viel der Notweg den Verkehrswert des belasteten Grundstücks mindert, nicht der Vorteil für den Berechtigten [olg-stuttgart-2022-4-u-229-21, Rn. 60–63; bgh-2010-v-zr-207-09, Rn. 19–21]. Sie kann null sein, wenn die Fläche ohnehin Zufahrt war [olg-stuttgart-2022-4-u-229-21, Rn. 60–63]. Ein Amtsgericht in Sachsen setzte für ein Wohngrundstück 70 € im Jahr an; der BGH hob das Urteil auf, der Betrag ist also nur ein Beispiel [bgh-2010-v-zr-207-09, Rn. 4]. Gezahlt wird jährlich im Voraus. Die Rente steht nicht im Grundbuch, ein Verzicht oder eine vereinbarte Höhe schon [bgb-2026, §§ 913, 914, 917 Abs. 2]. Nutzt der Nachbar den Weg selbst mit, trägt er die Unterhaltung anteilig [bgh-2010-v-zr-207-09, Rn. 24].
+
+*Größenordnung im Wald (eigene Rechnung, Status schaetzung):* Ein Weg von 3 × 100 m belegt 300 m², zum Median 0,55 €/m² rund 165 € Bodenwert. Selbst bei vollem Wertverlust und 5 % Verzinsung wären das rund 8 € im Jahr.
+
 ## Streitpunkte
 
-Keine inhaltlichen Widersprüche in den gelesenen Quellen. Ob der Notweg nach § 917 BGB auch für reine Waldnutzung (Holzabfuhr wenige Male im Jahrzehnt) einen dauerhaften Fahrweg rechtfertigt, entscheidet die Rechtsprechung im Einzelfall; dazu wurde keine Entscheidung gelesen.
+Keine inhaltlichen Widersprüche in den gelesenen Quellen. Ob der Notweg nach § 917 BGB auch für reine Waldnutzung (Holzabfuhr wenige Male im Jahrzehnt) einen dauerhaften Fahrweg rechtfertigt, entscheidet die Rechtsprechung im Einzelfall; dazu wurde keine Entscheidung gelesen. Der allgemeine Maßstab des BGH ist die objektiv angemessene, den wirtschaftlichen Verhältnissen des Grundstücks entsprechende Nutzung; persönliche Wünsche genügen nicht [bgh-2013-v-zr-278-12, Rn. 11].
 
 ## Bedeutung für Waldbesitzer
 
@@ -42,12 +46,12 @@ Keine inhaltlichen Widersprüche in den gelesenen Quellen. Ob der Notweg nach §
 ## Bedeutung für die Simulation
 
 - Flurstück-Attribut „Erschließung“: öffentlicher Weg / Dienstbarkeit / ohne Zugang.
-- Ohne Zugang: Holzernte nur über Ereignis „Einigung mit Nachbar“ oder „Behördenentscheid nach § 26 Abs. 2“, mit Kosten für Schadensersatz und Zeitverzug; Notweg als Option mit jährlicher Rente (Höhe als Schätzparameter, nicht belegt).
+- Ohne Zugang: Holzernte nur über Ereignis „Einigung mit Nachbar“ oder „Behördenentscheid nach § 26 Abs. 2“, mit Kosten für Schadensersatz und Zeitverzug; Notweg als Option mit jährlicher Rente (Schätzparameter: im Wald wenige Euro je Jahr, `pe-notwegrente-wald-beispiel`).
 - Gemeinsam genutzte Wege: Unterhaltskosten anteilig.
 
 ## Offene Fragen
 
-- Typische Höhe von Notwegrenten und Entschädigungen für Leitungsschutzstreifen im Wald (keine frei zugängliche belastbare Quelle gelesen).
+- Urteile zu Notwegrenten im Wald (Maßstab geklärt, Beträge nicht) und Entschädigungen für Leitungsschutzstreifen im Wald (keine frei zugängliche belastbare Quelle gelesen).
 - Baulasten (öffentlich-rechtliche Pflichten nach Landesbauordnung) und ihre Bedeutung für Wald nicht recherchiert.
 - Widmung von Wirtschaftswegen nach Thüringer Straßengesetz nicht gelesen.
 - Rechtsstellung von Rückegassen (Fahrlinien für Erntemaschinen im Bestand) gegenüber Nachbarn nicht recherchiert.
