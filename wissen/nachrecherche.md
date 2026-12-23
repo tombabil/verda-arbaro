@@ -405,13 +405,11 @@ Stand nach der zweiten Nachrecherche vom 23.12.2026.
 
 ## Aus der Recherche Wolf (20.12.2026)
 
-- Thüringen: Vierte Änderung der Jagdzeitenverordnung (Wolf 1.7.–31.10.) ist weiter nur Entwurf; kein Managementplan nach § 22d BJagdG. Beides bleibt zu verfolgen.
-- Thüringer Förderrichtlinie Wolf/Luchs vom 20.12.2024 im Wortlaut.
-- Gerichtsentscheidungen zu § 22d Abs. 3 und 4 BJagdG.
+- Thüringen: Änderung der Jagdzeitenverordnung (Wolf 1.7.–31.10.) und Managementplan nach § 22d BJagdG am 23.12.2026 nicht verkündet gefunden; weiter verfolgen.
+- Hauptsacheentscheidungen zu § 22d BJagdG; Entscheidungen zur Rudelentnahme (Abs. 4). Drei Eilbeschlüsse sind gelesen.
 - Strecken und Muffelwild in Thüringer Wolfsgebieten vor und nach der Rudelbildung; Nahrungs- und Rissdaten aus Thüringen.
-- Rissrate 42,3 Huftiere je Wolf und Jahr: Sekundärwert aus dem EU-Bericht, am Original zu prüfen.
+- Amtliche Zahl der selbständigen Luchse in Thüringen; Wirkung des Luchses auf den Rehbestand in Mitteleuropa.
 - Nicht frei zugänglich: Lippitsch u. a. 2024.
-- Zahl der selbständigen Luchse in Thüringen; Wirkung des Luchses auf den Rehbestand außerhalb von Białowieża und Norwegen.
 
 ## Aus dem Wirtschaftsmodul Stand 4 (20.12.2026)
 
@@ -435,10 +433,10 @@ Stand nach der zweiten Nachrecherche vom 23.12.2026.
 
 ## Aus der Recherche Jagd (20.12.2026)
 
-- § 10 ThJGAVO in der Fassung vom 6.7.2026 am amtlichen Text (Portal für automatischen Abruf gesperrt).
+- § 10 ThJGAVO in der Fassung vom 6.7.2026 am amtlichen Text (Portal gesperrt, von Hand).
 - Gilt die Dienstordnung Jagd des Landeswalds von 2013 noch?
-- Keine Quelle: Kosten der Regiejagd je Hektar, erzielte Jagdpachtpreise, Zahl der Befriedungen, Aufwand je Stück bei der Pirsch.
-- Wirkung der Schwerpunktbejagung bei gleichem Abschuss: keine Studie; der Faktor bleibt Spielannahme.
+- Keine Quelle: Kosten der Regiejagd je Hektar, erzielte Jagdpachtpreise, Zahl der Befriedungen, Aufwand je Stück bei der Pirsch in Mitteleuropa.
+- Wirkung der Schwerpunktbejagung bei gleichem Abschuss: Faktor bleibt Spielannahme.
 - Nicht frei zugänglich: Sodeikat und Pohlmeyer 2003, Keuling u. a. 2008, Jarnemo und Wikenros 2014.
 
 ## Aus dem Ereignismodul Stand 4, Buchdrucker (20.12.2026)
@@ -452,12 +450,12 @@ Stand nach der zweiten Nachrecherche vom 23.12.2026.
 ## Aus der Recherche Betrieb und Menschen (20.12.2026)
 
 - Thüringer Dienstanweisung zur Forsteinrichtung; Raster und Turnus der Kontrollstichprobe.
-- Planungskosten im Privatwald: bisher nur Lose des Körperschaftswalds.
-- Stundensätze von Forstunternehmern in Thüringen; Kosten eines einzelnen FSC-Audits für 75–1.000 ha.
-- Waldflurbereinigungen in Thüringen (Zahl, Dauer, Kosten); aktuelle Fläche des Kirchenwalds.
-- Holzvermarktung der Landesforstanstalt für Besitzer über 100 ha: angekündigter Ausstieg 2026 weiter ohne amtliche Bestätigung. Stand des Thüringer Schadensersatzverfahrens zur gemeinsamen Holzvermarktung.
-- Thüringer Stelle, die Betriebsgutachten nach § 68 Abs. 3 EStDV anerkennt; steuerliche Einordnung von Nebentätigkeiten gemeinnütziger Stiftungen (Brennholzhandel, Bestattungswald).
-- Abgleich der §§ 44–57 ThürWaldG mit der amtlichen Fassung (gelesen: Lesefassung 2023).
+- Planungskosten im Privatwald: weiter nur Körperschafts- und Stiftungswald belegt (33–42 €/ha).
+- Stundensätze von Forstunternehmern in Thüringen (belegt nur Franken und Baden-Württemberg); Angebot für ein einzelnes FSC-Audit bei 75–1.000 ha.
+- Dauer und Kosten von Waldflurbereinigungen in Thüringen (Zahl und Fläche sind belegt); Fläche des Kirchenwalds nach 2019.
+- Holzvermarktung der Landesforstanstalt für Besitzer über 100 ha: Eine Landtagsanfrage (8/1575) nennt als Ende den 30.09.2026; die Antwort der Landesregierung fehlt. Ausgang des Thüringer Schadensersatzverfahrens (32 Mio. €) in zweiter Instanz.
+- Thüringer Stelle, die Betriebsgutachten nach § 68 Abs. 3 EStDV anerkennt (die Forstsachverständigen sitzen beim Finanzamt Erfurt); Körperschaftsteuer gemeinnütziger Stiftungen bei Bestattungswald und Weihnachtsbäumen.
+- ThürWaldG: Nur § 44 und §§ 54–54b sind noch nicht mit einem amtlichen Text abgeglichen; die übrigen Vorschriften zu Waldgenossenschaften stimmen mit dem Portaltext von 2019 überein.
 - Thüringer Bevölkerungsbefragung zum Wald; Statistik zu Klagen gegen Forstmaßnahmen.
 
 ## Aus der Recherche Wasser und Landschaft (20.12.2026)
@@ -513,16 +511,16 @@ Stand nach der zweiten Nachrecherche vom 23.12.2026: nur gesichtet, keine neue R
 - Sterblichkeit nach Dauerverbiss für Eiche, Ahorn und Buche; Ausfall nach Fegen; Verbiss und Äserhöhe des Muffelwilds.
 - Undichtigkeit von Zäunen und Wirksamkeit des Einzelschutzes gegen Verbiss.
 - Kreisgutachten 2016–2025 je Baumart und Arbeitsanleitung zum forstlichen Gutachten: nicht öffentlich gefunden.
-- Wertverlust nach Schäle in Prozent: nur sekundär belegt; Schäle durch Dam- und Muffelwild ohne Mengen.
+- Schäle: Wertverlust in Prozent nur für Fichte belegt; Fäule und Wertverlust an Edellaub und Douglasie, Mengen für Dam- und Muffelwild fehlen. Edellaub: Thüringer Gutachten 2,4 % (2022) gegen 0,06 % in der Bundeswaldinventur, Abstand nicht erklärt.
 - Form der Dichtewirkung auf den Verbiss: umstritten (stetig flach, Stufe oder kein Zusammenhang).
 
 ## Aus der Recherche zu den übrigen Wildarten (20.12.2026)
 
-- Muffelwild: Bestände und Flächen je Einstandsgebiet, Strecke je Kreis, Moderhinke in Thüringen, Zaunhöhe, Vergleich der Waldschäden mit Reh- und Rotwild; Antworten auf die Anfragen 8/3294, 8/3306 und 8/3415.
+- Muffelwild: Bestände und Flächen je Einstandsgebiet, Strecke je Kreis, Moderhinke in Thüringen, Zaunhöhe, Waldschäden im Vergleich zu Reh- und Rotwild; Antworten auf 8/3294, 8/3306 und 8/3415 (am 23.12.2026 nicht gefunden).
 - Recht am amtlichen Wortlaut: Geltung der ThürEGVO 2014, Fallenjagd in befriedeten Bezirken.
 - Damwild: Bestände und Strecke je Einstandsgebiet. Rotwild: Thüringer Genetikdaten.
 - Strecken der kleinen Marder; Thüringer Daten zur Waschbär-Prädation; Goldschakal nach 2019, Otter nach 2015; Staupe, Räude, Tularämie und Fuchsbandwurm in Thüringen.
-- Widersprüche: Schäle durch Muffelwild; Rotwild „500 Tiere“ gegen effektive Populationsgröße; Muffelstrecke 2015/16 (1.447 gegen 1.435).
+- Widersprüche: Schäle durch Muffelwild; Rotwild „500 Tiere“ gegen effektive Populationsgröße.
 - Nicht frei verfügbar: Kersting, Schönfeld und Neumann 2022; Piegert und Uloth 2000; Tomiczek und Türcke 2003.
 
 ## Aus den Praxisstimmen, zweite Runde (20.12.2026)
@@ -532,7 +530,7 @@ Stand nach der zweiten Nachrecherche vom 23.12.2026: nur gesichtet, keine neue R
 
 ## Aus der Gegenprüfung der Wildwerte (20.12.2026)
 
-- Muffel- und Damwild: Startbestand, tatsächlicher Zuwachs, Geschlechterverhältnis im Bestand und Wolfswirkung bleiben Spielannahmen. Für Damwild ist belegt, dass nur rund 44 % der gestorbenen markierten Tiere auf der Strecke lagen (`wd-dam-anteil-tote-auf-strecke`).
+- Muffel- und Damwild: Startbestand, tatsächlicher Zuwachs, Geschlechterverhältnis im Bestand und Wolfswirkung bleiben Spielannahmen.
 - Schutzwirkung von Zaun und Einzelschutz bleibt Annahme; für die Wolfswirkung auf den Verbiss gibt es keine übertragbare Zahl.
 - Thüringer Verbissreihe 2016–2022 nach Mischungsform: nur sekundär belegt.
 
@@ -545,7 +543,7 @@ Stand nach der zweiten Nachrecherche vom 23.12.2026: nur gesichtet, keine neue R
 ## Aus dem Faktencheck der Praxisbehauptungen (20.12.2026)
 
 - Thüringer Datenlücken: Wirkung der Bekämpfungspflicht 2018–2024, Befall an den Rändern von Nutzungsverzichtsflächen, Brandverhalten auf Käferflächen, gemessene Rehdichten.
-- Mindestmengen beim Harvester und Umsetzkosten je Fahrt (belegt nur als Anteil je Maschinenstunde, Bayern 2011).
+- Mindestmengen beim Harvester und Umsetzkosten eines gewöhnlichen Radharvesters je Fahrt (belegt nur 2.000–3.000 € für Raupenharvester).
 
 ## Stand der Nachführung (20.12.2026)
 
@@ -560,16 +558,15 @@ Erledigt (geprüft 23.12.2026): Die Abgleichzeilen der Praxisstimmen verweisen a
 
 ## Nach der Prüfung des Thüringer Jagd- und Stiftungsrechts (20.12.2026)
 
-- Anwendung von § 56 Abs. 1 Nr. 3 ThJG, der auf einen falschen Absatz verweist.
-- Verhältnis von § 8 Abs. 2 ThürStiftG zum Stiftungsrecht des BGB seit 1.7.2023.
-- Vierte Änderung der Jagdzeitenverordnung: bis 23.12.2026 nur die Anhörung gefunden, keine Verkündung.
+- § 56 Abs. 1 Nr. 3 ThJG: Ein Bußgeld ist wegen des falschen Verweises zweifelhaft (Lesart); eine Entscheidung fehlt.
+- Vierte Änderung der Thüringer Jagdzeitenverordnung: in den Gesetzblättern 2026 Nr. 3, 5, 6 und 11 nicht enthalten; Nr. 7–10 und ab Nr. 12 prüfen.
 
 ## Nach der Recherche zu den Holzerntekosten (20.12.2026)
 
-- Unternehmerpreistafeln nach Stückmasse; Thüringer Preise für gewöhnliche Harvesterhiebe.
+- Unternehmerpreistafeln nach Stückmasse (die Maschinenringe nennen keinen Durchmesser); Thüringer Preise für gewöhnliche Harvesterhiebe.
 - Aufteilung Regie und Unternehmer im Thüringer Staatswald; Leistungsentwicklung der Harvester seit 2011.
 - Lohntabellen der Waldarbeiter 2004–2010 und 2013–2019.
-- Umsetzkosten je Fahrt; Zuschläge für Kleinmengen, Käferholz und Entrindung.
+- Umsetzkosten eines Radharvesters je Fahrt; Zuschläge für Kleinmengen und Käferholz.
 - Kupferstecher in Thüringen: ab 2020 nur als Differenz abgeleitet, Jahreszuordnung 2022–2024 unsicher.
 
 ## Nach der Recherche zu Licht und Buchenverjüngung (20.12.2026)
@@ -580,7 +577,6 @@ Erledigt (geprüft 23.12.2026): Die Abgleichzeilen der Praxisstimmen verweisen a
 ## Nach der zweiten Runde des Faktenchecks (20.12.2026)
 
 - Mindestherdengröße der früheren Thüringer Herdenschutz-Richtlinie: nur sekundär belegt.
-- Nicht einzeln nachgeprüft: ob die Angaben zur Hohen Schrecke und zu den Kosten der Regiejagd außerhalb des Faktenchecks überall nachgeführt sind.
 
 ## Nach der Umstellung des Wirtschaftsmoduls und dem Lichtversuch im Kern (20.12.2026)
 
@@ -594,7 +590,7 @@ Erledigt (geprüft 23.12.2026): Die Abgleichzeilen der Praxisstimmen verweisen a
 ## Nach der dritten Runde des Faktenchecks (21.12.2026)
 
 - 109 Behauptungen aus drei Runden bleiben nicht prüfbar (Listen im Haupteintrag zum Faktencheck).
-- Nicht einzeln nachgeprüft: Folgebefall nach Schneebruch, Mischungsbelege beim Buchdrucker, drei Faustregeln im Rewilding-Eintrag der Praxisstimmen, Änderung der Pflanzgutförderung zum 1.8.2023.
+- Fördersätze der Richtlinie von 2023 für Pflanzgut.
 
 ## Nach der Auswertung von 204 Werken der Beschaffungsliste (21.12.2026)
 
@@ -603,7 +599,7 @@ Erledigt (geprüft 23.12.2026): Die Abgleichzeilen der Praxisstimmen verweisen a
 - Griess u. a. 2012: weitere Stellen durchsehen, die dazu Hlásny u. a. 2019 zitieren.
 - Für die Module, Stand nicht geprüft: Einzelbaum-Überleben nach Brandl u. a. 2020; Erholungszeiten von Rückegassen; Trockenstress-Schwellen der Buche; Substitutionsfaktor als Spanne.
 - Nur teilweise gelesen: Gossner 2004, Stringer 2016, Heering 1956, Hlásny 2021, Jenkins 2014, Leverkus 2021, Möller 1921, Rautio u. a. 2025, Bossema 1979, Pesendorfer 2016, Gill 1992.
-- Rechtskraft der Wisent-Urteile nicht geprüft.
+- Rechtskraft der Wisent-Urteile: am 23.12.2026 gesucht, kein Beleg gefunden; Auskunft beim Gericht nötig.
 
 ## Nach der Auswertung von 14 weiteren Werken (21.12.2026)
 
@@ -623,16 +619,15 @@ Erledigt (geprüft 23.12.2026): Die Abgleichzeilen der Praxisstimmen verweisen a
 
 ## Nach dem Zu-Ende-Lesen teilweise ausgewerteter Werke (21.12.2026)
 
-- Thrippleton u. a. 2021 (freier Vergleich von Mortalitätsalgorithmen) ist nicht ausgewertet.
+- Thrippleton u. a. 2021: Haupttext ausgewertet, Anhang mit Koeffizienten nicht gelesen.
 - Koeffizienten zu Hülsmann u. a. 2018 und Holzwarth u. a. 2013 sowie die Richtlinie Waldumweltmaßnahmen 2025: auf der Beschaffungsliste.
-- Förderung und Verbreitung des freiwilligen Landtauschs in Thüringen.
+- Waldanteil am freiwilligen Landtausch in Thüringen (1.157 Verfahren mit 13.446 ha).
 
 ## Nach der vierten Runde des Faktenchecks (21.12.2026)
 
 - Amtliche Auswertung der Waldpreise nach Flächengröße.
 - Schwelle des Buchdruckerangriffs unter Trockenstress.
 - Monatswerte des Kiefernindex; Holzverkauf als privates Risiko in der Haftpflicht.
-- Nicht geprüft: Seitenangabe zu −16 % Fichte in der Bundeswaldinventur (S. 34 oder 42–43); Seitenangabe der Befallsmerkmale in einem Steckbrief (S. 10 oder 9); zwei Steckbriefe zur selben Ausgabe des bayerischen Holzmarktberichts.
 
 ## Nach der Recherche zum Wasserrückhalt im Wald (21.12.2026)
 
@@ -674,18 +669,18 @@ Offenland: sieben Einträge unter `offenland/` (Überblick mit 37 Flächenarten 
 
 ## Nach den Recherchen zu Bestandsschätzung, Wildschutz und jagdlichen Einrichtungen (21.12.2026)
 
-- Rotwild im Thüringer Wald um 1998: Losungszählung 3,7 je 100 ha im Mittel der Rotwildgebiete, Rückrechnung aus der Strecke 7 bis 8. Gesucht: Fortsetzung der Zählung nach 1998, Einzelwerte je Gebiet, Prüfung an einem bekannten Bestand.
+- Rotwild im Thüringer Wald um 1998: Die Losungszählung (dort 3,9 bis 4,2 je 100 ha) lag wahrscheinlich zu niedrig, denn die Strecke hätte sonst 0,9 bis 1,25 Kälber je weibliches Stück gebraucht. Gesucht: Defäkationsrate und Fehlerbereich der Zählung, Fortsetzung nach 1998.
 - Lebensdauer von Kanzeln und Drückjagdböcken; deutsche Werte zu Schussschneisen und Pirschwegen; Jagderfolg an Luderplätzen.
-- Gemessener Verbiss um Kirrungen; Wirkung von Äsungsflächen und Salzlecken auf Verbiss und Schäle.
-- Undichtigkeit von Zäunen, Verlagerung des Verbisses, Wirksamkeit von Verbissschutzmitteln in Prozent.
+- Gemessener Verbiss um Kirrungen (Suche ohne Fund); Wirkung von Äsungsflächen und Salzlecken auf Verbiss und Schäle.
+- Undichtigkeit von Zäunen, Verlagerung des Verbisses; Verbissschutzmittel: nur Herstellerangaben ohne Prozentwerte.
 - Recht in Thüringen: Grenzabstand für Ansitzeinrichtungen, Luderplätze, Wildäcker im Wald, Anfüttern am Saufang.
 - Steckbriefe Milner u. a. 2014 und Hunger und Herzog 2019 nachprüfen.
 
 ## Nach der Recherche zu Wildkameras (21.12.2026)
 
 - Streuung der Dichteschätzung nach Kamerazahl: Formel nur an zwei Eichpunkten belegt.
-- Um welchen Faktor eine Kirrung die Ereignisrate erhöht; Diebstahlquote; Wirkung der Höhenauflage auf den Erfassungsbereich.
-- Ergebnisse des Schalenwildmonitorings im Thüringer Wald (Universität Göttingen) sind nicht veröffentlicht gefunden.
+- Faktor der Kirrung auf die Ereignisrate: Peris u. a. 2019 und Ferreira-Rodríguez und Pombal 2019 beschaffen. Offen auch Diebstahlquote und Wirkung der Höhenauflage.
+- Schalenwildmonitoring im Thüringer Wald (Universität Göttingen): am 23.12.2026 nur Projektziele, keine Ergebnisse.
 - Recht: Rechte des Waldeigentümers gegenüber Kameras des Pächters oder Dritter; Kameras des Landesforstbetriebs.
 
 ## Nach der Recherche zu vier Betriebsthemen (21.12.2026)
@@ -697,15 +692,15 @@ Offenland: sieben Einträge unter `offenland/` (Überblick mit 37 Flächenarten 
 
 ## Nach der Recherche zu Bauwerken und Anlagen im Revier (21.12.2026)
 
-- Widersprüche: Neubaupreis eines Forstwegs (30 gegen 60–109 €/m); Lebensdauer einer Holzbrücke; Mindestmaße des Drahtschutzes gegen Biber; Annahme von Horstplattformen durch den Schwarzstorch.
-- Abgrenzung der Angaben zum Wegenetz von ThüringenForst (5.000 oder 11.100 km).
-- Nicht belegt: Bauzeiten fast aller Objekte; Preise und Lebensdauer der Erholungsausstattung; Brücken und Durchlässe nach Größe; Biber-Dammdrainage; Schussschneisen und Pirschwege; Kühlzelle.
+- Reiner Neubaupreis eines Forstwegs in Thüringen (30 €/m enthält Ausbau). Widersprüche: Mindestmaße des Drahtschutzes gegen Biber; Annahme von Horstplattformen durch den Schwarzstorch.
+- Wegenetz: 5.000 km gelten für den Landeswald, 11.100 km sehr wahrscheinlich für alle Besitzarten; Bestätigung der Landesforstanstalt fehlt.
+- Nicht belegt: Bauzeiten fast aller Objekte; Lebensdauer der Erholungsausstattung und Preise für Tafeln, Wegweiser und Türme (Bank und Schutzhütte sind belegt); Brücken und Durchlässe nach Größe; Biber-Dammdrainage; Schussschneisen und Pirschwege; Kühlzelle.
 - Abgleich von § 36 ThJG (Einwilligung für Hochsitze) mit der amtlichen Fassung.
 
 ## Nach der Recherche zum Jahreslauf (21.12.2026)
 
-- Widersprüche: Laufzeit des Waldbrandgefahrenindex; Leistungswerte je Person und je Maschine unter derselben Einheit; Startwert des Dauerwald-Turnus; Spanne beim Hecken-Stockhieb.
-- Nicht belegt: Mahdtermine im KULAP; Folgen der Waldbrandstufen; befahrbare Tage und Tauwettersperren; Zeitbedarf für Kulturpflege, Zaunkontrolle und Inventur; Wartezeit auf Unternehmer nach Kalamität; Auszahlungsdauer der Förderung; Setz- und Brunftzeiten nach Höhenlage.
+- Laufzeit des Waldbrandgefahrenindex in Thüringen seit 2022.
+- Nicht belegt: Mahdtermine im KULAP; Folgen der Waldbrandstufen; befahrbare Tage und Tauwettersperren; Zeitbedarf für Kulturpflege, Zaunkontrolle und Inventur; Wartezeit auf Unternehmer nach Kalamität; Auszahlungsdauer der Forstförderung (Anhalt nur aus der Naturschutzförderung: 114 Tage); Setz- und Brunftzeiten nach Höhenlage.
 
 ## Nach der Recherche zu Weidetieren (21.12.2026)
 
@@ -730,8 +725,9 @@ Sieben Einträge (Gesamtübersicht je Flächenart; Amphibien und Reptilien; Libe
 ## Nach der Lückenprüfung zu Niederwild und Raubwild (21.12.2026)
 
 - Fuchsbejagung und Bodenbrüter: Wirkung umstritten; britische Kontrollversuche nur sekundär belegt.
-- Wirkung des Thüringer Prädatorenmanagements im Auerhuhngebiet; Überlebensraten von Fuchs und Dachs; Dichten der kleinen Marder; Myxomatose, Räude und Staupe in Thüringen; Zuständigkeit für die Bisambekämpfung.
-- Rebhuhndichte: 0,22 gegen rund 0,39 Paare je 100 ha (verschiedene Jahre).
+- Wirkung des Prädatorenmanagements beim Auerhuhn: in Thüringen keine Messung gefunden, im Schwarzwald läuft sie bis 2028.
+- Gemessene Überlebensraten von Fuchs und Dachs (belegt ist nur der Zuwachs); Dichten von Mardern in geschlossenen Bergwäldern, von Iltis und Hermelin.
+- Myxomatose, Räude und Staupe in Thüringen; Zuständigkeit für die Bisambekämpfung.
 
 ## Nach dem Nachtrag zu den Praxisstimmen (21.12.2026, abends)
 
@@ -747,27 +743,28 @@ Sieben Einträge (Gesamtübersicht je Flächenart; Amphibien und Reptilien; Libe
 
 ## Nach der Lückenprüfung zum Jagdablauf (21.12.2026)
 
-- Stunden je Stück bei der Pirsch und nach Tageszeit, Wetter und Mond; Aufwand unter fünf Stück je km².
-- Kontrollierter Vergleich von Regiejagd, Pacht und Begehungsschein.
+- Stunden je Stück bei der Pirsch: nur neuseeländische Werte. Für den Ansitz fehlen Werte nach Tageszeit, Mond und Einrichtung sowie die Zeit bis zum ersten Anblick; für Damwild fehlt jeder Wert.
+- Aufwand unter fünf Stück je km²; kontrollierter Vergleich von Regiejagd, Pacht und Begehungsschein.
 - Zeitstudien zu Aufbrechen und Bergen; Fehlschuss- und Verwundungsraten je Schuss auf deutschen Drückjagden.
-- Verkehrssicherung bei Bewegungsjagden in Thüringen; Entgelte von ThüringenForst; Wirkung von Nachtsichttechnik auf die Strecke.
+- Verkehrssicherung bei Bewegungsjagden in Thüringen; Entgelte von ThüringenForst.
+- Wirkung von Nachtsichttechnik auf Strecke und Stunden je Stück: kein kontrollierter deutscher Vergleich gefunden.
 
 ## Nach der Recherche zu Besuchern im Wald (21.12.2026)
 
 - Thüringer Zählungen fehlen weitgehend (Hainich nur 2007 und 2008); die Abnahme der Besucher mit der Entfernung zum Parkplatz ist eine Annahme.
-- Vorname der Erstautorin eines Steckbriefs zur bayerischen Bevölkerungsbefragung.
 - Nicht belegt: Fluchtdistanz des Rehs in Mitteleuropa; Nachweis, dass Erholung den Verbiss erhöht; Zahl wilder Trails und Sanierungskosten; Müll je km Weg; Wirkung von Parkgebühren; Thüringer Gebühren für Veranstaltungen und Entgelte für Mountainbike-Strecken.
 
 ## Nach der Recherche zu Raumnutzung und Bewegung des Wilds (21.12.2026)
 
 - Form des Bewegungsmodells (vier Zustände, Zug zur Gebietsmitte, Abstand Einstand–Äsung) bleibt Annahme.
-- Fluchtdistanzen von Reh und Damwild; Rudelgrößen des Rotwilds nach Monat; Uhrzeit des Wechsels zwischen Einstand und Äsung; Telemetrie in Thüringen außer Rotwild; Nutzung von Suhle, Salzlecke und Wildacker.
+- Fluchtdistanz von Reh und Damwild (de Boer u. a. 2004) und Rudelgröße des Rotwilds nach Monat (Jędrzejewski u. a. 2006, Černe und Hafner 2015) von Hand beschaffen.
+- Uhrzeit des Wechsels zwischen Einstand und Äsung; Telemetrie in Thüringen außer Rotwild; Nutzung von Suhle, Salzlecke und Wildacker.
 
 ## Nach dem Umbau der Module Wirtschaft und Wild (22.12.2026)
 
 - Wirtschaft: Verteilung des Stockverkaufs auf Hiebsarten; Preis eines rotwildsicheren Zauns; Index je Erntefestmeter für Gebirgsharvester und Pferd.
-- Kennzahl `wi-streifgebiet-reh-sommer`: Die Untergrenze 137 ha ist ein Kerngebiet (in der Anmerkung vermerkt); Spanne berichtigen.
-- Dachs: Die Thüringer Strecke ist mit den Werten des Eintrags nicht nachhaltig; Widerspruch dort vermerken.
+- Kennzahl `wi-streifgebiet-reh-sommer`: Untergrenze 137 ha ist ein Kerngebiet; Spanne berichtigen.
+- Dachs: Mit dem gemessenen Zuwachs von 30–40 % ist die Thüringer Strecke tragbar, mit der Bestandsgleichung (r = 0,3, K = 1,2) nicht. Gleichung überarbeiten.
 - Modul: Steilanstieg des Verbisses über 20 Rehen je km², Referenzdichten für Dam- und Muffelwild, Ansitzerfolg ohne unabhängige Prüfung.
 
 ## Nach dem Umbau der Module Kern, Betrieb, Gelände und Ereignisse (22.12.2026)
@@ -789,9 +786,9 @@ Sieben Einträge (Gesamtübersicht je Flächenart; Amphibien und Reptilien; Libe
 
 ## Nach der Recherche zu Jagdarten (22.12.2026)
 
-- Entgelte für Jagdgäste im Landeswald; Treiberentschädigung; Unfälle nach Jagdart.
+- Entgelte für Jagdgäste im Landeswald; Treiberentschädigung; Unfälle nach Jagdart (veröffentlicht sind nur Gesamtzahlen).
 - Stundenaufwand für Bau- und Reizjagd; Annahme und Strecke je Kunstbau; Thüringer Baujagdanteil; Gefährdungszone von Schrot ohne Primärbeleg.
-- Fundstelle der Unterschätzung des Hasenbesatzes um 45 % im WILD-Bericht 2023 (S. 10 oder 11).
+- Unterschätzung des Hasenbesatzes um 45 %: Steckbrief nennt S. 10, Eintrag S. 11 des WILD-Berichts 2023; am Bericht angleichen.
 
 ## Nach dem Schließen der Preislücke im Wirtschaftsmodul (22.12.2026)
 
@@ -804,10 +801,10 @@ Sieben Einträge (Gesamtübersicht je Flächenart; Amphibien und Reptilien; Libe
 
 ## Nach den Jagdmodellen des Wildmoduls (22.12.2026)
 
-- Pirsch: Stunden je erlegtem Stück und Anblick je Stunde ohne Messung.
-- Gesellschaftsjagd: Strecke einer zweiten Jagd auf derselben Fläche; Dam- und Muffelwild in freier Wildbahn; Gesamtstunden je Jagd; Unfallraten je Jagd.
+- Pirsch: Messwerte nur aus Neuseeland (23 bis 46 Stunden je Hirsch); Mitteleuropa und der Vergleich mit dem Ansitz fehlen.
+- Gesellschaftsjagd: Strecke einer zweiten Jagd auf derselben Fläche (belegt ist nur, dass 45 Tage lang weniger Sauen erscheinen); Dam- und Muffelwild in freier Wildbahn; Gesamtstunden je Jagd; Unfallraten je Jagd.
 - Hundewirkung bei Reh und Rotwild: keine ursächliche Zahl.
-- Niederwild: Bezug der Dichtegrenzen 45 und 190 Hasen je km² (Frühjahr oder Herbst); Strecke je Schütze nach Besatz; Jagdzeit Rebhuhn und Gesellschaftsjagdzeit der Rehböcke als Kennzahlen anlegen.
+- Niederwild: Bezug der Dichtegrenzen 45 und 190 Hasen je km² (Frühjahr oder Herbst); Strecke je Schütze nach Besatz.
 - Abbruchgrund Wärme (über 12 °C) nur als Empfehlung aus zweiter Hand.
 
 ## Nach den Jagdkosten in Wirtschafts- und Betriebsmodul (22.12.2026)
@@ -895,9 +892,9 @@ Eingearbeitet: 28 Einträge zu Berufen und Rollen rund um Wald und Jagd; acht Be
 
 Offen:
 
-- Berufe, Forst: Zahl und Honorare freier Förster und Sachverständiger; Ablauf der Forstschutz-Bestätigung (das Verfahren legt die untere Forstbehörde fest); § 58 ThürWaldG amtlich gegenlesen; Medianentgelt der Forstwirte für Thüringen.
+- Berufe, Forst: Zahl und Honorare freier Förster und Sachverständiger; Ablauf der Forstschutz-Bestätigung (das Verfahren legt die untere Forstbehörde fest); Medianentgelt der Forstwirte für Thüringen.
 - Berufe, Unternehmer: Wartezeiten, Zahl der Betriebe und Marktstundensätze in Thüringen; Qualifikation für Seilkran; Provisionen im privaten Holzhandel; Vergütung der FBG-Geschäftsführung. Rückepferde: nur Schätzung „niedriger zweistelliger Bereich“ (2022).
-- Berufe, Jagd: Vergütung der Wildschadensschätzer; Zahl bestätigter Jagdaufseher; Wortlaut der ThürAPOJ 2016; Rechtsprechung zum Anhalterecht.
+- Berufe, Jagd: Vergütung der Wildschadensschätzer; Zahl bestätigter Jagdaufseher; Wortlaut der ThürAPOJ 2016; Entscheidung zum Anhalterecht von Jagdpächtern.
 - Berufe, Naturschutz: Zahl und tatsächliche Eingruppierung der Ranger; wer im Nationalpark Hainich die ordnungsrechtlichen Befugnisse ausübt; Zahl der Rissgutachter; Kartierkosten je Hektar Wald.
 - Berufe, Sonstiges: heutige Löhne der Schäfer und Fischwirte; Marktpreise für Waldgutachten.
 - Anteil der Beamten unter heutigen Revierleitern und ihre Besoldungsgruppen: aktueller Stellenplan der Landesforstanstalt.
@@ -965,6 +962,8 @@ Nachtrag zu älteren Abschnitten (23.12.2026): Erledigt sind die Umrechnung von 
 
 ## Stand älterer Abschnitte nach der Nachrecherche Holz, Verjüngung und Betrieb (23.12.2026)
 
+Geteilter Abschnitt: geändert sind nur die Zeilen zu Kirrmengen, Jagdpacht, Notweg und DBU Naturerbe.
+
 Die folgenden Listen ersetzen die offenen Punkte der genannten älteren Abschnitte.
 
 Preislücke im Wirtschaftsmodul (Artenzuordnung und RVR für Birke und Erle sind erledigt):
@@ -976,7 +975,7 @@ Jagdkosten:
 
 - Aufstellen eines gekauften Drückjagdbocks und Bauzeit einer Ansitzleiter.
 - Verpflegung und Personal je Gesellschaftsjagd; Verwertung der Strecke; Kosten einer Niederwild-Treibjagd.
-- Aktuelle Kanzelpreise; gemessene Haltbarkeit. Kirrmengen in Thüringen. Ergebnis der vierten Änderung der Jagdzeitenverordnung.
+- Aktuelle Kanzelpreise; gemessene Haltbarkeit. Kirrmengen in Thüringen (Vergleich Rheinland-Pfalz 66–173 kg je 100 ha). Ergebnis der vierten Änderung der Jagdzeitenverordnung.
 
 Fixkosten:
 
@@ -985,25 +984,26 @@ Fixkosten:
 
 Wald erben:
 
-- Jagdpachtpreise in Thüringen.
+- Erzielte Jagdpachtpreise in Thüringen (belegt ist der Reinertrag von sechs Genossenschaften, 1,04–7,78 €/ha).
 - Trefferquote ungeübter Waldbesitzer und eines einzelnen Kontrollgangs; fester Thüringer Rhythmus.
-- Maße von Waldparzellen in Thüringen (belegt nur Bayern und Sachsen); Urteil zum Notweg für die Holzabfuhr.
+- Maße von Waldparzellen in Thüringen (belegt nur Bayern und Sachsen); ein Urteil genau zum Notweg für die Holzabfuhr (zwei Urteile zu Waldgrundstücken sind ausgewertet).
 - Fläche mit ungeklärtem Eigentum: Abgrenzungen verschieden, amtliche Zahl fehlt.
 
 Stiftungswald:
 
 - Statistik zum Stiftungswald in Deutschland; Betriebszahlen einer Familienstiftung.
-- Gemessene Kosten von Wald ohne Nutzung; Grund der Abweichung 70.000 gegen 63.058 ha beim DBU Naturerbe.
+- Gemessene Kosten von Wald ohne Nutzung; Größe der fünf 2024 an den Bund zurückgegebenen Flächen des DBU Naturerbes.
 
 Verjüngung in Lücken und Betriebsmodul: Erledigt sind die Höhe auf Freiflächen, das Durchreichen der Option im Betriebsmodul, das Licht im kleinen Loch und der Umriss je Bestand.
 
 ## Nach der Berichtigung des Wirtschaftsmoduls (24.12.2026), offen
 
-- Unternehmerpreise der Holzernte in Thüringen nach Durchmesser. Im schwachen Nadelholz (20 cm) liegen Modell und Niedersachsen fast um den Faktor zwei auseinander (42 gegen 23 €/Fm).
-- Arbeitszeit für motormanuelle Ernte von Laubholz bis 35 cm Brusthöhendurchmesser: Belege zwischen 0,12 und 0,9 h/Efm.
+- Unternehmerpreise der Holzernte in Thüringen nach Durchmesser. Im schwachen Nadelholz (20 cm) rechnet das Modell mit 42 €/Fm. Vergaben und Richtpreise aus anderen Ländern liegen bei 19–30 €/Fm und stützen den niedersächsischen Wert (23). Vorschlag bis etwa 0,3 Fm Stückmasse: 28 €/Fm, Spanne 19–40. Für kleine Privathiebe fehlt ein Beleg.
+- Arbeitszeit für motormanuelle Ernte von Laubholz bis 35 cm Brusthöhendurchmesser: Belege zwischen 0,12 und 1,0 h/Efm, Mittel aus 86 Hieben 0,43 (zweite Hand). Es fehlt die Trennung nach Baumart und Durchmesser.
 - Üblicher Hiebsatz je ha, den Thüringer Privatwaldbetriebe über 100 ha der Berufsgenossenschaft melden.
-- Ausgebrachte Kirrmengen in Thüringen (bisher nur eine Befragung aus Bayern, 2012).
-- Einordnung von Lichtungen und Blößen bei der Grundsteuer (Wald, Geringstland oder Grünland).
+- Ausgebrachte Kirrmengen in Thüringen (bisher eine Befragung aus Bayern und eine Schätzung aus Rheinland-Pfalz).
+- Grundsteuer: Käfer-Kahlflächen bleiben Forstfläche (geklärt). Offen sind nur dauerhafte Lichtungen.
+- Förderung: Nachfolge der NALAP-Richtlinie, Neufassung von KWM PLUS, Verlängerung der bodenschonenden Holzernte über 2026 hinaus, neue Gebühren der Beförsterung ab 2027.
 - Im Modul umgesetzt und damit erledigt: Beitragsformel über 100 ha, Alterswertfaktoren 2019, Bewertungsfaktoren für Nichtwald, Jahresstunden je Arbeitskraft. Noch nicht umgesetzt: Übergabe von Nutzungssatz und Offenflächen aus dem Betriebsmodul.
 
 ## Nach der Neueichung von Käfer und Brandzahl (24.12.2026), offen
@@ -1017,7 +1017,7 @@ Verjüngung in Lücken und Betriebsmodul: Erledigt sind die Höhe auf Freifläch
 
 ## Nach der Berichtigung von Verbiss und Verjüngung (24.12.2026), offen
 
-- Zaunversuche gegen Leittriebverbiss: Mit den Verbissprozenten der Bundeswaldinventur wirkt Wild im Modell schwächer als in Zaunversuchen (Edellaub über 1,3 m nach fünf Jahren 0,68- statt 0,26-mal so viele wie im Zaun). Gesucht: Verbiss an Pflanzen unter 20 cm, Wilddichte an den Versuchsorten, Zaunpaare aus Thüringen.
+- Zaunversuche gegen Leittriebverbiss: teilweise geklärt. An den Versuchsorten der fünf Länder war der Verbiss viel höher als im Thüringer Mittel (Edellaub 59,6 gegen 27,1 %). Mit diesem Verbiss trifft das Modell das Edellaub über 1,3 m (0,22 gegen gemessen 0,26), nicht aber die Pflanzen ab 0,5 m. Buche und sonstiges Laub gehen im Versuch stärker zurück als gerechnet. Gesucht: Einzelflächen mit Verbiss je Jahr und Stückzahl je Höhenklasse.
 - Eiche nach Höhe: Über 50 cm ist die Eiche stärker verbissen als darunter (Thüringen 55,5 gegen 17,9 %, dort nur 146 Pflanzen; in allen fünf Nachbarländern dieselbe Richtung). Das Modell kennt nur einen Wert. Zu prüfen: Referenz je Höhenklasse für alle Arten.
 - Tanne und Lärche in Öffnungen: Faktoren gesetzt; die Inventur hat zu wenige Pflanzen.
 - Leere Lücken: 15 bis 49 % der Thüringer Punkte nach Öffnung tragen keine Pflanze ab 20 cm. Gesucht: Streuung zwischen Lücken nach Größe und Alter.
@@ -1029,8 +1029,9 @@ Verjüngung in Lücken und Betriebsmodul: Erledigt sind die Höhe auf Freifläch
 
 - Rehwild: Alle gefundenen Messungen des Zuwachses (45 bis 95 % der weiblichen Tiere) liegen unter der Verordnung (120 %). Gesucht: Messung bei 4 bis 8 Rehen je 100 ha im Mittelgebirgswald.
 - Unbemerkte Verluste: Nur etwa die Hälfte der gestorbenen markierten Rehe und Rothirsche lag auf der Strecke; das Wildmodul setzt solche Verluste auf null. Entscheidung und neue Eichung stehen aus.
-- Rotwild und Schwarzwild: gemessener Nettozuwachs in Deutschland (Bauling u. a. 2013, Stubbe u. a. 1989, Keuling u. a. 2013 beschaffen).
-- Zaunversuche gegen Leittriebverbiss: weiter ungelöst. Gesucht: Verbiss und Verschwinden von Pflanzen unter 20 cm, Zaunpaare aus Thüringen (Schulze u. a. 2014 von Hand laden).
+- Rotwild: In Deutschland keine Messung lebender Kälber gefunden. Ersatzwert aus Dänemark 0,60 bis 0,63 Kälber je weibliches Stück am 1. September (Verordnung 0,75). Verluste ohne Jagd sind nirgends getrennt.
+- Schwarzwild: gemessener Nettozuwachs in Deutschland fehlt weiter; Rechenwerte 117 und 204 %. Keuling u. a. 2013, Bauling u. a. 2013 und Stubbe u. a. 1989 beschaffen.
+- Zaunversuche gegen Leittriebverbiss: teilweise geklärt. Unter 20 cm fanden drei Arbeiten wenig Verbiss oder keinen gesicherten Zauneffekt; Winterverluste von Keimlingen bleiben offen, vor allem bei der Eiche. Thüringer Zaunpaare gibt es (12, 48 % weniger Bäumchen über 1,3 m, nicht gesichert). Schulze u. a. 2014 weiter von Hand laden.
 
 ## Nach der Auswertung von Schäden nach Relief (24.12.2026), offen
 

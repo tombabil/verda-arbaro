@@ -6,6 +6,9 @@ Das Format folgt [Keep a Changelog](https://keepachangelog.com/de/1.1.0/), die V
 
 ### Hinzugefügt
 
+- Wild: wählbare zweite Fassung „gemessener Zuwachs“ mit unbemerkten Verlusten (Reh 7,87 statt 5,51 je 100 ha, Kitzüberleben 0,73); die Vorgabe bleibt unverändert.
+- Nachrecherche Betrieb: Stand der Forstförderung 2026/2027 mit Haushaltsansätzen, Erntepreise im schwachen Nadelholz aus Vergaben, Reinerträge von sechs Thüringer Jagdgenossenschaften, Grundsteuer auf Käferflächen, Freigrenze gemeinnütziger Stiftungen; 43 Quellen, 48 Kennzahlen.
+- Nachrecherche Wild und Jagd: Zaunversuche mit dem Verbiss am Versuchsort nachgerechnet, dänischer Ersatzwert für den Kälberzuwachs, Schäle nach Stammdicke und Wertverlust, erste Messwerte zu Ansitz und Pirsch, drei Gerichtsbeschlüsse zum Wolf; 41 Quellen, 125 Kennzahlen.
 - Ältere offene Punkte abgeglichen und neu gefasst; gemeldete Eintragsfehler behoben; Altersaufbau, Vorrat und Zuwachs Thüringens nach Eigentumsart (BWI 2022), Wegebaukosten, Grunderwerbsteuersätze aller Länder, niedersächsisches Agrarstrukturgesetz und unabhängige Quellen zu Rewilding-Gebieten ergänzt.
 - Ältere offene Punkte gesichtet: Klimafaktor der Eiche an Einzelbäumen der Bundeswaldinventur eingeordnet (1,0 bleibt), Jagdwerte Sachsen-Anhalt berichtigt, Wildkatzendichte aus dem Hunsrück als Vergleich, veraltete offene Fragen in rund 25 Einträgen bereinigt.
 - Nachrecherche Natur: Mikrohabitate nach Baumart und Durchmesser aus 15.627 deutschen Bäumen, Rückkehr der Totholzkäfer zehn Jahre nach Anreicherung, Auerhuhnbestand 2026, Fördersätze des Vertragsnaturschutzes (bis Mai 2026), Bundeswerte 2025 für Gewässer, Quellen und Felsen, Staunässe bei junger Buche; 12 Quellen, 43 Kennzahlen.

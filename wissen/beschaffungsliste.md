@@ -19,7 +19,7 @@ Diese Liste nennt alle Werke, die für die Wissensbasis gebraucht werden, dem Pr
 
 ## Zählung
 
-**Werke gesamt: 805**, davon 263 mit Vorrang; 337 mit DOI, 83 mit ISBN, 102 mit freier Fassung.
+**Werke gesamt: 840**, davon 278 mit Vorrang; 346 mit DOI, 83 mit ISBN, 105 mit freier Fassung.
 
 | Abschnitt | Werke | davon Vorrang |
 |---|---:|---:|
@@ -27,37 +27,37 @@ Diese Liste nennt alle Werke, die für die Wissensbasis gebraucht werden, dem Pr
 | Wachstum, Ertrag, Standort und Relief | 32 | 4 |
 | Boden, Wasser und Kohlenstoff | 36 | 11 |
 | Störungen: Käfer, Sturm, Dürre, Klima | 43 | 14 |
-| Wild, Jagd, Verbiss und Schäle | 227 | 97 |
+| Wild, Jagd, Verbiss und Schäle | 254 | 109 |
 | Wolf, Luchs, Muffelwild und weitere Wildarten | 92 | 35 |
 | Vögel, Klanglandschaft und akustisches Monitoring | 22 | 3 |
 | Arten, Totholz, Naturschutz und Rewilding | 126 | 40 |
-| Recht, Betrieb, Ökonomie und Holzernte | 104 | 17 |
-| Amtliche Dokumente, Daten und Landesrecht | 76 | 32 |
+| Recht, Betrieb, Ökonomie und Holzernte | 108 | 18 |
+| Amtliche Dokumente, Daten und Landesrecht | 80 | 34 |
 
 | Nachweis | Werke |
 |---|---:|
-| verifiziert | 435 |
-| teilweise bestätigt | 268 |
-| unbestätigt | 102 |
+| verifiziert | 441 |
+| teilweise bestätigt | 296 |
+| unbestätigt | 103 |
 
 | Hindernis | Werke |
 |---|---:|
-| Bezahlschranke | 240 |
-| nur gedruckt | 153 |
-| frei, von Hand abrufbar | 234 |
-| nicht veröffentlicht | 46 |
-| Zugang ungeklärt | 132 |
+| Bezahlschranke | 246 |
+| nur gedruckt | 155 |
+| frei, von Hand abrufbar | 247 |
+| nicht veröffentlicht | 47 |
+| Zugang ungeklärt | 145 |
 
 | Typ | Werke |
 |---|---:|
-| amtlich | 117 |
-| bericht | 75 |
+| amtlich | 123 |
+| bericht | 80 |
 | buch | 87 |
 | buchkapitel | 20 |
 | datensatz | 19 |
-| dissertation | 19 |
-| sonstiges | 49 |
-| zeitschriftenartikel | 419 |
+| dissertation | 22 |
+| sonstiges | 50 |
+| zeitschriftenartikel | 439 |
 
 ## Legende
 
@@ -303,6 +303,10 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
 
 ### Wild, Jagd, Verbiss und Schäle
 
+- **Ahrens, M. (1994):** Untersuchungen zur Reproduktion beim Rotwild Cervus elaphus (L. 1758). *Beiträge zur Jagd- und Wildforschung* 19: 57–63.
+  Hindernis: nur gedruckt (Unter der üblichen Adresse bei Zobodat nicht vorhanden (404, 23.12.2026).). Wofür: Trächtigkeit nach Alter; Grundlage der deutschen Zuwachsannahmen von 60 bis 80 %.
+  Nachweis: teilweise bestätigt – Literaturverzeichnis von Eckhardt und Gärtner 2002, https://www.zobodat.at/pdf/Beitr-Jagd-Wildforschung_27_0157-0163.pdf.
+  Suche: `"Untersuchungen zur Reproduktion beim Rotwild Cervus elaphus (L. 1758)" Ahrens 1994` · Kennung: `ahrens-1994-reproduktion-rotwild`
 - **Baker, Philip J.; Harris, Stephen (2006):** Does culling reduce fox (Vulpes vulpes) density in commercial forests in Wales, UK? *European Journal of Wildlife Research* 52(2): 99–108.
   DOI [10.1007/s10344-005-0018-y](<https://doi.org/10.1007/s10344-005-0018-y>) · ISSN 1612-4642
   Hindernis: Bezahlschranke. Wofür: Einzige gezielte Studie zur Wirkung von Fuchsbejagung auf die Dichte in Wirtschaftswäldern (Forstbetrieb mit Fuchsbekämpfung vs. ohne): Dichtevergleich und Strecke je Fläche, direkt übertragbar auf das Spielszenario Waldrevier.
@@ -333,6 +337,11 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Hindernis: Bezahlschranke (Freie Fassung nicht gefunden; ResearchGate abgelehnt (23.12.2026).). Wofür: Einziger gefundener Vergleich zwischen stehenbleibendem und weitergehendem Beobachter; prüft za-sinn-bewegung.
   Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.4098/at.arch.01-21.
   Suche: `"Flight behaviour and observability in human-disturbed sika deer" Borkowski 2001` · Kennung: `borkowski-2001-sikahirsch-fluchtverhalten`
+- **Borowik, Tomasz; Wawrzyniak, Piotr; Jędrzejewska, Bogumiła (2016):** Red deer (Cervus elaphus) fertility and survival of young in a low-density population subject to predation and hunting. *Journal of Mammalogy* 97(6): 1671–1681.
+  DOI [10.1093/jmammal/gyw133](<https://doi.org/10.1093/jmammal/gyw133>)
+  Hindernis: frei, von Hand abrufbar (BioOne sperrt automatische Abrufe.). Wofür: Kälberüberleben und Nachwuchs je 100 weibliche Tiere bei geringer Dichte (laut Suchtext 73 % und 52).
+  Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.1093/jmammal/gyw133.
+  Suche: `"Red deer (Cervus elaphus) fertility and survival of young in a low-density population subject to predation and hunting"` · Kennung: `borowik-2016-rotwild-fertilitaet-ueberleben-polen`
 - **Brivio, Francesca; Grignolio, Stefano; Brogi, R.; Benazzi, M.; Bertolucci, Cristiano; Apollonio, Marco (2017):** An analysis of intrinsic and extrinsic factors affecting the activity of a nocturnal species: The wild boar. *Mammalian Biology* 84: 73–81.
   DOI [10.1016/j.mambio.2017.01.007](<https://doi.org/10.1016/j.mambio.2017.01.007>) · ISSN 1616-5047 · Fundort <https://doi.org/10.1016/j.mambio.2017.01.007>
   Hindernis: Bezahlschranke. Wofür: Telemetrie-Aktivität von Wildschweinen (Italien) gegen Temperatur, Niederschlag, Luftfeuchte, Tageslänge und Mondphase; laut Sekundärzitat mehr Aktivität in hellen Nächten – Gegenposition zu gordigiani-2021-mondlicht-wildschwein; Effektgrößen für den Tageswetter- und Mondfaktor Schwarzwild.
@@ -433,6 +442,10 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Nachweis: verifiziert – e-periodica (Inhaltsverzeichnis Bd. 140 und Metadaten) https://www.e-periodica.ch/digbib/view?pid=szf-003:1989:140::1353.
   Anmerkung: Titel ermittelt; einziger Eiberle-Beitrag zur Mortalität in Bd. 140 (daneben zwei Arbeiten mit A. Lanz zur Dispersion und Stichprobenerhebung des Verbisses).
   Suche: `"Über den Einfluss des Wildverbisses auf die Mortalität von jungen Waldbäumen in der oberen Montanstufe" Eiberle 1989` · Kennung: `eiberle-1989-verbiss-mortalitaet`
+- **Eidmann, F. E. (1952):** Wertminderung von Fichtenbeständen durch den Schälschaden des Rotwildes. *Forstarchiv* 23(4): 65–69.
+  Hindernis: nur gedruckt. Wofür: Primärer Bestandeswertverlust 8–28 % (Sauerland, Teutoburger Wald).
+  Nachweis: teilweise bestätigt – Literaturverzeichnis cermak-2004-schaele-morkov, S. 28.
+  Suche: `"Wertminderung von Fichtenbeständen durch den Schälschaden des Rotwildes" Eidmann 1952` · Kennung: `eidmann-1952-wertminderung-schaele`
 - **Fachhochschule Erfurt (Begleitung) mit Thüringer Infrastrukturministerium, Landesjagdverband Thüringen, ThüringenForst u. a. (2024):** Einsatz von Drohnentechnologie im Wildtiermanagement einschließlich Jagd in Thüringen (Handreichung, Stand 19.09.2024).
   Hindernis: Zugang ungeklärt (Die in Suchmaschinen gelistete Adresse https://fh-erfurt.de/fileadmin/Dokumente/Personen/LGF/Schoenfeld/Handreichung_Drohnen_Thueringen_20240919.pdf lieferte am 21.12.2026 Fehler 404.). Wofür: Gemeinsame Thüringer Haltung zum Drohneneinsatz bei Wildmonitoring und Bestandsermittlung (Abgrenzung Aufklärungsflug gegen jagdliche Unterstützung); einziger Thüringen-spezifischer Beleg zur Drohnenzählung.
   Nachweis: teilweise bestätigt – Nur Suchmaschinen-Auszug (Titel, Datum, Beteiligte) am 21.12.2026; Dokument selbst nicht geöffnet.
@@ -501,6 +514,10 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Hindernis: frei, von Hand abrufbar (Verlagsseite (Wiley) und Repositorien mit Cloudflare-Prüfung („Just a moment“); nicht umgangen). Wofür: Ob Infrarot- oder Weißlicht-Blitz Rotwild und Reh vergrämt und die Fangraten verändert (Bayerischer Wald); Beleg für Kamera-Scheu als Verzerrung. Zusätzlich: Einzige gefundene Messung, wie Rothirsch und Reh auf Weißlicht-, Infrarot- und No-Glow-Blitz reagieren und ob sich die Erfassungsrate ändert; Grundlage für die Spielregel zur Störung durch Wildkameras.
   Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.1002/rse2.150.
   Suche: `"The influence of camera trap flash type on the behavioural reactions and trapping rates of red deer and roe deer"` · Kennung: `henrich-2020-blitztyp-rotwild-reh`
+- **Heyninck, C. (2014):** Pertes en volume et en valeur d’épicéas adultes touchés par des dégâts de cervidés. *Forêt Wallonne* 132: 24–30.
+  Hindernis: Zugang ungeklärt. Wofür: Gemessener Volumen- und Wertverlust erwachsener geschälter Fichten.
+  Nachweis: teilweise bestätigt – Literaturverzeichnis candaele-2021-schaele-wallonien.
+  Suche: `"Pertes en volume et en valeur d’épicéas adultes touchés par des dégâts de cervidés" Heyninck 2014` · Kennung: `heyninck-2014-wertverlust-fichte`
 - **Jarnemo, Anders (2002):** Roe deer Capreolus capreolus fawns and mowing - mortality rates and countermeasures. *Wildlife Biology* 8(3): 211–218.
   DOI [10.2981/wlb.2002.035](<https://doi.org/10.2981/wlb.2002.035>) · Fundort <https://doi.org/10.2981/wlb.2002.035>
   Hindernis: frei, von Hand abrufbar (Zeitschrift frei zugänglich; Verlagsseite beim automatischen Abruf durch Zugangsprüfung gesperrt, nicht umgangen). Wofür: Primärbeleg für den Anteil vermähter Kitze (25–44 % des Jahreszuwachses, bisher nur sekundär über lfl-2020-wildtierrettung-maehtod) und die Wirkung von Plastiksack-Scheuchen.
@@ -553,6 +570,11 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Hindernis: frei, von Hand abrufbar (wie Truvé & Lemel 2003: automatischer Abruf gesperrt, von Hand prüfen). Wofür: Streifgebiete und Aktivität im Jahreslauf aus Skandinavien; Vergleich mit mitteleuropäischen Werten.
   Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.2981/wlb.2003.061.
   Suche: `"Variation in ranging and activity behaviour of European wild boar" Lemel 2003` · Kennung: `lemel-2003-wildschwein-streifgebiet-aktivitaet`
+- **Ligot, Gauthier; Gheysen, Thibaut; Perin, Jérôme; Candaele, Romain; de Coligny, François; Licoppe, Alain; Lejeune, Philippe (2023):** From the simulation of forest plantation dynamics to the quantification of bark-stripping damage by ungulates. *European Journal of Forest Research* 142(4): 899–916.
+  DOI [10.1007/s10342-023-01565-w](<https://doi.org/10.1007/s10342-023-01565-w>) · Fundort <https://link.springer.com/article/10.1007/s10342-023-01565-w> · freie Fassung <https://link.springer.com/content/pdf/10.1007/s10342-023-01565-w.pdf>
+  Hindernis: frei, von Hand abrufbar. Wofür: Vollständige Kostenfunktion nach Schälrate, Wuchsleistung und Zins.
+  Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.1007/s10342-023-01565-w.
+  Suche: `"From the simulation of forest plantation dynamics to the quantification of bark-stripping damage by ungulates"` · Kennung: `ligot-2023-ejfr-schaelkosten`
 - **Massei, Giovanna; Cowan, Dave P.; Coats, Julia (2021):** A Novel Method for Detecting Wild Boar Presence. *Human–Wildlife Interactions* 15(1).
   DOI [10.26077/168b-a33c](<https://doi.org/10.26077/168b-a33c>) · Fundort <https://digitalcommons.usu.edu/hwi/vol15/iss1/14> · freie Fassung <https://digitalcommons.usu.edu/hwi/vol15/iss1/14>
   Hindernis: frei, von Hand abrufbar (laut Verlagsseite CC BY 4.0; der PDF-Abruf wurde beim Prüfabruf mit 403 abgewiesen). Wofür: Einzige gefundene Feldprüfung eines Holzteer-Lockstoffs (Birkenteer) am Wildschwein mit Kamerafallen; Belegfrage zu Teer-Lockmitteln (Buchenholzteer) bei der Lockjagd auf Schwarzwild.
@@ -564,6 +586,11 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Hindernis: Bezahlschranke (OpenAlex: closed). Wofür: Artenspektrum und Verzehranteile an Jagdresten (Aufbruch) in Europa und weltweit, inkl. Mitteleuropa; Besucherwahrscheinlichkeiten für Luderplätze.
   Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.1111/ddi.12330.
   Suche: `"vertebrate scavenger communities subsidized by big game hunting"` · Kennung: `mateo-tomas-2015-aasfresser-jagdreste`
+- **Meier; u. a. (2025):** Hunter movement and habitat use affect observation rate of white-tailed deer (Odocoileus virginianus). *Wildlife Research* 52(4).
+  DOI [10.1071/WR24114](<https://doi.org/10.1071/WR24114>)
+  Hindernis: frei, von Hand abrufbar (Verlagsseite und Hochschulserver weisen automatische Abrufe ab (403).). Wofür: Sichtungen je Ansitz oder Pirschgang nach Gehtempo und Deckung; möglicher Ersatz für den Anblickfaktor der Pirsch.
+  Nachweis: teilweise bestätigt – https://doi.org/10.1071/WR24114.
+  Suche: `"Hunter movement and habitat use affect observation rate of white-tailed deer (Odocoileus virginianus)"` · Kennung: `meier-2025-jaegerbewegung-sichtungsrate`
 - **Moeller, Anna K.; Lukacs, Paul M.; Horne, Jon S. (2018):** Three novel methods to estimate abundance of unmarked animals using remote cameras. *Ecosphere* 9(8): e02331.
   DOI [10.1002/ecs2.2331](<https://doi.org/10.1002/ecs2.2331>) · ISSN 2150-8925 · Fundort <https://doi.org/10.1002/ecs2.2331> · freie Fassung <https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/ecs2.2331>
   Hindernis: frei, von Hand abrufbar (Verlagsseite (Wiley) und Repositorien mit Cloudflare-Prüfung („Just a moment“); nicht umgangen; CC BY laut OpenAlex; Dissertation der Erstautorin (ScholarWorks Montana) ebenfalls hinter Cloudflare). Wofür: Raum-Zeit-Modelle ohne Individualerkennung (space-to-event, time-to-event, instantaneous sampling): Annahmen, nötige Eingaben (Sichtfläche, Momentaufnahmen), Genauigkeit in Simulation und Feld (Wapiti).
@@ -627,6 +654,15 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Hindernis: Bezahlschranke (OpenAlex: closed). Wofür: Begutachtete Fassung des Zusammenhangs zwischen Aufbruch/Aas jagdbarer Säuger in der Seeadlernahrung und Bleivergiftung; Ergänzung zu krone-2010-seeadler-blei-schlussbericht.
   Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.1002/jwmg.440.
   Suche: `"The link between feeding ecology and lead poisoning in white-tailed eagles"` · Kennung: `nadjafzadeh-2013-seeadler-nahrung-blei`
+- **NatureScot (o. J.):** NatureScot Research Report 1311 – Tierschutzfragen beim Nachtabschuss mit Bildverstärker- und Wärmebildtechnik.
+  freie Fassung <https://www.nature.scot/doc/naturescot-research-report-1311-study-determine-deer-welfare-issues-relating-use-image-intensifying>
+  Hindernis: frei, von Hand abrufbar (Server weist automatische Abrufe ab (403); im Browser frei.). Wofür: Verwundungen und Schussabstände nachts mit Wärmebildtechnik im Vergleich zum Tag.
+  Nachweis: teilweise bestätigt – https://www.nature.scot/doc/naturescot-research-report-1311-study-determine-deer-welfare-issues-relating-use-image-intensifying.
+  Suche: `"NatureScot Research Report 1311 – Tierschutzfragen beim Nachtabschuss mit Bildverstärker- und Wärmebildtechnik"` · Kennung: `naturescot-rr1311-nachtabschuss-technik`
+- **NatureScot (o. J.):** NatureScot Research Report 1333.
+  Hindernis: frei, von Hand abrufbar (Server weist automatische Abrufe ab (403); im Browser frei.). Wofür: Personentage je erlegtem Hirsch in Schottland für Pirsch und Bergung (Suchmaschinentext: rund ein halber Tag je Stück).
+  Nachweis: teilweise bestätigt – Trefferliste einer Websuche vom 23.12.2026; Volltext nicht geöffnet.
+  Suche: `"NatureScot Research Report 1333"` · Kennung: `naturescot-rr1333-stunden-je-hirsch`
 - **Newsome, Thomas M.; Dellinger, Justin A.; Pavey, Chris R.; Ripple, William J.; Shores, Carolyn R.; Wirsing, Aaron J.; Dickman, Christopher R. (2015):** The ecological effects of providing resource subsidies to predators. *Global Ecology and Biogeography* 24(1): 1–11.
   DOI [10.1111/geb.12236](<https://doi.org/10.1111/geb.12236>) · ISSN 1466-822X · Fundort <https://doi.org/10.1111/geb.12236> · freie Fassung <https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/geb.12236>
   Hindernis: frei, von Hand abrufbar (OpenAlex: bronze (beim Verlag frei); automatischer Abruf HTTP 403 (Bot-Schutz), nicht umgangen). Wofür: Übersicht, wie Nahrungssubventionen (Luder, Aufbruch, Abfälle) Dichte und Verhalten von Prädatoren und deren Beutetiere verändern; Grundlage für Luderplatz-Wirkung auf Fuchs und Bodenbrüter.
@@ -663,6 +699,11 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Hindernis: frei, von Hand abrufbar (CC BY 4.0, aber Wiley-Seite verlangt eine Browserprüfung; nicht automatisch abrufbar). Wofür: Jägertagebücher (Ansitzstunden, Sichtungen und Erlegungen je Aufwand) über mehrere Jahre in zwei Wäldern; Verlauf von Sichtungen/Erlegungen je Stunde bei sinkendem Bestand, Tages- und Jahreszeit.
   Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.1002/wlb3.01660.
   Suche: `Pallemaerts 2026 "hunter-collected effort data" roe deer Belgium` · Kennung: `pallemaerts-2026-jaegeraufwand-reh-flandern`
+- **Peris, Albert; Closa-Sebastià, Francesc; Marco, Ignasi; Serrano, Emmanuel; Casas-Díaz, Encarna (2019):** Baiting improves wild boar population size estimates by camera trapping. *Mammalian Biology* 98: 28–35.
+  DOI [10.1016/j.mambio.2019.07.005](<https://doi.org/10.1016/j.mambio.2019.07.005>) · Fundort <https://doi.org/10.1016/j.mambio.2019.07.005>
+  Hindernis: Bezahlschranke (Verlag Elsevier, heute bei Springer; dort gesperrt, nicht abgerufen). Wofür: Um welchen Faktor Köder die Ereignisrate und die geschätzte Rottengröße beim Wildschwein erhöhen; ersetzt den fehlenden Kirrungsfaktor im Kameramodell.
+  Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.1016/j.mambio.2019.07.005.
+  Suche: `"Baiting improves wild boar population size estimates by camera trapping"` · Kennung: `peris-2019-koeder-wildschwein-kamera`
 - **Pfeffer, Sabine E.; Spitzer, Robert; Allen, Andrew M.; Hofmeester, Tim R.; Ericsson, Göran; Widemo, Fredrik; Singh, Navinder J.; Cromsigt, Joris P. G. M. (2018):** Pictures or pellets? Comparing camera trapping and dung counts as methods for estimating population densities of ungulates. *Remote Sensing in Ecology and Conservation* 4(2): 173–183.
   DOI [10.1002/rse2.67](<https://doi.org/10.1002/rse2.67>) · ISSN 2056-3485 · Fundort <https://doi.org/10.1002/rse2.67> · freie Fassung <https://zslpublications.onlinelibrary.wiley.com/doi/pdfdirect/10.1002/rse2.67>
   Hindernis: frei, von Hand abrufbar (Verlagsseite (Wiley) und Repositorien mit Cloudflare-Prüfung („Just a moment“); nicht umgangen; Manuskripte bei SLU Epsilon und WUR eDepot ebenfalls hinter Cloudflare). Wofür: Vergleich REM-Kameradichten mit Losungszählung für Reh, Rothirsch, Elch und Wildschwein (Schweden): Abweichung, Präzision, Aufwand; einzige Validierung an Reh und Rothirsch gegen Losung.
@@ -690,6 +731,11 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.3188/szf.2003.0314.
   Anmerkung: Zweite DOI bei e-periodica: 10.5169/seals-1098190.
   Suche: `"Mehrstufige Verjüngungskontrollen und Grenzwerte für die Verbissintensität" Rüegg Nigg 2003` · Kennung: `rueegg-2003-verjuengungskontrollen-grenzwerte`
+- **Schröder, W. (1976):** Zur Populationsökologie und zum Management des Rothirsches (Cervus elaphus L.): Dargestellt an einem Simulationsmodell und der Reproduktionsleistung des Rothirschbestandes im Harz.
+  Hindernis: Zugang ungeklärt. Wofür: Fruchtbarkeit nach Alter im Harz.
+  Nachweis: teilweise bestätigt – Literaturverzeichnis von Bauling und Rühe 2012, https://www.zobodat.at/pdf/Beitr-Jagd-Wildforschung_37_0273-0281.pdf.
+  Anmerkung: Habilitationsschrift.
+  Suche: `"Zur Populationsökologie und zum Management des Rothirsches (Cervus elaphus L.): Dargestellt an einem Simulationsmodell und der Reproduktionsleistung des Rothirschbestandes im Harz" Schröder 1976` · Kennung: `schroeder-1976-populationsoekologie-rothirsch-harz`
 - **Schulze, Ernst-Detlef; u. a. (2014):** Ungulate browsing causes species loss in deciduous forests independent of community dynamics and silvicultural management in Central and Southeastern Europe. *Annals of Forest Research*.
   DOI [10.15287/afr.2014.273](<https://doi.org/10.15287/afr.2014.273>)
   Hindernis: frei, von Hand abrufbar (Zeitschrift und Repositorium sperren automatische Abrufe; von Hand im Browser frei.). Wofür: Verbiss und Artenverlust in Thüringer Laubwäldern; möglicher Beitrag zum Widerspruch zwischen Zaunversuchen und Leittriebverbiss.
@@ -781,6 +827,11 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Hindernis: Bezahlschranke (Taylor & Francis; keine freie Fassung gefunden). Wofür: Funktionale Form Aufwand je gesehenem/erlegtem Hirsch gegen Wilddichte (nach Suchtreffer hyperbolisch, stärkste Änderung bei etwa 5–20 Stück/km²); Grundlage für eine Dichte-Aufwand-Kurve im Ansitzmodell.
   Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.1080/10871200304306.
   Suche: `"Effort and the Functional Response of Deer Hunters" Van Deelen Etter 2003` · Kennung: `van-deelen-etter-2003-aufwand-funktionale-reaktion-jaeger`
+- **Vasiliauskas, R.; Stenlid, J. (1998):** Discoloration following bark stripping wounds on Fraxinus excelsior. *European Journal of Forest Pathology* 28(6): 383–390.
+  DOI [10.1111/j.1439-0329.1998.tb01192.x](<https://doi.org/10.1111/j.1439-0329.1998.tb01192.x>)
+  Hindernis: Bezahlschranke. Wofür: Einzige gefundene Messung der Folgen von Schäle an Edellaubholz.
+  Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.1111/j.1439-0329.1998.tb01192.x.
+  Suche: `"Discoloration following bark stripping wounds on Fraxinus excelsior"` · Kennung: `vasiliauskas-stenlid-1998-esche-schaelwunden`
 - **Vereinigung der Wildbiologen und Jagdwissenschaftler Deutschlands (VWJD) (2026):** Wildtiere – zwischen Ideologie und Empirie. Wildbiologische Forschungsberichte 2026. Kessel. (Schriftenreihe der VWJD, Bd. 6).
   Hindernis: nur gedruckt (Verlagsausgabe; ein Eintrag bei ResearchGate wurde nicht abgerufen; ISBN nicht ermittelt). Wofür: Beitrag des Forstamts Oberhof (ThüringenForst) mit der TU Dresden zu Bewegungsjagden auf Rotwild (laut Suchausschnitt 205 auf Bewegungsjagden erlegte Kälber); einzige Spur zu einer Thüringer Messreihe der Strecke je Bewegungsjagd.
   Nachweis: teilweise bestätigt – Suchtreffer ResearchGate, https://www.researchgate.net/publication/402648343 (nicht geöffnet).
@@ -794,6 +845,11 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Hindernis: Zugang ungeklärt (Tagungsband der Tagung für die Jägerschaft 1999 (Bundesanstalt für alpenländische Landwirtschaft Gumpenstein); kein frei abrufbarer Volltext gefunden). Wofür: Österreichische Übersicht, ob Äsungsflächen Verbiss und Schäle mindern; Nahrungsmengen im Wald (Prossholz, Verbissgehölze) aus der Primärquelle statt nur sekundär.
   Nachweis: teilweise bestätigt – Literaturliste in Hettich & Hohmann 2014, FAWF Rheinland-Pfalz, S. 8: https://fawf.wald.rlp.de/index.php?eID=dumpFile&t=f&f=5075&token=30829128599f8ca5da41b5c5e4742949fd90c760.
   Suche: `Völk 1999 Äsungsflächen als Wildschadensprophylaxe Tagung für die Jägerschaft Gumpenstein` · Kennung: `voelk-1999-aesungsflaechen-wildschadensprophylaxe`
+- **Welch, David; Scott, David (2008):** An estimate of timber degrade in Sitka spruce due to bark stripping by deer in a Scottish plantation. *Forestry* 81: 489–497.
+  DOI [10.1093/forestry/cpn016](<https://doi.org/10.1093/forestry/cpn016>)
+  Hindernis: Zugang ungeklärt. Wofür: Gemessener Wertverlust in Prozent.
+  Nachweis: verifiziert – Metadatenseite im NERC Open Research Archive (eprint 5760).
+  Suche: `"An estimate of timber degrade in Sitka spruce due to bark stripping by deer in a Scottish plantation" Welch 2008` · Kennung: `welch-scott-2008-timber-degrade-sitka`
 - **Westekemper, Katharina; Reinecke, Horst; Signer, Johannes; Meißner, Marcus; Herzog, Sven; Balkenhol, Niko (2018):** Stay on trails – effects of human recreation on the spatiotemporal behavior of red deer Cervus elaphus in a German national park. *Wildlife Biology* 2018(1): 1–9.
   DOI [10.2981/wlb.00403](<https://doi.org/10.2981/wlb.00403>) · Fundort <https://doi.org/10.2981/wlb.00403>
   Hindernis: frei, von Hand abrufbar (Open Access (CC BY 4.0), Verlagsseite beim Abruf hinter Bot-Prüfung; im Browser frei). Wofür: Deutscher Nationalpark: Abstand des Rotwilds zu Wegen und zeitliche Verschiebung bei Besucherbetrieb; wichtigster deutscher Beleg für Wegemeidung im Wald.
@@ -1270,6 +1326,11 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Nachweis: teilweise bestätigt – https://www.traunstein.com/sites/default/files/marktbericht_wald.pdf (HTTP 404 am 21.12.2026).
   Anmerkung: Oberbayerische Verhältnisse; für Thüringen nur als Methodenvorbild.
   Suche: `Traunstein Gutachterausschuss "Marktbericht Wald" 2025` · Kennung: `gutachterausschuss-traunstein-2025-marktbericht-wald`
+- **HessenForst (2026):** Vergabeunterlagen zur Rahmenvereinbarung mechanisierte Holzernte (TED 364152-2026).
+  Fundort <https://ted.europa.eu/de/notice/-/detail/364152-2026>
+  Hindernis: Zugang ungeklärt (Unterlagen auf der Vergabeplattform, nicht abgerufen). Wofür: Preisblatt nach Durchmesserstufen für die Harvesterkosten im schwachen Holz.
+  Nachweis: teilweise bestätigt – Bekanntmachung gelesen.
+  Suche: `364152-2026 Holzernte HessenForst Preisblatt` · Kennung: `hessenforst-2026-vergabeunterlagen-364152`
 - **Lüthy, C. (1997):** Holzrücken mit Forwarder. *Wald und Holz*, Heft 4: 33–35.
   Hindernis: nur gedruckt (Schweizer Fachzeitschrift (Waldwirtschaft Schweiz), nicht online; Bibliothek). Wofür: Originalquelle der Korrekturfaktoren der Forwarderleistung nach mittlerer Rückeentfernung (100–1000 m), die über cremer-2008-infor-107-industrieholzbereitstellung (Tab. 39) nur aus zweiter Hand vorliegen; Grundlage des Zuschlags Rückeentfernung (sa-erntekosten-zuschlaege).
   Nachweis: teilweise bestätigt – Literaturverzeichnis Cremer 2008, INFOR-Projekt 107 https://www.papierindustrie.de/fileadmin/0002-PAPIERINDUSTRIE/07_Dateien/2_Extranet/06_INFOR/INFOR_107_Lang.pdf.
@@ -1408,6 +1469,11 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Hindernis: frei, von Hand abrufbar (Direktadresse führt auf einen Dienst mit Zugangsprüfung). Wofür: Begründung zu Personal, Beamtenanteil, Revierzahl und Abbauzielen der Anstaltsgründung.
   Nachweis: unbestätigt.
   Suche: `Thüringer Landtag Drucksache 5/2871 Reform der Forstverwaltung ThüringenForst` · Kennung: `tlt-2011-drs-5-2871-forstreform`
+- **Thüringer Landtag (2025):** Antwort der Landesregierung auf die Kleine Anfrage 8/1575 (Förderrichtlinie 2025 und Holzvermarktung durch ThüringenForst).
+  Fundort <https://parldok.thueringer-landtag.de/>
+  Hindernis: frei, von Hand abrufbar (Drucksachennummer der Antwort nicht gefunden (23.12.2026); über die Suche im Dokumentenportal). Wofür: Amtlicher Beleg für Zeitpunkt, Zahl und Größe der beendeten Verträge über 100 ha.
+  Nachweis: teilweise bestätigt – Anfrage im Dokumentenportal, Dokument 104258.
+  Suche: `Kleine Anfrage 8/1575` · Kennung: `tlt-2025-antwort-ka-8-1575`
 - **Thüringer Ministerium für Infrastruktur und Landwirtschaft (o. J.):** Richtlinie zur Förderung von Agrarumwelt- und Klimamaßnahmen, Maßnahmen des ökologischen Landbaus sowie Tierschutzmaßnahmen (KULAP 2022) samt Maßnahmenübersicht und Fördersätzen.
   Hindernis: frei, von Hand abrufbar (Landesseiten (wirtschaft.thueringen.de, infrastruktur-landwirtschaft.thueringen.de) zeigen automatisierten Abrufen eine Link11-Bot-Prüfung; die Förderdatenbank des Bundes einen Bot-Manager; beides nicht umgangen. Genauer amtlicher Titel und Datum nicht ermittelt.). Wofür: Fördersätze je ha und Jahr für Feuchtwiesenmahd, Biotopgrünland, Hutung und Ganzjahresweide in Thüringen – Einnahmeseite der Grünlandpflege im Spiel (Eintrag feuchtwiesen-und-hochstaudenfluren).
   Nachweis: teilweise bestätigt – Thüringer Landtag, Drucksache 7/7997 (2023), S. 2 nennt KULAP 2022 und die Maßnahme Ganzjahresweide (Steckbrief tlt-2023-drs-7-7997-kulap-ganzjahresweide).
@@ -1458,6 +1524,11 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Hindernis: nur gedruckt (Staatsanzeiger nicht frei online gefunden; Förderdatenbank des Bundes mit Bot-Prüfung (nicht umgangen)). Wofür: Fördersätze je ha für Teichpflege und extensive Karpfenteichwirtschaft (Nr. 4.2) für das Teichmodul der Simulation.
   Nachweis: verifiziert – Thüringer Landtag Drs. 8/2388, S. 1 (https://parldok.thueringer-landtag.de/ParlDok/dokument/104742) und Drs. 8/1334, S. 1.
   Suche: `"ThürFRL-EMFAF" Staatsanzeiger 42/2024 Aquakultur Fischwirtschaft Thüringen` · Kennung: `tmuenf-2024-thuerfrl-emfaf`
+- **Thüringer Ministerium für Umwelt, Energie, Naturschutz und Forsten (2026):** Nachfolge oder Verlängerung der NALAP-Richtlinie nach dem 31.05.2026.
+  Fundort <https://umwelt.thueringen.de/themen/natur-artenschutz/foerderung/>
+  Hindernis: frei, von Hand abrufbar (Server verlangt ein Captcha). Wofür: Ob der Vertragsnaturschutz 2027 im Spiel angeboten werden darf und mit welchen Sätzen.
+  Nachweis: teilweise bestätigt – Haushaltsplan 2026/2027 Epl. 09 S. 129–130 plant Mittel ein; eine Fassung ist nicht belegt.
+  Suche: `NALAP Richtlinie 2026 Thüringer Staatsanzeiger` · Kennung: `th-nalap-richtlinie-ab-2026`
 - **Thüringer Ministerium für Umwelt, Energie, Naturschutz und Forsten (TMUENF) (2026):** Hinweisschreiben zur Forstförderung 2026 vom 05.02.2026.
   Fundort <https://www.thueringenforst.de/>
   Hindernis: frei, von Hand abrufbar (Dokumentablage der Landesforstanstalt ist in der robots.txt für automatische Abrufe gesperrt (23.12.2026).). Wofür: Aufhebung der Stichtage 2026, Stand der Waldumweltmaßnahmen und verfügbare Mittel; prüft sa-foerderung-programmstand-2026.
@@ -1964,11 +2035,23 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Nachweis: unbestätigt.
   Anmerkung: Referentenentwurf des BMEL vom 13.07.2020, Verbändeanhörung bis 20.08.2020. Gefunden wurden Stellungnahmen u. a. von DJV, BDF, NABU, BBV und eine gemeinsame Verbändestellungnahme vom 18.12.2020, jedoch keine der AGDW; im Lobbyregister nur eine AGDW-Stellungnahme vom 03.12.2025 zur Wolfsnovelle.
   Suche: `AGDW Stellungnahme Bundesjagdgesetz Referentenentwurf 13.07.2020` · Kennung: `agdw-2020-stellungnahme-bjagdg`
+- **Ahrens, M. (1984):** Untersuchungen zur Reproduktion beim Schwarzwild. *Beiträge zur Jagd- und Wildforschung* 13: 231–243.
+  Hindernis: Zugang ungeklärt. Wofür: Ostdeutsche Vergleichswerte zur Fortpflanzung.
+  Nachweis: teilweise bestätigt – Literaturverzeichnis von Keuling u. a. 2014, https://www.biologie.uni-bonn.de/biob/de/biob/biob-ii/forschung/dr-joerg-bruen/medien/swmn_ab_final.pdf.
+  Suche: `"Untersuchungen zur Reproduktion beim Schwarzwild" Ahrens 1984` · Kennung: `ahrens-1984-reproduktion-schwarzwild`
 - **Ahrens, Manfred (2001):** Arbeit zur wildökologischen Lebensraumbewertung (Arbeitstitel).
   Hindernis: Zugang ungeklärt (Werk nicht ermittelt). Wofür: Äsungsangebot je Waldzustand und Bedarf je Schalenwildeinheit (Eberswalder Verfahren).
   Nachweis: unbestätigt.
   Anmerkung: Arbeitstitel nach bisheriger Angabe „Ahrens (2001)“. Gesucht in DNB (per=Ahrens mit Schalenwild/Lebensraum) und Websuche: keine Arbeit von 2001 zur Lebensraumbewertung gefunden; zitiert wird „Ahrens 2001“ nur zu Feldhasendichten. Möglicherweise gemeint: Ahrens, Dobias, Hofmann, Paustian (1998), Beiträge für Forstwirtschaft und Landschaftsökologie 32(4): 183–187 (Steckbrief ahrens-1998-lebensraumbewertung beruht nur auf der Zusammenfassung).
   Suche: `Ahrens 2001 wildökologische Lebensraumbewertung Schalenwild Eberswalde` · Kennung: `ahrens-2001-lebensraumbewertung`
+- **Akashi, N.; Terazawa, K. (2005):** Bark stripping damage to conifer plantations in relation to the abundance of sika deer in Hokkaido, Japan. *Forest Ecology and Management* 208: 77–83.
+  Hindernis: Bezahlschranke. Wofür: Dosis-Wirkung für Sikawild.
+  Nachweis: teilweise bestätigt – Literaturverzeichnis cukor-2019-sika-schaele-fichte.
+  Suche: `"Bark stripping damage to conifer plantations in relation to the abundance of sika deer in Hokkaido, Japan" Akashi 2005` · Kennung: `akashi-terazawa-2005-sika-schaele`
+- **Appelius, M. (1995):** Einflüsse auf die Populationsdynamik von weiblichen Schwarzwild-Frischlingen aus dem nördlichen Regierungsbezirk Braunschweig und dem Forstamt Saupark. Dissertation.
+  Hindernis: Zugang ungeklärt. Wofür: Beteiligung der Frischlingsbachen an der Vermehrung.
+  Nachweis: teilweise bestätigt – Literaturverzeichnis von Keuling u. a. 2014, https://www.biologie.uni-bonn.de/biob/de/biob/biob-ii/forschung/dr-joerg-bruen/medien/swmn_ab_final.pdf.
+  Suche: `"Einflüsse auf die Populationsdynamik von weiblichen Schwarzwild-Frischlingen aus dem nördlichen Regierungsbezirk Braunschweig und dem Forstamt Saupark" Appelius 1995` · Kennung: `appelius-1995-diss-schwarzwild-frischlinge`
 - **Arbeitsstelle Thüringische Dialektforschung, Universität Jena (Hrsg.) (o. J.):** Thüringisches Wörterbuch (6 Bände).
   Hindernis: nur gedruckt. Wofür: Belegte Wald-, Jagd- und Pilzwörter aus dem Südostthüringischen.
   Nachweis: teilweise bestätigt – Webseiten der Arbeitsstelle Thüringische Dialektforschung, Universität Jena.
@@ -2059,6 +2142,11 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Nachweis: unbestätigt – Literaturverzeichnis Linderoth et al. 2010 (Schwarzwildprojekt Böblingen), https://fortbildung-lazbw.lgl-bw.de/lazbw/webbasys/download/Shop/Schwarzwildprojekt_Boeblingen.pdf.
   Anmerkung: Vornamen nicht ermittelt.
   Suche: `Eisfeld Hahn 1998 "Raumnutzung und Ernährungsbasis von Schwarzwild"` · Kennung: `eisfeld-hahn-1998-raumnutzung-ernaehrung-schwarzwild`
+- **Elliger, A.; Linderoth, P.; Pegel, M.; Seitler, S. (2001):** Ergebnisse einer landesweiten Befragung zur Schwarzwildbewirtschaftung. *WFS-Mitteilungen*: 1–4.
+  Hindernis: Zugang ungeklärt (Im Netz nicht gefunden (eine Suche am 23.12.2026)). Wofür: Kirrmengen je 100 ha in Staats- und Privatjagden aus einer Befragung; bisher nur aus zweiter Hand (147 und 406 kg).
+  Nachweis: teilweise bestätigt – Literaturverzeichnis Hohmann und Huckschlag 2010 http://download.maisfakten.de/Feldmais_Kirrmais.pdf.
+  Anmerkung: WFS-Mitteilungen Nr. 4/2001, S. 1–4; Vornamen dort nur als Initialen.
+  Suche: `"Ergebnisse einer landesweiten Befragung zur Schwarzwildbewirtschaftung" WFS-Mitteilungen 4/2001` · Kennung: `elliger-2001-befragung-schwarzwildbewirtschaftung`
 - **Fabijanić, Nera (o. J.):** Utjecaj tehnike lova na razinu kortizola u krvnom serumu i fizikalne pokazatelje kakvoće mesa divlje svinje (Sus scrofa). Dissertation, Sveučilište u Zagrebu, Agronomski fakultet. Zagreb.
   Hindernis: Zugang ungeklärt (Nur Zusammenfassung frei; Repositorium und CroRIS mit Bot-Sperre, nicht umgangen). Wofür: Serum-Cortisol und Fleischqualität von 402 bzw. 373 Wildschweinen nach Drückjagd im Gatter, Drückjagd im offenen Revier und Einzeljagd (2018–2021).
   Nachweis: teilweise bestätigt – Zusammenfassung der Fakultät https://www.agr.unizg.hr/upload/nastava/doktorski_rad_sazetak_fabijanic_nera2.pdf.
@@ -2074,6 +2162,11 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Nachweis: teilweise bestätigt – Literaturliste im Vortrag Feifel, Wuchshüllen-Tagung Rottenburg 10.10.2023, Folie 19 https://www.hs-rottenburg.net/fileadmin/user_upload/Aktuelles/Meldungen/2023/wuchshuellentagung/.
   Anmerkung: Seitenzahlen und Vorname des Zweitautors nicht ermittelt; AFZ nicht bei Crossref.
   Suche: `Feifel Rumberg Hein 2023 "Ökobilanzielle Analyse von Verbissschutz" AFZ-DerWald 10/2023` · Kennung: `feifel-2023-oekobilanz-verbissschutz-zaeune`
+- **Ferreira-Rodríguez, Noé; Pombal, Manuel A. (2019):** Bait effectiveness in camera trap studies in the Iberian Peninsula. *Mammal Research* 64(2): 155–164.
+  DOI [10.1007/s13364-018-00414-1](<https://doi.org/10.1007/s13364-018-00414-1>) · Fundort <https://doi.org/10.1007/s13364-018-00414-1>
+  Hindernis: Bezahlschranke (Springer, für automatischen Abruf gesperrt). Wofür: Wirkung von Ködern auf die Ereignisrate je Tierart; Vergleichswert für Kirrungen und Lockmittel.
+  Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.1007/s13364-018-00414-1.
+  Suche: `"Bait effectiveness in camera trap studies in the Iberian Peninsula"` · Kennung: `ferreira-rodriguez-2019-koeder-kamerafallen`
 - **Georg-August-Universität Göttingen, Abteilung Wildtierwissenschaften (o. J.):** Göttinger Schalenwildmonitoring – Ergebnisberichte (Arbeitstitel).
   Hindernis: nicht veröffentlicht. Wofür: Schalenwilddichten aus systematischem Monitoring als Vergleich.
   Nachweis: unbestätigt.
@@ -2084,6 +2177,14 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Nachweis: teilweise bestätigt – Projektseite https://www.uni-goettingen.de/de/678194.html.
   Anmerkung: jahr null: laufendes Monitoring. Projektseite selbst als Steckbrief uni-goettingen-2026-schalenwildmonitoring-thueringer-wald vorhanden; die Ergebnisberichte fehlen.
   Suche: `Schalenwildmonitoring im Thüringer Wald Universität Göttingen Fotofallen Ergebnisse` · Kennung: `uni-goettingen-laufend-schalenwildmonitoring-thueringer-wald`
+- **Gethöffer, F.; Sodeikat, G.; Pohlmeyer, K. (2007):** Reproductive parameters of wild boar (Sus scrofa) in three different parts of Germany. *European Journal of Wildlife Research* 53: 287–297.
+  Hindernis: Bezahlschranke (Verlagsseite sperrt automatische Abrufe.). Wofür: Trächtigkeit und Fetenzahl in drei deutschen Gebieten, darunter die Eifel.
+  Nachweis: teilweise bestätigt – Literaturverzeichnis von Keuling u. a. 2014, https://www.biologie.uni-bonn.de/biob/de/biob/biob-ii/forschung/dr-joerg-bruen/medien/swmn_ab_final.pdf.
+  Suche: `"Reproductive parameters of wild boar (Sus scrofa) in three different parts of Germany" Gethöffer 2007` · Kennung: `gethoeffer-2007-reproduktion-wildschwein-drei-gebiete`
+- **Girompaire, L.; Ballon, P. (1992):** Conséquences de l’écorçage du cerf élaphe dans le massif des Vosges alsaciennes. *Revue Forestière Française*, Heft 6: 501–511.
+  Hindernis: Zugang ungeklärt. Wofür: Wundgrößen und gefährdetes Alter von Fichte, Kiefer und Douglasie.
+  Nachweis: teilweise bestätigt – Literaturverzeichnis cukor-2019-sika-schaele-fichte; gill-2000-deer-damage-economics, S. 7.
+  Suche: `"Conséquences de l’écorçage du cerf élaphe dans le massif des Vosges alsaciennes" Girompaire 1992` · Kennung: `girompaire-ballon-1992-vosges`
 - **Grunewald (2023):** Bachelorarbeit zur Eigenbewirtschaftung der Jagd durch Jagdgenossenschaften in Bayern (Titel nicht ermittelt).
   Hindernis: nicht veröffentlicht (Abschlussarbeit, nur über die Hochschule). Wofür: Kosten und Erträge bayerischer Genossenschafts-Regiejagden; Grundlage der Kostenaussage im HFR-Handbuch (FC-L02).
   Nachweis: teilweise bestätigt – Literaturverzeichnis von hfr-2026-handbuch-regiejagd.
@@ -2172,6 +2273,11 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Nachweis: teilweise bestätigt – Literaturverzeichnis von Clasen u. a. 2015 in Crossref https://api.crossref.org/works/10.1016/j.ecolmodel.2015.03.002 (Allg. Forst Z. 58, S. 1302).
   Anmerkung: Vorname aus DNB-Personendaten (Eckhard Kennel, LMU/TU München) erschlossen; Heft und Endseite nicht ermittelt. Eine Fassung aus dem Jahr 2000 wurde gesucht (DNB, Crossref, Websuche), aber nicht gefunden.
   Suche: `"Die Überlebensprognose" Kennel AFZ-DerWald 2003 Verbissbefunden` · Kennung: `kennel-2003-ueberlebensprognose`
+- **Keuling, O.; Stier, N. (2006):** Schwarzwild. Untersuchungen zu Raum- und Habitatnutzung des Schwarzwildes (Sus scrofa L. 1758) in Südwest-Mecklenburg.
+  Hindernis: Zugang ungeklärt (Fundort nicht ermittelt). Wofür: Kirrmenge laut Jagdpächtern (1.000 kg je 100 ha, bisher nur aus zweiter Hand).
+  Nachweis: teilweise bestätigt – Literaturverzeichnis Hohmann und Huckschlag 2010 http://download.maisfakten.de/Feldmais_Kirrmais.pdf.
+  Anmerkung: Verlag in der Vorlage nicht genannt.
+  Suche: `Keuling Stier 2006 Schwarzwild Raum- und Habitatnutzung Südwest-Mecklenburg` · Kennung: `keuling-stier-2006-schwarzwild-suedwest-mecklenburg`
 - **Keuling, Oliver; Stier, Norman; Roth, Mechthild (2008):** How does hunting influence activity and spatial usage in wild boar Sus scrofa L.? *European Journal of Wildlife Research* 54(4): 729–737.
   DOI [10.1007/s10344-008-0204-9](<https://doi.org/10.1007/s10344-008-0204-9>) · Fundort <https://doi.org/10.1007/s10344-008-0204-9>
   Hindernis: Bezahlschranke (Springer). Wofür: Aktivität und Raumnutzung von Wildschweinen unter Jagddruck.
@@ -2366,6 +2472,10 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Nachweis: teilweise bestätigt – Rezensionen in J. Wildl. Manage. (doi 10.2307/3800756) und J. Appl. Ecol. (doi 10.2307/2401889) über Crossref.
   Anmerkung: Band 7 nach geläufigem Zitat; Heft und Seiten nicht geprüft.
   Suche: `Strandgaard 1972 "roe deer population at Kalø" Danish Review of Game Biology` · Kennung: `strandgaard-1972-reh-kaloe-bestand`
+- **Szukiel, E. (1978):** Relation between the extent of bark peeling, red deer (Cervus elaphus) density and the estimated carrying capacity of a forest. *Sylwan* 122(10): 37–43.
+  Hindernis: Zugang ungeklärt. Wofür: Dosis-Wirkung in polnischen Wäldern.
+  Nachweis: teilweise bestätigt – Literaturverzeichnis cermak-2004-schaele-morkov, S. 28.
+  Suche: `"Relation between the extent of bark peeling, red deer (Cervus elaphus) density and the estimated carrying capacity of a forest" Szukiel 1978` · Kennung: `szukiel-1978-schaele-rotwilddichte`
 - **Sächsische Landesanstalt für Forsten (LAF) (o. J.):** Modifiziertes Kontrollzaunverfahren. S. 19 S.
   Hindernis: nur gedruckt (ohne Jahr; Anleitung der aufgelösten Landesanstalt, online nicht gefunden). Wofür: Sächsische Arbeitsanleitung für Kontrollzäune mit Arbeitszeit (3–4 Personen, ½ Tag) und Aufnahmeschema; Primärbeleg für die bisher nur sekundär belegte Aufwandsangabe.
   Nachweis: teilweise bestätigt – Literaturangabe [2] in Ullrich & Martens, Weiserflächen machen den Wildeinfluss sichtbar, https://www.sbs.sachsen.de/download/sbs/43_WeiserflaechenMachenWildeinflussSichtbar.pdf.
@@ -2386,6 +2496,10 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Hindernis: Bezahlschranke. Wofür: Wundkanalgröße (CT) und Fluchtstrecken von 34 Stück Schalenwild aus Deutschland; ergänzt die Fluchtstreckenmodelle (Stokke 2018) um deutsche Messwerte.
   Nachweis: verifiziert – Crossref, https://api.crossref.org/works/10.1016/j.scitotenv.2012.10.084.
   Suche: `Trinogga Fritsch Hofer Krone 2013 lead-free bullets wound size morphology` · Kennung: `trinogga-2013-bleifrei-wundgroesse`
+- **Trisl, O.; Wode, L.; Akça, A. (1999):** Sechs Jahre Schälschadeninventuren im Niedersächsischen Forstamt Winnefeld. *Forst und Holz* 54(14): 425–428.
+  Hindernis: Zugang ungeklärt. Wofür: Beziehung Rotwildstrecke zu Schälrate in Deutschland; gefährdete Alter.
+  Nachweis: teilweise bestätigt – Literaturverzeichnis cermak-2004-schaele-morkov, S. 28; candaele-2021-schaele-wallonien.
+  Suche: `"Sechs Jahre Schälschadeninventuren im Niedersächsischen Forstamt Winnefeld" Trisl 1999` · Kennung: `trisl-1999-sechs-jahre-schaelinventur`
 - **Trisl, Oliver (1998):** Untersuchungen zur Entwicklung eines optimalen Stichprobenverfahrens für die langfristige Beobachtung der Schälschadensituation mit einem Fotoschlüssel zur Altersklassifikation von Schälschäden an Fichte und Buche. Dissertation. Göttingen; Braunschweig: Hainholz. (Hainholz Forstwissenschaften, Bd. 3).
   ISBN 978-3-932622-11-3 · DNB <https://d-nb.info/954247957>
   Hindernis: nur gedruckt (Buchausgabe, keine Online-Fassung gefunden). Wofür: Stichprobenverfahren und Altersansprache von Schälschäden an Fichte und Buche (Grundlage für Neuschäle-Inventuren).
@@ -2412,6 +2526,10 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Hindernis: Bezahlschranke. Wofür: Trefferlagen und Anteil mehrfach getroffener Stücke an Wildkörpern beim Wildhändler (unabhängig von Selbstangaben der Jäger); Kalibrierung der Trefferlagen-Verteilung im Spiel.
   Nachweis: verifiziert – Crossref, https://api.crossref.org/works?query.bibliographic=Urquhart+McKendrick+permanent+wound+tracts.
   Suche: `Urquhart McKendrick 2003 "permanent wound tracts" culled wild red deer Scotland Veterinary Record` · Kennung: `urquhart-mckendrick-2003-wundkanaele-rotwild`
+- **Vasiliauskas, R. (1998):** Patterns of wounding and decay in stems of Quercus robur due to bark peeling. *Scandinavian Journal of Forest Research* 13: 437–441.
+  Hindernis: Bezahlschranke. Wofür: Fäule nach Schäle an Eiche; bisher kein Wert.
+  Nachweis: teilweise bestätigt – Literaturverzeichnis cukor-2019-sika-schaele-fichte.
+  Suche: `"Patterns of wounding and decay in stems of Quercus robur due to bark peeling" Vasiliauskas 1998` · Kennung: `vasiliauskas-1998-eiche-schaelwunden`
 - **Vassant, J. (1994):** L'agrainage dissuasif: résultats d'expériences. *Bulletin Mensuel de l'Office National de la Chasse* 191: 101–105.
   Hindernis: nur gedruckt (kein Online-Nachweis gesucht/gefunden; Sonderheft). Wofür: Primärquelle der französischen Ablenkfütterungsversuche (Bedingungen: Dichte, Abstand, Zeitraum).
   Nachweis: unbestätigt – Literaturverzeichnis Linderoth et al. 2010, https://fortbildung-lazbw.lgl-bw.de/lazbw/webbasys/download/Shop/Schwarzwildprojekt_Boeblingen.pdf.
@@ -3051,6 +3169,11 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
 
 ## 10. Recht, Betrieb, Ökonomie und Holzernte
 
+- **Bacher-Winterhalter, M. (2004):** Optimierungsmöglichkeiten und Restriktionen eines mechanisierten Holzerntesystems bei der Umsetzung moderner Waldbaukonzepte am Beispiel des Südschwarzwaldes. Dissertation.
+  Hindernis: Zugang ungeklärt (Fundort nicht geprüft). Wofür: Leistung und Kosten motormanueller Ernte aus 86 Hieben, möglichst nach Baumart und Stückmasse.
+  Nachweis: teilweise bestätigt – Literaturverzeichnis des BestHarvest-Schlussberichts (KWF 2022) https://kwf2020.kwf-online.de/wp-content/uploads/2022/04/Abschlussbericht-BestHarvest-2022-02-28.pdf.
+  Anmerkung: Dissertation, Universität Freiburg im Breisgau.
+  Suche: `Bacher-Winterhalter 2004 Dissertation Freiburg Holzerntesystem Südschwarzwald` · Kennung: `bacher-winterhalter-2004-mechanisierte-holzernte-suedschwarzwald`
 - **Bayerisches Staatsministerium für Ernährung, Landwirtschaft und Forsten (2022):** Holzmarktbericht zum IV. Quartal 2021 und zum I. Quartal 2022 in Bayern.
   Hindernis: Zugang ungeklärt (Unter https://www.stmelf.bayern.de/mam/cms01/wald/holz/dateien/quartal4_2021.pdf bzw. quartal1_2022.pdf am 21.12.2026 nicht vorhanden (404); ob die Reihe nach Quartal II 2021 fortgeführt wurde, ist offen). Wofür: Amtliche bayerische Preisspannen Fichte/Kiefer/Papierholz für Januar 2022 (Faktencheck FC-AA32).
   Nachweis: unbestätigt.
@@ -3253,6 +3376,10 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Hindernis: nicht veröffentlicht (Im veröffentlichten Handbuch nicht abgedruckt; interne Anlage). Wofür: Kostensätze je Laufmeter für Instandsetzung nach Wegezustand; würde die Lücke zwischen Zustandsklassen (KWF-Merkblatt 26) und Kosten schließen.
   Nachweis: teilweise bestätigt – Handbuch Walderschließung 1.2, S. 38–39 (https://lms.wald.rlp.de/pluginfile.php/9097/mod_resource/content/1/20220826_Handbuch_Walderschlie%C3%9Fung_1.2_freigegeben.pdf).
   Suche: `Landesforsten Rheinland-Pfalz Handbuch Walderschließung Anlage 2 Standardkostensätze` · Kennung: `landesforsten-rlp-2022-standardkostensaetze-wege`
+- **Landgericht Erfurt; Thüringer Oberlandesgericht (o. J.):** Schadensersatzverfahren der Sägeindustrie gegen den Freistaat Thüringen wegen gemeinsamer Holzvermarktung (Entscheidungen LG Erfurt und Thüringer OLG).
+  Hindernis: nicht veröffentlicht (In zwei Rechtsdatenbanken und per Websuche keine Entscheidung und kein Aktenzeichen gefunden). Wofür: Stand und Ausgang des Thüringer Verfahrens.
+  Nachweis: teilweise bestätigt – Suchauszüge der Fachpresse, https://www.topagrar.com/jagd-und-wald/news/verfahren-wegen-gebuendelter-holz-vermarktung-in-thueringen-13374824.html (nicht gelesen, Server gesperrt).
+  Suche: `LG Erfurt Kartellschadensersatz Rundholz Freistaat Thüringen Ausgleichsgesellschaft Sägeindustrie` · Kennung: `lg-erfurt-holzvermarktung-schadensersatz`
 - **Landtag Brandenburg; Ministerium für Landwirtschaft, Umwelt und Klimaschutz Brandenburg (Antwort) (2022):** Antwort der Landesregierung auf eine Kleine Anfrage zu Holzdiebstahl in Brandenburgs Wäldern (7. Wahlperiode).
   Hindernis: Zugang ungeklärt (Drucksachennummer nicht ermittelt; in Suchmaschinen nicht auffindbar, nur aus Pressebericht bekannt). Wofür: Polizeiliche Fallzahl (laut Presse 74 Fälle 2021) und Schadenssumme (über 65.000 €) für Holzdiebstahl in einem ostdeutschen Flächenland; Vergleichswert für das Ereignis Holzdiebstahl in alltag/walddelikte-fallzahlen.md.
   Nachweis: unbestätigt.
@@ -3348,6 +3475,11 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Nachweis: unbestätigt.
   Anmerkung: Arbeitstitel. Websuche nach Entgeltordnung/Entgeltverzeichnis von ThüringenForst ohne Treffer (nur NRW, Sachsen, BW). Ggf. beim Forstamt oder in der Zentrale Erfurt erfragen.
   Suche: `ThüringenForst Entgelte Betreuung Privatwald Körperschaftswald Entgeltordnung` · Kennung: `thueringenforst-laufend-entgelte-betreuung`
+- **Thüringer Finanzministerium (o. J.):** Bestimmung der Thüringer Stelle für die amtliche Anerkennung von Betriebsgutachten nach § 68 Abs. 3 EStDV.
+  Hindernis: Zugang ungeklärt (Weder Fundstelle noch Titel bekannt; Auskunft beim Finanzministerium oder bei den Forstsachverständigen im Finanzamt Erfurt). Wofür: Wer in Thüringen Betriebsgutachten und Betriebswerke steuerlich anerkennt.
+  Nachweis: unbestätigt – § 68 Abs. 3 EStDV: Das Land bestimmt die Stelle.
+  Anmerkung: Arbeitstitel; ob es einen veröffentlichten Erlass gibt, ist offen.
+  Suche: `Thüringen Anerkennung Betriebsgutachten Betriebswerk § 68 Abs. 3 EStDV Forstsachverständige Finanzamt Erfurt` · Kennung: `thueringen-estdv-68-anerkennungsstelle`
 - **Verlag C. H. Beck (Hrsg.) (2015):** Erbs/Kohlhaas, Strafrechtliche Nebengesetze, Kommentierung zu § 22 BJagdG (Metzger).
   Hindernis: Bezahlschranke (Loseblattwerk und Datenbank, kostenpflichtig). Wofür: Dauer des Elterntierschutzes beim Rehwild im September und Oktober.
   Nachweis: teilweise bestätigt – Zitiert in OLG Hamm, Beschluss vom 9.6.2015, 5 RVs 64/15 (201. Ergänzungslieferung, Januar 2015).
@@ -3722,6 +3854,11 @@ Diese Werke und Dokumente sind öffentlich, liegen aber hinter einer Zugangsprü
   Hindernis: frei, von Hand abrufbar (Laut Crossref unter CC BY-NC-ND 4.0 frei; die Verlagsplattform (Wiley) verweigerte den automatischen Abruf (HTTP 403).). Wofür: Begutachtete Endfassung prüfen; gelesen ist bisher nur die Vorabfassung (cerri-2022-mond-bewoelkung-rehwildunfaelle). Ziel: Zahlen zur Stärke des Mond-Bewölkungs-Effekts.
   Nachweis: verifiziert – Crossref-Metadaten https://api.crossref.org/works/10.1111/1365-2664.14432.
   Suche: `"Accounting for cloud cover and circannual variation puts the effect of lunar phase" Journal of Applied Ecology 2023` · Kennung: `cerri-2023-mond-bewoelkung-rehwildunfaelle`
+- **Comte, S.; Thomas, E.; Bengsen, A. J.; Bennett, A.; Davis, N. E.; Brown, D.; Forsyth, D. M. (2023):** Cost-effectiveness of volunteer and contract ground-based shooting of sambar deer in Australia. *Wildlife Research*.
+  DOI [10.1071/WR22030](<https://doi.org/10.1071/WR22030>)
+  Hindernis: frei, von Hand abrufbar (Verlagsseite weist automatische Abrufe ab (403)). Wofür: Stunden je Stück mit und ohne Wärmebildtechnik; einziger gefundener Stundenwert nach Technik.
+  Nachweis: teilweise bestätigt – Titelangaben der Verlagsseite; DOI nicht gesondert geprüft.
+  Suche: `"Cost-effectiveness of volunteer and contract ground-based shooting of sambar deer in Australia"` · Kennung: `comte-2023-sambar-abschuss-aufwand`
 - **Conraths, Franz J.; Deplazes, Peter (2015):** Echinococcus multilocularis: Epidemiology, surveillance and state-of-the-art diagnostics from a veterinary public health perspective. *Veterinary Parasitology* 213(3–4): 149–161.
   DOI [10.1016/j.vetpar.2015.07.027](<https://doi.org/10.1016/j.vetpar.2015.07.027>) · ISSN 0304-4017
   Hindernis: frei, von Hand abrufbar (Laut Crossref unter CC BY-NC-ND frei; die Verlagsseite verweigerte den automatischen Abruf (HTTP 403), in Europe PMC kein Volltext). Wofür: Übersicht über Befallsraten des Fuchsbandwurms in Deutschland und Mitteleuropa, Zusammenhang mit Fuchsdichte und Bekämpfung (Köder statt Jagd) – ergänzt die Thüringer Reihe von Staubach et al. 2011.
@@ -3759,6 +3896,10 @@ Diese Werke und Dokumente sind öffentlich, liegen aber hinter einer Zugangsprü
   Hindernis: frei, von Hand abrufbar (Open Access (CC BY 4.0), Verlagsseite beim automatischen Abruf hinter einer Browserprüfung). Wofür: Einzige Quelle für Genauigkeitswerte von SpeciesNet (Google), das im Repository selbst keine Werte nennt.
   Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.1049/cvi2.12318.
   Suche: `"To crop or not to crop" camera trap Gadot 2024 IET Computer Vision` · Kennung: `gadot-2024-speciesnet-crop-classification`
+- **Gethöffer, F. (2005):** Reproduktionsparameter und Saisonalität der Fortpflanzung des Wildschweins (Sus scrofa) in drei Untersuchungsgebieten Deutschlands. Dissertation.
+  Hindernis: frei, von Hand abrufbar (Hochschulserver sperrt automatische Abrufe; freie Fassung nicht geprüft.). Wofür: Rohwerte zur Fortpflanzung nach Alter und Gebiet.
+  Nachweis: teilweise bestätigt – Literaturverzeichnis von Keuling u. a. 2014, https://www.biologie.uni-bonn.de/biob/de/biob/biob-ii/forschung/dr-joerg-bruen/medien/swmn_ab_final.pdf.
+  Suche: `"Reproduktionsparameter und Saisonalität der Fortpflanzung des Wildschweins (Sus scrofa) in drei Untersuchungsgebieten Deutschlands" Gethöffer 2005` · Kennung: `gethoeffer-2005-diss-reproduktion-wildschwein`
 - **Hofmeester, Tim R.; Rowcliffe, J. Marcus; Jansen, Patrick A. (2017):** A simple method for estimating the effective detection distance of camera traps. *Remote Sensing in Ecology and Conservation* 3(2): 81–89.
   DOI [10.1002/rse2.25](<https://doi.org/10.1002/rse2.25>) · ISSN 2056-3485 · Fundort <https://doi.org/10.1002/rse2.25> · freie Fassung <https://zslpublications.onlinelibrary.wiley.com/doi/pdfdirect/10.1002/rse2.25>
   Hindernis: frei, von Hand abrufbar (Verlagsseite (Wiley) und Repositorien mit Cloudflare-Prüfung („Just a moment“); nicht umgangen; Fassung bei WUR ebenfalls hinter Cloudflare). Wofür: Wirksame Erfassungsdistanz je Art in Abhängigkeit von Körpergröße und Lebensraum (Zahlenwerte für Auslöseweite), für die Spielregel Kameraradius je Wildart.
@@ -3797,6 +3938,11 @@ Diese Werke und Dokumente sind öffentlich, liegen aber hinter einer Zugangsprü
   Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.1007/s10342-014-0834-2.
   Anmerkung: Freie Fassung laut Suchmaschinentreffer als Verlags-PDF bei RERO DOC; nicht selbst geöffnet.
   Suche: `"Browsing regime and growth response of Abies alba saplings planted along light gradients" Kupferschmid 2015` · Kennung: `kupferschmid-2015-tanne-lichtgradient`
+- **LANUV Nordrhein-Westfalen (o. J.):** Waldentwicklung und Nahrungspräferenzen des Damwildes.
+  freie Fassung <https://www.lanuv.nrw.de/fileadmin/lanuv/natur/jagd/Waldentwicklung_und_Nahrugspr%C3%A4ferenzen_des_Damwildes.pdf>
+  Hindernis: frei, von Hand abrufbar. Wofür: Mögliche Mengenangaben zu Damwildschäle.
+  Nachweis: teilweise bestätigt – Suchmaschinentreffer; Server antwortete beim Abruf nicht.
+  Suche: `"Waldentwicklung und Nahrungspräferenzen des Damwildes" LANUV Nordrhein-Westfalen None` · Kennung: `lanuv-damwild-waldentwicklung-nahrung`
 - **MacKenzie, Darryl I.; Nichols, James D.; Lachman, Gideon B.; Droege, Sam; Royle, J. Andrew; Langtimm, Catherine A. (2002):** Estimating site occupancy rates when detection probabilities are less than one. *Ecology* 83(8): 2248–2255.
   DOI [10.1890/0012-9658(2002)083\[2248:ESORWD\]2.0.CO;2](<https://doi.org/10.1890/0012-9658(2002)083[2248:ESORWD]2.0.CO;2>) · ISSN 0012-9658 · Fundort <https://doi.org/10.1890/0012-9658(2002)083[2248:ESORWD]2.0.CO;2>
   Hindernis: frei, von Hand abrufbar (Verlag (Wiley/ESA) hinter Cloudflare; eine archivierte USGS-Kopie existiert nur in einem Webarchiv und wurde als Spiegel nicht genutzt). Wofür: Grundlage der Besetzungsmodelle (Occupancy): Anteil besetzter Standorte bei unvollständiger Erfassung; Annahmen und Grenzen gegenüber Dichteschätzungen.
@@ -3865,6 +4011,11 @@ Diese Werke und Dokumente sind öffentlich, liegen aber hinter einer Zugangsprü
   Hindernis: frei, von Hand abrufbar (Open Access (CC BY 3.0 laut Crossref); Verlagsseite beim automatischen Abruf durch Zugangsprüfung gesperrt, nicht umgangen). Wofür: Setzzeitverteilung der Rehkitze in Bayern gegen Mahdtermine; Zeitfenster des Spielereignisses Kitzrettung.
   Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.1002/wlb3.01268.
   Suche: `"Deriving birth timing of roe deer fawns from body measurements"` · Kennung: `stehr-2025-setzzeitpunkt-kitze-maehtod`
+- **Sullivan, J. D.; Ditchkoff, S. S.; Collier, B. A.; Ruth, C. R.; Raglin, J. B. (2018):** Recognizing the danger zone: response of female white-tailed deer to discrete hunting events. *Wildlife Biology*.
+  DOI [10.2981/wlb.00455](<https://doi.org/10.2981/wlb.00455>)
+  Hindernis: frei, von Hand abrufbar (Zeitschriftenportal sperrt automatische Abrufe; im Browser frei.). Wofür: Begutachtete Fassung der Masterarbeit; Dauer der Meidung am Hochsitz und richtige Vertrauensbereiche.
+  Nachweis: teilweise bestätigt – https://doi.org/10.2981/wlb.00455.
+  Suche: `"Recognizing the danger zone: response of female white-tailed deer to discrete hunting events"` · Kennung: `sullivan-2018-danger-zone`
 - **Sunde, Peter; Olesen, Carsten R.; Madsen, Torben L.; Haugaard, Lars (2009):** Behavioural Responses of GPS-Collared Female Red Deer Cervus elaphus to Driven Hunts. *Wildlife Biology* 15(4): 454–460.
   DOI [10.2981/09-012](<https://doi.org/10.2981/09-012>) · ISSN 1903-220X · Fundort <https://doi.org/10.2981/09-012>
   Hindernis: frei, von Hand abrufbar (BioOne mit Bot-Schutz, nicht umgangen). Wofür: Rotwild-Alttiere bei 21 Drückjagden in Dänemark: Anteil Verlassen des Streifgebiets, Fluchtstrecke, Abwesenheitsdauer (laut Katalogeinträgen 53 %, ca. 4 km, ca. 6 Tage – ungeprüft).
@@ -4283,10 +4434,20 @@ Diese Werke und Dokumente sind öffentlich, liegen aber hinter einer Zugangsprü
   Hindernis: frei, von Hand abrufbar. Wofür: Umfang und Inhalte der Jagdaufseher- und Falknerprüfung, Zugang mit eingeschränkter Jägerprüfung.
   Nachweis: teilweise bestätigt – https://ljv-thueringen.de/bildung/jaegerpruefung/.
   Suche: `Gesetz- und Verordnungsblatt für den Freistaat Thüringen, Ausgabe vom 30.12.2016; auch über das Landesrechtsportal` · Kennung: `thuerapoj-2016`
+- **Freistaat Thüringen (2026):** Gesetz- und Verordnungsblatt für den Freistaat Thüringen 2026, Nr. 7–10 und ab Nr. 12.
+  Fundort <https://parldok.thueringer-landtag.de/>
+  Hindernis: frei, von Hand abrufbar (Ausgaben bei der Suche am 23.12.2026 nicht gefunden). Wofür: Ob die Vierte Änderung der Thüringer Jagdzeitenverordnung verkündet ist.
+  Nachweis: teilweise bestätigt – Ausgaben Nr. 3, 5, 6 und 11 wurden dort gelesen.
+  Suche: `Gesetz- und Verordnungsblatt Thüringen 2026 Jagdzeitenverordnung` · Kennung: `th-gvbl-2026-nr7-10-ab-12`
 - **Freistaat Thüringen, oberste Jagdbehörde bzw. Landesjagdverband Thüringen (o. J.):** Thüringer Prüfungsordnung zur Durchführung von Brauchbarkeitsprüfungen für Jagdhunde (JagdBrauchPrO TH).
   Hindernis: frei, von Hand abrufbar (Amtliches Landesrechtsportal Thüringen für automatisierte Abrufe gesperrt (nicht umgangen); Fundstelle und Fassung nicht ermittelt). Wofür: Anforderungen an brauchbare Jagdhunde in Thüringen (Fächer, Prüfungsstellen) für die Hunde-Infrastruktur im Spiel.
   Nachweis: teilweise bestätigt – Inhaltsverzeichnis eines Thüringer Jagdrechtskommentars (Leseprobe): https://www.lehmanns.ch/media/13326/1.
   Suche: `JagdBrauchPrO TH Brauchbarkeitsprüfung Jagdhunde Thüringen Prüfungsordnung` · Kennung: `ljv-th-jagdbrauchpro-th`
+- **Freistaat Thüringen, Wirtschaftsministerium (2018):** Praxisleitfaden Touristische Wanderwegekonzeption (Februar 2018).
+  Hindernis: frei, von Hand abrufbar (Server verlangt ein Captcha; von Hand zu laden). Wofür: Mögliche Kostensätze für Bänke, Tafeln, Wegweiser und Wegepflege in Thüringen.
+  Nachweis: teilweise bestätigt – Titel nur aus einem Suchtreffer auf wirtschaft.thueringen.de; Inhalt nicht gesehen.
+  Anmerkung: Ob Kostensätze enthalten sind, ist nicht geprüft.
+  Suche: `"Praxisleitfaden" "Touristische Wanderwegekonzeption" Thüringen 2018` · Kennung: `tmwwdg-2018-praxisleitfaden-wanderwegekonzeption`
 - **Stadt Jena (2024):** Satzung über die Erhebung der Hundesteuer in der Stadt Jena (aktuelle Fassung, Ortsrecht B 2).
   Fundort <https://rathaus.jena.de/system/files/2024-12/b02.pdf>
   Hindernis: frei, von Hand abrufbar (Abruf lieferte die Seite „Zugriff verweigert“ (Schutz gegen automatischen Abruf, nicht umgangen); ältere Fassung vom 03.04.2017 war frei, enthält aber noch keine Jagdhundregel). Wofür: Steuersatz und die laut Suchauszug enthaltene Ermäßigung für brauchbare Jagdhunde mit festgestellter Brauchbarkeitsstufe nach § 1 Abs. 4 ThürJHVO (Jena als großstädtischer Vergleich).
