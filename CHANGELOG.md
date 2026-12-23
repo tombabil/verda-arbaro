@@ -6,6 +6,7 @@ Das Format folgt [Keep a Changelog](https://keepachangelog.com/de/1.1.0/), die V
 
 ### Hinzugefügt
 
+- Wissen: Privatwald in der DDR jetzt an Gesetzblättern belegt (Betreuung ab 1959, Einschlag nur mit Genehmigung ab 1966, Ende der Bewirtschaftung durch die Staatlichen Forstwirtschaftsbetriebe 1990); neue Einträge zum Trockensommer 2003, zu Wegen in forstliche Berufe, zum Pilzesammeln und zur Post auf dem Land (Kennzahlen `dlt-*`).
 - Wissen: Forstlaufbahn und Forstverwaltung in Thüringen seit 1991 (Ausbildung in Schwarzburg, Zahl der Forstämter und Reviere, Status und Besoldung, Ruhestandsgrenzen; Kennzahlen `flt-*`).
 - Wissen: Jagdgenossenschaft und Jagdvorsteher in Thüringen, Jagd in der DDR und Übergang 1990–1992, Muttertierschutz im Strafrecht, Umwandlung der LPG und Wiedereinrichter, Schäferei in Thüringen (Kennzahlen `ljl-*`).
 - Wissen: forst- und jagdnahe Berufe in `wissen/berufe/` (28 Einträge mit Überblick, Kennzahlen `bf-*`): Aufgaben, Ausbildung, Befugnisse, Vergütung, Zahl der Berufsangehörigen und typische Verwechslungen. Vermessungsgebühren auf die Kostenordnung von 2024 gebracht.

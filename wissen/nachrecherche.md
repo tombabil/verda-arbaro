@@ -1207,3 +1207,13 @@ Offen:
 - Landwirtschaft: Wald der LPG-Mitglieder und Staatlicher Forstwirtschaftsbetrieb ohne Primärbeleg; Zahl der Wiedereinrichter nur in Thüringen; Einkommen der Schäfereien vor 2010.
 - Jagd: Haftung und Entschädigung des Jagdvorstehers; Marktpreise für Jagdpacht in Thüringen und Alter der Pächter; Wortlaut des Thüringer Jagdgesetzes von 1991 (nur Fundstelle belegt); Recht des Begehungsscheins 1994; Mustersatzung nur in der Fassung von 2021 gelesen; Strafentscheidungen zum Muttertierschutz beim Rehwild nicht gefunden.
 - Gesetzblätter der DDR liegen nur als private Digitalisierung vor; amtliche Ausgaben gegenlesen.
+
+## Privatwald in der DDR, Ausbildungswege, Dorfalltag (23.12.2026)
+
+Offen:
+
+- Waldfläche der Bodenreform nur für Thüringen; Jahr, in dem die Staatlichen Forstwirtschaftsbetriebe im Schiefergebirge die Bewirtschaftung übernahmen (Quellen nennen 1972, 1974, 1975 und 1978); Wortlaut der Anordnung zum Ende der Bewirtschaftung 1990.
+- Fläche des von den Forstwirtschaftsbetrieben bewirtschafteten Nichtvolkswalds: rund 600.000 ha gegen 743.000 ha je nach Quelle; die Kennzahl `pe-privatwald-ddr-stfb` ist noch nicht angepasst.
+- Zahl der Poststellen in Thüringen 1990–2000.
+- Thüringer Vorschrift zum Schülerbetriebspraktikum und ihre heutige Geltung; Plätze für das Freiwillige Ökologische Jahr in Forstämtern; Schulgesetz nur in einer Lesefassung von 2021 gelesen.
+- Belegte Wald-, Jagd- und Pilzwörter der Mundart im Schiefergebirge.

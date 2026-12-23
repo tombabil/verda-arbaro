@@ -17327,24 +17327,6 @@
     "nachweis_quelle": "Crossref https://api.crossref.org/works/10.1016/j.foreco.2022.120626"
   },
   {
-    "id": "ddr-1959-anordnung-lpg-privatwald",
-    "abschnitt": "recht-betrieb",
-    "vorrang": true,
-    "koerperschaft": "Deutsche Demokratische Republik",
-    "jahr": 1959,
-    "titel": "Anordnung über die Aufgaben der Staatlichen Forstwirtschaftsbetriebe und die Betreuung des LPG- und Privatwaldes vom 11. Februar 1959",
-    "typ": "amtlich",
-    "zeitschrift": "Gesetzblatt der DDR, Teil I",
-    "seiten": "121",
-    "sprache": "de",
-    "hindernis": "unbekannt",
-    "wofuer": "Rechtsgrundlage, nach der Staatliche Forstwirtschaftsbetriebe den Privatwald betreuten; für die Vorgeschichte des geerbten Waldstücks.",
-    "suchhilfe": "Gesetzblatt DDR 1959 Teil I S. 121 Betreuung LPG- und Privatwald",
-    "nachweis": "teilweise",
-    "nachweis_quelle": "Zitiert in der Forstlichen Chronik der Nordöstlichen Heide Mecklenburgs 1952–1990 (ortschroniken-mv.de)",
-    "anmerkung": "Heftnummer nicht ermittelt."
-  },
-  {
     "id": "gvbl-th-2024-kostenordnung-vermessung-april",
     "abschnitt": "amtlich-thueringen",
     "vorrang": true,
@@ -17745,5 +17727,135 @@
     "nachweis": "teilweise",
     "nachweis_quelle": "Zitiert in OLG Hamm, Beschluss vom 9.6.2015, 5 RVs 64/15 (201. Ergänzungslieferung, Januar 2015)",
     "anmerkung": "Neuere Lieferung bevorzugen."
+  },
+  {
+    "id": "saeglitz-1991-privatwald-neue-laender",
+    "abschnitt": "recht-betrieb",
+    "vorrang": true,
+    "titel": "Beitrag von Säglitz (1991) zur Rückgabe des Privatwalds in den neuen Ländern; genauer Titel nicht geprüft",
+    "typ": "zeitschriftenartikel",
+    "sprache": "de",
+    "hindernis": "nur-gedruckt",
+    "wofuer": "Ende der staatlichen Bewirtschaftung zum Jahresende 1990 und Rückgabe an die Eigentümer",
+    "suchhilfe": "Literaturverzeichnis der Dissertation Schurr 2006 unter Säglitz 1991",
+    "nachweis": "teilweise",
+    "nachweis_quelle": "Literaturangabe bei Schurr 2006 (Dissertation Freiburg), Kapitel DDR",
+    "autoren": [
+      "Säglitz"
+    ],
+    "jahr": 1991
+  },
+  {
+    "id": "kienitz-1958-privatwald-ddr",
+    "abschnitt": "recht-betrieb",
+    "vorrang": false,
+    "titel": "Arbeit von Kienitz (1958) zur Privatwaldbetreuung in der DDR; genauer Titel nicht geprüft",
+    "typ": "sonstiges",
+    "sprache": "de",
+    "hindernis": "nur-gedruckt",
+    "wofuer": "Zustand und Betreuung des Privatwalds in den 1950er Jahren",
+    "suchhilfe": "Literaturverzeichnis der Dissertation Schurr 2006 unter Kienitz 1958",
+    "nachweis": "teilweise",
+    "nachweis_quelle": "Literaturangabe bei Schurr 2006 (Dissertation Freiburg), Kapitel DDR",
+    "autoren": [
+      "Kienitz"
+    ],
+    "jahr": 1958
+  },
+  {
+    "id": "ddr-1990-anordnung-ende-stfb-privatwald",
+    "abschnitt": "amtlich-thueringen",
+    "vorrang": true,
+    "titel": "Anordnung des Landwirtschaftsministeriums der DDR zur Beendigung der Bewirtschaftung des Privatwalds durch Staatliche Forstwirtschaftsbetriebe zum Jahresende 1990",
+    "typ": "amtlich",
+    "sprache": "de",
+    "hindernis": "unbekannt",
+    "wofuer": "Rechtsgrundlage der Rückgabe des Kleinprivatwalds",
+    "suchhilfe": "Gesetzblatt der DDR 1990 und Verfügungen des Ministeriums; Bundesarchiv, Bestand DK 1",
+    "nachweis": "unbestaetigt",
+    "koerperschaft": "Ministerium für Ernährung, Land- und Forstwirtschaft der DDR",
+    "jahr": 1990
+  },
+  {
+    "id": "thueringen-bodenreform-waldstatistik",
+    "abschnitt": "amtlich-thueringen",
+    "vorrang": true,
+    "titel": "Bodenreformstatistik Thüringen mit Waldflächen (Bodenfonds und Verteilung 1945–1950)",
+    "typ": "datensatz",
+    "sprache": "de",
+    "hindernis": "nicht-veroeffentlicht",
+    "wofuer": "Waldfläche der Bodenreform nur für Thüringen",
+    "suchhilfe": "Hauptstaatsarchiv Weimar, Bestände Land Thüringen, Ministerium für Land- und Forstwirtschaft / Landesbodenkommission",
+    "nachweis": "unbestaetigt",
+    "koerperschaft": "Land Thüringen"
+  },
+  {
+    "id": "stfb-bezirk-gera-privatwald-akten",
+    "abschnitt": "amtlich-thueringen",
+    "vorrang": false,
+    "titel": "Akten der Staatlichen Forstwirtschaftsbetriebe und Räte der Kreise in den Bezirken Erfurt, Gera und Suhl zu Pacht- und Bewirtschaftungsverträgen über Privatwald",
+    "typ": "sonstiges",
+    "sprache": "de",
+    "hindernis": "nicht-veroeffentlicht",
+    "wofuer": "Wann und in welchem Umfang der Staatsbetrieb den Kleinprivatwald in Thüringen übernahm",
+    "suchhilfe": "Archivportal Thüringen, Suchwörter Staatlicher Forstwirtschaftsbetrieb, Privatwald, Pachtvertrag",
+    "nachweis": "unbestaetigt",
+    "koerperschaft": "Landesarchiv Thüringen"
+  },
+  {
+    "id": "thueringisches-woerterbuch",
+    "abschnitt": "wild-jagd",
+    "vorrang": false,
+    "titel": "Thüringisches Wörterbuch (6 Bände)",
+    "typ": "buch",
+    "sprache": "de",
+    "hindernis": "nur-gedruckt",
+    "wofuer": "Belegte Wald-, Jagd- und Pilzwörter aus dem Südostthüringischen",
+    "suchhilfe": "Universitätsbibliothek Jena; Arbeitsstelle Thüringische Dialektforschung",
+    "nachweis": "teilweise",
+    "nachweis_quelle": "Webseiten der Arbeitsstelle Thüringische Dialektforschung, Universität Jena",
+    "herausgeber": [
+      "Arbeitsstelle Thüringische Dialektforschung, Universität Jena"
+    ]
+  },
+  {
+    "id": "th-1997-vwv-betriebspraktikum",
+    "abschnitt": "amtlich-thueringen",
+    "vorrang": true,
+    "titel": "Verwaltungsvorschrift des Thüringer Kultusministeriums zum Schülerbetriebspraktikum vom 8. April 1997, geändert 14. Juli 1998",
+    "typ": "amtlich",
+    "sprache": "de",
+    "hindernis": "unbekannt",
+    "wofuer": "Klassenstufen, Dauer und Aufsicht beim Schülerpraktikum im Forstbetrieb; Geltung heute",
+    "suchhilfe": "Gemeinsames Amtsblatt Nr. 5/1997 S. 250; Nachfrage beim Bildungsministerium",
+    "nachweis": "unbestaetigt",
+    "koerperschaft": "Thüringer Kultusministerium",
+    "jahr": 1997
+  },
+  {
+    "id": "tlwjf-2004-waldzustandsbericht-2003-th",
+    "abschnitt": "stoerungen",
+    "vorrang": false,
+    "titel": "Thüringer Waldzustands- und Waldschutzberichte für die Jahre 2003 bis 2006",
+    "typ": "bericht",
+    "sprache": "de",
+    "hindernis": "unbekannt",
+    "wofuer": "Regionale Verteilung der Käfer- und Trockenschäden nach dem Sommer 2003",
+    "suchhilfe": "Archiv des Forstlichen Forschungs- und Kompetenzzentrums Gotha",
+    "nachweis": "unbestaetigt",
+    "koerperschaft": "Freistaat Thüringen, Forstverwaltung"
+  },
+  {
+    "id": "post-1990er-filialnetz-thueringen",
+    "abschnitt": "amtlich-thueringen",
+    "vorrang": false,
+    "titel": "Zahl der Postfilialen in Thüringen 1990–2000 (Direktions- oder Länderstatistik)",
+    "typ": "datensatz",
+    "sprache": "de",
+    "hindernis": "nicht-veroeffentlicht",
+    "wofuer": "Schließung der Poststellen in Thüringer Dörfern",
+    "suchhilfe": "Parlamentsdokumentation des Thüringer Landtags, 1. und 2. Wahlperiode; Bundesarchiv, Post",
+    "nachweis": "unbestaetigt",
+    "koerperschaft": "Deutsche Bundespost POSTDIENST / Deutsche Post AG"
   }
 ]

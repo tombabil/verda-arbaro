@@ -19,45 +19,45 @@ Diese Liste nennt alle Werke, die für die Wissensbasis gebraucht werden, dem Pr
 
 ## Zählung
 
-**Werke gesamt: 748**, davon 243 mit Vorrang; 306 mit DOI, 81 mit ISBN, 102 mit freier Fassung.
+**Werke gesamt: 756**, davon 246 mit Vorrang; 306 mit DOI, 81 mit ISBN, 102 mit freier Fassung.
 
 | Abschnitt | Werke | davon Vorrang |
 |---|---:|---:|
 | Waldbau, Dauerwald und Plenterwald | 37 | 9 |
 | Wachstum, Ertrag, Standort und Relief | 29 | 2 |
 | Boden, Wasser und Kohlenstoff | 35 | 11 |
-| Störungen: Käfer, Sturm, Dürre, Klima | 38 | 13 |
-| Wild, Jagd, Verbiss und Schäle | 215 | 87 |
+| Störungen: Käfer, Sturm, Dürre, Klima | 39 | 13 |
+| Wild, Jagd, Verbiss und Schäle | 216 | 87 |
 | Wolf, Luchs, Muffelwild und weitere Wildarten | 90 | 35 |
 | Vögel, Klanglandschaft und akustisches Monitoring | 22 | 3 |
 | Arten, Totholz, Naturschutz und Rewilding | 119 | 40 |
-| Recht, Betrieb, Ökonomie und Holzernte | 94 | 16 |
-| Amtliche Dokumente, Daten und Landesrecht | 69 | 27 |
+| Recht, Betrieb, Ökonomie und Holzernte | 95 | 16 |
+| Amtliche Dokumente, Daten und Landesrecht | 74 | 30 |
 
 | Nachweis | Werke |
 |---|---:|
 | verifiziert | 403 |
-| teilweise bestätigt | 250 |
-| unbestätigt | 95 |
+| teilweise bestätigt | 252 |
+| unbestätigt | 101 |
 
 | Hindernis | Werke |
 |---|---:|
 | Bezahlschranke | 222 |
-| nur gedruckt | 139 |
+| nur gedruckt | 142 |
 | frei, von Hand abrufbar | 223 |
-| nicht veröffentlicht | 43 |
-| Zugang ungeklärt | 121 |
+| nicht veröffentlicht | 46 |
+| Zugang ungeklärt | 123 |
 
 | Typ | Werke |
 |---|---:|
-| amtlich | 113 |
-| bericht | 74 |
-| buch | 83 |
+| amtlich | 114 |
+| bericht | 75 |
+| buch | 84 |
 | buchkapitel | 20 |
-| datensatz | 15 |
+| datensatz | 17 |
 | dissertation | 19 |
-| sonstiges | 44 |
-| zeitschriftenartikel | 380 |
+| sonstiges | 46 |
+| zeitschriftenartikel | 381 |
 
 ## Legende
 
@@ -1176,11 +1176,6 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Nachweis: unbestätigt.
   Anmerkung: Auflage und Jahr nicht geprüft; Alternative: Landmann/Rohmer Umweltrecht oder Berendes/Frenz/Müggenborg WHG.
   Suche: `Czychowski Reinhardt Wasserhaushaltsgesetz Kommentar C.H.Beck neueste Auflage` · Kennung: `czychowski-reinhardt-whg-kommentar`
-- **Deutsche Demokratische Republik (1959):** Anordnung über die Aufgaben der Staatlichen Forstwirtschaftsbetriebe und die Betreuung des LPG- und Privatwaldes vom 11. Februar 1959. Gesetzblatt der DDR, Teil I. S. 121.
-  Hindernis: Zugang ungeklärt. Wofür: Rechtsgrundlage, nach der Staatliche Forstwirtschaftsbetriebe den Privatwald betreuten; für die Vorgeschichte des geerbten Waldstücks.
-  Nachweis: teilweise bestätigt – Zitiert in der Forstlichen Chronik der Nordöstlichen Heide Mecklenburgs 1952–1990 (ortschroniken-mv.de).
-  Anmerkung: Heftnummer nicht ermittelt.
-  Suche: `Gesetzblatt DDR 1959 Teil I S. 121 Betreuung LPG- und Privatwald` · Kennung: `ddr-1959-anordnung-lpg-privatwald`
 - **Dietz, Peter; Knigge, Wolfgang; Löffler, Hans (2011):** Walderschließung: Ein Lehrbuch für Studium und Praxis unter besonderer Berücksichtigung des Waldwegebaus. Remagen: Kessel.
   ISBN 978-3-941300-39-2 · DNB <https://d-nb.info/1009937146>
   Hindernis: Bezahlschranke (Lehrbuch im Handel; Bibliothek oder Kauf). Wofür: Standardwerk zu Bauweisen, Leistungs- und Kostengrößen des Waldwegebaus (Erdbau, Oberbau, Durchlässe, Brücken, Unterhaltung) und zur optimalen Wegedichte; Grundlage für Bauzeit- und Aufwandsgrößen je Laufmeter.
@@ -1230,6 +1225,10 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Nachweis: teilweise bestätigt – Suchtreffer mit Titel und Adresse; Dokument nicht gelesen.
   Anmerkung: Titel aus dem Dateinamen; Herausgeber angenommen.
   Suche: `"Stiftung Hospital" Schwäbisch Hall Forsteinrichtungserneuerung 2025-2034` · Kennung: `hospital-schwaebisch-hall-2025-forsteinrichtung`
+- **Säglitz (1991):** Beitrag von Säglitz (1991) zur Rückgabe des Privatwalds in den neuen Ländern; genauer Titel nicht geprüft.
+  Hindernis: nur gedruckt. Wofür: Ende der staatlichen Bewirtschaftung zum Jahresende 1990 und Rückgabe an die Eigentümer.
+  Nachweis: teilweise bestätigt – Literaturangabe bei Schurr 2006 (Dissertation Freiburg), Kapitel DDR.
+  Suche: `Literaturverzeichnis der Dissertation Schurr 2006 unter Säglitz 1991` · Kennung: `saeglitz-1991-privatwald-neue-laender`
 - **Tierärztliche Vereinigung für Tierschutz e. V. (TVT), Arbeitskreis Nutztiere (2006):** Merkblatt Nr. 85 – Ganzjährige Freilandhaltung von Rindern.
   Hindernis: Zugang ungeklärt (Frei lesbare Fassung nicht gefunden; TVT-Merkblätter werden teils nur gegen Entgelt abgegeben). Wofür: Von Veterinärbehörden zitierter Maßstab für Witterungsschutz, Liegeflächen, Kontrolle und Winterfütterung bei Ganzjahresweide (Spielregeln Halterpflichten).
   Nachweis: teilweise bestätigt – Literaturverzeichnis in tvt-naturstiftung-david-2025-leitlinien-ganzjahresweide (Kap. 7) und lbt-bw-2025-witterungsschutz-weidetiere (S. 3).
@@ -1266,12 +1265,20 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Hindernis: frei, von Hand abrufbar (In der Parlamentsdokumentation über die Suche nicht gefunden; das Landesrechtsportal war nicht nutzbar). Wofür: Aktuelle Gebühren für Grenzfeststellung und Abmarkung.
   Nachweis: teilweise bestätigt – Genannt als offene Änderung in der Wissensbasis (wissen/alltag/grenzen-vermessung-grenzabstaende.md).
   Suche: `GVBl. Thüringen 2024 S. 77 Verwaltungskostenordnung Vermessung` · Kennung: `gvbl-th-2024-kostenordnung-vermessung-april`
+- **Land Thüringen (o. J.):** Bodenreformstatistik Thüringen mit Waldflächen (Bodenfonds und Verteilung 1945–1950).
+  Hindernis: nicht veröffentlicht. Wofür: Waldfläche der Bodenreform nur für Thüringen.
+  Nachweis: unbestätigt.
+  Suche: `Hauptstaatsarchiv Weimar, Bestände Land Thüringen, Ministerium für Land- und Forstwirtschaft / Landesbodenkommission` · Kennung: `thueringen-bodenreform-waldstatistik`
 - **Lauser, Peter; Howein, Heike; Rothgänger, Anke; Hengel, Ulrich van; Westhus, Werner (2015):** Gesetzlich geschützte Biotope in Thüringen. Thüringer Landesanstalt für Umwelt und Geologie (TLUG). Jena: Thüringer Landesanstalt für Umwelt und Geologie. (Naturschutzreport, Heft 28).
   DNB <https://d-nb.info/1100381147>
   Hindernis: nur gedruckt (Keine freie elektronische Fassung gefunden (Websuche 21.12.2026); die TLUG/TLUBN-Publikationsseiten zeigen automatisierten Abrufen eine Bot-Prüfung (nicht umgangen). Ob das Heft je als PDF erschien, ist unklar.). Wofür: Flächen und Zahl der geschützten Biotope Thüringens je Biotoptyp (Quellbereiche, naturnahe Fließ- und Stillgewässer, Altwasser, Röhrichte, Großseggenriede, Nasswiesen, Moore, Sümpfe) aus der Offenland-Biotopkartierung 1996–2013, als Startwerte für die Flächenanteile der Gewässer- und Feuchtflächenarten im Spiel; Beschreibung und Erfassungsschwellen der Thüringer Biotoptypen.
   Nachweis: verifiziert – DNB-Katalog (SRU-Abfrage, IDN 1100381147), https://d-nb.info/1100381147; Hinweis auf Heft 28 im TLUG-Faltblatt Offenland-Biotopkartierung (2017): https://umwelt.jena.de/system/files/2019-01/faltblatt_obk.pdf.
   Anmerkung: Der Vorname des Erstautors steht im DNB-Datensatz uneinheitlich (Titelangabe Peter, Personenfeld Rolf); hier nach der Titelangabe.
   Suche: `Lauser Howein Rothgänger van Hengel Westhus 2015 Gesetzlich geschützte Biotope in Thüringen Naturschutzreport 28` · Kennung: `lauser-2015-gesetzlich-geschuetzte-biotope-thueringen`
+- **Ministerium für Ernährung, Land- und Forstwirtschaft der DDR (1990):** Anordnung des Landwirtschaftsministeriums der DDR zur Beendigung der Bewirtschaftung des Privatwalds durch Staatliche Forstwirtschaftsbetriebe zum Jahresende 1990.
+  Hindernis: Zugang ungeklärt. Wofür: Rechtsgrundlage der Rückgabe des Kleinprivatwalds.
+  Nachweis: unbestätigt.
+  Suche: `Gesetzblatt der DDR 1990 und Verfügungen des Ministeriums; Bundesarchiv, Bestand DK 1` · Kennung: `ddr-1990-anordnung-ende-stfb-privatwald`
 - **ThüringenForst AöR (o. J.):** Grundsätze der Walderschließung (Merkblatt) mit Steckbrief LKW-Weg.
   Hindernis: nicht veröffentlicht (Nicht frei auffindbar; bei ThüringenForst-Zentrale oder Forstlichem Forschungs- und Kompetenzzentrum Gotha anfragen). Wofür: Thüringer Ausbaustandards für LKW-Wege, Maschinenwege, Wendeanlagen und Holzlagerplätze; Maßstab für Förderfähigkeit und Spielwerte in Thüringen.
   Nachweis: teilweise bestätigt – Landesforsten Rheinland-Pfalz, Handbuch Walderschließung 1.2 (2022), Tab. 1 „Quelle THÜRINGENFORST“ (https://lms.wald.rlp.de/pluginfile.php/9097/mod_resource/content/1/20220826_Handbuch_Walderschlie%C3%9Fung_1.2_freigegeben.pdf).
@@ -1297,6 +1304,10 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Nachweis: teilweise bestätigt – Thüringer Landtag Drs. 6/4860, Anlage DO Jagd, Nr. 5.2.2 und S. 31 https://parldok.thueringer-landtag.de/ParlDok/dokument/65136/situation-der-jagd-und-waldbewirtschaftung-in-s.
   Anmerkung: Vermutlich nur über ThüringenForst (Zentrale Erfurt) oder Anfrage nach ThürIFG erhältlich. Ob die DO Jagd 2013 noch gilt, ist offen.
   Suche: `ThüringenForst "DO Jagd" Anlage 8a "Jagdhundeaufwand" Hundeführer Entschädigung Bewegungsjagd` · Kennung: `thueringenforst-2013-do-jagd-anlage-8a-jagdhundeaufwand`
+- **Thüringer Kultusministerium (1997):** Verwaltungsvorschrift des Thüringer Kultusministeriums zum Schülerbetriebspraktikum vom 8. April 1997, geändert 14. Juli 1998.
+  Hindernis: Zugang ungeklärt. Wofür: Klassenstufen, Dauer und Aufsicht beim Schülerpraktikum im Forstbetrieb; Geltung heute.
+  Nachweis: unbestätigt.
+  Suche: `Gemeinsames Amtsblatt Nr. 5/1997 S. 250; Nachfrage beim Bildungsministerium` · Kennung: `th-1997-vwv-betriebspraktikum`
 - **Thüringer Landesamt für Umwelt, Bergbau und Naturschutz (TLUBN) (2022):** Grundwasserneubildung in Thüringen nach Landnutzung und hydrogeologischem Teilraum (RUBINFLUX / J2000g / ArcEGMO), Karten und Tabellen.
   Hindernis: Zugang ungeklärt (Kein veröffentlichter Bericht mit Werten unter Wald je Teilraum gefunden; die Landesseiten des TLUBN waren in früheren Runden gesperrt). Wofür: Regionale Grundwasserneubildung unter Wald je Substrat (Buntsandstein, Muschelkalk, Grundgebirge) als Steuergröße der Simulation; derzeit nur Landesmittel 134 mm/a belegt.
   Nachweis: teilweise bestätigt – Folien Peters 2022 (Steckbrief peters-2022-tlubn-grundwasser-niedrigwasser): Modell mit 391 Teileinzugsgebieten, jährlich fortgeschrieben.
@@ -1745,6 +1756,10 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Hindernis: Bezahlschranke (Verlagsfassung nur mit Lizenz; Repositoriumsfassung (BORIS Bern) beim Abruf nicht erreichbar (HTTP 503)). Wofür: Tabellen zu Insekten- und Pilzbefall je Saatgutpartie und Baumart prüfen (Faktencheck FC-I25; Risiko eingeschleppter Schaderreger bei Saatgutimport im Ereignismodul).
   Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.1002/eap.1971.
   Suche: `"Are traded forest tree seeds a potential source of nonnative pests?" Franić 2019` · Kennung: `franic-2019-saatgut-schaderreger`
+- **Freistaat Thüringen, Forstverwaltung (o. J.):** Thüringer Waldzustands- und Waldschutzberichte für die Jahre 2003 bis 2006.
+  Hindernis: Zugang ungeklärt. Wofür: Regionale Verteilung der Käfer- und Trockenschäden nach dem Sommer 2003.
+  Nachweis: unbestätigt.
+  Suche: `Archiv des Forstlichen Forschungs- und Kompetenzzentrums Gotha` · Kennung: `tlwjf-2004-waldzustandsbericht-2003-th`
 - **Huff, Tobias (2015):** Natur und Industrie im Sozialismus: Eine Umweltgeschichte der DDR. Göttingen: Vandenhoeck & Ruprecht.
   ISBN 978-3-525-31717-4 · DNB <https://d-nb.info/106337457X>
   Hindernis: Bezahlschranke (Verlagsbuch, E-Book über den Verlag kostenpflichtig). Wofür: Waldschäden durch Immissionen und die verdeckte Waldsterbens-Debatte in der DDR (Bezirke Erfurt, Gera, Suhl): Erhebungen vor 1987, Geheimhaltung, Rauchschadzonen; für den Eintrag ereignis-immissionsschaeden-waldsterben-1989.
@@ -1820,6 +1835,10 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Nachweis: unbestätigt.
   Anmerkung: Arbeitstitel nach bisheriger Angabe „Ahrens (2001)“. Gesucht in DNB (per=Ahrens mit Schalenwild/Lebensraum) und Websuche: keine Arbeit von 2001 zur Lebensraumbewertung gefunden; zitiert wird „Ahrens 2001“ nur zu Feldhasendichten. Möglicherweise gemeint: Ahrens, Dobias, Hofmann, Paustian (1998), Beiträge für Forstwirtschaft und Landschaftsökologie 32(4): 183–187 (Steckbrief ahrens-1998-lebensraumbewertung beruht nur auf der Zusammenfassung).
   Suche: `Ahrens 2001 wildökologische Lebensraumbewertung Schalenwild Eberswalde` · Kennung: `ahrens-2001-lebensraumbewertung`
+- **Arbeitsstelle Thüringische Dialektforschung, Universität Jena (Hrsg.) (o. J.):** Thüringisches Wörterbuch (6 Bände).
+  Hindernis: nur gedruckt. Wofür: Belegte Wald-, Jagd- und Pilzwörter aus dem Südostthüringischen.
+  Nachweis: teilweise bestätigt – Webseiten der Arbeitsstelle Thüringische Dialektforschung, Universität Jena.
+  Suche: `Universitätsbibliothek Jena; Arbeitsstelle Thüringische Dialektforschung` · Kennung: `thueringisches-woerterbuch`
 - **Bayerische Landesanstalt für Wald und Forstwirtschaft (LWF) (o. J.):** Prüfberichte zu Verbissschutzmitteln.
   Hindernis: Zugang ungeklärt (kein bestimmter Bericht ermittelt). Wofür: Wirksamkeit und Kosten chemischer Verbissschutzmittel.
   Nachweis: unbestätigt.
@@ -2990,6 +3009,10 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Hindernis: Bezahlschranke (laut OpenAlex keine freie Fassung; Zugang über Bibliothek oder Fernleihe). Wofür: Leakage-Raten bei Einschlagsminderung (Verlagerung der Holzernte ins Ausland).
   Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.1080/02827581.2018.1427787.
   Suche: `"Leakage of forest harvest changes in a small open economy" Kallio Solberg 2018` · Kennung: `kallio-2018-leakage-norwegen`
+- **Kienitz (1958):** Arbeit von Kienitz (1958) zur Privatwaldbetreuung in der DDR; genauer Titel nicht geprüft.
+  Hindernis: nur gedruckt. Wofür: Zustand und Betreuung des Privatwalds in den 1950er Jahren.
+  Nachweis: teilweise bestätigt – Literaturangabe bei Schurr 2006 (Dissertation Freiburg), Kapitel DDR.
+  Suche: `Literaturverzeichnis der Dissertation Schurr 2006 unter Kienitz 1958` · Kennung: `kienitz-1958-privatwald-ddr`
 - **Klose, Franz; Günther-Dieng, Klaus (2026):** Forstrecht: Kommentar zum Waldrecht des Bundes und der Länder. 3. Auflage. Berlin: Agricola-Verlag.
   ISBN 978-3-948248-14-7 · DNB <https://d-nb.info/1417080779>
   Hindernis: nur gedruckt (Buchhandel/Bibliothek). Wofür: Verkehrssicherung und waldtypische Gefahren im Waldrecht.
@@ -3172,6 +3195,10 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
 
 ## 11. Amtliche Dokumente, Daten und Landesrecht
 
+- **Deutsche Bundespost POSTDIENST / Deutsche Post AG (o. J.):** Zahl der Postfilialen in Thüringen 1990–2000 (Direktions- oder Länderstatistik).
+  Hindernis: nicht veröffentlicht. Wofür: Schließung der Poststellen in Thüringer Dörfern.
+  Nachweis: unbestätigt.
+  Suche: `Parlamentsdokumentation des Thüringer Landtags, 1. und 2. Wahlperiode; Bundesarchiv, Post` · Kennung: `post-1990er-filialnetz-thueringen`
 - **Freistaat Thüringen (2014):** Jagdverordnung für den Nationalpark Hainich vom 18.07.2014.
   Hindernis: Zugang ungeklärt (Thüringer Landesrechtsportal in dieser Runde nicht benutzt; Verkündung im GVBl. 2014 nicht gesucht). Wofür: Ob und wo im Nationalpark Hainich Hochsitze und Drückjagdstände errichtet werden dürfen.
   Nachweis: teilweise bestätigt – Nationalparkplan Hainich 2023, S. 75 (Steckbrief nlp-hainich-2023-nationalparkplan), https://www.nationalpark-hainich.de/fileadmin/Medien/Downloads/Veroeffentlichungen/Fachpublikationen/NLP-Plan-Hainich-2023-final.pdf.
@@ -3187,6 +3214,10 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Nachweis: unbestätigt.
   Anmerkung: Arbeitstitel; der genaue Titel ist nicht bekannt.
   Suche: `Verwaltungsvereinbarung Waldbrandgefahrenindex Deutscher Wetterdienst Thüringen amtliche Waldbrandgefahrenstufe` · Kennung: `dwd-th-verwaltungsvereinbarung-waldbrandgefahrenstufe`
+- **Landesarchiv Thüringen (o. J.):** Akten der Staatlichen Forstwirtschaftsbetriebe und Räte der Kreise in den Bezirken Erfurt, Gera und Suhl zu Pacht- und Bewirtschaftungsverträgen über Privatwald.
+  Hindernis: nicht veröffentlicht. Wofür: Wann und in welchem Umfang der Staatsbetrieb den Kleinprivatwald in Thüringen übernahm.
+  Nachweis: unbestätigt.
+  Suche: `Archivportal Thüringen, Suchwörter Staatlicher Forstwirtschaftsbetrieb, Privatwald, Pachtvertrag` · Kennung: `stfb-bezirk-gera-privatwald-akten`
 - **ThüringenForst AöR (o. J.):** FA_016 – Fachanweisung Waldbrandschutz.
   Hindernis: nicht veröffentlicht (Interne Fachanweisung der Landesforstanstalt; nur über ihre Nennung in der Förderrichtlinie Forst 2025 (E 4.4) bekannt.). Wofür: Waldbrandüberwachung, Maßnahmen je Waldbrandgefahrenstufe, Sperrungen und Waldschutzplanung in Thüringen.
   Nachweis: teilweise bestätigt – Genannt in der Richtlinie zur Förderung forstwirtschaftlicher Maßnahmen vom 29.07.2025, E 4.4, https://www.thueringenforst.de/fileadmin/user_upload/PDF/Forstfoerderung__Thueringer_Richtlinie/Richtlinie_Forstwirtschaftliche_Massnahmen.pdf.
