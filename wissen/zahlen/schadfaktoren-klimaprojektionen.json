@@ -12822,5 +12822,100 @@
   "fundstelle": "Klimaausblick Sonneberg V1.1, S. 22 (jährliche Änderungen); Datenprodukt-CSV Zeile 440",
   "status": "belegt",
   "anmerkung": "Szenario RCP8.5, 71 Simulationen (EURO-CORDEX, CMIP5-Antrieb, 12,5-km-Gitter); wert = Ensemble-Median, spanne = 15./85. Perzentil (70 % der Simulationen); Min/Max -0.5/0.5; Robustheit laut GERICS: keine Änderungen; Bezug 1971–2000 (nicht 1961–1990). Verdunstung = tatsächliche Evapotranspiration der Modelle, nicht potenzielle Verdunstung; nicht gleich der agrarmeteorologischen klimatischen Wasserbilanz. Auf 0,1 mm/Tag gerundet (0,1 mm/Tag ≈ 37 mm/Jahr)."
- }
+ },
+  {
+    "id": "spaetfrost-buche-zuwachs-2011-bayern",
+    "groesse": "Radialzuwachs der Buche im Frostjahr gegen Mittel der beiden Vorjahre",
+    "wert": 0.69,
+    "einheit": "Verhältnis",
+    "bezugsjahr": 2011,
+    "geltung": "Bayern, getroffene Bestände",
+    "quelle": "meyer-2023-spaetfrost-modell-buche",
+    "fundstelle": "S. 8–9, Abb. 1",
+    "status": "belegt",
+    "anmerkung": "Median; Vorabdruck"
+  },
+  {
+    "id": "spaetfrost-buche-zuwachs-1953-bayern",
+    "groesse": "Radialzuwachs der Buche im Frostjahr gegen Mittel der beiden Vorjahre",
+    "wert": 0.45,
+    "einheit": "Verhältnis",
+    "bezugsjahr": 1953,
+    "geltung": "Bayern, getroffene Bestände",
+    "quelle": "meyer-2023-spaetfrost-modell-buche",
+    "fundstelle": "S. 8–9, Abb. 1",
+    "status": "belegt",
+    "anmerkung": "Median; Vorabdruck"
+  },
+  {
+    "id": "spaetfrost-buche-blattverlust-2011-bayerischer-wald",
+    "groesse": "Blattverlust der Buche nach dem Frost vom 3./4. Mai 2011",
+    "wert": 100,
+    "einheit": "%",
+    "bezugsjahr": 2011,
+    "geltung": "Nationalpark Bayerischer Wald, ein Bestand",
+    "quelle": "menzel-2015-egu-spaetfrost-buche",
+    "fundstelle": "Kurzfassung",
+    "status": "belegt",
+    "anmerkung": "nahezu 100 %"
+  },
+  {
+    "id": "spaetfrost-buche-neuaustrieb-dauer",
+    "groesse": "Dauer vom Frost bis zum Neuaustrieb der Buche",
+    "spanne": [19, 38],
+    "einheit": "Tage",
+    "bezugsjahr": 2011,
+    "geltung": "Nationalpark Bayerischer Wald, ein Bestand",
+    "quelle": "menzel-2015-egu-spaetfrost-buche",
+    "fundstelle": "Kurzfassung",
+    "status": "belegt",
+    "anmerkung": "volle Belaubung um Tag 178 (166–184)"
+  },
+  {
+    "id": "spaetfrost-schadflaeche-2024-bb",
+    "groesse": "Spätfrost-Schadfläche an jungen Bäumen, April 2024",
+    "wert": 6800,
+    "einheit": "ha",
+    "bezugsjahr": 2024,
+    "geltung": "Brandenburg",
+    "quelle": "mluk-2024-waldzustandsbericht-brandenburg",
+    "fundstelle": "PDF-S. 21",
+    "status": "belegt"
+  },
+  {
+    "id": "spaetfrost-jahre-buche-jura-1365m",
+    "groesse": "mögliche Spätfrostjahre in Jahrringen der Buche",
+    "wert": 5,
+    "einheit": "Jahre je 30 Jahre",
+    "bezugsjahr": 2023,
+    "geltung": "Schweizer Jura, 1.365 m",
+    "quelle": "vitasse-2023-spaetfrost-jura",
+    "fundstelle": "Kurzfassung",
+    "status": "belegt",
+    "anmerkung": "auf 1.065 m zwei Jahre"
+  },
+  {
+    "id": "waldbrandtage-hessen-1981-2010-obergrenze",
+    "groesse": "Tage im Jahr mit hoher bis extremer Waldbrandgefahr (FWI ab 21,3), höchstens",
+    "wert": 10,
+    "einheit": "Tage/a",
+    "bezugsjahr": "1981-2010",
+    "geltung": "Hessen, Waldflächen",
+    "quelle": "nwfva-2022-waldbrandrisiko-hessen",
+    "fundstelle": "S. 5",
+    "status": "belegt",
+    "anmerkung": "Quelle: „deutlich weniger als 10“"
+  },
+  {
+    "id": "waldbrandtage-hessen-sued-2071-2100-rcp85",
+    "groesse": "Tage im Jahr mit hoher bis extremer Waldbrandgefahr (FWI ab 21,3)",
+    "spanne": [30, 40],
+    "einheit": "Tage/a",
+    "bezugsjahr": "2071-2100",
+    "geltung": "Südhessen, RCP8.5",
+    "quelle": "nwfva-2022-waldbrandrisiko-hessen",
+    "fundstelle": "S. 6",
+    "status": "belegt",
+    "anmerkung": "Landesmittel verdoppelt sich 2041–2070"
+  }
 ]

@@ -2,9 +2,9 @@
 titel: Verjüngungsverfahren (Naturverjüngung, Saat, Pflanzung, Voranbau)
 thema: waldbau
 status: umstritten
-stand: 2026-12-19
+stand: 2026-12-23
 geltung: Deutschland (Hessen, Bayern, Baden-Württemberg, Thüringen)
-quellen: [hessenforst-2021-waldbaufibel, ruppert-2014-zielgerichtet-naturverjuengen, lwf-2020-rechengrundlagen-baumarten, roessler-2019-eichennaturverjuengung, arenhoevel-2017-fichte-thueringen, thuerwaldg-2026-amtlich, anw-2024-grundsaetze, kehl-revermann-2024-tab-waldumbau, pignatti-2012-baerenthoren, wbw-2021-anpassung-klimawandel, thueringenforst-2026-herkunftsempfehlungen, thueringenforst-2015-dienstordnung-waldbau]
+quellen: [hessenforst-2021-waldbaufibel, ruppert-2014-zielgerichtet-naturverjuengen, lwf-2020-rechengrundlagen-baumarten, roessler-2019-eichennaturverjuengung, arenhoevel-2017-fichte-thueringen, thuerwaldg-2026-amtlich, anw-2024-grundsaetze, kehl-revermann-2024-tab-waldumbau, pignatti-2012-baerenthoren, wbw-2021-anpassung-klimawandel, thueringenforst-2026-herkunftsempfehlungen, thueringenforst-2015-dienstordnung-waldbau, knoche-2024-eichen-buchensaat-brandenburg, kuehnbach-2024-saatversuch-lattengebirge, kohnle-ehring-2008-douglasien-standraum, petersen-2016-wuchshuelle-douglasie]
 ---
 
 # Verjüngungsverfahren
@@ -105,7 +105,11 @@ Wo geeignete Altbäume stehen und der Wildbestand stimmt, ist Naturverjüngung d
 
 ## Offene Fragen
 
-- Erfolgsquoten von Naturverjüngung, Saat und Pflanzung (Ausfallraten) wurden in den gelesenen Quellen nicht beziffert.
+- Erfolgsquoten sind nur für Einzelversuche belegt:
+  - Saat in Südbrandenburg, erste Vegetationszeit: Traubeneiche 1,4–18,8 %, Buche 0,5–4,4 %; Handpflanzung daneben 77–94 % [knoche-2024-eichen-buchensaat-brandenburg, Folien 19–21]. Worauf sich die Saatquote bezieht, erklären die Folien nicht.
+  - Lärchen- und Fichtensaat in 1.400 m Höhe: nach 13 Jahren war noch etwa ein Drittel der Saatplätze belegt, gepflanzte Bäume lebten zu etwa 80 % [kuehnbach-2024-saatversuch-lattengebirge, S. 16–17].
+  - Douglasienpflanzung: im Mittel 14 % Ausfall bis zum Alter elf, je Anlage 1–60 % [kohnle-ehring-2008-douglasien-standraum]; auf zwei Freiflächen in Hessen 31 und 53 % nach vier Jahren trotz Nachbesserung [petersen-2016-wuchshuelle-douglasie, Tab. 2].
+  - Langjährige Quoten für Tannensaat und für Thüringen nach 2018 fehlen.
 - Aktuelle Pflanzen- und Pflanzkosten in Thüringen und Förderbeträge gehören in die Blöcke Ökonomie bzw. Förderung.
-- Saatmengen je Hektar wurden nicht systematisch erhoben.
+- Saatmengen je Hektar wurden nicht systematisch erhoben. Einzelwert: 200 kg Eicheln oder 50 kg Bucheckern je ha [knoche-2024-eichen-buchensaat-brandenburg, Folie 11].
 - Pflanzenzahlen je Baumart nach DO Waldbau und Förderrichtlinie: siehe `../verfahren/pflanzung-und-saat.md` und `../oekonomie/waldbauvorgaben-thueringenforst.md` (Nachtrag 19.12.2026).

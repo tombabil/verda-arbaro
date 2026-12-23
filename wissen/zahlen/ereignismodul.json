@@ -2499,5 +2499,109 @@
   "fundstelle": "eigene Rechnung mit Paketversion 0.14.1",
   "status": "belegt",
   "anmerkung": "Spanne = 50 bis 20 cm Brusthöhendurchmesser. Modellwert, keine Messung an Thüringer Bäumen."
- }
+ },
+  {
+    "id": "buchdrucker-nester-5-bis-10-baeume-schweden-2007",
+    "groesse": "Anteil der Befallsnester mit 5–10 Bäumen an allen Nestern ab 5 Bäumen",
+    "wert": 69,
+    "einheit": "%",
+    "bezugsjahr": 2007,
+    "geltung": "Südschweden, 129.793 ha bewirtschafteter Wald",
+    "quelle": "kaervemo-2014-befallsnester-schweden",
+    "fundstelle": "Fig. 2, S. 161",
+    "status": "schaetzung",
+    "anmerkung": "aus Grafik abgelesen (± 1–2 Punkte). Vergleichsgebiet: 2007 48 %, 2008 78 %."
+  },
+  {
+    "id": "buchdrucker-nester-5-bis-10-baeume-schweden-2008",
+    "groesse": "Anteil der Befallsnester mit 5–10 Bäumen an allen Nestern ab 5 Bäumen",
+    "wert": 82,
+    "einheit": "%",
+    "bezugsjahr": 2008,
+    "geltung": "Südschweden, 129.793 ha bewirtschafteter Wald",
+    "quelle": "kaervemo-2014-befallsnester-schweden",
+    "fundstelle": "Fig. 2, S. 161",
+    "status": "schaetzung",
+    "anmerkung": "aus Grafik abgelesen (± 1–2 Punkte). Vergleichsgebiet: 2007 48 %, 2008 78 %."
+  },
+  {
+    "id": "buchdrucker-nester-5-bis-10-baeume-schweden-2009",
+    "groesse": "Anteil der Befallsnester mit 5–10 Bäumen an allen Nestern ab 5 Bäumen",
+    "wert": 85,
+    "einheit": "%",
+    "bezugsjahr": 2009,
+    "geltung": "Südschweden, 129.793 ha bewirtschafteter Wald",
+    "quelle": "kaervemo-2014-befallsnester-schweden",
+    "fundstelle": "Fig. 2, S. 161",
+    "status": "schaetzung",
+    "anmerkung": "aus Grafik abgelesen (± 1–2 Punkte). Vergleichsgebiet: 2007 48 %, 2008 78 %."
+  },
+  {
+    "id": "buchdrucker-nester-ueber-50-baeume-schweden",
+    "groesse": "Anteil der Befallsnester mit über 50 Bäumen an allen Nestern ab 5 Bäumen",
+    "spanne": [1, 8],
+    "einheit": "%",
+    "bezugsjahr": "2007-2009",
+    "geltung": "Südschweden, zwei bewirtschaftete Gebiete",
+    "quelle": "kaervemo-2014-befallsnester-schweden",
+    "fundstelle": "Fig. 2, S. 161",
+    "status": "schaetzung",
+    "anmerkung": "aus Grafik abgelesen (± 1); 8 % nur im Vergleichsgebiet 2007"
+  },
+  {
+    "id": "buchdrucker-stehendbefall-gipfel-1976-2003-th",
+    "groesse": "Buchdruckerbefall an stehendem Holz in den Gipfeljahren des Forstschutzmeldediensts",
+    "wert": 474,
+    "einheit": "1.000 m³",
+    "bezugsjahr": "1976-2003",
+    "geltung": "Thüringen (bis 1990 vermutlich die Bezirke des heutigen Landes; in der Quelle nicht erklärt)",
+    "quelle": "baier-2006-forstschutzmeldedienst",
+    "fundstelle": "Abb. 4, S. 784",
+    "status": "schaetzung",
+    "anmerkung": "eigene Messung an der Grafik, ± etwa 2; wert = 2003. Nur die vier Gipfeljahre, weil die Quelle keine Lizenz nennt; ruhige Jahre lagen meist unter 20. 2003 trifft den veröffentlichten Käferjahreswert 473.400 Fm.",
+    "reihe": [
+      [
+        1976,
+        96
+      ],
+      [
+        1983,
+        153
+      ],
+      [
+        1992,
+        114
+      ],
+      [
+        2003,
+        474
+      ]
+    ],
+    "reihe_einheit": "Jahr"
+  },
+  {
+    "id": "em-kaefer-wellen-abstand-th",
+    "groesse": "Abstand aufeinanderfolgender Gipfel des Buchdruckerbefalls in Thüringen",
+    "wert": 9.4,
+    "spanne": [5, 15],
+    "einheit": "Jahre",
+    "bezugsjahr": "1976-2023",
+    "geltung": "Thüringen",
+    "quelle": "baier-2006-forstschutzmeldedienst",
+    "fundstelle": "Abb. 4, S. 784 (1976, 1983, 1992, 2003); 2008 und 2023: tmuenf-2025-waldzustandsbericht-thueringen, Abb. 39",
+    "status": "schaetzung",
+    "anmerkung": "eigene Rechnung: Gipfel 1976, 1983, 1992, 2003, 2008, 2023, Abstände 7, 9, 11, 5, 15, Mittel 9,4 Jahre. Nebengipfel 1986 nicht gezählt."
+  },
+  {
+    "id": "em-kaefer-wellen-dauer-th",
+    "groesse": "Dauer einer Befallswelle in Thüringen, bis der Befall unter das Dreifache des Vorniveaus fällt",
+    "spanne": [1, 8],
+    "einheit": "Jahre",
+    "bezugsjahr": "1976-2025",
+    "geltung": "Thüringen",
+    "quelle": "baier-2006-forstschutzmeldedienst",
+    "fundstelle": "Abb. 4, S. 784; ab 2006 tmuenf-2025-waldzustandsbericht-thueringen, Abb. 39",
+    "status": "schaetzung",
+    "anmerkung": "eigene Rechnung: 1976 rund 1–2, 1982–84 3, 1991–96 6, 2003–09 7, ab 2018 8 Jahre. Kleine Wellen sind kürzer als große."
+  }
 ]

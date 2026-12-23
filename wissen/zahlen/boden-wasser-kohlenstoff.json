@@ -3068,5 +3068,429 @@
     "fundstelle": "Tab. 2, S. 7",
     "status": "belegt",
     "anmerkung": "Sekundär nach Schulze et al. 2020; Unterschied signifikant. Mittelvorrat (lebend und tot) bewirtschaftet 366, ungenutzt 435 m³/ha; flächengewichtetes Alter 101 gegen 115 Jahre. Fichte: Zuwachs 13,95 gegen 9,01 m³/ha·a, Vorrat 425 gegen 421 m³/ha."
+  },
+  {
+    "id": "bo-c-lebende-baeume-alle-th-2022",
+    "groesse": "Kohlenstoff in lebenden Bäumen ab 7 cm BHD (ober- und unterirdisch), gesamter begehbarer Holzboden samt Blößen",
+    "wert": 103.4,
+    "spanne": [99.9, 106.5],
+    "einheit": "t C/ha",
+    "bezugsjahr": 2022,
+    "geltung": "Thüringen",
+    "quelle": "thuenen-2026-bwi-rohdaten-api",
+    "fundstelle": "eigene Auswertung, Tabellen plot, tree und derived_tmp.tree (werkzeuge/kalibrierung/bwi_sterben_kohlenstoff.py)",
+    "status": "schaetzung",
+    "anmerkung": "2621 Traktecken; davon oberirdisch 90.4, unterirdisch 13.0 t C/ha; Vorrat 323 m³/ha mit Rinde. Biomasse der Inventur mal 0,5"
+  },
+  {
+    "id": "bo-c-lebende-baeume-fichte-th-2022",
+    "groesse": "Kohlenstoff in lebenden Bäumen ab 7 cm BHD (ober- und unterirdisch), Punkte mit Hauptart Fichte (ab 50 % der Grundfläche)",
+    "wert": 102.6,
+    "spanne": [98.1, 106.9],
+    "einheit": "t C/ha",
+    "bezugsjahr": 2022,
+    "geltung": "Thüringen",
+    "quelle": "thuenen-2026-bwi-rohdaten-api",
+    "fundstelle": "eigene Auswertung, Tabellen plot, tree und derived_tmp.tree (werkzeuge/kalibrierung/bwi_sterben_kohlenstoff.py)",
+    "status": "schaetzung",
+    "anmerkung": "848 Traktecken; davon oberirdisch 89.0, unterirdisch 13.6 t C/ha; Vorrat 373 m³/ha mit Rinde. Biomasse der Inventur mal 0,5"
+  },
+  {
+    "id": "bo-c-lebende-baeume-kiefer-th-2022",
+    "groesse": "Kohlenstoff in lebenden Bäumen ab 7 cm BHD (ober- und unterirdisch), Punkte mit Hauptart Kiefer (ab 50 % der Grundfläche)",
+    "wert": 102.8,
+    "spanne": [97.5, 107.9],
+    "einheit": "t C/ha",
+    "bezugsjahr": 2022,
+    "geltung": "Thüringen",
+    "quelle": "thuenen-2026-bwi-rohdaten-api",
+    "fundstelle": "eigene Auswertung, Tabellen plot, tree und derived_tmp.tree (werkzeuge/kalibrierung/bwi_sterben_kohlenstoff.py)",
+    "status": "schaetzung",
+    "anmerkung": "355 Traktecken; davon oberirdisch 86.2, unterirdisch 16.6 t C/ha; Vorrat 361 m³/ha mit Rinde. Biomasse der Inventur mal 0,5"
+  },
+  {
+    "id": "bo-c-lebende-baeume-buche-th-2022",
+    "groesse": "Kohlenstoff in lebenden Bäumen ab 7 cm BHD (ober- und unterirdisch), Punkte mit Hauptart Buche (ab 50 % der Grundfläche)",
+    "wert": 135.9,
+    "spanne": [128.0, 143.5],
+    "einheit": "t C/ha",
+    "bezugsjahr": 2022,
+    "geltung": "Thüringen",
+    "quelle": "thuenen-2026-bwi-rohdaten-api",
+    "fundstelle": "eigene Auswertung, Tabellen plot, tree und derived_tmp.tree (werkzeuge/kalibrierung/bwi_sterben_kohlenstoff.py)",
+    "status": "schaetzung",
+    "anmerkung": "569 Traktecken; davon oberirdisch 124.9, unterirdisch 11.0 t C/ha; Vorrat 361 m³/ha mit Rinde. Biomasse der Inventur mal 0,5"
+  },
+  {
+    "id": "bo-c-lebende-baeume-eiche-th-2022",
+    "groesse": "Kohlenstoff in lebenden Bäumen ab 7 cm BHD (ober- und unterirdisch), Punkte mit Hauptart Eiche (ab 50 % der Grundfläche)",
+    "wert": 131.3,
+    "spanne": [119.8, 142.5],
+    "einheit": "t C/ha",
+    "bezugsjahr": 2022,
+    "geltung": "Thüringen",
+    "quelle": "thuenen-2026-bwi-rohdaten-api",
+    "fundstelle": "eigene Auswertung, Tabellen plot, tree und derived_tmp.tree (werkzeuge/kalibrierung/bwi_sterben_kohlenstoff.py)",
+    "status": "schaetzung",
+    "anmerkung": "169 Traktecken; davon oberirdisch 108.0, unterirdisch 23.3 t C/ha; Vorrat 340 m³/ha mit Rinde. Biomasse der Inventur mal 0,5"
+  },
+  {
+    "id": "bo-c-lebende-baeume-alh-th-2022",
+    "groesse": "Kohlenstoff in lebenden Bäumen ab 7 cm BHD (ober- und unterirdisch), Punkte mit Hauptart ALH (ab 50 % der Grundfläche)",
+    "wert": 102.2,
+    "spanne": [92.2, 112.5],
+    "einheit": "t C/ha",
+    "bezugsjahr": 2022,
+    "geltung": "Thüringen",
+    "quelle": "thuenen-2026-bwi-rohdaten-api",
+    "fundstelle": "eigene Auswertung, Tabellen plot, tree und derived_tmp.tree (werkzeuge/kalibrierung/bwi_sterben_kohlenstoff.py)",
+    "status": "schaetzung",
+    "anmerkung": "209 Traktecken; davon oberirdisch 91.6, unterirdisch 10.6 t C/ha; Vorrat 261 m³/ha mit Rinde. Biomasse der Inventur mal 0,5"
+  },
+  {
+    "id": "bo-c-lebende-baeume-aln-th-2022",
+    "groesse": "Kohlenstoff in lebenden Bäumen ab 7 cm BHD (ober- und unterirdisch), Punkte mit Hauptart ALN (ab 50 % der Grundfläche)",
+    "wert": 50.1,
+    "spanne": [43.8, 57.1],
+    "einheit": "t C/ha",
+    "bezugsjahr": 2022,
+    "geltung": "Thüringen",
+    "quelle": "thuenen-2026-bwi-rohdaten-api",
+    "fundstelle": "eigene Auswertung, Tabellen plot, tree und derived_tmp.tree (werkzeuge/kalibrierung/bwi_sterben_kohlenstoff.py)",
+    "status": "schaetzung",
+    "anmerkung": "128 Traktecken; davon oberirdisch 40.1, unterirdisch 10.0 t C/ha; Vorrat 175 m³/ha mit Rinde. Biomasse der Inventur mal 0,5"
+  },
+  {
+    "id": "bo-c-lebende-baeume-laerche-th-2022",
+    "groesse": "Kohlenstoff in lebenden Bäumen ab 7 cm BHD (ober- und unterirdisch), Punkte mit Hauptart Lärche (ab 50 % der Grundfläche)",
+    "wert": 82.2,
+    "spanne": [70.9, 94.5],
+    "einheit": "t C/ha",
+    "bezugsjahr": 2022,
+    "geltung": "Thüringen",
+    "quelle": "thuenen-2026-bwi-rohdaten-api",
+    "fundstelle": "eigene Auswertung, Tabellen plot, tree und derived_tmp.tree (werkzeuge/kalibrierung/bwi_sterben_kohlenstoff.py)",
+    "status": "schaetzung",
+    "anmerkung": "68 Traktecken; davon oberirdisch 69.2, unterirdisch 13.0 t C/ha; Vorrat 282 m³/ha mit Rinde. Biomasse der Inventur mal 0,5"
+  },
+  {
+    "id": "bo-c-lebende-baeume-fichte-alter-0-39-th-2022",
+    "groesse": "Kohlenstoff in lebenden Bäumen ab 7 cm BHD (ober- und unterirdisch), Hauptart Fichte, Bestandesalter 0-39 Jahre",
+    "wert": 55.1,
+    "spanne": [49.0, 61.1],
+    "einheit": "t C/ha",
+    "bezugsjahr": 2022,
+    "geltung": "Thüringen",
+    "quelle": "thuenen-2026-bwi-rohdaten-api",
+    "fundstelle": "eigene Auswertung, Tabellen plot, tree und derived_tmp.tree (werkzeuge/kalibrierung/bwi_sterben_kohlenstoff.py)",
+    "status": "schaetzung",
+    "anmerkung": "178 Traktecken, Vorrat 186 m³/ha"
+  },
+  {
+    "id": "bo-c-lebende-baeume-fichte-alter-40-79-th-2022",
+    "groesse": "Kohlenstoff in lebenden Bäumen ab 7 cm BHD (ober- und unterirdisch), Hauptart Fichte, Bestandesalter 40-79 Jahre",
+    "wert": 110.9,
+    "spanne": [105.3, 116.4],
+    "einheit": "t C/ha",
+    "bezugsjahr": 2022,
+    "geltung": "Thüringen",
+    "quelle": "thuenen-2026-bwi-rohdaten-api",
+    "fundstelle": "eigene Auswertung, Tabellen plot, tree und derived_tmp.tree (werkzeuge/kalibrierung/bwi_sterben_kohlenstoff.py)",
+    "status": "schaetzung",
+    "anmerkung": "365 Traktecken, Vorrat 407 m³/ha"
+  },
+  {
+    "id": "bo-c-lebende-baeume-fichte-alter-80-119-th-2022",
+    "groesse": "Kohlenstoff in lebenden Bäumen ab 7 cm BHD (ober- und unterirdisch), Hauptart Fichte, Bestandesalter 80-119 Jahre",
+    "wert": 121.5,
+    "spanne": [114.6, 129.1],
+    "einheit": "t C/ha",
+    "bezugsjahr": 2022,
+    "geltung": "Thüringen",
+    "quelle": "thuenen-2026-bwi-rohdaten-api",
+    "fundstelle": "eigene Auswertung, Tabellen plot, tree und derived_tmp.tree (werkzeuge/kalibrierung/bwi_sterben_kohlenstoff.py)",
+    "status": "schaetzung",
+    "anmerkung": "248 Traktecken, Vorrat 446 m³/ha"
+  },
+  {
+    "id": "bo-c-lebende-baeume-fichte-alter-120-159-th-2022",
+    "groesse": "Kohlenstoff in lebenden Bäumen ab 7 cm BHD (ober- und unterirdisch), Hauptart Fichte, Bestandesalter 120-159 Jahre",
+    "wert": 115.0,
+    "spanne": [101.2, 130.0],
+    "einheit": "t C/ha",
+    "bezugsjahr": 2022,
+    "geltung": "Thüringen",
+    "quelle": "thuenen-2026-bwi-rohdaten-api",
+    "fundstelle": "eigene Auswertung, Tabellen plot, tree und derived_tmp.tree (werkzeuge/kalibrierung/bwi_sterben_kohlenstoff.py)",
+    "status": "schaetzung",
+    "anmerkung": "53 Traktecken, Vorrat 419 m³/ha"
+  },
+  {
+    "id": "bo-c-lebende-baeume-buche-alter-0-39-th-2022",
+    "groesse": "Kohlenstoff in lebenden Bäumen ab 7 cm BHD (ober- und unterirdisch), Hauptart Buche, Bestandesalter 0-39 Jahre",
+    "wert": 40.6,
+    "spanne": [35.3, 46.5],
+    "einheit": "t C/ha",
+    "bezugsjahr": 2022,
+    "geltung": "Thüringen",
+    "quelle": "thuenen-2026-bwi-rohdaten-api",
+    "fundstelle": "eigene Auswertung, Tabellen plot, tree und derived_tmp.tree (werkzeuge/kalibrierung/bwi_sterben_kohlenstoff.py)",
+    "status": "schaetzung",
+    "anmerkung": "66 Traktecken, Vorrat 90 m³/ha"
+  },
+  {
+    "id": "bo-c-lebende-baeume-buche-alter-40-79-th-2022",
+    "groesse": "Kohlenstoff in lebenden Bäumen ab 7 cm BHD (ober- und unterirdisch), Hauptart Buche, Bestandesalter 40-79 Jahre",
+    "wert": 112.9,
+    "spanne": [97.0, 128.2],
+    "einheit": "t C/ha",
+    "bezugsjahr": 2022,
+    "geltung": "Thüringen",
+    "quelle": "thuenen-2026-bwi-rohdaten-api",
+    "fundstelle": "eigene Auswertung, Tabellen plot, tree und derived_tmp.tree (werkzeuge/kalibrierung/bwi_sterben_kohlenstoff.py)",
+    "status": "schaetzung",
+    "anmerkung": "90 Traktecken, Vorrat 288 m³/ha"
+  },
+  {
+    "id": "bo-c-lebende-baeume-buche-alter-80-119-th-2022",
+    "groesse": "Kohlenstoff in lebenden Bäumen ab 7 cm BHD (ober- und unterirdisch), Hauptart Buche, Bestandesalter 80-119 Jahre",
+    "wert": 145.6,
+    "spanne": [134.8, 157.7],
+    "einheit": "t C/ha",
+    "bezugsjahr": 2022,
+    "geltung": "Thüringen",
+    "quelle": "thuenen-2026-bwi-rohdaten-api",
+    "fundstelle": "eigene Auswertung, Tabellen plot, tree und derived_tmp.tree (werkzeuge/kalibrierung/bwi_sterben_kohlenstoff.py)",
+    "status": "schaetzung",
+    "anmerkung": "182 Traktecken, Vorrat 387 m³/ha"
+  },
+  {
+    "id": "bo-c-lebende-baeume-buche-alter-120-159-th-2022",
+    "groesse": "Kohlenstoff in lebenden Bäumen ab 7 cm BHD (ober- und unterirdisch), Hauptart Buche, Bestandesalter 120-159 Jahre",
+    "wert": 165.4,
+    "spanne": [152.4, 177.3],
+    "einheit": "t C/ha",
+    "bezugsjahr": 2022,
+    "geltung": "Thüringen",
+    "quelle": "thuenen-2026-bwi-rohdaten-api",
+    "fundstelle": "eigene Auswertung, Tabellen plot, tree und derived_tmp.tree (werkzeuge/kalibrierung/bwi_sterben_kohlenstoff.py)",
+    "status": "schaetzung",
+    "anmerkung": "149 Traktecken, Vorrat 448 m³/ha"
+  },
+  {
+    "id": "bodenfeuchte-tage-unter40-illfeld",
+    "groesse": "Tage mit Bodenfeuchte unter 40 % der nFK von April bis September, BZE-Punkt Illfeld",
+    "wert": 109,
+    "einheit": "Tage",
+    "bezugsjahr": 2022,
+    "geltung": "Thüringen, BZE-Punkt Illfeld",
+    "quelle": "tmuenf-2025-waldzustandsbericht-thueringen",
+    "fundstelle": "Abb. 19, PDF-S. 27",
+    "status": "schaetzung",
+    "anmerkung": "Eigene Auswertung der Kurven (Vektordaten). 40 % ist die im Bericht eingezeichnete Grenze für Trockenstress. Mittlere Bodenfeuchte April–September 2020/2022/2024/2025: 55 / 42 / 80 / 54 % nFK.",
+    "reihe": [
+      [
+        2020,
+        5
+      ],
+      [
+        2022,
+        109
+      ],
+      [
+        2024,
+        0
+      ],
+      [
+        2025,
+        24
+      ]
+    ]
+  },
+  {
+    "id": "bodenfeuchte-tage-unter40-steinach",
+    "groesse": "Tage mit Bodenfeuchte unter 40 % der nFK von April bis September, BZE-Punkt Steinach",
+    "wert": 95,
+    "einheit": "Tage",
+    "bezugsjahr": 2022,
+    "geltung": "Thüringen, BZE-Punkt Steinach",
+    "quelle": "tmuenf-2025-waldzustandsbericht-thueringen",
+    "fundstelle": "Abb. 19, PDF-S. 27",
+    "status": "schaetzung",
+    "anmerkung": "Eigene Auswertung der Kurven (Vektordaten). 40 % ist die im Bericht eingezeichnete Grenze für Trockenstress. Mittlere Bodenfeuchte April–September 2020/2022/2024/2025: 57 / 40 / 84 / 50 % nFK.",
+    "reihe": [
+      [
+        2020,
+        12
+      ],
+      [
+        2022,
+        95
+      ],
+      [
+        2024,
+        0
+      ],
+      [
+        2025,
+        53
+      ]
+    ]
+  },
+  {
+    "id": "bodenfeuchte-tage-unter40-speicher-engerda",
+    "groesse": "Tage mit Bodenfeuchte unter 40 % der nFK von April bis September, BZE-Punkt Speicher Engerda",
+    "wert": 121,
+    "einheit": "Tage",
+    "bezugsjahr": 2022,
+    "geltung": "Thüringen, BZE-Punkt Speicher Engerda",
+    "quelle": "tmuenf-2025-waldzustandsbericht-thueringen",
+    "fundstelle": "Abb. 19, PDF-S. 27",
+    "status": "schaetzung",
+    "anmerkung": "Eigene Auswertung der Kurven (Vektordaten). 40 % ist die im Bericht eingezeichnete Grenze für Trockenstress. Mittlere Bodenfeuchte April–September 2020/2022/2024/2025: 40 / 32 / 56 / 32 % nFK.",
+    "reihe": [
+      [
+        2020,
+        102
+      ],
+      [
+        2022,
+        121
+      ],
+      [
+        2024,
+        23
+      ],
+      [
+        2025,
+        143
+      ]
+    ]
+  },
+  {
+    "id": "bodenfeuchte-tage-unter40-gompertshausen",
+    "groesse": "Tage mit Bodenfeuchte unter 40 % der nFK von April bis September, BZE-Punkt Gompertshausen",
+    "wert": 122,
+    "einheit": "Tage",
+    "bezugsjahr": 2022,
+    "geltung": "Thüringen, BZE-Punkt Gompertshausen",
+    "quelle": "tmuenf-2025-waldzustandsbericht-thueringen",
+    "fundstelle": "Abb. 19, PDF-S. 27",
+    "status": "schaetzung",
+    "anmerkung": "Eigene Auswertung der Kurven (Vektordaten). 40 % ist die im Bericht eingezeichnete Grenze für Trockenstress. Mittlere Bodenfeuchte April–September 2020/2022/2024/2025: 30 / 27 / 60 / 19 % nFK.",
+    "reihe": [
+      [
+        2020,
+        129
+      ],
+      [
+        2022,
+        122
+      ],
+      [
+        2024,
+        29
+      ],
+      [
+        2025,
+        146
+      ]
+    ]
+  },
+  {
+    "id": "deposition-n-bestand-eisenberg",
+    "groesse": "Stickstoffeintrag im Bestand (NH4-N plus NO3-N), Station Großer Eisenberg, Fichte, Mittel 2020–2024",
+    "wert": 17.6,
+    "einheit": "kg/ha/a",
+    "bezugsjahr": "2020-2024",
+    "geltung": "Thüringen, Großer Eisenberg, Fichte",
+    "quelle": "tmuenf-2025-waldzustandsbericht-thueringen",
+    "fundstelle": "Abb. 36, PDF-S. 39",
+    "status": "schaetzung",
+    "anmerkung": "Eigene Ablesung aus Vektordaten. Mittel 2001–05 28,7, 2015–19 20,2, Jahr 2024 15,1. Eingezeichnete kritische Belastungsgrenze 13,2 kg/ha/a."
+  },
+  {
+    "id": "deposition-n-bestand-dillstaedt",
+    "groesse": "Stickstoffeintrag im Bestand (NH4-N plus NO3-N), Station Dillstädt, Fichte, Mittel 2020–2024",
+    "wert": 10.0,
+    "einheit": "kg/ha/a",
+    "bezugsjahr": "2020-2024",
+    "geltung": "Thüringen, Dillstädt, Fichte",
+    "quelle": "tmuenf-2025-waldzustandsbericht-thueringen",
+    "fundstelle": "Abb. 36, PDF-S. 39",
+    "status": "schaetzung",
+    "anmerkung": "Eigene Ablesung aus Vektordaten. Mittel 2001–05 16,4, 2015–19 10,7, Jahr 2024 9,4. Eingezeichnete kritische Belastungsgrenze 9,0 kg/ha/a."
+  },
+  {
+    "id": "deposition-n-bestand-holzland",
+    "groesse": "Stickstoffeintrag im Bestand (NH4-N plus NO3-N), Station Holzland, Kiefer, Mittel 2020–2024",
+    "wert": 10.3,
+    "einheit": "kg/ha/a",
+    "bezugsjahr": "2020-2024",
+    "geltung": "Thüringen, Holzland, Kiefer",
+    "quelle": "tmuenf-2025-waldzustandsbericht-thueringen",
+    "fundstelle": "Abb. 36, PDF-S. 39",
+    "status": "schaetzung",
+    "anmerkung": "Eigene Ablesung aus Vektordaten. Mittel 2001–05 15,8, 2015–19 14,3, Jahr 2024 9,0. Eingezeichnete kritische Belastungsgrenze 6,5 kg/ha/a."
+  },
+  {
+    "id": "deposition-n-bestand-steiger",
+    "groesse": "Stickstoffeintrag im Bestand (NH4-N plus NO3-N), Station Steiger, Eiche, Mittel 2020–2024",
+    "wert": 8.7,
+    "einheit": "kg/ha/a",
+    "bezugsjahr": "2020-2024",
+    "geltung": "Thüringen, Steiger, Eiche",
+    "quelle": "tmuenf-2025-waldzustandsbericht-thueringen",
+    "fundstelle": "Abb. 36, PDF-S. 39",
+    "status": "schaetzung",
+    "anmerkung": "Eigene Ablesung aus Vektordaten. Mittel 2001–05 21,1, 2015–19 12,2, Jahr 2024 8,7. Eingezeichnete kritische Belastungsgrenze 14,1 kg/ha/a."
+  },
+  {
+    "id": "deposition-n-bestand-possen",
+    "groesse": "Stickstoffeintrag im Bestand (NH4-N plus NO3-N), Station Possen, Buche, Mittel 2020–2024",
+    "wert": 8.7,
+    "einheit": "kg/ha/a",
+    "bezugsjahr": "2020-2024",
+    "geltung": "Thüringen, Possen, Buche",
+    "quelle": "tmuenf-2025-waldzustandsbericht-thueringen",
+    "fundstelle": "Abb. 36, PDF-S. 39",
+    "status": "schaetzung",
+    "anmerkung": "Eigene Ablesung aus Vektordaten. Mittel 2001–05 11,2, 2015–19 10,8, Jahr 2024 8,7. Eingezeichnete kritische Belastungsgrenze 15,2 kg/ha/a."
+  },
+  {
+    "id": "deposition-n-bestand-vessertal",
+    "groesse": "Stickstoffeintrag im Bestand (NH4-N plus NO3-N), Station Vessertal, Buche, Mittel 2020–2024",
+    "wert": 10.5,
+    "einheit": "kg/ha/a",
+    "bezugsjahr": "2020-2024",
+    "geltung": "Thüringen, Vessertal, Buche",
+    "quelle": "tmuenf-2025-waldzustandsbericht-thueringen",
+    "fundstelle": "Abb. 36, PDF-S. 39",
+    "status": "schaetzung",
+    "anmerkung": "Eigene Ablesung aus Vektordaten. Mittel 2001–05 15,8, 2015–19 11,2, Jahr 2024 8,6. Eingezeichnete kritische Belastungsgrenze 13,3 kg/ha/a."
+  },
+  {
+    "id": "rew-schwelle-zuwachs-douglasie",
+    "groesse": "Relative Bodenwasserverfügbarkeit, unter der der Dickenzuwachs der Douglasie ausbleibt",
+    "spanne": [21.7, 29.6],
+    "einheit": "% REW",
+    "bezugsjahr": 2022,
+    "geltung": "Deutschland, vier Standorte",
+    "quelle": "niessner-2024-douglasie-bodenwasserschwelle",
+    "fundstelle": "Tab. 4",
+    "status": "belegt",
+    "anmerkung": "Saftfluss sinkt schon ab 40–50 % REW. Nicht auf Fichte übertragbar."
+  },
+  {
+    "id": "kalkung-foerdersatz-th",
+    "groesse": "Fördersatz Bodenschutzkalkung (Maßnahme H 2), Obergrenze",
+    "wert": 100,
+    "einheit": "% der förderfähigen Ausgaben",
+    "bezugsjahr": 2025,
+    "geltung": "Thüringen",
+    "quelle": "tmuenf-2025-frl-forst",
+    "fundstelle": "Anlage 1, PDF-S. 35",
+    "status": "belegt",
+    "anmerkung": "Richtlinie vom 29.07.2025, gültig bis 31.12.2029. Aus dem vorhandenen Quellenblatt übernommen."
   }
 ]

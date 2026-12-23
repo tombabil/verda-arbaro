@@ -96,3 +96,11 @@ python3 topex_verteilung.py KACHEL.tif --json AUSGABE.json
 ```
 
 Quantile des Luv-Topex aus einer Kachel des Copernicus-DEM GLO-30 (numpy, Pillow). Grundlage der Kennzahlen `rs-topex-luv-*`. Die Kachel liegt nicht im Repositorium.
+
+## Sterberaten, Kohlenstoff, Streuung der Verjüngung
+
+```
+python3 bwi_sterben_kohlenstoff.py DATENORDNER VERJUENGUNGSORDNER KREISORDNER DERIVED_16_BWI2022.csv --json ergebnis.json
+```
+
+Rechnet Sterberaten 2012–2022 je Baumart, Durchmesser und Höhenstufe (frisch abgestorbene Bäume über `damage_dead` mitgezählt), Kohlenstoff in lebenden Bäumen je Hauptbaumart und Altersklasse (Thüringen 2022, Tabelle `derived_tmp.tree`), Quantile der Pflanzenzahlen nach Öffnung und den Anteil der Fichten auf lichten Punkten. Der Bootstrap braucht einige Minuten.

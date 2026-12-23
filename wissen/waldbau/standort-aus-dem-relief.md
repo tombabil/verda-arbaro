@@ -2,9 +2,9 @@
 titel: Standort aus dem Relief – Wasserhaushalt, Wuchsleistung und Verjüngung nach Exposition, Hangposition und Gründigkeit
 thema: waldbau
 status: umstritten
-stand: 2026-12-21
+stand: 2026-12-23
 geltung: Mitteleuropa; Kartierregeln aus Niedersachsen, Sachsen-Anhalt (ostdeutsches Verfahren wie Thüringen), Hessen und Bayern; Übertragung auf Thüringen (Muschelkalk, submontan) als Annahme gekennzeichnet
-quellen: [nfp-2007-schaetzrahmen-bergland, schmidt-2015-synopse-standortskartierung, buresch-2023-standortserkundung-sachsen-anhalt, thueringenforst-2015-baumartenempfehlung-erlaeuterung, thueringenforst-2015-baumartenempfehlung-tabellenwerk, bmel-2021-aufnahmeanweisung-bwi2022, weis-goettlein-2009-wasserhaushalt-bergwald, weis-2022-wasserversorgung-klimawandel, nlf-2019-klimaangepasste-baumartenwahl, schmidt-2020-standortsensitive-bonitaetsfaecher, schmidt-2021-wachstum-klimawandel-st, beven-2021-topmodel-geschichte, soerensen-2006-twi-berechnung, agren-2014-bodenfeuchte-indizes, riihimaeki-2021-twi-aufloesung, saga-2026-wetness-index, weiss-2001-tpi, beven-1979-variable-contributing-area, kopecky-2010-twi-vegetation, soerensen-2007-dem-resolution-twi, dereu-2013-topographic-position-index, guisan-1999-glm-cca, lundquist-2008-cold-air-pooling, mccune-keon-2002-heat-load, mccune-2007-heat-load, brandl-2014-standortsindex-fichte-bayern, schadauer-1999-oberhoehenbonitaet-fichte, claessens-1999-edellaubholz-wallonie, vandermaaten-2012-buche-exposition-tuttlingen, gallo-2014-spaetfrost-frostmulden, radler-2010-kahlschlag-mikroklima, lwf-2022-merkblatt-31-spaetfrost, fidej-2018-verjuengung-windwurf-slowenien, ruppert-2016-buchenverjuengung-buchberg, wohlgemuth-2002-kleinstandorte-windwurf, angst-kupferschmid-2023-verbiss-buchenwald, bernard-2024-verbiss-hoehenlage, thueringenforst-2026-forstliche-geodaten, berges-2005-traubeneiche-standortsindex, pinto-2008-tanne-oberhoehe-vogesen, seynave-2005-fichte-standortsindex-frankreich, brandl-2018-statischer-standortsindex, diaconu-2016-buche-gefaesse-exposition, brang-1998-seedling-establishment, sayer-2006-leaf-litter]
+quellen: [nfp-2007-schaetzrahmen-bergland, schmidt-2015-synopse-standortskartierung, buresch-2023-standortserkundung-sachsen-anhalt, thueringenforst-2015-baumartenempfehlung-erlaeuterung, thueringenforst-2015-baumartenempfehlung-tabellenwerk, bmel-2021-aufnahmeanweisung-bwi2022, weis-goettlein-2009-wasserhaushalt-bergwald, weis-2022-wasserversorgung-klimawandel, nlf-2019-klimaangepasste-baumartenwahl, schmidt-2020-standortsensitive-bonitaetsfaecher, schmidt-2021-wachstum-klimawandel-st, beven-2021-topmodel-geschichte, soerensen-2006-twi-berechnung, agren-2014-bodenfeuchte-indizes, riihimaeki-2021-twi-aufloesung, saga-2026-wetness-index, weiss-2001-tpi, beven-1979-variable-contributing-area, kopecky-2010-twi-vegetation, soerensen-2007-dem-resolution-twi, dereu-2013-topographic-position-index, guisan-1999-glm-cca, lundquist-2008-cold-air-pooling, mccune-keon-2002-heat-load, mccune-2007-heat-load, brandl-2014-standortsindex-fichte-bayern, schadauer-1999-oberhoehenbonitaet-fichte, claessens-1999-edellaubholz-wallonie, vandermaaten-2012-buche-exposition-tuttlingen, gallo-2014-spaetfrost-frostmulden, radler-2010-kahlschlag-mikroklima, lwf-2022-merkblatt-31-spaetfrost, fidej-2018-verjuengung-windwurf-slowenien, ruppert-2016-buchenverjuengung-buchberg, wohlgemuth-2002-kleinstandorte-windwurf, angst-kupferschmid-2023-verbiss-buchenwald, bernard-2024-verbiss-hoehenlage, thueringenforst-2026-forstliche-geodaten, berges-2005-traubeneiche-standortsindex, pinto-2008-tanne-oberhoehe-vogesen, seynave-2005-fichte-standortsindex-frankreich, brandl-2018-statischer-standortsindex, diaconu-2016-buche-gefaesse-exposition, brang-1998-seedling-establishment, sayer-2006-leaf-litter, benning-2016-leitbodenprofile-sachsen-thueringen, petzold-2016-lokalbodenform-mittelgebirge, petzold-benning-2017-standortskartierung-wissen, koehler-2016-wasserhaushaltsstufen-niedersachsen, mette-2016-klassifikation-oder-kontinuum, petzold-2016-altdaten-bodenwasserspeicher]
 ---
 
 # Standort aus dem Relief
@@ -78,7 +78,22 @@ Innerhalb der Hangklassen hängt der Frischegrad laut Schlüssel von Neigung, Su
 - **Was öffentlich vorliegt.** Das Erläuterungsheft zur Baumartenwahl sagt, dass für ganz Thüringen Informationen zu Relief, Hangneigung und Exposition vorliegen [thueringenforst-2015-baumartenempfehlung-erlaeuterung, S. 3]. Die Baumartenempfehlung nutzt aber nur Standortseinheit und Klimabereich [ebd., S. 17].
 - **Feuchtestufe im Tabellenwerk.** Terrestrisch 1 frisch bis X sehr trocken, dazu U „schutzwaldartig“ und v „verhagert“ (siehe `baumartenwahl-tabellenwerk-thueringen.md`).
 - **Offene Standortskarte.** Sie hat die Felder W_STUFE und MESOKLIMA, deren Codes ohne Legende nicht lesbar sind [thueringenforst-2026-forstliche-geodaten, Feldliste; siehe `../geodaten/forstliche-geodaten-thueringenforst.md`].
-- **Annahme, nicht geprüft.** Diese Felder enthalten vermutlich die ostdeutsche Verschlüsselung (Ziffer plus a/s/h/H/v). Die Thüringer Kartieranleitung war nicht frei zugänglich.
+- **Wie die Feuchtestufe entsteht.** Sie gilt innerhalb einer Makroklimaform und verbindet Grund- und Stauwasser mit einer reliefbedingten Stufe [petzold-2016-lokalbodenform-mittelgebirge, Abschnitt 4.6]. Die Reliefstufen heißen von trocken nach feucht X, T3-, T3, T2, T1, T1+ und F. Erst zusammen mit der Substratfeuchtegruppe (x, a bis j) ergibt sich der Gesamtwasserhaushalt [benning-2016-leitbodenprofile-sachsen-thueringen, Anhang, Tab. 1]:
+
+| Reliefstufe | trocken | mäßig trocken | mäßig frisch | frisch | sehr frisch |
+|---|---|---|---|---|---|
+| X | x, a–h | – | – | – | – |
+| T3- | x, a–e | g, h | – | – | – |
+| T3 | x, a | b–d | e, g | h, j | – |
+| T2 | x | a, b | c, d | e–j | – |
+| T1 | – | x | a, b | c–g | h, j |
+| T1+ | – | – | x, a | b–e | g–j |
+| F | – | – | – | a–c | (c), d–j |
+
+  Gelesen wird: Ein Hang der Stufe T3 mit Substratgruppe c ist mäßig trocken. Die neun Gruppen entsprechen vermutlich den neun nFK-Klassen in [petzold-2016-altdaten-bodenwasserspeicher, Tab. 2] (Annahme, die Zuordnung der Buchstaben ist nicht belegt).
+- **Sonnseitig und schattseitig.** Belegt ist nur eine Beschreibung ohne Gradangaben: Reliefbedingt „mäßig frisch“ sind ebene bis flach geneigte Lagen, schattseitige Mittel- und Oberhänge und sonnseitige Unterhänge [petzold-benning-2017-standortskartierung-wissen, Tab. 1].
+- **Abdeckung.** Die digitale Standortskarte 1 : 10.000 deckt rund 85 % der Waldfläche [benning-2016-leitbodenprofile-sachsen-thueringen, S. 38].
+- **Annahme, nicht geprüft.** Diese Felder (W_STUFE, MESOKLIMA) enthalten vermutlich die ostdeutsche Verschlüsselung (Ziffer plus a/s/h/H/v). Die Thüringer Kartieranleitung war nicht frei zugänglich.
 
 **Hessen.** Der Geländewasserhaushalt wird vor allem über ökologische Artengruppen und Rahmenwerte der nutzbaren Feldkapazität angesprochen; Relief und Boden dienen zur Absicherung [schmidt-2015-synopse-standortskartierung, S. 18].
 
@@ -331,6 +346,7 @@ Alle Werte mit Fundstelle stehen in `zahlen/standort-relief.json` (Kennungen `sr
 
 ## Streitpunkte
 
+- **Wie gut lässt sich die Karte nachrechnen?** Ein Modell aus Höhe, Wuchsbezirk, Bodenübersichtskarte und Relief traf in Niedersachsen 77 % der 43 Wasserhaushaltszahlen (Kappa 0,76) und 67 % der 16 Nährstoffzahlen; Fehler lagen meist in der Nachbarstufe [koehler-2016-wasserhaushaltsstufen-niedersachsen, S. 86–88]. In Bayern trafen Entscheidungsbäume aus Klima und Boden höchstens 60 % der Stufen, bei 42 % für bloßes Raten der häufigsten [mette-2016-klassifikation-oder-kontinuum, S. 65]. Eine Ableitung nur aus dem Relief wird eher schlechter sein (eigene Einschätzung); für Thüringen fehlt eine Prüfung.
 - **Exposition: Richtung und Größe.** Wo es feucht und kühl ist, wachsen Südhänge besser; wo es trocken ist, Nordost- bis Osthänge [schadauer-1999-oberhoehenbonitaet-fichte, S. 104]. In der bayerischen Inventurauswertung fiel die Exposition ganz heraus [brandl-2014-standortsindex-fichte-bayern, Tab. 5], ebenso in der ostfranzösischen [seynave-2005-fichte-standortsindex-frankreich, Tab. 2]. Bei Tanne (Vogesen) blieb sie dagegen im Mehrfachmodell mit rund 4 m zwischen Ost und West [pinto-2008-tanne-oberhoehe-vogesen, Tab. 6]; bei Traubeneiche zeigte sie sich nur im einfachen Vergleich [berges-2005-traubeneiche-standortsindex, Tab. II]. Beide französischen Arbeiten fanden das Optimum im Nordosten bis Osten, also auf der kühleren, aber nicht ganz schattigen Seite. Der große Tuttlinger Unterschied gilt für steile, flachgründige Kalkhänge und lässt sich nicht verallgemeinern [vandermaaten-2012-buche-exposition-tuttlingen, Tab. 1]. Für den Thüringer Muschelkalk im Klimabereich 33/43 spricht die Trockenheit für ein Nordost-Optimum (Annahme).
 - **Einfache Vergleiche gegen Mehrfachmodelle.** Klassenmittel (Claessens: 3,3 m; Tuttlingen: 4,8 m) sind deutlich größer als Teileffekte aus Mehrfachmodellen (1–3 m), weil Lage, Gründigkeit und Wasserhaushalt zusammenfallen [schadauer-1999-oberhoehenbonitaet-fichte, S. 107–109]. Für die Simulation darf man beides nicht addieren.
 - **Kartierziffer oder modellierte Bodenwasserwerte.** Bei den NW-FVA-Modellen schlug die kategoriale Kartierziffer die regionalisierte nFK [schmidt-2020-standortsensitive-bonitaetsfaecher, S. 145]. In Bayern schlugen Reliefindizes die aus Bodenkarten modellierten Wasserkennwerte [brandl-2014-standortsindex-fichte-bayern, S. 2642]. In beiden Fällen ist die Kartierung oder das Relief besser als eine grob regionalisierte nFK; die Erklärung (grobe Bodenkarten) ist dieselbe.
@@ -377,7 +393,7 @@ Alle Werte mit Fundstelle stehen in `zahlen/standort-relief.json` (Kennungen `sr
 
 ## Offene Fragen
 
-- Thüringer Kartieranleitung (Legende von W_STUFE und MESOKLIMA, Schwellen für sonnseitig, schattseitig und hängig).
+- Thüringer Kartieranleitung und SEA 74 (Legende von W_STUFE und MESOKLIMA, Gradgrenzen für sonnseitig, schattseitig und hängig, Zuordnung der Substratbuchstaben zur nFK). Der Aufbau der Feuchtestufe ist geklärt (siehe oben).
 - Gemessene Wuchsleistung der Buche auf Muschelkalk nach Hangposition und Exposition in Thüringen.
 - Effektgrößen für Kiefer und Douglasie; für Tanne und Eiche Werte aus Deutschland (bisher nur Frankreich).
 - Gemessene Laubverlagerung und ihre Wirkung auf die Buchenkeimung.

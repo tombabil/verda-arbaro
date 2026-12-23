@@ -2,9 +2,9 @@
 titel: Klimaprojektionen für Thüringer Naturräume und Kreise – Beobachtung 1961–1990/1991–2020, CMIP6 (SSP3-7.0) und CMIP5 (RCP), Klimapfade für die Simulation
 thema: geodaten-standort
 status: umstritten
-stand: 2026-12-21
+stand: 2026-12-23
 geltung: Freistaat Thüringen; 45 Naturräume nach TLUBN, neun eigene Naturraum-Gruppen, 15 klimatische Naturräume des DWD, 22 Kreise; Bezug 1961–1990, 1971–2000 und 1991–2020
-quellen: [dwd-cdc-2026-vieljaehrige-raster-kenntage, dwd-2026-klimaatlas, dwd-2026-basisinformationen-klimaprojektionen, rybka-2025-klimatische-naturraeume, dwd-2026-referenzensemble-v2026, gerics-2026-klimaausblick-landkreise, tlubn-2025-rekis-klimasteckbriefe, rekis-2026-zukuenftiges-klima-thueringen, rekis-2025-steckbrief-klimaprojektionsdaten, struve-2020-mitteldeutsches-kernensemble, dwd-2024-klimareport-mitteldeutschland, dwd-2026-gebietsmittel-bundeslaender, tlubn-2022-naturraeume-datensatz, hiekel-2004-naturraeume-thueringens, jakoby-2019-hoehenphaenologie-buchdrucker, kautz-2019-phenips-buchdruckerrisiko-bw, lfulg-2025-indikator-buchdrucker-sachsen, tmuenf-2025-waldzustandsbericht-thueringen, bigler-2018-blattaustrieb-frostrisiko, zohner-2020-spaetfrostrisiko-europa, traiser-2026-klimawandel-bwi-standorte, smekal-2025-spaetfrost-stieleiche-hessen, lfulg-2025-indikator-waldbrandrisiko-sachsen, lanuv-2024-klimaatlas-waldbrandgefahr, koeniger-2024-waldbrandgefahr-bayern, marx-2023-duerre-waldbrand-klimawandel, lfulg-2025-indikator-waldklima-sachsen, hamkens-2023-klimafolgenforschung-nwfva, thueringenforst-2015-baumartenempfehlung-erlaeuterung, wbw-2021-anpassung-klimawandel]
+quellen: [dwd-cdc-2026-vieljaehrige-raster-kenntage, dwd-2026-klimaatlas, dwd-2026-basisinformationen-klimaprojektionen, rybka-2025-klimatische-naturraeume, dwd-2026-referenzensemble-v2026, gerics-2026-klimaausblick-landkreise, tlubn-2025-rekis-klimasteckbriefe, rekis-2026-zukuenftiges-klima-thueringen, rekis-2025-steckbrief-klimaprojektionsdaten, struve-2020-mitteldeutsches-kernensemble, dwd-2024-klimareport-mitteldeutschland, dwd-2026-gebietsmittel-bundeslaender, tlubn-2022-naturraeume-datensatz, hiekel-2004-naturraeume-thueringens, jakoby-2019-hoehenphaenologie-buchdrucker, kautz-2019-phenips-buchdruckerrisiko-bw, lfulg-2025-indikator-buchdrucker-sachsen, tmuenf-2025-waldzustandsbericht-thueringen, bigler-2018-blattaustrieb-frostrisiko, zohner-2020-spaetfrostrisiko-europa, traiser-2026-klimawandel-bwi-standorte, smekal-2025-spaetfrost-stieleiche-hessen, lfulg-2025-indikator-waldbrandrisiko-sachsen, lanuv-2024-klimaatlas-waldbrandgefahr, koeniger-2024-waldbrandgefahr-bayern, marx-2023-duerre-waldbrand-klimawandel, lfulg-2025-indikator-waldklima-sachsen, hamkens-2023-klimafolgenforschung-nwfva, thueringenforst-2015-baumartenempfehlung-erlaeuterung, wbw-2021-anpassung-klimawandel, nwfva-2022-waldbrandrisiko-hessen]
 ---
 
 # Klimaprojektionen für Thüringer Naturräume und Kreise
@@ -274,7 +274,7 @@ Achtung: Kautz zählt eine Generation schon ab 60 % der Entwicklung (334,2 Gradt
 
 **Schnee und Schneebruch:** Schneedeckentage sanken landesweit von 58 auf 43, in den schneereichen Lagen (1961–1990 mindestens 100 Tage) von 112 auf 95 (eigene Rechnung). Über 750 m sind Tage mit mindestens 20 cm Schnee seltener geworden [dwd-2024-klimareport-mitteldeutschland, PDF-S. 39]. Ob Schneebruch zu- oder abnimmt, beziffert keine Quelle: weniger Schneetage stehen möglichen häufigeren Nassschneelagen gegenüber.
 
-**Waldbrand:** Für Thüringen gibt es keine Zahl.
+**Waldbrand:** Für Thüringen gibt es keine Zahl. Hessen (RCP8.5, Fire Weather Index ab 21,3): 1981–2010 deutlich unter 10 Tage im Jahr, 2041–2070 doppelt so viele, 2071–2100 regional über 30, im Süden 30–40; Mittelgebirge günstiger, aber ebenfalls deutlich steigend [nwfva-2022-waldbrandrisiko-hessen, S. 5–6].
 - Sachsen, Vogtland (grenzt an Ostthüringen): Tage mit hoher Gefahr (FWI 4–5) von 6 (1960er) auf 20 (2020–2024) [lfulg-2025-indikator-waldbrandrisiko-sachsen, Tab. 1].
 - NRW: beobachtet 5 → 15 Tage; die Projektion für 2071–2100 (RCP8.5, Median 14) liegt schon unter der Beobachtung [lanuv-2024-klimaatlas-waldbrandgefahr, S. 4–6].
 - Bayern, Franken (grenzt an Südthüringen): unter RCP8.5 über +200 % [koeniger-2024-waldbrandgefahr-bayern, S. 19].
@@ -359,7 +359,7 @@ Daraus folgt für die Gruppen: Becken und Kyffhäuser +0,1 K, Rhön −0,2 K, so
 
 - SSP1-2.6 des DWD (angekündigt bis Ende 2026, am 21.12.2026 im Datendienst noch ohne Werte). Damit wäre der Pfad „schwach“ auf CMIP6 umzustellen.
 - Eine CMIP6-Wasserbilanz für Thüringen fehlt, ebenso eine CMIP6-Projektion für Trockenperioden je Naturraum über die Trockentage hinaus.
-- Projektionen für Thüringen fehlen zu Buchdrucker-Generationen, Tagen mit Waldbrandgefahr, Schneedecke und Sturm.
+- Projektionen für Thüringen fehlen zu Buchdrucker-Generationen, Tagen mit Waldbrandgefahr, Schneedecke und Sturm (Nachsuche 23.12.2026 ohne Fund).
 - Warum ReKIS/MDK beim Sommerniederschlag und bei den heißen Tagen so weit von EURO-CORDEX und CMIP6 abweicht, und ob die ReKIS-Kreiswerte Median oder Mittel der 7 Läufe sind.
 - Ob die Niederschlagszunahme im Harz (+15 %) echt ist oder vom Messnetz kommt.
 - Der Monitoringbericht Klimawandelfolgen Thüringen (Landesindikatoren) ist hinter einem Captcha nicht gelesen.

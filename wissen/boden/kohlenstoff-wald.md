@@ -4,7 +4,7 @@ thema: boden
 status: umstritten
 stand: 2026-12-23
 geltung: Deutschland (BWI, Kohlenstoffinventur 2017, BZE II, Treibhausgasinventar); Hainich und Leinefelde (Thüringen) als Messstationen; Substitution international
-quellen: [riedel-2019-kohlenstoffinventur-2017, bmel-2024-bwi4-broschuere, ffk-gotha-2024-bwi4-thueringen, wellbrock-2016-bze2-thuenen-report-43, thueringenforst-2016-bze2-punktsteckbriefe, knohl-2003-poster-hainich-senke, mund-2006-hainich-bilanz-egu, herbst-2014-bewirtschaftung-buche-egu, klosterhalfen-2025-co2-fluesse-hainich-leinefelde, yu-2022-duerre-nachwirkung-gpp-hainich, luyssaert-2008-old-growth-senken, gundersen-2021-old-growth-ueberschaetzt, schluhe-2018-klimarechner-forstbetriebe, leskinen-2018-substitution-efi, harmon-2019-substitution-ueberschaetzt, fehrenbach-2022-missing-limb, eu-2018-841-lulucf-verordnung, uba-2025-nationaler-inventarbericht, uba-2026-lulucf-tabelle, mayer-2020-tamm-review-bodenkohlenstoff, knohl-2003-carbon-uptake-hainich, herbst-2015-managed-unmanaged-beech, grueneberg-2014-bodenkohlenstoff-deutschland, soimakallio-2021-sequestration-substitution, hurmekoski-2021-substitution-marktebene, yang-2026-substitution-holzbau-eu, lutz-2018-dicke-baeume-global, schulze-2022-wood-harvest-carbon]
+quellen: [thuenen-2026-bwi-rohdaten-api, riedel-2019-kohlenstoffinventur-2017, bmel-2024-bwi4-broschuere, ffk-gotha-2024-bwi4-thueringen, wellbrock-2016-bze2-thuenen-report-43, thueringenforst-2016-bze2-punktsteckbriefe, knohl-2003-poster-hainich-senke, mund-2006-hainich-bilanz-egu, herbst-2014-bewirtschaftung-buche-egu, klosterhalfen-2025-co2-fluesse-hainich-leinefelde, yu-2022-duerre-nachwirkung-gpp-hainich, luyssaert-2008-old-growth-senken, gundersen-2021-old-growth-ueberschaetzt, schluhe-2018-klimarechner-forstbetriebe, leskinen-2018-substitution-efi, harmon-2019-substitution-ueberschaetzt, fehrenbach-2022-missing-limb, eu-2018-841-lulucf-verordnung, uba-2025-nationaler-inventarbericht, uba-2026-lulucf-tabelle, mayer-2020-tamm-review-bodenkohlenstoff, knohl-2003-carbon-uptake-hainich, herbst-2015-managed-unmanaged-beech, grueneberg-2014-bodenkohlenstoff-deutschland, soimakallio-2021-sequestration-substitution, hurmekoski-2021-substitution-marktebene, yang-2026-substitution-holzbau-eu, lutz-2018-dicke-baeume-global, schulze-2022-wood-harvest-carbon]
 ---
 
 # Kohlenstoff im Wald
@@ -38,6 +38,23 @@ Dieser Eintrag liefert die Zahlen, die der vorhandene Eintrag `../oekonomie/co2-
 
 - Vom Vorrat 2017 entfielen 31 % auf Bestände bis 60 Jahre, 48 % auf 61–120 Jahre und 21 % auf über 120 Jahre; Laub- zu Nadelbäumen 47 : 53 [riedel-2019-kohlenstoffinventur-2017, S. 15].
 - Bodenkohlenstoff: 18 % in der Humusauflage, 59 % in 0–30 cm; 46 % der Standorte haben unter 100 t C/ha, vor allem flachgründige [wellbrock-2016-bze2-thuenen-report-43, S. I-183–184]. Die Humusauflage enthält je nach Bestandestyp 7,8 (sonstiges Laubholz) bis 31,4 t C/ha (Kiefer) [ebenda, S. I-191].
+
+### Lebende Bäume in Thüringen 2022 nach Waldtyp und Alter (eigene Auswertung, 23.12.2026)
+
+Kohlenstoff in Bäumen ab 7 cm Brusthöhendurchmesser, Stamm, Krone und Wurzeln, in t C/ha; Biomasse der Inventur mal 0,5. Waldtyp = Baumart mit mindestens der Hälfte der Grundfläche am Trakteck [thuenen-2026-bwi-rohdaten-api; Werkzeug `werkzeuge/kalibrierung/bwi_sterben_kohlenstoff.py`].
+
+| Waldtyp | Traktecken | Vorrat m³/ha | t C/ha (95-%-Bereich) | 0–39 Jahre | 40–79 | 80–119 | 120–159 |
+|---|---|---|---|---|---|---|---|
+| alle, mit Blößen | 2621 | 323 | 103 (100–106) | 36 | 102 | 125 | 147 |
+| Buche | 569 | 361 | 136 (128–144) | 41 | 113 | 146 | 165 |
+| Eiche | 169 | 340 | 131 (120–142) | – | 106 | 137 | 161 |
+| Edellaubholz | 209 | 261 | 102 (92–112) | 44 | 94 | 120 | 137 |
+| Kiefer | 355 | 361 | 103 (98–108) | 58 | 100 | 107 | 129 |
+| Fichte | 848 | 373 | 103 (98–107) | 55 | 111 | 122 | 115 |
+| Lärche | 68 | 282 | 82 (71–94) | – | 82 | – | – |
+| sonstiges Laubholz | 128 | 175 | 50 (44–57) | 34 | 65 | – | – |
+
+Buchenwald speichert bei fast gleichem Vorrat (361 gegen 373 m³/ha) rund ein Drittel mehr Kohlenstoff als Fichtenwald, vor allem weil Buchenholz dichter ist. Die Altersreihe zeigt verschiedene Bestände zur selben Zeit, keinen Verlauf: Alte Fichten sind die, die Sturm und Käfer übrig ließen. Kontrolle: Der mittlere Vorrat von 323 m³/ha trifft den amtlichen Wert (325). Totholz, Humus und Boden sind nicht enthalten. Kennungen `bo-c-lebende-baeume-*`.
 
 ### Jährliche Senke
 
@@ -136,5 +153,5 @@ Belege: Klimarechner [schluhe-2018-klimarechner-forstbetriebe, Tab. 1]; Inventar
 ## Offene Fragen
 
 - Unterschiedliche Vorratsangaben für den Hainich: Mineralboden 124 t C/ha und Auflage 5,3 t C/ha im Artikel (mündliche Mitteilung) gegen 110 und 1,2 t C/ha im Poster [knohl-2003-carbon-uptake-hainich, S. 153; knohl-2003-poster-hainich-senke, Tab. A].
-- Kohlenstoffvorräte je Waldtyp und Alter für Thüringen (BWI-Ergebnisdatenbank, abrufbar, noch nicht ausgewertet).
+- Boden- und Humuskohlenstoff je Waldtyp für Thüringen (dritte Bodenzustandserhebung abwarten); der Kohlenstoff der lebenden Bäume je Waldtyp und Alter ist gerechnet.
 - IPCC-Standardwerte (2006, Band 4) wegen Zugangssperre nicht geprüft.

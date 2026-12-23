@@ -2749,5 +2749,40 @@
     "quelle": "tlt-2022-drs-7-5730-haselmaus",
     "fundstelle": "S. 1",
     "status": "belegt"
+  },
+  {
+    "id": "lw-mast-tanne-intervall",
+    "groesse": "Mittlerer Mastabstand Weißtanne",
+    "wert": 3,
+    "einheit": "Jahre",
+    "bezugsjahr": 2016,
+    "geltung": "Deutschland, Polen, Schweizer Mittelland",
+    "quelle": "wohlgemuth-2016-samenproduktion-waldbaeume",
+    "fundstelle": "Online-Fassung, Abschnitt zur Weißtanne",
+    "status": "belegt"
+  },
+  {
+    "id": "lw-mast-tanne-samenmenge-vollmast",
+    "groesse": "Samenertrag der Weißtanne bei Vollmast",
+    "wert": 150,
+    "einheit": "kg/ha",
+    "bezugsjahr": 2004,
+    "geltung": "Deutschland, Altbestände, Erntesicht",
+    "quelle": "schirmer-2004-vermehrungsgut-weisstanne",
+    "fundstelle": "S. 55",
+    "status": "belegt",
+    "anmerkung": "„ca.“; aus der Zapfenernte, kein gemessener Samenfall"
+  },
+  {
+    "id": "lw-mast-tanne-samen-je-m2-vollmast",
+    "groesse": "Samen der Weißtanne je m² bei Vollmast",
+    "wert": 345,
+    "einheit": "Samen/m²",
+    "bezugsjahr": 2004,
+    "geltung": "Deutschland, Altbestände, Erntesicht",
+    "quelle": "schirmer-2004-vermehrungsgut-weisstanne",
+    "fundstelle": "S. 55 und 57, eigene Rechnung",
+    "status": "schaetzung",
+    "anmerkung": "150 kg/ha × 23.000 Samen/kg / 10.000; Hohlkörner enthalten"
   }
 ]

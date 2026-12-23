@@ -2,9 +2,9 @@
 titel: Schneebrüche April 1980 (Ostthüringen) und Dezember 1981 (Thüringer Wald)
 thema: ereignisse
 status: umstritten
-stand: 2026-12-21
+stand: 2026-12-23
 geltung: Thüringen (damals DDR-Bezirke Erfurt, Gera, Suhl); Vergleich Sachsen (Bezirk Karl-Marx-Stadt) und Hessische Rhön
-quellen: [arenhoevel-2017-fichte-thueringen, profft-2020-waelder-noch-zu-retten, freise-2005-relative-kronenlaenge-fichte, henkel-1989-schneebruchflaechen-thueringer-gebirge, mddr-1981-dekadenwitterungsbericht, dwd-2026-tageswerte-kl-thueringen, dwd-2016-thema-des-tages-spaetwinter-april, nwfva-2016-naturwaldreservat-stirnberg, thueringenforst-2021-pm-schneebruch, tls-2012-pm-schadholz-2011, destatis-2026-genesis-41261-holzeinschlag, fva-2019-dufteis-schneebruch, ffk-gotha-2024-bwi4-thueringen, landesarchiv-thueringen-2026-findbuch-stfb-hildburghausen, nd-1980-biegsame-birken-schleiz, nd-1980-saegen-pferden-traktoren, nd-1980-moeglichst-viel-stammholz, nd-1980-eine-million-festmeter, nd-1980-suhler-forstleute-gera, nd-1981-schadholz-karl-marx-stadt, nd-1981-buerger-helfen-im-forst-gera, nd-1982-forstleute-suhl, nd-1982-buerger-helfen-forstarbeitern-suhl, nd-1982-mach-mit-thueringer-forstreviere, nd-1983-wenn-s-dem-wald-nicht-gut-geht, nd-1984-schon-80-prozent-aufgearbeitet]
+quellen: [arenhoevel-2017-fichte-thueringen, profft-2020-waelder-noch-zu-retten, freise-2005-relative-kronenlaenge-fichte, henkel-1989-schneebruchflaechen-thueringer-gebirge, mddr-1981-dekadenwitterungsbericht, dwd-2026-tageswerte-kl-thueringen, dwd-2016-thema-des-tages-spaetwinter-april, nwfva-2016-naturwaldreservat-stirnberg, thueringenforst-2021-pm-schneebruch, tls-2012-pm-schadholz-2011, destatis-2026-genesis-41261-holzeinschlag, fva-2019-dufteis-schneebruch, ffk-gotha-2024-bwi4-thueringen, landesarchiv-thueringen-2026-findbuch-stfb-hildburghausen, nd-1980-biegsame-birken-schleiz, nd-1980-saegen-pferden-traktoren, nd-1980-moeglichst-viel-stammholz, nd-1980-eine-million-festmeter, nd-1980-suhler-forstleute-gera, nd-1981-schadholz-karl-marx-stadt, nd-1981-buerger-helfen-im-forst-gera, nd-1982-forstleute-suhl, nd-1982-buerger-helfen-forstarbeitern-suhl, nd-1982-mach-mit-thueringer-forstreviere, nd-1983-wenn-s-dem-wald-nicht-gut-geht, nd-1984-schon-80-prozent-aufgearbeitet, sjb-ddr-1984-forst-s207]
 ---
 
 # Schneebrüche 1980 und 1981
@@ -57,6 +57,7 @@ quellen: [arenhoevel-2017-fichte-thueringen, profft-2020-waelder-noch-zu-retten,
 - Für 1980 sind die 1,5 Mio. fm nur der Thüringer Anteil. Schwerpunkt des Ereignisses waren Vogtland und Erzgebirge. Allein im Bezirk Karl-Marx-Stadt fielen 3,4 Mio. fm an [nd-1981-schadholz-karl-marx-stadt]. Die 7 Mio. fm für fünf Bezirke schließen Windwurf vom Juni 1980 mit ein [nd-1980-eine-million-festmeter].
 - Zum Vergleich mit der heutigen Statistik: Die amtliche Schnee/Duft-Reihe beginnt erst 2006. Ihr Höchstwert sind 448.400 m³ ohne Rinde im Jahr 2011 [destatis-2026-genesis-41261-holzeinschlag, Tabelle 41261-0012]. Der Schneebruch 1981 war damit rund zehnmal so groß wie das größte Schneejahr seit 2006 (eigene Rechnung, Einheiten nicht ganz vergleichbar).
 - Je Hektar: 5 Mio. fm verteilt auf den heutigen Thüringer Holzboden von 534.416 ha [ffk-gotha-2024-bwi4-thueringen, S. 2] ergeben rund 9 fm/ha, für 1980 rund 3 fm/ha (eigene Rechnung). Tatsächlich ballte sich der Schaden in den Fichtenlagen des Gebirges. In stark getroffenen Beständen der Rhön fielen 180 fm/ha an [nwfva-2016-naturwaldreservat-stirnberg, S. 13]. Ein 34-jähriger Fichtenbestand bei Lauscha fiel von geschlossenem Kronendach auf Bestockungsgrad 0,41 [freise-2005-relative-kronenlaenge-fichte, S. 24].
+- Im DDR-Einschlag sind die Ereignisse kaum zu sehen: 1979 9,57, 1980 10,28, 1981 10,12, 1982 10,35 und 1983 10,43 Mio. fm [sjb-ddr-1984-forst-s207, S. 207, Tab. 36]. Das Schadholz ersetzte offenbar regulären Einschlag (Deutung).
 - Fläche: Für keines der beiden Ereignisse wurde eine Schadfläche gefunden.
 
 ## Betroffene Bestände
@@ -114,7 +115,7 @@ Vorschlag für ein Spielereignis „Nassschnee-Großbruch“. Die Zahlen sind au
 
 - Primärquelle für die Mengen 1981: Gärtner (1987, Diss. TU Dresden) und die Akten der StFB, zum Beispiel der Derbholznachweis Hildburghausen 1981/82 [landesarchiv-thueringen-2026-findbuch-stfb-hildburghausen].
 - Schadfläche, Verteilung auf die Bezirke Suhl, Erfurt und Gera und Anteil der Baumarten für beide Ereignisse.
-- Umfang der Käfer-Folgeschäden 1982–1985.
+- Umfang der Käfer-Folgeschäden 1982–1985 (Nachsuche 23.12.2026 ohne Fund).
 - Warum ThüringenForst 2021 „1982 und 1985“ nannte.
 - Eisanhang bei den Ereignissen 2010/2011; die Pressemeldung vom März 2011 („Schnee- und Eisbruch“) war nur nach Anmeldung lesbar.
-- DDR-Einschlagsstatistik 1980–1984 nach Bezirken (Statistisches Jahrbuch der DDR) wurde nicht ausgewertet.
+- DDR-Einschlag nach Bezirken: Die gelesene Tabelle des Statistischen Jahrbuchs 1984 enthält nur Werte für die ganze DDR und kein Schadholz [sjb-ddr-1984-forst-s207].

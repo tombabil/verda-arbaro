@@ -3500,5 +3500,60 @@
     "fundstelle": "Abschnitt Ergebnisse",
     "status": "belegt",
     "anmerkung": "Berechnet 75,7 Mio. m³/a gegenüber amtlich 56,8 Mio. m³/a; Differenz im Mittel 17,2 Mio. m³/a. Brennholz nur zu etwa 48 % erfasst (rund 9,3 Mio. m³/a fehlend). Methodische Grundlage der späteren Thünen-Rückrechnung (hs-amtliche-statistik-erfassungsgrad-de)."
+  },
+  {
+    "id": "holzeinschlag-1972-ddr",
+    "groesse": "Rohholzeinschlag einschließlich Eigenverbrauch",
+    "wert": 7893.7,
+    "einheit": "1.000 fm",
+    "bezugsjahr": 1972,
+    "geltung": "DDR",
+    "quelle": "sjb-ddr-1984-forst-s207",
+    "fundstelle": "S. 207, Tab. 36",
+    "status": "belegt"
+  },
+  {
+    "id": "holzeinschlag-1973-ddr",
+    "groesse": "Rohholzeinschlag einschließlich Eigenverbrauch",
+    "wert": 9423.2,
+    "einheit": "1.000 fm",
+    "bezugsjahr": 1973,
+    "geltung": "DDR",
+    "quelle": "sjb-ddr-1984-forst-s207",
+    "fundstelle": "S. 207, Tab. 36",
+    "status": "belegt"
+  },
+  {
+    "id": "holzeinschlag-1980-ddr",
+    "groesse": "Rohholzeinschlag einschließlich Eigenverbrauch",
+    "wert": 10282.0,
+    "einheit": "1.000 fm",
+    "bezugsjahr": 1980,
+    "geltung": "DDR",
+    "quelle": "sjb-ddr-1984-forst-s207",
+    "fundstelle": "S. 207, Tab. 36",
+    "status": "belegt"
+  },
+  {
+    "id": "holzeinschlag-1981-ddr",
+    "groesse": "Rohholzeinschlag einschließlich Eigenverbrauch",
+    "wert": 10122.0,
+    "einheit": "1.000 fm",
+    "bezugsjahr": 1981,
+    "geltung": "DDR",
+    "quelle": "sjb-ddr-1984-forst-s207",
+    "fundstelle": "S. 207, Tab. 36",
+    "status": "belegt"
+  },
+  {
+    "id": "holzeinschlag-1982-ddr",
+    "groesse": "Rohholzeinschlag einschließlich Eigenverbrauch",
+    "wert": 10348.1,
+    "einheit": "1.000 fm",
+    "bezugsjahr": 1982,
+    "geltung": "DDR",
+    "quelle": "sjb-ddr-1984-forst-s207",
+    "fundstelle": "S. 207, Tab. 36",
+    "status": "belegt"
   }
 ]

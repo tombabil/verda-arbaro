@@ -4,7 +4,7 @@ thema: klima-schaeden
 status: belegt
 stand: 2026-12-23
 geltung: Thüringen (sieben DWD-Stationen vom Becken bis zur Kammlage); Schwellen teils Deutschland, Mitteleuropa oder Finnland
-quellen: [dwd-2026-tageswerte-kl-thueringen, dwd-2024-klimamittel-1991-2020, dwd-2026-cdc-opendata, ailliot-2015-wettergeneratoren-ueberblick, dwd-2026-wbi-dokumentation, dwd-2014-kurzbeschreibung-wbi, dwd-2026-wbi-nachberechnung, plothe-2024-wbi-praxis-afz, lau-2026-indikator-e3-waldbrandgefaehrdung, thueringenforst-2026-waldbrandgefahrenstufenkarte, thueringenforst-2026-waldschutzinfo-waldbrand, ufz-2026-duerremonitor, ffk-gotha-2026-bodenfeuchte-august, lenz-2015-dissertation-frostresistenz, vitasse-2014-frostresistenz-phaenologie, traiser-2026-klimawandel-bwi-standorte, nykaenen-1997-schneeschaeden, zubizarreta-2012-wind-schnee-hwind, dwd-2026-warnkriterien, dwd-2026-lexikon-beaufort, zeppenfeld-2023-wintersturm-boeen, hanewinkel-2015-windwurfschaeden, baier-2007-phenips, vanwagner-1985-fwi-gleichungen, vanwagner-1987-fwi-entwicklung, allen-1998-fao-56, usno-2026-astronomische-rechenformeln, schlyter-planetenpositionen, foerderdatenbank-2026-forstwirtschaftliche-massnahmen-thueringen, tlt-2024-drs-8-195-waldbraende-saale-orla, bjagdg-2026]
+quellen: [dwd-2026-tageswerte-kl-thueringen, dwd-2024-klimamittel-1991-2020, dwd-2026-cdc-opendata, ailliot-2015-wettergeneratoren-ueberblick, dwd-2026-wbi-dokumentation, dwd-2014-kurzbeschreibung-wbi, dwd-2026-wbi-nachberechnung, plothe-2024-wbi-praxis-afz, lau-2026-indikator-e3-waldbrandgefaehrdung, thueringenforst-2026-waldbrandgefahrenstufenkarte, thueringenforst-2026-waldschutzinfo-waldbrand, ufz-2026-duerremonitor, ffk-gotha-2026-bodenfeuchte-august, lenz-2015-dissertation-frostresistenz, vitasse-2014-frostresistenz-phaenologie, traiser-2026-klimawandel-bwi-standorte, nykaenen-1997-schneeschaeden, zubizarreta-2012-wind-schnee-hwind, dwd-2026-warnkriterien, dwd-2026-lexikon-beaufort, zeppenfeld-2023-wintersturm-boeen, hanewinkel-2015-windwurfschaeden, baier-2007-phenips, vanwagner-1985-fwi-gleichungen, vanwagner-1987-fwi-entwicklung, allen-1998-fao-56, usno-2026-astronomische-rechenformeln, schlyter-planetenpositionen, foerderdatenbank-2026-forstwirtschaftliche-massnahmen-thueringen, tlt-2024-drs-8-195-waldbraende-saale-orla, bjagdg-2026, meyer-2023-spaetfrost-modell-buche]
 ---
 
 # Tageswetter in Thüringen
@@ -74,6 +74,26 @@ Quelle aller Werte: [dwd-2026-tageswerte-kl-thueringen], Kennzahlen `tw-*-1991-2
 | Schmücke | 05.05. (18.04.–26.05.) | 16.10. | 165 | 18.04. | 18.05. | 19,4 | 13,6; 21 | 0,3; 2 |
 
 Trockenperiode = Folge von Tagen unter 1,0 mm. Spätfrosttage = Tage mit Minimum höchstens 0 °C vom 21. März bis 31. Juli, abgegrenzt wie bei [traiser-2026-klimawandel-bwi-standorte].
+
+### Schadenswetter nach Höhenlage 1991–2020 (eigene Auswertung, 23.12.2026)
+
+Quelle: [dwd-2026-tageswerte-kl-thueringen], Werkzeug `werkzeuge/wetter_schadtage.py`. Nassschnee = mindestens 40 mm in fünf Tagen, gezählt an Tagen mit Tagesmittel −3 bis +0,6 °C und Wind unter 9 m/s. Frost ab 1. Mai = Anteil der Jahre mit einem Minimum bis −3,2 °C (Schwelle junger Eschenblätter).
+
+| Station | Höhe | Nassschnee ab 40 mm je 10 Jahre | ab 60 mm | Bodenfrost (5 cm) ab 1. Mai | ab 10. Mai | Luft (2 m) ab 1. Mai |
+|---|---|---|---|---|---|---|
+| Artern | 164 m | 0,0 | 0,0 | 13 % | 7 % | 0 % |
+| Erfurt-Weimar | 317 m | 0,0 | 0,0 | 17 % | 7 % | 0 % |
+| Meiningen | 450 m | 0,0 | 0,0 | 27 % | 17 % | 0 % |
+| Schleiz | 501 m | 0,0 | 0,0 | 33 % | 29 % | 0 % |
+| Bad Lobenstein | 496 m | 0,0 | 0,0 | 24 % | 10 % | 0 % |
+| Kleiner Inselsberg | 732 m | 7,7 | 1,3 | 31 % | 17 % | 0 % |
+| Neuhaus am Rennweg | 845 m | 8,0 | 2,0 | 30 % | 20 % | 3 % |
+| Schmücke | 938 m | 10,3 | 3,1 | 28 % | 17 % | 3 % |
+
+- **Nassschnee ist an den ausgewerteten Stationen eine Sache der Kammlagen.** Unterhalb von etwa 500 m kam die Schwelle in 30 Jahren nicht vor, ab 730 m sieben- bis zehnmal je Jahrzehnt. Zwischen 500 und 730 m fehlt eine Station. Die Reihe trifft das Ereignis vom Dezember 1981 (Kleiner Inselsberg, 73 mm bis 8.12.1981).
+- **Die Obergrenze +0,6 °C ist zu eng.** Am 23. und 24. April 1980 fielen in Bad Lobenstein (496 m) 59 mm bei Tagesmitteln von 0,5 und 0,7 °C; mit der Schwelle bleibt nur der erste Tag (22 mm) übrig, der Schneebruch dieses Tages wird verfehlt. Mit +1,0 °C wird er erkannt, und in der Tiefe kommt etwa ein Ereignis in 30 Jahren hinzu (Erfurt-Weimar 0, Meiningen und Bad Lobenstein je 1).
+- **Unterkühlter Regen** lässt sich aus Tageswerten nur grob erkennen (reiner Regen ab 1 mm bei Tageshöchstwert unter 0 °C): 0 bis 2,0 Tage je zehn Jahre, höchstens 9,0 mm (Schmücke, 2.11.1992). In Kammlagen ist die Niederschlagsform oft unbekannt; kurze Lagen fehlen. Das ist kein Maß für Eisanhang.
+- **Spätfrost:** Am Boden erreicht −3,2 °C ab dem 1. Mai 13 bis 33 % der Jahre, in 2 m Höhe höchstens 3 %. Krautschicht und Jungwuchs sind also weit häufiger betroffen als Kronen. Der Unterschied zwischen Tal und Kamm ist klein, solange der Stichtag gleich bleibt; der spätere Austrieb in der Höhe ist nicht berücksichtigt. Bis −4,8 °C (Buche) kam am Boden ab dem 1. Mai in 0 bis 12 % der Jahre vor. Für die Luft in 2 m gilt bei der Buche eine höhere Schadschwelle, −1,65 °C [meyer-2023-spaetfrost-modell-buche, S. 7]. Sie wurde ab dem 1. Mai in Artern nie, in Schleiz in 4 %, in Erfurt-Weimar in 7 %, in Meiningen in 10 %, in Neuhaus und am Kleinen Inselsberg in 13 %, in Bad Lobenstein in 17 % und auf der Schmücke in 21 % der Jahre erreicht.
 
 ### Änderung 1961–1990 → 1991–2020 (vollständige Stationen, eigene Auswertung)
 

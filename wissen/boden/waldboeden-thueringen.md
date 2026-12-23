@@ -2,9 +2,9 @@
 titel: Waldböden in Thüringen – Substrate, Gründigkeit, Wasserspeicher, Nährkraft und Säurezustand
 thema: boden
 status: belegt
-stand: 2026-12-20
+stand: 2026-12-23
 geltung: Thüringen (98 BZE-II-Punkte, 14 Wald- und Hauptmessstationen); Hainich-Dün auf Muschelkalk im Detail; bundesweite BZE-II-Kennwerte zum Vergleich
-quellen: [wellbrock-2016-bze2-thuenen-report-43, thueringenforst-2016-bze2-punktsteckbriefe, burse-2010-waldbodenzustandsbericht-thueringen, ffk-gotha-2026-bodenfeuchte-august, kohlhepp-2017-hainich-grundwasser, guckland-2009-hainich-boden-buchenanteil, kraemer-2010-hainich-bodenwasser, petzold-2016-altdaten-bodenwasserspeicher, schmidt-2015-synopse-standortskartierung, weis-goettlein-2009-wasserhaushalt-bergwald, thueringenforst-2015-baumartenempfehlung-tabellenwerk, thueringenforst-2026-forstliche-geodaten, jacob-2010-hainich-streu-naehrstoffe]
+quellen: [wellbrock-2016-bze2-thuenen-report-43, thueringenforst-2016-bze2-punktsteckbriefe, burse-2010-waldbodenzustandsbericht-thueringen, ffk-gotha-2026-bodenfeuchte-august, kohlhepp-2017-hainich-grundwasser, guckland-2009-hainich-boden-buchenanteil, kraemer-2010-hainich-bodenwasser, petzold-2016-altdaten-bodenwasserspeicher, schmidt-2015-synopse-standortskartierung, weis-goettlein-2009-wasserhaushalt-bergwald, thueringenforst-2015-baumartenempfehlung-tabellenwerk, thueringenforst-2026-forstliche-geodaten, jacob-2010-hainich-streu-naehrstoffe, benning-2016-leitbodenprofile-sachsen-thueringen, petzold-benning-2017-standortskartierung-wissen, falk-2025-bze3-bayern]
 ---
 
 # Waldböden in Thüringen
@@ -126,6 +126,6 @@ Weitere Zahlen in `../zahlen/boden-wasser-kohlenstoff.json` (Kennungen `bo-th-�
 ## Offene Fragen
 
 - Grenzwerte der Thüringer Nährkraftstufen (BS, C/N, pH je Stufe) aus SEA 74 sind nicht frei belegt.
-- nFK-Werte je Lokalbodenform: Thüringen hat über 1.800 Altprofile ausgewertet [petzold-2016-altdaten-bodenwasserspeicher, S. 5]; die Tabelle ist nicht veröffentlicht.
-- BZE-III-Ergebnisse für Thüringen (Aufnahme 2022–2024) sind noch nicht frei verfügbar.
+- nFK-Werte je Lokalbodenform: Thüringen hat über 1.800 Altprofile ausgewertet [petzold-2016-altdaten-bodenwasserspeicher, S. 5]; veröffentlicht sind nur fünf Beispiele (bis 80 cm: Sand-Braunerde 83, Schiefer 106, Phyllit 119, Granit 145, Gneis 163 mm) [benning-2016-leitbodenprofile-sachsen-thueringen, Tab. 2]. Die Datenbank mit Leitprofilen und nFK je Horizont für die Punkte der Bundeswaldinventur ist beim Thünen-Institut frei verfügbar [petzold-benning-2017-standortskartierung-wissen, S. 26]; sie ist hier noch nicht ausgewertet.
+- BZE-III-Ergebnisse für Thüringen (Aufnahme 2022–2024) sind noch nicht frei verfügbar. In Bayern liefen die letzten Aufnahmen bis Juni 2025, die Bodenproben waren da noch im Labor [falk-2025-bze3-bayern, S. 23].
 - Auenböden und Pelosole des Keupers sind in den gefundenen Thüringer Daten kaum vertreten.

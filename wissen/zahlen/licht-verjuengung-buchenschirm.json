@@ -1174,5 +1174,83 @@
     "fundstelle": "S. 55",
     "status": "belegt",
     "anmerkung": "Kluppschwelle im Bericht nicht genannt; Stammzahlverteilung flachte sich ab, kein Zusammenbruch."
+  },
+  {
+    "id": "lvb-licht-riesengebirge-buche",
+    "groesse": "Relative Strahlung am Boden unter Buche, 6–20 Uhr",
+    "wert": 4.17,
+    "einheit": "%",
+    "bezugsjahr": 2008,
+    "geltung": "Riesengebirge, je Baumart ein Bestand, Grundfläche unbekannt",
+    "quelle": "dobrowolska-2008-tanne-riesengebirge",
+    "fundstelle": "S. 403, Tab. 8",
+    "status": "belegt"
+  },
+  {
+    "id": "lvb-licht-riesengebirge-fichte",
+    "groesse": "Relative Strahlung am Boden unter Fichte, 6–20 Uhr",
+    "wert": 6.96,
+    "einheit": "%",
+    "bezugsjahr": 2008,
+    "geltung": "Riesengebirge, je Baumart ein Bestand, Grundfläche unbekannt",
+    "quelle": "dobrowolska-2008-tanne-riesengebirge",
+    "fundstelle": "S. 403, Tab. 8",
+    "status": "belegt"
+  },
+  {
+    "id": "lvb-licht-riesengebirge-birke",
+    "groesse": "Relative Strahlung am Boden unter Birke, 6–20 Uhr",
+    "wert": 11.08,
+    "einheit": "%",
+    "bezugsjahr": 2008,
+    "geltung": "Riesengebirge, je Baumart ein Bestand, Grundfläche unbekannt",
+    "quelle": "dobrowolska-2008-tanne-riesengebirge",
+    "fundstelle": "S. 403, Tab. 8",
+    "status": "belegt"
+  },
+  {
+    "id": "lvb-licht-riesengebirge-kiefer",
+    "groesse": "Relative Strahlung am Boden unter Kiefer, 6–20 Uhr",
+    "wert": 12.81,
+    "einheit": "%",
+    "bezugsjahr": 2008,
+    "geltung": "Riesengebirge, je Baumart ein Bestand, Grundfläche unbekannt",
+    "quelle": "dobrowolska-2008-tanne-riesengebirge",
+    "fundstelle": "S. 403, Tab. 8",
+    "status": "belegt"
+  },
+  {
+    "id": "lvb-licht-riesengebirge-laerche",
+    "groesse": "Relative Strahlung am Boden unter Lärche, 6–20 Uhr",
+    "wert": 19.19,
+    "einheit": "%",
+    "bezugsjahr": 2008,
+    "geltung": "Riesengebirge, je Baumart ein Bestand, Grundfläche unbekannt",
+    "quelle": "dobrowolska-2008-tanne-riesengebirge",
+    "fundstelle": "S. 403, Tab. 8",
+    "status": "belegt"
+  },
+  {
+    "id": "lvb-licht-tanne-jata",
+    "groesse": "Relative PAR unter fast reinem Tannenbestand, Boden bis 4 m Höhe",
+    "spanne": [4.59, 6.19],
+    "einheit": "%",
+    "bezugsjahr": 1996,
+    "geltung": "Jata (Ostpolen), 90 % Tanne, Schlussgrad 0,7",
+    "quelle": "dobrowolska-1998-licht-tannenverjuengung-jata",
+    "fundstelle": "Tab. 1 und 2",
+    "status": "belegt",
+    "anmerkung": "Spanne der Mittel in vier Messhöhen"
+  },
+  {
+    "id": "lvb-licht-hainbuche-jata",
+    "groesse": "Relative PAR unter Mischbestand mit Hainbuche, Boden bis 4 m Höhe",
+    "spanne": [1.23, 1.59],
+    "einheit": "%",
+    "bezugsjahr": 1996,
+    "geltung": "Jata (Ostpolen), Schlussgrad 0,4",
+    "quelle": "dobrowolska-1998-licht-tannenverjuengung-jata",
+    "fundstelle": "S. 178, Tab. 2",
+    "status": "belegt"
   }
 ]
