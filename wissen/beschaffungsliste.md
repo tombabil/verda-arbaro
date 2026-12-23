@@ -19,7 +19,7 @@ Diese Liste nennt alle Werke, die für die Wissensbasis gebraucht werden, dem Pr
 
 ## Zählung
 
-**Werke gesamt: 731**, davon 238 mit Vorrang; 306 mit DOI, 80 mit ISBN, 102 mit freier Fassung.
+**Werke gesamt: 735**, davon 238 mit Vorrang; 306 mit DOI, 80 mit ISBN, 102 mit freier Fassung.
 
 | Abschnitt | Werke | davon Vorrang |
 |---|---:|---:|
@@ -30,28 +30,28 @@ Diese Liste nennt alle Werke, die für die Wissensbasis gebraucht werden, dem Pr
 | Wild, Jagd, Verbiss und Schäle | 215 | 87 |
 | Wolf, Luchs, Muffelwild und weitere Wildarten | 90 | 35 |
 | Vögel, Klanglandschaft und akustisches Monitoring | 22 | 3 |
-| Arten, Totholz, Naturschutz und Rewilding | 118 | 40 |
-| Recht, Betrieb, Ökonomie und Holzernte | 90 | 15 |
-| Amtliche Dokumente, Daten und Landesrecht | 57 | 23 |
+| Arten, Totholz, Naturschutz und Rewilding | 119 | 40 |
+| Recht, Betrieb, Ökonomie und Holzernte | 92 | 15 |
+| Amtliche Dokumente, Daten und Landesrecht | 58 | 23 |
 
 | Nachweis | Werke |
 |---|---:|
 | verifiziert | 403 |
-| teilweise bestätigt | 239 |
-| unbestätigt | 89 |
+| teilweise bestätigt | 242 |
+| unbestätigt | 90 |
 
 | Hindernis | Werke |
 |---|---:|
 | Bezahlschranke | 221 |
 | nur gedruckt | 135 |
-| frei, von Hand abrufbar | 212 |
+| frei, von Hand abrufbar | 215 |
 | nicht veröffentlicht | 43 |
-| Zugang ungeklärt | 120 |
+| Zugang ungeklärt | 121 |
 
 | Typ | Werke |
 |---|---:|
-| amtlich | 103 |
-| bericht | 71 |
+| amtlich | 106 |
+| bericht | 72 |
 | buch | 81 |
 | buchkapitel | 20 |
 | datensatz | 14 |
@@ -2531,6 +2531,10 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
 
 ## 9. Arten, Totholz, Naturschutz und Rewilding
 
+- **Albrecht, K. (2015):** Leistungsbeschreibungen für faunistische Untersuchungen im Zusammenhang mit landschaftsplanerischen Fachbeiträgen und Artenschutzbeitrag. (Forschung Straßenbau und Straßenverkehrstechnik, Heft 1115).
+  Hindernis: Zugang ungeklärt (Volltext bei der Suche nicht frei gefunden; Autorenliste unvollständig). Wofür: Methodenblätter mit Zeitbedarf je Kartierung (Brutvögel, Fledermäuse, Baumhöhlen); Grundlage für Gutachterkosten je Hektar im Spiel.
+  Nachweis: teilweise bestätigt – Zitiert als Albrecht et al. 2014 in Hessen Mobil, Kartiermethodenleitfaden, 3. Fassung 2020; Heftnummer nur aus Suchergebnis.
+  Suche: `"Leistungsbeschreibungen für faunistische Untersuchungen" Heft 1115` · Kennung: `albrecht-2015-leistungsbeschreibungen-faunistische-untersuchungen`
 - **Anthes, Nils; Fartmann, Thomas; Hermann, Gabriel; Kaule, Giselher (2003):** Combining larval habitat quality and metapopulation structure – the key for successful management of pre-alpine Euphydryas aurinia colonies. *Journal of Insect Conservation* 7(3): 175–185.
   DOI [10.1023/A:1027330422958](<https://doi.org/10.1023/A:1027330422958>)
   Hindernis: Bezahlschranke (Verlagsseite kostenpflichtig). Wofür: Messbare Larvalhabitate, Mahdanteile und Metapopulationsabstände beim Goldenen Scheckenfalter.
@@ -3879,11 +3883,21 @@ Diese Werke und Dokumente sind öffentlich, liegen aber hinter einer Zugangsprü
   Nachweis: verifiziert – EUR-Lex/CELLAR https://eur-lex.europa.eu/eli/C/2026/3896/oj.
   Anmerkung: CELEX 52026XC03896; Berichtigung 52026XC03896R(01) vom 7.8.2026 (nicht die deutsche Fassung). Frühere Fassungen: C/2024/6789, C/2025/4524.
   Suche: `CELEX 52026XC03896 Leitlinien Verordnung (EU) 2023/1115` · Kennung: `eu-kom-2026-eudr-leitlinien`
+- **Freistaat Thüringen (2005):** Thüringer Verordnung über die öffentliche Bestellung von Sachverständigen in der Land- und Forstwirtschaft (LwSachBestV TH).
+  Hindernis: frei, von Hand abrufbar (nur über das Landesrechtsportal nachgewiesen, dort nicht abrufbar). Wofür: Zuständige Stelle, Voraussetzungen und Dauer der öffentlichen Bestellung von Forstsachverständigen.
+  Nachweis: unbestätigt.
+  Anmerkung: Arbeitstitel nach Suchauszug; amtlicher Titel und Fundstelle nicht bestätigt.
+  Suche: `LwSachBestV TH 2005 öffentliche Bestellung Sachverständige Landwirtschaft Forstwirtschaft Thüringen` · Kennung: `thueringen-2005-lwsachbestv`
 - **Gutachterausschüsse für Grundstückswerte in Thüringen / TLBG (o. J.):** Erläuterungen zu den Bodenrichtwerten für forstwirtschaftliche Flächen (BORIS-TH).
   Hindernis: frei, von Hand abrufbar (Geoportal und TLBG-Seiten mit Captcha). Wofür: Bedeutung und Abgrenzung der forstlichen Bodenrichtwerte (mit/ohne Aufwuchs).
   Nachweis: unbestätigt.
   Anmerkung: Arbeitstitel. Die Bodenrichtwertdienste selbst sind belegt (Steckbrief gdi-th-2026-boris-th-bodenrichtwerte), die Erläuterungsseite konnte wegen Captcha nicht gelesen werden.
   Suche: `BORIS-TH Erläuterungen Bodenrichtwerte forstwirtschaftliche Flächen Thüringen Gutachterausschuss` · Kennung: `gutachterausschuesse-th-laufend-forstliche-bodenrichtwerte`
+- **Land- und Forstwirtschaftliche Arbeitgebervereinigung (Bereich Rheinischer Landwirtschafts-Verband), IG BAU, Bund Deutscher Forstleute NRW (2023):** Tarifvertrag für Forstangestellte in privaten Forstbetrieben in Nordrhein-Westfalen, Entgelte ab 1. Oktober 2023.
+  Hindernis: frei, von Hand abrufbar (Übersicht im Tarifregister NRW, Abruf mit Zeitüberschreitung). Wofür: Tarifentgelte von Förstern im Privatdienst.
+  Nachweis: teilweise bestätigt – https://www.tarifregister.nrw.de/material/forstbetriebe3.pdf (nur Suchauszug gesehen).
+  Anmerkung: Arbeitstitel; genauer Titel des Tarifvertrags nicht bestätigt.
+  Suche: `Tarifregister NRW "Forstbetriebe, private" Oberförster Forstverwalter Entgelt` · Kennung: `lfav-nrw-tarifvertrag-private-forstbetriebe`
 - **Statistisches Bundesamt (Destatis) (o. J.):** GENESIS-Online, Tabelle 61231-0002: Erzeugerpreisindizes der Produkte des Holzeinschlags aus den Staatsforsten, Monate, nach Holzart und Sorte (2021–2026).
   freie Fassung <https://genesis.destatis.de/datenbank/online?sequenz=tabelleErgebnis&selectionname=61231-0002>
   Hindernis: frei, von Hand abrufbar (REST-Abruf mit Gastzugang abgelehnt (Code 15); Weboberfläche nur per JavaScript; von Hand oder mit kostenloser Registrierung abrufen). Wofür: Monatswerte Kiefer (Stammholz, B, C) 2022–2026, um „Kiefernrundholz heute rund 30 % teurer als 2022“ direkt zu prüfen (FC-AA04); Fichte-Monatswerte ab 2021 für die Simulation.
@@ -3948,6 +3962,10 @@ Diese Werke und Dokumente sind öffentlich, liegen aber hinter einer Zugangsprü
   Nachweis: teilweise bestätigt – Lacerta-Bibliografie https://www.lacerta.de/AF/Bibliografie/BIB_17584.pdf.
   Anmerkung: Titel ist Arbeitstitel (Haupttitel nicht bestätigt). Enthält u. a. Beiträge zum Fadenmolch, zu Feuersalamander-Gewässern und zur Gefährdung durch den Klimawandel. Ob eine freie PDF-Fassung besteht, ist offen.
   Suche: `Naturschutzreport Heft 31 2025 Jena Amphibien Reptilien Thüringen` · Kennung: `ars-2025-naturschutzreport-31`
+- **Freistaat Thüringen (2016):** Thüringer Ausbildungs- und Prüfungsordnung für Jäger, Falkner und Jagdaufseher (ThürAPOJ) vom 6. Dezember 2016.
+  Hindernis: frei, von Hand abrufbar. Wofür: Umfang und Inhalte der Jagdaufseher- und Falknerprüfung, Zugang mit eingeschränkter Jägerprüfung.
+  Nachweis: teilweise bestätigt – https://ljv-thueringen.de/bildung/jaegerpruefung/.
+  Suche: `Gesetz- und Verordnungsblatt für den Freistaat Thüringen, Ausgabe vom 30.12.2016; auch über das Landesrechtsportal` · Kennung: `thuerapoj-2016`
 - **Freistaat Thüringen, oberste Jagdbehörde bzw. Landesjagdverband Thüringen (o. J.):** Thüringer Prüfungsordnung zur Durchführung von Brauchbarkeitsprüfungen für Jagdhunde (JagdBrauchPrO TH).
   Hindernis: frei, von Hand abrufbar (Amtliches Landesrechtsportal Thüringen für automatisierte Abrufe gesperrt (nicht umgangen); Fundstelle und Fassung nicht ermittelt). Wofür: Anforderungen an brauchbare Jagdhunde in Thüringen (Fächer, Prüfungsstellen) für die Hunde-Infrastruktur im Spiel.
   Nachweis: teilweise bestätigt – Inhaltsverzeichnis eines Thüringer Jagdrechtskommentars (Leseprobe): https://www.lehmanns.ch/media/13326/1.

@@ -17451,5 +17451,72 @@
     "band": "138",
     "heft": "3",
     "seiten": "495–511"
+  },
+  {
+    "id": "lfav-nrw-tarifvertrag-private-forstbetriebe",
+    "abschnitt": "recht-betrieb",
+    "vorrang": false,
+    "koerperschaft": "Land- und Forstwirtschaftliche Arbeitgebervereinigung (Bereich Rheinischer Landwirtschafts-Verband), IG BAU, Bund Deutscher Forstleute NRW",
+    "jahr": 2023,
+    "titel": "Tarifvertrag für Forstangestellte in privaten Forstbetrieben in Nordrhein-Westfalen, Entgelte ab 1. Oktober 2023",
+    "typ": "amtlich",
+    "sprache": "de",
+    "hindernis": "frei-von-hand",
+    "hindernis_detail": "Übersicht im Tarifregister NRW, Abruf mit Zeitüberschreitung",
+    "wofuer": "Tarifentgelte von Förstern im Privatdienst",
+    "suchhilfe": "Tarifregister NRW \"Forstbetriebe, private\" Oberförster Forstverwalter Entgelt",
+    "nachweis": "teilweise",
+    "nachweis_quelle": "https://www.tarifregister.nrw.de/material/forstbetriebe3.pdf (nur Suchauszug gesehen)",
+    "anmerkung": "Arbeitstitel; genauer Titel des Tarifvertrags nicht bestätigt."
+  },
+  {
+    "id": "thueringen-2005-lwsachbestv",
+    "abschnitt": "recht-betrieb",
+    "vorrang": false,
+    "koerperschaft": "Freistaat Thüringen",
+    "jahr": 2005,
+    "titel": "Thüringer Verordnung über die öffentliche Bestellung von Sachverständigen in der Land- und Forstwirtschaft (LwSachBestV TH)",
+    "typ": "amtlich",
+    "sprache": "de",
+    "hindernis": "frei-von-hand",
+    "hindernis_detail": "nur über das Landesrechtsportal nachgewiesen, dort nicht abrufbar",
+    "wofuer": "Zuständige Stelle, Voraussetzungen und Dauer der öffentlichen Bestellung von Forstsachverständigen",
+    "suchhilfe": "LwSachBestV TH 2005 öffentliche Bestellung Sachverständige Landwirtschaft Forstwirtschaft Thüringen",
+    "nachweis": "unbestaetigt",
+    "anmerkung": "Arbeitstitel nach Suchauszug; amtlicher Titel und Fundstelle nicht bestätigt."
+  },
+  {
+    "id": "thuerapoj-2016",
+    "abschnitt": "amtlich-thueringen",
+    "vorrang": false,
+    "titel": "Thüringer Ausbildungs- und Prüfungsordnung für Jäger, Falkner und Jagdaufseher (ThürAPOJ) vom 6. Dezember 2016",
+    "typ": "amtlich",
+    "jahr": 2016,
+    "sprache": "de",
+    "hindernis": "frei-von-hand",
+    "wofuer": "Umfang und Inhalte der Jagdaufseher- und Falknerprüfung, Zugang mit eingeschränkter Jägerprüfung",
+    "suchhilfe": "Gesetz- und Verordnungsblatt für den Freistaat Thüringen, Ausgabe vom 30.12.2016; auch über das Landesrechtsportal",
+    "nachweis": "teilweise",
+    "koerperschaft": "Freistaat Thüringen",
+    "nachweis_quelle": "https://ljv-thueringen.de/bildung/jaegerpruefung/"
+  },
+  {
+    "id": "albrecht-2015-leistungsbeschreibungen-faunistische-untersuchungen",
+    "abschnitt": "arten-naturschutz",
+    "vorrang": false,
+    "autoren": [
+      "Albrecht, K."
+    ],
+    "jahr": 2015,
+    "titel": "Leistungsbeschreibungen für faunistische Untersuchungen im Zusammenhang mit landschaftsplanerischen Fachbeiträgen und Artenschutzbeitrag",
+    "typ": "bericht",
+    "reihe": "Forschung Straßenbau und Straßenverkehrstechnik, Heft 1115",
+    "sprache": "de",
+    "hindernis": "unbekannt",
+    "hindernis_detail": "Volltext bei der Suche nicht frei gefunden; Autorenliste unvollständig",
+    "wofuer": "Methodenblätter mit Zeitbedarf je Kartierung (Brutvögel, Fledermäuse, Baumhöhlen); Grundlage für Gutachterkosten je Hektar im Spiel.",
+    "suchhilfe": "\"Leistungsbeschreibungen für faunistische Untersuchungen\" Heft 1115",
+    "nachweis": "teilweise",
+    "nachweis_quelle": "Zitiert als Albrecht et al. 2014 in Hessen Mobil, Kartiermethodenleitfaden, 3. Fassung 2020; Heftnummer nur aus Suchergebnis"
   }
 ]

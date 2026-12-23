@@ -1185,3 +1185,16 @@ Nachtrag zum Betriebsmodul (23.12.2026), offen:
 - Samenbaumabstand wird nicht aus Nachbarbeständen abgeleitet (keine Lage der Bestände zueinander; Birke und Eberesche in einer Artengruppe).
 - Bei Teilflächen (Femel, Loch, Saum) erhält ein kleines geräumtes Loch volles Licht statt des Lichts im Bestandesinneren; die Verjüngung wächst dort zu schnell.
 - Baumlagen in Kartenkoordinaten werden vom Raster noch nicht verstanden (Umriss je Bestand fehlt).
+
+## Forst- und jagdnahe Berufe (23.12.2026)
+
+Eingearbeitet: 28 Einträge zu Berufen und Rollen rund um Wald und Jagd.
+
+Offen:
+
+- Berufe, Forst: tatsächliche Besoldung der Thüringer Revier- und Forstamtsleiter; Zahl und Honorare freier Förster und Sachverständiger; Ablauf der Forstschutz-Bestätigung; § 58 ThürWaldG nur in Lesefassung 2023 gelesen.
+- Berufe, Unternehmer: Wartezeiten, Zahl der Betriebe und Marktstundensätze in Thüringen; Zahl der Pferderücker; Qualifikation für Seilkran; Provisionen im Holzhandel; Vergütung der FBG-Geschäftsführung.
+- Berufe, Jagd: Jagdscheingebühr seit 2024; Vergütung der Wildschadensschätzer; Zahl bestätigter Jagdaufseher; ThürAPOJ 2016; Rechtsprechung zum Anhalterecht.
+- Berufe, Naturschutz: Zahl, Eingruppierung und Befugnisse der Ranger; Zahl und Vergütung der Rissgutachter; Kartierkosten je Hektar Wald.
+- Berufe, Sonstiges: Löhne der Schäfer und Fischwirte; Marktpreise für Waldgutachten; Median-Entgelt Forstwirt 4.054 € liegt über der höchsten Tarifstufe EG 5 (3.720 €), ungeklärt.
+- Die Fachtexte sind erst teilweise am Original gegengelesen (nachgeprüft: Vermessungs- und Jagdscheingebühren, Arbeitsmarktstatistik, BWaldG §§ 18, 37, 38, FoVG §§ 7, 17, BGB § 831).
