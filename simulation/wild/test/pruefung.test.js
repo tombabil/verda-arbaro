@@ -32,7 +32,9 @@ test('Strecke je 100 ha bei stabilem Bestand: Reh, Rot, Schwarz in der Thüringe
 
 test('Höhere Rehdichte mit entsprechend höherer Kapazität trägt die Strecke der Landesjagdbezirke (Konsistenz)', () => {
   // Ohne höheren Äsungsindex dämpft die Kapazität (Spielannahme) den Zuwachs; siehe PRUEFBERICHT.md.
-  const f = 6.0 / 3.35;
+  // Faktor aus den Kennzahlen: Mitte der Strecke der Landesjagdbezirke / Strecke des Landes
+  const [u, o] = kz('jagd-streckendichte-rehwild-th-landesforst').spanne;
+  const f = (u + o) / 2 / kz('wi-streckendichte-rehwild-th-gesamt-2022').wert;
   const d = f * P.arten.reh.referenzdichte;
   const { e } = stabil({ flaeche_ha: 2000, dichte: { reh: d }, umland: { reh: d }, aesungsindex: f }, 40, {});
   zwischen(e.arten.reh.streckeJe100ha, kz('jagd-streckendichte-rehwild-th-landesforst').spanne, 'Reh Landesforst');

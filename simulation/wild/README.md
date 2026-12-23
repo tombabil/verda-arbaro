@@ -35,7 +35,7 @@ Messwerte (Verbiss- und Schälprozente, Gewichte, Strecken, Streifgebiete) werde
 | Zuwachsrate Reh 120 %, Rot/Dam/Muffel 75 % der Weibchen | `jagd-zuwachsrate-*-th` | ThJGAVO § 18 |
 | Abschussgliederung | `jagd-abschussgliederung-*`, `wi-abschussgliederung-muffel-*`, `-damwild-*` | ThJGAVO § 20 |
 | Zuwachs Schwarzwild 115 % des Bestands (seit 23.12.2026, vorher 200 %) | `wd-schwarz-nettozuwachs-polen` (vorher `wi-zuwachs-schwarzwild-gesamtbestand`) | Zähltreiben Nordostpolen, ein Jahr; Übertragung ist Annahme (`sa-schwarz-stand`) |
-| Streckendichten Reh 3,35, Rot 1,41 Stück/100 ha; Schwarz 2,14 (Mittel 2014/15–2024/25, vorher 1,49) | `wi-streckendichte-*`, `wd-schwarz-streckendichte-th-2014-2024` | Landtagsdrucksachen, DJV-Jahresstrecken; eigene Rechnung |
+| Streckendichten Reh 2,94 (bis 23.12.2026 3,35, Landeswald doppelt gezählt), Rot 1,41 Stück/100 ha; Schwarz 2,37 (Mittel 2014/15–2024/25) auf 1,43 Mio. ha Jagdfläche | `wi-streckendichte-*`, `wd-schwarz-streckendichte-th-2014-2024` | Landtagsdrucksachen, DJV-Jahresstrecken; eigene Rechnung |
 | Fallwildanteil an der Strecke | `wi-fallwild-anteil-strecke-*-ni` | Landesjagdbericht Niedersachsen 2023/24 |
 | Streifgebiete (Kernel 95 %): Reh 69 ha Mischlandschaft bzw. 351 ha Waldgebiet, Rot 543 (weiblich) / 949 (männlich), Muffel 544, Schwarz 460 ha | `rn-reh-streifgebiet-kde95`, `wi-streifgebiet-reh-sommer`, `wi-streifgebiet-rothirsch-jahr`, `wa-muffel-aktionsraum-kernel95`, `rn-sw-streifgebiet-kde95-mv` | Telemetrie; Thüringer MCP-Werte (`rn-rot-streifgebiet-*-th`) nur als Prüfstein |
 | Abwanderung junger Rehe: Anteil 34 % (Mischlandschaft) bzw. 12 % (Waldgebiet), mittlere Distanz 12,85 km | `rn-reh-abwanderung-anteil`, `rn-reh-abwanderung-distanz` | |
@@ -289,7 +289,7 @@ Die beiden Standfaktoren zusammen sind ((Stände + w · wirksame Hunde) / 100 ha
 
 Jagdform (`e.jagdform`): `drueckjagd` (Standard; Pfälzer Bezug, gilt auch für Standschnaller-Jagden mit wenigen Hunden wie in Niederösterreich) oder `stoeberjagd` (viele kurzjagende Hunde mit Durchgehern). Die Stöberjagd wirkt nur auf Rehwild; ihre Rehstrecke ist eine Schätzung an einem einzigen Revier, deshalb steht bei Rehwild zusätzlich `erwartetSpanne` und ein Hinweis in der Du-Form. Auf Flächen unter 550 ha und unter 3,7 Hunden je 100 ha gibt es je einen Hinweis; einen Abschlag für kleine Flächen rechnet das Modell nicht (nicht belegt).
 
-Dichte: Die Bezüge gelten je 100 ha Wald (Pfälzerwald, Polen). `dichte` soll deshalb die Dichte in der Treibfläche sein, nicht die Dichte je 100 ha Jagdfläche mit Feld; die Referenzdichten des Moduls (Reh 6,28, Sau 0,84) sind Werte je 100 ha Jagdfläche (KOPPLUNG.md).
+Dichte: Die Bezüge gelten je 100 ha Wald (Pfälzerwald, Polen). `dichte` soll deshalb die Dichte in der Treibfläche sein, nicht die Dichte je 100 ha Jagdfläche mit Feld; die Referenzdichten des Moduls (Reh 5,51, Sau 2,31) sind Werte je 100 ha Jagdfläche (KOPPLUNG.md).
 
 Bis 22.12.2026 stand für Sauen ein Summand h_S = 0,063 · (min(Hunde/100 ha; 8,7) − 4,5) · A/100 in der Rechnung. Er wurde unter 4,5 Hunden je 100 ha negativ und wuchs mit der Fläche; große Jagden mit wenigen Hunden ergaben null Sauen (PRUEFBERICHT 16).
 
@@ -311,11 +311,17 @@ Erwartete Strecke: `min(Besatz der bejagten Fläche, Schützen · 2 · Herbstdic
 
 ## Schwarzwildstand und Zusatzmodule (Stand 23.12.2026)
 
-**Schwarzwild.** Die Referenzdichte ist 2,09 Stück/100 ha im Frühjahr, begründete Spanne 1,2–4,3 (`sa-schwarz-stand`). Der Stand davor (0,84) bleibt wählbar und rechnet bitgleich:
+**Schwarzwild.** Die Referenzdichte ist 2,31 Stück/100 ha im Frühjahr, begründete Spanne 1,3–4,7 (`sa-schwarz-stand`). Zwei ältere Stände bleiben für gespeicherte Spiele wählbar und rechnen bitgleich wie damals. Ihre Zahlen sind in `annahmen.json` eingefroren und folgen den Kennzahlen nicht mehr. Sie umfassen auch die Rehstrecke und die Jagdfläche von damals:
 
 ```js
 const P = erzeugeParameter({}, { schwarzwildStand: '2013' }); // als letztes Argument an erzeugeRevier, jahr, wildJahr … geben
 ```
+
+| Stand | Annahme | Reh | Schwarzwild | gilt für Spielstände |
+|---|---|---|---|---|
+| `'2024'` (Standard) | laufende Kennzahlen | 5,51 | 2,31 | heute |
+| `'2024-alt'` | `sa-altstand-2024-alt` | 6,28 | 2,09 | vom 23.12.2026, vor der Berichtigung der Jagdfläche |
+| `'2013'` | `sa-altstand-2013` | 6,28 | 0,84 | vor dem 23.12.2026 |
 
 **Zusatzmodule** liegen unter `zusatz/`. Das Wildmodul bindet sie nicht ein; wer eines nutzt, lädt es selbst und übergibt es. Ohne Ordner läuft alles wie bisher. Übersicht mit Lizenzen: `../ZUSATZMODULE.md`.
 
@@ -343,7 +349,7 @@ const r = wahrnehmung('reh', { x: 0, y: 60 }, { x: 0, y: 0, bewegung: 'still', h
 
 ```js
 import { umlandDichten, REGIONEN } from './zusatz/wilddichte-enetwild/index.js';
-erzeugeRevier({ flaeche_ha: 100, umland: umlandDichten('landschaft-thueringer-wald') }); // Reh 5,57 statt 6,28
+erzeugeRevier({ flaeche_ha: 100, umland: umlandDichten('landschaft-thueringer-wald') }); // Reh 4,89 statt 5,51
 ```
 
 Das Raster liefert nur das Verhältnis zum Landesmittel. Beim Reh fehlt ihm eine tragfähige Eichung; die Unterschiede sind ein Hinweis, keine Messung.
@@ -374,7 +380,7 @@ Alle in `annahmen.json` mit Begründung und dem, was sie ersetzen würde. Die wi
 - Zusatzsterben durch Verbiss (`c · p²`) ist an einem Versuch geeicht; gegen den Brandenburger Kontrollzaun (36 % weniger Pflanzen in 6 Jahren) ist es bei Rehwild allein zu schwach (PRUEFBERICHT 8).
 - Die Seltenheit einer Art erhöht ihren Verbiss in der BWI messbar (Elastizität des Anteils rund −0,13); das Modul bildet das nicht ab, weil die Kernschicht die Artenanteile der nicht geführten Pflanzen nicht kennt.
 - Keine räumliche Verteilung im Revier, keine Saison innerhalb des Jahres im Bestandsmodell. Wolf und Luchs wirken als Sterblichkeit in wählbaren Stufen; die Verschiebung des Verbisses im Wolfsterritorium ist nur als Wahl `wolfLage` vorhanden, weil sie für Mitteleuropa nicht gesichert ist.
-- Die Dichte-Verbiss-Beziehung ist im belegten Bereich flach (ε = 0,15), darunter linear (nicht belegt). Mehr Wild als im Landesmittel erhöht den Verbiss wenig; eine Absenkung unter rund 60 % der Thüringer Rehdichte senkt ihn stark. Die Studie fand die Stufe nur unter einem Jagdregime mit Ziel Verbissminderung; das Modell bildet das Regime nur über die Schwerpunktbejagung ab.
+- Die Dichte-Verbiss-Beziehung ist im belegten Bereich flach (ε = 0,15), darunter linear (nicht belegt). Mehr Wild als im Landesmittel erhöht den Verbiss wenig; eine Absenkung unter rund 68 % der Thüringer Rehdichte senkt ihn stark. Die Studie fand die Stufe nur unter einem Jagdregime mit Ziel Verbissminderung; das Modell bildet das Regime nur über die Schwerpunktbejagung ab.
 - Die Richtwert-Gliederung für Rotwild entnimmt mehr weibliches Wild; ohne höhere natürliche Sterblichkeit der Hirsche (nicht belegt) verschiebt sich im Modell das Geschlechterverhältnis.
 - Dam- und Muffelwild ohne Referenzdichte.
 - Pirsch ohne eigene Messung; Gesellschaftsjagd geeicht an den Pfälzer Drückjagden mit gemessener Dichte (alle drei Arten), die Stöberjagd auf Rehwild an Kastl mit geschätzter Dichte. Intensive Jagden in Berlin und revierübergreifende Jagden (Schönbuch) trifft das Modell weiterhin nicht; die Dichten dort sind unbekannt (PRUEFBERICHT 16).

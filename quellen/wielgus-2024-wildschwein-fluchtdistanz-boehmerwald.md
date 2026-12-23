@@ -5,15 +5,15 @@ autoren: Elodie Wielgus, Maik Henrich, Christian Fiderer, Ariana Töws, Jan-Nikl
 jahr: 2024
 art: fachartikel
 herausgeber: Ecological Solutions and Evidence 5, e12331; DOI 10.1002/2688-8319.12331
-url: https://doi.org/10.1002/2688-8319.12331
+url: https://freidok.uni-freiburg.de/data/256282
 abgerufen: 2026-12-23
 zugang: frei
 lizenz: cc-by-nc-nd
 uebernahme: nur-zusammenfassung
-verlaesslichkeit: mittel
+verlaesslichkeit: hoch
 ---
 
-Nur die Zusammenfassung gelesen (Crossref, 23.12.2026).
+Volltext am 23.12.2026 über den Hochschulschriftenserver der Universität Freiburg gelesen.
 
 ## Wofür die Quelle taugt
 
@@ -21,10 +21,13 @@ Reaktion besenderter Wildschweine auf einen Menschen zu Fuß im deutsch-tschechi
 
 ## Kernaussagen (eigene Worte)
 
-- In 69 % der Versuche wurden die Sauen verdrängt; mittlere Fluchtdistanz 93 m, mittlere Fluchtstrecke 256 m.
-- Nahe an Wegen flohen sie seltener als abseits, das heißt die Wahrscheinlichkeit änderte sich mit dem Abstand zum Weg; in zerklüftetem Gelände häufiger.
-- In der Zone ohne Jagd waren Fluchtdistanz und Fluchtdauer kürzer.
+- Versuche von Mai bis August 2022 mittags an ruhenden Sauen; meist zwei Personen gingen querfeldein in rund 50 m Abstand vorbei (Methoden).
+- In 20 von 29 Annäherungen (69 %) flohen die Sauen (Ergebnisse).
+- Fluchtdistanz im Mittel 93,7 ± 69,0 m, Median 60,2 m, Spanne 17,8–262,5 m (Ergebnisse).
+- Fluchtstrecke im Mittel 256 ± 405 m, Median 119 m, Spanne 2–1.464 m; Dauer im Mittel 65 ± 32 min (Ergebnisse).
+- Näher an Wegen und in zerklüftetem Gelände flohen sie häufiger (Ergebnisse; Diskussion).
+- In der Zone ohne Jagd flohen sie später und kürzer; auf die Wahrscheinlichkeit der Flucht hatte die Zone keinen Einfluss.
 
 ## Grenzen
 
-Nur Zusammenfassung; Stichprobe und Streuung nicht gesehen.
+Wenige Tiere, nur ruhende Sauen am Tag im Sommer; keine Angabe zu Wind oder Witterung gefunden. Berichtigung 23.12.2026: Eine frühere Fassung dieses Steckbriefs nannte seltenere Flucht nahe an Wegen; der Volltext sagt das Gegenteil.

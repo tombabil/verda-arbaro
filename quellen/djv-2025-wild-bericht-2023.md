@@ -22,7 +22,7 @@ Methoden und Thüringer Beteiligung am bundesweiten Wildtiermonitoring.
 ## Kernaussagen (eigene Worte)
 
 - S. 5: WILD seit 2001; Flächendeckende Erfassung (FE) in möglichst vielen Jagdbezirken und Zählungen in Referenzgebieten (derzeit Feldhase per Scheinwerferzählung); Revierinhaber erheben ehrenamtlich; zusätzlich Tierfund-Kataster per App für Wildunfälle und Totfunde.
-- S. 6, Tabelle FE 2023: Thüringen 1.251 beteiligte Jagdbezirke, 637.220 ha erfasst von 1.434.169 ha Jagdbezirksfläche (44 %); Deutschland 24.084 Jagdbezirke, 37 %; Bayern ohne Daten.
+- S. 6, Tabelle FE 2023: Thüringen 1.251 beteiligte Jagdbezirke, 637.220 ha erfasst von 1.434.169 ha Jagdbezirksfläche (44 %; dieselbe Gesamtfläche wie im Bericht 2019); Deutschland 24.084 Jagdbezirke, 37 %; Bayern ohne Daten.
 - S. 6–7: FE alle zwei Jahre, 2023 18 Arten abgefragt, erstmals Wolf, Goldschakal, Luchs; Feldhase 2023 in 406 Referenzgebieten, Frühjahrsdichte 19 je 100 ha; Wildkatzen-Schwerpunkte u. a. Thüringen; Luchs-Hauptvorkommen u. a. Thüringen.
 - Datenquellen: In Thüringen tragen Landesjagdverband und Ministerium (Wildtiererfassung Thüringen) bei.
 

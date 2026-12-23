@@ -194,7 +194,7 @@ Aktiv heißt: Äsen oder Ziehen. Die Aufteilung ist nicht als Zeitbudget gemesse
 | Rotwild | 57 m (4–365), in der Jagdzeit +15 % | 2,0 km | in 52 % der Fälle Wochengebiet für 25–45 h verlassen | [meisingset-2022-rotwild-fluchtdistanz] |
 | Reh | 44 m bei Windstille, 65 m wenn der Mensch mit dem Wind geht, 42 m gegen den Wind (Reh und Damwild, Niederlande) | über 50 m (Weg) bis über 250 m (abseits), höchstens über 1 km | – | [deboer-2004-fluchtdistanz-reh-damwild, Zusammenfassung; heute-2022-rehwildprojekt-nrw; wyttenbach-2016-reh-mountainbike-stoerung] |
 | Muffel | 70 m, mit Hund rund 100 m | meist bis 100 m, verfolgt bis 1,5 km | – | [martinetto-2001-mufflon-fluchtdistanz-hund; stier-2004-muffelwild-hinterlandswald] |
-| Wildschwein | 93 m vor einem Menschen zu Fuß (Böhmerwald, Reaktion in 69 % der Versuche); auf Geräusche Flucht nur unter rund 250 m, über 700 m weiter ruhen | 256 m | Schlaf zerstückelt | [wielgus-2024-wildschwein-fluchtdistanz-boehmerwald, Zusammenfassung; faltusova-2024-wildschwein-stoerung-biologging; olejarz-2023-schlaf-wildschwein-besucher] |
+| Wildschwein | 94 ± 69 m vor einem Menschen zu Fuß, Median 60 m (Böhmerwald, ruhende Sauen, Reaktion in 69 % der Versuche); auf Geräusche Flucht nur unter rund 250 m, über 700 m weiter ruhen | im Mittel 256 m, Median 119 m, höchstens 1,5 km | Schlaf zerstückelt | [wielgus-2024-wildschwein-fluchtdistanz-boehmerwald, Ergebnisse; faltusova-2024-wildschwein-stoerung-biologging; olejarz-2023-schlaf-wildschwein-besucher] |
 | Damwild | zusammen mit dem Reh gemessen, siehe dort | – | – | [deboer-2004-fluchtdistanz-reh-damwild, Zusammenfassung] |
 
 Bewegungsjagd: Flucht 1,5–2 km, Rückkehr nach 26–34 h (`wi-flucht-*`). Fahrzeuge auf Straßen lösen bei langsamer Fahrt keine Flucht aus [stier-2004-muffelwild-hinterlandswald, Kap. 5.1.7]. Wege werden am Tag gemieden: Rotwild hält an belebten Tagen 371 m Abstand [sibbald-2011-rotwild-wanderweg-stoerung]; *Annahme*: Wege als Abstoßung am Tag, nicht nachts [coppes-2017-rotwild-wege-erholung].
@@ -227,7 +227,8 @@ Schnee: Rehe suchen ab über 60 cm dichte Kronendächer auf [ewald-2014-reh-wint
 
 ## Offene Fragen
 
-- Fluchtdistanzen von Reh, Damwild und Wildschwein gegenüber Hunden und Fahrzeugen bei Sichtkontakt. Gegenüber Fußgängern seit 23.12.2026 aus Zusammenfassungen bekannt (de Boer u. a. 2004, Wielgus u. a. 2024); Streuung, Windstärke und Werte je Gebiet stehen im Volltext.
+- Fluchtdistanzen von Reh, Damwild und Wildschwein gegenüber Hunden und Fahrzeugen bei Sichtkontakt. Gegenüber Fußgängern liegt für Sauen der Volltext vor (Wielgus u. a. 2024), für Reh und Damwild nur die Zusammenfassung (de Boer u. a. 2004); Streuung, Windstärke und Werte je Gebiet stehen im Volltext.
+- Reaktion auf sitzende oder pirschende Menschen, Wirkung eines Hochsitzes, Reichweite menschlicher Witterung und Lautstärke von Schritten: keine Messung gefunden.
 - Rudelgrößen von Rotwild nach Monat; gemessene Setzdaten von Rotwild in Mitteleuropa.
 - Abstand und Uhrzeiten des Wechsels zwischen Tageseinstand und Äsungsfläche als Messgröße.
 - Zustandsmodelle (Hidden-Markov) mit Schrittlängen je Zustand für mitteleuropäisches Schalenwild; stündliche Aktivitätsanteile aus Beschleunigungssensoren beim Reh (Stache u. a. 2013, Pagon u. a. 2013).

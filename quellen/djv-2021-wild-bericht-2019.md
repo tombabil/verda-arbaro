@@ -13,13 +13,16 @@ uebernahme: nur-zusammenfassung
 verlaesslichkeit: mittel
 ---
 
-Gelesen: Kapitel Rotfuchs (S. 30–32) und Dachs (S. 33–35) einschließlich der Ländertabellen.
+Gelesen: Kapitel Rotfuchs (S. 30–32) und Dachs (S. 33–35) einschließlich der Ländertabellen; am 23.12.2026 die Flächentabelle (S. 6).
 
 ## Wofür die Quelle taugt
 
 Einzige frei lesbare Quelle mit Thüringer Werten zur Dichte der Fuchs- und Dachsgehecke (Flächendeckende Erfassung 2013 und 2019) und zur Zusammensetzung der Raubwildstrecke nach Todesart. Grundlage für die Startbestände von Fuchs und Dachs in einer Bestandsgleichung.
 
 ## Kernaussagen (eigene Worte)
+
+**Jagdfläche (S. 6)**
+- Thüringen: 2.828 Jagdbezirke, erfasst 1.434.169 von 1.434.169 ha Jagdbezirksfläche (100 %); Grundlage DJV-Handbuch 2020.
 
 **Rotfuchs (S. 30–32)**
 - Biologie-Kasten (S. 30): 5–7,5 kg, Lebenserwartung bis 8 Jahre, Ranz Januar/Februar, Tragzeit 52 Tage, 3–7 Welpen im März/April, Auflösung des Familienverbands im Juli/August, Streifgebiet 100–500 ha.

@@ -636,14 +636,14 @@
   {
     "id": "jagd-strecke-rehwild-th-2022-gjb-ejb",
     "groesse": "Rehwildstrecke Thüringen 2022/23, Jagdbezirke außer Landesforst (eigene Summe)",
-    "wert": 41549,
+    "wert": 30270,
     "einheit": "Stück",
     "bezugsjahr": 2022,
-    "geltung": "Thüringen, rund 1,39 Mio. ha Jagdfläche",
+    "geltung": "Thüringen, rund 1,21 Mio. ha Jagdfläche",
     "quelle": "tlt-2023-drs-7-8489-rehwildstrecke",
-    "fundstelle": "Anlage 1, eigene Summierung",
+    "fundstelle": "Anlage 1 abzüglich Anlage 2, eigene Summierung",
     "status": "schaetzung",
-    "anmerkung": "eigene Summe aus 2.856 von 2.902 Tabellenzeilen; 2020/21: 42.783, 2021/22: 41.071; Strecke einschließlich sonstiger Todesursachen laut S. 1; Werte eher leicht zu niedrig, da einige Zeilen nicht lesbar"
+    "anmerkung": "Berichtigt am 23.12.2026, vorher 41.549: Anlage 1 enthält die Landesjagdbezirke. 41.624 − 11.354 = 30.270; 2020/21: 30.880, 2021/22: 29.994. Der Landesjagdverband nennt für die drei Jahre 30.571, 29.069 und 30.294. Einschließlich Fallwild; alle Zeilen der Liste ausgewertet."
   },
   {
     "id": "jagd-strecke-rehwild-th-2022-landesforst",
@@ -661,16 +661,16 @@
     "id": "jagd-streckendichte-rehwild-th-gjb-ejb",
     "groesse": "Rehwildstrecke je 100 ha Jagdfläche, Jagdbezirke außer Landesforst",
     "spanne": [
-      2.96,
-      3.08
+      2.48,
+      2.55
     ],
     "einheit": "Stück/100 ha/Jahr",
     "bezugsjahr": 2022,
     "geltung": "Thüringen",
     "quelle": "tlt-2023-drs-7-8489-rehwildstrecke",
-    "fundstelle": "Anlage 1, eigene Berechnung",
+    "fundstelle": "Anlage 1 abzüglich Anlage 2, eigene Berechnung",
     "status": "schaetzung",
-    "anmerkung": "Mittel 2020/21–2022/23; Strecke, kein Bestand"
+    "anmerkung": "Berichtigt am 23.12.2026, vorher 2,96–3,08 (das war die Streckendichte aller Bezirke einschließlich Landesforst). 2020/21–2022/23 auf 1.209.994 ha (1.398.135 − 188.141); Strecke, kein Bestand"
   },
   {
     "id": "jagd-streckendichte-rehwild-th-landesforst",
@@ -1300,7 +1300,7 @@
     "quelle": "djv-2026-jahresstrecken-laender",
     "fundstelle": "Infografik Jahresjagdstrecke Rehwild 2024/25, Zeile Thüringen",
     "status": "belegt",
-    "anmerkung": "Jahresstrecke einschließlich Fallwild; Jagdjahr 2014/15; liegt deutlich unter der Landtagssumme 2022/23 (~52.900), nahe am Wert ohne Landesjagdbezirke – Reihe für Trends verwenden"
+    "anmerkung": "Jahresstrecke einschließlich Fallwild; Jagdjahr 2014/15; enthält den Landeswald (Abgleich mit ljv-th-2026-jagdstrecke-2025-26, Tab. 3)"
   },
   {
     "id": "wi-strecke-th-djv-rehwild-2015",
@@ -1312,7 +1312,7 @@
     "quelle": "djv-2026-jahresstrecken-laender",
     "fundstelle": "Infografik Jahresjagdstrecke Rehwild 2024/25, Zeile Thüringen",
     "status": "belegt",
-    "anmerkung": "Jahresstrecke einschließlich Fallwild; Jagdjahr 2015/16; liegt deutlich unter der Landtagssumme 2022/23 (~52.900), nahe am Wert ohne Landesjagdbezirke – Reihe für Trends verwenden"
+    "anmerkung": "Jahresstrecke einschließlich Fallwild; Jagdjahr 2015/16; enthält den Landeswald (Abgleich mit ljv-th-2026-jagdstrecke-2025-26, Tab. 3)"
   },
   {
     "id": "wi-strecke-th-djv-rehwild-2016",
@@ -1324,7 +1324,7 @@
     "quelle": "djv-2026-jahresstrecken-laender",
     "fundstelle": "Infografik Jahresjagdstrecke Rehwild 2024/25, Zeile Thüringen",
     "status": "belegt",
-    "anmerkung": "Jahresstrecke einschließlich Fallwild; Jagdjahr 2016/17; liegt deutlich unter der Landtagssumme 2022/23 (~52.900), nahe am Wert ohne Landesjagdbezirke – Reihe für Trends verwenden"
+    "anmerkung": "Jahresstrecke einschließlich Fallwild; Jagdjahr 2016/17; enthält den Landeswald (Abgleich mit ljv-th-2026-jagdstrecke-2025-26, Tab. 3)"
   },
   {
     "id": "wi-strecke-th-djv-rehwild-2017",
@@ -1336,7 +1336,7 @@
     "quelle": "djv-2026-jahresstrecken-laender",
     "fundstelle": "Infografik Jahresjagdstrecke Rehwild 2024/25, Zeile Thüringen",
     "status": "belegt",
-    "anmerkung": "Jahresstrecke einschließlich Fallwild; Jagdjahr 2017/18; liegt deutlich unter der Landtagssumme 2022/23 (~52.900), nahe am Wert ohne Landesjagdbezirke – Reihe für Trends verwenden"
+    "anmerkung": "Jahresstrecke einschließlich Fallwild; Jagdjahr 2017/18; enthält den Landeswald (Abgleich mit ljv-th-2026-jagdstrecke-2025-26, Tab. 3)"
   },
   {
     "id": "wi-strecke-th-djv-rehwild-2018",
@@ -1348,7 +1348,7 @@
     "quelle": "djv-2026-jahresstrecken-laender",
     "fundstelle": "Infografik Jahresjagdstrecke Rehwild 2024/25, Zeile Thüringen",
     "status": "belegt",
-    "anmerkung": "Jahresstrecke einschließlich Fallwild; Jagdjahr 2018/19; liegt deutlich unter der Landtagssumme 2022/23 (~52.900), nahe am Wert ohne Landesjagdbezirke – Reihe für Trends verwenden"
+    "anmerkung": "Jahresstrecke einschließlich Fallwild; Jagdjahr 2018/19; enthält den Landeswald (Abgleich mit ljv-th-2026-jagdstrecke-2025-26, Tab. 3)"
   },
   {
     "id": "wi-strecke-th-djv-rehwild-2019",
@@ -1360,7 +1360,7 @@
     "quelle": "djv-2026-jahresstrecken-laender",
     "fundstelle": "Infografik Jahresjagdstrecke Rehwild 2024/25, Zeile Thüringen",
     "status": "belegt",
-    "anmerkung": "Jahresstrecke einschließlich Fallwild; Jagdjahr 2019/20; liegt deutlich unter der Landtagssumme 2022/23 (~52.900), nahe am Wert ohne Landesjagdbezirke – Reihe für Trends verwenden"
+    "anmerkung": "Jahresstrecke einschließlich Fallwild; Jagdjahr 2019/20; enthält den Landeswald (Abgleich mit ljv-th-2026-jagdstrecke-2025-26, Tab. 3)"
   },
   {
     "id": "wi-strecke-th-djv-rehwild-2020",
@@ -1372,7 +1372,7 @@
     "quelle": "djv-2026-jahresstrecken-laender",
     "fundstelle": "Infografik Jahresjagdstrecke Rehwild 2024/25, Zeile Thüringen",
     "status": "belegt",
-    "anmerkung": "Jahresstrecke einschließlich Fallwild; Jagdjahr 2020/21; liegt deutlich unter der Landtagssumme 2022/23 (~52.900), nahe am Wert ohne Landesjagdbezirke – Reihe für Trends verwenden"
+    "anmerkung": "Jahresstrecke einschließlich Fallwild; Jagdjahr 2020/21; enthält den Landeswald (Abgleich mit ljv-th-2026-jagdstrecke-2025-26, Tab. 3)"
   },
   {
     "id": "wi-strecke-th-djv-rehwild-2021",
@@ -1384,7 +1384,7 @@
     "quelle": "djv-2026-jahresstrecken-laender",
     "fundstelle": "Infografik Jahresjagdstrecke Rehwild 2024/25, Zeile Thüringen",
     "status": "belegt",
-    "anmerkung": "Jahresstrecke einschließlich Fallwild; Jagdjahr 2021/22; liegt deutlich unter der Landtagssumme 2022/23 (~52.900), nahe am Wert ohne Landesjagdbezirke – Reihe für Trends verwenden"
+    "anmerkung": "Jahresstrecke einschließlich Fallwild; Jagdjahr 2021/22; enthält den Landeswald (Abgleich mit ljv-th-2026-jagdstrecke-2025-26, Tab. 3)"
   },
   {
     "id": "wi-strecke-th-djv-rehwild-2022",
@@ -1396,7 +1396,7 @@
     "quelle": "djv-2026-jahresstrecken-laender",
     "fundstelle": "Infografik Jahresjagdstrecke Rehwild 2024/25, Zeile Thüringen",
     "status": "umstritten",
-    "anmerkung": "Jahresstrecke einschließlich Fallwild; Jagdjahr 2022/23; liegt deutlich unter der Landtagssumme 2022/23 (~52.900), nahe am Wert ohne Landesjagdbezirke – Reihe für Trends verwenden"
+    "anmerkung": "Jahresstrecke einschließlich Fallwild; Jagdjahr 2022/23; enthält den Landeswald (Abgleich mit ljv-th-2026-jagdstrecke-2025-26, Tab. 3)"
   },
   {
     "id": "wi-strecke-th-djv-rehwild-2023",
@@ -1408,7 +1408,7 @@
     "quelle": "djv-2026-jahresstrecken-laender",
     "fundstelle": "Infografik Jahresjagdstrecke Rehwild 2024/25, Zeile Thüringen",
     "status": "belegt",
-    "anmerkung": "Jahresstrecke einschließlich Fallwild; Jagdjahr 2023/24; liegt deutlich unter der Landtagssumme 2022/23 (~52.900), nahe am Wert ohne Landesjagdbezirke – Reihe für Trends verwenden"
+    "anmerkung": "Jahresstrecke einschließlich Fallwild; Jagdjahr 2023/24; enthält den Landeswald (Abgleich mit ljv-th-2026-jagdstrecke-2025-26, Tab. 3)"
   },
   {
     "id": "wi-strecke-th-djv-rehwild-2024",
@@ -1420,7 +1420,7 @@
     "quelle": "djv-2026-jahresstrecken-laender",
     "fundstelle": "Infografik Jahresjagdstrecke Rehwild 2024/25, Zeile Thüringen",
     "status": "belegt",
-    "anmerkung": "Jahresstrecke einschließlich Fallwild; Jagdjahr 2024/25; liegt deutlich unter der Landtagssumme 2022/23 (~52.900), nahe am Wert ohne Landesjagdbezirke – Reihe für Trends verwenden"
+    "anmerkung": "Jahresstrecke einschließlich Fallwild; Jagdjahr 2024/25; enthält den Landeswald (Abgleich mit ljv-th-2026-jagdstrecke-2025-26, Tab. 3)"
   },
   {
     "id": "wi-strecke-th-djv-rotwild-2014",

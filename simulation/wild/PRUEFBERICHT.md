@@ -2,6 +2,8 @@
 
 Stand 2026-12-19, erste Fassung. Alle Tests: `node --test simulation/wild/test/` (33 Tests, alle bestanden). Die Prüfwerte unten stammen aus denselben Funktionen.
 
+**Hinweis 23.12.2026:** Zahlen mit Reh 3,35 / 6,28 und Schwarzwild 0,84 oder 2,09 in den Abschnitten 1 bis 18 sind der Stand ihrer Zeit. Die Jagdstrecke ist seither berichtigt; gültig sind Reh 2,94 / 5,51 und Schwarzwild 2,37 / 2,31 (Abschnitt 19).
+
 Vorweg: Viele Prüfungen sind **Konsistenzprüfungen**, keine unabhängigen Bestätigungen. Die Referenzdichten sind aus den Strecken zurückgerechnet; dass die Strecke im Gleichgewicht wieder herauskommt, beweist nur, dass die Rechnung stimmt. Unabhängig geprüft sind nur die Literatur-Zuwachsraten, die Abschusswirkung aus der Weisergatterstudie (Größenordnung) und die Richtung der Zaunversuche.
 
 ## 1. Bestand und Strecke
@@ -560,3 +562,66 @@ Grenzen: Die Daten zeigen nur den letzten Trieb. Das abgebissene Stück und spä
 Eine Unsicherheit bleibt: Die BWI-Prozente enthalten selbst einige Öffnungen; der Faktor ist deshalb eher etwas zu hoch angesetzt. Weil er auf die Rate statt auf den Anteil wirkt, ist er zugleich etwas zu niedrig. Beides ist nicht beziffert.
 
 `node --test simulation/wild/test/*.test.js`: 112 Prüfungen, 112 bestanden (neu 1).
+
+## 19. Berichtigte Jagdfläche und Streckendichten (23.12.2026)
+
+### 19.1 Anlass und Entscheidung
+
+Die Rehstrecke 3,35 je 100 ha und die Jagdfläche 1.578.141 ha zählten den Landeswald doppelt. Die amtliche Liste aller Jagdbezirke (Drs. 7/8489, Anlage 1) enthält alle 268 Landesjagdbezirke der Anlage 2 schon, mit gleicher Strecke und gleicher Fläche.
+
+Als Jagdfläche gilt 1,43 Mio. ha (Spanne 1.398.135–1.434.169, `wi-jagdflaeche-th-summe-drs-7-8489`). Dafür sprechen die vollständige Summe der amtlichen Liste (1,40 Mio. ha), das Ministerium über die Presse und zwei WILD-Berichte. Die 1.569.199 ha des WILD-Berichts 2021 sind verworfen: Das wären rund 97 % der Landesfläche.
+
+| Größe | alt | neu | mit 1.398.135 ha | mit den verworfenen 1.569.199 ha |
+|---|---|---|---|---|
+| Strecke Reh (Stück/100 ha und Jahr) | 3,35 | 2,94 | 3,01 | 2,68 |
+| Strecke Schwarzwild | 2,14 | 2,37 | 2,42 | 2,16 |
+| Referenzdichte Reh (Stück/100 ha) | 6,28 | 5,51 | 5,65 | 5,03 |
+| Referenzdichte Schwarzwild | 2,09 | 2,31 | 2,36 | 2,10 |
+
+### 19.2 Ältere Spielstände
+
+`schwarzwildStand: '2013'` und `'2024-alt'` lesen ihre Zahlen aus `sa-altstand-2013` und `sa-altstand-2024-alt`. Beide ergeben über drei Reviere und zwölf Jahre dieselbe Prüfsumme wie die Fassungen, mit denen die Spielstände angelegt wurden (`test/zusatz.test.js`).
+
+### 19.3 Eichungen
+
+| Größe | alt | neu |
+|---|---|---|
+| Anblick / Erlegung je Rehansitz bei Referenzdichte | 0,283 / 0,092 | unverändert, die Eichung ist relativ |
+| dasselbe bei festen 6 Rehen/100 ha | 0,273 / 0,088 | 0,304 / 0,099 |
+| Anblick / Erlegung je Sauansitz bei Referenzdichte | 0,131 / 0,073 | unverändert |
+| dasselbe bei festen 2 Sauen/100 ha | 0,125 / 0,070 | 0,114 / 0,063 |
+| Anteil der Rotwild-Einstandsgebiete an der Jagdfläche | 0,210 | 0,232 |
+| Leittriebverbiss im Landesmittel (Eiche / Edellaub / Buche / Tanne) | 30,5 / 25,7 / 11,9 / 14,1 % | unverändert, Eichpunkt |
+| dasselbe, nur Rehwild bei Referenzdichte | 29,1 / 24,5 / 11,3 / 13,4 % | 27,7 / 23,3 / 10,7 / 12,7 % |
+| Untergrenze des flachen Dichtebereichs (Verbissdruck) | 0,597 | 0,680 |
+| Eichenverbiss bei halber Rehdichte | 17,8 % | 15,0 % |
+| Neuschäle Fichte im Landesmittel | 1,12 %/a | 1,23 %/a (BWI 2022: 0,99) |
+| Wolf niedrig / mittel / hoch: Rate Reh | 0,054 / 0,108 / 0,162 | 0,061 / 0,123 / 0,184 |
+| Wolf niedrig / mittel / hoch: Rate Schwarzwild | 0,023 / 0,046 / 0,069 | 0,021 / 0,041 / 0,062 |
+| Wolfsanteil an der Sterblichkeit, Stufe mittel (Lausitz rund 10 %) | 10,9 % | 11,2 % |
+| Jagd : Wolf beim Reh, Stufe niedrig (Italien 8–9) | 9,9 | 8,7 |
+| Luchs niedrig / mittel / hoch: Rate Reh (Schweden 11 %) | 0,071 / 0,083 / 0,101 | 0,081 / 0,095 / 0,115 |
+| 300 ha, landesüblich: Rehstrecke / Sauenstrecke je Jahr | 10,1 / 6,4 | 8,8 / 7,1 |
+| Gesellschaftsjagd 500 ha, 75 Stände, 22 Hunde: Reh / Rot / Sau | 2,33 / 4,65 / 2,01 | 2,05 / 4,65 / 2,22 |
+| Gesellschaftsjagd 100 ha, 12 Schützen, 4 Hunde: Reh / Sau | 0,39 / 0,35 | 0,34 / 0,39 |
+| dasselbe als Stöberjagd: Reh | 2,11 | 1,85 |
+| Wilddichte je Region, Reh: Thüringer Wald / Schiefergebirge | 5,57 / 5,41 | 4,89 / 4,75 (Verhältnisse 0,886 / 0,861 unverändert) |
+
+Die Bezugsanteile der Gesellschaftsjagd (Pfälzerwald, Kastl) hängen nicht an der Referenzdichte und sind unverändert. Der Prüfstein der Schäle entfernt sich etwas von der Messung (Verhältnis 1,24 statt 1,13, erlaubt 1,5).
+
+### 19.4 Kitzüberleben
+
+Die Eichung des Zusatzmoduls Rehbestand ergibt weiter 0,953. Alle Klassen schrumpfen im selben Verhältnis (Schmalrehe 1,01, Geißen vor dem ersten Setzen 0,60, ältere Geißen 1,16, Jährlinge 1,01, Böcke 1,75 je 100 ha). Der Wert hängt nicht an der Strecke, sondern am Zuwachs der Verordnung (1,20 je weibliches Stück). Plausibler wird er also nicht. Gemessen sind 0,76–0,78 auf der Schwäbischen Alb und 0,66 in Norwegen.
+
+Mit Altersklassen und Abschuss nur auf Geißen schwankt der Bestand im Modell von Jahr zu Jahr stark (37 bis 54 % der Referenz). Ein einzelner Endwert wie in Abschnitt 17.2 ist dort nicht aussagekräftig. Das war schon vor der Berichtigung so.
+
+### 19.5 Geänderte Prüfungen
+
+| Prüfung | alt | neu |
+|---|---|---|
+| Strecke der Landesjagdbezirke | fester Faktor 6,0/3,35 | Faktor aus den Kennzahlen (2,05); Strecke 6,04, im Soll 5,81–6,27 |
+| ältere Stände bitgleich | nur 2013 | 2013 und 2024-alt, Prüfsummen fest |
+| Schwarzwilddichte | fest 2,09 | Rückrechnung aus den Kennzahlen; feste Werte nur für die eingefrorenen Stände |
+| neu | – | Jagdfläche gegen die amtliche Liste; Landesmittel der Rehstrecke gleich dem flächengewichteten Mittel aus Landeswald und übrigen Bezirken (schließt eine Doppelzählung aus) |
+
+`node --test simulation/wild/test/*.test.js`: 126 Prüfungen, 126 bestanden (neu 1).

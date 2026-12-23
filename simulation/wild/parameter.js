@@ -99,24 +99,35 @@ export const ROTWILDGEBIETE = {
 };
 
 /**
- * Stände der Schwarzwildzahlen (sa-schwarz-stand, Stand 23.12.2026). '2024': mittlere Strecke 2014/15–2024/25 und
- * gemessener Nettozuwachs; '2013': die Zahlen vor dem 23.12.2026, für ältere Spielstände.
+ * Stände der Schwarzwildzahlen (sa-schwarz-stand). '2024' (Standard): mittlere Strecke 2014/15–2024/25 und gemessener
+ * Nettozuwachs, aus den laufenden Kennzahlen. Die beiden anderen tragen ältere Spielstände und rechnen bitgleich wie
+ * damals: '2013' die Zahlen vor dem 23.12.2026, '2024-alt' die ersten Zahlen vom 23.12.2026, bevor der doppelt gezählte
+ * Landeswald berichtigt war. `fest` nennt die Annahme mit den eingefrorenen Zahlen. Sie umfasst alles, was die
+ * Berichtigung geändert hat, also auch Rehstrecke und Jagdfläche, und folgt den Kennzahlen nicht mehr.
  */
 export const SCHWARZWILDSTAENDE = {
   2024: { strecke: 'wd-schwarz-streckendichte-th-2014-2024', zuwachs: 'wd-schwarz-nettozuwachs-polen' },
-  2013: { strecke: 'wi-streckendichte-schwarzwild-th-2013', zuwachs: 'wi-zuwachs-schwarzwild-gesamtbestand' },
+  2013: { strecke: 'wi-streckendichte-schwarzwild-th-2013', zuwachs: 'wi-zuwachs-schwarzwild-gesamtbestand', fest: 'sa-altstand-2013' },
+  '2024-alt': { strecke: 'wd-schwarz-streckendichte-th-2014-2024', zuwachs: 'wd-schwarz-nettozuwachs-polen', fest: 'sa-altstand-2024-alt' },
 };
 
 /**
  * Baut den Parametersatz des Moduls. `ueberschreibungen` ersetzt einzelne Felder (flach je Block),
  * z. B. { verbiss: { verduennungExponent: 0 } } – für Spielregler und Tests.
- * `optionen.schwarzwildStand`: '2024' (Standard) oder '2013' (SCHWARZWILDSTAENDE).
+ * `optionen.schwarzwildStand`: '2024' (Standard), '2013' oder '2024-alt' (SCHWARZWILDSTAENDE).
  */
 export function erzeugeParameter(ueberschreibungen = {}, optionen = {}) {
   const schwarzStand = SCHWARZWILDSTAENDE[optionen.schwarzwildStand ?? '2024'];
   if (!schwarzStand) throw new Error(`Wildmodul: unbekannter Schwarzwildstand ${optionen.schwarzwildStand}`);
-  BENUTZT.add('sa-schwarz-stand');
-  const jagdflaeche = z('wi-jagdflaeche-th-summe-drs-7-8489');
+  vermerke('sa-schwarz-stand', 'sa-altstand-2013', 'sa-altstand-2024-alt');
+  const {
+    jagdflaeche, rehstrecke, schwarzstrecke, schwarzzuwachs,
+  } = schwarzStand.fest ? eintrag(schwarzStand.fest).wert : {
+    jagdflaeche: z('wi-jagdflaeche-th-summe-drs-7-8489'),
+    rehstrecke: z('wi-streckendichte-rehwild-th-gesamt-2022'),
+    schwarzstrecke: z(schwarzStand.strecke),
+    schwarzzuwachs: z(schwarzStand.zuwachs),
+  };
   const flaecheRotwildgebiete = Object.values(ROTWILDGEBIETE).reduce((s, id) => s + z(id), 0);
   const wj = z('sa-geschlechterverhaeltnis-zuwachs');
 
@@ -135,7 +146,7 @@ export function erzeugeParameter(ueberschreibungen = {}, optionen = {}) {
         weiblich: pz('jagd-abschussgliederung-rehwild-schmalreh-th') + pz('jagd-abschussgliederung-rehwild-ricke-th'),
         maennlich: pz('jagd-abschussgliederung-rehwild-bock-th'),
       },
-      streckendichte: z('wi-streckendichte-rehwild-th-gesamt-2022'),
+      streckendichte: rehstrecke,
       sterblichkeit: pz('sa-sterblichkeit-sonstige-reh'),
       fallwildAnteil: pz('wi-fallwild-anteil-strecke-reh-ni'),
       // Streifgebiet Kernel 95 % (sa-austausch-form); Landschaft am Revier wählbar (sa-austauschflaeche-reh-landschaft)
@@ -209,14 +220,14 @@ export function erzeugeParameter(ueberschreibungen = {}, optionen = {}) {
     },
     schwarz: {
       // Zuwachs bezogen auf den Gesamtbestand → je weibliches Stück
-      zuwachsrate: pz(schwarzStand.zuwachs) / wj,
+      zuwachsrate: schwarzzuwachs / 100 / wj,
       kennungen: schwarzStand,
       gliederung: {
         jung: pz('sa-abschussgliederung-schwarz-jung'),
         weiblich: (1 - pz('sa-abschussgliederung-schwarz-jung')) / 2,
         maennlich: (1 - pz('sa-abschussgliederung-schwarz-jung')) / 2,
       },
-      streckendichte: z(schwarzStand.strecke),
+      streckendichte: schwarzstrecke,
       sterblichkeit: pz('sa-sterblichkeit-sonstige-schwarz'),
       fallwildAnteil: pz('wi-fallwild-anteil-strecke-schwarz-ni'),
       // Kernel 95 % (Mecklenburg, Primärmessung); früher 700 ha aus einem Literaturzitat (wi-streifgebiet-wildschwein)
@@ -307,7 +318,7 @@ export function erzeugeParameter(ueberschreibungen = {}, optionen = {}) {
       dichteExponentSpanne: ez('vb-dw-tanne-elastizitaet-rehindex').spanne,
       // Untergrenze des häufigen Dichtebereichs (Rehindex 2 Stück/km²) relativ zur Thüringer Reh-Streckendichte;
       // darunter linear bis null (sa-verbiss-dichte-untergrenze)
-      dichteUntergrenze: z('sa-verbiss-dichte-untergrenze') / z('wi-streckendichte-rehwild-th-gesamt-2022'),
+      dichteUntergrenze: z('sa-verbiss-dichte-untergrenze') / rehstrecke,
       // Zusatzsterben artweise skaliert: Buche relativ zu Ahorn aus dem Schnittversuch (sa-zusatzsterben-artfaktor)
       sterbeFaktor: (BENUTZT.add('sa-zusatzsterben-artfaktor'),
         { buche: z('vb-dw-ueberleben-minus-einmalschnitt-buche') / z('vb-dw-ueberleben-minus-einmalschnitt-ahorn') }),
