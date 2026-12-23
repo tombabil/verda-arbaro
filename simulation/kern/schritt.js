@@ -217,11 +217,12 @@ export function schritt(bestand, jahr, zufall, optionen = {}) {
   const extraOderNull = Object.keys(extra).length ? extra : null;
   const wild = optionen.wild ?? null;
   const L = seitenlaenge(bestand);
-  const teile = (optionen.verjuengungsraster ? rasterJahr(bestand, { jahr, wild, extra: extraOderNull, dichte: fD }) : null) ?? [{
+  const raster = optionen.verjuengungsraster ? rasterJahr(bestand, { jahr, wild, extra: extraOderNull, dichte: fD }) : null;
+  const teile = raster?.teile ?? [{
     fluss: verjuengungsJahr(bestand.verjuengung, licht, anteile, ansamung, wild, extraOderNull),
     flaeche: F, zellen: null, speicher: bestand.einwuchsSpeicher,
   }];
-  kulturenFortschreiben(bestand, jahr, rateLicht, wild);
+  kulturenFortschreiben(bestand, jahr, raster ? (art, k) => raster.kulturRate(art, k) ?? rateLicht(art) : rateLicht, wild);
   const einwuchs = [];
   let einwuchsV = 0;
   for (const { fluss, flaeche, zellen, speicher } of teile) {

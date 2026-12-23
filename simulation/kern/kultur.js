@@ -52,6 +52,8 @@ export function pflanze(bestand, o) {
   if (!(nJeHa >= 0)) throw new Error('pflanze: Stückzahl muss ≥ 0 sein');
   fuegeEin(bestand, art, o.hoehenklasse, nJeHa);
   const k = { typ: 'pflanzung', art, nJeHa, jahr: o.jahr ?? bestand.jahr + 1 };
+  // Verjüngung am Ort: Die Pflanzen kommen auf die offenen Flecken (sa-raster-abgleich), also gilt dort ihr Licht
+  if (bestand.verjuengungsraster?.flecken.length) k.oeffnung = true;
   if (nJeHa > 0) kulturenListe(bestand).push(k);
   return k;
 }
@@ -75,6 +77,8 @@ export function saeen(bestand, o) {
   const nJeHa = samen * erfolg * (1 - gassenanteil(bestand));
   fuegeEin(bestand, art, 0, nJeHa);
   const k = { typ: 'saat', art, nJeHa, jahr: o.jahr ?? bestand.jahr + 1, saaterfolg: erfolg };
+  // Verjüngung am Ort: Die Pflanzen kommen auf die offenen Flecken (sa-raster-abgleich), also gilt dort ihr Licht
+  if (bestand.verjuengungsraster?.flecken.length) k.oeffnung = true;
   if (nJeHa > 0) kulturenListe(bestand).push(k);
   return k;
 }
@@ -133,6 +137,7 @@ export function kulturMischung(bestand, jahr, rate) {
  * Schreibt die Kulturen nach dem Jahresschritt fort: Pflanzenzahl × Kulturüberleben × Wildüberleben der Art
  * (mittleres Zusatzsterben über die Klassen, freiwillig) und begrenzt sie auf die Pflanzen der Art in der Schicht.
  * Kulturen nach ihrer Zeit fallen weg (ihre Pflanzen bleiben als gewöhnliche Verjüngung).
+ * rate(art, kultur) ist die lichtabhängige Sterberate; mit Verjüngung am Ort hängt sie vom Ort der Kultur ab.
  */
 export function kulturenFortschreiben(bestand, jahr, rate, wild = null) {
   const ks = bestand.kulturen;
@@ -144,7 +149,7 @@ export function kulturenFortschreiben(bestand, jahr, rate, wild = null) {
       continue;
     }
     const a = jahr - k.jahr + 1;
-    const r = kulturRate(k, a, rate(k.art));
+    const r = kulturRate(k, a, rate(k.art, k));
     if (r == null) continue;
     let w = 1;
     const wa = wild?.[k.art];

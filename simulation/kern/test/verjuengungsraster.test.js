@@ -7,6 +7,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import * as S from '../index.js';
+import { sichtkarte } from '../verjuengungsraster.js';
 import { reihe, wert, plenterStart } from './hilfen.js';
 
 const AN = { verjuengungsraster: true };
@@ -234,4 +235,58 @@ test('Einwuchs steht in der Öffnung, in der er aufgewachsen ist', () => {
   const neu = b.baeume.filter((x) => x.id >= vor);
   assert.ok(neu.length > 10);
   assert.ok(neu.filter((x) => zellen.has(S.zelleVon(b, x.x, x.y))).length / neu.length > 0.9);
+});
+
+test('Himmelssicht aller Zellen: die schnelle Ringsuche liefert bitgleich die Einzelrechnung', () => {
+  const zufall = S.erzeugeZufall(9);
+  const par = (k) => S.kernParameter(k).wert;
+  let offene = 0;
+  for (let t = 0; t < 60; t++) {
+    const flaeche = 0.02 + 4 * zufall() ** 2;
+    const L = Math.sqrt(flaeche * 1e4);
+    const b = S.erzeugeBestand({ flaeche });
+    const [mx, my, r] = [zufall() * L, zufall() * L, (zufall() * L) / 2];
+    for (let i = 0; i < 400 * flaeche * zufall(); i++) {
+      // auch Lagen genau auf Zellgrenzen und am Flächenrand
+      const x = t % 5 === 0 ? Math.min(L, Math.round(zufall() * 10) * (L / 10)) : zufall() * L;
+      const y = zufall() * L;
+      if (Math.hypot(x - mx, y - my) >= r) S.pflanzeBaum(b, { art: zufall() < 0.5 ? 'buche' : 'fichte', bhd: 10 + 60 * zufall(), hoehe: 5 + 35 * zufall(), x, y });
+    }
+    const schirm = b.baeume.filter((x) => x.hoehe >= 10).map((x) => ({
+      x: x.x, y: x.y, h: x.hoehe, r: par(`kronenradius_${x.art}_steigung`) * x.bhd + par(`kronenradius_${x.art}_achse`),
+    }));
+    const n = Math.max(1, Math.round(L / 10));
+    const einzeln = Array.from({ length: n * n }, (_, i) => S.himmelssicht(schirm, (((i % n) + 0.5) * L) / n, ((Math.floor(i / n) + 0.5) * L) / n, L));
+    assert.deepEqual(sichtkarte(b, n), einzeln);
+    offene += einzeln.filter((v) => v >= 0.1).length;
+  }
+  assert.ok(offene > 100);
+});
+
+test('Pflanzung in frischer Lücke: nach oeffneVerjuengungsraster stehen die Pflanzen in der Öffnung und sterben mit deren Licht', () => {
+  const { b, zufall } = mischbestand(1);
+  raeume(b, 17.8);
+  S.oeffneVerjuengungsraster(b, b.jahr + 1);
+  const zweimal = JSON.parse(JSON.stringify(b));
+  S.oeffneVerjuengungsraster(zweimal, b.jahr + 1);
+  assert.deepEqual(zweimal, b, 'zweiter Aufruf ändert nichts');
+  S.pflanze(b, { art: 'eiche', stueck: 600, hoehenklasse: 1 });
+  const { je } = laufe(b, zufall, 2);
+  const o = offen(je[1]);
+  const ausfall = S.kernParameter('pflanzung_ausfallrate_jahr1_2_th').wert;
+  innen((o.art('eiche') * o.flaeche) / 600, (1 - ausfall) ** 2, 1.1, 'Eichen in der Lücke nach zwei Jahren');
+  assert.ok((je[1].find((t) => !t.offen).arten.eiche?.n ?? 0) < 20, 'keine unter dem Schirm');
+  innen(b.kulturen[0].nJeHa / 600, (1 - ausfall) ** 2 - 1e-9, (1 - ausfall) ** 2 + 1e-9, 'Kultur mit Anwuchsrate fortgeschrieben');
+});
+
+test('Pflanzung auf der Freifläche: Überleben wie ohne Raster; was fehlt, ist über die Derbholzschwelle gewachsen', () => {
+  const lauf = (o) => {
+    const b = S.erzeugeBestand({ flaeche: 1, standort: { ansamung: 0 }, jahr: 2025 });
+    S.pflanze(b, { art: 'eiche', stueckJeHa: 8000, hoehenklasse: 1, jahr: 2026 });
+    let ein = 0;
+    for (let t = 0; t < 4; t++) ein += S.schritt(b, 2026 + t, () => 0.5, o).einwuchs.length;
+    return b.verjuengung.eiche.reduce((s, k) => s + k.n, 0) + ein + b.einwuchsSpeicher.eiche + (b.verjuengungsraster?.flecken[0].speicher.eiche ?? 0);
+  };
+  const [ohne, mit] = [lauf({}), lauf(AN)];
+  innen(mit / ohne, 1 - 1e-3, 1 + 1e-3, 'Eichen einschließlich Einwuchs');
 });

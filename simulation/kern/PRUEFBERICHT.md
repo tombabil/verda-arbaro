@@ -1629,8 +1629,25 @@ Die Kerntests mit überall eingeschalteter Option: 73 von 76 bestehen. Es fallen
 - Kiefer, Lärche und Douglasie haben keinen belegten Freiflächenzuwachs.
 - Sämlinge unter 10 cm führt der Kern nicht. Kräuter und Gräser auch nicht.
 - Die Konkurrenz der Bäume bleibt abstandsunabhängig, eingewachsene Bäume in Lücken wachsen zu langsam.
-- Der Lauf rechnet mit Raster etwa fünfmal so lange (Hainich- und Keula-Läufe zusammen 7,8 statt 1,6 s).
+- Der Lauf rechnet mit Raster etwa fünfmal so lange (Hainich- und Keula-Läufe zusammen 7,8 statt 1,6 s; seit 21.7 nur noch rund ein Drittel länger).
 
 ### 21.6 Tests
 
 `verjuengungsraster.test.js`: 13 Prüfungen. Kern insgesamt 89 Prüfungen, 89 bestanden.
+
+### 21.7 Nachtrag (2026-12-23): Pflanzung in der Öffnung, Rechenzeit
+
+Berichtigt, nur mit Option wirksam:
+
+| Fehler | alt | neu |
+|---|---|---|
+| Pflanzung im Jahr der Öffnung | verteilt sich auf den ganzen Bestand, weil die Zellen erst im nächsten Schritt öffnen | `oeffneVerjuengungsraster` öffnet sie vorher; die Pflanzen stehen in der Lücke |
+| Sterberate und Anteil der Kultur | Licht und Anteil des Bestandesmittels, auch in der Lücke und unter dem Schirm | Licht und Anteil am Ort (`sa-raster-kultur`) |
+
+500 Eichen in einer Lücke von 0,1 ha (Buche und Fichte, 100 Jahre, ohne Wild), in der Lücke / unter dem Schirm: nach einem Jahr 49 / 325 → 430 / 2, nach fünf Jahren 31 / 93 → 341 / 2.
+
+Der Pflanzungstest, der mit überall eingeschalteter Option fällt (21.4), zeigt keinen Fehler: Er zählt nur die Schicht. Mit Freiflächenzuwachs wachsen im vierten Jahr rund acht der 8.000 Eichen je ha über die Derbholzschwelle und verlassen die Schicht (5.628 statt 5.635). Einschließlich Einwuchs stimmen beide Läufe überein (Test).
+
+Die Himmelssicht aller Zellen sucht die Bäume jetzt in Ringen von innen nach außen ab und bricht ab, sobald kein weiterer Baum mehr einen Kronenrand heben kann. Die Werte sind bitgleich mit der Einzelrechnung (300 Zufallsbestände, 48.200 Zellen, 0 ungleich; kleinere Fassung als Test). Die Dauerwald-Prüfungen mit überall eingeschalteter Option brauchen 3,3 statt 10,4 s, ohne Option 2,5 s.
+
+`verjuengungsraster.test.js`: 16 Prüfungen.

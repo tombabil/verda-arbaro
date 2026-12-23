@@ -884,3 +884,50 @@ $ node --test simulation/betrieb/test/
 
 Neu `test/jagdarbeiten.test.js` (4 Prüfungen): Bewegungsjagd gleich dem Aufwand des Wildmoduls (nachgerechnet),
 Bauzeiten je Variante, Kontrolle und Vorbereitung, `jahr()` bitgleich mit und ohne Abfragen.
+
+## 22. Verjüngung am Ort (23.12.2026)
+
+Schalter `optionen.verjuengungsraster`, Funktionen `verjuengungAmOrt` und `schalteVerjuengungsraster` (README, Abschnitt Verjüngung am Ort).
+
+**Ohne Schalter unverändert.** Prüfsummen über Protokolle und Betrieb vor und nach der Änderung: alle Pläne von `wenige-hektar` (20 Jahre) und `kleine-eigenjagd` (12 Jahre) mit den Startwerten 1 und 2, Prüfbetrieb 15 Jahre mit den Startwerten 1 bis 3, realistisch und Klimakrise. 16 Fälle, 16 gleich.
+
+**Wild.** Ausgang 1 ha, 100 Jahre, Buche 50 %, Fichte 35 %, übriges Laubholz 15 %; Prüfsturm im ersten Winter, sonst keine Ereignisse; Rehdichte je 100 ha festgehalten; Zaun gewartet, im ersten Frühjahr gebaut; Mittel aus fünf Zufallsreihen. Pflanzen je ha ab 0,1 m / mittlere Höhe in m. „Am Ort“ zählt je ha der Öffnung, „bisher“ je ha des ganzen Bestands. 3,75 und 33,75 sind die Grenzen des Dichtebereichs, für den das Wildmodul den Verbiss ansetzt (`sa-verbiss-dichte-untergrenze`), in Rehe umgerechnet.
+
+| Fall | Rechnung | Wild | Jahr 1 | Jahr 3 | Jahr 5 | Jahr 10 | Bergahorn u. a. (alh) je ha, Jahr 10 | Einwuchs in 20 Jahren |
+|---|---|---|---|---|---|---|---|---|
+| Lücke 0,1 ha | bisher | ohne | 264 / 1,92 | 268 / 1,94 | 270 / 1,95 | 260 / 1,95 | 26 | 9 |
+| | bisher | Reh 3,75 | 264 / 1,92 | 267 / 1,93 | 269 / 1,94 | 258 / 1,93 | 25 | 9 |
+| | bisher | Reh 33,75 | 263 / 1,92 | 265 / 1,94 | 266 / 1,94 | 255 / 1,92 | 22 | 9 |
+| | bisher | Reh 33,75, Zaun | 264 / 1,92 | 268 / 1,94 | 270 / 1,95 | 259 / 1,95 | 25 | 9 |
+| | am Ort | ohne | 3.106 / 0,54 | 5.914 / 0,72 | 7.594 / 1,08 | 8.833 / 2,25 | 1.297 | 75 |
+| | am Ort | Reh 3,75 | 3.103 / 0,54 | 5.903 / 0,70 | 7.564 / 1,05 | 8.763 / 2,19 | 1.249 | 72 |
+| | am Ort | Reh 33,75 | 3.093 / 0,54 | 5.865 / 0,69 | 7.468 / 1,02 | 8.531 / 2,14 | 1.077 | 69 |
+| | am Ort | Reh 33,75, Zaun | 3.106 / 0,54 | 5.913 / 0,71 | 7.589 / 1,07 | 8.818 / 2,24 | 1.285 | 75 |
+| Freifläche 1 ha | bisher | ohne | 281 / 2,00 | 319 / 2,21 | 355 / 2,43 | 439 / 2,94 | 47 | 75 |
+| | bisher | Reh 3,75 | 281 / 1,99 | 318 / 2,19 | 354 / 2,40 | 436 / 2,88 | 45 | 73 |
+| | bisher | Reh 33,75 | 280 / 1,99 | 315 / 2,18 | 349 / 2,38 | 425 / 2,84 | 40 | 71 |
+| | bisher | Reh 33,75, Zaun | 281 / 2,00 | 319 / 2,21 | 355 / 2,43 | 438 / 2,93 | 47 | 75 |
+| | am Ort | ohne | 3.106 / 0,64 | 6.345 / 1,01 | 8.321 / 1,78 | 9.844 / 3,43 | 1.222 | 2.289 |
+| | am Ort | Reh 3,75 | 3.103 / 0,63 | 6.332 / 0,99 | 8.285 / 1,73 | 9.807 / 3,38 | 1.213 | 2.230 |
+| | am Ort | Reh 33,75 | 3.093 / 0,62 | 6.289 / 0,97 | 8.161 / 1,68 | 9.595 / 3,31 | 1.129 | 2.109 |
+| | am Ort | Reh 33,75, Zaun | 3.105 / 0,63 | 6.344 / 1,01 | 8.315 / 1,78 | 9.835 / 3,42 | 1.218 | 2.279 |
+
+Der Verbiss wirkte schon über die Wildfaktoren des Kerns in jeder Zelle; eine Änderung der Rechnung war nicht nötig. Die Wirkung ist klein, weil das Wildmodul den Verbiss flach von der Dichte abhängen lässt und Buche und Fichte kaum am Verbiss sterben. Das Äsungsangebot steigt auf der Freifläche auf 1,57 (Jahr 1) und rund 2,05 (Jahr 5); das senkt den Verbiss des übrigen Laubholzes bei hoher Dichte von 30 auf 28 %.
+
+**Pflanzung.** 500 Eichen in einer frischen Lücke von 0,1 ha: Vorher standen nach einem Jahr 49 in der Lücke und 325 unter dem Schirm, jetzt 430 und 2 (Kern-Prüfbericht 21.7).
+
+**Rechenzeit.**
+
+| 100 ha, rund 41.000 Bäume, 12 Jahre, je drei Läufe | Median je Jahr |
+|---|---|
+| Schalter aus | 438–452 ms |
+| Schalter an | 474–594 ms |
+| Schalter an, vor der Beschleunigung | 1.745–2.075 ms |
+
+Größte Kostenstelle war die Himmelssicht mit rund zwei Dritteln der Rechenzeit, jetzt rund 9 %.
+
+**Grenzen.** Nach `teilflaechen` verlieren beide Teile das Raster, solange Bäume darauf stehen. Ein geräumtes Loch von 0,1 ha als Teilfläche erhält 100 % Licht statt rund 20 % wie eine Lücke im Bestand. Ein Abstand zu Samenbäumen wird nicht abgeleitet.
+
+### 22.1 Prüfläufe
+
+`node --test simulation/betrieb/test/`: 65 Prüfungen, 65 bestanden (neu `test/verjuengungsraster.test.js`, 8).

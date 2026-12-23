@@ -134,7 +134,7 @@ export function erzeugeBetrieb(def, zufall) {
   const vorjahr = start - 1;
   const geschichte = annahme('sa-region-start') === 'geschichte' && vorjahr >= 1995 && vorjahr <= E.REIHE_JAHRE[1];
   const region = geschichte ? E.regionAusGeschichte(vorjahr).region : E.regionStart(start);
-  return {
+  const betrieb = {
     name: def.name ?? null,
     startjahr: start,
     jahr: vorjahr,
@@ -158,6 +158,50 @@ export function erzeugeBetrieb(def, zufall) {
     offenflaechen,
     aesungAbgeleitet,
   };
+  legeRasterAn(betrieb);
+  return betrieb;
+}
+
+// --- Verjüngung am Ort (Kern, optionen.verjuengungsraster), Schalter betrieb.optionen.verjuengungsraster ---------
+
+/** Ist die Verjüngung am Ort eingeschaltet? Vorgabe: aus. */
+export const mitRaster = (betrieb) => betrieb.optionen?.verjuengungsraster === true;
+
+/**
+ * Legt bei eingeschalteter Verjüngung am Ort fehlende Raster an (sa-raster-betrieb). Lichtungen, die es dann schon
+ * gibt, gelten als alt und lösen keine Verjüngungswelle aus.
+ */
+export function legeRasterAn(betrieb) {
+  if (!mitRaster(betrieb)) return;
+  annahme('sa-raster-betrieb');
+  for (const B of betrieb.bestaende) K.legeVerjuengungsrasterAn(B.bestand);
+}
+
+/**
+ * Schaltet die Verjüngung am Ort für einen laufenden Betrieb ein oder aus. Einschalten legt die Raster sofort an, damit
+ * schon der nächste Eingriff als frische Öffnung zählt; Ausschalten verwirft sie, bestand.verjuengung bleibt als
+ * Flächenmittel stehen.
+ */
+export function schalteVerjuengungsraster(betrieb, an = true) {
+  betrieb.optionen = { ...betrieb.optionen, verjuengungsraster: an === true };
+  if (an === true) legeRasterAn(betrieb);
+  else for (const B of betrieb.bestaende) delete B.bestand.verjuengungsraster;
+  return betrieb;
+}
+
+/**
+ * Verjüngung eines Bestands am Ort für die Anzeige (verändert nichts). Ohne Schalter, ohne Öffnung oder ohne brauchbare
+ * Lage der Bäume hat `teile` genau einen Eintrag für die ganze Fläche.
+ * @param {object} betrieb
+ * @param {string} id Kennung des Bestands
+ * @returns {{ bestand: string, raster: boolean, lageBekannt: boolean, zellenJeSeite: number, seite: number, teile: object[] }}
+ *   teile wie K.verjuengungAmOrt(); raster: der Bestand führt ein Raster; lageBekannt false: Baumlagen liegen nicht in
+ *   der quadratisch gedachten Fläche (Seitenlänge √Fläche), dann rechnet der Bestand im Flächenmittel
+ */
+export function verjuengungAmOrt(betrieb, id) {
+  const B = betrieb.bestaende.find((x) => x.id === id);
+  if (!B) throw new Error(`Betrieb: unbekannter Bestand ${id}`);
+  return { bestand: id, raster: !!B.bestand.verjuengungsraster, lageBekannt: K.lageBekannt(B.bestand), ...K.verjuengungAmOrt(B.bestand) };
 }
 
 /** Führt einen Eingriff des Kerns aus, auf Wunsch nur für einen Teil der Arten (sa-eingriff-artfilter). */

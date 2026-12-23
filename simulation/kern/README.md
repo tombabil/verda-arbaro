@@ -101,6 +101,8 @@ Neue Angaben am Standort, beide freiwillig: `samenbaumAbstand: { birke, eberesch
 
 `verjuengungAmOrt(b)` liefert die Verjüngung für die Anzeige: `{ zellenJeSeite, seite, teile }`, je Teil `offen`, `seit`, `jahre`, `licht`, `flaeche` (ha), `zellen` (Index zeilenweise, `null` für die übrige Fläche), `n` je ha, `hoehe` (m), `arten`, `klassen`. `legeVerjuengungsrasterAn(b)` legt das Raster vor dem ersten Eingriff an; sonst geschieht es im ersten Schritt, und schon vorhandene Lichtungen gelten als bekannt.
 
+**Pflanzung und Saat:** Vor `pflanze` oder `saeen` in einer Öffnung desselben Jahres `oeffneVerjuengungsraster(b, jahr)` aufrufen (`jahr` = Jahr des nächsten Schritts). Es öffnet die Zellen nach dem jetzigen Kronendach, ohne ein Jahr zu rechnen; die Pflanzen stehen dann in der Lücke und sterben mit deren Licht (`sa-raster-kultur`). Ohne den Aufruf verteilen sie sich auf den ganzen Bestand. Das Betriebsmodul ruft es selbst auf.
+
 Der Zustand steht in `bestand.verjuengungsraster` und ist JSON-tauglich. `bestand.verjuengung` bleibt das Flächenmittel und darf weiter von außen geändert werden. Bestände, deren Bäume keine eigene Lage haben, und Teilbestände aus `teileBestand` mit Bäumen rechnen ohne Raster. Prüfung: Prüfbericht, Abschnitt 21.
 
 ## Eingriffe

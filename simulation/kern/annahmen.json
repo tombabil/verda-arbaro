@@ -194,5 +194,11 @@
   "regel": "Ändert ein anderer Teil die Schicht des Bestands, treffen Abgänge Öffnungen und Rest im selben Verhältnis; Zugänge (Pflanzung, Saat, Stockausschlag) kommen auf die offenen Flecken.",
   "begruendung": "Gepflanzt wird, wo Licht ist. So bleibt bestand.verjuengung das Flächenmittel, und andere Module brauchen das Raster nicht zu kennen.",
   "status": "spielannahme"
+ },
+ {
+  "id": "sa-raster-kultur",
+  "regel": "Eine Kultur, die bei offenem Raster angelegt wird, steht ganz in den offenen Flecken. Ihr Anteil an der Schicht und ihre Sterberate (höherer Wert aus Anwuchsausfall und Lichtsterben) gelten dort mit dem Licht des Fleckens; die übrige Fläche hat keinen Kulturanteil. Schließen sich alle ihre Flecken, zählt sie wieder im Bestandesmittel.",
+  "begruendung": "Folgt aus sa-raster-abgleich: Zugänge kommen in die Öffnung. Mit dem Licht des Bestandesmittels stürben gepflanzte Bäume in einer Lücke so schnell wie unter dem Schirm, und die Naturverjüngung unter dem Schirm erhielte die Überlebensrate der Kultur.",
+  "status": "spielannahme"
  }
 ]

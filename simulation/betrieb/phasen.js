@@ -28,7 +28,7 @@ import { betriebsgroessen, vorratswert, zielKennzahlen } from './kennzahlen.js';
 import { pruefePlan, tageDerPhase } from './kalender.js';
 import {
   ableiten, aesungsindexAusOffenland, pflegeKostenkennung, wz, fuehreEingriffAusVoll, schadholzPreisfaktor,
-  WINTERURSACHEN, regionsmeldungen,
+  WINTERURSACHEN, regionsmeldungen, mitRaster, legeRasterAn,
 } from './betrieb.js';
 
 /** Schadursachen mit Termin im Jahr, in der festen Reihenfolge der Terminziehung (ereignistermine). */
@@ -255,6 +255,9 @@ export function beginneJahr(betrieb, plan = {}, zufall) {
   if (typeof zufall !== 'function') throw new Error('beginneJahr braucht eine Zufallsfunktion');
   const J = betrieb.jahr + 1;
   const meldungen = [];
+
+  // Verjüngung am Ort (nur mit Schalter): Raster vor dem ersten Eingriff, auch für neue Bestände und alte Zustände
+  legeRasterAn(betrieb);
 
   // --- Vor dem Winter: Teilflächen (Femel, Loch, Saum) als eigene Bestände (Kern teileBestand, sa-teilflaeche) ---
   const teilEingriffe = [];
@@ -558,6 +561,9 @@ export function fruehjahr(betrieb, lauf) {
     const b = B.bestand;
     const F = b.flaeche;
     const massnahmen = LB.massnahmen;
+    const kulturen = fuer(plan.pflanzungen, B.id).length + fuer(plan.saaten, B.id).length > 0;
+    // Verjüngung am Ort: Hiebe und Schäden seit dem letzten Jahr öffnen ihre Zellen, bevor gepflanzt wird
+    if (mitRaster(betrieb) && (kulturen || LB.entnommen.length || LB.schaden.length)) K.oeffneVerjuengungsraster(b, J);
     let gepflanzt = 0;
     for (const pf of fuer(plan.pflanzungen, B.id)) {
       const stueck = stueckzahl(pf, B);
@@ -602,6 +608,8 @@ export function fruehjahr(betrieb, lauf) {
       if (s.abbau != null) m.abbau = s.abbau;
       massnahmen.push(m);
     }
+    // Zugänge erst auf die Zellen legen, damit Ausfälle danach Öffnung und übrige Fläche gleich treffen
+    if (mitRaster(betrieb) && kulturen) K.oeffneVerjuengungsraster(b, J);
     const ausfall = [];
     if (info.spaetfrost && betrieb.spaetfrost) {
       // Spätfrost-Extremjahr: Schadanteile der Verjüngung sind nicht beziffert und kommen als Betriebseinstellung (sa-spaetfrost-verjuengung)
@@ -653,6 +661,10 @@ export function wachstum(betrieb, lauf) {
     const optionen = { wild: LB.verbiss.arten };
     if (b.standort.zuwachsniveau === '2002-2012') optionen.zuwachsfaktor = LB.sommer.zuwachsfaktor;
     if (lauf.mastVorjahr) optionen.mast = lauf.mastVorjahr;
+    if (mitRaster(betrieb)) {
+      annahme('sa-raster-verbiss');
+      optionen.verjuengungsraster = true;
+    }
     const zK = K.erzeugeZufall(LB.saatK);
     const r = K.schritt(b, J, zK, optionen);
     const neuGeschaelt = lauf.schaele.druck > 0

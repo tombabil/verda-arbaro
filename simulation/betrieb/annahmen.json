@@ -270,5 +270,18 @@
     "regel": "ereignistermine() legt jede Schadursache auf einen Tag ihrer Phase (Kalenderfenster sa-kalender-phasen): Sturm und Schneebruch in den Winter, der Nassschnee des Typs Spätfrühjahr und der Spätfrost ins Frühjahr, Buchdrucker, Dürre, Waldbrand, Eschentriebsterben und Nonne in den Sommer. Der Tag ist gleichverteilt über die Tage der Phase; je Ursache wird genau ein Zufallswert aus dem Strom des Aufrufers gezogen, in der festen Reihenfolge SCHADENSURSACHEN.",
     "begruendung": "Die Phasen folgen sa-jahreszeiten (Großstürme im Winter, Sommerschäden vor dem Wachstum) und dem Nassschnee-Typ des Ereignismoduls. Einen Tag innerhalb der Phase liefert das Modul nicht, weil es kein Tageswetter gibt (README, Schnittstelle für laufende Zeit, Punkt 2 und 6); die Gleichverteilung legt keine fachliche Aussage nahe. Die feste Zahl der Ziehungen macht die Termine unabhängig von der Schadenslage. Ersetzen durch Auslöser aus dem Tageswetter (Sturmtag, Schwärmbeginn aus Gradtagen, Waldbrandstufe), sobald ein Tageswettermodell vorliegt.",
     "status": "spielannahme"
+  },
+  {
+    "id": "sa-raster-betrieb",
+    "regel": "Mit dem Schalter optionen.verjuengungsraster führt der Betrieb die Verjüngung am Ort (Kern). Das Raster entsteht beim Anlegen des Betriebs, bei neuen Beständen und bei älteren Zuständen zu Beginn des nächsten Betriebsjahres. Lichtungen, die es beim Anlegen schon gibt, gelten als alt und lösen keine Verjüngungswelle aus. Hiebe und Schäden öffnen ihre Zellen im Frühjahr vor der Pflanzung, spätere Schäden beim Wachstum.",
+    "begruendung": "Wann eine alte Lichtung entstanden ist, steht in keinem älteren Zustand; eine Welle ohne bekannten Anfang wäre erfunden. Das Öffnen vor der Pflanzung bringt die Pflanzen in die Lücke statt auf den ganzen Bestand. Vorgabe ist aus, damit bestehende Läufe gleich bleiben.",
+    "status": "spielannahme"
+  },
+  {
+    "id": "sa-raster-verbiss",
+    "regel": "Verbiss und Fegen wirken in allen Zellen eines Bestands mit denselben Raten je Baumart und Höhenklasse. Das Äsungsangebot kommt weiter aus dem Flächenmittel der Verjüngung, der Zaun gilt für den ganzen Bestand.",
+    "begruendung": "Eine räumliche Verteilung des Verbisses innerhalb eines Bestands führt das Wildmodul nicht; gleiche Raten sind die einfachste Form. Zwei Unschärfen bleiben: Die Dichten der Sturmflächen, aus denen die Ansamung der Öffnungen stammt, sind mit dem dortigen, nicht bezifferten Wildeinfluss gemessen, der Verbiss zählt also womöglich zum Teil doppelt. Und das Angebot zählt im offenen Teil die nicht geführten Pflanzen des Wildmoduls zusätzlich zur Vorausverjüngung mit; wegen des kleinen Exponenten der Verdünnung ändert das die Verbissrate nur um wenige Prozent.",
+    "ersetzen_durch": "Verbiss nach Lage (Rand, Freifläche, Deckung) aus Aufnahmen in Lücken und auf Schadflächen.",
+    "status": "spielannahme"
   }
 ]

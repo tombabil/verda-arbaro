@@ -14,7 +14,7 @@ export { schritt, simuliere, verjuengungInsGleichgewicht, ansamungsrate, verjuen
 export { wendeAbgaengeAn, markiereSchaele } from './kopplung.js';
 export { HOEHENKLASSEN, verjuengungSumme, belegung } from './verjuengung.js';
 export {
-  legeVerjuengungsrasterAn, verjuengungAmOrt, pionierAnsamung, himmelssicht, zelleVon, lageBekannt,
+  legeVerjuengungsrasterAn, oeffneVerjuengungsraster, verjuengungAmOrt, pionierAnsamung, himmelssicht, zelleVon, lageBekannt,
 } from './verjuengungsraster.js';
 export { hoehenFaktor, dichtegrenze, ungenutzt, dichtefaktor, konkurrenzBestockt } from './schritt.js';
 export {

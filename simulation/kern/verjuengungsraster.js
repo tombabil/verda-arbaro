@@ -16,7 +16,8 @@
 import { ARTEN, KOEFFIZIENTEN as K } from './arten.js';
 import { bodenlicht, konkurrenz } from './modell.js';
 import { seitenlaenge, oberhoehe } from './bestand.js';
-import { HOEHENKLASSEN, leereVerjuengung, verjuengungsJahr, ansamungsanteile, ansamungsrate } from './verjuengung.js';
+import { HOEHENKLASSEN, leereVerjuengung, verjuengungsJahr, ansamungsanteile, ansamungsrate, sterberate } from './verjuengung.js';
+import { kulturMischung } from './kultur.js';
 import { wert, annahme } from './zahlen.js';
 
 const NADEL = new Set(['fichte', 'kiefer', 'laerche', 'douglasie', 'tanne']);
@@ -24,9 +25,9 @@ const H_SCHWELLE = K.verjuengung.ansamung_kalibrierung.hoehe_derbholzschwelle_m_
 const kopie = (v) => Object.fromEntries(ARTEN.map((a) => [a, v[a].map((k) => ({ ...k }))]));
 
 /** Kronenradius (m) aus dem BHD (cm): Laubholz wie Buche, Nadelholz wie Fichte (sa-raster-kronenrand). */
-function kronenradius(b) {
-  const a = NADEL.has(b.art) ? 'fichte' : 'buche';
-  return wert(`kronenradius_${a}_steigung`) * b.bhd + wert(`kronenradius_${a}_achse`);
+function kronenradien() {
+  const [f, b] = ['fichte', 'buche'].map((a) => [wert(`kronenradius_${a}_steigung`), wert(`kronenradius_${a}_achse`)]);
+  return (t) => { const k = NADEL.has(t.art) ? f : b; return k[0] * t.bhd + k[1]; };
 }
 
 /**
@@ -72,13 +73,76 @@ export function himmelssicht(baeume, x, y, L) {
 
 const jeSeite = (bestand) => Math.max(1, Math.round(seitenlaenge(bestand) / annahme('sa-raster-zelle')));
 
-/** Himmelssicht aller Zellen (Mittelpunkte), zeilenweise. */
-function sichtkarte(bestand, n) {
+/**
+ * Himmelssicht aller Zellen (Mittelpunkte), zeilenweise. Gleiche Werte wie himmelssicht() je Zelle, aber die Bäume
+ * werden nach Entfernung in Ringen von Zellen abgesucht, bis kein weiterer Baum einen Kronenrand mehr heben kann.
+ */
+export function sichtkarte(bestand, n) {
   const L = seitenlaenge(bestand);
-  const hMin = annahme('sa-raster-licht').schirmhoehe_m;
-  const schirm = bestand.baeume.filter((b) => b.hoehe >= hMin).map((b) => ({ x: b.x, y: b.y, h: b.hoehe, r: kronenradius(b) }));
+  const { schirmhoehe_m: hMin, richtungen: sek } = annahme('sa-raster-licht');
+  const radius = kronenradien();
+  const w = L / n;
+  const fach = (v) => Math.min(n - 1, Math.max(0, Math.floor(v / w)));
+  const faecher = Array.from({ length: n * n }, () => []);
+  let hMax = 0;
+  let rMax = 0;
+  for (const b of bestand.baeume) {
+    if (b.hoehe < hMin) continue;
+    const r = radius(b);
+    faecher[fach(b.y) * n + fach(b.x)].push(b.x, b.y, b.hoehe, r);
+    if (b.hoehe > hMax) hMax = b.hoehe;
+    if (r > rMax) rMax = r;
+  }
+  // Versätze (dx, dy) in Zellen nach Ringen; jede Zelle genau einmal, der Bestand setzt sich über den Rand fort
+  const ringe = [];
+  for (let dy = -Math.floor((n - 1) / 2); dy <= Math.floor(n / 2); dy++) {
+    for (let dx = -Math.floor((n - 1) / 2); dx <= Math.floor(n / 2); dx++) (ringe[Math.max(Math.abs(dx), Math.abs(dy))] ??= []).push(dx, dy);
+  }
+  const RAND = 1 - 1e-9; // Vorauswahl nur, wo der Abstand sicher reicht; sonst entscheidet die genaue Rechnung
+  const steil = new Float64Array(sek);
+  const mitten = Float64Array.from({ length: sek }, (_, i) => ((i + 0.5) * 2 * Math.PI) / sek);
+  const sicht = (zx, zy) => {
+    const x = ((zx + 0.5) * L) / n;
+    const y = ((zy + 0.5) * L) / n;
+    steil.fill(0);
+    let flachste = 0;
+    for (let k = 0; k < ringe.length; k++) {
+      const nah = (k - 0.5) * w - rMax;
+      if (nah > 0 && hMax <= flachste * nah * RAND) break;
+      const ring = ringe[k];
+      for (let v = 0; v < ring.length; v += 2) {
+        const liste = faecher[((zy + ring[v + 1] + n) % n) * n + ((zx + ring[v] + n) % n)];
+        for (let q = 0; q < liste.length; q += 4) {
+          let dx = liste[q] - x;
+          let dy = liste[q + 1] - y;
+          dx -= L * Math.round(dx / L);
+          dy -= L * Math.round(dy / L);
+          const h = liste[q + 2];
+          const r = liste[q + 3];
+          const grob = Math.sqrt(dx * dx + dy * dy) - r;
+          if (grob > 1e-6 && h <= flachste * grob * RAND) continue;
+          const d = Math.hypot(dx, dy);
+          if (d <= r) return 0;
+          const s = h / (d - r);
+          if (s <= flachste) continue;
+          const richtung = Math.atan2(dy, dx) + Math.PI;
+          const halb = Math.max(Math.asin(r / d), Math.PI / sek);
+          for (let i = 0; i < sek; i++) {
+            let dw = Math.abs(richtung - mitten[i]);
+            if (dw > Math.PI) dw = 2 * Math.PI - dw;
+            if (dw <= halb && s > steil[i]) steil[i] = s;
+          }
+          flachste = steil[0];
+          for (let i = 1; i < sek; i++) if (steil[i] < flachste) flachste = steil[i];
+        }
+      }
+    }
+    let summe = 0;
+    for (let i = 0; i < sek; i++) summe += 1 / (1 + steil[i] * steil[i]);
+    return summe / sek;
+  };
   const karte = new Array(n * n);
-  for (let i = 0; i < n * n; i++) karte[i] = himmelssicht(schirm, (((i % n) + 0.5) * L) / n, ((Math.floor(i / n) + 0.5) * L) / n, L);
+  for (let i = 0; i < n * n; i++) karte[i] = sicht(i % n, Math.floor(i / n));
   return karte;
 }
 
@@ -258,6 +322,41 @@ function aktualisiere(bestand, R, jahr, vorlicht) {
   return karte;
 }
 
+/**
+ * Bringt das Raster auf den Stand des jetzigen Kronendachs, ohne ein Jahr zu rechnen: Frisch entstandene Öffnungen
+ * erhalten ihre Zellen und ihre Vorausverjüngung, bestand.verjuengung wird das neue Flächenmittel. Vor einer Pflanzung
+ * oder Saat im selben Jahr aufrufen, sonst verteilen sich die Pflanzen auf den ganzen Bestand statt auf die Öffnung.
+ * Mehrfacher Aufruf ohne Änderung am Bestand ändert nichts.
+ * @param {number} jahr Kalenderjahr des nächsten Schritts
+ * @returns {object|null} bestand.verjuengungsraster oder null ohne brauchbare Lage der Bäume
+ */
+export function oeffneVerjuengungsraster(bestand, jahr) {
+  if (!lageBekannt(bestand)) return null;
+  const R = legeVerjuengungsrasterAn(bestand);
+  aktualisiere(bestand, R, jahr, R.lichtSchirm ?? bodenlicht(konkurrenz(bestand.baeume)));
+  if (R.flecken.length) bestand.verjuengung = mittel(R);
+  return R;
+}
+
+/** Offene Flecken, in denen eine Kultur steht: gepflanzt bei offenem Raster und seitdem nicht geschlossen; sonst []. */
+const kulturflecken = (R, k) => (k.oeffnung ? R.flecken.filter((f) => f.seit <= k.jahr) : []);
+
+/**
+ * Wie kulturMischung(), aber am Ort: Dichte der Kultur auf der Teilfläche und Überleben bei ihrem Licht
+ * (sa-raster-kultur). flecken null = übrige Fläche.
+ */
+function mischungAmOrt(bestand, R, flecken, schicht, licht, jahr) {
+  if (!bestand.kulturen?.length) return null;
+  const alle = R.zellen * R.zellen;
+  const kulturen = bestand.kulturen.map((k) => {
+    const orte = kulturflecken(R, k);
+    if (!orte.length) return k;
+    const zellen = orte.reduce((s, f) => s + f.zellen.length, 0);
+    return { ...k, nJeHa: orte.includes(flecken) ? (k.nJeHa * alle) / zellen : 0 };
+  });
+  return kulturMischung({ kulturen, verjuengung: schicht }, jahr, (a) => sterberate(a, licht));
+}
+
 /** Zelle eines Baums. */
 export function zelleVon(bestand, x, y) {
   const n = bestand.verjuengungsraster?.zellen ?? jeSeite(bestand);
@@ -268,7 +367,8 @@ export function zelleVon(bestand, x, y) {
 
 /**
  * Ein Jahr Verjüngung mit Raster. Gibt null zurück, solange der Bestand keine offene Stelle hat (dann rechnet der Schritt wie
- * ohne Raster), sonst die Einwuchsflüsse je Flecken und Rest: [{ fluss, flaeche (ha), zellen, speicher }].
+ * ohne Raster), sonst { teile, kulturRate }: teile sind die Einwuchsflüsse je Flecken und Rest [{ fluss, flaeche (ha), zellen,
+ * speicher }], kulturRate(art, kultur) die Sterberate beim Licht am Ort der Kultur (null: Rate des Bestandesmittels).
  * @param {object} o { jahr, zufluss: { anteile, ansamung }, wild, extra, dichte } wie im Jahresschritt
  */
 export function rasterJahr(bestand, o) {
@@ -304,6 +404,11 @@ export function rasterJahr(bestand, o) {
   const restZellen = [];
   for (let i = 0; i < alle; i++) if (!belegt.has(i)) restZellen.push(i);
   const vorAnteile = R.vorbestand?.anteile ?? {};
+  const { kultur: _, ...allgemein } = o.extra ?? {};
+  const extraFuer = (flecken, schicht, licht) => {
+    const kultur = mischungAmOrt(bestand, R, flecken, schicht, licht, o.jahr);
+    return kultur ? { ...allgemein, kultur } : allgemein;
+  };
 
   // Rest: wie bisher, mit dem Licht unter dem verbliebenen Schirm
   let lichtRest = null;
@@ -313,7 +418,7 @@ export function rasterJahr(bestand, o) {
     R.lichtSchirm = lichtRest;
     const anteile = ansamungsanteile(Object.keys(kon.anteile).length ? kon.anteile : vorAnteile, st.ansamungHintergrund);
     erg.push({
-      fluss: verjuengungsJahr(R.rest, lichtRest, anteile, ansamungsrate(st) / o.dichte, o.wild, o.extra),
+      fluss: verjuengungsJahr(R.rest, lichtRest, anteile, ansamungsrate(st) / o.dichte, o.wild, extraFuer(null, R.rest, lichtRest)),
       flaeche: (F * restZellen.length) / alle, zellen: restZellen, speicher: bestand.einwuchsSpeicher,
     });
   }
@@ -353,12 +458,18 @@ export function rasterJahr(bestand, o) {
     const hLicht = f.vorlicht + (f.licht - f.vorlicht) * reaktion;
     const freiland = Object.fromEntries(Object.entries(z).map(([a, w]) => [a, (w * f.licht * reaktion) / 100]));
     erg.push({
-      fluss: verjuengungsJahr(f.schicht, f.licht, rate, 1 / o.dichte, o.wild, { ...(o.extra || {}), lichtHoehe: hLicht, mindestzuwachs: freiland }),
+      fluss: verjuengungsJahr(f.schicht, f.licht, rate, 1 / o.dichte, o.wild, { ...extraFuer(f, f.schicht, f.licht), lichtHoehe: hLicht, mindestzuwachs: freiland }),
       flaeche: (F * f.zellen.length) / alle, zellen: f.zellen, speicher: f.speicher,
     });
   }
   bestand.verjuengung = mittel(R);
-  return erg;
+  const kulturRate = (art, k) => {
+    const orte = kulturflecken(R, k);
+    if (!orte.length) return null;
+    const n = orte.reduce((s, f) => s + f.zellen.length, 0);
+    return sterberate(art, orte.reduce((s, f) => s + f.licht * f.zellen.length, 0) / n);
+  };
+  return { teile: erg, kulturRate };
 }
 
 /** Zufällige Lage in einer der Zellen. */

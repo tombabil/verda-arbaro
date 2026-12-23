@@ -225,6 +225,7 @@ Betriebseinstellungen (`erzeugeBetrieb`):
 | `foerderung` | `{ programm?, laufendeVerpflichtung?, besitzflaeche?, bedingungen? }`: ergänzt jede Förderangabe des Plans (das Programm nur für Maßnahmen, die es dort gibt) |
 | `offenflaechen` | `[{ id, art, flaeche, standort, hoehenstufe?, brachejahre?, gehoelz?, kernStandort? }]`: Flächen des Geländemoduls |
 | `optionen.kalenderpruefung` | Standard `true`: Plan gegen den Arbeitskalender prüfen (nur Meldungen) |
+| `optionen.verjuengungsraster` | Standard aus; `true`: Verjüngung am Ort in Lücken und auf Freiflächen (nächster Abschnitt) |
 
 Neue Planangaben (`jahr`): `eingriffe[].absatz` (`stockverkauf`) und `stockpreis`; Regeln `niederwaldhieb` und
 `mittelwaldhieb` (Stockausschlag im Protokoll unter `ausschlag`); `teilflaechen` (Kreis-, Femel-, Saumteil, mit
@@ -244,6 +245,25 @@ Wiederbewaldung: Meldet das Geländemodul `wiederbewaldung`, wird die Offenfläc
 (`K.sukzessionsbestand`) ein neuer Bestand; die Waldfläche wächst. Äsungsindex: mit Offenflächen und ohne eigene
 Vorgabe flächengewichtet aus der Winteräsung (`sa-aesungsindex-offenland`), jedes Jahr neu. Neu entstandene Bestände
 ziehen aus abgeleiteten Strömen (`sa-zufall-abgeleitet`), damit Witterung und Ereignisse nicht vom Plan abhängen.
+
+## Verjüngung am Ort (23.12.2026)
+
+Schalter `optionen.verjuengungsraster: true` in den Stammdaten von `erzeugeBetrieb`, Vorgabe aus. Ohne Schalter rechnet der Betrieb genau wie bisher.
+
+```js
+const betrieb = erzeugeBetrieb({ ...def, optionen: { verjuengungsraster: true } }, zufall);
+schalteVerjuengungsraster(betrieb);          // laufenden oder geladenen Betrieb einschalten; (betrieb, false) schaltet aus
+const v = verjuengungAmOrt(betrieb, 'abt-01');
+// { bestand, raster, lageBekannt, zellenJeSeite, seite, teile: [{ offen, seit, jahre, licht, flaeche, zellen, n, hoehe, arten, klassen }] }
+```
+
+- **Raster:** entsteht beim Anlegen des Betriebs, bei neuen Beständen und bei älteren Zuständen zu Beginn des nächsten Betriebsjahres. Lichtungen, die es dann schon gibt, gelten als alt und lösen keine Verjüngungswelle aus (`sa-raster-betrieb`).
+- **Hiebe und Schäden:** Was bis zum Frühjahr abgeht, öffnet seine Zellen in `fruehjahr()`, vor der Pflanzung; Sommerschäden öffnen sie in `wachstum()`. Ob das Holz liegen bleibt, macht keinen Unterschied. Mit Schalter hängt das Ergebnis deshalb davon ab, ob das Frühjahr vor oder nach den Sommerschäden gerechnet wird.
+- **Pflanzung und Saat** kommen in die offenen Zellen und sterben mit deren Licht.
+- **Wild:** Verbiss, Fegen und Zaun wirken in allen Zellen eines Bestands gleich (`sa-raster-verbiss`).
+- **Lage der Bäume:** Das Raster braucht Lagen in der quadratisch gedachten Fläche (0 bis √Fläche). Sonst meldet die Abfrage `lageBekannt: false`, und der Bestand rechnet im Flächenmittel. Das gilt auch für beide Teile nach `teilflaechen`, solange dort Bäume stehen.
+- **Teilflächen:** Ein geräumter Femel- oder Lochhieb ist ein eigener Bestand ohne Bäume und erhält volles Freiflächenlicht; der Nachbarbestand beschattet ihn nicht.
+- **Samenbäume:** `standort.samenbaumAbstand` und `standort.adlerfarnDeckung` gibt der Betrieb unverändert an den Kern. Er leitet sie nicht selbst ab, weil er keine Lage der Bestände zueinander kennt und die Gruppe `aln` Birke und Eberesche nicht trennt. Ohne Angabe gelten Samenbäume als nah.
 
 ## Kennzahlen je Ziel
 
@@ -277,6 +297,7 @@ Alle neuen Größen stehen mit Begründung in `annahmen.json`; das Wirtschaftsmo
 - `sa-zuwachsniveau-duerre`: Dürre-Zuwachsfaktor nur beim Zuwachsniveau 2002–2012.
 - Verzahnung: `sa-zufall-abgeleitet`, `sa-mast-zufallsstrom`, `sa-aesungsindex-offenland`, `sa-spaetfrost-verjuengung`, `sa-teilflaeche-betrieb`.
 - Laufende Zeit: `sa-phasen` (Phasen des Jahres, Eingriff nach dem Winterwurf), `sa-ereignistermin` (Tag je Schadursache, gleichverteilt in der Phase).
+- Verjüngung am Ort: `sa-raster-betrieb`, `sa-raster-verbiss`.
 - Arbeitskalender: `sa-kalender-hoehenstufen`, `sa-kalender-normaljahr`, `sa-kalender-monatsende`, `sa-kalender-phasen`, `sa-kalender-wind-alle-arbeit`, `sa-kalender-pflanzen-nass`, `sa-kalender-leistung-interpolation`, `sa-kalender-verjuengungsnutzung`, `sa-kalender-natur-als-hinweis`, `sa-kalender-schwaermbeginn-frueh` (siehe Abschnitt Arbeitskalender).
 
 Szenariovorgaben (Mischungsanteile, Eingriffsjahre und -stärken, Abteilungsgröße) sind Spielerentscheidungen und stehen im jeweiligen Szenario unter `erlaeuterung`.
