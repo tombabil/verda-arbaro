@@ -6,6 +6,7 @@ Das Format folgt [Keep a Changelog](https://keepachangelog.com/de/1.1.0/), die V
 
 ### Hinzugefügt
 
+- Ältere offene Punkte abgeglichen und neu gefasst; gemeldete Eintragsfehler behoben; Altersaufbau, Vorrat und Zuwachs Thüringens nach Eigentumsart (BWI 2022), Wegebaukosten, Grunderwerbsteuersätze aller Länder, niedersächsisches Agrarstrukturgesetz und unabhängige Quellen zu Rewilding-Gebieten ergänzt.
 - Ältere offene Punkte gesichtet: Klimafaktor der Eiche an Einzelbäumen der Bundeswaldinventur eingeordnet (1,0 bleibt), Jagdwerte Sachsen-Anhalt berichtigt, Wildkatzendichte aus dem Hunsrück als Vergleich, veraltete offene Fragen in rund 25 Einträgen bereinigt.
 - Nachrecherche Natur: Mikrohabitate nach Baumart und Durchmesser aus 15.627 deutschen Bäumen, Rückkehr der Totholzkäfer zehn Jahre nach Anreicherung, Auerhuhnbestand 2026, Fördersätze des Vertragsnaturschutzes (bis Mai 2026), Bundeswerte 2025 für Gewässer, Quellen und Felsen, Staunässe bei junger Buche; 12 Quellen, 43 Kennzahlen.
 - Relief und Störungen: Sturm-, Käfer- und Buchenschäden 2012–2022 nach Höhe, Hang und Exposition aus der Bundeswaldinventur für Thüringen und fünf Nachbarländer; Vorräte je Baumartengruppe, Rindenanteile und Verteilung des Horizontschutzes gegen Wind; zwei Auswertewerkzeuge. Angabe zur Ausbreitungsdistanz des Buchdruckers berichtigt.

@@ -19,45 +19,45 @@ Diese Liste nennt alle Werke, die für die Wissensbasis gebraucht werden, dem Pr
 
 ## Zählung
 
-**Werke gesamt: 794**, davon 262 mit Vorrang; 330 mit DOI, 83 mit ISBN, 102 mit freier Fassung.
+**Werke gesamt: 805**, davon 263 mit Vorrang; 337 mit DOI, 83 mit ISBN, 102 mit freier Fassung.
 
 | Abschnitt | Werke | davon Vorrang |
 |---|---:|---:|
-| Waldbau, Dauerwald und Plenterwald | 46 | 10 |
-| Wachstum, Ertrag, Standort und Relief | 31 | 3 |
+| Waldbau, Dauerwald und Plenterwald | 47 | 10 |
+| Wachstum, Ertrag, Standort und Relief | 32 | 4 |
 | Boden, Wasser und Kohlenstoff | 36 | 11 |
 | Störungen: Käfer, Sturm, Dürre, Klima | 43 | 14 |
 | Wild, Jagd, Verbiss und Schäle | 227 | 97 |
-| Wolf, Luchs, Muffelwild und weitere Wildarten | 90 | 35 |
+| Wolf, Luchs, Muffelwild und weitere Wildarten | 92 | 35 |
 | Vögel, Klanglandschaft und akustisches Monitoring | 22 | 3 |
-| Arten, Totholz, Naturschutz und Rewilding | 121 | 40 |
-| Recht, Betrieb, Ökonomie und Holzernte | 102 | 17 |
+| Arten, Totholz, Naturschutz und Rewilding | 126 | 40 |
+| Recht, Betrieb, Ökonomie und Holzernte | 104 | 17 |
 | Amtliche Dokumente, Daten und Landesrecht | 76 | 32 |
 
 | Nachweis | Werke |
 |---|---:|
-| verifiziert | 428 |
-| teilweise bestätigt | 265 |
-| unbestätigt | 101 |
+| verifiziert | 435 |
+| teilweise bestätigt | 268 |
+| unbestätigt | 102 |
 
 | Hindernis | Werke |
 |---|---:|
-| Bezahlschranke | 238 |
+| Bezahlschranke | 240 |
 | nur gedruckt | 153 |
-| frei, von Hand abrufbar | 231 |
+| frei, von Hand abrufbar | 234 |
 | nicht veröffentlicht | 46 |
-| Zugang ungeklärt | 126 |
+| Zugang ungeklärt | 132 |
 
 | Typ | Werke |
 |---|---:|
-| amtlich | 116 |
+| amtlich | 117 |
 | bericht | 75 |
 | buch | 87 |
 | buchkapitel | 20 |
 | datensatz | 19 |
 | dissertation | 19 |
-| sonstiges | 46 |
-| zeitschriftenartikel | 412 |
+| sonstiges | 49 |
+| zeitschriftenartikel | 419 |
 
 ## Legende
 
@@ -156,6 +156,12 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Hindernis: Zugang ungeklärt (Zusatzmaterial nur auf der Verlagsseite; diese verweigerte am 21.12.2026 den automatisierten Abruf (HTTP 403). Wiley-Zusatzmaterial ist üblicherweise ohne Abonnement herunterladbar; von Hand prüfen. Artikel selbst ist ausgewertet.). Wofür: Artweise Koeffizienten (Tab. S4) der logistischen Einzelbaum-Mortalitätsmodelle aus ln(BHD) und relativem Grundflächenzuwachs für 18 Arten, darunter Buche, Fichte, Tanne, Eiche, Esche, Hainbuche – Kern der Sterbefunktion im Einzelbaummodell. Lizenz des Zusatzmaterials prüfen; bei Verlags-Copyright nur Form und Einzelwerte übernehmbar.
   Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.1002/eap.1668; Hinweis auf Supporting Information im Artikel S. 540.
   Suche: `"How to kill a tree" Hülsmann 2018 eap1668 Appendix S1 Supporting Information` · Kennung: `huelsmann-2018-mortalitaetsmodelle-anhang-s1`
+- **Thüringer Landesamt für Bodenmanagement und Geoinformation (TLBG) (2026):** README Höhendaten 2020–2025 (Begleitdatei zum Download von DGM1 und DOM1).
+  freie Fassung <https://geoportal.geoportal-th.de/hoehendaten/Uebersichten/README_Hoehendaten_2020-2025.pdf>
+  Hindernis: frei, von Hand abrufbar (Server lieferte am 23.12.2026 nur eine Ausfallseite). Wofür: Rasterweite, Kachelgröße, Höhengenauigkeit und Flugjahre des DGM1.
+  Nachweis: teilweise bestätigt – Suchtreffer, Datei selbst nicht gelesen.
+  Anmerkung: Ergänzt den vorhandenen Eintrag tlbg-laufend-dgm1-beschreibung um die genaue Adresse.
+  Suche: `README_Hoehendaten_2020-2025.pdf Geoportal Thüringen` · Kennung: `tlbg-2026-readme-hoehendaten-2020-2025`
 
 ### Boden, Wasser und Kohlenstoff
 
@@ -1482,6 +1488,11 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Nachweis: teilweise bestätigt – Literaturverzeichnis TAB-Arbeitsbericht Nr. 212, https://publikationen.bibliothek.kit.edu/1000176608.
   Anmerkung: Aus Bündel aufgelöst. Nur über das Literaturverzeichnis des TAB-Berichts belegt; nicht in Crossref/DNB. Vorname nicht ermittelt. Laut TAB (Tab. 5.8) Simulation über 60 Jahre, kein Waldumbau.
   Suche: `"Wie wirkt sich eine starke Durchforstung ökonomisch aus" Berner Forstzeitung 2016` · Kennung: `berner-2016-starke-durchforstung`
+- **Bessaad, Abdelwahab; Terreaux, Jean-Philippe; Korboulewsky, Nathalie (2021):** Assessing the land expectation value of even-aged vs coppice-with-standards stand management and long-term effects of whole-tree harvesting on forest productivity and profitability. *Annals of Forest Science* 78(3): 57.
+  DOI [10.1007/s13595-021-01071-2](<https://doi.org/10.1007/s13595-021-01071-2>) · Fundort <https://doi.org/10.1007/s13595-021-01071-2>
+  Hindernis: Zugang ungeklärt (Springer-Seite schließt automatischen Abruf aus). Wofür: begutachtete Wirtschaftlichkeit des Mittelwalds statt Vortragsfolien von 2006.
+  Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.1007/s13595-021-01071-2.
+  Suche: `Bessaad 2021 coppice-with-standards land expectation value` · Kennung: `bessaad-2021-mittelwald-bodenertragswert`
 - **Burschel, Peter; Huss, Jürgen (2003):** Grundriss des Waldbaus: Ein Leitfaden für Studium und Praxis. 3., unveränderte Auflage. Stuttgart: Ulmer.
   ISBN 978-3-8001-4570-6 · DNB <https://d-nb.info/967890713> · Fundort <https://d-nb.info/967890713>
   Hindernis: nur gedruckt (Buchhandel/antiquarisch). Wofür: Lehrbuchdefinitionen zu Hiebsarten, Verjüngung, Durchforstung.
@@ -2472,6 +2483,11 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Nachweis: teilweise bestätigt – BUNDmagazin Thüringen 3/2021 https://www.bund-thueringen.de/fileadmin/thueringen/BUND_Magazin/BUND_Thueringen_0321_final.pdf; Thüringer Landtag Drs. 7/6103 und 7/9668.
   Anmerkung: Titel erschlossen; der genaue Titel des Berichts ist unbekannt. Das Video nennt zusätzlich das IZW als Partner.
   Suche: `Luchs Thüringen Ausbreitungsmodell Simulation Universität Freiburg BUND 25 Jahre Wahrscheinlichkeit Besiedlung Thüringer Wald` · Kennung: `bund-th-uni-freiburg-2021-ausbreitungsmodell-luchs-thueringen`
+- **Cayuela, Hugo; Olgun, Kurtuluş; Angelini, Claudio; Üzüm, Nazan; Peyronel, Olivier; Miaud, Claude; Avcı, Aziz; Lemaitre, Jean-François; Schmidt, Benedikt R. (2019):** Slow life-history strategies are associated with negligible actuarial senescence in western Palaearctic salamanders. *Proceedings of the Royal Society B: Biological Sciences* 286(1909): 20191498.
+  DOI [10.1098/rspb.2019.1498](<https://doi.org/10.1098/rspb.2019.1498>) · Fundort <https://doi.org/10.1098/rspb.2019.1498>
+  Hindernis: Zugang ungeklärt (Verlagsseite weist automatischen Abruf ab (403)). Wofür: Lebensdauer und Sterblichkeit des Feuersalamanders.
+  Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.1098/rspb.2019.1498.
+  Suche: `Cayuela 2019 salamander negligible senescence` · Kennung: `cayuela-2019-salamander-seneszenz`
 - **Champagnon, Jocelyn; Guillemain, Matthieu; Elmberg, Johan; Massez, Grégoire; Cavallo, Francois; Gauthier-Clerc, Michel (2011):** Low survival after release into the wild: assessing “the burden of captivity” on Mallard physiology and behaviour. *European Journal of Wildlife Research* 58: 255-267.
   DOI [10.1007/s10344-011-0573-3](<https://doi.org/10.1007/s10344-011-0573-3>)
   Hindernis: Bezahlschranke. Wofür: Überlebensrate ausgesetzter Zuchtstockenten gegenüber wilden Stockenten als Parameter für eine Spielregel „Aussetzen von Enten“.
@@ -2752,6 +2768,11 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Nachweis: verifiziert – DNB https://d-nb.info/998635960.
   Anmerkung: Autorenliste nach einer Buchbesprechung (DNB-IDN 1080370358); Vornamen der Mitautoren nicht ermittelt; die Besprechung schreibt „P. Fink“. Erstausgabe 2008 laut Zitaten, DNB weist 2009 aus.
   Suche: `"Wilde Weiden" Praxisleitfaden Ganzjahresbeweidung Bunzel-Drüke ISBN 978-3-00-024385-1` · Kennung: `bunzel-druke-2009-wilde-weiden`
+- **Ciucci, P.; Gervasi, V.; Boitani, L.; Boulanger, J.; Paetkau, D.; Prive, R.; Tosoni, E. (2015):** Estimating abundance of the remnant Apennine brown bear population using multiple noninvasive genetic data sources. *Journal of Mammalogy* 96(1): 206-220.
+  DOI [10.1093/jmammal/gyu029](<https://doi.org/10.1093/jmammal/gyu029>) · Fundort <https://doi.org/10.1093/jmammal/gyu029>
+  Hindernis: Zugang ungeklärt (Verlag und Hochschulablage weisen automatischen Abruf ab (403)). Wofür: Primärquelle der Bärenzahl im Zentralapennin (Rewilding-Europe-Gebiet).
+  Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.1093/jmammal/gyu029.
+  Suche: `Ciucci 2015 Apennine brown bear abundance` · Kennung: `ciucci-2015-apennin-baer-bestand`
 - **Courbaud, Benoit; Pupin, Cyrille; Letort, Anthony; Cabanettes, Alain; Larrieu, Laurent (2017):** Modelling the probability of microhabitat formation on trees using cross-sectional data. *Methods in Ecology and Evolution* 8(10): 1347–1359.
   DOI [10.1111/2041-210x.12773](<https://doi.org/10.1111/2041-210x.12773>) · ISSN 2041-210X · Fundort <https://doi.org/10.1111/2041-210x.12773>
   Hindernis: Bezahlschranke (Wiley, Volltext nicht maschinell lesbar; nur Zusammenfassung gelesen). Wofür: Bildungsrate der Mikrohabitate je Hektar und Jahr für Buche und Tanne; Eichung des Habitatbaummodells.
@@ -2762,6 +2783,10 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Hindernis: Bezahlschranke (Wiley, laut Crossref keine offene Lizenz). Wofür: Bildungsraten der Mikrohabitate je Baumart und Durchmesser.
   Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.1111/1365-2664.14068.
   Suche: `"Factors influencing the rate of formation of tree-related microhabitats" Courbaud 2022` · Kennung: `courbaud-2022-mikrohabitat-bildungsraten`
+- **DBU Naturerbe GmbH (2026):** Vergleich der Artenvielfalt von 64 DBU-Naturerbeflächen mit zufällig gewählten Umgebungsflächen (Arbeitstitel; Studie zum Jahresbericht 2025).
+  Hindernis: Zugang ungeklärt (Nur Pressemitteilung gefunden, kein Fachartikel (gesucht 23.12.2026)). Wofür: Studiendesign und Statistik zu +22 % Pflanzenarten und +32 % Rote-Liste-Arten.
+  Nachweis: unbestätigt.
+  Suche: `Anfrage bei der DBU Naturerbe GmbH oder Jahresbericht 2025 unter https://www.dbu.de/ne-jahresbericht/jahr-2025/` · Kennung: `dbu-naturerbe-artenvielfaltsstudie-64-gebiete`
 - **Detzel, Peter (1998):** Die Heuschrecken Baden-Württembergs. Stuttgart (Hohenheim): Ulmer.
   ISBN 3-8001-3507-8 · DNB <https://d-nb.info/954974832>
   Hindernis: nur gedruckt (Bibliothek oder antiquarisch). Wofür: Flächenbedarf, Ausbreitung und Pflegewirkungen bei Warzenbeißer, Sumpfgrashüpfer und Heidegrashüpfern; Quelle des 10-ha-Richtwerts beim Warzenbeißer.
@@ -2792,6 +2817,11 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Nachweis: unbestätigt.
   Anmerkung: Nur als Zitat belegt: Arenhövel, Frischbier, Geißler (2017), LWF Wissen 80, S. 82 („Der Lebensraumtyp 9410 – Vaccinio Piceetum … auf 479 ha … (Frischbier et al. 2013)“); vollständige Angabe steht im Literaturverzeichnis dieses Beitrags. Gesucht in Crossref und per Websuche ohne Treffer. Vorname Nico nach dem zitierenden Beitrag angenommen.
   Suche: `Frischbier 2013 Thüringen Fichte Vaccinio-Piceetum 9410` · Kennung: `frischbier-2013-lrt-9410-thueringen`
+- **Gervasi, V.; Ciucci, P. (2018):** Demographic projections of the Apennine brown bear population Ursus arctos marsicanus. *The European Zoological Journal* 85(1): 242-252.
+  DOI [10.1080/24750263.2018.1478003](<https://doi.org/10.1080/24750263.2018.1478003>) · Fundort <https://doi.org/10.1080/24750263.2018.1478003>
+  Hindernis: Zugang ungeklärt (Hochschulablage weist automatischen Abruf ab (403)). Wofür: Aussterberisiko 17 % in 100 Jahren, bisher nur über ISPRA zitiert.
+  Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.1080/24750263.2018.1478003.
+  Suche: `Gervasi Ciucci 2018 demographic projections bear` · Kennung: `gervasi-2018-apennin-baer-projektion`
 - **Glaser, Frank Felix; Hauke, Ulf (2004):** Historisch alte Waldstandorte und Hudewälder in Deutschland: Ergebnisse bundesweiter Auswertungen. Bundesamt für Naturschutz. Münster: BfN-Schriftenvertrieb im Landwirtschaftsverlag. (Angewandte Landschaftsökologie, H. 61).
   ISBN 3-7843-3736-8 · DNB <https://d-nb.info/972826610>
   Hindernis: nur gedruckt (gedruckte BfN-Reihe; keine freie Volltextfassung gefunden). Wofür: bundesweite Hutewaldfläche 2004 je Land als Ausgangswert für Hutewald-Szenarien; Abgleich der im Video zitierten Zahl.
@@ -2827,6 +2857,11 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Nachweis: teilweise bestätigt – Leseprobe (NABU Gera-Greiz) https://nabu-gera-greiz.de/media/pages/aktuelles/landschaftspflege-und-naturschutz-in-thuringen-2-2014-erschienen/43c0b6fdf6-1606125332/140812-leseprobe.pdf; ISSN der Zeitschrift laut DNB.
   Anmerkung: Steckbrief lux-2014-ehz-ffh-thueringen beruht nur auf der Leseprobe (S. 51–54). Endseite 66 nach Steckbrief, nicht am Heft bestätigt.
   Suche: `"Der Erhaltungszustand der Arten und Lebensraumtypen der Fauna-Flora-Habitat-Richtlinie in Thüringen 2007 bis 2012" Lux 2014` · Kennung: `lux-2014-ehz-ffh-thueringen`
+- **Massenberg, Julian R. (2025):** Economic valuation of a holistic rewilding approach in multifunctional landscapes: Evidence from the German Oder Delta. *Ambio* 54(7): 1213-1236.
+  DOI [10.1007/s13280-025-02143-7](<https://doi.org/10.1007/s13280-025-02143-7>) · Fundort <https://doi.org/10.1007/s13280-025-02143-7>
+  Hindernis: Zugang ungeklärt (Springer-Seite schließt automatischen Abruf aus). Wofür: Fachartikel hinter dem UFZ-Schlussbericht: Zahlungsbereitschaft und Vorbehalte im Oderdelta.
+  Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.1007/s13280-025-02143-7.
+  Suche: `Massenberg 2025 Ambio rewilding Oder Delta` · Kennung: `massenberg-2025-oderdelta-bewertung`
 - **Menard, Catherine; Duncan, Patrick; Fleurance, Geraldine; Georges, Jean-Yves; Lila, Marc (2002):** Comparative foraging and nutrition of horses and cattle in European wetlands. *Journal of Applied Ecology* 39(1): 120–133.
   DOI [10.1046/j.1365-2664.2002.00693.x](<https://doi.org/10.1046/j.1365-2664.2002.00693.x>) · ISSN 0021-8901
   Hindernis: Bezahlschranke. Wofür: Vergleich der Nahrungswahl von Pferden und Rindern in Feuchtgebieten (Gräser, Seggen, Röhricht); Grundlage für unterschiedliche Fraßparameter der beiden Arten auf Nassflächen.
@@ -3085,6 +3120,16 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Nachweis: verifiziert – DNB https://d-nb.info/1328703169.
   Anmerkung: „Dreier/Schulze“, begründet von Thomas Dreier und Gernot Schulze; XXXVII, 2961 S. Alternative zum Schricker/Loewenheim – eines der beiden genügt.
   Suche: `Dreier/Schulze Urheberrechtsgesetz Kommentar 8. Auflage 2025 § 85` · Kennung: `dreier-2025-urheberrechtsgesetz-kommentar`
+- **DVGW Deutscher Verein des Gas- und Wasserfaches e. V. (o. J.):** DVGW-Arbeitsblatt G 463: Gashochdruckleitungen aus Stahlrohren für mehr als 16 bar.
+  Hindernis: Bezahlschranke (kostenpflichtiges Regelwerk (DVGW)). Wofür: Schutzstreifenbreite von Gasleitungen nach Nennweite, Regeln zum Bewuchs.
+  Nachweis: teilweise bestätigt – Niedersächsischer Landtag Drs. 17/3974, S. 1–2.
+  Anmerkung: Titel sinngemäß, Ausgabe und Jahr nicht geprüft.
+  Suche: `DVGW G 463 Schutzstreifen Gashochdruckleitungen` · Kennung: `dvgw-g-463`
+- **DVGW Deutscher Verein des Gas- und Wasserfaches e. V. (o. J.):** DVGW-Arbeitsblatt W 400-1: Technische Regeln Wasserverteilungsanlagen, Teil 1 Planung.
+  Hindernis: Bezahlschranke (kostenpflichtiges Regelwerk (DVGW)). Wofür: Schutzstreifenbreite von Wasserleitungen nach Nennweite, Regeln zum Bewuchs.
+  Nachweis: teilweise bestätigt – Zweckverband Wasserwerke Westerzgebirge, Technische Bedingungen 07/2018, Nr. 4.2.
+  Anmerkung: Titel sinngemäß, Ausgabe und Jahr nicht geprüft.
+  Suche: `DVGW W 400-1 Schutzstreifen Wasserverteilungsanlagen` · Kennung: `dvgw-w-400-1`
 - **DVGW Deutscher Verein des Gas- und Wasserfaches e. V. (2013):** DVGW GW 125 (M): Bäume, unterirdische Leitungen und Kanäle.
   Fundort <https://www.dinmedia.de/en/technical-rule/dvgw-gw-125/179282604>
   Hindernis: Bezahlschranke (kostenpflichtiges Regelwerk (DIN Media / DVGW)). Wofür: Abstände und Schutzstreifen zwischen Bäumen und Leitungen.
@@ -3926,6 +3971,11 @@ Diese Werke und Dokumente sind öffentlich, liegen aber hinter einer Zugangsprü
   Hindernis: frei, von Hand abrufbar (CC BY 4.0; Artikelseite erreichbar, PDF-Download lieferte 404). Wofür: Lage der Schälschwerpunkte zu Fütterungen und Offenland im Rothaargebirge.
   Nachweis: verifiziert – Zeitschriftenseite https://ojs.wisent.org/index.php/czasopismo/article/view/29.
   Suche: `"Spatial relation between open landscapes and debarking hotspots by European bison (Bison bonasus) in the Rothaar Mountains" Schröder 2019 European Bison Conservation Newsletter` · Kennung: `schroeder-2019-wisent-schaele-rothaargebirge`
+- **Sinsch, Ulrich (2024):** Environmental Drivers of Local Demography and Size Plasticity in Fire Salamanders (Salamandra salamandra). *Animals* 14(19): 2869.
+  DOI [10.3390/ani14192869](<https://doi.org/10.3390/ani14192869>) · Fundort <https://doi.org/10.3390/ani14192869>
+  Hindernis: frei, von Hand abrufbar (Open Access; automatischer Abruf über PMC durch Captcha gesperrt). Wofür: Alter, Geschlechtsreife und Höchstalter des Feuersalamanders aus Primärdaten.
+  Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.3390/ani14192869.
+  Suche: `Sinsch 2024 fire salamander demography Animals` · Kennung: `sinsch-2024-feuersalamander-demografie`
 - **Wening, Harald; Werner, Lynne; Waltert, Matthias; Port, Markus (2019):** Using camera traps to study the elusive European Wildcat Felis silvestris silvestris Schreber, 1777 (Carnivora: Felidae) in central Germany: what makes a good camera trapping site? *Journal of Threatened Taxa* 11(4): 13421–13431.
   DOI [10.11609/jott.4498.11.4.13421-13431](<https://doi.org/10.11609/jott.4498.11.4.13421-13431>) · ISSN 0974-7907 · Fundort <https://doi.org/10.11609/jott.4498.11.4.13421-13431> · freie Fassung <https://threatenedtaxa.org/index.php/JoTT/article/view/4498>
   Hindernis: frei, von Hand abrufbar (Verlagsserver antwortete auf den automatischen Abruf mit 403 Forbidden). Wofür: Göttinger Kamerafallenstudie zur Wildkatze in einem mitteldeutschen Mittelgebirgswald (25 Standorte): Eignung von Forstwegen als Standorte, Kosten von Genetik gegenüber Kamera.
@@ -4053,6 +4103,16 @@ Diese Werke und Dokumente sind öffentlich, liegen aber hinter einer Zugangsprü
   Hindernis: frei, von Hand abrufbar (Laut Suchtreffer frei (CC BY-ND 4.0) auf opendata.uni-halle.de; der Server verlangt eine Bot-Prüfung, nicht umgangen.). Wofür: Verbuschungszeiten aufgelassener Kalkmagerrasen bei Göttingen als Beleg für die Sukzessionsgeschwindigkeit von Hutungen.
   Nachweis: teilweise bestätigt – Repository-Eintrag https://opendata.uni-halle.de/handle/1981185920/95300 (nicht geöffnet).
   Suche: `Dierschke 2006 Sekundär-progressive Sukzession aufgelassener Kalkmagerrasen Hercynia 39` · Kennung: `dierschke-2006-sukzession-kalkmagerrasen`
+- **Dunn-Capper, Rowan; Giergiczny, Marek; Fernández, Néstor; Marder, Fabian; Pereira, Henrique M. (2024):** Public preference for the rewilding framework: A choice experiment in the Oder Delta. *People and Nature* 6(2): 610-626.
+  DOI [10.1002/pan3.10582](<https://doi.org/10.1002/pan3.10582>) · Fundort <https://doi.org/10.1002/pan3.10582>
+  Hindernis: frei, von Hand abrufbar (Ablage der Universität Halle mit Bot-Prüfung). Wofür: begutachtete Akzeptanzdaten zum Oderdelta.
+  Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.1002/pan3.10582.
+  Suche: `Dunn-Capper 2024 rewilding choice experiment Oder Delta` · Kennung: `dunn-capper-2024-oderdelta-praeferenzen`
+- **Giergiczny, Marek; Dunn-Capper, Rowan; Budziński, Wiktor; Fernandez, Nestor; Pereira, Henrique M. (2025):** The political dimensions of rewilding preference. *iScience* 28(9): 113349.
+  DOI [10.1016/j.isci.2025.113349](<https://doi.org/10.1016/j.isci.2025.113349>) · Fundort <https://doi.org/10.1016/j.isci.2025.113349>
+  Hindernis: frei, von Hand abrufbar (Ablage der Universität Halle mit Bot-Prüfung). Wofür: politische Lagerung der Zustimmung zu Rewilding.
+  Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.1016/j.isci.2025.113349.
+  Suche: `Giergiczny 2025 rewilding preference iScience` · Kennung: `giergiczny-2025-politik-rewilding`
 - **Kowarsch, Norbert R.; Ziegenhagen, Birgit; Liepelt, Sascha; Mengel, Christina; Titze, Andreas; Wrede, Katharina; Fichna, Nicole; Schubert, Werner (2022):** Ex-situ-/In-situ-Erhaltungsmaßnahmen für gefährdete Bestände der Trollblume an ihrem nordwestlichen Verbreitungsrand. *Naturschutz und Landschaftsplanung* 54(5): 20–29.
   DOI [10.1399/nul.2022.05.02](<https://doi.org/10.1399/nul.2022.05.02>)
   Hindernis: frei, von Hand abrufbar. Wofür: Erfahrungen mit Wiederansiedlung und Pflege der Trollblume in Hessen; Zeit bis zur Etablierung neuer Bestände.
@@ -4076,11 +4136,6 @@ Diese Werke und Dokumente sind öffentlich, liegen aber hinter einer Zugangsprü
   Nachweis: verifiziert – DNB https://d-nb.info/1046821172; Online-Ausgabe https://d-nb.info/1273115287.
   Anmerkung: Untertitel: unter Verwendung von Ergebnissen aus den F+E-Vorhaben FKZ 806-82-330, 3510-86-0500 und 3511-86-0300. 202 S.
   Suche: `BfN-Skripten 352 Invasivitätsbewertungen gebietsfremde Gefäßpflanzen Nehring 2013` · Kennung: `nehring-2013-bfn-skripten-352`
-- **Pates, Nell J.; Boyce, Benjamin B.; Crawley, Michael J.; de Klee, Ivan; Estrada, Catalina; Green, Penny; Hodge, Josh A.; Learmonth, Rona; Loughlin, Eimear K.; Moye, Thomas J.; Pearce, Saskia I. L.; Sherlock, Megan; Pearse, William D. (2025):** Using landscape biodiversity metrics to assess rewilding: A comparison of the Knepp Estate and an agricultural baseline at Boothby Wildland. *Ecological Solutions and Evidence* 6(3): e70090.
-  DOI [10.1002/2688-8319.70090](<https://doi.org/10.1002/2688-8319.70090>) · ISSN 2688-8319 · Fundort <https://doi.org/10.1002/2688-8319.70090> · freie Fassung <https://doi.org/10.1002/2688-8319.70090>
-  Hindernis: frei, von Hand abrufbar (Open Access (CC BY 4.0)). Wofür: weitere begutachtete Knepp-Studie (Pflanzenvielfalt im Vergleich).
-  Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.1002/2688-8319.70090.
-  Suche: `"Using landscape biodiversity metrics to assess rewilding" Knepp Boothby` · Kennung: `pates-2025-knepp-boothby`
 - **Rosenthal, Gert; Mengel, Andreas; Reif, Albert; Opitz, Stefanie; Schoof, Nicolas; Reppin, Nicole (2015):** Umsetzung des 2 % - Ziels für Wildnisgebiete aus der Nationalen Biodiversitätsstrategie: Abschlussbericht des gleichnamigen F+E-Vorhabens (FKZ 3512 85 0300 unter Integration von Zusatzauswertungen, FKZ 3515 85 0900). Bundesamt für Naturschutz (BfN). Bonn: Bundesamt für Naturschutz. (BfN-Skripten 422).
   ISBN 978-3-89624-158-0 · URN urn:nbn:de:101:1-201602123251 · DNB <https://d-nb.info/1082431079> · freie Fassung <http://www.bfn.de/fileadmin/BfN/service/Dokumente/skripten/Skript422.pdf>
   Hindernis: frei, von Hand abrufbar (freies PDF beim BfN; bfn.de mit Zeitüberschreitungen). Wofür: Wildnis- und Rewilding-Ziele in Deutschland (bisher als Bewertung extensiver Beweidung geführt).
