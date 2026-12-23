@@ -1217,3 +1217,33 @@ Offen:
 - Zahl der Poststellen in Thüringen 1990–2000.
 - Thüringer Vorschrift zum Schülerbetriebspraktikum und ihre heutige Geltung; Plätze für das Freiwillige Ökologische Jahr in Forstämtern; Schulgesetz nur in einer Lesefassung von 2021 gelesen.
 - Belegte Wald-, Jagd- und Pilzwörter der Mundart im Schiefergebirge.
+
+
+## Nach dem Einbau der Zusatzmodule und der Verjüngung am Ort (23.12.2026)
+
+Wetter und Käfer:
+
+- Die Wärmesummen für Schwärmen (60,5) und Befall (140,3 Gradtage) des Buchdruckers zählen Tageshöchstwerte, nicht Tagesmittel [baier-2007-phenips]; mit Tagesmitteln kam der Befall in Thüringen 23–31 Tage zu spät.
+- Offen: Anteil besonnter und schattiger Fichten je Höhenstufe; Zusammenhang zwischen Gefahrentagen und Zahl der Brände in Thüringen; Zuordnung der Flächen zu den Gefährdungsregionen des Waldbrandgefahrenindex.
+- Die Käfergenerationen aus dem Tageswetter treffen die Befallsreihe schlechter als der Weg über die Sommertemperatur und bleiben ein Versuch.
+
+Holz:
+
+- Schaftform, Erntezeit, Kalamität: Kublin u. a. 2013 (Güte der Schaftkurven), Dieter 2001 und Fuchs u. a. 2022 (Erlös- und Kostenfaktoren) am Original lesen; Arbeitszeiten der Holzernte in Thüringen je Verfahren und Stückmasse; heutige Alterswertfaktoren und Abschläge auf den Marktpreis in Thüringer Gutachten.
+- Der Kern ist an der eigenen Volumenformel eingestellt; mit der Schaftform nach TapeS verfehlen einzelne Ertragstafel-Prüfungen ihren Sollbereich. Vor dem Einschalten ist der Kern neu einzustellen.
+
+Wild:
+
+- Schwarzwilddichte Thüringen: gemessene Dichte oder Zuwachs im Land; Strecke 2025/26. Bisher Rückrechnung 2,09 Stück/100 ha (Spanne 1,2–4,3) mit einem polnischen Zuwachswert.
+- Kitzüberleben beim Reh im deutschen Mittelgebirge bis zur Jagdzeit. Das Modell braucht 0,95, Norwegen misst weit weniger.
+- Fluchtdistanz nach Windrichtung: Volltext de Boer u. a. 2004 (Windstärke, Werte je Gebiet); Wielgus u. a. 2024 (Streuung).
+- Reaktion des Wildes auf sitzende und pirschende Menschen, Reichweite menschlicher Witterung, Lautstärke von Schritten: kein Beleg gefunden.
+
+Verjüngung und Verbiss:
+
+- Verbiss in Lücken: Zaunpaare nur mit Rehwild über zehn Jahre auf Freiflächen, mit Höhe und Zahl je Baumart; Verbissaufnahmen in Lücken verschiedener Größe und im Bestand daneben, auch für Eiche, Kiefer und Lärche. Gegenbefunde (Moser u. a. 2008) sind nur über Dritte bekannt.
+- Höhenverlust beim Bergahorn: Der letzte Trieb verliert wenig (Felddaten 0,29 Jahre je Leittriebverbiss gegen 1 im Modell), Zaunvergleiche zeigen großen Rückstand. Gesucht: mehrjährige Messungen an denselben Pflanzen; ebenso für die Tanne.
+- Buche: Höhe ohne zu mit Zaun belegt 0,76, im Modell 0,94.
+- Verjüngungsdichte in Lücken: Die Belege reichen von 400 bis rund 60.000 je ha. Gesucht: Thüringer Aufnahmen mit Zählschwelle, Vorausverjüngung und Mastjahr.
+- Trockenjahre, Brombeere und Reitgras wirken im Modell nicht auf die Ansamung am Ort.
+- Höhenverteilung: Im Modell überschreiten in Lücken zu viele Pflanzen früh 1,3 m.

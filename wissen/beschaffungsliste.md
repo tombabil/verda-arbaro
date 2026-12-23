@@ -19,15 +19,15 @@ Diese Liste nennt alle Werke, die für die Wissensbasis gebraucht werden, dem Pr
 
 ## Zählung
 
-**Werke gesamt: 756**, davon 246 mit Vorrang; 306 mit DOI, 81 mit ISBN, 102 mit freier Fassung.
+**Werke gesamt: 766**, davon 250 mit Vorrang; 316 mit DOI, 81 mit ISBN, 102 mit freier Fassung.
 
 | Abschnitt | Werke | davon Vorrang |
 |---|---:|---:|
-| Waldbau, Dauerwald und Plenterwald | 37 | 9 |
+| Waldbau, Dauerwald und Plenterwald | 40 | 9 |
 | Wachstum, Ertrag, Standort und Relief | 29 | 2 |
 | Boden, Wasser und Kohlenstoff | 35 | 11 |
-| Störungen: Käfer, Sturm, Dürre, Klima | 39 | 13 |
-| Wild, Jagd, Verbiss und Schäle | 216 | 87 |
+| Störungen: Käfer, Sturm, Dürre, Klima | 42 | 14 |
+| Wild, Jagd, Verbiss und Schäle | 220 | 90 |
 | Wolf, Luchs, Muffelwild und weitere Wildarten | 90 | 35 |
 | Vögel, Klanglandschaft und akustisches Monitoring | 22 | 3 |
 | Arten, Totholz, Naturschutz und Rewilding | 119 | 40 |
@@ -36,15 +36,15 @@ Diese Liste nennt alle Werke, die für die Wissensbasis gebraucht werden, dem Pr
 
 | Nachweis | Werke |
 |---|---:|
-| verifiziert | 403 |
+| verifiziert | 413 |
 | teilweise bestätigt | 252 |
 | unbestätigt | 101 |
 
 | Hindernis | Werke |
 |---|---:|
-| Bezahlschranke | 222 |
+| Bezahlschranke | 230 |
 | nur gedruckt | 142 |
-| frei, von Hand abrufbar | 223 |
+| frei, von Hand abrufbar | 225 |
 | nicht veröffentlicht | 46 |
 | Zugang ungeklärt | 123 |
 
@@ -57,7 +57,7 @@ Diese Liste nennt alle Werke, die für die Wissensbasis gebraucht werden, dem Pr
 | datensatz | 17 |
 | dissertation | 19 |
 | sonstiges | 46 |
-| zeitschriftenartikel | 381 |
+| zeitschriftenartikel | 391 |
 
 ## Legende
 
@@ -229,6 +229,11 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Nachweis: teilweise bestätigt – Suchmaschinen-Treffer auf https://www.openagrar.de/servlets/MCRFileNodeServlet/openagrar_derivate_00009607/1948_Heft_10-11.pdf (Text selbst nicht geöffnet).
   Anmerkung: Verfasser laut Suchtreffer „Landforstmeister Demme, Berlin“; Vorname, Titel, Band und Seiten nicht geprüft. Nach dem Suchtreffer: Thüringer Wald 1945 100.000 fm, 1946 145.000 fm aufgearbeitet; bis Ende 1948 rund 2,5 Mio. fm auf etwa 9.500 ha – unbestätigt, nicht verwendet.
   Suche: `Nachrichtenblatt für den Deutschen Pflanzenschutzdienst 1948 Heft 10-11 Demme Forstschutz Thüringer Wald` · Kennung: `demme-1948-forstschutz-sbz-nachrichtenblatt`
+- **Fuchs, Jasper M.; v. Bodelschwingh, Hilmar; Lange, Alexander; Paul, Carola; Husmann, Kai (2022):** Quantifying the consequences of disturbances on wood revenues with Impulse Response Functions. *Forest Policy and Economics* 140: 102738.
+  DOI [10.1016/j.forpol.2022.102738](<https://doi.org/10.1016/j.forpol.2022.102738>) · Fundort <https://doi.org/10.1016/j.forpol.2022.102738>
+  Hindernis: frei, von Hand abrufbar (laut OpenAlex Vorabfassung bei SSRN, https://doi.org/10.2139/ssrn.4011837 (nicht abgerufen)). Wofür: Erlös- und Kostenfaktoren bei Schäden mit regionaler und überregionaler Marktwirkung (HessenForst); der angewandte Kostenfaktor 1,15 stammt daraus.
+  Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.1016/j.forpol.2022.102738.
+  Suche: `"Quantifying the consequences of disturbances on wood revenues with Impulse Response Functions" Fuchs 2022` · Kennung: `fuchs-2022-stoerungen-holzerloese`
 - **Gardiner, Barry (2021):** Wind damage to forests and trees: a review with an emphasis on planted and managed forests. *Journal of Forest Research* 26(4): 248–266.
   DOI [10.1080/13416979.2021.1940665](<https://doi.org/10.1080/13416979.2021.1940665>) · ISSN 1341-6979 · Fundort <https://doi.org/10.1080/13416979.2021.1940665>
   Hindernis: frei, von Hand abrufbar (laut OpenAlex frei zugänglich (hybrid, Lizenz CC BY-NC-ND); die Verlagsseite lehnte den automatisierten Abruf ab (HTTP 403), nicht umgangen). Wofür: Übersicht kritischer Windgeschwindigkeiten für Wurf und Bruch und Böen-Schadschwellen (ForestGALES, HWIND) als Tagesschwelle für Sturmschäden je Baumart und Höhe.
@@ -556,6 +561,11 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Hindernis: Bezahlschranke (JSTOR). Wofür: Klassische Messung der Ansprechrate von Füchsen auf Reizrufe (Hasenklage) mit Tages- und Jahreszeit; Kernquelle für Erfolgsquote und Zeitfenster der Reizjagd.
   Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.2307/3798672 (Startseite 148); Endseite 154 nach Literaturliste in sumner-hill-1980-praedatorenruf-duftstationen-alabama.
   Suche: `"Fox Calling as a Hunting Technique" Morse Balser 1961 Journal of Wildlife Management` · Kennung: `morse-balser-1961-fuchs-reizjagd`
+- **Moser, Barbara; Schütz, Martin; Hindenlang, Karin E. (2008):** Resource selection by roe deer: Are windthrow gaps attractive feeding places? *Forest Ecology and Management* 255(3-4): 1179-1185.
+  DOI [10.1016/j.foreco.2007.10.023](<https://doi.org/10.1016/j.foreco.2007.10.023>) · ISSN 0378-1127 · Fundort <https://doi.org/10.1016/j.foreco.2007.10.023>
+  Hindernis: Bezahlschranke (Laut OpenAlex keine freie Fassung (23.12.2026); Zugang beim Verlag nicht geprüft.). Wofür: Gegenbeleg zur Annahme sa-verbiss-oeffnung: Laut Schwegmann u. a. 2026 abweichende Ergebnisse zur Vorliebe des Rehs für Lücken; bisher nur über Dritte bekannt.
+  Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.1016/j.foreco.2007.10.023.
+  Suche: `"Are windthrow gaps attractive feeding places" Moser 2008` · Kennung: `moser-2008-reh-windwurfluecken-aesung`
 - **Murton, R. K.; Westwood, N. J.; Isaacson, A. J. (1974):** A Study of Wood-Pigeon Shooting: The Exploitation of a Natural Animal Population. *The Journal of Applied Ecology* 11(1).
   DOI [10.2307/2402005](<https://doi.org/10.2307/2402005>) · ISSN 0021-8901 · Fundort <https://www.jstor.org/stable/2402005>
   Hindernis: Bezahlschranke (JSTOR). Wofür: Versuche zur Lockbildjagd auf Ringeltauben (Zahl der Lockbilder, Anflüge, Strecke) und Wirkung der Bejagung auf den Bestand; Kernquelle für die Taubenjagd.
@@ -587,6 +597,16 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Hindernis: frei, von Hand abrufbar (OpenAlex: bronze (beim Verlag frei); automatischer Abruf HTTP 403 (Bot-Schutz), nicht umgangen). Wofür: Übersicht, wie Nahrungssubventionen (Luder, Aufbruch, Abfälle) Dichte und Verhalten von Prädatoren und deren Beutetiere verändern; Grundlage für Luderplatz-Wirkung auf Fuchs und Bodenbrüter.
   Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.1111/geb.12236.
   Suche: `"The ecological effects of providing resource subsidies to predators"` · Kennung: `newsome-2015-nahrungssubventionen-praedatoren`
+- **Nilsen, Erlend B.; Linnell, John D. C.; Odden, John; Andersen, Reidar (2009):** Climate, season, and social status modulate the functional response of an efficient stalking predator: the Eurasian lynx. *Journal of Animal Ecology* 78(4): 741-751.
+  DOI [10.1111/j.1365-2656.2009.01547.x](<https://doi.org/10.1111/j.1365-2656.2009.01547.x>) · ISSN 0021-8790 · Fundort <https://doi.org/10.1111/j.1365-2656.2009.01547.x>
+  Hindernis: Bezahlschranke (Zugang beim Verlag nicht geprüft; keine freie Fassung gelesen.). Wofür: Risse je Luchs in Abhängigkeit von der Rehdichte, mit Halbsättigung und getrennt nach Luchsin, führender Luchsin und Kuder; ersetzt die Annahme za-reh-luchs-halbsaettigung im Zusatzmodul Rehbestand.
+  Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.1111/j.1365-2656.2009.01547.x.
+  Suche: `"functional response of an efficient stalking predator" Nilsen 2009` · Kennung: `nilsen-2009-luchs-funktionelle-reaktion`
+- **Nilsen, Erlend B.; Gaillard, Jean-Michel; Andersen, Reidar; Odden, John; Delorme, Daniel; Van Laere, Guy; Linnell, John D. C. (2009):** A slow life in hell or a fast life in heaven: demographic analyses of contrasting roe deer populations. *Journal of Animal Ecology* 78(3): 585-594.
+  DOI [10.1111/j.1365-2656.2009.01523.x](<https://doi.org/10.1111/j.1365-2656.2009.01523.x>) · ISSN 0021-8790 · Fundort <https://doi.org/10.1111/j.1365-2656.2009.01523.x>
+  Hindernis: Bezahlschranke (Zugang beim Verlag nicht geprüft; keine freie Fassung gelesen.). Wofür: Überlebens- und Fortpflanzungsraten von Rehen in gegensätzlichen Beständen; Prüfstein für das Kitzüberleben im Satz Thüringen des Zusatzmoduls Rehbestand.
+  Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.1111/j.1365-2656.2009.01523.x.
+  Suche: `"A slow life in hell or a fast life in heaven" roe deer` · Kennung: `nilsen-2009-reh-demografie-vergleich`
 - **Norum, Jørgen Kvernhaugen; Lone, Karen; Linnell, John D. C.; Odden, John; Loe, Leif Egil; Mysterud, Atle (2015):** Landscape of risk to roe deer imposed by lynx and different human hunting tactics. *European Journal of Wildlife Research* 61(6): 831-840.
   DOI [10.1007/s10344-015-0959-8](<https://doi.org/10.1007/s10344-015-0959-8>) · ISSN 1612-4642
   Hindernis: Bezahlschranke. Wofür: Schussentfernungen beim Reh getrennt nach Drückjagd mit Flinte, Drückjagd mit Büchse, Pirsch und Ansitz sowie Vegetationsdichte am Erlegungsort; einzige gefundene Studie mit Schussdistanz je Jagdtaktik.
@@ -1407,6 +1427,11 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Nachweis: verifiziert – DNB (Katalogeintrag IDN 967890713, SRU-Abfrage).
   Anmerkung: Jahr in der bisherigen Liste offen; neueste Auflage gewählt (3., unveränd. Aufl. 2003 = textgleich mit 2. Aufl., Parey 1997, ISBN 978-3-8263-3045-2, DNB https://d-nb.info/946120803).
   Suche: `"Grundriss des Waldbaus" Burschel Huss Ulmer 2003` · Kennung: `burschel-2003-grundriss-waldbau`
+- **Collet, C.; Piboule, A.; Leroy, O.; Frochot, H. (2008):** Advance Fagus sylvatica and Acer pseudoplatanus seedlings dominate tree regeneration in a mixed broadleaved former coppice-with-standards forest. *Forestry* 81(2): 135-150.
+  DOI [10.1093/forestry/cpn004](<https://doi.org/10.1093/forestry/cpn004>) · ISSN 0015-752X · Fundort <https://doi.org/10.1093/forestry/cpn004>
+  Hindernis: Bezahlschranke (Laut OpenAlex keine freie Fassung (23.12.2026); Zugang beim Verlag nicht geprüft.). Wofür: Anteil der Vorausverjüngung in Lücken von Laubmischwäldern des Tieflands; bisher stammen die Startwerte aus den Schweizer Sturmflächen.
+  Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.1093/forestry/cpn004.
+  Suche: `"Advance Fagus sylvatica and Acer pseudoplatanus seedlings" Collet 2008` · Kennung: `collet-2008-vorausverjuengung-buche-bergahorn`
 - **Dittmar, O. (1990):** Untersuchungen im Buchen-Plenterwald Keula. *Forst und Holz*: 419–423.
   Hindernis: nur gedruckt (Fachzeitschrift, nur Bibliothek). Wofür: Frühe Strukturuntersuchung im Thüringer Buchenplenterwald.
   Nachweis: teilweise bestätigt – Literaturverzeichnis Hessenmöller u. a. 2018 (Crossref https://api.crossref.org/works/10.1080/02827581.2018.1453081, CIT0011).
@@ -1422,6 +1447,11 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Nachweis: verifiziert – DNB https://d-nb.info/1131580877.
   Anmerkung: Steckbrief waldwissen-2017-rezension-halbe betrifft nur eine Buchbesprechung.
   Suche: `"Das wahre Leben der Bäume" Halbe WOLL 2017` · Kennung: `halbe-2017-wahre-leben-baeume`
+- **Kublin, Edgar; Breidenbach, Johannes; Kändler, Gerald (2013):** A flexible stem taper and volume prediction method based on mixed-effects B-spline regression. *European Journal of Forest Research* 132(5-6): 983–997.
+  DOI [10.1007/s10342-013-0715-0](<https://doi.org/10.1007/s10342-013-0715-0>) · Fundort <https://doi.org/10.1007/s10342-013-0715-0>
+  Hindernis: Bezahlschranke (Verlag; laut OpenAlex keine freie Fassung). Wofür: Güte der Schaftkurven, die dem Zusatzmodul Schaftform zugrunde liegen: Zahl der Probestämme, Fehler je Baumart.
+  Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.1007/s10342-013-0715-0.
+  Suche: `"A flexible stem taper and volume prediction method based on mixed-effects B-spline regression" Kublin 2013` · Kennung: `kublin-2013-schaftkurve-bspline`
 - **Mathes (1910):** Der gemischte Buchenplenterwald auf Muschelkalk in Thüringen. *Allgemeine Forst- und Jagdzeitung*, Heft 21: 149–164.
   Hindernis: nur gedruckt (historische Zeitschrift; ggf. Digitalisat in Bibliotheken (Archive.org/BHL) prüfen). Wofür: Historische Grundlagenarbeit zum Thüringer Buchenplenterwald.
   Nachweis: teilweise bestätigt – Literaturverzeichnis Hessenmöller u. a. 2018 (Crossref https://api.crossref.org/works/10.1080/02827581.2018.1453081, CIT0027).
@@ -1485,6 +1515,11 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Nachweis: verifiziert – DNB https://d-nb.info/1147508712.
   Anmerkung: 2. Auflage gewählt (Druckausgabe [2018], 224 S.). 1. Auflage 2013: ISBN 978-3-8001-7858-2, DNB https://d-nb.info/1028761031. Eine bisher genannte Ausgabe 2017 ist im DNB nur als französische Übersetzung („Stratégie QD“, 2017) nachgewiesen.
   Suche: `"Naturnahe Waldwirtschaft mit der QD-Strategie" Wilhelm Rieger Ulmer 2018` · Kennung: `wilhelm-2018-qd-strategie`
+- **Winter, Maria-Barbara; Baier, Roland; Ammer, Christian (2015):** Regeneration dynamics and resilience of unmanaged mountain forests in the Northern Limestone Alps following bark beetle-induced spruce dieback. *European Journal of Forest Research* 134(6): 949-968.
+  DOI [10.1007/s10342-015-0901-3](<https://doi.org/10.1007/s10342-015-0901-3>) · ISSN 1612-4669 · Fundort <https://doi.org/10.1007/s10342-015-0901-3>
+  Hindernis: Bezahlschranke (Laut OpenAlex keine freie Fassung (23.12.2026); Zugang beim Verlag nicht geprüft.). Wofür: Dichte und Höhe der Verjüngung auf ungeräumten Käferflächen; weiterer Vergleich für die Verjüngung am Ort neben den Schweizer Sturmflächen.
+  Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.1007/s10342-015-0901-3.
+  Suche: `"Regeneration dynamics and resilience of unmanaged mountain forests" Winter 2015` · Kennung: `winter-2015-verjuengung-kalkalpen-borkenkaefer`
 - **Wäldchen, Jana; Schulze, Ernst-Detlef; Schöning, Ingo; Schrumpf, Marion; Sierra, Carlos (2013):** The influence of changes in forest management over the past 200 years on present soil organic carbon stocks. *Forest Ecology and Management* 289: 243–254.
   DOI [10.1016/j.foreco.2012.10.014](<https://doi.org/10.1016/j.foreco.2012.10.014>) · ISSN 0378-1127 · Fundort <https://doi.org/10.1016/j.foreco.2012.10.014>
   Hindernis: Bezahlschranke (Elsevier, Lizenz). Wofür: Fläche des Buchenplenterwalds im Hainich-Dün (5.000 oder 10.000 ha).
@@ -1746,6 +1781,11 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.1175/JCLI-D-25-0613.1; OpenAlex https://api.openalex.org/works/doi:10.1175/JCLI-D-25-0613.1.
   Anmerkung: Im Preprint Braun u. a. 2026 (egusphere-2026-2517) noch als „under review“ zitiert.
   Suche: `"NUKLEUS" "Convection-Permitting Multimodel Ensemble for Germany" Beier 2026 Journal of Climate` · Kennung: `beier-2026-nukleus-zukunft-extreme`
+- **Dieter, Matthias (2001):** Land expectation values for spruce and beech calculated with Monte Carlo modelling techniques. *Forest Policy and Economics* 2(2): 157–166.
+  DOI [10.1016/s1389-9341(01)00045-4](<https://doi.org/10.1016/s1389-9341(01)00045-4>) · Fundort <https://doi.org/10.1016/s1389-9341(01)00045-4>
+  Hindernis: Bezahlschranke (Verlag; laut OpenAlex keine freie Fassung). Wofür: Herkunft des Faktors 0,5 auf den erntekostenfreien Erlös bei Kalamitäten; bisher nur nach woodValuationDE.
+  Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.1016/s1389-9341(01)00045-4.
+  Suche: `"Land expectation values for spruce and beech calculated with Monte Carlo modelling techniques" Dieter 2001` · Kennung: `dieter-2001-bodenertragswerte-risiko`
 - **Dobbertin, Matthias (2002):** Influence of stand structure and site factors on wind damage comparing the storms Vivian and Lothar. *Forest Snow and Landscape Research* 77(1/2): 187-205.
   Hindernis: Zugang ungeklärt (Zeitschrift der WSL; ob eine freie Fassung im WSL-Archiv liegt, nicht geprüft). Wofür: Einfluss von Exposition und Standort auf Sturm- und Schneebruchschäden.
   Nachweis: teilweise bestätigt – Literaturzitat in Hanewinkel u. a. 2013 https://www.nw-fva.de/fileadmin/nwfva/publikationen/pdf/hanewinkel_2013_influence_of_stand.pdf (Websuche); nicht in Crossref.
@@ -2129,6 +2169,12 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Hindernis: Bezahlschranke. Wofür: Standardliste, welche Aufstellangaben (Höhe, Ausrichtung, Einstellungen, Köder) dokumentiert werden sollen; Vorlage für die Felder eines Kamerastandorts im Spiel.
   Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.1007/s10531-014-0712-8.
   Suche: `"Recommended guiding principles for reporting on camera trapping research" Meek 2014` · Kennung: `meek-2014-berichtsstandards-kamerafallen`
+- **Meier, Miriam; Stöhr, Dieter; Walde, Janette; Tasser, Erich (2017):** Influence of ungulates on the vegetation composition and diversity of mixed deciduous and coniferous mountain forest in Austria. *European Journal of Wildlife Research* 63(1).
+  DOI [10.1007/s10344-017-1087-4](<https://doi.org/10.1007/s10344-017-1087-4>) · ISSN 1612-4642 · Fundort <https://doi.org/10.1007/s10344-017-1087-4>
+  Hindernis: Bezahlschranke (Laut OpenAlex keine freie Fassung (23.12.2026); Zugang beim Verlag nicht geprüft.). Wofür: Mögliche weitere Vergleichswerte zum Einfluss des Schalenwilds auf die Verjüngung nach Baumart.
+  Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.1007/s10344-017-1087-4.
+  Anmerkung: Artikelnummer bei Crossref nicht angegeben. Ob Zaunpaare ausgewertet wurden, ist nicht geprüft.
+  Suche: `"Influence of ungulates on the vegetation composition" Meier 2017` · Kennung: `meier-2017-verbiss-bergmischwald-tirol`
 - **Meng, Winfried (1978):** Baumverletzungen durch Transportvorgänge bei der Holzernte: Ausmaß und Verteilung, Folgeschäden am Holz und Versuch ihrer Bewertung. Landesforstverwaltung Baden-Württemberg. Stuttgart: Landesforstverwaltung Baden-Württemberg. (Schriftenreihe der Landesforstverwaltung Baden-Württemberg, Bd. 53).
   DNB <https://d-nb.info/790571013>
   Hindernis: nur gedruckt (vergriffen, nur in Bibliotheken). Wofür: Fäuleausbreitung und Wertverlust nach Rindenverletzungen (Vergleich zur Schäle).
@@ -3434,6 +3480,12 @@ Diese Werke und Dokumente sind öffentlich, liegen aber hinter einer Zugangsprü
   Nachweis: verifiziert – https://api.crossref.org/works/10.1002/2688-8319.12087.
   Anmerkung: Frei abrufbar (Open Access, CC BY).
   Suche: `"Forestry contributed to warming of forest ecosystems in northern Germany" Blumröder 2021` · Kennung: `blumroeder-2021-forstwirtschaft-erwaermung`
+- **Fuchs, Jasper M; Hittenbeck, Anika; Brandl, Susanne; Schmidt, Matthias; Paul, Carola (2022):** Adaptation strategies for spruce forests—economic potential of bark beetle management and Douglas fir cultivation in future tree species portfolios. *Forestry: An International Journal of Forest Research* 95(2): 229–246.
+  DOI [10.1093/forestry/cpab040](<https://doi.org/10.1093/forestry/cpab040>) · Fundort <https://doi.org/10.1093/forestry/cpab040>
+  Hindernis: frei, von Hand abrufbar (Verlag antwortet auf Abrufe mit 403; laut OpenAlex Manuskriptfassung im Repositorium Göttingen, https://resolver.sub.uni-goettingen.de/purl?gro-2/112451 (nicht abgerufen)). Wofür: Preisabschlag und Mehrkosten bei Buchdruckerbefall, auch bei rechtzeitiger Aufarbeitung; bisher nur nach woodValuationDE.
+  Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.1093/forestry/cpab040.
+  Anmerkung: Online 2021 erschienen, Heft 2022.
+  Suche: `"Adaptation strategies for spruce forests—economic potential of bark beetle management and Douglas fir cultivation in future tree species portfolios" Fuchs 2021` · Kennung: `fuchs-2022-anpassung-fichte-borkenkaefer`
 - **Münder, Kristian; Seltmann, Christian Torsten; Wernicke, Jakob (2022):** Schlussbericht zum Verbundvorhaben: Bewirtschaftung der Fichte im Mittelgebirge unter Berücksichtigung des aktuellen Wachstumsgangs und Risikoabschätzung (FIRIS).
   DOI [10.13140/RG.2.2.19056.12804](<https://doi.org/10.13140/RG.2.2.19056.12804>)
   Hindernis: frei, von Hand abrufbar (Nur über ResearchGate (DOI), dort Anmeldung/Bot-Schutz; nicht umgangen. Kein Exemplar bei TIB/FNR gefunden.). Wofür: Einzige thüringisch-sächsische Auswertung zu Buchdrucker-Prädisposition (PAS, rasterbasiert), Fichtenwachstum nach Höhe (Feuchte- vs. Temperaturlimitierung um etwa 600 m) – Grundlage für eine Thüringer Höhenschwelle des Buchdruckerrisikos.

@@ -6,6 +6,11 @@ Das Format folgt [Keep a Changelog](https://keepachangelog.com/de/1.1.0/), die V
 
 ### Hinzugefügt
 
+- Zusatzmodule: fremde, frei lizenzierte Modelle und Daten als austauschbare Teile hinter festen Schnittstellen (Vorgabe aus, Ergebnisse ohne sie unverändert); Übersicht in `simulation/ZUSATZMODULE.md`.
+- Wirtschaftsmodul: Zusatzmodule Schaftform, Rinde und Derbholz nach TapeS der FVA Baden-Württemberg, Ernte- und Rückezeiten nach HeProMo der WSL, Mehrkosten bei Schadholz nach woodValuationDE; Bestandeswert nach dem Alterswertfaktorenverfahren als Auskunft. Kern: `setzeVolumenmodell`.
+- Ereignisse: Schwärm- und Befallsbeginn des Buchdruckers zählen Tageshöchstwerte (Befall 23–31 Tage früher, nur mit Tageswerten). Neu und wahlweise: Tageswetter je Region aus DWD-Daten, Brandwetter (FWI), Schneedecke, Wasserbilanz, Käfergenerationen aus Tageswetter (Versuch). Gelände: Zeiten von Sonne und Mond.
+- Wildmodul: Schwarzwilddichte nach den Strecken 2014/15–2024/25 und gemessenem Zuwachs neu bestimmt (2,09 statt 0,84 Stück/100 ha, alter Stand wählbar); Zusatzmodule Rehbestand in Altersklassen, Wahrnehmung des Wildes und Wilddichte je Region; Prüftafel Verbiss gegen Felddaten.
+- Kern, Betrieb, Wild: Verjüngung am Ort mit lichtabhängiger Ansamung und Mastjahren der Buche, höherer Verbiss in offenen Flecken (`ort: 'oeffnung'`), kürzere Rechenzeit bei gleichen Ergebnissen; Nachrecherche zur Verjüngung in Lücken mit 23 neuen Quellen.
 - Wissen: Privatwald in der DDR jetzt an Gesetzblättern belegt (Betreuung ab 1959, Einschlag nur mit Genehmigung ab 1966, Ende der Bewirtschaftung durch die Staatlichen Forstwirtschaftsbetriebe 1990); neue Einträge zum Trockensommer 2003, zu Wegen in forstliche Berufe, zum Pilzesammeln und zur Post auf dem Land (Kennzahlen `dlt-*`).
 - Wissen: Forstlaufbahn und Forstverwaltung in Thüringen seit 1991 (Ausbildung in Schwarzburg, Zahl der Forstämter und Reviere, Status und Besoldung, Ruhestandsgrenzen; Kennzahlen `flt-*`).
 - Wissen: Jagdgenossenschaft und Jagdvorsteher in Thüringen, Jagd in der DDR und Übergang 1990–1992, Muttertierschutz im Strafrecht, Umwandlung der LPG und Wiedereinrichter, Schäferei in Thüringen (Kennzahlen `ljl-*`).
