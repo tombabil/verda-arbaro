@@ -2,9 +2,9 @@
 titel: Sturmschäden und Schneebruch
 thema: klima-schaeden
 status: umstritten
-stand: 2026-12-20
+stand: 2026-12-23
 geltung: Deutschland und Thüringen
-quellen: [gardiner-2010-destructive-storms, arenhoevel-2017-fichte-thueringen, thueringenforst-2019-geschaeftsbericht-2018, thueringenforst-2022-waldschutzinfo-sturm, tls-2026-schadholz-ursachen, huth-2020-wiederbewaldung-kyrill, baumbach-2024-synopse-baumarteneignung, lwf-2025-merkblatt-14-borkenkaefer, tiebel-2017-strukturelemente-samenausbreitung, tls-2008-holzeinschlag-2007, albrecht-2009-sturmschaden-versuchsflaechen, kaulfuss-2012-sturmrisiko-senken, hanewinkel-2015-windwurfschaeden, kohnle-2023-ausfaelle-douglasie-fichte, destatis-2026-genesis-41261-holzeinschlag, schwerdtfeger-1950-borkenkaefer-eifel]
+quellen: [gardiner-2010-destructive-storms, arenhoevel-2017-fichte-thueringen, thueringenforst-2019-geschaeftsbericht-2018, thueringenforst-2022-waldschutzinfo-sturm, tls-2026-schadholz-ursachen, huth-2020-wiederbewaldung-kyrill, baumbach-2024-synopse-baumarteneignung, lwf-2025-merkblatt-14-borkenkaefer, tiebel-2017-strukturelemente-samenausbreitung, tls-2008-holzeinschlag-2007, albrecht-2009-sturmschaden-versuchsflaechen, kaulfuss-2012-sturmrisiko-senken, hanewinkel-2015-windwurfschaeden, kohnle-2023-ausfaelle-douglasie-fichte, destatis-2026-genesis-41261-holzeinschlag, schwerdtfeger-1950-borkenkaefer-eifel, thuenen-2026-bwi-rohdaten-api]
 ---
 
 # Sturmschäden und Schneebruch
@@ -72,6 +72,8 @@ Sturmschäden lassen sich durch Mischung, angepasste Pflege (keine starken Eingr
 - Großereignisse mit rund 1 Mio. fm oder mehr in Thüringen: 5–6 in 80 Jahren (1946–2025), also etwa 0,06–0,075 je Jahr; davon Schneebruch 1980 und 1981 (eigene Rechnung nach der Tabelle oben). Kyrill schädigte rund 2 % des heutigen Holzbodens (eigene Rechnung mit 11.000 ha).
 - Abhängigkeit von der Höhe: Ab 20 m Oberhöhe steigt die Gefährdung deutlich, ab etwa 30 m bleibt sie hoch [kaulfuss-2012-sturmrisiko-senken, Abschnitt Baumhöhe und Alter]. Im logistischen Modell für Fichte auf baden-württembergischen Versuchsflächen erhöht jeder Meter Spitzenhöhe die Chance eines Schadens um rund 4 % (Koeffizient 0,04), die eines flächigen Schadens um rund 40 % (0,339; Chancenverhältnisse eigene Umrechnung) [albrecht-2009-sturmschaden-versuchsflaechen, Tab. 9, S. 91; Tab. 11, S. 95].
 - Reihung bei gleicher Höhe: Fichte > Tanne/Douglasie > Kiefer/Lärche > Buche/Eiche [hanewinkel-2015-windwurfschaeden, S. 119, Abb. 2]. Über alle Ursachen fielen auf Versuchsflächen 1981–2022 jährlich 0,8 % der Grundfläche aus [kohnle-2023-ausfaelle-douglasie-fichte, Abschnitt Ausfälle im Überblick].
+
+- Prüfung an der Bundeswaldinventur 2012–2022 (Thüringen und fünf Nachbarländer, eigene Auswertung [thuenen-2026-bwi-rohdaten-api]): Die Schadquote der Fichtenecken steigt von 4,3 % unter 15 m Bestandeshöhe auf 11,3 % ab 30 m. Eine Beimischung ab 10 % Laubholz senkt sie nicht nachweisbar (Chancenverhältnis 1,07, 95-%-Bereich 0,87–1,30). Nach Entnahme von bis zu 40 % der Probebäume im Jahrzehnt davor lag sie rund 1,35-mal so hoch wie ohne Eingriff, bei stärkerer Entnahme nicht mehr. Einzelheiten in `relief-und-stoerungen.md`.
 
 ## Offene Fragen
 

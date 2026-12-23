@@ -31,3 +31,7 @@ Die Güte der Anpassung (Zahl der Probestämme, Fehler je Baumart) ist im Paket 
 ## Ergänzung: Streuung (23.12.2026)
 
 Eigene Rechnung aus der Restvarianz der Paketdaten: Nach Anpassung an den einzelnen Baum streuen die Durchmesser um die Schaftkurve mit rund 0,5 cm bei Fichte und Kiefer, 0,7 cm bei Tanne, 0,3 cm bei Buche und 0,4 cm bei Eiche. Das ist die Streuung im Anpassungsmaterial. Den Fehler des Volumens bei Bäumen, von denen nur BHD und Höhe bekannt sind, gibt sie nicht an.
+
+## Ergänzung: Rindenanteil (23.12.2026)
+
+Eigene Rechnung des Derbholzvolumens mit und ohne Rinde: Bei 30 cm Brusthöhendurchmesser macht die Rinde 11,1 % (Fichte), 13,5 % (Kiefer), 7,6 % (Buche), 20,6 % (Eiche) und 22,0 % (Lärche) aus; der Anteil sinkt mit dem Durchmesser. Kennzahlen `em-rindenanteil-derbholz-*`.

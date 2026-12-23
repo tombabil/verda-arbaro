@@ -2311,5 +2311,193 @@
   "fundstelle": "S. 12",
   "status": "belegt",
   "anmerkung": "Bundesregierung 1996 ebenso 7–9 Jahre ohne Baumartentrennung (bt-1996-drs-13-4576-pflanzenschutz-wald, PDF-S. 6)."
+ },
+ {
+  "id": "em-vorrat-reinbestand-eiche-th-2022",
+  "groesse": "Vorrat je Hektar, rechnerischer Reinbestand, Eiche",
+  "wert": 323,
+  "einheit": "m³/ha",
+  "bezugsjahr": 2022,
+  "geltung": "Thüringen, BWI 2022",
+  "quelle": "thuenen-2026-bwi-ergebnisdatenbank",
+  "fundstelle": "Tab. 3.04, Land Thüringen",
+  "status": "belegt",
+  "anmerkung": "Derbholz mit Rinde, bezogen auf die rechnerische Fläche der Baumartengruppe."
+ },
+ {
+  "id": "em-vorrat-reinbestand-buche-th-2022",
+  "groesse": "Vorrat je Hektar, rechnerischer Reinbestand, Buche",
+  "wert": 359,
+  "einheit": "m³/ha",
+  "bezugsjahr": 2022,
+  "geltung": "Thüringen, BWI 2022",
+  "quelle": "thuenen-2026-bwi-ergebnisdatenbank",
+  "fundstelle": "Tab. 3.04, Land Thüringen",
+  "status": "belegt",
+  "anmerkung": "Derbholz mit Rinde, bezogen auf die rechnerische Fläche der Baumartengruppe."
+ },
+ {
+  "id": "em-vorrat-reinbestand-fichte-th-2022",
+  "groesse": "Vorrat je Hektar, rechnerischer Reinbestand, Fichte",
+  "wert": 372,
+  "einheit": "m³/ha",
+  "bezugsjahr": 2022,
+  "geltung": "Thüringen, BWI 2022",
+  "quelle": "thuenen-2026-bwi-ergebnisdatenbank",
+  "fundstelle": "Tab. 3.04, Land Thüringen",
+  "status": "belegt",
+  "anmerkung": "Derbholz mit Rinde, bezogen auf die rechnerische Fläche der Baumartengruppe."
+ },
+ {
+  "id": "em-vorrat-reinbestand-tanne-th-2022",
+  "groesse": "Vorrat je Hektar, rechnerischer Reinbestand, Tanne",
+  "wert": 183,
+  "einheit": "m³/ha",
+  "bezugsjahr": 2022,
+  "geltung": "Thüringen, BWI 2022",
+  "quelle": "thuenen-2026-bwi-ergebnisdatenbank",
+  "fundstelle": "Tab. 3.04, Land Thüringen",
+  "status": "belegt",
+  "anmerkung": "Derbholz mit Rinde, bezogen auf die rechnerische Fläche der Baumartengruppe. Kleine Stichprobe."
+ },
+ {
+  "id": "em-vorrat-reinbestand-douglasie-th-2022",
+  "groesse": "Vorrat je Hektar, rechnerischer Reinbestand, Douglasie",
+  "wert": 313,
+  "einheit": "m³/ha",
+  "bezugsjahr": 2022,
+  "geltung": "Thüringen, BWI 2022",
+  "quelle": "thuenen-2026-bwi-ergebnisdatenbank",
+  "fundstelle": "Tab. 3.04, Land Thüringen",
+  "status": "belegt",
+  "anmerkung": "Derbholz mit Rinde, bezogen auf die rechnerische Fläche der Baumartengruppe. Kleine Stichprobe."
+ },
+ {
+  "id": "em-vorrat-reinbestand-kiefer-th-2022",
+  "groesse": "Vorrat je Hektar, rechnerischer Reinbestand, Kiefer",
+  "wert": 349,
+  "einheit": "m³/ha",
+  "bezugsjahr": 2022,
+  "geltung": "Thüringen, BWI 2022",
+  "quelle": "thuenen-2026-bwi-ergebnisdatenbank",
+  "fundstelle": "Tab. 3.04, Land Thüringen",
+  "status": "belegt",
+  "anmerkung": "Derbholz mit Rinde, bezogen auf die rechnerische Fläche der Baumartengruppe."
+ },
+ {
+  "id": "em-vorrat-reinbestand-laerche-th-2022",
+  "groesse": "Vorrat je Hektar, rechnerischer Reinbestand, Lärche",
+  "wert": 288,
+  "einheit": "m³/ha",
+  "bezugsjahr": 2022,
+  "geltung": "Thüringen, BWI 2022",
+  "quelle": "thuenen-2026-bwi-ergebnisdatenbank",
+  "fundstelle": "Tab. 3.04, Land Thüringen",
+  "status": "belegt",
+  "anmerkung": "Derbholz mit Rinde, bezogen auf die rechnerische Fläche der Baumartengruppe."
+ },
+ {
+  "id": "em-vorrat-kiefer-laerche-th-2022",
+  "groesse": "Vorrat je Hektar, Kiefer und Lärche zusammen",
+  "wert": 337,
+  "einheit": "m³/ha",
+  "bezugsjahr": 2022,
+  "geltung": "Thüringen, BWI 2022",
+  "quelle": "thuenen-2026-bwi-ergebnisdatenbank",
+  "fundstelle": "Tab. 3.04, Land Thüringen; eigene Rechnung",
+  "status": "belegt",
+  "anmerkung": "Flächengewichtetes Mittel; Einzelwerte 349 und 288."
+ },
+ {
+  "id": "em-vorrat-buche-laubholz-th-2022",
+  "groesse": "Vorrat je Hektar, Buche und übriges Laubholz ohne Eiche",
+  "wert": 302,
+  "einheit": "m³/ha",
+  "bezugsjahr": 2022,
+  "geltung": "Thüringen, BWI 2022",
+  "quelle": "thuenen-2026-bwi-ergebnisdatenbank",
+  "fundstelle": "Tab. 3.04, Land Thüringen; eigene Rechnung",
+  "status": "belegt",
+  "anmerkung": "Flächengewichtetes Mittel; alle Laubbäume 294, alle Baumarten 327."
+ },
+ {
+  "id": "em-rindenanteil-derbholz-fichte",
+  "groesse": "Rindenanteil am Derbholzvolumen mit Rinde, Fichte, 30 cm Brusthöhendurchmesser",
+  "wert": 11.1,
+  "spanne": [
+   10.1,
+   11.8
+  ],
+  "einheit": "%",
+  "bezugsjahr": 2025,
+  "geltung": "Deutschland, Schaftkurven aus TapeS",
+  "quelle": "vonderach-2025-tapes",
+  "fundstelle": "eigene Rechnung mit Paketversion 0.14.1",
+  "status": "belegt",
+  "anmerkung": "Spanne = 50 bis 20 cm Brusthöhendurchmesser. Modellwert, keine Messung an Thüringer Bäumen."
+ },
+ {
+  "id": "em-rindenanteil-derbholz-kiefer",
+  "groesse": "Rindenanteil am Derbholzvolumen mit Rinde, Kiefer, 30 cm Brusthöhendurchmesser",
+  "wert": 13.5,
+  "spanne": [
+   12.4,
+   14.8
+  ],
+  "einheit": "%",
+  "bezugsjahr": 2025,
+  "geltung": "Deutschland, Schaftkurven aus TapeS",
+  "quelle": "vonderach-2025-tapes",
+  "fundstelle": "eigene Rechnung mit Paketversion 0.14.1",
+  "status": "belegt",
+  "anmerkung": "Spanne = 50 bis 20 cm Brusthöhendurchmesser. Modellwert, keine Messung an Thüringer Bäumen."
+ },
+ {
+  "id": "em-rindenanteil-derbholz-buche",
+  "groesse": "Rindenanteil am Derbholzvolumen mit Rinde, Buche, 30 cm Brusthöhendurchmesser",
+  "wert": 7.6,
+  "spanne": [
+   6.9,
+   8.4
+  ],
+  "einheit": "%",
+  "bezugsjahr": 2025,
+  "geltung": "Deutschland, Schaftkurven aus TapeS",
+  "quelle": "vonderach-2025-tapes",
+  "fundstelle": "eigene Rechnung mit Paketversion 0.14.1",
+  "status": "belegt",
+  "anmerkung": "Spanne = 50 bis 20 cm Brusthöhendurchmesser. Modellwert, keine Messung an Thüringer Bäumen."
+ },
+ {
+  "id": "em-rindenanteil-derbholz-eiche",
+  "groesse": "Rindenanteil am Derbholzvolumen mit Rinde, Eiche, 30 cm Brusthöhendurchmesser",
+  "wert": 20.6,
+  "spanne": [
+   17.9,
+   23.7
+  ],
+  "einheit": "%",
+  "bezugsjahr": 2025,
+  "geltung": "Deutschland, Schaftkurven aus TapeS",
+  "quelle": "vonderach-2025-tapes",
+  "fundstelle": "eigene Rechnung mit Paketversion 0.14.1",
+  "status": "belegt",
+  "anmerkung": "Spanne = 50 bis 20 cm Brusthöhendurchmesser. Modellwert, keine Messung an Thüringer Bäumen."
+ },
+ {
+  "id": "em-rindenanteil-derbholz-laerche",
+  "groesse": "Rindenanteil am Derbholzvolumen mit Rinde, Lärche, 30 cm Brusthöhendurchmesser",
+  "wert": 22.0,
+  "spanne": [
+   21.3,
+   22.8
+  ],
+  "einheit": "%",
+  "bezugsjahr": 2025,
+  "geltung": "Deutschland, Schaftkurven aus TapeS",
+  "quelle": "vonderach-2025-tapes",
+  "fundstelle": "eigene Rechnung mit Paketversion 0.14.1",
+  "status": "belegt",
+  "anmerkung": "Spanne = 50 bis 20 cm Brusthöhendurchmesser. Modellwert, keine Messung an Thüringer Bäumen."
  }
 ]

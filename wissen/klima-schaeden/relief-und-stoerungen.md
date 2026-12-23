@@ -2,9 +2,9 @@
 titel: Relief und Störungen – wie das Gelände Sturm, Buchdrucker, Dürre, Schneebruch und Spätfrost innerhalb eines Reviers verteilt
 thema: klima-schaeden
 status: umstritten
-stand: 2026-12-21
-geltung: Mitteleuropa (Baden-Württemberg, Bayern, Schweiz, Hohe Tatra); Übertragung auf Thüringen (Hainich-Dün, Muschelkalk, submontan) nur als Annahme
-quellen: [schmidt-2009-sturmrisiko-lothar-inventur, albrecht-2009-sturmschaden-versuchsflaechen, hanewinkel-2013-sturm-bestand-gelaende, froehlich-2012-sturmwurfgefaehrdung-bayern, quine-1993-windiness-scores, martens-2008-sturmrisiko-fichte-sachsen, arenhoevel-2017-fichte-thueringen, krueger-2016-borkenkaefersituation-bayern, mezei-2019-einstrahlung-buchdrucker, netherer-2019-akute-duerre-buchdrucker, netherer-2022-praedisposition-insekten, lausch-2011-buchdrucker-bayerischer-wald, seidl-2016-buchdrucker-treiber, lwf-2025-merkblatt-14-borkenkaefer, tmuenf-2025-waldzustandsbericht-thueringen, brun-2020-fruehwelke-2018, frei-2022-buchensterben-nordschweiz, thierfelder-2020-extremjahre-laubwald, nwfva-2019-waldschutzinfo-buche, schuldt-2020-duerre-2018-mitteleuropa, fva-2019-dufteis-schneebruch, nykaenen-1997-schneeschaeden, lwf-2022-merkblatt-31-spaetfrost, sachsenforst-2020-pm-spaetfrost, lwf-2017-merkblatt-38-feinerschliessung, lwf-2019-merkblatt-13-steilhang, lwf-2002-wissen-36-holzernte-hang, lwf-2012-merkblatt-22-bodenschutz, fva-2025-bewertungsmatrix-holzernte, weiss-2001-tpi, lundquist-2008-cold-air-pooling, schmidt-2010-sturmschaden-lothar, overbeck-2012-befallsrisiko-harz, stadelmann-2013-buchdrucker-vorhersage, mezei-2014-wind-buchdrucker-tatra, obladen-2021-mortalitaet-duerre, walthert-2021-buche-stressschwellen, meyer-2022-management-buchensterben-duerre]
+stand: 2026-12-23
+geltung: Mitteleuropa; für Thüringen eigene Auswertung der Bundeswaldinventur 2012–2022, sonst Übertragung als Annahme
+quellen: [schmidt-2009-sturmrisiko-lothar-inventur, albrecht-2009-sturmschaden-versuchsflaechen, hanewinkel-2013-sturm-bestand-gelaende, froehlich-2012-sturmwurfgefaehrdung-bayern, quine-1993-windiness-scores, martens-2008-sturmrisiko-fichte-sachsen, arenhoevel-2017-fichte-thueringen, krueger-2016-borkenkaefersituation-bayern, mezei-2019-einstrahlung-buchdrucker, netherer-2019-akute-duerre-buchdrucker, netherer-2022-praedisposition-insekten, lausch-2011-buchdrucker-bayerischer-wald, seidl-2016-buchdrucker-treiber, lwf-2025-merkblatt-14-borkenkaefer, tmuenf-2025-waldzustandsbericht-thueringen, brun-2020-fruehwelke-2018, frei-2022-buchensterben-nordschweiz, thierfelder-2020-extremjahre-laubwald, nwfva-2019-waldschutzinfo-buche, schuldt-2020-duerre-2018-mitteleuropa, fva-2019-dufteis-schneebruch, nykaenen-1997-schneeschaeden, lwf-2022-merkblatt-31-spaetfrost, sachsenforst-2020-pm-spaetfrost, lwf-2017-merkblatt-38-feinerschliessung, lwf-2019-merkblatt-13-steilhang, lwf-2002-wissen-36-holzernte-hang, lwf-2012-merkblatt-22-bodenschutz, fva-2025-bewertungsmatrix-holzernte, weiss-2001-tpi, lundquist-2008-cold-air-pooling, schmidt-2010-sturmschaden-lothar, overbeck-2012-befallsrisiko-harz, stadelmann-2013-buchdrucker-vorhersage, mezei-2014-wind-buchdrucker-tatra, obladen-2021-mortalitaet-duerre, walthert-2021-buche-stressschwellen, meyer-2022-management-buchensterben-duerre, thuenen-2026-bwi-rohdaten-api, bmel-2021-aufnahmeanweisung-bwi2022, copernicus-2021-dem-glo30, kautz-2011-befallsausbreitung-npbw]
 ---
 
 # Relief und Störungen
@@ -14,13 +14,13 @@ quellen: [schmidt-2009-sturmrisiko-lothar-inventur, albrecht-2009-sturmschaden-v
 Das Gelände verteilt Störungen innerhalb eines Reviers, entscheidet aber selten allein. In allen frei lesbaren Auswertungen erklären Baumart, Baumhöhe, Witterung und Nachbarschaft mehr als das Relief [hanewinkel-2013-sturm-bestand-gelaende, S. 44; brun-2020-fruehwelke-2018, Abschnitt 3.2; lausch-2011-buchdrucker-bayerischer-wald, Abstract]. Belegt sind vor allem **Richtungen**, kaum **Stärken**:
 
 - **Sturm:** Freie Lage gegen die Hauptwindrichtung (kleiner Horizontwinkel nach Westsüdwest), Hangkanten an quer zum Wind liegenden Kämmen, Pässe und windparallele Täler erhöhen das Risiko. Die einzige frei lesbare Effektgröße stammt aus dem Lothar-Modell der FVA: je 10 Grad weniger Horizontschutz in Hauptwindrichtung steigt die Chance eines Schadens um etwa das 1,9-Fache (eigene Umrechnung aus [schmidt-2009-sturmrisiko-lothar-inventur, S. 79, Tab. 2]). Vernässende Standorte haben bei Fichte eine etwa 1,8-fache Chance (eigene Umrechnung aus [albrecht-2009-sturmschaden-versuchsflaechen, S. 91, Tab. 9]). Die Hangneigung wirkt uneinheitlich.
-- **Buchdrucker:** Besonnte, süd- und südwestexponierte Bestandesränder werden zuerst befallen; bei Hitze über 30 °C verlagert sich der Befall ins Bestandesinnere [krueger-2016-borkenkaefersituation-bayern, S. 38]. Die potenzielle Einstrahlung aus dem Geländemodell erklärte in der Hohen Tatra den Befall besser als Temperatursummen [mezei-2019-einstrahlung-buchdrucker, Tab. 2]. Wichtiger als jedes Geländemerkmal ist die Nähe zu früherem Befall und zu liegendem Holz [lausch-2011-buchdrucker-bayerischer-wald, Abstract]. Frei lesbare Risikoverhältnisse für Exposition oder Hangposition wurden nicht gefunden.
+- **Buchdrucker:** Besonnte, süd- und südwestexponierte Bestandesränder werden zuerst befallen; bei Hitze über 30 °C verlagert sich der Befall ins Bestandesinnere [krueger-2016-borkenkaefersituation-bayern, S. 38]. Die potenzielle Einstrahlung aus dem Geländemodell erklärte in der Hohen Tatra den Befall besser als Temperatursummen [mezei-2019-einstrahlung-buchdrucker, Tab. 2]. Wichtiger als jedes Geländemerkmal ist die Nähe zu früherem Befall und zu liegendem Holz [lausch-2011-buchdrucker-bayerischer-wald, Abstract]. Risikoverhältnisse für Exposition und Hangposition liefert die eigene Auswertung weiter unten.
 - **Dürre:** 2018 lagen die früh verfärbten Buchenbestände oft auf Kuppen, Graten und steilen Südhängen [brun-2020-fruehwelke-2018, Abschnitt 3.1]; auf Muschelkalk in Unterfranken traten die Schäden zuerst an Süd- und Westhängen, süd- und westexponierten Rändern und Kuppen auf, griffen aber im Sommer auf Schatthänge und tiefgründige Lössstandorte über [thierfelder-2020-extremjahre-laubwald, S. 10]. Großräumig bestimmt die Witterung das Muster, das Gelände erst regional [brun-2020-fruehwelke-2018, Abstract].
 - **Schneebruch:** Höhenlage ist die tragende Größe (Mitteleuropa 500–900 m, nach der FVA 350–900 m); zur Exposition widersprechen sich die Befunde [nykaenen-1997-schneeschaeden, S. 200; fva-2019-dufteis-schneebruch, Einleitung].
 - **Spätfrost:** Mulden, Verebnungen, schwach geneigte Hänge, Kaltluftstau und Kahlflächen über 0,5 ha sind für Buche, Tanne und Esche ungeeignet; ein Schirm mit mindestens 20 % Kronenschluss schützt [lwf-2022-merkblatt-31-spaetfrost, S. 3]. Temperaturunterschiede in Kelvin fehlen.
 - **Ernte am Hang:** Rückegassen bis 25–30 % Neigung in der Falllinie, Traktionshilfswinde bis etwa 50–55 %, darüber Seilkran; ab 60 % keine Rückewege [lwf-2017-merkblatt-38-feinerschliessung, S. 2–3; lwf-2019-merkblatt-13-steilhang, S. 3–5].
 
-Für Thüringen und den Hainich liegt keine frei lesbare Auswertung von Störungen nach dem Relief vor.
+Für Thüringen liegt seit dem 23.12.2026 eine eigene Auswertung der Bundeswaldinventur vor (Abschnitt „Thüringen und Nachbarländer 2012–2022“): Fichten am Südhang waren häufiger von Insekten oder Dürre betroffen; für Sturm zeigt sich kein Zuschlag am Westhang [thuenen-2026-bwi-rohdaten-api]. Für den Hainich allein fehlt eine Auswertung.
 
 ## Grundlagen
 
@@ -59,7 +59,7 @@ Für Thüringen und den Hainich liegt keine frei lesbare Auswertung von Störung
 
 - **Besonnung und Ränder.** Bei durchschnittlichen Sommertemperaturen befällt der Buchdrucker zuerst Einzelbäume und besonnte, süd- und südwestexponierte Bestandesränder; über 30 °C zieht er sich ins Bestandesinnere zurück [krueger-2016-borkenkaefersituation-bayern, S. 38; lwf-2025-merkblatt-14-borkenkaefer, S. 5]. In Österreich gelten besonnte, neu entstandene Ränder und Lücken als akuter Risikofaktor, konnten aber mangels Daten nicht gerechnet werden [netherer-2019-akute-duerre-buchdrucker, Diskussion].
 - **Einstrahlung aus dem Geländemodell.** In der Hohen Tatra erklärte die potenzielle Einstrahlung (30-m-Geländemodell, ohne Beschattung durch Bäume) den Befall 2005–2014 besser als Temperatursummen; befallene Pixel erhielten mehr Einstrahlung, der Befall begann an den sonnigsten Orten [mezei-2019-einstrahlung-buchdrucker, Tab. 2, Abb. 3–4]. In einem Prädispositionssystem für dieselbe Region zeigten hohe Einstrahlung, Hangposition, Sturmdisposition, Fichtenanteil und Alter erhöhte Anfälligkeit [netherer-2022-praedisposition-insekten, S. 136–137].
-- **Nachbarschaft vor Gelände.** Im Nationalpark Bayerischer Wald waren Abstand zum Vorjahresbefall sowie Fläche und Umfang der Vorjahres-Befallsflächen am wichtigsten; unter den abiotischen Größen die absolute Höhe; Neigung und Exposition trugen wenig bei [lausch-2011-buchdrucker-bayerischer-wald, Abstract, Abschnitte 4–5]. 95 % der neuen Befallsherde entstehen höchstens 253 m vom früheren Befall entfernt (nach Kautz et al. 2011, zitiert bei [seidl-2016-buchdrucker-treiber, Abschnitt Landschaftsebene]).
+- **Nachbarschaft vor Gelände.** Im Nationalpark Bayerischer Wald waren Abstand zum Vorjahresbefall sowie Fläche und Umfang der Vorjahres-Befallsflächen am wichtigsten; unter den abiotischen Größen die absolute Höhe; Neigung und Exposition trugen wenig bei [lausch-2011-buchdrucker-bayerischer-wald, Abstract, Abschnitte 4–5]. Dort lagen 65,7 % des Neubefalls innerhalb 100 m und 96,4 % innerhalb 500 m vom Vorjahresbefall [kautz-2011-befallsausbreitung-npbw, Abschnitt 3.3, S. 602]; die oft zitierten 253 m für 95 % [seidl-2016-buchdrucker-treiber, Abschnitt Landschaftsebene] stehen in dieser Arbeit nicht.
 - **Höhenlage in Thüringen.** 2018/19 lagen die Schwerpunkte im Tief- und Hügelland, ab 2020 in Thüringer Wald und Schiefergebirge; in Schleiz (501 m) wurde in zehn Jahren fünfmal eine dritte Generation angelegt, in Neuhaus (845 m) nur 2018 [tmuenf-2025-waldzustandsbericht-thueringen, Abb. 26 und 38, PDF-S. 32 und 42]. Ausführlich in `buchdrucker-kupferstecher.md`.
 - **Vorschäden.** Nach Sturm- oder Schneebruch steigt der Befall meist im Folgejahr, in Dürrejahren im selben Jahr [tmuenf-2025-waldzustandsbericht-thueringen, PDF-S. 42]. Nach Orkan Niklas fanden sich die Käfer zuerst in den Würfen, ab Juli auch in stehenden Bäumen [krueger-2016-borkenkaefersituation-bayern, S. 38]. Akuter Trockenstress (Transpirationsdefizit) erklärte den Befall in Österreich besser als chronisch trockene Böden [netherer-2019-akute-duerre-buchdrucker, Abstract].
 - **Effektgrößen (Harz).** Im niedersächsischen Harz (4.352 Fichtenbestände, 1999–2010) war das Bestandesalter der wichtigste Faktor, gefolgt von Fichtenanteil, Wärmesumme und nutzbarer Feldkapazität; ein Topex-Index für die Sektoren Südwest bis Südost (150 m Radius) war signifikant, aber schwach. Beobachtet waren 12,2 % der 30–60-jährigen und 42,1 % der 91–120-jährigen Bestände befallen; eine um 20 % höhere Wärmesumme hob das Risiko eines 100-jährigen Bestandes um etwa 10 Prozentpunkte [overbeck-2012-befallsrisiko-harz, Abschnitt 3.3, Tab. 2]. Die Arbeit ist nicht frei zugänglich; die Kennzahlen stehen unter `rs-kaefer-befallsanteil-harz-*`.
@@ -89,6 +89,30 @@ Für Thüringen und den Hainich liegt keine frei lesbare Auswertung von Störung
 - Im Mai 2020 lagen die sächsischen Schwerpunkte bei Buche im Erzgebirge über 500 m und bei Eiche im flachen Raum Leipzig [sachsenforst-2020-pm-spaetfrost, S. 1–2].
 - Temperaturdifferenzen zwischen Mulde und Hang, Neigungsschwellen in Grad und Häufigkeiten je Lage fehlen in allen gelesenen Quellen.
 
+### Thüringen und Nachbarländer 2012–2022 (Bundeswaldinventur)
+
+Die Inventur 2022 nennt je Bestand die überwiegende Ursache der Nutzung seit 2012 [bmel-2021-aufnahmeanweisung-bwi2022, S. 41–43]. Eigene Auswertung für Thüringen und fünf Nachbarländer [thuenen-2026-bwi-rohdaten-api, `werkzeuge/kalibrierung/bwi_schaeden.py`]; Chancenverhältnisse (OR) mit 95-%-Bereich, Fichte-Ecken ab 50 % Fichtenanteil (Thüringen 980, sechs Länder 6.527):
+
+| Größe | Sechs Länder | Nur Thüringen |
+|---|---|---|
+| Fichte, Sturm: Anteil der Ecken | 9,4 % | 7,1 % |
+| Fichte, Sturm: je 10 m Höhe | 1,44 (1,25–1,66) | 1,73 (1,17–2,56) |
+| Fichte, Sturm: Westhang gegen eben, Nord, Süd | 0,89 (0,74–1,08) | 1,15 (0,72–1,86) |
+| Fichte, Sturm: je 10° Neigung | 0,88 (0,76–1,02) | 0,39 (0,23–0,66) |
+| Fichte, Sturm: ab 10 % Laubholz | 1,07 (0,87–1,30) | 1,99 (1,14–3,46) |
+| Fichte, Insekten/Dürre: Anteil der Ecken | 25,2 % | 22,0 % |
+| Fichte, Insekten/Dürre: Südhang gegen eben, Ost, West | 1,21 (0,98–1,51) | 1,90 (1,20–2,99) |
+| Fichte, Insekten/Dürre: Hang gegen eben | 1,55 (1,21–1,98) | 0,65 (0,32–1,32) |
+| Fichte, Insekten/Dürre: Kamm oder Plateau gegen eben | 1,47 (1,06–2,05) | 0,64 (0,29–1,39) |
+| Fichte, Insekten/Dürre: montan gegen submontan | 0,70 (0,58–0,84) | 1,06 (0,72–1,56) |
+| Buche, abgestorben: je 10° Neigung | 1,31 (1,14–1,50) | 1,14 (0,82–1,58) |
+| Buche, abgestorben: Südhang gegen eben | 0,86 (0,60–1,25) | 0,63 (0,24–1,67) |
+
+- **Sturm.** Tragend ist die Höhe; unter 15 m waren 4,3 %, ab 30 m 11,3 % der Fichtenecken betroffen. Exposition, Kammlage und Laubholzbeimischung zeigen in den sechs Ländern keinen nachweisbaren Effekt. Das Modell erklärt nur 3,7 % der Devianz. Bei gleicher Höhe war die Chance bei Buche (0,46) und Eiche (0,41) etwa halb so groß wie bei Fichte; bei Kiefer hängt das Ergebnis an Sachsen-Anhalt (mit 1,16, ohne 0,72).
+- **Insekten und Dürre an Fichte.** Am deutlichsten ist der Südhang in Thüringen. Der höhere Befall an Hängen und auf Kämmen und der geringere in montanen Lagen gelten nur für die sechs Länder zusammen; in Thüringen allein zeigen sie sich nicht.
+- **Buche.** Das Absterben stieg mit der Neigung und bei Bäumen ab 45 cm Durchmesser (1,60), nicht aber an Südhängen oder Kämmen. Vor dem Absterben entnommene Buchen sind nicht erfasst.
+- **Grenzen.** Eine Ursache je Bestand, kein Schadensjahr, keine Windrichtung; ungewisse Ursachen ausgeschlossen. Viele Merkmale wurden zugleich geprüft, einzelne Thüringer Werte können Zufall sein (nur 70 Sturmecken). Sachsen-Anhalt vergibt die Ursachen viel häufiger; ohne dieses Land bleiben die Fichtenergebnisse nahezu gleich.
+
 ### Erosion, Befahrbarkeit und Ernte am Hang
 
 Die Schwellen stehen schon in der Wissensbasis (`feinerschliessung-rueckegassen-bodenschutz.md`, `traktionshilfswinde.md`, Kennzahlen `ve-*` in `verfahren-ernte.json`). Kurz:
@@ -115,7 +139,7 @@ Die Schwellen stehen schon in der Wissensbasis (`feinerschliessung-rueckegassen-
 | Lee-Verwirbelung | 300–600 m | Literatur | ebd., S. 19 (Sekundärzitat) |
 | Wurfgefährdung niedrigerer Bestände | vielfach unter 25 % | Bayern | [froehlich-2012-sturmwurfgefaehrdung-bayern, S. 40] |
 | Fichtenvorrat mit erhöhtem Sturmrisiko vor Kyrill | 27 % (sehr hoch 3 %) | Sachsen | [martens-2008-sturmrisiko-fichte-sachsen, S. 4] |
-| Neue Käferherde innerhalb dieser Distanz | 95 % innerhalb 253 m | Bayerischer Wald | [seidl-2016-buchdrucker-treiber] (nach Kautz et al. 2011) |
+| Neue Käferherde nach Distanz | 65,7 % innerhalb 100 m, 96,4 % innerhalb 500 m | Bayerischer Wald | [kautz-2011-befallsausbreitung-npbw, S. 602] |
 | Schneeschäden-Schwerpunkt | 500–900 m; über 1.000 m selten | Mitteleuropa | [nykaenen-1997-schneeschaeden, S. 200] |
 | Frühwelke 2018 | 21.500 ± 2.800 km² | Mitteleuropa | [brun-2020-fruehwelke-2018, Abstract] |
 | Frühwelke, steiler Anstieg | 30–50° Neigung | Walensee | ebd., Abb. 4g |
@@ -137,6 +161,10 @@ Kennzahlen: `wissen/zahlen/relief-stoerungen.json` (Kennungen `rs-*`). Hangneigu
 - **Bestandesrand und Dürre.** Ränder gelten als besonders betroffen [nwfva-2019-waldschutzinfo-buche, S. 1, 5; thierfelder-2020-extremjahre-laubwald, S. 10]; in der Nordschweiz war der Randabstand für Mortalität nicht signifikant [frei-2022-buchensterben-nordschweiz, Tab. 2].
 - **Exposition bei Schneebruch.** Nord- und Osthänge nach FVA und Rottmann, teils Luv-, teils Leehänge in anderen Studien [fva-2019-dufteis-schneebruch, Einleitung; nykaenen-1997-schneeschaeden, S. 200].
 - **Höhenlage bei Sturm.** Zweigipflig in Bayern [froehlich-2012-sturmwurfgefaehrdung-bayern, S. 39], steigend zu den Kammlagen im sächsischen Index [martens-2008-sturmrisiko-fichte-sachsen, S. 4]; der sächsische Index ist eine Annahme, keine Auswertung.
+
+- **Westhang und Sturm.** Bei Lothar waren westexponierte Hänge stärker betroffen als nordexponierte [schmidt-2009-sturmrisiko-lothar-inventur, S. 83]; in Thüringen und den Nachbarländern 2012–2022 zeigt sich das nicht [thuenen-2026-bwi-rohdaten-api]. Möglicher Grund: mehrere Stürme verschiedener Richtung, und die Exposition ist ein gröberes Maß als der Horizontwinkel.
+- **Laubholzbeimischung und Sturm.** Sie gilt als stabilisierend (siehe `sturm-schneebruch.md`); die Inventurdaten zeigen in fichtendominierten Beständen keinen Unterschied ab 10 % Laubholz [thuenen-2026-bwi-rohdaten-api].
+- **Buche an Südhängen.** Als Schadort beschrieben [thierfelder-2020-extremjahre-laubwald, S. 10], in der Inventur nicht nachweisbar; dort trägt die Neigung [thuenen-2026-bwi-rohdaten-api].
 
 ## Bedeutung für Waldbesitzer
 
@@ -167,12 +195,18 @@ Das Ereignismodul kennt schon `kontext.vernaesst`, `randlage`, `exposition: 'sue
 - **Spätfrost:** Ereignisse bei Grad-3- und Grad-4-Arten in der Verjüngung nur in Kaltluftlagen (TPI Tal, Unterhang oder Ebene) und auf Kahlflächen über 0,5 ha voll wirksam; unter Schirm ab 20 % Kronenschluss und am Hang mit Kaltluftabfluss stark gemindert (Schwellen belegt [lwf-2022-merkblatt-31-spaetfrost, S. 3]; Häufigkeit und Schadanteil Spielannahme).
 - **Ernte:** Verfahrenswahl nach mittlerer Bestandsneigung mit den Schwellen aus `verfahren-ernte.json`; Gassen nur in Falllinie (belegt).
 
-**Wo Zahlen fehlen:** Stärke des Einstrahlungs- und Randeffekts beim Buchdrucker; Stärke des Expositions- und Hangpositionseffekts bei der Buchen-Dürre; Spätfrost-Temperaturdifferenzen und -Häufigkeit je Lage; Hauptwindrichtung und Topex-Wirkung bei Thüringer Stürmen; Erosionsraten auf Gassen.
+**Wo Zahlen fehlen:** Stärke des Randeffekts beim Buchdrucker; Spätfrost-Temperaturdifferenzen und -Häufigkeit je Lage; Hauptwindrichtung und Topex-Wirkung bei Thüringer Stürmen; Erosionsraten auf Gassen.
+
+**Neue Anhaltspunkte (23.12.2026).** Vorschläge, der Code ist unverändert:
+
+- **Luv-Topex:** In einer 1°-Kachel über West- und Mittelthüringen liegt der Median bei 4,2 Grad (5- bis 95-%-Quantil −5,0 bis 24,5), ab 500 m bei 6,9 Grad (eigene Rechnung aus [copernicus-2021-dem-glo30, Kachel N50 E010]). Damit gibt es einen festen Bezugswert statt des Reviermedians. Mit der Steigung 0,05 je Grad stoßen rund 12 % der Fläche an die Kappung 0,5–2, mit 0,062 rund 17 %. Die Inventurdaten geben für eine starke Reliefwirkung beim Sturm keinen Beleg; die Steigung eher senken als erhöhen.
+- **Buchdrucker:** Zuschläge von 0,2–0,3 für Besonnung und Kuppe passen in der Größenordnung zu den Chancenverhältnissen 1,2–1,9 (Südhang) und 1,5 (Kamm, sechs Länder; in Thüringen allein nicht bestätigt).
+- **Dürre an Buche:** Neigung statt Exposition und Kuppe als tragende Größe prüfen.
 
 ## Offene Fragen
 
-- Für Kyrill (2007) und Friederike (2018) fehlt eine frei lesbare Auswertung nach Relief; der Kyrill-Analysebericht von ThüringenForst (Clasen et al. 2008) ist nicht frei zugänglich.
-- Wertespannen der Topex-Größen im Lothar-Modell: Auch die englische Fassung (Schmidt et al. 2010) nennt sie nicht; sie wären nur aus den Inventurdaten zu berechnen.
+- Für die einzelnen Stürme Kyrill (2007) und Friederike (2018) fehlt eine Auswertung nach Relief, und ihre Hauptwindrichtung in Thüringen ist nicht belegt; der Kyrill-Analysebericht von ThüringenForst (Clasen et al. 2008) ist nicht frei zugänglich.
+- Wertespannen der Topex-Größen im Lothar-Modell: Auch die englische Fassung (Schmidt et al. 2010) nennt sie nicht; sie wären nur aus den Inventurdaten zu berechnen. Für Thüringen liegt eine eigene Verteilung vor (siehe oben).
 - Buchdrucker: Overbeck und Schmidt 2012, Stadelmann et al. 2013 (beide Arbeiten) und Mezei et al. 2014 sind gelesen (siehe oben). Der Artikel von Kautz et al. 2013 zum „Sonneneffekt“ an Rändern fehlt weiter.
 - Dürre: Obladen et al. 2021 ist gelesen, wertet aber nicht nach Relief aus, sondern nach Standort (Tongehalt) und Baumart: 2018 starben von den beprobten Fichten in Spessart und Haßbergen rund die Hälfte, von den Buchen am tonreichsten Standort rund 7 % [obladen-2021-mortalitaet-duerre, Abstract]. Eine Hainich-Auswertung nach Relief wurde nicht gefunden.
 - Spätfrost: keine Messwerte zur Abkühlung in Mulden gegenüber Hängen unter Wald gefunden.
