@@ -233,7 +233,7 @@ Vorschläge für `simulation/wild/annahmen.json` und `FEHLENDE-PARAMETER.md`; Ke
 - **Lücke 1.** Bleibt offen. Die Frühjahrsbestände der Landesjagdbezirke (`vb-th-fruehjahrsbestand-ljb-*`) sind Planungsgrößen ohne Flächenangabe. Ergebnisse des Göttinger Fotofallen-Monitorings sind nicht veröffentlicht [uni-goettingen-2026-schalenwildmonitoring-thueringer-wald].
 - **Lücke 17.** Die Landesregierung nennt zwei lange Schneewinter als Mitursache für den Anstieg 2007–2010 [tlt-2011-drs-5-3172-verbissinventur-2010, S. 2]. Das stützt die Richtung von `sa-winterfaktor-streng`, liefert aber keine Zahl.
 - **Spielmechanik.** Nach dem Wegfall des Gutachtens 2026 fehlt der Spielerin eine amtliche Rückmeldung zum Wildeinfluss. Das Spiel könnte deshalb eine eigene Verbissaufnahme als kostenpflichtige Handlung anbieten, die das Kreisgutachten ersetzt.
-- **Plausibilitätsprüfung.** Der amtliche Terminaltriebverbiss der BWI an ungeschützter Buche (11,1 %) liegt nahe der eigenen ungewichteten Rohdatenauswertung (11,9 %, `wi-bwi2022-leittriebverbiss-th-*`). Bei Eiche liegt er darunter (23,0 gegen 30,5 %; `vb-th-bwi2022-terminal-ungeschuetzt-*`).
+- **Plausibilitätsprüfung.** Der amtliche Terminaltriebverbiss der BWI an ungeschützter Buche (11,1 %) und Eiche (23,0 %; `vb-th-bwi2022-terminal-ungeschuetzt-*`) stimmt mit der eigenen Rohdatenauswertung überein (`wi-bwi2022-leittriebverbiss-th-*`), wenn jede Pflanze mit der Fläche ihres Probekreises gewichtet wird. Ungewichtet ergaben sich 11,9 und 30,5 %.
 
 ## Wolf und Luchs: neuere Befunde zum Verbiss
 

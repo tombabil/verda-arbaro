@@ -929,7 +929,7 @@ Kalibrierung: zwei Läufe mit `--stand3` byte-gleich; ein Lauf ohne `--stand3` e
 
 ## 14. Wildkopplung 2 (2026-12-20)
 
-Die schwache Wirkung von Zaun und Jagd (13.1) ist im Wildmodul neu gefasst (`../wild/PRUEFBERICHT.md`, Abschnitt 8; `../wild/KOPPLUNG.md`, Punkt 4). Am Kern ist nur ein Kommentar geändert (`verjuengungReferenzAesung`): Die Bezugsgröße bleibt die Gleichgewichtsschicht des Standorts; das Wildmodul zieht sie von der gemessenen Pflanzenzahl in Äserhöhe ab (BWI 2022 Thüringen: 5 043 Pflanzen 20–130 cm je ha, Kern im Gleichgewicht 142), um die Pflanzen zu schätzen, die die Schicht nicht führt. Koeffizienten, Rechnung und Fingerabdruck des Kerns unverändert; 57/57 Tests.
+Die schwache Wirkung von Zaun und Jagd (13.1) ist im Wildmodul neu gefasst (`../wild/PRUEFBERICHT.md`, Abschnitt 8; `../wild/KOPPLUNG.md`, Punkt 4). Am Kern ist nur ein Kommentar geändert (`verjuengungReferenzAesung`): Die Bezugsgröße bleibt die Gleichgewichtsschicht des Standorts; das Wildmodul zieht sie von der gemessenen Pflanzenzahl in Äserhöhe ab (BWI 2022 Thüringen: 5 043 Pflanzen 20–130 cm je ha, seit 23.12.2026 berichtigt auf 8 106, Kern im Gleichgewicht 142), um die Pflanzen zu schätzen, die die Schicht nicht führt. Koeffizienten, Rechnung und Fingerabdruck des Kerns unverändert; 57/57 Tests.
 
 Befunde für den Kern aus den gekoppelten Läufen:
 
@@ -1062,7 +1062,7 @@ Neuer Test 11b: Tanne bei 5 % Licht, ab 26 cm in 20 Jahren 1,26 m, zwischen Flä
 
 Das Klassenmodell der Schicht verschmiert die Höhen: Bei gleicher Einzelpflanzen-Rechnung liegt die mittlere Höhe der Klassen nach 20 Jahren um 0,4–0,7 m höher (Tanne 3 %: 1,48 statt 1,10 m Endhöhe), weil der Aufstieg ein Anteil je Jahr ist. Das ist eine Eigenschaft der Klassenform und unverändert.
 
-Höhenverteilung gegen die BWI-Verjüngungsaufnahme 2022 (Anteile 20–50 / 50–130 / über 130 cm bis 4,9 cm BHD; `kk-verjuengung-anteil-ueber-130cm-*`). Kern: Gleichgewicht der Schicht je Art ohne Wild, Klassen 0,1–0,5 / 0,5–1,3 / 1,3–6 m:
+Höhenverteilung gegen die BWI-Verjüngungsaufnahme 2022 (Spalte BWI überholt, siehe 23.1; Anteile 20–50 / 50–130 / über 130 cm bis 4,9 cm BHD; `kk-verjuengung-anteil-ueber-130cm-*`). Kern: Gleichgewicht der Schicht je Art ohne Wild, Klassen 0,1–0,5 / 0,5–1,3 / 1,3–6 m:
 
 | Art | BWI | Kern 5 % Licht | Kern 10 % Licht |
 |---|---|---|---|
@@ -1760,9 +1760,65 @@ Geschlossene Zellen werden gemerkt, solange kein deckender Baum fehlt; Nachbarb�
 ### 22.6 Offen
 
 - In Lücken stehen im fünften Jahr 22 % der Pflanzen über 1,3 m, im Bayerischen Wald auf den meisten Flächen keine. Die Höhenklassen verschmieren den Aufstieg.
-- Trockenjahre, Brombeere und Reitgras wirken nicht auf die Ansamung am Ort.
+- Trockenjahre und Reitgras wirken nicht auf die Ansamung am Ort, Brombeere nur auf Angabe (23.2).
 - Die Streuung zwischen Flächen (Vorausverjüngung, Mast) fehlt.
 
 ### 22.7 Tests
 
 Kern 102 Prüfungen, 102 bestanden (neu 6 in `verjuengungsraster.test.js`).
+
+## 23. Prüfwerte der Bundeswaldinventur, Brombeere, Birkenabstand (2026-12-23)
+
+Ohne neue Angaben am Standort rechnet der Kern wie zuvor. Eichungen (Ansamung, Einwuchs, Höhenfaktor) hängen nicht an der berichtigten Klasse 20–50 cm und sind unverändert.
+
+### 23.1 Berichtigte Prüfwerte
+
+Pflanzen von 20–50 cm waren in der Auswertung immer mit 2 m Kreisradius hochgerechnet (`../wild/PRUEFBERICHT.md`, Abschnitt 20). Höhenverteilung 20–50 / 50–130 / über 130 cm:
+
+| Art | alt | neu | Kern 5 % Licht | Kern 10 % Licht |
+|---|---|---|---|---|
+| Buche | 0,20 / 0,38 / 0,42 | 0,35 / 0,31 / 0,34 | 0,24 / 0,22 / 0,54 | 0,21 / 0,20 / 0,60 |
+| Fichte | 0,31 / 0,46 / 0,23 | 0,50 / 0,33 / 0,17 | 0,43 / 0,27 / 0,30 | 0,28 / 0,23 / 0,49 |
+| Edellaubholz | 0,45 / 0,37 / 0,18 | 0,70 / 0,20 / 0,10 | 0,43 / 0,27 / 0,30 | 0,28 / 0,23 / 0,49 |
+| Eiche | 0,60 / 0,31 / 0,09 | 0,81 / 0,14 / 0,04 | 0,77 / 0,18 / 0,05 | 0,52 / 0,27 / 0,21 |
+| Tanne, ungezäunt | 0,48 / 0,32 / 0,20 | 0,64 / 0,22 / 0,14 | 0,32 / 0,24 / 0,43 | 0,27 / 0,23 / 0,50 |
+
+Die Aussage „dem Kern fehlen Pflanzen in 50–130 cm“ (15.5) gilt nicht mehr allgemein; es fehlen vor allem kleine Pflanzen, wie nach 13.1 zu erwarten. Bei 5 % Licht passt die Eiche jetzt gut, Buche, Tanne und Edellaub bleiben zu hoch verteilt.
+
+Lücke 0,1 ha, Buche und Fichte, ohne Wild, fünf Zufallsreihen, gegen Thüringer Punkte, deren Grundfläche binnen zehn Jahren auf 0–4 (offen) oder 8–12 m²/ha (licht) fiel (`vlf-bwi-th-*`):
+
+| Pflanzen je ha | Modell Jahr 5 | Modell Jahr 10 | offen 2012 / 2022 | licht 2012 / 2022 |
+|---|---|---|---|---|
+| ab 20 cm | 3.688 | 6.237 | 14.059 / 7.343 | 11.468 / 10.695 |
+| ab 50 cm | 2.093 | 4.655 | 10.948 / 4.656 | 6.551 / 6.582 |
+| über 130 cm | 665 | 2.666 | 5.619 / 1.787 | 4.291 / 3.027 |
+| Anteil über 130 cm | 18 % | 43 % | 40 / 24 % | 37 / 28 % |
+
+Die Lücke liegt am unteren Rand. Nach zehn Jahren bleibt sie ab 20 und ab 50 cm unter allen vier Mitteln, aber über der Untergrenze des 95-%-Bereichs der offenen Punkte von 2022 (5.013 und 3.159). Alter und Größe der Öffnungen sind in der Inventur unbekannt, Pflanzungen sind enthalten; nachkalibriert wurde deshalb nichts. Vorher galt für ab 20 cm eine Spanne bis hinunter zu 5.799, in die das Modell noch passte.
+
+Streuung: Ohne Pflanze ab 20 cm waren 2012 / 2022 15 / 49 % der offenen und 21 / 36 % der lichten Punkte. Ein Probepunkt ist mit 2 m Radius viel kleiner als ein Flecken, die Anteile sind deshalb eine Obergrenze für leere Flecken. Das Modell kennt keine leeren Lücken.
+
+### 23.2 Brombeere
+
+`standort.brombeerDeckung` mindert die Ansamung in der Öffnung um exp(−k · Deckung), k 1,84 im ersten und 0,89 ab dem fünften Jahr (`sa-raster-adlerfarn`, `vlf-brombeere-*`). Gemessen ist das an Traubeneiche, für Buche übertragen. Buche und Eiche, fünf Reihen, Pflanzen je ha ab 10 cm nach zehn Jahren:
+
+| Deckung | Lücke 0,1 ha: Eiche / Buche | Freifläche: Eiche / Buche |
+|---|---|---|
+| ohne Angabe | 2.662 / 3.807 | 2.749 / 3.851 |
+| 25 % | 2.382 / 3.380 | 2.464 / 3.426 |
+| 50 % | 2.156 / 3.035 | 2.233 / 3.080 |
+| 80 % | 1.941 / 2.706 | 2.012 / 2.750 |
+
+Die Vorausverjüngung bleibt ohne Abzug, deshalb sinkt die Zahl weniger als der Faktor. Aus Licht, Standort und Zeit wird die Deckung nicht abgeleitet: Es gibt nur den Verlauf eines Versuchsortes, und die übliche Begleitvegetation steckt schon in den Dichten der Sturmflächen.
+
+### 23.3 Birkenabstand aus der Karte
+
+`samenbaumAbstand: { birke: 'umgebung' }` misst je Zelle des Fleckens bis zum nächsten Baum der Gruppe `aln` ab 10 m Höhe in allen Beständen der Karte. Grenzen: Die Gruppe enthält auch Erle, Weide, Aspe und Eberesche; Birken in Hecken und außerhalb der Karte fehlen. Beides lässt eher zu viele Birken zu. Wirkung auf die Pioniere der Freifläche nach zehn Jahren: 1.175 je ha nah, 1.004 bei 100 m, 959 bei 150 m, 870 über 200 m.
+
+### 23.4 Rechenzeit
+
+Reine Zeit der Verjüngung am Ort je Spieljahr, Prüfbetrieb wie in 22.5, fünf Durchgänge im Wechsel auf einem mitbenutzten Rechner, Median (Spanne): alt 87 ms (81–94), neu 83 ms (80–88), neu mit Brombeere und Birkenabstand in allen Beständen 88 ms (79–95). Kein Unterschied über das Rauschen hinaus.
+
+### 23.5 Tests
+
+Kern 104 Prüfungen, 104 bestanden (neu 2 in `verjuengungsraster.test.js`; die Prüfung der Lücke von 0,1 ha enthält jetzt die Werte der Inventur).

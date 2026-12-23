@@ -52,7 +52,7 @@ function offen(teile) {
   const F = o.reduce((s, t) => s + t.flaeche, 0);
   const m = (f) => o.reduce((s, t) => s + t.flaeche * f(t), 0) / F;
   const n = m((t) => t.n);
-  return { flaeche: F, n, hoehe: m((t) => t.n * t.hoehe) / n, licht: m((t) => t.licht), ueber13: m((t) => t.klassen.slice(2).reduce((s, x) => s + x, 0)), n1: m((t) => t.klassen.slice(1).reduce((s, x) => s + x, 0)), art: (a) => m((t) => t.arten[a]?.n ?? 0) };
+  return { flaeche: F, n, hoehe: m((t) => t.n * t.hoehe) / n, licht: m((t) => t.licht), ueber13: m((t) => t.klassen.slice(2).reduce((s, x) => s + x, 0)), n1: m((t) => t.klassen.slice(1).reduce((s, x) => s + x, 0)), art: (a) => m((t) => t.arten[a]?.n ?? 0), ab: (h) => m((t) => S.pflanzenAb(t, h).n) };
 }
 
 const mittel = (xs) => xs.reduce((s, x) => s + x, 0) / xs.length;
@@ -87,6 +87,19 @@ test('Lücke von 0,1 ha im Buchen-Fichten-Bestand: Dichte und Höhe nach 1, 3, 5
   assert.ok(m(2, (o) => o.ueber13 / o.n) < 0.2, 'nach fünf Jahren sind die meisten unter 1,3 m');
   innen(m(3, (o) => o.n), 2000, 12000, 'Dichte Jahr 10');
   innen(m(3, (o) => o.hoehe), 1, 2.5, 'Höhe Jahr 10');
+  // Bundeswaldinventur Thüringen: Punkte, die in höchstens zehn Jahren geöffnet oder aufgelichtet wurden (vlf-bwi-th-*).
+  // Ihr Alter ist unbekannt. Die Lücke bleibt am unteren Rand: nach zehn Jahren unter den vier Mitteln ab 20 und ab 50 cm,
+  // aber über der Untergrenze des 95-%-Bereichs der Punkte von 2022 (Anmerkung der Kennzahlen; PRUEFBERICHT 23).
+  const bwi = (h) => ['offen', 'licht'].flatMap((o) => [2012, 2022].map((j) => wert(`vlf-bwi-th-${o}-ab${h}-${j}`).wert));
+  const modell = (h) => [2, 3].map((i) => m(i, (o) => o.ab(h / 100)));
+  for (const [h, unten] of [[20, 5013], [50, 3159], [130, 1196]]) {
+    const [j5, j10] = modell(h);
+    assert.ok(wert(`vlf-bwi-th-offen-ab${h}-2022`).anmerkung.includes(unten.toLocaleString('de-DE')));
+    assert.ok(j5 < Math.max(...bwi(h)) && j10 > unten, `ab ${h} cm: ${j5} und ${j10} gegen ${bwi(h)}`);
+  }
+  // Anteil über 1,3 m an den Pflanzen ab 20 cm: Der Bereich der Inventur liegt zwischen fünftem und zehntem Jahr
+  const anteil = bwi(130).map((x, i) => x / bwi(20)[i]);
+  assert.ok(modell(130)[0] / modell(20)[0] < Math.max(...anteil) && modell(130)[1] / modell(20)[1] > Math.min(...anteil));
 });
 
 test('Freifläche von 1 ha mit Samenbäumen in der Nähe: Dichte, Pioniere und Einwuchs', () => {
@@ -508,4 +521,61 @@ test('Pflanzung auf der Freifläche: Überleben wie ohne Raster; was fehlt, ist 
   };
   const [ohne, mit] = [lauf({}), lauf(AN)];
   innen(mit / ohne, 1 - 1e-3, 1 + 1e-3, 'Eichen einschließlich Einwuchs');
+});
+
+test('Brombeere: Faktor der Eiche wie gemessen, Buche übertragen, andere Arten und fehlende Angabe ohne Wirkung', () => {
+  const frueh = wert('vlf-brombeere-eiche-dichte-frueh').wert;
+  const spaet = wert('vlf-brombeere-eiche-dichte-spaet').wert;
+  const [d1, d5] = ['j1', 'j5'].map((j) => wert(`vlf-brombeere-deckung-${j}`).wert / 100);
+  // Mit der Deckung des Versuchs genau dessen Faktoren im 1. und im 5. Jahr
+  assert.ok(Math.abs(S.brombeerfaktor('eiche', d5, 1) - Math.exp(frueh * d1)) < 1e-12);
+  assert.ok(Math.abs(S.brombeerfaktor('eiche', d5, 5) - Math.exp(spaet * d5)) < 1e-12);
+  assert.equal(S.brombeerfaktor('eiche', d5, 9), S.brombeerfaktor('eiche', d5, 5));
+  assert.equal(S.brombeerfaktor('buche', d5, 5), S.brombeerfaktor('eiche', d5, 5));
+  for (const a of ['alh', 'aln', 'fichte', 'tanne']) assert.equal(S.brombeerfaktor(a, 1, 5), 1);
+  const lauf = (standort) => {
+    const { b, zufall } = mischbestand(1, standort);
+    raeume(b);
+    return offen(laufe(b, zufall, 5).je[4]);
+  };
+  const [ohne, mit] = [lauf({}), lauf({ brombeerDeckung: 0.8 })];
+  assert.equal(lauf({ brombeerDeckung: 0 }).n, ohne.n);
+  innen(mit.art('buche') / ohne.art('buche'), 0.5, 0.9, 'Buche mit 80 % Brombeere, Vorausverjüngung bleibt');
+  assert.ok(Math.abs(mit.art('aln') / ohne.art('aln') - 1) < 0.02);
+});
+
+test('Birkenabstand aus der Karte: Stufe je Zelle, unbekanntes Land außerhalb der Umrisse zählt höchstens bis zum Rand', () => {
+  const spalten = 100;
+  /** Bestand als Rechteck in Zellen von 10 m auf einer Karte von 1 km × 1 km. */
+  const rechteck = (x0, y0, x1, y1, baeume, standort = {}) => {
+    const zellen = [];
+    for (let y = y0; y < y1; y++) for (let x = x0; x < x1; x++) zellen.push(y * spalten + x);
+    const b = S.erzeugeBestand({ flaeche: zellen.length / 100, standort: { hoehenstufe: 'submontan', ...standort } });
+    for (const [x, y, art] of baeume) S.pflanzeBaum(b, { art, bhd: 30, hoehe: 25, x, y });
+    return S.setzeUmriss(b, { x0: 0, y0: 0, seite: 10, spalten, zellen, gewicht: zellen.map(() => 100), karte: 'k' });
+  };
+  // offener Bestand in der Kartenmitte (500–510 m), Birke im Nachbarbestand östlich; vier Eckbestände spannen die Karte auf
+  const pioniere = (birkeX, standort, ecken = true) => {
+    const schirm = [];
+    for (let x = 452.5; x < 550; x += 5) for (let y = 452.5; y < 550; y += 5) schirm.push([x, y, 'buche']);
+    const b = rechteck(45, 45, 55, 55, schirm, standort);
+    const nachbar = rechteck(55, 45, 95, 55, birkeX ? [[birkeX, 505, 'aln']] : [[900, 505, 'buche']]);
+    const rand = ecken ? [rechteck(0, 0, 1, 1, []), rechteck(99, 99, 100, 100, [])] : [];
+    const alle = [b, nachbar, ...rand];
+    const zufall = S.erzeugeZufall(1);
+    S.schritt(b, 1, zufall, { ...AN, umgebung: S.baumumgebung(alle) });
+    S.entnehme(b, new Set(b.baeume.filter((x) => Math.hypot(x.x - 505, x.y - 505) <= 18).map((x) => x.id)));
+    for (let j = 2; j <= 6; j++) S.schritt(b, j, zufall, { ...AN, umgebung: S.baumumgebung(alle) });
+    return offen(S.verjuengungAmOrt(b).teile).art('aln');
+  };
+  const U = { samenbaumAbstand: { birke: 'umgebung' } };
+  const fest = (birke) => pioniere(null, { samenbaumAbstand: { birke } });
+  const gleich = (x, y, text) => assert.ok(Math.abs(x / y - 1) < 1e-9, `${text}: ${x} gegen ${y}`);
+  gleich(pioniere(null, U), fest(300), 'keine Birke auf der Karte, Rand weit weg');
+  gleich(pioniere(660, U), fest(150), 'Birke in 135–175 m');
+  gleich(pioniere(null, U, false), fest(0), 'Rand aller Umrisse in unter 60 m: unbekannt gilt als nah');
+  innen(pioniere(565, U) / fest(0), 0.6, 1, 'Birke am Rand der ersten Stufe: Mittel über die Zellen');
+  assert.ok(fest(0) > fest(100) && fest(100) > fest(150) && fest(150) > fest(300));
+  // ohne Karte bleibt die Birke nah
+  gleich(S.pionierAnsamung(U).summe, S.pionierAnsamung({}).summe, 'ohne Umgebung');
 });

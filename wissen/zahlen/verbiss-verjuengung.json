@@ -5992,122 +5992,122 @@
   {
     "id": "vb-lf-bwi-offen-dicht-alle-2012",
     "groesse": "Leittriebverbiss 20–130 cm auf offenen Punkten (0–4 m²/ha) im Verhältnis zu geschlossenen (ab 20 m²/ha), alle Arten",
-    "wert": 0.88,
+    "wert": 0.91,
     "einheit": "Verhältnis",
     "bezugsjahr": 2012,
     "geltung": "Thüringen und fünf Nachbarländer",
     "quelle": "thuenen-2026-bwi-rohdaten-api",
     "fundstelle": "eigene Auswertung, Tabellen plot, tree, regeneration",
     "status": "schaetzung",
-    "anmerkung": "95-%-Bereich 0,72–1,04; geschichtet nach Land und Größenklasse; ohne Zaun; Wildarten nicht getrennt, keine benachbarten Paare"
+    "anmerkung": "95-%-Bereich 0,70–1,13; geschichtet nach Land und Größenklasse; ohne Zaun; Wildarten nicht getrennt, keine benachbarten Paare; jede Pflanze mit der Fläche ihres Probekreises gewichtet (ungewichtet 0,88, 0,72–1,04)"
   },
   {
     "id": "vb-lf-bwi-offen-dicht-alle-2022",
     "groesse": "Leittriebverbiss 20–130 cm auf offenen Punkten (0–4 m²/ha) im Verhältnis zu geschlossenen (ab 20 m²/ha), alle Arten",
-    "wert": 1.09,
+    "wert": 1.11,
     "einheit": "Verhältnis",
     "bezugsjahr": 2022,
     "geltung": "Thüringen und fünf Nachbarländer",
     "quelle": "thuenen-2026-bwi-rohdaten-api",
     "fundstelle": "eigene Auswertung, Tabellen plot, tree, regeneration",
     "status": "schaetzung",
-    "anmerkung": "95-%-Bereich 0,97–1,22; geschichtet nach Land und Größenklasse; ohne Zaun; Wildarten nicht getrennt, keine benachbarten Paare"
+    "anmerkung": "95-%-Bereich 0,95–1,27; geschichtet nach Land und Größenklasse; ohne Zaun; Wildarten nicht getrennt, keine benachbarten Paare; jede Pflanze mit der Fläche ihres Probekreises gewichtet (ungewichtet 1,09, 0,97–1,22)"
   },
   {
     "id": "vb-lf-bwi-offen-dicht-buche-2012",
     "groesse": "Leittriebverbiss 20–130 cm auf offenen Punkten (0–4 m²/ha) im Verhältnis zu geschlossenen (ab 20 m²/ha), Buche",
-    "wert": 1.4,
+    "wert": 1.27,
     "einheit": "Verhältnis",
     "bezugsjahr": 2012,
     "geltung": "Thüringen und fünf Nachbarländer",
     "quelle": "thuenen-2026-bwi-rohdaten-api",
     "fundstelle": "eigene Auswertung, Tabellen plot, tree, regeneration",
     "status": "schaetzung",
-    "anmerkung": "95-%-Bereich 0,81–2,12; geschichtet nach Land und Größenklasse; ohne Zaun; Wildarten nicht getrennt, keine benachbarten Paare"
+    "anmerkung": "95-%-Bereich 0,73–1,99; geschichtet nach Land und Größenklasse; ohne Zaun; Wildarten nicht getrennt, keine benachbarten Paare; jede Pflanze mit der Fläche ihres Probekreises gewichtet (ungewichtet 1,4, 0,81–2,12)"
   },
   {
     "id": "vb-lf-bwi-offen-dicht-buche-2022",
     "groesse": "Leittriebverbiss 20–130 cm auf offenen Punkten (0–4 m²/ha) im Verhältnis zu geschlossenen (ab 20 m²/ha), Buche",
-    "wert": 1.28,
+    "wert": 1.21,
     "einheit": "Verhältnis",
     "bezugsjahr": 2022,
     "geltung": "Thüringen und fünf Nachbarländer",
     "quelle": "thuenen-2026-bwi-rohdaten-api",
     "fundstelle": "eigene Auswertung, Tabellen plot, tree, regeneration",
     "status": "schaetzung",
-    "anmerkung": "95-%-Bereich 0,80–1,71; geschichtet nach Land und Größenklasse; ohne Zaun; Wildarten nicht getrennt, keine benachbarten Paare"
+    "anmerkung": "95-%-Bereich 0,77–1,67; geschichtet nach Land und Größenklasse; ohne Zaun; Wildarten nicht getrennt, keine benachbarten Paare; jede Pflanze mit der Fläche ihres Probekreises gewichtet (ungewichtet 1,28, 0,80–1,71)"
   },
   {
     "id": "vb-lf-bwi-offen-dicht-edellaub-2012",
     "groesse": "Leittriebverbiss 20–130 cm auf offenen Punkten (0–4 m²/ha) im Verhältnis zu geschlossenen (ab 20 m²/ha), Edellaub",
-    "wert": 0.92,
+    "wert": 1.0,
     "einheit": "Verhältnis",
     "bezugsjahr": 2012,
     "geltung": "Thüringen und fünf Nachbarländer",
     "quelle": "thuenen-2026-bwi-rohdaten-api",
     "fundstelle": "eigene Auswertung, Tabellen plot, tree, regeneration",
     "status": "schaetzung",
-    "anmerkung": "95-%-Bereich 0,64–1,23; geschichtet nach Land und Größenklasse; ohne Zaun; Wildarten nicht getrennt, keine benachbarten Paare"
+    "anmerkung": "95-%-Bereich 0,64–1,42; geschichtet nach Land und Größenklasse; ohne Zaun; Wildarten nicht getrennt, keine benachbarten Paare; jede Pflanze mit der Fläche ihres Probekreises gewichtet (ungewichtet 0,92, 0,64–1,23)"
   },
   {
     "id": "vb-lf-bwi-offen-dicht-edellaub-2022",
     "groesse": "Leittriebverbiss 20–130 cm auf offenen Punkten (0–4 m²/ha) im Verhältnis zu geschlossenen (ab 20 m²/ha), Edellaub",
-    "wert": 1.29,
+    "wert": 1.24,
     "einheit": "Verhältnis",
     "bezugsjahr": 2022,
     "geltung": "Thüringen und fünf Nachbarländer",
     "quelle": "thuenen-2026-bwi-rohdaten-api",
     "fundstelle": "eigene Auswertung, Tabellen plot, tree, regeneration",
     "status": "schaetzung",
-    "anmerkung": "95-%-Bereich 1,07–1,50; geschichtet nach Land und Größenklasse; ohne Zaun; Wildarten nicht getrennt, keine benachbarten Paare"
+    "anmerkung": "95-%-Bereich 0,95–1,53; geschichtet nach Land und Größenklasse; ohne Zaun; Wildarten nicht getrennt, keine benachbarten Paare; jede Pflanze mit der Fläche ihres Probekreises gewichtet (ungewichtet 1,29, 1,07–1,50)"
   },
   {
     "id": "vb-lf-bwi-offen-dicht-eiche-2012",
     "groesse": "Leittriebverbiss 20–130 cm auf offenen Punkten (0–4 m²/ha) im Verhältnis zu geschlossenen (ab 20 m²/ha), Eiche",
-    "wert": 1.14,
+    "wert": 1.69,
     "einheit": "Verhältnis",
     "bezugsjahr": 2012,
     "geltung": "Thüringen und fünf Nachbarländer",
     "quelle": "thuenen-2026-bwi-rohdaten-api",
     "fundstelle": "eigene Auswertung, Tabellen plot, tree, regeneration",
     "status": "schaetzung",
-    "anmerkung": "95-%-Bereich 0,64–1,65; geschichtet nach Land und Größenklasse; ohne Zaun; Wildarten nicht getrennt, keine benachbarten Paare"
+    "anmerkung": "95-%-Bereich 0,84–2,53; geschichtet nach Land und Größenklasse; ohne Zaun; Wildarten nicht getrennt, keine benachbarten Paare; jede Pflanze mit der Fläche ihres Probekreises gewichtet (ungewichtet 1,14, 0,64–1,65)"
   },
   {
     "id": "vb-lf-bwi-offen-dicht-eiche-2022",
     "groesse": "Leittriebverbiss 20–130 cm auf offenen Punkten (0–4 m²/ha) im Verhältnis zu geschlossenen (ab 20 m²/ha), Eiche",
-    "wert": 1.17,
+    "wert": 1.14,
     "einheit": "Verhältnis",
     "bezugsjahr": 2022,
     "geltung": "Thüringen und fünf Nachbarländer",
     "quelle": "thuenen-2026-bwi-rohdaten-api",
     "fundstelle": "eigene Auswertung, Tabellen plot, tree, regeneration",
     "status": "schaetzung",
-    "anmerkung": "95-%-Bereich 0,91–1,45; geschichtet nach Land und Größenklasse; ohne Zaun; Wildarten nicht getrennt, keine benachbarten Paare"
+    "anmerkung": "95-%-Bereich 0,80–1,58; geschichtet nach Land und Größenklasse; ohne Zaun; Wildarten nicht getrennt, keine benachbarten Paare; jede Pflanze mit der Fläche ihres Probekreises gewichtet (ungewichtet 1,17, 0,91–1,45)"
   },
   {
     "id": "vb-lf-bwi-offen-dicht-kiefer-2012",
     "groesse": "Leittriebverbiss 20–130 cm auf offenen Punkten (0–4 m²/ha) im Verhältnis zu geschlossenen (ab 20 m²/ha), Kiefer",
-    "wert": 0.34,
+    "wert": 0.32,
     "einheit": "Verhältnis",
     "bezugsjahr": 2012,
     "geltung": "Thüringen und fünf Nachbarländer",
     "quelle": "thuenen-2026-bwi-rohdaten-api",
     "fundstelle": "eigene Auswertung, Tabellen plot, tree, regeneration",
     "status": "schaetzung",
-    "anmerkung": "95-%-Bereich 0,07–0,95; geschichtet nach Land und Größenklasse; ohne Zaun; Wildarten nicht getrennt, keine benachbarten Paare"
+    "anmerkung": "95-%-Bereich 0,05–0,89; geschichtet nach Land und Größenklasse; ohne Zaun; Wildarten nicht getrennt, keine benachbarten Paare; jede Pflanze mit der Fläche ihres Probekreises gewichtet (ungewichtet 0,34, 0,07–0,95)"
   },
   {
     "id": "vb-lf-bwi-offen-dicht-kiefer-2022",
     "groesse": "Leittriebverbiss 20–130 cm auf offenen Punkten (0–4 m²/ha) im Verhältnis zu geschlossenen (ab 20 m²/ha), Kiefer",
-    "wert": 0.74,
+    "wert": 0.68,
     "einheit": "Verhältnis",
     "bezugsjahr": 2022,
     "geltung": "Thüringen und fünf Nachbarländer",
     "quelle": "thuenen-2026-bwi-rohdaten-api",
     "fundstelle": "eigene Auswertung, Tabellen plot, tree, regeneration",
     "status": "schaetzung",
-    "anmerkung": "95-%-Bereich 0,37–1,31; geschichtet nach Land und Größenklasse; ohne Zaun; Wildarten nicht getrennt, keine benachbarten Paare"
+    "anmerkung": "95-%-Bereich 0,30–1,32; geschichtet nach Land und Größenklasse; ohne Zaun; Wildarten nicht getrennt, keine benachbarten Paare; jede Pflanze mit der Fläche ihres Probekreises gewichtet (ungewichtet 0,74, 0,37–1,31)"
   },
   {
     "id": "vb-lf-bwi-offen-dicht-sonstlaub-2012",
@@ -6119,19 +6119,19 @@
     "quelle": "thuenen-2026-bwi-rohdaten-api",
     "fundstelle": "eigene Auswertung, Tabellen plot, tree, regeneration",
     "status": "schaetzung",
-    "anmerkung": "95-%-Bereich 0,54–0,94; geschichtet nach Land und Größenklasse; ohne Zaun; Wildarten nicht getrennt, keine benachbarten Paare"
+    "anmerkung": "95-%-Bereich 0,49–1,01; geschichtet nach Land und Größenklasse; ohne Zaun; Wildarten nicht getrennt, keine benachbarten Paare; jede Pflanze mit der Fläche ihres Probekreises gewichtet (ungewichtet 0,74, 0,54–0,94)"
   },
   {
     "id": "vb-lf-bwi-offen-dicht-sonstlaub-2022",
     "groesse": "Leittriebverbiss 20–130 cm auf offenen Punkten (0–4 m²/ha) im Verhältnis zu geschlossenen (ab 20 m²/ha), sonstiges Laub",
-    "wert": 0.84,
+    "wert": 0.88,
     "einheit": "Verhältnis",
     "bezugsjahr": 2022,
     "geltung": "Thüringen und fünf Nachbarländer",
     "quelle": "thuenen-2026-bwi-rohdaten-api",
     "fundstelle": "eigene Auswertung, Tabellen plot, tree, regeneration",
     "status": "schaetzung",
-    "anmerkung": "95-%-Bereich 0,69–1,01; geschichtet nach Land und Größenklasse; ohne Zaun; Wildarten nicht getrennt, keine benachbarten Paare"
+    "anmerkung": "95-%-Bereich 0,71–1,05; geschichtet nach Land und Größenklasse; ohne Zaun; Wildarten nicht getrennt, keine benachbarten Paare; jede Pflanze mit der Fläche ihres Probekreises gewichtet (ungewichtet 0,84, 0,69–1,01)"
   },
   {
     "id": "vb-lf-laurent-buche-hoehe-j7",

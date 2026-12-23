@@ -474,61 +474,61 @@
  {
   "id": "kk-verjuengung-anteil-ueber-130cm-th-buche",
   "groesse": "Anteil der Pflanzen über 130 cm Höhe (bis 4,9 cm BHD) an den jungen Bäumen ab 20 cm, Buche, alle Traktecken",
-  "wert": 0.419,
+  "wert": 0.339,
   "einheit": "1",
   "bezugsjahr": 2022,
   "geltung": "Thüringen (BWI)",
   "quelle": "thuenen-2026-bwi-rohdaten-api",
   "fundstelle": "eigene Auswertung der Verjüngungsaufnahme 2022 (werkzeuge/kalibrierung/bwi_verjuengung.py), Anteil an den Pflanzen 20 cm Höhe bis 4,9 cm BHD",
   "status": "belegt",
-  "anmerkung": "20–50 / 50–130 / über 130 cm: 0,199 / 0,382 / 0,419; 2731 Pflanzen/ha; Prüfgröße der Höhenverteilung der Verjüngungsschicht"
+  "anmerkung": "20–50 / 50–130 / über 130 cm: 0,352 / 0,309 / 0,339; 3376 Pflanzen/ha; Prüfgröße der Höhenverteilung der Verjüngungsschicht. 20–50 cm mit dem aufgenommenen Radius hochgerechnet"
  },
  {
   "id": "kk-verjuengung-anteil-ueber-130cm-th-fichte",
   "groesse": "Anteil der Pflanzen über 130 cm Höhe (bis 4,9 cm BHD) an den jungen Bäumen ab 20 cm, Fichte, alle Traktecken",
-  "wert": 0.231,
+  "wert": 0.167,
   "einheit": "1",
   "bezugsjahr": 2022,
   "geltung": "Thüringen (BWI)",
   "quelle": "thuenen-2026-bwi-rohdaten-api",
   "fundstelle": "eigene Auswertung der Verjüngungsaufnahme 2022 (werkzeuge/kalibrierung/bwi_verjuengung.py), Anteil an den Pflanzen 20 cm Höhe bis 4,9 cm BHD",
   "status": "belegt",
-  "anmerkung": "20–50 / 50–130 / über 130 cm: 0,309 / 0,460 / 0,231; 1874 Pflanzen/ha; Prüfgröße der Höhenverteilung der Verjüngungsschicht"
+  "anmerkung": "20–50 / 50–130 / über 130 cm: 0,499 / 0,334 / 0,167; 2583 Pflanzen/ha; Prüfgröße der Höhenverteilung der Verjüngungsschicht. 20–50 cm mit dem aufgenommenen Radius hochgerechnet"
  },
  {
   "id": "kk-verjuengung-anteil-ueber-130cm-th-alh",
   "groesse": "Anteil der Pflanzen über 130 cm Höhe (bis 4,9 cm BHD) an den jungen Bäumen ab 20 cm, Edellaubholz (andere Laubbäume hoher Lebensdauer), alle Traktecken",
-  "wert": 0.183,
+  "wert": 0.1,
   "einheit": "1",
   "bezugsjahr": 2022,
   "geltung": "Thüringen (BWI)",
   "quelle": "thuenen-2026-bwi-rohdaten-api",
   "fundstelle": "eigene Auswertung der Verjüngungsaufnahme 2022 (werkzeuge/kalibrierung/bwi_verjuengung.py), Anteil an den Pflanzen 20 cm Höhe bis 4,9 cm BHD",
   "status": "belegt",
-  "anmerkung": "20–50 / 50–130 / über 130 cm: 0,449 / 0,368 / 0,183; 1635 Pflanzen/ha; Prüfgröße der Höhenverteilung der Verjüngungsschicht"
+  "anmerkung": "20–50 / 50–130 / über 130 cm: 0,701 / 0,199 / 0,100; 3015 Pflanzen/ha; Prüfgröße der Höhenverteilung der Verjüngungsschicht. 20–50 cm mit dem aufgenommenen Radius hochgerechnet"
  },
  {
   "id": "kk-verjuengung-anteil-ueber-130cm-th-eiche",
   "groesse": "Anteil der Pflanzen über 130 cm Höhe (bis 4,9 cm BHD) an den jungen Bäumen ab 20 cm, Eiche, alle Traktecken",
-  "wert": 0.091,
+  "wert": 0.042,
   "einheit": "1",
   "bezugsjahr": 2022,
   "geltung": "Thüringen (BWI)",
   "quelle": "thuenen-2026-bwi-rohdaten-api",
   "fundstelle": "eigene Auswertung der Verjüngungsaufnahme 2022 (werkzeuge/kalibrierung/bwi_verjuengung.py), Anteil an den Pflanzen 20 cm Höhe bis 4,9 cm BHD",
   "status": "belegt",
-  "anmerkung": "20–50 / 50–130 / über 130 cm: 0,600 / 0,309 / 0,091; 165 Pflanzen/ha; Prüfgröße der Höhenverteilung der Verjüngungsschicht"
+  "anmerkung": "20–50 / 50–130 / über 130 cm: 0,814 / 0,144 / 0,042; 355 Pflanzen/ha; Prüfgröße der Höhenverteilung der Verjüngungsschicht. 20–50 cm mit dem aufgenommenen Radius hochgerechnet"
  },
  {
   "id": "kk-verjuengung-anteil-ueber-130cm-6l-tanne-ungezaeunt",
   "groesse": "Anteil der Pflanzen über 130 cm Höhe (bis 4,9 cm BHD) an den jungen Bäumen ab 20 cm, Weißtanne, ungezäunte Traktecken",
-  "wert": 0.2,
+  "wert": 0.141,
   "einheit": "1",
   "bezugsjahr": 2022,
   "geltung": "Thüringen, Sachsen, Bayern, Sachsen-Anhalt, Hessen, Niedersachsen (BWI)",
   "quelle": "thuenen-2026-bwi-rohdaten-api",
   "fundstelle": "eigene Auswertung der Verjüngungsaufnahme 2022 (werkzeuge/kalibrierung/bwi_verjuengung.py), Anteil an den Pflanzen 20 cm Höhe bis 4,9 cm BHD, Thüringen und Nachbarländer zusammen",
   "status": "belegt",
-  "anmerkung": "20–50 / 50–130 / über 130 cm: 0,483 / 0,317 / 0,200 (29 / 19 / 12 Pflanzen/ha); gezäunt 0,374 / 0,396 / 0,230 (52 / 55 / 32 Pflanzen/ha, 855 gezäunte Traktecken)"
+  "anmerkung": "20–50 / 50–130 / über 130 cm: 0,635 / 0,224 / 0,141 (54 / 19 / 12 Pflanzen/ha); gezäunt 0,453 / 0,346 / 0,201 (72 / 55 / 32 Pflanzen/ha, 855 gezäunte Traktecken). 20–50 cm mit dem aufgenommenen Radius hochgerechnet"
  }
 ]

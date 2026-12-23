@@ -173,8 +173,8 @@
   "wert": {
    "eberesche_reichweite_m": 100
   },
-  "regel": "Birke, Weide, Aspe und Eberesche (Gruppe aln) kommen in der Öffnung mit eigener Zehnjahressumme, montan mit den Thüringer Werten, sonst mit denen der Lotharflächen, jeweils mal Licht/100. Birke: voll bis 60 m Abstand zum Samenbaum (standort.samenbaumAbstand.birke), 0,44 bis 120 m, 0,29 bis 200 m, darüber 0. Eberesche: voll bis 100 m, darüber 0. Weide und Aspe unabhängig vom Abstand. Ohne Angabe gelten Samenbäume als nah.",
-  "begruendung": "Dichten aus vlf-lothar-*-10j und vlf-kyrill-thw-*-8j; Birke nach Leder 2009 und wt-birke-anflug-reichweite, Weide nach Tiebel u. a. 2020 (Samenregen unabhängig vom Abstand); für Aspe wird dasselbe angenommen. 100 m für die Eberesche nennt ein Vortrag der TU Dresden als größte Flugweite über Vögel. Die Abnahme mit dem Licht ist nicht beziffert; proportional ist die einfachste Form.",
+  "regel": "Birke, Weide, Aspe und Eberesche (Gruppe aln) kommen in der Öffnung mit eigener Zehnjahressumme, montan mit den Thüringer Werten, sonst mit denen der Lotharflächen, jeweils mal Licht/100. Birke: voll bis 60 m Abstand zum Samenbaum (standort.samenbaumAbstand.birke), 0,44 bis 120 m, 0,29 bis 200 m, darüber 0. Eberesche: voll bis 100 m, darüber 0. Weide und Aspe unabhängig vom Abstand. Ohne Angabe gelten Samenbäume als nah. Mit standort.samenbaumAbstand.birke = 'umgebung' misst der Kern den Abstand selbst: je Zelle des Fleckens zum nächsten Baum der Gruppe aln ab 10 m Höhe in den Beständen derselben Karte, höchstens aber bis zum Rand aller Umrisse; der Flecken bekommt das Mittel der Stufen. Steht oder stand die Gruppe aln im Bestand selbst, gilt die Birke weiter als nah.",
+  "begruendung": "Dichten aus vlf-lothar-*-10j und vlf-kyrill-thw-*-8j; Birke nach Leder 2009 und wt-birke-anflug-reichweite, Weide nach Tiebel u. a. 2020 (Samenregen unabhängig vom Abstand); für Aspe wird dasselbe angenommen. 100 m für die Eberesche nennt ein Vortrag der TU Dresden als größte Flugweite über Vögel. Die Abnahme mit dem Licht ist nicht beziffert; proportional ist die einfachste Form. Der gemessene Abstand ist eine freiwillige Angabe: Die Gruppe aln enthält auch Erle, Weide, Aspe und Eberesche, ihr nächster Baum ist also höchstens so weit weg wie die nächste Birke; Birken in Hecken und außerhalb der Karte kennt der Kern nicht. Beides lässt eher zu viele Birken zu als zu wenige.",
   "status": "spielannahme"
  },
  {
@@ -189,9 +189,10 @@
  },
  {
   "id": "sa-raster-adlerfarn",
-  "regel": "Deckt Adlerfarn mehr als die Hälfte (standort.adlerfarnDeckung > 0,5), kommt nur der Anteil 121/1.909 der Ansamung an. Brombeere und Reitgras mindern die Ansamung nicht eigens.",
-  "begruendung": "Nur für Adlerfarn gibt es ein Zahlenpaar (vlf-adlerfarn-dichte-*). Für Brombeere und Reitgras ist die Richtung belegt, aber keine Minderung je Deckung; die übliche Begleitvegetation steckt in den Dichten der Sturmflächen.",
-  "status": "spielannahme"
+  "regel": "Deckt Adlerfarn mehr als die Hälfte (standort.adlerfarnDeckung > 0,5), kommt nur der Anteil 121/1.909 der Ansamung an. Brombeere (standort.brombeerDeckung, 0 bis 1, Deckung ab dem 5. Jahr nach der Öffnung) lässt von der Ansamung der Eiche und der Buche den Anteil exp(−k · Deckung) ankommen; k fällt vom 1. zum 5. Jahr geradlinig von 1,84 auf 0,89, die Deckung steigt in dieser Zeit wie im Versuch (9 auf 48 %) auf den angegebenen Wert. Alle übrigen Arten bleiben ohne Abzug. Ohne Angabe wirkt keine Brombeere. Reitgras mindert die Ansamung nicht eigens.",
+  "begruendung": "Adlerfarn: Zahlenpaar vlf-adlerfarn-dichte-*. Brombeere: gemessen an Traubeneiche in 14 gezäunten Lücken von 0,05–0,2 ha (vlf-brombeere-*); die Zählungen enthalten Keimung und Ausfall, der Faktor passt deshalb zur Nettorate des Kerns. Für Buche ist er übertragen, nicht gemessen: Auf Schweizer Sturmflächen ging sie mit der Brombeere zurück, Ahorn und Esche kaum (Angst 2004). Für die übrigen Arten fehlt eine Messung; kein Abzug heißt dort unbekannt, nicht unwirksam. Die Deckung ist eine Eingabe und wird nicht aus Licht, Standort und Zeit abgeleitet: Dafür gibt es nur den Verlauf eines Versuchsortes, und die übliche Begleitvegetation steckt schon in den Dichten der Sturmflächen, ein Vorgabewert zählte sie doppelt. Die Angabe ist deshalb für Flächen gedacht, auf denen Brombeere stärker deckt als üblich. Für Reitgras ist nur die Richtung belegt.",
+  "status": "spielannahme",
+  "wert": { "brombeere_arten": ["eiche", "buche"] }
  },
  {
   "id": "sa-raster-abgleich",

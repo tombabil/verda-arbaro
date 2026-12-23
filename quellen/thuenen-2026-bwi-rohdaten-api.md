@@ -51,7 +51,7 @@ Einzige gefundene frei lizenzierte Quelle für Einzelbaumdaten mit Wiederholungs
 ## Ergänzung (Verjüngung nach Öffnung und Verbiss offen gegen geschlossen, Auswertung 2026-12-23)
 
 - Eigene Auswertung der Tabellen plot, tree und regeneration für Thüringen und fünf Nachbarländer, 2002–2022: Pflanzenzahlen auf Punkten, deren Grundfläche binnen zehn Jahren von mindestens 20 auf 0–4 oder 8–12 m²/ha fiel (Kennzahlen `vlf-bwi-th-*`), und Verhältnis des Leittriebverbisses offener zu geschlossenen Punkten, geschichtet nach Land und Größenklasse (`vb-lf-bwi-offen-dicht-*`). Bereiche aus Bootstrap über Punkte bzw. Trakte.
-- Achtung bei Pflanzen von 20 bis 50 cm: Die Aufnahmeanweisung schreibt ab vier Pflanzen einen Kreis von 1 m Radius vor, sonst 2 m (bmel-2021-aufnahmeanweisung-bwi2022). Die abgeleitete Spalte trees_per_hectare rechnet immer mit 2 m (795,8 je Pflanze) und unterschätzt diese Klasse deshalb bis zum Vierfachen. Verbissprozente sind nicht betroffen.
+- Achtung bei Pflanzen von 20 bis 50 cm: Sie werden auf einem Kreis von 1 m Radius gezählt, der bei weniger als vier Pflanzen auf 2 m erweitert wird (bmel-2021-aufnahmeanweisung-bwi2022, Abschnitt 5.4.2). Welcher Radius galt, steht je Punkt in `subplots_relative_position.radius` (parent_table = regeneration). Aus der Zählung allein lässt er sich nicht ableiten: Auch auf 2 m stehen oft vier und mehr. Die abgeleitete Spalte trees_per_hectare rechnet immer mit 2 m (795,8 je Pflanze) und unterschätzt diese Klasse deshalb. Verbissprozente müssen nach der Kreisfläche gewichtet werden; dann stimmen sie mit der Ergebnisdatenbank überein (Eiche 23,0, Buche 11,1 %, Thüringen 2022).
 - Lückengröße und Jahr der Öffnung enthält die Inventur nicht.
 
 ## Ergänzung (Volumen je Probebaum, Auswertung 2026-12-23)

@@ -7096,6 +7096,54 @@
           "hinweis": "Zähler des Adlerfarnfaktors."
         },
         {
+          "schluessel": "luecke_brombeere_dichte_frueh",
+          "wert": -1.844,
+          "einheit": "1",
+          "bezugsjahr": 2019,
+          "kennzahl": "vlf-brombeere-eiche-dichte-frueh",
+          "quelle": "kuehne-2020-eiche-femelhieb-brombeere",
+          "status": "belegt",
+          "guete": "B",
+          "alternativen": [],
+          "hinweis": "Exponent des Brombeerfaktors im 1. Jahr (Eiche; für Buche übertragen)."
+        },
+        {
+          "schluessel": "luecke_brombeere_dichte_spaet",
+          "wert": -0.887,
+          "einheit": "1",
+          "bezugsjahr": 2019,
+          "kennzahl": "vlf-brombeere-eiche-dichte-spaet",
+          "quelle": "kuehne-2020-eiche-femelhieb-brombeere",
+          "status": "belegt",
+          "guete": "B",
+          "alternativen": [],
+          "hinweis": "Exponent des Brombeerfaktors ab dem 5. Jahr (Eiche; für Buche übertragen)."
+        },
+        {
+          "schluessel": "luecke_brombeere_deckung_j1",
+          "wert": 9,
+          "einheit": "%",
+          "bezugsjahr": 2015,
+          "kennzahl": "vlf-brombeere-deckung-j1",
+          "quelle": "kuehne-2020-eiche-femelhieb-brombeere",
+          "status": "belegt",
+          "guete": "B",
+          "alternativen": [],
+          "hinweis": "Verlauf der Brombeerdeckung nach der Öffnung."
+        },
+        {
+          "schluessel": "luecke_brombeere_deckung_j5",
+          "wert": 48,
+          "einheit": "%",
+          "bezugsjahr": 2015,
+          "kennzahl": "vlf-brombeere-deckung-j5",
+          "quelle": "kuehne-2020-eiche-femelhieb-brombeere",
+          "status": "belegt",
+          "guete": "B",
+          "alternativen": [],
+          "hinweis": "Verlauf der Brombeerdeckung nach der Öffnung."
+        },
+        {
           "schluessel": "luecke_hoehenzuwachs_buche",
           "wert": 43,
           "einheit": "cm/a",

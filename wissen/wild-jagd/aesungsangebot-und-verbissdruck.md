@@ -43,7 +43,7 @@ Für die **Lebensraumkapazität** gibt es nur ein Schätzverfahren aus Eberswald
 
 | Größe | Wert | Fundstelle |
 |---|---|---|
-| Verdünnung, BWI 2022 (sechs Länder, Elastizität im Logit-Modell, Kennzahl `wi-bwi2022-verbiss-elastizitaet-pflanzenzahl`) | −0,119 ± 0,024 (2012: −0,079; Thüringen allein −0,066 ± 0,073) | eigene Auswertung der BWI-Rohdaten im Projekt [thuenen-2026-bwi-rohdaten-api] |
+| Verdünnung, BWI 2022 (sechs Länder, Elastizität im Logit-Modell, Kennzahl `wi-bwi2022-verbiss-elastizitaet-pflanzenzahl`) | −0,105 ± 0,019 (2012: −0,064; Thüringen allein −0,088 ± 0,054) | eigene Auswertung der BWI-Rohdaten im Projekt [thuenen-2026-bwi-rohdaten-api] |
 | Exponent des Angebots (Kiefernzahl), Elch/Kiefer Schweden | 0,20 (KI 0,13–0,27) | [franklin-2026-elch-kiefer-verbiss, Tab. 2–3] |
 | Exponent der Wilddichte (Elch), ebenda | 0,28 (KI 0,10–0,45) | ebenda |
 | Verdünnung Tanne bzw. Heidelbeere, Schwarzwald (standardisierter Koeffizient) | −0,330 / −0,540 | [schwegmann-2023-rehverbiss-schwarzwald, Tab. 3] |
@@ -65,7 +65,7 @@ Für die **Lebensraumkapazität** gibt es nur ein Schätzverfahren aus Eberswald
 | Neuanlage Äsungsfläche: Forstmulcher / mit Stockfräse | 2.000–2.500 / 5.000–5.500 €/ha | [petrak-2019-verhuetung-wildschaeden, S. 28] |
 | Rehabschuss, ab dem der Laubholzverbiss sinkt (Weisergatter BW, NRW, SL, ST, TH; zielorientiertes Regime) | etwa 8 je 100 ha und Jahr | [boedeker-2023-verbiss-abschuss-weisergatter, Abb. 5A] |
 
-Eigene Umrechnungen (keine Quellenaussagen): Bei kleinem Verbissanteil entspricht der Angebotsexponent der schwedischen Studie näherungsweise einer Elastizität des Verbissanteils; eine Verdoppelung des Angebots senkt den Anteil dann um 1 − 2^−0,20 ≈ 13 % (Schweden) bzw. 1 − 2^−0,119 ≈ 8 % (BWI). Ein Wald mit 52,5 kg TS/ha Winteräsung reicht rechnerisch für 6,25 Schalenwildeinheiten oder 25 Rehe je 100 ha.
+Eigene Umrechnungen (keine Quellenaussagen): Bei kleinem Verbissanteil entspricht der Angebotsexponent der schwedischen Studie näherungsweise einer Elastizität des Verbissanteils; eine Verdoppelung des Angebots senkt den Anteil dann um 1 − 2^−0,20 ≈ 13 % (Schweden) bzw. 1 − 2^−0,105 ≈ 7 % (BWI). Ein Wald mit 52,5 kg TS/ha Winteräsung reicht rechnerisch für 6,25 Schalenwildeinheiten oder 25 Rehe je 100 ha.
 
 ## Streitpunkte
 
@@ -82,7 +82,7 @@ Waldbesitzer können den Verbissdruck auch ohne Zaun beeinflussen: Viele Jungpfl
 
 ## Bedeutung für die Simulation
 
-- **Verdünnung (Spielannahmen `sa-verduennung-form-bwi`, `sa-verduennung-exponent`):** Der BWI-Wert 0,119 wird durch die schwedische Landesstudie in der Größenordnung bestätigt (`vb-ae-verduennung-exponent-elch-kiefer` 0,20, KI 0,13–0,27). Die schwedische Studie schätzt genau die Form ln(−ln(1 − F)), auf die `sa-verduennung-form-bwi` die BWI-Elastizität überträgt; ihr Exponent ist damit unmittelbar mit δ vergleichbar. Vorschlag: δ = 0,119 (`wi-bwi2022-verbiss-elastizitaet-pflanzenzahl`) als Standard beibehalten und 0,20 als oberen Plausibilitätswert in der Begründung nennen; die Grenzen [0,25; 4] des Verdünnungsfaktors bleiben davon unberührt.
+- **Verdünnung (Spielannahmen `sa-verduennung-form-bwi`, `sa-verduennung-exponent`):** Der BWI-Wert 0,105 wird durch die schwedische Landesstudie in der Größenordnung bestätigt (`vb-ae-verduennung-exponent-elch-kiefer` 0,20, KI 0,13–0,27). Die schwedische Studie schätzt genau die Form ln(−ln(1 − F)), auf die `sa-verduennung-form-bwi` die BWI-Elastizität überträgt; ihr Exponent ist damit unmittelbar mit δ vergleichbar. Vorschlag: δ = 0,105 (`wi-bwi2022-verbiss-elastizitaet-pflanzenzahl`) als Standard beibehalten und 0,20 als oberen Plausibilitätswert in der Begründung nennen; die Grenzen [0,25; 4] des Verdünnungsfaktors bleiben davon unberührt.
 - **Wilddichte-Exponent:** Die schwedische Studie findet einen Dichteexponenten von nur 0,28 (`vb-ae-dichte-exponent-elch-kiefer`). Das Modul rechnet linear in der Dichte. Hinweis: Die Autoren halten die Steigung wegen der Jagdsteuerung nach Schaden für unterschätzt; daher keine Änderung, aber als Streitpunkt im Modul vermerken.
 - **Lebensraumkapazität (Lücke 8, `sa-kapazitaet-vielfaches` = 3 × Äsungsindex):** Ein Äsungsindex je Waldzustand ließe sich aus den Verfahrenswerten ableiten, bezogen auf ein Waldmittel von rund 50 kg TS/ha: dunkler Fichtenbestand ≈ 0,05; Laubholzdickung ≈ 0,7; Buchenhallenbestand ≈ 0,5; Fichte mit Beerkraut ≈ 1,4; Nadelholz-Altholz mit Verjüngung ≈ 1,9; Schlagflur ≈ 1,6; Brombeer-Lichtwald ≈ 1,4–2,9; Waldwiese/Grasland ≈ 2,0 (`vb-ae-winteraesung-*`, alle Status Schätzung). Eigene Plausibilitätsrechnung: 52,5 kg TS/ha reichen rechnerisch für rund 25 Rehe je 100 ha; die Thüringer Rehwildstrecke lag 2022/23 bei 2,94 je 100 ha (`wi-streckendichte-rehwild-th-gesamt-2022`). Wenn der Frühjahrsbestand etwa das Drei- bis Vierfache der Strecke beträgt (Annahme, hier nicht belegt), liegt die Kapazität beim 2- bis 2,5-Fachen der Referenzdichte – nahe am angesetzten Faktor 3. Der Faktor bleibt Schätzung.
 - **Winterstrenge (Lücke 17, `sa-winterfaktor-mild` 0,8 / `sa-winterfaktor-streng` 1,25):** Kein belegter Ersatz. Gestützt wird nur die Richtung: Winter erhöht den Verbiss (`wi-verbiss-winterzunahme`, 45 %), hoher Schnee schützt kleine Pflanzen (`wi-schneeschutz-schneehoehe`). Faktoren als Spielannahme beibehalten.

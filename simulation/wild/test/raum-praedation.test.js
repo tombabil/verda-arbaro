@@ -122,14 +122,14 @@ test('Dichte-Verbiss flach: Eichung bei Druck 1 unverändert, Rotwild-Zuschlag m
 });
 
 test('Höhenverlust und Zusatzsterben artweise', () => {
-  assert.equal(W.hoehenverlustJahre('buche'), 0.5);
+  assert.equal(W.hoehenverlustJahre('buche'), 0.7);
   assert.equal(W.hoehenverlustJahre('fichte'), 0.3);
   assert.equal(W.hoehenverlustJahre('tanne'), 2);
   assert.equal(W.hoehenverlustJahre('eiche'), 1);
   nah(P.verbiss.sterbeFaktor.buche, kz('vb-dw-ueberleben-minus-einmalschnitt-buche').wert / kz('vb-dw-ueberleben-minus-einmalschnitt-ahorn').wert);
   const v = W.verbiss({ dichte: RWG }).arten;
   nah(v.buche[0].zusatzsterberate, P.verbiss.mehrfachSterben * P.verbiss.sterbeFaktor.buche * v.buche[0].verbiss ** 2);
-  nah(v.buche[0].zuwachsfaktor, 1 - 0.5 * v.buche[0].verbiss);
+  nah(v.buche[0].zuwachsfaktor, 1 - 0.7 * v.buche[0].verbiss);
 });
 
 test('[unabhängig] Schäle im Landesmittel gegen Neuschäle der BWI 2022 Thüringen (Fichte)', () => {
