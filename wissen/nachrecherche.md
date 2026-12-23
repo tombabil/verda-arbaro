@@ -1235,10 +1235,12 @@ Holz:
 
 Wild:
 
-- Schwarzwilddichte Thüringen: gemessene Dichte oder Zuwachs im Land; Strecke 2025/26. Bisher Rückrechnung 2,09 Stück/100 ha (Spanne 1,2–4,3) mit einem polnischen Zuwachswert.
-- Kitzüberleben beim Reh im deutschen Mittelgebirge bis zur Jagdzeit. Das Modell braucht 0,95, Norwegen misst weit weniger.
-- Fluchtdistanz nach Windrichtung: Volltext de Boer u. a. 2004 (Windstärke, Werte je Gebiet); Wielgus u. a. 2024 (Streuung).
-- Reaktion des Wildes auf sitzende und pirschende Menschen, Reichweite menschlicher Witterung, Lautstärke von Schritten: kein Beleg gefunden.
+- Schwarzwilddichte Thüringen: Rückrechnung 2,31 Stück/100 ha (Spanne 1,3–4,7) mit einem polnischen Zuwachswert. Offen: gemessener Nettozuwachs in Deutschland, Dichte in bejagten Thüringer Revieren, Ergebnis der zweiten Losungszählung im Hainich.
+- Jagdfläche Thüringen: 1,43 Mio. ha, geklärt; die Verbandsreihe enthält die Landesjagdbezirke. Offen: warum die amtliche Liste der Jagdbezirke mit 1,40 Mio. ha 2 bis 3 % darunter liegt.
+- Kitzüberleben beim Reh: gemessen 76–78 % (Schwäbische Alb), das Modell braucht 95 %. Offen: Messung bei üblicher Dichte im Mittelgebirge und ob der Rehbestand höher liegt als zurückgerechnet.
+- Fluchtdistanz nach Windrichtung: Volltext de Boer u. a. 2004 (Windstärke, Werte je Gebiet).
+- Reaktion auf sitzende und pirschende Menschen, Wirkung des Hochsitzes, Reichweite menschlicher Witterung, Lautstärke von Schritten, Sehen in der Dämmerung: keine Messung gefunden.
+- Bewegungsjagden: Thüringer Messreihe je Jagd (bekannt sind nur Summen: rund 300 Jagden, rund die Hälfte der Strecke); Anlaufquote besenderter Tiere; Strecke einer zweiten Jagd im selben Winter; Strecke auf Flächen unter 200 ha und Verlust an Nachbarreviere.
 
 Verjüngung und Verbiss:
 

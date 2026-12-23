@@ -6,6 +6,7 @@ Das Format folgt [Keep a Changelog](https://keepachangelog.com/de/1.1.0/), die V
 
 ### Hinzugefügt
 
+- Wild: Rehwildstrecke und Jagdfläche Thüringens berichtigt (Landeswald war doppelt gezählt; 1,43 Mio. ha, 2,94 statt 3,35 erlegte Rehe je 100 ha). Referenzdichte Reh 5,51 statt 6,28, Schwarzwild 2,31 statt 2,09; ältere Stände bleiben wählbar. Dazu Strecken 2025/26, gemessene Schwarzwilddichte im Hainich, Kitzverluste und Fluchtdistanz von Sauen.
 - Verjüngung und Verbiss: Thüringer Pflanzenzahlen nach Öffnung und Verbiss auf offenen gegen geschlossene Punkte aus der Bundeswaldinventur; Wirkung der Brombeere auf Eiche; Erklärung des Höhenverlusts beim Bergahorn; 9 Quellen, 36 Kennzahlen.
 - Nachrecherche Holz und Betriebswirtschaft: Prüfstein für Erntezeiten, Alterswertfaktoren von 2019, Beitragsformel der Berufsgenossenschaft über 100 ha, Grundsteuer für Nichtwald, Anteile der Weichlaubhölzer in Thüringen, Vergleich der Volumenfunktionen mit der BWI.
 - Wetter, Käfer, Waldbrand: Brände je Gefahrenstufe aus 216 Thüringer Einzelbränden; Ostthüringer Gefährdungsregion mit eigenen Grenzen; Schwärm- und Befallsbeginn des Buchdruckers in der Wissensbasis berichtigt (zwei bis vier Wochen früher); Zuwachs neben Rückegassen, Mast von Fichte und Kiefer ergänzt.

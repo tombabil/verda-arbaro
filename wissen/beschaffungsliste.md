@@ -19,7 +19,7 @@ Diese Liste nennt alle Werke, die für die Wissensbasis gebraucht werden, dem Pr
 
 ## Zählung
 
-**Werke gesamt: 781**, davon 253 mit Vorrang; 323 mit DOI, 83 mit ISBN, 102 mit freier Fassung.
+**Werke gesamt: 784**, davon 256 mit Vorrang; 326 mit DOI, 83 mit ISBN, 102 mit freier Fassung.
 
 | Abschnitt | Werke | davon Vorrang |
 |---|---:|---:|
@@ -27,7 +27,7 @@ Diese Liste nennt alle Werke, die für die Wissensbasis gebraucht werden, dem Pr
 | Wachstum, Ertrag, Standort und Relief | 30 | 3 |
 | Boden, Wasser und Kohlenstoff | 35 | 11 |
 | Störungen: Käfer, Sturm, Dürre, Klima | 43 | 14 |
-| Wild, Jagd, Verbiss und Schäle | 219 | 89 |
+| Wild, Jagd, Verbiss und Schäle | 222 | 92 |
 | Wolf, Luchs, Muffelwild und weitere Wildarten | 90 | 35 |
 | Vögel, Klanglandschaft und akustisches Monitoring | 22 | 3 |
 | Arten, Totholz, Naturschutz und Rewilding | 119 | 40 |
@@ -36,15 +36,15 @@ Diese Liste nennt alle Werke, die für die Wissensbasis gebraucht werden, dem Pr
 
 | Nachweis | Werke |
 |---|---:|
-| verifiziert | 421 |
+| verifiziert | 424 |
 | teilweise bestätigt | 259 |
 | unbestätigt | 101 |
 
 | Hindernis | Werke |
 |---|---:|
-| Bezahlschranke | 231 |
+| Bezahlschranke | 235 |
 | nur gedruckt | 150 |
-| frei, von Hand abrufbar | 229 |
+| frei, von Hand abrufbar | 228 |
 | nicht veröffentlicht | 46 |
 | Zugang ungeklärt | 125 |
 
@@ -57,7 +57,7 @@ Diese Liste nennt alle Werke, die für die Wissensbasis gebraucht werden, dem Pr
 | datensatz | 18 |
 | dissertation | 19 |
 | sonstiges | 46 |
-| zeitschriftenartikel | 402 |
+| zeitschriftenartikel | 405 |
 
 ## Legende
 
@@ -318,6 +318,11 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Hindernis: frei, von Hand abrufbar (laut OpenAlex frei lizenziert (CC BY), der Verlagsserver verweigert aber automatische Abrufe (HTTP 403)). Wofür: Anteil besenderter Rothirsche, die während großer Drückjagden (63 Jagden, im Mittel 18,8 km²) in der Treibfläche blieben oder sie verließen; Anlaufquote Rotwild für das Streckenmodell der Gesellschaftsjagd.
   Nachweis: verifiziert – Crossref, https://api.crossref.org/works/10.1002/jwmg.22583.
   Suche: `"Red deer responses to drive hunts are related to habitat and landscape characteristics"` · Kennung: `bojarska-2024-rotwild-drueckjagd-habitat`
+- **Borkowski, Jakub (2001):** Flight behaviour and observability in human-disturbed sika deer. *Acta Theriologica* 46: 195–206.
+  DOI [10.4098/at.arch.01-21](<https://doi.org/10.4098/at.arch.01-21>) · Fundort <https://doi.org/10.4098/at.arch.01-21>
+  Hindernis: Bezahlschranke (Freie Fassung nicht gefunden; ResearchGate abgelehnt (23.12.2026).). Wofür: Einziger gefundener Vergleich zwischen stehenbleibendem und weitergehendem Beobachter; prüft za-sinn-bewegung.
+  Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.4098/at.arch.01-21.
+  Suche: `"Flight behaviour and observability in human-disturbed sika deer" Borkowski 2001` · Kennung: `borkowski-2001-sikahirsch-fluchtverhalten`
 - **Brivio, Francesca; Grignolio, Stefano; Brogi, R.; Benazzi, M.; Bertolucci, Cristiano; Apollonio, Marco (2017):** An analysis of intrinsic and extrinsic factors affecting the activity of a nocturnal species: The wild boar. *Mammalian Biology* 84: 73–81.
   DOI [10.1016/j.mambio.2017.01.007](<https://doi.org/10.1016/j.mambio.2017.01.007>) · ISSN 1616-5047 · Fundort <https://doi.org/10.1016/j.mambio.2017.01.007>
   Hindernis: Bezahlschranke. Wofür: Telemetrie-Aktivität von Wildschweinen (Italien) gegen Temperatur, Niederschlag, Luftfeuchte, Tageslänge und Mondphase; laut Sekundärzitat mehr Aktivität in hellen Nächten – Gegenposition zu gordigiani-2021-mondlicht-wildschwein; Effektgrößen für den Tageswetter- und Mondfaktor Schwarzwild.
@@ -486,6 +491,11 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Hindernis: frei, von Hand abrufbar (Zeitschrift frei zugänglich; Verlagsseite beim automatischen Abruf durch Zugangsprüfung gesperrt, nicht umgangen). Wofür: Primärbeleg für den Anteil vermähter Kitze (25–44 % des Jahreszuwachses, bisher nur sekundär über lfl-2020-wildtierrettung-maehtod) und die Wirkung von Plastiksack-Scheuchen.
   Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.2981/wlb.2002.035.
   Suche: `Jarnemo 2002 "fawns and mowing" Wildlife Biology 8 211` · Kennung: `jarnemo-2002-rehkitze-mahd-mortalitaet`
+- **Jarnemo, Anders; Liberg, Olof (2005):** Red fox removal and roe deer fawn survival – a 14-year study. *Journal of Wildlife Management* 69(3): 1090–1098.
+  DOI [10.2193/0022-541x(2005)069\[1090:rfrard\]2.0.co;2](<https://doi.org/10.2193/0022-541x(2005)069[1090:rfrard]2.0.co;2>) · Fundort <https://doi.org/10.2193/0022-541x(2005)069[1090:rfrard]2.0.co;2>
+  Hindernis: Bezahlschranke (Verlag Wiley, Abruf gesperrt (23.12.2026).). Wofür: Längste Reihe zum Kitzüberleben mit und ohne Fuchs; Streuung zwischen den Jahren für das Rehmodell.
+  Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.2193/0022-541x(2005)069[1090:rfrard]2.0.co;2.
+  Suche: `"Red fox removal and roe deer fawn survival – a 14-year study" Jarnemo 2005` · Kennung: `jarnemo-liberg-2005-fuchs-rehkitz-ueberleben`
 - **Jerina, Klemen; Dajčman, Matjaž; Adamič, Miha (2008):** Red deer (Cervus elaphus) bark stripping on spruce with regard to spatial distribution of supplemental feeding places. *Zbornik gozdarstva in lesarstva*.
   freie Fassung <https://dirros.openscience.si/IzpisGradiva.php?id=7700>
   Hindernis: frei, von Hand abrufbar (freie Fassung in DIRROS und dLib; automatischer Abruf lieferte HTML bzw. lief in Zeitüberschreitung). Wofür: Slowenische Messung an über 2300 Fichten zur Abhängigkeit der Schäle von der Entfernung zu Fütterungsplätzen (laut Suchtreffer: kein Zusammenhang); Gegenprobe zu österreichischen Praxisregeln.
@@ -498,6 +508,11 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.1016/j.mambio.2008.05.007.
   Anmerkung: Crossref führt nur den Kurztitel; ein Untertitel zu Wald- und Feldnutzung im Sommer ist beim Verlag zu prüfen.
   Suche: `"Commuting, shifting or remaining" Keuling Stier Roth 2009` · Kennung: `keuling-2009-wildschwein-feld-wald-sommer`
+- **Keuling, Oliver; Baubet, Eric; Duscher, Andreas; Ebert, Cornelia; Fischer, Claude; Monaco, Andrea; Podgórski, Tomasz; Prevot, Céline; Ronnenberg, Katrin; Sodeikat, Gunter; Stier, Norman; Thurfjell, Henrik (2013):** Mortality rates of wild boar Sus scrofa L. in central Europe. *European Journal of Wildlife Research* 59(6): 805–814.
+  DOI [10.1007/s10344-013-0733-8](<https://doi.org/10.1007/s10344-013-0733-8>) · ISSN 1612-4642 · Fundort <https://doi.org/10.1007/s10344-013-0733-8>
+  Hindernis: Bezahlschranke (Laut OpenAlex keine freie Fassung (23.12.2026).). Wofür: Gemessene Sterblichkeit nach Altersklassen; damit ließe sich der Nettozuwachs der Sauen ohne den polnischen Wert herleiten.
+  Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.1007/s10344-013-0733-8.
+  Suche: `"Mortality rates of wild boar Sus scrofa L. in central Europe" Keuling 2013` · Kennung: `keuling-2013-wildschwein-mortalitaet-mitteleuropa`
 - **Keuling, Oliver; Sange, Marie; Acevedo, Pelayo; Podgorski, Tomasz; Smith, Graham; Scandura, Massimo; Apollonio, Marco; Ferroglio, Ezio; Vicente, Joaquín (2018):** Guidance on estimation of wild boar population abundance and density: methods, challenges, possibilities. ENETWILD consortium. EFSA Supporting Publications 15(7). EN-1449.
   DOI [10.2903/sp.efsa.2018.EN-1449](<https://doi.org/10.2903/sp.efsa.2018.EN-1449>) · ISSN 2397-8325 · Fundort <https://doi.org/10.2903/sp.efsa.2018.EN-1449>
   Hindernis: frei, von Hand abrufbar (EFSA-Seiten und Wiley (EFSA Supporting Publications) hinter Cloudflare; Zweitfassungen bei IRIS Torino ebenfalls Cloudflare). Wofür: Europäischer Methodenleitfaden zur Wildschweindichte (Kamerafallen, Drückjagdzählung, Genetik, Strecke) mit Bewertung von Aufwand und Genauigkeit; Referenz für die Standards.
@@ -660,6 +675,12 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.3188/szf.2003.0314.
   Anmerkung: Zweite DOI bei e-periodica: 10.5169/seals-1098190.
   Suche: `"Mehrstufige Verjüngungskontrollen und Grenzwerte für die Verbissintensität" Rüegg Nigg 2003` · Kennung: `rueegg-2003-verjuengungskontrollen-grenzwerte`
+- **Stankowich, Theodore; Coss, Richard G. (2006):** Effects of risk assessment, predator behavior, and habitat on escape behavior in Columbian black-tailed deer. *Behavioral Ecology* 18(2): 358–367.
+  DOI [10.1093/beheco/arl086](<https://doi.org/10.1093/beheco/arl086>) · Fundort <https://doi.org/10.1093/beheco/arl086>
+  Hindernis: Bezahlschranke (Verlagsseite lehnte den Abruf ab (403, 23.12.2026).). Wofür: Einfluss von Geschwindigkeit und Richtung der Annäherung auf die Fluchtdistanz; prüft za-sinn-bewegung.
+  Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.1093/beheco/arl086.
+  Anmerkung: Online 13.12.2006, Heft 2 von 2007.
+  Suche: `"Effects of risk assessment, predator behavior, and habitat on escape behavior in Columbian black-tailed deer" Stankowich 2006` · Kennung: `stankowich-coss-2007-schwarzwedelhirsch-flucht`
 - **Stankowich, Theodore (2008):** Ungulate flight responses to human disturbance: A review and meta-analysis. *Biological Conservation* 141(9): 2159–2173.
   DOI [10.1016/j.biocon.2008.06.026](<https://doi.org/10.1016/j.biocon.2008.06.026>) · Fundort <https://doi.org/10.1016/j.biocon.2008.06.026>
   Hindernis: Bezahlschranke (Elsevier, kein freier Volltext gefunden). Wofür: Standard-Metaanalyse zu Fluchtdistanzen von Huftieren (Einfluss von Jagd, Hund, Annäherungsart, Abseits des Weges); Grundlage für Spielwerte der Fluchtdistanz Reh/Rothirsch/Gämse.
@@ -756,12 +777,6 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Hindernis: frei, von Hand abrufbar (OpenAlex: hybrid (beim Verlag frei); ScienceDirect-Abruf HTTP 403 (Bot-Schutz), nicht umgangen). Wofür: Messung, ob Ergänzungsfutter (Nährstoffbalance) oder Frühjahrsaustrieb die Fichtenschäle durch Rotwild steuert; klärt den Widerspruch Putman/Milner zur Wirkung faserarmen Futters.
   Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.1016/j.foreco.2022.120414.
   Suche: `"Nutrient balancing or spring flush" bark stripping red deer` · Kennung: `widen-2022-schaele-naehrstoffbalance-fruehjahr`
-- **Wielgus, Elodie; Henrich, Maik; Fiderer, Christian; Töws, Ariana; Michel, Jan-Niklas; Kronthaler, Franz; Heurich, Marco (2024):** Frequent flight responses, but low escape distance of wild boar to nonlethal human disturbance. *Ecological Solutions and Evidence* 5(2): e12331.
-  DOI [10.1002/2688-8319.12331](<https://doi.org/10.1002/2688-8319.12331>) · Fundort <https://doi.org/10.1002/2688-8319.12331>
-  Hindernis: frei, von Hand abrufbar (Open Access (CC BY-NC-ND 4.0) beim Verlag; Verlagsseite beim Abruf hinter Bot-Prüfung). Wofür: Gemessene Flucht- und Ausweichdistanzen von Wildschweinen gegenüber Menschen im Nationalpark Bayerischer Wald; schließt die Lücke zu Wildschwein-Fluchtdistanzen im Wald.
-  Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.1002/2688-8319.12331.
-  Anmerkung: Lizenz NC-ND: nach Beschaffung nur Einzelwerte übernehmen.
-  Suche: `"Frequent flight responses, but low escape distance of wild boar" Wielgus 2024` · Kennung: `wielgus-2024-wildschwein-fluchtreaktion`
 
 ### Wolf, Luchs, Muffelwild und weitere Wildarten
 
