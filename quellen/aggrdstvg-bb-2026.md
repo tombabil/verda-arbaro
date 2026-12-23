@@ -4,16 +4,16 @@ titel: Gesetz zur Ausführung des Grundstücksverkehrsgesetzes (AGGrdstVG) Brand
 autoren: Land Brandenburg (Gesetzgeber)
 jahr: 2026
 art: gesetz
-herausgeber: GVBl. I 1994 Nr. 7 S. 81; geändert GVBl. I 2006 Nr. 7 S. 74, 81; nicht-amtliche Lesefassung über nu:legal (recht.nulegal.eu), Datenquelle laut Anbieter die amtliche Dokumentation des Landes Brandenburg, Stand 01.08.2026
-url: https://recht.nulegal.eu/gesetze/AGGrdstVG/1
-abgerufen: 2026-12-19
+herausgeber: GVBl. I 1994 Nr. 7 S. 81; geändert GVBl. I 2006 Nr. 7 S. 74, 81; amtliche Vorschriftensammlung BRAVORS, geltende Fassung
+url: https://bravors.brandenburg.de/de/gesetze-212201
+abgerufen: 2026-12-23
 zugang: frei
 lizenz: gemeinfrei
 uebernahme: woertlich-erlaubt
 verlaesslichkeit: hoch
 ---
 
-Gesetzestext in einer nicht-amtlichen Lesefassung, gelesen am 19.12.2026. Verbindlich ist allein das Gesetz- und Verordnungsblatt für das Land Brandenburg. Das amtliche Portal BRAVORS lieferte die Seite beim Abruf am 19.12.2026 nicht aus. Keine Rechtsberatung.
+Am 23.12.2026 in der amtlichen Sammlung BRAVORS gelesen; der Wortlaut bestätigt die zuvor (19.12.2026) benutzte nicht-amtliche Lesefassung. Verbindlich ist das Gesetz- und Verordnungsblatt. Keine Rechtsberatung.
 
 ## Wofür die Quelle taugt
 
@@ -21,9 +21,8 @@ Belegt die Freigrenze in Brandenburg, unterhalb derer der Verkauf land- und fors
 
 ## Kernaussagen (eigene Worte)
 
-- § 1: Wer ein Grundstück verkauft, das kleiner als zwei Hektar ist, braucht keine Genehmigung nach dem Grundstückverkehrsgesetz. Die Fassung geht auf Art. 8 des Gesetzes vom 28.6.2006 zurück (Änderungsvermerk der Lesefassung); laut der Notarübersicht `dnoti-2019-freigrenzen` lag die Grenze vorher bei 1 ha.
-- Die Lesefassung meldet seit 1.8.2026 keine Änderung.
+- § 1: Wer ein Grundstück verkauft, das kleiner als zwei Hektar ist, braucht keine Genehmigung nach dem Grundstückverkehrsgesetz. Die Fassung geht auf Art. 8 des Gesetzes vom 28.6.2006 zurück ; vorher lag die Grenze bei 1 ha (frühere Fassung bei BRAVORS, ebenso `dnoti-2019-freigrenzen`).
 
 ## Grenzen
 
-Nur § 1 gelesen. Keine amtliche Fassung; Sonderregeln (etwa Zusammenrechnung mehrerer Verkäufe) wurden nicht geprüft.
+Nur § 1 ausgewertet. Sonderregeln (etwa Zusammenrechnung mehrerer Verkäufe) wurden nicht geprüft.

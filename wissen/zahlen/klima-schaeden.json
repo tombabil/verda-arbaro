@@ -722,15 +722,15 @@
   },
   {
     "id": "schadholz-gesamt-2018-th",
-    "groesse": "Schadholzeinschlag (alle Ursachen), errechnet",
-    "wert": 1.6,
+    "groesse": "Schadholzeinschlag (alle Ursachen)",
+    "wert": 1.58,
     "einheit": "Mio. m³ o. R.",
     "bezugsjahr": 2018,
     "geltung": "Thüringen",
-    "quelle": "tls-2020-pm-holzeinschlag-2019",
-    "fundstelle": "Pressemitteilung 082/2020 (2019 minus 1,0 Mio. m³)",
-    "status": "schaetzung",
-    "anmerkung": "aus Differenzangabe errechnet"
+    "quelle": "destatis-2026-genesis-41261-holzeinschlag",
+    "fundstelle": "GENESIS-Online, Tabelle 41261-0012, Land Thüringen, Ursache insgesamt, 2018 (1.580,1 Tsd. m³)",
+    "status": "belegt",
+    "anmerkung": "ersetzt den aus einer Differenzangabe errechneten Wert 1,6; Reihe: hs-schadholz-gesamt-th-reihe"
   },
   {
     "id": "holzeinschlag-gesamt-2019-th",

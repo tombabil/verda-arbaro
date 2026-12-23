@@ -832,6 +832,30 @@
   "anmerkung": ""
  },
  {
+  "id": "bvei-wind-flaeche-bau-by-staatswald",
+  "groesse": "Waldfläche je WEA für den Bau, Erfahrung im Staatswald",
+  "wert": 0.5,
+  "einheit": "ha",
+  "bezugsjahr": 2020,
+  "geltung": "Bayern, Staatswald",
+  "quelle": "bylt-2020-drs-18-5585-windraeder",
+  "fundstelle": "S. 2, Antwort 2.1",
+  "status": "belegt",
+  "anmerkung": "„üblicherweise ca.“; davon werden rund 0,2 ha nach dem Bau wieder aufgeforstet, dauerhaft also rund 0,3 ha (eigene Rechnung)"
+ },
+ {
+  "id": "bvei-wind-flaeche-gross-de",
+  "groesse": "Waldfläche je WEA bei 162–164 m Rotordurchmesser, dauerhaft und temporär zusammen",
+  "wert": 1.43,
+  "einheit": "ha",
+  "bezugsjahr": 2024,
+  "geltung": "Deutschland",
+  "quelle": "fa-wind-solar-2025-wind-im-forst",
+  "fundstelle": "S. 17",
+  "status": "belegt",
+  "anmerkung": "Anlagen mit 117–120 m Rotor: 0,74 ha"
+ },
+ {
   "id": "bvei-wind-umwandlung-befristung",
   "groesse": "Übliche Befristung einer Waldumwandlung für WEA",
   "spanne": [
@@ -1124,7 +1148,19 @@
   "quelle": "eva-2026-wald-klimastandard",
   "fundstelle": "7.1.1",
   "status": "belegt",
-  "anmerkung": "zzgl. projektspezifischer Zuschlag"
+  "anmerkung": "zzgl. projektspezifischer Zuschlag; gegenüber ICROA nennt der Standardgeber 15 % für alle Methoden (icroa-2026-pruefung-wald-klimastandard, PDF-S. 39)"
+ },
+ {
+  "id": "bvei-wks-zertifikate-gesamt",
+  "groesse": "Zertifikate des Wald-Klimastandards insgesamt",
+  "wert": 268117,
+  "einheit": "Zertifikate",
+  "bezugsjahr": 2025,
+  "geltung": "alle 40 Projekte (3.036 ha), Stand 12.12.2025",
+  "quelle": "icroa-2026-pruefung-wald-klimastandard",
+  "fundstelle": "PDF-S. 50",
+  "status": "schaetzung",
+  "anmerkung": "Angabe des Standardgebers; davon 328 nachträglich verifiziert"
  },
  {
   "id": "bvei-wks-anrechnungszeitraum-m02",

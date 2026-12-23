@@ -27,6 +27,6 @@ Ausführungsregeln Niedersachsens zum Grundstückverkehrsgesetz, Landpachtverkeh
 
 ## Grenzen
 
-Ob die Freigrenze und das siedlungsrechtliche Vorkaufsrecht auch reine Waldgrundstücke erfassen, ergibt sich aus Bundesrecht (GrdstVG, RSG) und wurde hier nicht vertieft. Der Inhalt des NAgrarG wurde nicht gelesen.
+Ob die Freigrenze und das siedlungsrechtliche Vorkaufsrecht auch reine Waldgrundstücke erfassen, ergibt sich aus Bundesrecht (GrdstVG, RSG) und wurde hier nicht vertieft. Zum Inhalt des Nachfolgegesetzes siehe `lt-ni-2026-drs-19-11732-nagrarg`.
 
 Prüfvermerk 19.12.2026 (unabhängige Prüfung, Block recht-laender-nord): Titel an die Angabe in NI-VORIS angepasst (dort ohne den Zusatz „Niedersächsisches“). §§ 1 und 3 sowie der Hinweis zum Außerkrafttreten am 14.04.2027 nachgelesen und bestätigt. Der VORIS-Katalogeintrag 78310 nennt als Langtitel des Nachfolgegesetzes „Gesetz zur Verbesserung der Agrarstruktur in Niedersachsen“ (Niedersächsisches Agrarstrukturgesetz – NAgrarG), Erstfassung vom 07.10.2026, Nds. GVBl. 2026 Nr. 87; ein Inkrafttretensdatum zeigt der Katalogeintrag nicht.

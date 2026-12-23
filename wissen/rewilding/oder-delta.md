@@ -2,9 +2,9 @@
 titel: Referenzprojekt Oderdelta (Deutschland/Polen)
 thema: rewilding
 status: schaetzung
-stand: 2026-12-20
+stand: 2026-12-23
 geltung: Vorpommern und Westpommern (Oderdelta, Stettiner Haff)
-quellen: [rewilding-europe-2026-landschaften, skorupski-2022-luchs-westpommern, mkis-2026-interpelacja-16428-zubr, mluk-bb-2020-wisent-wanderschaft]
+quellen: [rewilding-europe-2026-landschaften, skorupski-2022-luchs-westpommern, mkis-2026-interpelacja-16428-zubr, mluk-bb-2020-wisent-wanderschaft, ufz-2026-rewild-de-2-schlussbericht, overton-2022-oderdelta-dissertation]
 ---
 
 # Oderdelta
@@ -17,7 +17,7 @@ quellen: [rewilding-europe-2026-landschaften, skorupski-2022-luchs-westpommern, 
 | Träger | Rewilding Oder Delta e. V. (gegründet 2019) mit Partnern auf deutscher und polnischer Seite, Teil des Netzwerks Rewilding Europe |
 | Kernmaßnahmen | Wiedervernässung von Poldern, Flächenkauf, Luchs-Auswilderung, Fischwanderung, naturbasierter Tourismus |
 
-Einzige Quelle ist die Selbstdarstellung von Rewilding Europe (Verband); alle Zahlen gelten daher nur als Selbstangaben (Status „schaetzung“) [rewilding-europe-2026-landschaften, Seite Oder Delta].
+Die Angaben dieser Tabelle und die Meilensteine stammen aus der Selbstdarstellung von Rewilding Europe (Verband) und gelten nur als Selbstangaben (Status „schaetzung“); unabhängige Quellen folgen weiter unten [rewilding-europe-2026-landschaften, Seite Oder Delta].
 
 ## Grundlagen
 
@@ -41,7 +41,9 @@ Siehe oben; die Werte unter „Maßnahmen und Meilensteine“ sind Selbstangaben
 
 ## Streitpunkte
 
-Kritische Bewertungen (etwa Konflikte mit Landwirtschaft bei Wiedervernässung oder mit Fischerei) wurden in den geprüften Quellen nicht gefunden; das ist eine Lücke, kein Beleg für Konfliktfreiheit.
+- **Zustimmung mit Vorbehalten:** Ein vom Bund gefördertes Forschungsprojekt (2021–2025) fand in der Bevölkerung grundsätzliche Zustimmung, aber deutliche Vorbehalte gegen große Beutegreifer und gegen bestimmte Änderungen der Landnutzung [ufz-2026-rewild-de-2-schlussbericht, PDF-S. 3]. Elche und Wisente wurden gut angenommen, Wölfe bergen Konfliktpotenzial, moorschonende Stauhaltung fand weniger Interesse [ebd., PDF-S. 9]. Der Verein Rewilding Oder Delta war Projektpartner [ebd., PDF-S. 2].
+- **Wie viel bewirkt das Projekt selbst?** Eine Dissertation hält die gestaltenden Maßnahmen für vergleichsweise unbedeutend; die Rückkehr der Wildtiere sei teils Zufall und habe viele andere Ursachen. Die Organisationen passten Ziele und Begriffe zudem an, damit sich Rewilding rechnet [overton-2022-oderdelta-dissertation, Zusammenfassung; die Arbeit selbst wurde nicht gelesen].
+- Belege zu Konflikten mit der Fischerei oder zu Schäden durch Wiedervernässung wurden nicht gefunden; das ist eine Lücke, kein Beleg für Konfliktfreiheit.
 
 ## Bedeutung für Waldbesitzer
 
@@ -53,5 +55,5 @@ Modell für Rewilding in Feuchtgebieten: Wiedervernässung ändert Standort und 
 
 ## Offene Fragen
 
-- Unabhängige Daten (Landesamt, Universität Greifswald, NABU-Stiftung) zu Flächen und Wirkungen.
+- Unabhängige Daten (Landesamt, Universität Greifswald) zu Flächen und ökologischen Wirkungen der Wiedervernässung.
 - Kosten je Hektar Wiedervernässung.

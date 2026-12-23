@@ -216,7 +216,7 @@ Inhaltlich keine. Formale Auffälligkeiten:
 ## Offene Fragen
 
 - Konsolidierte amtliche Fassung 2026 im Landesrechtsportal gegenlesen, sobald es abrufbar ist.
-- Ist das Landesgesetz zur Fortentwicklung des Verwaltungsverfahrensrechts verkündet? Davon hängt das Inkrafttreten von § 7 LWaldG ab.
+- Ist das Landesgesetz zur Fortentwicklung des Verwaltungsverfahrensrechts verkündet? Davon hängt das Inkrafttreten von § 7 LWaldG ab. Eine Suche am 23.12.2026 fand keine Verkündung.
 - Waldabstandsverordnung 2025 und Walderhaltungsabgabeverordnung 2023 lesen: Ausnahmen vom Bauabstand, Abgabenhöhe.
 - § 34 NatSchAG M-V und die neuen Vorkaufsrechte (KlVG, LWaKüG) im Wortlaut lesen.
 - GrdstVG-Freigrenze aktuell prüfen; Agrarstruktur-Gesetzgebung in M-V nicht geprüft.

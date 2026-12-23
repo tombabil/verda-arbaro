@@ -2,9 +2,9 @@
 titel: Leitungsrechte und Schutzstreifen im Wald
 thema: alltag
 status: belegt
-stand: 2026-12-19
+stand: 2026-12-23
 geltung: Deutschland (TKG, NAV, AVBWasserV, EnWG); Beitrittsgebiet einschließlich Thüringen (GBBerG, SachenR-DV); Thüringen (ThürWaldG, LG Erfurt)
-quellen: [leitungsrechte-bundesrecht-2026, bgb-2026, thuerwaldg-2026-amtlich, lg-erfurt-2010-7-o-1308-08, vde-fnn-2024-trassenmanagement]
+quellen: [leitungsrechte-bundesrecht-2026, bgb-2026, thuerwaldg-2026-amtlich, lg-erfurt-2010-7-o-1308-08, vde-fnn-2024-trassenmanagement, ndslt-2015-drs-17-3974-gasleitungen, creos-2024-erlaeuterungsbericht-gashochdruckleitung, schirgiswalde-kirschau-2020-bplan-schoesserstrasse, zww-2018-schutz-von-anlagen, ovag-2023-erlaeuterungsbericht-fernwasserleitung]
 ---
 
 # Leitungsrechte und Schutzstreifen im Wald
@@ -16,7 +16,7 @@ quellen: [leitungsrechte-bundesrecht-2026, bgb-2026, thuerwaldg-2026-amtlich, lg
 - **Vertragliches Leitungsrecht:** meist eine beschränkte persönliche Dienstbarkeit im Grundbuch [bgb-2026, § 1090].
 - **Leitungen aus DDR-Zeiten:** Für Energieanlagen (Strom, Gas, Fernwärme) auf Leitungstrassen, die am 3. Oktober 1990 genutzt waren, entstand mit Inkrafttreten des § 9 GBBerG kraft Gesetzes eine beschränkte persönliche Dienstbarkeit, auch ohne Grundbucheintrag [leitungsrechte-bundesrecht-2026, § 9 Abs. 1 GBBerG]; das Gesetz nennt das Datum nicht selbst, das LG Erfurt legt den 25.12.1993 zugrunde [lg-erfurt-2010-7-o-1308-08, Rn. 15–16]. Für Wasser- und Abwasseranlagen gilt Entsprechendes erst über eine Verordnung (siehe Grundlagen). Der Eigentümer hat Anspruch auf einen einmaligen Ausgleich in Höhe des „allgemein üblichen“ Betrags [leitungsrechte-bundesrecht-2026, § 9 Abs. 3 GBBerG].
 - **Pflichten im Schutzstreifen:** Der Wald ist so zu bewirtschaften, dass die Leitung nicht gestört wird. Rückschnitt und Beseitigung von Bewuchs sind zu dulden [leitungsrechte-bundesrecht-2026, § 4 Abs. 3 SachenR-DV].
-- **Breiten:** Der Verband der Netzbetreiber nennt Korridore ab etwa 5 m bei 20 kV und ab etwa 30 m bei Hoch- und Höchstspannung [vde-fnn-2024-trassenmanagement, S. 5].
+- **Breiten:** Der Verband der Netzbetreiber nennt Korridore ab etwa 5 m bei 20 kV und ab etwa 30 m bei Hoch- und Höchstspannung [vde-fnn-2024-trassenmanagement, S. 5]. Bei Gas- und Wasserleitungen sind die Streifen schmaler, meist 4 bis 10 m je nach Rohrdurchmesser (siehe Grundlagen, Punkt 7).
 - **Waldeigenschaft:** Nach Thüringer Recht bleiben baumfrei zu haltende Leitungstrassen bis 10 m Breite rechtlich Wald [thuerwaldg-2026-amtlich, § 2 Abs. 2].
 
 ## Grundlagen
@@ -46,6 +46,11 @@ quellen: [leitungsrechte-bundesrecht-2026, bgb-2026, thuerwaldg-2026-amtlich, lg
 - Beispiel: Bei 10-kV-Leitungen durch Mischwald sind Schutzstreifen von 9 m Breite üblich, mit Rückschnitt seitlicher Gehölze alle zwei Jahre [ebenda, S. 23].
 - Verbindlich sind die nicht frei zugänglichen Normen DIN VDE 0105-100 und DIN EN 50341.
 
+**7. Gas- und Wasserleitungen (Ergänzung 23.12.2026).** Die Breite richtet sich nach dem Rohrdurchmesser (DN, Nennweite in Millimetern). Die Regelwerke DVGW G 463 (Gas) und W 400-1 (Wasser) sind nicht frei zugänglich; die Werte stammen aus Unterlagen, die sie wiedergeben.
+- *Gas über 16 bar:* Nach Auskunft der niedersächsischen Landesregierung empfiehlt das Regelwerk 2 bis 10 m, von bis zu DN 150 bis über DN 500; im ländlichen Raum können Behörden mehr verlangen [ndslt-2015-drs-17-3974-gasleitungen, S. 2]. Eine geplante Leitung in Rheinland-Pfalz hat bei DN 500 einen 8 m breiten Streifen, bei DN 100 sind es 4 m [creos-2024-erlaeuterungsbericht-gashochdruckleitung, S. 20]. Bäume und tiefwurzelnde Sträucher halten dort beiderseits mindestens 2,5 m Abstand [ebenda, S. 22].
+- *Trinkwasser:* 4 m unter DN 150 [schirgiswalde-kirschau-2020-bplan-schoesserstrasse, S. 3], 6 m bis DN 400, 8 m bis DN 600 und 10 m darüber [zww-2018-schutz-von-anlagen, Nr. 4.2 S. 2]. Die 8 m bestätigt die Planung einer Fernleitung DN 500 in Hessen [ovag-2023-erlaeuterungsbericht-fernwasserleitung, S. 50]. Bäume sind im Streifen eines sächsischen Versorgers nicht gestattet [zww-2018-schutz-von-anlagen, Nr. 4.2 S. 2].
+- Für Altleitungen im Beitrittsgebiet gelten die technischen Normen vom 3.10.1990 (Punkt 3); deren Werte wurden nicht gelesen.
+
 ## Zahlen
 
 | Größe | Wert | Fundstelle |
@@ -56,6 +61,9 @@ quellen: [leitungsrechte-bundesrecht-2026, bgb-2026, thuerwaldg-2026-amtlich, lg
 | Korridorbreite ab 20 kV | ab ca. 5 m | [vde-fnn-2024-trassenmanagement, S. 5] |
 | Korridorbreite Hoch- und Höchstspannung | ab ca. 30 m | ebenda |
 | Schutzstreifen 10 kV im Mischwald (Beispiel) | 9 m, Rückschnitt alle 2 Jahre | [vde-fnn-2024-trassenmanagement, S. 23] |
+| Schutzstreifen Gas über 16 bar, DN 100 / DN 500 | 4 / 8 m (ein Vorhaben) | [creos-2024-erlaeuterungsbericht-gashochdruckleitung, S. 20] |
+| Schutzstreifen Gas, Spanne nach Regelwerk | 2–10 m | [ndslt-2015-drs-17-3974-gasleitungen, S. 2] |
+| Schutzstreifen Wasser bis DN 150 / 400 / 600 / darüber | 4 / 6 / 8 / 10 m | [zww-2018-schutz-von-anlagen, Nr. 4.2 S. 2] |
 | Leitungstrasse gilt weiter als Wald bis | 10 m Breite | [thuerwaldg-2026-amtlich, § 2 Abs. 2] |
 | Duldung nach Ende der Versorgung, Strom / Wasser | 3 / 5 Jahre (Wasser: nur auf Verlangen des Versorgers, sonst Entfernung zu gestatten) | [leitungsrechte-bundesrecht-2026, § 12 Abs. 4 NAV, § 8 Abs. 4 AVBWasserV] |
 | Stichtag gesetzliche Dienstbarkeit (Energieanlagen) | 25.12.1993 | [lg-erfurt-2010-7-o-1308-08, Rn. 15–16; Grundlage § 9 Abs. 1 GBBerG] |
@@ -81,6 +89,6 @@ quellen: [leitungsrechte-bundesrecht-2026, bgb-2026, thuerwaldg-2026-amtlich, lg
 
 ## Offene Fragen
 
-- Schutzstreifenbreiten für Gas- und Wasserleitungen (DVGW-Regelwerk nicht frei zugänglich).
+- Schutzstreifen für Gas und Wasser am Regelwerk selbst (DVGW G 463 und W 400-1, nicht frei zugänglich) und nach den DDR-Normen für Altleitungen; Regelwerte für Freileitungen aus einer Quelle außerhalb der Netzbetreiber.
 - Entschädigung für Leitungsrechte speziell im Wald, Thüringer Rechtsprechung.
 - Wem das bei der Trassenpflege anfallende Holz gehört und wer es verwerten darf.

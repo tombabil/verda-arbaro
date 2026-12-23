@@ -180,6 +180,54 @@
     "anmerkung": "1 ha bei Erwerb durch Kommunen oder Naturschutzvereinigungen; außer Kraft 14.4.2027 (NAgrarG)"
   },
   {
+    "id": "rlnord-ni-nagrarg-freigrenze",
+    "groesse": "Freigrenze der Genehmigung nach dem Niedersächsischen Agrarstrukturgesetz, auch für Wald",
+    "wert": 1,
+    "einheit": "ha (kleiner als)",
+    "bezugsjahr": 2027,
+    "geltung": "Niedersachsen",
+    "quelle": "lt-ni-2026-drs-19-11732-nagrarg",
+    "fundstelle": "§ 6 Satz 1 Nr. 5, Satz 2 NAgrarG",
+    "status": "belegt",
+    "anmerkung": "genehmigungsfreie Verkäufe der letzten drei Jahre zählen mit; gilt ab Inkrafttreten im April 2027 (10. oder 14.4.); beschlossene Fassung gelesen, Gesetzblatt nicht"
+  },
+  {
+    "id": "rlnord-ni-nagrarg-preisgrenze",
+    "groesse": "Überschreitung des Verkehrswerts, ab der in der Regel ein grobes Missverhältnis vorliegt",
+    "wert": 35,
+    "einheit": "%",
+    "bezugsjahr": 2027,
+    "geltung": "Niedersachsen",
+    "quelle": "lt-ni-2026-drs-19-11732-nagrarg",
+    "fundstelle": "§ 9 Abs. 4 NAgrarG",
+    "status": "belegt",
+    "anmerkung": "Versagung nur, wenn ein Land- oder Forstwirt mindestens zum Verkehrswert kaufen will und kann; gilt ab Inkrafttreten im April 2027 (10. oder 14.4.); beschlossene Fassung gelesen, Gesetzblatt nicht"
+  },
+  {
+    "id": "rlnord-ni-nagrarg-vorkaufsrecht",
+    "groesse": "Mindestgröße für das Vorkaufsrecht des Siedlungsunternehmens (nur landwirtschaftliche Grundstücke)",
+    "wert": 1,
+    "einheit": "ha (ab)",
+    "bezugsjahr": 2027,
+    "geltung": "Niedersachsen",
+    "quelle": "lt-ni-2026-drs-19-11732-nagrarg",
+    "fundstelle": "§ 11 Abs. 1, 3 NAgrarG",
+    "status": "belegt",
+    "anmerkung": "nicht bei reinem Wald; gilt ab Inkrafttreten im April 2027 (10. oder 14.4.); beschlossene Fassung gelesen, Gesetzblatt nicht"
+  },
+  {
+    "id": "rlnord-ni-nagrarg-waldteilung",
+    "groesse": "Waldfläche, unter der eine Teilung in der Regel als unwirtschaftlich gilt",
+    "wert": 3.5,
+    "einheit": "ha (kleiner als)",
+    "bezugsjahr": 2027,
+    "geltung": "Niedersachsen",
+    "quelle": "lt-ni-2025-drs-19-8144-nagrarg",
+    "fundstelle": "§ 9 Abs. 3 Nr. 3 NAgrarG",
+    "status": "belegt",
+    "anmerkung": "im Ausschuss unverändert geblieben; gilt ab Inkrafttreten im April 2027 (10. oder 14.4.); beschlossene Fassung gelesen, Gesetzblatt nicht"
+  },
+  {
     "id": "rlnord-ni-rsg-vorkaufsrecht",
     "groesse": "Mindestgröße für das siedlungsrechtliche Vorkaufsrecht",
     "wert": 0.5,
@@ -488,7 +536,7 @@
     "quelle": "faolex-2014-lwaldg-hh",
     "fundstelle": "§ 6 Abs. 1a LWaldG HH",
     "status": "offen",
-    "anmerkung": "oder Absenkung des Bestockungsgrads unter 0,6; Fassung Stand 2.12.2013, nicht amtliche Wiedergabe; Wortlaut am 19.12.2026 vom Prüfer in der FAOLEX-Kopie (Portalausdruck vom 07.12.2014) bestätigt; ob die Norm heute noch so gilt, ist ungeprüft (landesrecht-hamburg.de nicht erreichbar)"
+    "anmerkung": "oder Absenkung des Bestockungsgrads unter 0,6; Fassung Stand 2.12.2013, nicht amtliche Wiedergabe; Wortlaut am 19.12.2026 vom Prüfer in der FAOLEX-Kopie (Portalausdruck vom 07.12.2014) bestätigt; eine Hamburger Verordnung vom 11.11.2025 (HmbGVBl. S. 661) zitiert das Gesetz noch mit der letzten Änderung von 2013; amtlicher Wortlaut weiterhin nicht gelesen"
   },
   {
     "id": "rlnord-hh-bestockungsgrad",
@@ -500,7 +548,7 @@
     "quelle": "faolex-2014-lwaldg-hh",
     "fundstelle": "§ 6 Abs. 1a LWaldG HH",
     "status": "offen",
-    "anmerkung": "Wortlaut am 19.12.2026 vom Prüfer in der FAOLEX-Kopie (Portalausdruck vom 07.12.2014) bestätigt; ob die Norm heute noch so gilt, ist ungeprüft (landesrecht-hamburg.de nicht erreichbar)"
+    "anmerkung": "Wortlaut am 19.12.2026 vom Prüfer in der FAOLEX-Kopie (Portalausdruck vom 07.12.2014) bestätigt; eine Hamburger Verordnung vom 11.11.2025 (HmbGVBl. S. 661) zitiert das Gesetz noch mit der letzten Änderung von 2013; amtlicher Wortlaut weiterhin nicht gelesen"
   },
   {
     "id": "rlnord-hh-feuer-abstand",
@@ -512,7 +560,7 @@
     "quelle": "faolex-2014-lwaldg-hh",
     "fundstelle": "§ 10 Abs. 1 LWaldG HH",
     "status": "offen",
-    "anmerkung": "Wortlaut am 19.12.2026 vom Prüfer in der FAOLEX-Kopie (Portalausdruck vom 07.12.2014) bestätigt; ob die Norm heute noch so gilt, ist ungeprüft (landesrecht-hamburg.de nicht erreichbar)"
+    "anmerkung": "Wortlaut am 19.12.2026 vom Prüfer in der FAOLEX-Kopie (Portalausdruck vom 07.12.2014) bestätigt; eine Hamburger Verordnung vom 11.11.2025 (HmbGVBl. S. 661) zitiert das Gesetz noch mit der letzten Änderung von 2013; amtlicher Wortlaut weiterhin nicht gelesen"
   },
   {
     "id": "rlnord-hh-rauchverbot",
@@ -527,7 +575,7 @@
     "quelle": "faolex-2014-lwaldg-hh",
     "fundstelle": "§ 10 Abs. 3 LWaldG HH",
     "status": "offen",
-    "anmerkung": "Wortlaut am 19.12.2026 vom Prüfer in der FAOLEX-Kopie (Portalausdruck vom 07.12.2014) bestätigt; ob die Norm heute noch so gilt, ist ungeprüft (landesrecht-hamburg.de nicht erreichbar)"
+    "anmerkung": "Wortlaut am 19.12.2026 vom Prüfer in der FAOLEX-Kopie (Portalausdruck vom 07.12.2014) bestätigt; eine Hamburger Verordnung vom 11.11.2025 (HmbGVBl. S. 661) zitiert das Gesetz noch mit der letzten Änderung von 2013; amtlicher Wortlaut weiterhin nicht gelesen"
   },
   {
     "id": "rlnord-hh-gjb-teilung",

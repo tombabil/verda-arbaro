@@ -239,7 +239,7 @@ Spannen über die 22 Kreise, 2071–2100 (sofern nicht anders genannt): Temperat
    - CMIP6: P15 −10 bis P85 +6 im Jahr.
    - Die Lesart „weniger Regentage = mehr Trockentage“ wird von den beiden größeren Ensembles nicht gestützt.
 4. **Titelzahl der ReKIS-Steckbriefe** („Temperatursteigerung bis zum Jahr 2050“):
-   - Sie lässt sich nicht als Interpolation der Tabellenwerte erklären. Nordhausen: Titel +2,6 °C, Tabelle 2021–2050 +2 °C, 1991–2020 +1,2 °C [tlubn-2025-rekis-klimasteckbriefe, Steckbrief Nordhausen]. Ihr Bezug bleibt unklar.
+   - Sie lässt sich nicht als Interpolation der Tabellenwerte erklären. Nordhausen: Titel +2,6 °C, Tabelle 2021–2050 +2 °C, 1991–2020 +1,2 °C [tlubn-2025-rekis-klimasteckbriefe, Steckbrief Nordhausen]. Ihr Bezug bleibt unklar. An sechs anderen Kreisen passt eine lineare Interpolation auf das Jahr 2050 innerhalb der Rundung (siehe `klimaprojektionen-thueringen.md`, Streitpunkt 2); Nordhausen spricht dagegen.
    - Die Beobachtungswerte 1961–1990 sind in allen 17 Landkreisen identisch, nur die 5 Städte haben eigene Werte.
    - Im Kyffhäuserkreis weicht die Wintertemperatur 2071–2100 mit +3,6 K auffällig ab.
 5. **Ensemble-Mitte bei CMIP6:**

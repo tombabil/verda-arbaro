@@ -510,7 +510,43 @@
     "quelle": "thueringenforst-2026-waldwegebau",
     "fundstelle": "Webseite Waldwegebau, Absatz 1",
     "status": "umstritten",
-    "anmerkung": "PEFC-Waldbericht nennt 13.210 km (WIS A+B, Stand 2023); Abgrenzung unklar"
+    "anmerkung": "Meint nach Vergleich alle Besitzarten: 10.979 km Anfang 2014 (pefc-thueringen-2015-waldbericht, S. 54), 11.300 km laut ThüringenForst 2023; die Seite selbst nennt den Bezug nicht. Älterer Stand; aktuell 13.210 km (WIS A+B) bzw. knapp 13.600 km (th-wegenetz-befestigt-2023). Ergänzt 23.12.2026."
+  },
+  {
+    "id": "th-wegenetz-befestigt-2023",
+    "groesse": "Länge der befestigten Wege im Thüringer Wald, alle Eigentumsarten",
+    "wert": 13600,
+    "einheit": "km",
+    "bezugsjahr": 2023,
+    "geltung": "Thüringen, alle Besitzarten",
+    "quelle": "tlt-2023-drs-7-8502-reitwege",
+    "fundstelle": "S. 2, Antwort 4",
+    "status": "belegt",
+    "anmerkung": "„knapp“; Summe der Zustandsklassen 13.592 km (eigene Summe)"
+  },
+  {
+    "id": "th-wegenetz-zustand-gut-2023",
+    "groesse": "Anteil befestigter Waldwege in sehr gutem bis gutem Zustand",
+    "wert": 68,
+    "einheit": "%",
+    "bezugsjahr": 2023,
+    "geltung": "Thüringen, alle Besitzarten",
+    "quelle": "tlt-2023-drs-7-8502-reitwege",
+    "fundstelle": "S. 2, Antwort 4",
+    "status": "belegt",
+    "anmerkung": "9.309 km; mittelmäßig 24 % (3.279 km)"
+  },
+  {
+    "id": "th-wegenetz-zustand-schlecht-2023",
+    "groesse": "Anteil befestigter Waldwege in schlechtem Zustand",
+    "wert": 7,
+    "einheit": "%",
+    "bezugsjahr": 2023,
+    "geltung": "Thüringen, alle Besitzarten",
+    "quelle": "tlt-2023-drs-7-8502-reitwege",
+    "fundstelle": "S. 2, Antwort 4",
+    "status": "belegt",
+    "anmerkung": "1.004 km"
   },
   {
     "id": "th-walderschliessung-ausgaben-2020",
@@ -606,6 +642,118 @@
     "fundstelle": "Bericht 2021 S. 22, Bericht 2022; oberer Wert helbig-2022-pflege-holzabfuhrwege S. 2",
     "status": "umstritten",
     "anmerkung": "widerspricht dem bisherigen Simulations-Rechenwert 80 €/lfm (ve-weg-neubau-praxis); siehe oekonomie/kostensaetze-thueringen.md; oberer Wert gilt für Sachsen, nicht Deutschland. Prüfvermerk 2026-12-19."
+  },
+  {
+    "id": "th-wegeneubau-lkw-weg-kalkulation",
+    "groesse": "Neubaukosten LKW-Weg, Kalkulationsanhalt der Landesforstanstalt für Waldbesitzer",
+    "wert": 45,
+    "spanne": [
+      35,
+      55
+    ],
+    "einheit": "€/lfm",
+    "bezugsjahr": 2026,
+    "geltung": "Thüringen, Privat- und Körperschaftswald",
+    "quelle": "thueringenforst-2026-waldbesitzerportal-wegebau",
+    "fundstelle": "Abschnitt Kosten",
+    "status": "schaetzung",
+    "anmerkung": "grober Kalkulationsanhalt laut Quelle; Seite undatiert, Bezugsjahr = Jahr des Abrufs; Umsatzsteuer und Breite nicht genannt; Wert 45 = Mitte der Spanne (eigene Rechnung)"
+  },
+  {
+    "id": "th-wegeneubau-maschinenweg-kalkulation",
+    "groesse": "Neubaukosten Maschinenweg, Kalkulationsanhalt der Landesforstanstalt",
+    "spanne": [
+      5,
+      10
+    ],
+    "einheit": "€/lfm",
+    "bezugsjahr": 2026,
+    "geltung": "Thüringen",
+    "quelle": "thueringenforst-2026-waldbesitzerportal-wegebau",
+    "fundstelle": "Abschnitt Kosten",
+    "status": "schaetzung",
+    "anmerkung": "grober Kalkulationsanhalt laut Quelle; Seite undatiert, Bezugsjahr = Jahr des Abrufs; Umsatzsteuer und Breite nicht genannt"
+  },
+  {
+    "id": "th-wegeinstandsetzung-lkw-weg-kalkulation",
+    "groesse": "Kosten Instandsetzung LKW-Weg, Kalkulationsanhalt der Landesforstanstalt",
+    "spanne": [
+      5,
+      25
+    ],
+    "einheit": "€/lfm",
+    "bezugsjahr": 2026,
+    "geltung": "Thüringen",
+    "quelle": "thueringenforst-2026-waldbesitzerportal-wegebau",
+    "fundstelle": "Abschnitt Kosten",
+    "status": "schaetzung",
+    "anmerkung": "grober Kalkulationsanhalt laut Quelle; Seite undatiert, Bezugsjahr = Jahr des Abrufs; Umsatzsteuer und Breite nicht genannt; der rechnerische Staatswaldwert 13 €/lfm (th-wege-instandsetzung-2021) liegt darin"
+  },
+  {
+    "id": "th-wegepflege-kalkulation",
+    "groesse": "Kosten Wegepflege und Unterhaltung, Kalkulationsanhalt der Landesforstanstalt",
+    "spanne": [
+      0.5,
+      5
+    ],
+    "einheit": "€/lfm",
+    "bezugsjahr": 2026,
+    "geltung": "Thüringen",
+    "quelle": "thueringenforst-2026-waldbesitzerportal-wegebau",
+    "fundstelle": "Abschnitt Kosten",
+    "status": "schaetzung",
+    "anmerkung": "grober Kalkulationsanhalt laut Quelle; Seite undatiert, Bezugsjahr = Jahr des Abrufs; Umsatzsteuer und Breite nicht genannt; je Maßnahme oder je Jahr nicht angegeben, Pflege alle 2–3 Jahre empfohlen"
+  },
+  {
+    "id": "rlp-wegeneubau-foerderhoechstbetrag",
+    "groesse": "Förderhöchstbetrag Wegeneubau, einfache bis schwierige Verhältnisse",
+    "spanne": [
+      40,
+      55
+    ],
+    "einheit": "€/lfm",
+    "bezugsjahr": 2025,
+    "geltung": "Rheinland-Pfalz",
+    "quelle": "mkuem-rlp-2025-rundschreiben-forstfoerderung",
+    "fundstelle": "Nr. 14.5, S. 36",
+    "status": "belegt",
+    "anmerkung": "Zuschuss, keine Baukosten; bei 70 % Förderung ausgeschöpft ab rund 57 bzw. 79 €/lfm (eigene Rechnung); Mai 2026 unverändert (landesforsten-rlp-2026-merkblatt-wegebau, S. 7)"
+  },
+  {
+    "id": "rlp-wegeausbau-foerderhoechstbetrag",
+    "groesse": "Förderhöchstbetrag Wegeausbau",
+    "wert": 25,
+    "einheit": "€/lfm",
+    "bezugsjahr": 2025,
+    "geltung": "Rheinland-Pfalz",
+    "quelle": "mkuem-rlp-2025-rundschreiben-forstfoerderung",
+    "fundstelle": "Nr. 14.5, S. 36",
+    "status": "belegt",
+    "anmerkung": "Zuschuss, keine Baukosten; bei 70 % ausgeschöpft ab rund 36 €/lfm (eigene Rechnung)"
+  },
+  {
+    "id": "rlp-wegegrundinstandsetzung-foerderhoechstbetrag",
+    "groesse": "Förderhöchstbetrag Wegegrundinstandsetzung",
+    "wert": 20,
+    "einheit": "€/lfm",
+    "bezugsjahr": 2025,
+    "geltung": "Rheinland-Pfalz",
+    "quelle": "mkuem-rlp-2025-rundschreiben-forstfoerderung",
+    "fundstelle": "Nr. 14.5, S. 36",
+    "status": "belegt",
+    "anmerkung": "Zuschuss, keine Baukosten; mindestens 300 t Material je km; bei 70 % ausgeschöpft ab rund 29 €/lfm (eigene Rechnung)"
+  },
+  {
+    "id": "by-wegepflege-baysf-flossenbuerg-2023",
+    "groesse": "Kosten der Wegepflege je Laufmeter und Jahr, einschließlich gelegentlicher Splittgabe",
+    "wert": 0.2,
+    "einheit": "€/lfm und Jahr",
+    "bezugsjahr": 2023,
+    "geltung": "Bayern, Forstbetrieb Flossenbürg der Bayerischen Staatsforsten",
+    "quelle": "bylt-2023-drs-18-30535-forstwegepflege",
+    "fundstelle": "S. 3, Antwort 5",
+    "status": "belegt",
+    "anmerkung": "vier Pflegedurchgänge im Jahr auf Hauptwegen"
   },
   {
     "id": "th-wegepflege-staatswald-2020",
@@ -1868,6 +2016,72 @@
     "fundstelle": "Abschnitt 10, Bild 7, S. 23",
     "status": "schaetzung",
     "anmerkung": "Rückschnitt seitlich alle 2 Jahre"
+  },
+  {
+    "id": "leitung-schutzstreifen-gas-spanne",
+    "groesse": "Schutzstreifen Gashochdruckleitung über 16 bar nach DVGW G 463, bis DN 150 bis über DN 500",
+    "spanne": [
+      2,
+      10
+    ],
+    "einheit": "m",
+    "bezugsjahr": 2015,
+    "geltung": "Deutschland",
+    "quelle": "ndslt-2015-drs-17-3974-gasleitungen",
+    "fundstelle": "S. 2, Antwort 1",
+    "status": "belegt",
+    "anmerkung": "Behördenauskunft; Quelle spricht von „Abständen“; im Einzelfall breiter"
+  },
+  {
+    "id": "leitung-schutzstreifen-gas-dn500",
+    "groesse": "Schutzstreifenbreite Gashochdruckleitung DN 500",
+    "wert": 8,
+    "einheit": "m",
+    "bezugsjahr": 2024,
+    "geltung": "Rheinland-Pfalz, ein Vorhaben",
+    "quelle": "creos-2024-erlaeuterungsbericht-gashochdruckleitung",
+    "fundstelle": "S. 20",
+    "status": "belegt",
+    "anmerkung": "4 m je Seite; DN 100: 4 m; Antragsunterlage des Netzbetreibers nach DVGW G 463"
+  },
+  {
+    "id": "leitung-gehoelzabstand-gas",
+    "groesse": "Mindestabstand Bäume und tiefwurzelnde Sträucher zur Gashochdruckleitung, je Seite",
+    "wert": 2.5,
+    "einheit": "m",
+    "bezugsjahr": 2024,
+    "geltung": "Rheinland-Pfalz, ein Vorhaben",
+    "quelle": "creos-2024-erlaeuterungsbericht-gashochdruckleitung",
+    "fundstelle": "S. 22, Abschnitt 4.5.1.1",
+    "status": "belegt",
+    "anmerkung": "soweit nichts anderes vereinbart; Antragsunterlage des Netzbetreibers"
+  },
+  {
+    "id": "leitung-schutzstreifen-wasser-bis-dn150",
+    "groesse": "Schutzstreifenbreite Trinkwasserleitung bis DN 150",
+    "wert": 4,
+    "einheit": "m",
+    "bezugsjahr": 2020,
+    "geltung": "Sachsen, nach DVGW W 400-1",
+    "quelle": "schirgiswalde-kirschau-2020-bplan-schoesserstrasse",
+    "fundstelle": "S. 3, Abschnitt 4.2",
+    "status": "belegt",
+    "anmerkung": "auch zww-2018-schutz-von-anlagen, Nr. 4.2"
+  },
+  {
+    "id": "leitung-schutzstreifen-wasser-spanne",
+    "groesse": "Schutzstreifenbreite Wasserleitung, bis DN 150 bis über DN 600",
+    "spanne": [
+      4,
+      10
+    ],
+    "einheit": "m",
+    "bezugsjahr": 2018,
+    "geltung": "Sachsen, nach DVGW W 400-1",
+    "quelle": "zww-2018-schutz-von-anlagen",
+    "fundstelle": "Nr. 4.2, S. 2",
+    "status": "belegt",
+    "anmerkung": "4 m bis DN 150, 6 m bis DN 400, 8 m bis DN 600, 10 m darüber; 8 m bei DN 500 bestätigt durch ovag-2023-erlaeuterungsbericht-fernwasserleitung, S. 50"
   },
   {
     "id": "leitung-rueckschnitt-intervall-mittelspannung",

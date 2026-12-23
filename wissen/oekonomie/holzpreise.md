@@ -131,4 +131,4 @@ Holz nach einer Kalamität verkaufen zu müssen heißt, zum ungünstigsten Zeitp
 
 - Thüringer Sortimentspreise (ThüringenForst-Verkaufspreise je Güte und Stärke) wurden nicht frei gefunden; Thüringer Preisspannen gibt es nur für 2022 (siehe Eintrag holzpreise-thueringen).
 - Submissionsmittel in Thüringen gibt es nur für Eiche (2024, 2025), nicht für andere Baumarten.
-- Ob die Preise in Sachsen-Anhalt Umsatzsteuer enthalten und für welchen Lieferort sie gelten, steht nicht in der Quelle.
+- Ob die Preise in Sachsen-Anhalt Umsatzsteuer enthalten, steht nicht in der Quelle. Der Lieferort ist geklärt: Die Preise gelten für unentrindetes, an den Lkw-Weg gerücktes Holz [mlu-lsa-2014-waldbewertungsrichtlinie].

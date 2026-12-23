@@ -284,7 +284,7 @@
     "geltung": "Thüringen, Hohe Schrecke",
     "quelle": "naturstiftung-david-2018-hohe-schrecke",
     "fundstelle": "S. 1",
-    "anmerkung": "Einzige geprüfte Angabe, vom Projektträger; andernorts genannte 7.500 ha nicht geprüft",
+    "anmerkung": "Gerundete Trägerangabe. Aufgeschlüsselt 2011: 6.029 ha Thüringen, 862 ha Sachsen-Anhalt, dazu 770 ha Beichlinger Schmücke (naturstiftung-david-2011-hohe-schrecke-journal-02, PDF-S. 3 und 6), je nach Abgrenzung also 6.029 bis rund 7.660 ha; 2026 nennt der Träger rund 8.000 ha",
     "status": "schaetzung"
   },
   {
@@ -316,12 +316,39 @@
     "groesse": "Fläche Knepp Estate",
     "wert": 1416,
     "einheit": "ha",
-    "bezugsjahr": 2026,
+    "bezugsjahr": 2006,
     "geltung": "England, West Sussex",
-    "quelle": "knepp-2026-website",
-    "fundstelle": "Seite Background",
-    "anmerkung": "3.500 acres, eigene Umrechnung (1 acre = 0,4047 ha); Selbstangabe",
-    "status": "schaetzung"
+    "quelle": "greenaway-2006-knepp-ausgangserhebung",
+    "fundstelle": "S. 1",
+    "anmerkung": "Behördenschrift; die Betriebsseite nennt 3.500 acres, umgerechnet derselbe Wert",
+    "status": "belegt"
+  },
+  {
+    "id": "rewilding-knepp-besatz",
+    "groesse": "Tierbesatz Knepp, Südblock",
+    "spanne": [
+      0.13,
+      0.37
+    ],
+    "einheit": "Großvieheinheiten (LSU)/ha",
+    "bezugsjahr": 2019,
+    "geltung": "England, Knepp, Südblock (450 ha)",
+    "quelle": "tanentzap-2023-knepp-beweidungsausschluss",
+    "fundstelle": "S. 3, Abb. 1",
+    "status": "belegt",
+    "anmerkung": "jährliche Werte seit 2009, berechnet mit zwei verschiedenen Umrechnungssätzen; 2018 und 2019 wurden 0,18–0,19 LSU/ha entnommen"
+  },
+  {
+    "id": "rewilding-knepp-beweidung-gehoelzvielfalt",
+    "groesse": "Wirkung der Beweidung auf die Gehölzvielfalt gegenüber gezäunten Flächen",
+    "wert": -73,
+    "einheit": "%",
+    "bezugsjahr": 2018,
+    "geltung": "England, Knepp, Südblock, Zaunversuch über 9 Jahre",
+    "quelle": "tanentzap-2023-knepp-beweidungsausschluss",
+    "fundstelle": "S. 1",
+    "status": "belegt",
+    "anmerkung": "Gesamtkohlenstoff -23 %; bodenlebende Gliederfüßer +21 % Vielfalt und +167 % Biomasse"
   },
   {
     "id": "rewilding-knepp-fleisch",
@@ -428,7 +455,7 @@
     "geltung": "Deutschland, 66 Flächen",
     "quelle": "dbu-naturerbe-2026-pm-jahresbericht-2025",
     "fundstelle": "S. 1",
-    "anmerkung": "Jahresbericht 2022 nennt rund 70.000 ha",
+    "anmerkung": "Weitere Angaben: rund 70.000 ha (Jahresbericht 2022, Stenogramm Juni 2026). 2024 gingen fünf von 71 Liegenschaften an den Bund zurück (dbu-naturerbe-2026-jahresabschluss-2025, PDF-S. 10); Hektar dieser Flächen nicht belegt",
     "status": "umstritten"
   },
   {
@@ -575,8 +602,23 @@
     "geltung": "Italien, Zentralapennin",
     "quelle": "rewilding-europe-2026-landschaften",
     "fundstelle": "Seite Central Apennines",
-    "anmerkung": "2014 etwa 50, 2022 etwa 65 (Abschnitt Erfolge); dieselbe Seite nennt im Einleitungstext einen aktuellen Bestand von 73-88 Bären im Verbreitungsgebiet; Verbandsangaben ohne Datum",
+    "anmerkung": "2014 etwa 50, 2022 etwa 65 (Abschnitt Erfolge); dieselbe Seite nennt im Einleitungstext einen aktuellen Bestand von 73-88 Bären im Verbreitungsgebiet; Verbandsangaben ohne Datum. Letzte förmliche Schätzung: siehe rewilding-apennin-baeren-amtlich-2014",
     "status": "umstritten"
+  },
+  {
+    "id": "rewilding-apennin-baeren-amtlich-2014",
+    "groesse": "Marsischer Braunbär, letzte förmliche Bestandsschätzung",
+    "spanne": [
+      45,
+      69
+    ],
+    "einheit": "Tiere",
+    "bezugsjahr": 2014,
+    "geltung": "Italien, Nationalpark Abruzzen, Latium und Molise mit Pufferzone",
+    "quelle": "ispra-2025-marsischer-braunbaer",
+    "fundstelle": "Abschnitt Population size data",
+    "status": "belegt",
+    "anmerkung": "Behördenangabe; neue genetische Erhebung für Sommer 2025 geplant"
   },
   {
     "id": "rewilding-hohe-schrecke-kauf-2025",

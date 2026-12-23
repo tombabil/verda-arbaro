@@ -4,7 +4,7 @@ thema: waldbau
 status: umstritten
 stand: 2026-12-18
 geltung: Thüringen, mit Hinweisen für Mitteleuropa
-quellen: [hessenmoeller-2018-buchenplenterwald-thueringen, droessler-2015-buchen-edellaubholz-hainich, droessler-2025-bergahorn-thueringen, schall-2018-bewirtschaftung-biodiversitaet-buche, mueller-kroehling-2014-eichenwaelder-ffh, zingg-2012-ueberall-plentern, lenk-kenk-2007-wachstum-plenterwald]
+quellen: [hessenmoeller-2018-buchenplenterwald-thueringen, droessler-2015-buchen-edellaubholz-hainich, droessler-2025-bergahorn-thueringen, schall-2018-bewirtschaftung-biodiversitaet-buche, mueller-kroehling-2014-eichenwaelder-ffh, zingg-2012-ueberall-plentern, lenk-kenk-2007-wachstum-plenterwald, meyer-2022-management-buchensterben-duerre]
 ---
 
 # Laubholz-Dauerwald – Buche, Edellaubholz und ungleichaltrige Laubwälder
@@ -52,4 +52,4 @@ Klassische Plenterwälder sind Tannen-Fichten-Buchen-Bergmischwälder; Tanne und
 ## Offene Fragen
 
 - Laubholz-Dauerwälder außerhalb Thüringens (zum Beispiel Buchen-Dauerwald in Baden-Württemberg, Beck 2015) wurden nicht ausgewertet.
-- Klimarisiken (Trockenheit, Buchen-Vitalitätsverluste seit 2018) für Buchen-Dauerwald nicht recherchiert.
+- Klimarisiken für Buchen-Dauerwald: teilweise beantwortet. In elf hessischen Naturwaldreservaten stieg die jährliche Buchensterblichkeit 2018–2019 signifikant auf 1,6–2,1 %, in den bewirtschafteten Vergleichsflächen (Hochdurchforstung, später Zielstärkennutzung) nicht; der Unterschied zwischen beiden war nicht signifikant. Im Wirtschaftswald starben eher große, herrschende Bäume [meyer-2022-management-buchensterben-duerre, S. 1162, 1165]. Trockene, flachgründige Standorte und die Jahre nach 2020 fehlen.

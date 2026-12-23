@@ -2,9 +2,9 @@
 titel: Genehmigung nach dem Grundstückverkehrsgesetz und Freigrenzen der Länder
 thema: kauf
 status: belegt
-stand: 2026-12-19
+stand: 2026-12-23
 geltung: Deutschland
-quellen: [grdstvg-2026, dnoti-2019-freigrenzen, tlt-2023-drs-7-9113-thuerafsg, rsiedlg-2026, thuerwaldg-2026-amtlich, ngrdstlwg-2022]
+quellen: [grdstvg-2026, dnoti-2019-freigrenzen, tlt-2023-drs-7-9113-thuerafsg, rsiedlg-2026, thuerwaldg-2026-amtlich, ngrdstlwg-2022, lt-ni-2026-drs-19-11732-nagrarg, lt-ni-2025-drs-19-8144-nagrarg, aggrdstvg-bb-2026]
 ---
 
 # Genehmigung nach dem Grundstückverkehrsgesetz
@@ -34,6 +34,8 @@ Der Verkauf land- und forstwirtschaftlicher Grundstücke braucht eine behördlic
 
 **Freigrenzen der Länder** (DNotI-Übersicht, Stand 1.1.2019; Verband, ohne Gewähr) [dnoti-2019-freigrenzen, S. 1–2]: siehe Tabelle. In Baden-Württemberg ist das GrdstVG seit 1.7.2010 durch das Agrarstrukturverbesserungsgesetz (ASVG) ersetzt [dnoti-2019-freigrenzen, S. 3]. Thüringen: genehmigungsfrei, wenn das Grundstück kleiner als 0,25 ha ist (Gesetz über die Genehmigungsfreiheit im Verkehr mit land- und forstwirtschaftlichen Grundstücken vom 30.1.1997) [dnoti-2019-freigrenzen, S. 16]. Der Gesetzentwurf von 2023 bestätigt 0,25 ha als damals geltende Grenze [tlt-2023-drs-7-9113-thuerafsg, S. 2].
 
+**Niedersachsen ab April 2027.** Das Niedersächsische Agrarstrukturgesetz ersetzt dort die Genehmigungsregeln des GrdstVG und gilt auch für Wald. Ein Preis von mehr als 35 % über dem Verkehrswert gilt in der Regel als grobes Missverhältnis; versagt werden darf deswegen nur, wenn ein Land- oder Forstwirt mindestens zum Verkehrswert kaufen will und kann [lt-ni-2026-drs-19-11732-nagrarg, § 9 Abs. 1, 4]. Die Regelgrenze von 3,5 ha bei der Teilung von Wald bleibt [lt-ni-2025-drs-19-8144-nagrarg, § 9 Abs. 3 Nr. 3]. Einzelheiten im Ländereintrag Niedersachsen.
+
 **Thüringer Reformentwurf 2023** [tlt-2023-drs-7-9113-thuerafsg]: Genehmigungs- und Anzeigegrenze sollte künftig 1 ha betragen, übergangsweise bis Ende 2028 bei 0,25 ha bleiben (S. 25); Anteilskäufe an Agrarbetrieben (Share Deals) sollten ab 50 % anzeige- und ab 90 % genehmigungspflichtig werden; die Preismissbrauchsgrenze (50 % über Marktpreis) sollte regional auf 20 % sinken können (S. 2). Eine Verabschiedung wurde nicht gefunden.
 
 ## Zahlen
@@ -43,12 +45,12 @@ Der Verkauf land- und forstwirtschaftlicher Grundstücke braucht eine behördlic
 | Baden-Württemberg | 1 ha (nach ASVG) | [dnoti-2019-freigrenzen, S. 1] |
 | Bayern | 1 ha (Gemeinden 2 ha) | [dnoti-2019-freigrenzen, S. 1] |
 | Berlin | 1 ha | [dnoti-2019-freigrenzen, S. 1] |
-| Brandenburg | 2 ha | [dnoti-2019-freigrenzen, S. 1] |
+| Brandenburg | unter 2 ha | [aggrdstvg-bb-2026, § 1] |
 | Bremen | 0,25 ha | [dnoti-2019-freigrenzen, S. 1] |
 | Hamburg | 1 ha | [dnoti-2019-freigrenzen, S. 1] |
 | Hessen | 0,25 ha | [dnoti-2019-freigrenzen, S. 1] |
 | Mecklenburg-Vorpommern | 2 ha | [dnoti-2019-freigrenzen, S. 1] |
-| Niedersachsen | unter 0,5 ha seit 01.09.2022 (Erwerb durch Kommunen oder Naturschutzvereinigungen: 1 ha); DNotI-Stand 2019: 1 ha | [ngrdstlwg-2022, § 1 Abs. 1; dnoti-2019-freigrenzen, S. 1] |
+| Niedersachsen | unter 0,5 ha seit 01.09.2022 (Erwerb durch Kommunen oder Naturschutzvereinigungen: 1 ha); ab April 2027 unter 1 ha; DNotI-Stand 2019: 1 ha | [ngrdstlwg-2022, § 1 Abs. 1; lt-ni-2026-drs-19-11732-nagrarg, § 6; dnoti-2019-freigrenzen, S. 1] |
 | Nordrhein-Westfalen | 1 ha | [dnoti-2019-freigrenzen, S. 2] |
 | Rheinland-Pfalz | 0,5 ha | [dnoti-2019-freigrenzen, S. 2] |
 | Saarland | 0,15 ha | [dnoti-2019-freigrenzen, S. 2] |
@@ -61,7 +63,7 @@ Der Verkauf land- und forstwirtschaftlicher Grundstücke braucht eine behördlic
 
 ## Streitpunkte
 
-- Die Länderwerte stammen aus einer Verbandsübersicht des Deutschen Notarinstituts (ohne Gewähr) mit Stand 2019; die Landesgesetze selbst wurden außer für Thüringen nicht gelesen, in `kauf.json` stehen sie deshalb als „schaetzung“; einige Länder (z. B. mit neuen Agrarstrukturgesetzen) können sie seitdem geändert haben. Für Thüringen ist 0,25 ha durch den Entwurf von Ende 2023 bestätigt, für 2024–2026 aber nicht amtlich geprüft.
+- Die Länderwerte stammen aus einer Verbandsübersicht des Deutschen Notarinstituts (ohne Gewähr) mit Stand 2019; die Landesgesetze selbst wurden hier außer für Brandenburg und Niedersachsen nicht gelesen, in `kauf.json` stehen sie deshalb als „schaetzung“; einige Länder (z. B. mit neuen Agrarstrukturgesetzen) können sie seitdem geändert haben. Für Thüringen ist 0,25 ha durch den Entwurf von Ende 2023 bestätigt, für 2024–2026 aber nicht amtlich geprüft.
 - Thüringen: Der Status des ThürAFSG-Entwurfs (Drs. 7/9113) ist nicht abschließend geklärt; vermutlich erledigte er sich mit dem Ende der Wahlperiode 2024 (nicht belegt).
 
 ## Bedeutung für Waldbesitzer
@@ -76,6 +78,6 @@ In Thüringen braucht fast jeder Waldkauf über 2.500 m² eine Genehmigung. Wer 
 
 ## Offene Fragen
 
-- Aktuelle Freigrenzen aller Länder (Stand 2026).
+- Aktuelle Freigrenzen der übrigen Länder (Stand 2026); im Landesgesetz gelesen sind hier Brandenburg und Niedersachsen.
 - Endgültiger Verbleib des Thüringer Agrar- und Forstflächenstrukturgesetzes.
 - Wie die Thüringer Genehmigungsbehörde das „grobe Missverhältnis“ bei Wald in der Praxis bemisst.

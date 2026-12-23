@@ -4,7 +4,7 @@ thema: rewilding
 status: belegt
 stand: 2026-12-23
 geltung: Deutschland
-quellen: [zug-2021-wildnisfonds-infoblatt, foerderdatenbank-2026-wildnisfonds, bmuv-2024-frl-klimawildnis, naturstiftung-david-2026-jahresbericht-2025]
+quellen: [zug-2021-wildnisfonds-infoblatt, foerderdatenbank-2026-wildnisfonds, bmuv-2024-frl-klimawildnis, naturstiftung-david-2026-jahresbericht-2025, bt-2026-drs-21-7344-flaechenerwerbe]
 ---
 
 # Wildnisfonds und KlimaWildnis
@@ -49,7 +49,16 @@ Der Bund kauft über zwei Förderprogramme Wildnis: Der **Wildnisfonds** (Richtl
 | CO2-Senke (Schätzung) | 2,1 t CO2e/ha/Jahr | [bmuv-2024-frl-klimawildnis, Nr. 1.2] |
 | Mittelabfluss 2025 beide Programme | > 70 Mio. EUR, ~2.900 ha | [naturstiftung-david-2026-jahresbericht-2025, PDF-S. 6] |
 
-Aus der letzten Zeile ergibt sich rechnerisch ein Mittelwert von grob 24.000 EUR je ha (eigene Rechnung; vermischt Kauf, Nutzungsverzicht, Nebenkosten und Personal, daher nur Größenordnung).
+**Belegte Kaufpreise (KlimaWildnis)** [bt-2026-drs-21-7344-flaechenerwerbe, Anlage]:
+
+| Fläche | Größe | Kaufpreis | je ha (eigene Rechnung) | Seite |
+|---|---|---|---|---|
+| Hohe Schrecke, Südhang (Thüringen) | 766,70 ha | 22.050.000 € | rund 28.800 € | S. 12 |
+| Stolberg, Südharz (Sachsen-Anhalt) | 989,75 ha | 29.692.359 € | rund 30.000 €; Preis über dem gutachterlichen Marktwert | S. 10–11 |
+
+In Prüfung war ein Kauf von rund 32 ha alten Waldes im Eichsfeld (beantragt 844.687 €, Förderquote 95 %) [ebd., S. 14–15].
+
+Aus der letzten Zeile der oberen Tabelle ergibt sich rechnerisch ein Mittelwert von grob 24.000 EUR je ha (eigene Rechnung; vermischt Kauf, Nutzungsverzicht, Nebenkosten und Personal, daher nur Größenordnung).
 
 ## Streitpunkte
 
@@ -67,4 +76,4 @@ Option „Verkauf/Nutzungsverzicht an Wildnisprogramm“ mit Erlös bis Verkehrs
 
 - Aktuelles Jahresbudget des Wildnisfonds (Bundeshaushalt 2026) nicht geprüft.
 - Volltext der Richtlinie vom 24.06.2019 über die Förderdatenbank gelesen; spätere Änderungen der Richtlinie (Bundesanzeiger) nicht geprüft.
-- Kaufpreise je ha in weiteren geförderten Fällen (belegt ist die Hohe Schrecke, siehe `hohe-schrecke.md`).
+- Kaufpreise je ha in weiteren geförderten Fällen (belegt sind Hohe Schrecke und Stolberg, siehe oben und `hohe-schrecke.md`).

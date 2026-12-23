@@ -659,7 +659,7 @@ Aus dieser Übersicht werden keine Kennzahlen abgeleitet. Die Datei `wissen/zahl
   - die Verweildauer öffentlich-rechtlicher Folgen nach den Telemedienkonzepten.
 - BR „Unser Land“ ist mit der Sendungsseite erfasst [br-2026-unser-land]. Einzelne Dauerwald- oder Waldumbau-Beiträge wurden nicht gesucht. Der YouTube-Kanal „Freistaat Thüringen“ und die Mediatheken von MDR (Thüringen-Bezug) und ZDF wurden nicht ausgewertet.
 - Nicht geprüft: ob die ANW, der Thüringer Waldbesitzerverband oder das FFK Gotha Videos auf anderen Plattformen oder als Einbettungen auf ihren Websites anbieten.
-- Eine belegte fachliche Einordnung der Thesen von Pierre Ibisch und Lutz Fähser im Vergleich mit Positionen der forstlichen Ressortforschung fehlt noch.
+- Die Klimaschutzthesen des Gutachtens Schick und Ibisch sind in `praxisbehauptungen-im-faktencheck-schutz-und-recht.md` und `../oekonomie/co2-klimaschutzprojekte.md` eingeordnet. Für das Lübecker Konzept (Lutz Fähser) fehlt ein solcher Vergleich noch.
 - Fachlicher Hintergrund und Finanzierung des Betreibers von Leave Curious sind ungeklärt.
 - Inhalte der genannten Videos wurden nicht angesehen oder transkribiert. Die Auswahl der „wertvollsten“ Videos stützt sich auf Titel, Länge, Vortragende und Betreiber, nicht auf eine inhaltliche Prüfung. (Nachtrag 21.12.2026: 260 Videos und Folgen sind inzwischen über ihre Untertitelspuren bzw. Transkriptionen ausgewertet, siehe Abschnitt „Stand der Transkript-Auswertung“. Die übrigen Videos dieser Übersicht sind weiterhin nicht inhaltlich geprüft.)
 

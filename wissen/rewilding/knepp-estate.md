@@ -2,9 +2,9 @@
 titel: Referenzprojekt Knepp Estate (West Sussex, England)
 thema: rewilding
 status: umstritten
-stand: 2026-12-20
+stand: 2026-12-23
 geltung: England, Tonboden des Low Weald
-quellen: [knepp-2026-website, perino-2019-rewilding, rewilding-britain-2021-knepp]
+quellen: [knepp-2026-website, perino-2019-rewilding, rewilding-britain-2021-knepp, tanentzap-2023-knepp-beweidungsausschluss, pates-2025-knepp-boothby-pflanzen, greenaway-2006-knepp-ausgangserhebung, qmul-2021-knepp-gehoelzzuwachs, tinch-2012-knepp-oekosystemleistungen, knepp-2024-wildland-carbon-project]
 ---
 
 # Knepp Estate
@@ -13,12 +13,13 @@ quellen: [knepp-2026-website, perino-2019-rewilding, rewilding-britain-2021-knep
 
 | Merkmal | Angabe |
 |---|---|
-| Fläche | 3.500 acres, rund 1.400 ha (eigene Umrechnung) [knepp-2026-website, Background] |
+| Fläche | 1.416 ha [greenaway-2006-knepp-ausgangserhebung, S. 1]; der Betrieb nennt 3.500 acres [knepp-2026-website, Background] |
 | Betreiber | Knepp Castle Estate (privates Gut) |
 | Beginn | Februar 2000 Verkauf der Milchviehherden und Maschinen, Ackerbau an Lohnunternehmer vergeben; Agrarumweltförderung (Countryside Stewardship) ab 2001 [knepp-2026-website, Background] |
 | Tiere | Longhorn-Rinder, Exmoor-Ponys, Tamworth-Schweine, Rot-, Dam- und Rehwild [knepp-2026-website, Free-Roaming Herbivores] |
+| Tierbesatz | 0,13–0,37 Großvieheinheiten je ha im Südblock (450 ha) [tanentzap-2023-knepp-beweidungsausschluss, S. 3] |
 
-Alle Angaben stammen aus der Selbstdarstellung des Betriebs (Praxisquelle, niedrige Verlässlichkeit). Begutachtete Studien zu Knepp wurden nicht gelesen.
+Betriebsgeschichte, Fleischmenge und Artenzahlen stammen aus der Selbstdarstellung des Betriebs (Praxisquelle, niedrige Verlässlichkeit). Fläche, Tierbesatz und Wirkung der Beweidung sind durch eine Behördenschrift und zwei begutachtete Studien belegt.
 
 ## Grundlagen
 
@@ -33,14 +34,22 @@ Alle Angaben stammen aus der Selbstdarstellung des Betriebs (Praxisquelle, niedr
 - Brutvogel-Abundanz im Südblock: +916 % seit 2007.
 - Wirbellose: 567 → 656 Arten (2015–2025).
 
+**Begutachtete Ergebnisse.**
+
+- In einem neunjährigen Zaunversuch hatten beweidete Flächen 73 % weniger Gehölzvielfalt und 23 % weniger Gesamtkohlenstoff als gezäunte. Bodenlebende Gliederfüßer waren dagegen vielfältiger (+21 %) und hatten mehr Biomasse (+167 %) [tanentzap-2023-knepp-beweidungsausschluss, S. 1].
+- Der stark beweidete mittlere Block ist bei Pflanzen weniger vielfältig als Nord- und Südblock. Die Autoren führen das auf die bewusst hohe Zahl an Hirschen und Rindern zurück [pates-2025-knepp-boothby-pflanzen, PDF-S. 9–10 und 13].
+
+**Kohlenstoff und Kosten (nicht begutachtet).** Ein Projektbericht nennt 3,3 bis 4,8 t CO2-Äquivalente je ha und Jahr im Boden [knepp-2024-wildland-carbon-project, PDF-S. 25]. Eine Studie für die Naturschutzbehörde berechnete einen Kapitalwert von 3,67 Mio. £ über zehn Jahre, getragen vor allem von Leistungen ohne Marktpreis [tinch-2012-knepp-oekosystemleistungen, S. 17–18]. Prüfung im Faktencheck, Eintrag FC-N01 (`../medien/praxisbehauptungen-im-faktencheck-rewilding-ausland.md`).
+
 ## Zahlen
 
-Siehe oben.
+Siehe oben. Ausgangszustand 2005: 60 % Grünland, 21 % Wald oder Hutewald, 1,1 % Gebüsch auf der Projektfläche; geschätzt 550 Weidetiere, davon 500 Hirsche [greenaway-2006-knepp-ausgangserhebung, S. 1–2].
 
 ## Streitpunkte
 
 - Die Prozentangaben passen teils nicht zu den genannten Ausgangs- und Endwerten (9 → 62 entspräche rund +589 %, genannt werden +511 %), Basisjahre wechseln, Kontrollflächen fehlen [knepp-2026-website, Review].
 - Grundsätzlich beschreiben Perino et al., dass hohe Dichten großer Pflanzenfresser ohne Kontrolle durch Beutegreifer der Häufigkeit und Vielfalt anderer Artengruppen schaden können [perino-2019-rewilding, S. 9–10]; Knepp regelt die Bestände durch Entnahme [knepp-2026-website, Free-Roaming Herbivores].
+- Gehölzzuwachs im Südblock: Die Betriebsseite nennt rund 96 ha neues Gebüsch 2001–2019 [knepp-2026-website, Review], die auswertende Hochschule mehr als 1,3 Mio. m² (130 ha) neue Gehölzfläche und einen Anstieg des Anteils von 13 auf 42 % [qmul-2021-knepp-gehoelzzuwachs]. 29 Prozentpunkte von 450 ha sind rund 130 ha, die Hochschulzahl ist also in sich stimmig (eigene Rechnung). Sie zählt Wald und Gebüsch zusammen; ob das den Unterschied zu 96 ha erklärt, ist nicht belegt.
 - Übertragbarkeit: Knepp ist ehemalige Agrarfläche, kein Wald; Ergebnisse betreffen Gebüsch- und Offenlandarten.
 
 ## Bedeutung für Waldbesitzer
@@ -49,9 +58,10 @@ Beispiel für ein Betriebsmodell aus Agrarumweltförderung und Fleischvermarktun
 
 ## Bedeutung für die Simulation
 
-Parameter: Tierbesatz mit Entnahme, Fleischerlös, Agrarumweltprämie; Sukzession von Offenland zu Gebüsch.
+Parameter: Tierbesatz (0,13–0,37 Großvieheinheiten je ha) mit Entnahme, Fleischerlös, Agrarumweltprämie; Sukzession von Offenland zu Gebüsch.
 
 ## Offene Fragen
 
-- Begutachtete Studien zu Knepp (z. B. Bodenkohlenstoff, Vögel, Insekten) lesen.
-- Tierbesatz je Hektar nicht belegt.
+- Begutachtete Belege für die Bestandszahlen von Vögeln und Insekten fehlen weiter; zum Kohlenstoff gibt es weitere, noch nicht gelesene Fachartikel.
+- Tierbesatz im mittleren und nördlichen Block (belegt ist nur der Südblock).
+- Reine Gebüschfläche aus der Laserscan-Auswertung (96 oder 130 ha).

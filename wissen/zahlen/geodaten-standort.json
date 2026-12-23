@@ -6244,7 +6244,22 @@
     "quelle": "saga-2025-dgm1-thueringen",
     "fundstelle": "Werkzeugbeschreibung",
     "status": "schaetzung",
-    "anmerkung": "Nur Sekundärquelle; amtliche Downloadseite wegen Captcha nicht gelesen"
+    "anmerkung": "Rasterweite in Metern nur sekundär; dass das TLBG ein DGM1 aus Laserscanning herstellt, ist amtlich belegt (ted-2019-2025-tlbg-laserscanning, 224987-2019, II.1.4). Amtliche Beschreibung am 23.12.2026 nicht erreichbar."
+  },
+  {
+    "id": "geo-befliegung-dgm1-zeitraum",
+    "groesse": "Ausgeschriebene Flugjahre Laserscanning für DGM1 und DOM1",
+    "spanne": [
+      2020,
+      2025
+    ],
+    "einheit": "Jahr",
+    "bezugsjahr": 2023,
+    "geltung": "Thüringen",
+    "quelle": "ted-2019-2025-tlbg-laserscanning",
+    "fundstelle": "224987-2019, 128644-2021 und 275661-2023, jeweils II.2",
+    "status": "belegt",
+    "anmerkung": "2020/21 Mittel- und Ostthüringen (Los 2020_1), 2022/23 Nord- und Westthüringen, 2024/25 Südthüringen; geplante Jahre laut Vergabe; Losflächen zusammen rund 17.750 km² und damit mehr als die Landesfläche (eigene Summe); weitere Befliegung 2026/27 ausgeschrieben (390036-2025)"
   },
   {
     "id": "geo-aufloesung-dom2",

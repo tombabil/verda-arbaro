@@ -64,7 +64,7 @@ Folgerung für die Simulation (Annahme): liegendes Kronenholz, Wurzelteller und 
 
 ## Offene Fragen
 
-- Methode und Datum der Bestandsschätzung für den Hainich; neuere Zahlen.
+- Methode und Datum der Bestandsschätzung für den Hainich; neuere Zahlen. Am 23.12.2026 erneut in Fachzeitschriften, Projektberichten und Landesquellen gesucht: keine Dichte mit Methode für den Hainich gefunden.
 - Ergebnisse der Hainich-Telemetrie 1996–1999 mit Streifgebietsgrößen (in der Quelle nur erzählend).
 - Worin die Thüringer Liste die Gefahr der Bastardierung (Risikofaktor B) konkret sieht, steht in der Gesamttabelle nicht; der Kapiteltext wurde dazu nicht ausgewertet.
 - Wurfplatzwahl in Zahlen (Anteil Baumhöhlen, Totholz, Wurzelteller): nicht belegt.

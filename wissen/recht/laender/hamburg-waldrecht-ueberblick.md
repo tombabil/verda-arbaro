@@ -2,16 +2,16 @@
 titel: Hamburg – Wald- und Jagdrecht für Waldbesitzer im Überblick
 thema: recht-wald
 status: offen
-stand: 2026-12-19
+stand: 2026-12-23
 geltung: Freie und Hansestadt Hamburg
-quellen: [faolex-2014-lwaldg-hh, lexaris-2023-hmbjagdg, hmbjagdg-2025, bjagdg-2026, bnatschg-2026, dnoti-2026-vorkaufsrechte, dnoti-2019-freigrenzen]
+quellen: [faolex-2014-lwaldg-hh, hmbgvbl-2025-nr40-bauvorlagenvo, hmbgvbl-2013-nr49-lwaldg, lexaris-2023-hmbjagdg, hmbjagdg-2025, bjagdg-2026, bnatschg-2026, dnoti-2026-vorkaufsrechte, dnoti-2019-freigrenzen]
 ---
 
 # Hamburg – Wald- und Jagdrecht im Überblick
 
 Dieser Eintrag beschreibt, was die Gesetze regeln. Er ist keine Rechtsberatung.
 
-**Vorbehalt:** Das amtliche Portal landesrecht-hamburg.de war am 19.12.2026 nicht erreichbar. Der Eintrag stützt sich auf zwei nicht amtliche Wiedergaben: das Landeswaldgesetz im Stand Ende 2013 (Archiv der FAO) und das Jagdgesetz im Stand 2023. Spätere Änderungen sind nicht geprüft. Daher Status „offen“. Bei der unabhängigen Prüfung am 19.12.2026 war das Portal weiterhin nicht erreichbar; alle Aussagen mit Paragraf wurden an diesen beiden Wiedergaben nachgelesen und stimmen mit ihnen überein.
+**Vorbehalt:** Das amtliche Portal landesrecht-hamburg.de war am 19.12.2026 nicht erreichbar. Der Eintrag stützt sich auf zwei nicht amtliche Wiedergaben: das Landeswaldgesetz im Stand Ende 2013 (Archiv der FAO) und das Jagdgesetz im Stand 2023. Beim Waldgesetz spricht das Gesetzblatt dafür, dass dieser Stand im November 2025 noch galt; beim Jagdgesetz sind spätere Änderungen nicht geprüft. Daher Status „offen“. Bei der unabhängigen Prüfung am 19.12.2026 war das Portal weiterhin nicht erreichbar; alle Aussagen mit Paragraf wurden an diesen beiden Wiedergaben nachgelesen und stimmen mit ihnen überein.
 
 ## Kurzfassung
 
@@ -21,7 +21,7 @@ Hamburg hat ein kurzes Landeswaldgesetz von 1978. Der gesamte Wald der Stadt gil
 
 ### (1) Landeswaldgesetz
 
-- **Name und Fassung:** Landeswaldgesetz vom 13.3.1978 (HmbGVBl. S. 74), gelesener Stand: letzte Änderung durch Art. 1 des Gesetzes vom 2.12.2013 (HmbGVBl. S. 484) [faolex-2014-lwaldg-hh, Kopf]. Ob es seither geändert wurde, ist offen.
+- **Name und Fassung:** Landeswaldgesetz vom 13.3.1978 (HmbGVBl. S. 74), gelesener Stand: letzte Änderung durch Art. 1 des Gesetzes vom 2.12.2013 (HmbGVBl. S. 484) [faolex-2014-lwaldg-hh, Kopf]. Diese Änderung betraf nur die §§ 2 und 5 [hmbgvbl-2013-nr49-lwaldg, Art. 1]. Eine Verordnung vom 11.11.2025 zitiert das Gesetz weiterhin in diesem Stand [hmbgvbl-2025-nr40-bauvorlagenvo, S. 661]; spätere Änderungen sind nicht geprüft.
 - **Waldbegriff:** jede mit Forstpflanzen bestockte Fläche einschließlich Kahlflächen, Wegen, Wildäsungs- und Holzlagerplätzen; Baumgruppen in Flur oder Siedlung, Baumschulen, Weihnachtsbaumkulturen und Wohn-Parkanlagen sind kein Wald [faolex-2014-lwaldg-hh, § 1].
 - **Schutz- und Erholungswald:** Der gesamte Wald ist Schutzwald nach § 12 BWaldG [faolex-2014-lwaldg-hh, § 7a]; Staatswald ist weitgehend Erholungswald, Privatwald kann per Verordnung dazu erklärt werden [faolex-2014-lwaldg-hh, § 8].
 - **Behörde:** das Gesetz spricht nur von der „zuständigen Behörde“; die Zuständigkeitsanordnung wurde nicht gelesen.

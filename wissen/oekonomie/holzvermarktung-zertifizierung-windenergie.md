@@ -4,7 +4,7 @@ thema: oekonomie
 status: offen
 stand: 2026-12-23
 geltung: Deutschland; Thüringen (Windenergie, Förderung von Zusammenschlüssen)
-quellen: [bgh-2018-kvr-38-17, bwaldg-2021, tmuenf-2025-frl-forst, pefc-2026-jahresbericht-2025, bmel-2023-rl-kwm, bverfg-2022-1-bvr-2661-21, windbg-2023, tlt-2023-drs-7-9074-windenergie-thueringenforst, thueringenforst-2016-avzb-holz, thueringenforst-2025-agb-forstbetriebsarbeiten, thuer-5-dvo-waldg-2014, thuerwaldg-2026-amtlich, pefc-2026-gebuehrenordnung, fsc-2024-kommunalwald-leitfaden, bgh-2026-kzr-11-24]
+quellen: [bgh-2018-kvr-38-17, bwaldg-2021, tmuenf-2025-frl-forst, pefc-2026-jahresbericht-2025, bmel-2023-rl-kwm, bverfg-2022-1-bvr-2661-21, windbg-2023, tlt-2023-drs-7-9074-windenergie-thueringenforst, thueringenforst-2016-avzb-holz, thueringenforst-2025-agb-forstbetriebsarbeiten, thuer-5-dvo-waldg-2014, thuerwaldg-2026-amtlich, pefc-2026-gebuehrenordnung, fsc-2024-kommunalwald-leitfaden, bgh-2026-kzr-11-24, statistikportal-2025-fsc-pefc-flaechen]
 ---
 
 # Vermarktung, Zertifizierung und Windenergie
@@ -91,7 +91,7 @@ Die Landesforstanstalt verkauft Holz zu eigenen Allgemeinen Verkaufs- und Zahlun
 ## Offene Fragen
 
 - Ob ThüringenForst bei Verkäufen für Privatwald die AVZB vereinbart, ist nicht belegt (AVZB gelesen 19.12.2026).
-- Betreuungsentgelte von ThüringenForst für Privatwald (Gebührenordnung, Stundensätze) und die heutige Organisation der Holzvermarktung in Thüringen wurden nicht belegt.
-- PEFC-Gebühr belegt, FSC nur als Schätzung des Standardgebers; FSC- und Naturland-Flächen in Thüringen nicht belegt.
+- Betreuungsentgelte von ThüringenForst für den Privatwald: beantwortet in `../alltag/betreuung-thueringenforst-fbg.md` (5. DVO zum ThürWaldG). Die künftige Organisation der Holzvermarktung für Betriebe über 100 ha ist offen.
+- PEFC-Gebühr belegt, FSC nur als Schätzung des Standardgebers. Zertifizierte Flächen in Thüringen 2024: PEFC 404.331 ha, FSC 1.988 ha [statistikportal-2025-fsc-pefc-flaechen]; die Naturland-Fläche ist nicht belegt.
 - Thüringer Pachtverträge für Windenergieanlagen im Privat- und Körperschaftswald und der Stand der Regionalpläne (siehe `windenergie-im-wald.md`; die Neufassung von § 10 ThürWaldG vom Februar 2024 ist dort beschrieben).
-- Ökokonto, Vertragsnaturschutz, CO2-Zertifikate, Jagdpacht, Wildbret, Bestattungswald und Brennholz-Selbstwerbung haben seit 19.12.2026 eigene Einträge in `wissen/oekonomie/`. Nicht bearbeitet: Wertholzsubmissionen.
+- Ökokonto, Vertragsnaturschutz, CO2-Zertifikate, Jagdpacht, Wildbret, Bestattungswald und Brennholz-Selbstwerbung haben seit 19.12.2026 eigene Einträge in `wissen/oekonomie/`. Wertholzsubmissionen stehen in `holzpreise-thueringen.md`.

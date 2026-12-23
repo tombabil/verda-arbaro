@@ -37,6 +37,6 @@ Notbehelf für das Hamburger Landeswaldgesetz, weil das amtliche Portal landesre
 
 ## Grenzen
 
-Kein amtlicher Text und mindestens 13 Jahre alt. Behördenbezeichnungen („zuständige Behörde“) werden durch eine gesonderte Zuständigkeitsanordnung bestimmt, die nicht gelesen wurde.
+Nachtrag 23.12.2026: Eine Hamburger Verordnung vom November 2025 zitiert das Gesetz weiterhin mit der letzten Änderung von 2013 (`hmbgvbl-2025-nr40-bauvorlagenvo`); der hier wiedergegebene Änderungsstand war damals also noch aktuell. Kein amtlicher Text und mindestens 13 Jahre alt. Behördenbezeichnungen („zuständige Behörde“) werden durch eine gesonderte Zuständigkeitsanordnung bestimmt, die nicht gelesen wurde.
 
 Prüfvermerk 19.12.2026 (unabhängige Prüfung, Block recht-laender-nord): PDF erneut abgerufen (Portalausdruck vom 07.12.2014; Stand: §§ 2, 5 geändert durch Art. 1 G v. 2.12.2013). Bestätigt: §§ 1, 4, 6 Abs. 1, 1a, 3, 7a, 9, 10 Abs. 1–4, 11 Abs. 1 Nr. 4, 13, 14, 15 Abs. 2 (25.000 € für Nr. 1 und 4a, sonst 2.500 €, schwere Fälle 10.000 €). Präzisierung zu § 10 Abs. 1: Genehmigungspflicht gilt für Feuer außerhalb eingerichteter und gekennzeichneter Feuerstellen. landesrecht-hamburg.de war erneut nicht erreichbar.

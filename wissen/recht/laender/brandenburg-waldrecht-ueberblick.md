@@ -2,7 +2,7 @@
 titel: Brandenburg – Wald- und Jagdrecht für Waldbesitzer im Überblick
 thema: recht-wald
 status: belegt
-stand: 2026-12-19
+stand: 2026-12-23
 geltung: Brandenburg
 quellen: [lwaldg-bb-2026, gvbl-bb-2026-nr33-buerokratieabbau, bbgjagdg-2026, bbgjagddv-2026, dnoti-2026-vorkaufsrechte, dnoti-2019-freigrenzen, aggrdstvg-bb-2026, grdstvg-2026, bjagdg-2026, bwaldg-2021]
 ---
@@ -123,7 +123,7 @@ Grundlage ist das Jagdgesetz für das Land Brandenburg (BbgJagdG) vom 9.10.2003,
 
 ### 9. Besonderheiten für Käufer
 
-- **Grundstückverkehr:** Der Verkauf land- und forstwirtschaftlicher Grundstücke ist nach Bundesrecht genehmigungspflichtig [grdstvg-2026, §§ 1, 2]. Brandenburg stellt den Verkauf von Grundstücken frei, die kleiner als 2 ha sind [aggrdstvg-bb-2026, § 1; dnoti-2019-freigrenzen, S. 1 und Wortlaut S. 13–14]. Gelesen wurde der Landestext in einer nicht-amtlichen Lesefassung (Stand 1.8.2026); die amtliche Fassung bei BRAVORS war nicht abrufbar.
+- **Grundstückverkehr:** Der Verkauf land- und forstwirtschaftlicher Grundstücke ist nach Bundesrecht genehmigungspflichtig [grdstvg-2026, §§ 1, 2]. Brandenburg stellt den Verkauf von Grundstücken frei, die kleiner als 2 ha sind [aggrdstvg-bb-2026, § 1; dnoti-2019-freigrenzen, S. 1 und Wortlaut S. 13–14]. Der Landestext wurde am 23.12.2026 in der amtlichen Sammlung BRAVORS gelesen.
 - **Wald und Wild:**
   - Das Gesetz zählt den Vorrang gesunder Waldbestände bei der Wildbewirtschaftung zur ordnungsgemäßen Forstwirtschaft [lwaldg-bb-2026, § 4 Abs. 3].
   - Wer Wald unter 150 ha kauft, hat in der Regel keinen Eigenjagdbezirk. Er bleibt Jagdgenosse, es sei denn, die Absenkung bis 75 ha wird genehmigt [bbgjagdg-2026, § 7 Abs. 1].
@@ -176,5 +176,5 @@ Zwischen den Quellen gibt es keine Widersprüche. Zu beachten ist die Änderung 
 
 - Walderhaltungsabgabe-Verordnung und Waldbrandschutz-Verordnungen in Brandenburg lesen: Höhe der Abgabe, Pflichten je Gefahrenklasse.
 - § 26 BbgNatSchAG (naturschutzrechtliches Vorkaufsrecht) im Wortlaut lesen.
-- GrdstVG-Freigrenze (unter 2 ha) an der amtlichen Fassung bei BRAVORS gegenlesen. Gibt es ein Brandenburger Agrarstrukturgesetz? Nicht geprüft.
+- Gibt es ein Brandenburger Agrarstrukturgesetz? Nicht geprüft.
 - Landesweite Ziele für Wildnis- und Naturwaldflächen (Biodiversitätsstrategie) und deren Bedeutung für Privatwald.

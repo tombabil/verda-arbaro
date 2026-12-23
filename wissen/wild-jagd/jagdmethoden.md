@@ -39,7 +39,7 @@ Ansitz und Pirsch sind im Gesetz nicht eigens definiert; sie sind Formen der Ein
 
 ## Streitpunkte
 
-Ob Bewegungsjagden den Abschuss effizienter machen und weniger stören als häufiger Ansitz, oder ob sie das Wild beunruhigen und Familienverbände schädigen, ist umstritten. Im Landtag wurde Letzteres behauptet; die Landesregierung widersprach [tlt-2017-drs-6-4860-jagd-suedthueringen, S. 2]. Wissenschaftliche Belege für beide Seiten wurden hier nicht gelesen.
+Ob Bewegungsjagden den Abschuss effizienter machen und weniger stören als häufiger Ansitz, oder ob sie das Wild beunruhigen und Familienverbände schädigen, ist umstritten. Im Landtag wurde Letzteres behauptet; die Landesregierung widersprach [tlt-2017-drs-6-4860-jagd-suedthueringen, S. 2]. Die Studien dazu sind in `jagdaufwand-und-erfolg.md` (Aufwand je Stück) und `wildverhalten-jagddruck.md` (Störung, Flucht und Rückkehr) ausgewertet.
 
 ## Bedeutung für Waldbesitzer
 

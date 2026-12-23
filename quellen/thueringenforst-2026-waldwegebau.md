@@ -26,4 +26,4 @@ Kurze Informationsseite der Landesforstanstalt zum Waldwegebau. Sie nennt einen 
 
 ## Grenzen
 
-Es ist ein einzelner Durchschnittswert ohne Angaben zu Wegeklasse, Breite, Schichtaufbau oder Gelände. Er gilt für den Staatswald 2013 und ist nicht inflationsbereinigt. Ob „rund 11.100 km“ alle Besitzarten meint oder nur den Staatswald, sagt die Seite nicht. Der PEFC-Waldbericht nennt für ganz Thüringen 13,21 Mio. lfm (siehe pefc-thueringen-2025-waldbericht).
+Es ist ein einzelner Durchschnittswert ohne Angaben zu Wegeklasse, Breite, Schichtaufbau oder Gelände. Er gilt für den Staatswald 2013 und ist nicht inflationsbereinigt. Ob „rund 11.100 km“ alle Besitzarten meint, sagt die Seite nicht. Der Vergleich mit anderen Quellen spricht dafür (Ergänzung 23.12.2026): Anfang 2014 erfasste das Waldinformationssystem über alle Besitzarten 10.979 km (pefc-thueringen-2015-waldbericht, S. 54), und ThüringenForst nannte 2023 für das Thüringer Waldwegenetz 11.300 km (thueringenforst-2023-mi-sommerunwetter-waldwege). Neuere amtliche Angaben liegen höher: 13.210 km (pefc-thueringen-2025-waldbericht) und knapp 13.600 km (tlt-2023-drs-7-8502-reitwege).

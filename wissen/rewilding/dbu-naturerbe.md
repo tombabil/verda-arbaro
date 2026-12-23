@@ -4,7 +4,7 @@ thema: rewilding
 status: umstritten
 stand: 2026-12-23
 geltung: Deutschland (66 Flächen des Nationalen Naturerbes)
-quellen: [dbu-naturerbe-2023-jahresbericht-2022, dbu-naturerbe-2025-jahresbericht-2024, dbu-naturerbe-2026-pm-jahresbericht-2025, tmuen-2024-lage-der-natur-thueringen, tlt-2025-drs-8-411-wildnisziele, dbu-naturerbe-2025-pm-059-hainleite, dbu-naturerbe-2026-pm-053-drosselberg, dbu-naturerbe-2024-pm-113-hainleite, dbu-naturerbe-2024-pm-114-uebertragung]
+quellen: [dbu-naturerbe-2023-jahresbericht-2022, dbu-naturerbe-2025-jahresbericht-2024, dbu-naturerbe-2026-pm-jahresbericht-2025, tmuen-2024-lage-der-natur-thueringen, tlt-2025-drs-8-411-wildnisziele, dbu-naturerbe-2025-pm-059-hainleite, dbu-naturerbe-2026-pm-053-drosselberg, dbu-naturerbe-2024-pm-113-hainleite, dbu-naturerbe-2024-pm-114-uebertragung, dbu-naturerbe-2026-jahresabschluss-2025, dbu-naturerbe-2026-stenogramm]
 ---
 
 # DBU Naturerbe
@@ -18,7 +18,7 @@ quellen: [dbu-naturerbe-2023-jahresbericht-2022, dbu-naturerbe-2025-jahresberich
 | Waldanteil | rund 80 % der Fläche, etwa 55.000 ha [dbu-naturerbe-2023-jahresbericht-2022, S. 7] |
 | Prozessschutz im Wald | etwa ein Drittel der Wälder bereits ohne Eingriffe (2022), Ziel: alle Wälder langfristig [dbu-naturerbe-2023-jahresbericht-2022, S. 7] |
 
-Die Flächenangaben widersprechen sich (70.000 ha gegenüber 63.058 ha); beide gelten für 66 Flächen. Ein Verkauf ganzer Gebiete erklärt den Unterschied also nicht; Rundung, Vermessung oder noch nicht übertragene Teile sind möglich, aber nicht belegt. Im Oktober 2024 waren 62 der 66 Flächen im Grundbuch umgeschrieben [dbu-naturerbe-2024-pm-114-uebertragung]. Daher Status „umstritten“.
+Die Flächenangaben widersprechen sich (70.000 ha gegenüber 63.058 ha). Ein Teil der Erklärung ist belegt: Ende 2023 beschloss die Gesellschaft, fünf besonders belastete von 71 Liegenschaften an den Bund zurückzugeben; 2024 wurde das vollzogen, 66 blieben [dbu-naturerbe-2026-jahresabschluss-2025, PDF-S. 10]. Die Presseangabe „rund 70.000 ha“ blieb trotzdem gleich, im Oktober 2023 für 71 und im Juni 2026 für 66 Flächen [dbu-naturerbe-2026-stenogramm, S. 1]. Wahrscheinlich ist 63.058 ha der genauere aktuelle Wert und 70.000 ha ein fortgeschriebener Rundwert (eigene Einordnung); wie viele Hektar zurückgingen, ist nicht belegt. Im Oktober 2024 waren 62 der 66 Flächen im Grundbuch umgeschrieben [dbu-naturerbe-2024-pm-114-uebertragung]. Daher Status „umstritten“.
 
 ## Grundlagen
 
@@ -37,7 +37,7 @@ Siehe Tabelle; Rote-Liste-Arten: 266 von rund 1.500 erfassten Arten [dbu-naturer
 - Das Nationale Naturerbe umfasst in Thüringen rund 14.500 ha (etwa 9 % der bundesweiten Kulisse): 19 ehemalige Militärflächen mit 9.410 ha (sieben beim Bund, zehn bei der DBU, eine bei der Stadt Jena), knapp 4.000 ha Grünes Band (Stiftung Naturschutz Thüringen) und 1.179 ha BVVG-Flächen; mit der vierten Tranche kommen rund 1.300 ha hinzu [tmuen-2024-lage-der-natur-thueringen, S. 84–85].
 - In der Thüringer 5-%-Kulisse nutzungsfreier Wälder zählen 7.003 ha Naturerbe von DBU und BImA; wann dort die Nutzung endet, weiß die Landesregierung nicht [tlt-2025-drs-8-411-wildnisziele, S. 2–3].
 - Beispiele (Eigenangaben): Bendeleber Wald und Östliche Hainleite zusammen über 800 ha, Großteil des Waldes in natürlicher Entwicklung [dbu-naturerbe-2025-pm-059-hainleite]; Drosselberg in Erfurt rund 80 ha, über 75 % des Waldes ohne Eingriff, Plan bis 2036 [dbu-naturerbe-2026-pm-053-drosselberg].
-- Widersprüche: Übertragung der Hainleite-Flächen „2013“ [dbu-naturerbe-2025-pm-059-hainleite] gegenüber „seit 2008“ [dbu-naturerbe-2024-pm-113-hainleite]; DBU insgesamt 71 Flächen [dbu-naturerbe-2025-pm-059-hainleite] gegenüber 66 Flächen [dbu-naturerbe-2026-pm-053-drosselberg], jeweils rund 70.000 ha.
+- Widersprüche: Übertragung der Hainleite-Flächen „2013“ [dbu-naturerbe-2025-pm-059-hainleite] gegenüber „seit 2008“ [dbu-naturerbe-2024-pm-113-hainleite]; DBU insgesamt 71 Flächen [dbu-naturerbe-2025-pm-059-hainleite] gegenüber 66 Flächen [dbu-naturerbe-2026-pm-053-drosselberg], jeweils rund 70.000 ha. Die 71 war 2025 überholt (Rückgabe von fünf Flächen 2024, siehe oben).
 
 ## Streitpunkte
 
@@ -55,6 +55,6 @@ Referenz für den schrittweisen Übergang „Umbau, dann Prozessschutz“ und f�
 
 ## Offene Fragen
 
-- Grund für die abweichenden Flächenzahlen.
+- Hektar und Namen der fünf 2024 an den Bund zurückgegebenen Liegenschaften.
 - Waldzustand und Fläche je Thüringer DBU-Fläche (Liste der Naturerbeflächen war nicht abrufbar).
-- Volltext des Jahresberichts 2025 und der Studie.
+- Volltext des Jahresberichts 2025 und der Studie zur Artenvielfalt; ein Fachartikel dazu wurde am 23.12.2026 nicht gefunden.

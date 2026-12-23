@@ -4,7 +4,7 @@ thema: arten
 status: belegt
 stand: 2026-12-21
 geltung: Nationalpark Hainich (Käfer Stand 2008, Pilze Stand 31.12.2014); Vergleichszahlen Thüringen und Deutschland; Rote Liste Thüringen 2021
-quellen: [tlubn-2021-rote-listen-thueringen, nlp-hainich-2008-faltblatt-holzkaefer, gminder-2021-pilze-nationalpark-hainich, nlp-hainich-2023-nationalparkplan, mueller-2005-urwaldreliktarten, eckelt-2018-urwaldreliktkaefer, tmuen-2024-lage-der-natur-thueringen, klausnitzer-2012-rezension-hainich-kaefer]
+quellen: [tlubn-2021-rote-listen-thueringen, nlp-hainich-2008-faltblatt-holzkaefer, gminder-2021-pilze-nationalpark-hainich, nlp-hainich-2023-nationalparkplan, mueller-2005-urwaldreliktarten, eckelt-2018-urwaldreliktkaefer, tmuen-2024-lage-der-natur-thueringen, klausnitzer-2012-rezension-hainich-kaefer, naturstiftung-david-2024-hohe-schrecke-journal-26]
 ---
 
 # Urwaldrelikt-Käfer und Totholzpilze im Nationalpark Hainich
@@ -108,5 +108,5 @@ In der mitteleuropäischen Liste von 2018 stehen *Anitys rubens*, *Synchita sepa
 - Vollständige Holzkäferliste und Rote-Liste-Auswertung der Hainich-Käfer (Weigel & Apfel 2011, Erforschen Band 2; nicht frei zugänglich; Eckzahlen nur über die Besprechung bekannt).
 - Thüringer Status von Kurzhornschröter und Kopfhornschröter: Die Familie der Schröter fehlt in der Gesamttabelle 2021; ob es dafür eine eigene Thüringer Liste gibt, ist offen.
 - Einstufung von *Mycetochara flavipes* in der deutschen Liste von 2005 (in der Liste 2018 nicht enthalten).
-- Ergebnisse des laufenden Thüringer Holzkäfer-Monitorings und der Untersuchungen in der Hohen Schrecke.
+- Ergebnisse des laufenden Thüringer Holzkäfer-Monitorings und die Artenliste der Hohen Schrecke. Als Summe nennt der Projektträger dort über 700 Holzkäferarten, darunter 21 Urwaldreliktarten [naturstiftung-david-2024-hohe-schrecke-journal-26, PDF-S. 24–25].
 - Aktueller Totholzvorrat im Nationalpark nach 2012.

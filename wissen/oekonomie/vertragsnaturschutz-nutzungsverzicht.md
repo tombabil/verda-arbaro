@@ -4,7 +4,7 @@ thema: oekonomie
 status: belegt
 stand: 2026-12-23
 geltung: Deutschland (Bundesprogramme); Thüringen (Landesrichtlinie Waldumweltmaßnahmen, Staatswald)
-quellen: [bmel-2023-rl-kwm, bmuv-2024-rl-kwm-plus, foerderdatenbank-2026-waldumweltmassnahmen-thueringen, thueringenforst-2020-geschaeftsbericht-2019, hastreiter-2024-tbn-kleinprivatwald-bayern, pefc-thueringen-2025-waldbericht, thueringenforst-2024-geschaeftsbericht-2023, gvbl-th-2026-nr1, tmil-2024-richtlinie-waldumweltmassnahmen, kownatzki-2018-naturschutz-gegen-entgelt, wbv-thueringen-2025-beantragung-forstfoerderung, thueringenforst-2026-forstfoerderung, fnr-2026-kwm-plus-hinweis]
+quellen: [bmel-2023-rl-kwm, bmuv-2024-rl-kwm-plus, foerderdatenbank-2026-waldumweltmassnahmen-thueringen, thueringenforst-2020-geschaeftsbericht-2019, hastreiter-2024-tbn-kleinprivatwald-bayern, pefc-thueringen-2025-waldbericht, thueringenforst-2024-geschaeftsbericht-2023, gvbl-th-2026-nr1, tmil-2024-richtlinie-waldumweltmassnahmen, kownatzki-2018-naturschutz-gegen-entgelt, wbv-thueringen-2025-beantragung-forstfoerderung, thueringenforst-2026-forstfoerderung, fnr-2026-kwm-plus-hinweis, bmuv-2024-frl-klimawildnis]
 ---
 
 # Vertragsnaturschutz und Nutzungsverzicht
@@ -75,6 +75,8 @@ Drei öffentliche Programme bezahlen Thüringer Waldbesitzer für Naturschutzlei
 
 - Förderoptionen als Verträge mit Laufzeit, jährlicher Zahlung je ha und Auflagen (Kahlschlagverbot, Habitatbäume, Stilllegungsfläche). Die Werte stehen in `wissen/zahlen/betriebsformen-versicherung-einnahmen.json`.
 - Ausschlussregeln: Ökopunkte auf einer Fläche bedeuten keine KWM-, KWM-PLUS- oder WUM-Förderung auf dieser Fläche.
+
+**Bundesförderung für dauerhafte Wildnisflächen (ergänzt 23.12.2026).** Neben befristeten Verträgen gibt es das Programm KlimaWildnis. Es fördert den Ankauf von Flächen ab 50 ha, bei mindestens 100-jährigem Laubwald ab 25 ha, höchstens bis zum Verkehrswert. Die Fläche wird im Grundbuch gesichert [bmuv-2024-frl-klimawildnis, Nr. 2.1, 4.5–4.8]. Antragsberechtigt sind Gebietskörperschaften, Zweckverbände, Körperschaften des öffentlichen Rechts und gemeinnützige Organisationen, private Waldbesitzer also nicht selbst (Nr. 3). Einzelheiten: `../rewilding/wildnisfonds.md`.
 
 ## Offene Fragen
 

@@ -111,4 +111,4 @@ Moorwälder bringen kaum Holzertrag, sind aber geschützt und werden bei Entwäs
 - Thüringer Fläche und Lage der Moorwälder (Thüringer Wald, Schiefergebirge, Rhön?) und ihr Erhaltungszustand.
 - Bedeutung der Standortskürzel O (Feuchtebereich, Substrat) in der Thüringer Standortskartierung.
 - Thüringer Tierarten der Moorwälder mit wissenschaftlichem Namen.
-- Ob und wie Wiedervernässung in Thüringen gefördert wird.
+- Förderung der Wiedervernässung: beantwortet. Privatwald über Teil G der FRL Forst (bis 100 % der Ausgaben), dazu Bundesprogramme; siehe `../wasser-landschaft/dezentraler-wasserrueckhalt-recht-und-foerderung-thueringen.md`.

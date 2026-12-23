@@ -2,16 +2,16 @@
 titel: Rewilding-Europe-Gebiete im Überblick
 thema: rewilding
 status: schaetzung
-stand: 2026-12-18
+stand: 2026-12-23
 geltung: Europa
-quellen: [rewilding-europe-2026-landschaften, rewilding-europe-2026-prinzipien, perino-2019-rewilding]
+quellen: [rewilding-europe-2026-landschaften, rewilding-europe-2026-prinzipien, perino-2019-rewilding, rewilding-europe-2026-offenlegung, ispra-2025-marsischer-braunbaer, cinea-2021-wisente-tarcu]
 ---
 
 # Rewilding-Europe-Gebiete im Überblick
 
 ## Kurzfassung
 
-Rewilding Europe ist eine Organisation (Rechtsform und Sitz auf den gelesenen Seiten nicht angegeben), die nach eigenen Grundsätzen in derzeit elf „Rewilding-Landschaften“ arbeitet [rewilding-europe-2026-landschaften, Übersicht; rewilding-europe-2026-prinzipien]. Alle folgenden Zahlen sind Selbstangaben auf den Gebietsseiten, ohne Datum und teils widersprüchlich; sie eignen sich als Größenordnung, nicht als Beleg (Status „schaetzung“).
+Rewilding Europe ist eine gemeinnützige Stiftung niederländischen Rechts (Stichting) mit Sitz in Heilig Landstichting [rewilding-europe-2026-offenlegung], die nach eigenen Grundsätzen in derzeit elf „Rewilding-Landschaften“ arbeitet [rewilding-europe-2026-landschaften, Übersicht; rewilding-europe-2026-prinzipien]. Die Zahlen der Tabelle sind Selbstangaben auf den Gebietsseiten, ohne Datum und teils widersprüchlich; sie eignen sich als Größenordnung, nicht als Beleg (Status „schaetzung“).
 
 ## Grundlagen
 
@@ -30,6 +30,11 @@ Quelle für alle Zeilen: [rewilding-europe-2026-landschaften, jeweilige Gebietss
 
 **Gemeinsame Muster.** Wiederansiedlung großer Pflanzenfresser (Wisent, Tauros als rückgezüchtetes Rind, Pferde, Hirsche, Kulane), Schutz von Beutegreifern und Aasfressern (Bär, Luchs, Geier), Rückbau von Wanderhindernissen in Flüssen, Übernahme von Jagdrechten und Aufbau naturbasierter Wirtschaft [rewilding-europe-2026-landschaften; rewilding-europe-2026-prinzipien].
 
+**Gegenprüfung an Behördenquellen.**
+
+- **Braunbär, Zentralapennin:** Die letzte förmliche Schätzung stammt nach der italienischen Umweltbehörde von 2014 und ergab 45 bis 69 Tiere im Nationalpark samt Pufferzone; eine neue genetische Erhebung war für Sommer 2025 geplant. 2003 bis 2024 wurden 52 tote Bären erfasst, bei bekannter Ursache zur Hälfte illegal getötet [ispra-2025-marsischer-braunbaer]. Eine förmliche Schätzung für 2022 nennt die Behörde nicht; die 65 Tiere von Rewilding Europe sind also nicht amtlich belegt, liegen aber innerhalb der Spanne von 2014.
+- **Wisent, Südkarpaten:** Die EU-Förderstelle nannte im Oktober 2021 mehr als 100 frei lebende Tiere, darunter knapp 40 in Freiheit geborene, auf etwa 89 km² [cinea-2021-wisente-tarcu]. Das passt zu mindestens 145 Tieren Ende 2022, beruht aber ebenfalls auf Projektangaben.
+
 ## Zahlen
 
 Siehe Tabelle; in die JSON-Datei wurden nur einzelne Größenordnungen übernommen.
@@ -37,7 +42,7 @@ Siehe Tabelle; in die JSON-Datei wurden nur einzelne Größenordnungen übernomm
 ## Streitpunkte
 
 - Widersprüchliche Zahlen auf derselben Seite (Wisente Karpaten, Fläche Côa, Hirsche Rhodopen, Bären Zentralapennin: etwa 65 im Jahr 2022 gegenüber 73–88 „aktuell“).
-- Unabhängige Evaluierungen wurden nicht gefunden; die Seiten enthalten keine Kritik.
+- Unabhängige Evaluierungen des ganzen Netzwerks wurden nicht gefunden; die Seiten enthalten keine Kritik. Zum Oderdelta gibt es kritische Forschung (siehe [oder-delta](oder-delta.md)).
 - Fachlich offen ist, ob rückgezüchtete Rinder (Tauros) und Hauspferderassen als Ersatz ausgestorbener Wildtiere taugen; Perino et al. beschreiben lediglich, dass trophisches Rewilding oft nicht heimische Arten als funktionalen Ersatz ausgestorbener Arten vorsieht [perino-2019-rewilding, S. 8]; Rückzüchtungen nennen sie dort nicht. Die Frage ist hier nicht durch eine Quelle belegt.
 
 ## Bedeutung für Waldbesitzer
@@ -50,5 +55,6 @@ Liefert Ideen für Ereignisse und Maßnahmen (Auswilderung, Dammrückbau, Jagdre
 
 ## Offene Fragen
 
-- Unabhängige Daten zur Wisentpopulation in den Südkarpaten.
+- Projektunabhängige Zählung der Wisente in den Südkarpaten.
+- Ergebnis der genetischen Bärenerhebung im Apennin von 2025.
 - Fläche der Affric Highlands, der Dauphiné-Alpen und des Iberischen Hochlands.

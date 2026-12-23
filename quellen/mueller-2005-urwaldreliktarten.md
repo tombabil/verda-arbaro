@@ -28,4 +28,4 @@ Grundlegende Definition und Liste der Urwaldreliktarten unter den xylobionten K�
 
 ## Grenzen
 
-Expertenliste mit Stand 2005, ausdr체cklich als fortzuschreibender Arbeitsstand bezeichnet (S. 107); gilt nur f체r Deutschland. Eine erweiterte mitteleurop채ische Liste (Eckelt et al., Journal of Insect Conservation, online 2017; Artenzahl nur aus Literaturdatenbanken, nicht gepr체ft) ist nicht frei zug채nglich und wurde nicht gelesen.
+Expertenliste mit Stand 2005, ausdr체cklich als fortzuschreibender Arbeitsstand bezeichnet (S. 107); gilt nur f체r Deutschland. Eine erweiterte mitteleurop채ische Liste ersetzt sie inzwischen; siehe `eckelt-2018-urwaldreliktkaefer` (168 Arten).

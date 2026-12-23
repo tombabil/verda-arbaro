@@ -378,6 +378,21 @@
   "anmerkung": "Fachpresse (Beitrag einer LWF-Mitarbeiterin im Wochenblatt), nicht an Primärliteratur gegengeprüft"
  },
  {
+  "id": "wta-feuersalamander-larven-europa",
+  "groesse": "Larven je Feuersalamander-Weibchen, Europa",
+  "spanne": [
+   4,
+   75
+  ],
+  "einheit": "Anzahl",
+  "bezugsjahr": 1991,
+  "geltung": "Europa",
+  "quelle": "seifert-2011-feuersalamander-erzgebirge",
+  "fundstelle": "S. 11",
+  "status": "schaetzung",
+  "anmerkung": "dort zitiert nach Klewen 1991; Original nicht gelesen"
+ },
+ {
   "id": "wta-feuersalamander-larvenzeit",
   "groesse": "Dauer der Larvenzeit des Feuersalamanders",
   "wert": 3,
@@ -388,6 +403,33 @@
   "fundstelle": "S. 57",
   "status": "schaetzung",
   "anmerkung": "„rund drei Monate“; Fachpresse (Beitrag einer LWF-Mitarbeiterin im Wochenblatt), nicht an Primärliteratur gegengeprüft"
+ },
+ {
+  "id": "wta-feuersalamander-larvenzeit-literatur",
+  "groesse": "Dauer der Larvenzeit des Feuersalamanders, Fachliteratur",
+  "spanne": [
+   3,
+   5
+  ],
+  "einheit": "Monate",
+  "bezugsjahr": 2022,
+  "geltung": "Mitteleuropa",
+  "quelle": "kiss-2022-feuersalamander-budapest",
+  "fundstelle": "S. 323",
+  "status": "belegt",
+  "anmerkung": "abhängig von Temperatur und Nahrung; dort nach Thiesmeier 2004 und weiteren zitiert"
+ },
+ {
+  "id": "wta-feuersalamander-larvenverlust-starkregen",
+  "groesse": "Rückgang der Larvenzahl durch Verdriftung bei Starkregen",
+  "wert": 63.3,
+  "einheit": "%",
+  "bezugsjahr": 2014,
+  "geltung": "ein Stadtwaldbach bei Budapest, 2011–2014",
+  "quelle": "kiss-2022-feuersalamander-budapest",
+  "fundstelle": "S. 321",
+  "status": "belegt",
+  "anmerkung": "Mittel über vier Jahre; höchster Einzelwert 80,6 % (S. 328)"
  },
  {
   "id": "wta-feuersalamander-hoechstalter-freiland",

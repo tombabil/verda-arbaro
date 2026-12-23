@@ -4,7 +4,7 @@ thema: verfahren
 status: belegt
 stand: 2026-12-21
 geltung: Deutschland (Leistungswerte Bayern 2012–2015; Saatversuch Bayern 1997–2003; Fördersätze Thüringen 2025; Pflanzverbände Thüringen: Staatswald nach DO Waldbau, geförderte Vorhaben nach Förderrichtlinie 2021 bzw. 2025)
-quellen: [baysf-2012-pflanzwerkzeuge, feist-2015-zeitstudien-pflanzung-pflege, ammer-elkateb-2008-buchensaat, tmuenf-2025-frl-forst, lwf-2020-rechengrundlagen-baumarten, pefc-2020-d-1002-1-standards, thueringenforst-2026-herkunftsempfehlungen, thueringenforst-2015-dienstordnung-waldbau, tmil-2021-frl-forst, lwf-2020-merkblatt-18-starke-wurzeln, noerr-baumer-2002-pflanzung-bestandesstabilitaet, tmil-2024-landesprogramm-extremwetter, boettger-2020-waldpost-erfolgreich-pflanzen, tirol-2026-erfolgreich-aufforsten, wezel-2022-pflanzgutversorgung, stmelf-2024-wegweiser-kulturbegruendung]
+quellen: [baysf-2012-pflanzwerkzeuge, feist-2015-zeitstudien-pflanzung-pflege, ammer-elkateb-2008-buchensaat, tmuenf-2025-frl-forst, lwf-2020-rechengrundlagen-baumarten, pefc-2020-d-1002-1-standards, thueringenforst-2026-herkunftsempfehlungen, thueringenforst-2015-dienstordnung-waldbau, tmil-2021-frl-forst, lwf-2020-merkblatt-18-starke-wurzeln, noerr-baumer-2002-pflanzung-bestandesstabilitaet, tmil-2024-landesprogramm-extremwetter, boettger-2020-waldpost-erfolgreich-pflanzen, tirol-2026-erfolgreich-aufforsten, wezel-2022-pflanzgutversorgung, stmelf-2024-wegweiser-kulturbegruendung, frischbier-2019-anwuchs-baumarten]
 ---
 
 # Pflanzung und Saat
@@ -23,7 +23,7 @@ Wo keine Naturverjüngung kommt oder andere Baumarten eingebracht werden sollen,
 
 **Saat.** Im Versuch Freising/Landshut wurden auf 0,5-m²-Saatplätzen im Abstand 2 × 1 m je 15 g Bucheckern ausgebracht (rund 112.500 keimfähige Eckern/ha) [ammer-elkateb-2008-buchensaat, S. 38–39]. Saat braucht einen aufgelichteten Schirm, Mineralbodenanschluss und Übererdung; sie eignet sich nicht für alle Standorte [ebenda, S. 40].
 
-**Anwuchserfolg.** Gepflanzte Buchen (5.000/ha) überlebten zu über 90 %; aus der Saat gingen 11.180–28.780 Buchen/ha hervor, nach sieben Vegetationsperioden 8.350–24.750/ha [ammer-elkateb-2008-buchensaat, S. 39]. Gesäte Buchen erreichten die Höhe der zweijährigen Pflanzen im Alter 7 bzw. 9 und waren feinastiger [ebenda, S. 39–40]. Weitere Anwuchsquoten (andere Baumarten, Trockenjahre) wurden in den gelesenen Quellen nicht gefunden.
+**Anwuchserfolg.** Gepflanzte Buchen (5.000/ha) überlebten zu über 90 %; aus der Saat gingen 11.180–28.780 Buchen/ha hervor, nach sieben Vegetationsperioden 8.350–24.750/ha [ammer-elkateb-2008-buchensaat, S. 39]. Gesäte Buchen erreichten die Höhe der zweijährigen Pflanzen im Alter 7 bzw. 9 und waren feinastiger [ebenda, S. 39–40]. In einem Versuch auf fünf Kahlflächen in Mitteleuropa (Pflanzung 2012/2013, gegen Wild geschützt) lebten nach vier Jahren im Mittel noch 77 % der heimischen Vergleichsbäume, meist Eichen. Auf der Thüringer Fläche Oldisleben, dem trockensten Standort, waren es über alle Arten, auch die nichtheimischen, 65 % [frischbier-2019-anwuchs-baumarten, Tab. 4, S. 11]. Quoten für Tanne und Douglasie und für die Dürrejahre ab 2018 fehlen.
 
 **Befahrung und Bodenvorbereitung.** PEFC erlaubt flächiges Befahren ausnahmsweise für Bodenbearbeitung, Mulchen, Pflanzung und Saat [pefc-2020-d-1002-1-standards, Ziff. 2.5 S. 8–9]. Thüringen fördert Kulturvorbereitung (Handräumung, maschinell, Bodenverwundung) mit 530 €/ha, streifenweises Mulchen mit 1.300 €/ha [tmuenf-2025-frl-forst, Anlage 1 S. 30].
 
@@ -106,6 +106,6 @@ Bei 2.000–6.500 Pflanzen je ha (Modellannahmen der LWF) bedeutet Handpflanzung
 
 ## Offene Fragen
 
-- Anwuchserfolg von Pflanzungen in Trockenjahren und für weitere Baumarten (Eiche, Tanne, Douglasie) in Thüringen fehlt.
+- Anwuchserfolg von Pflanzungen in den Dürrejahren ab 2018 sowie für Tanne und Douglasie in Thüringen fehlt (Eiche: siehe „Anwuchserfolg“).
 - Aktuelle Marktpreise für Pflanzgut und Pflanzung (Unternehmerpreise) wurden nicht recherchiert.
 - Erscheinungsjahr des LWF-Wissen-Beitrags zur Buchensaat aus PDF-Metadaten erschlossen.

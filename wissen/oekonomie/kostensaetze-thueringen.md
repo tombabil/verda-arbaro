@@ -4,7 +4,7 @@ thema: oekonomie
 status: umstritten
 stand: 2026-12-21
 geltung: Thüringen (laufende Nebenkosten Privatwald 2024–2026; Staatswald 2013–2024, Vergabepreise Staatswald 2023–2025, Wegedichte alle Besitzarten 2023); Vergleichswerte Sachsen 2016, Baden-Württemberg 2021, Rheinland-Pfalz 2022
-quellen: [thueringenforst-geschaeftsberichte-2015-2024, thueringenforst-2026-waldwegebau, pefc-thueringen-2025-waldbericht, schmidt-2016-forstlicher-wegebau-sachsen, helbig-2022-pflege-holzabfuhrwege, brieger-2021-rueckepferd-vorrueckeraupe, runkel-2022-pferderueckung, tmuenf-2025-frl-forst, ted-2023-2025-thueringenforst-vergaben, bewg-2026, tls-2026-realsteuervergleich-2025, umwelt-online-2026-5-dvo-thuerwaldg, fbg-vogtland-2024-beitraege-versicherung, pefc-2026-gebuehrenordnung, thuerwg-2026-gewaesserunterhaltung, mueller-2024-testbetriebsnetz-forst]
+quellen: [thueringenforst-geschaeftsberichte-2015-2024, thueringenforst-2026-waldwegebau, thueringenforst-2026-waldbesitzerportal-wegebau, mkuem-rlp-2025-rundschreiben-forstfoerderung, pefc-thueringen-2025-waldbericht, schmidt-2016-forstlicher-wegebau-sachsen, helbig-2022-pflege-holzabfuhrwege, brieger-2021-rueckepferd-vorrueckeraupe, runkel-2022-pferderueckung, tmuenf-2025-frl-forst, ted-2023-2025-thueringenforst-vergaben, bewg-2026, tls-2026-realsteuervergleich-2025, umwelt-online-2026-5-dvo-thuerwaldg, fbg-vogtland-2024-beitraege-versicherung, pefc-2026-gebuehrenordnung, thuerwg-2026-gewaesserunterhaltung, mueller-2024-testbetriebsnetz-forst]
 ---
 
 # Kostensätze in Thüringen – Holzernte, Wegebau, Rückepferd
@@ -65,7 +65,10 @@ Diese Preise gelten für Lose von 2.000 bis 6.000 Efm im Staatswald. Holzaufnahm
 
 Die Millionenbeträge sind in den Berichten auf eine Nachkommastelle gerundet. Die Werte je Meter sind deshalb nur auf etwa ±15 % genau (eigene Abschätzung aus der Rundung).
 
+**Kalkulationsanhalt der Landesforstanstalt für Waldbesitzer** (undatierte Webseite, gelesen 23.12.2026): Neubau LKW-Weg 35–55 €/lfm, Neubau Maschinenweg 5–10 €/lfm, Instandsetzung LKW-Weg 5–25 €/lfm, Pflege 0,5–5 €/lfm [thueringenforst-2026-waldbesitzerportal-wegebau, Abschnitt Kosten]. Der rechnerische Instandsetzungswert von 13 €/lfm für 2021 liegt in dieser Spanne.
+
 **Vergleichswerte Wegebau außerhalb Thüringens:**
+- Rheinland-Pfalz 2025: Förderhöchstbetrag Neubau 40 bzw. 55 €/lfm, Ausbau 25 €/lfm, Grundinstandsetzung 20 €/lfm; das sind Zuschüsse bei 70 % Fördersatz, keine Baukosten [mkuem-rlp-2025-rundschreiben-forstfoerderung, Nr. 14.5 S. 36].
 - Sachsen 2016: 5 / 10 / 15 €/m² für 10 / 20 / 30 cm Schichtaufbau, ohne Durchlassrohre. Bei 3,5 m Breite sind das 17,50 / 35 / 52,50 €/lfm [schmidt-2016-forstlicher-wegebau-sachsen, S. 2].
 - Sachsen 2022 (Beitrag der Förderbehörde von Sachsenforst): Neubau von Holzabfuhrwegen „60 bis 100 € je Laufmeter“ seien „keine Seltenheit“, ohne Aufschlüsselung [helbig-2022-pflege-holzabfuhrwege, S. 2]. Dieselbe Quelle nennt für regelmäßige Wegepflege 0,50–1,00 € je Laufmeter [helbig-2022-pflege-holzabfuhrwege, S. 2].
 
@@ -83,20 +86,20 @@ Dass bei Brieger die Raupe 36 €/Fm kostet und bei Runkel das Pferdeverfahren 3
 
 ## Streitpunkte
 
-- **Wegeneubau: 30 oder 80 €/lfm?** Der Eintrag zum Wegebau rechnet für die Simulation mit 60–100 €/lfm (Rechenwert 80). Begründung: Die 17,50–52,50 €/lfm aus Sachsen seien nur ein Materialsatz für den Wegekörper. Die Thüringer Ist-Werte des Staatswaldes, rund 30 €/m 2013 und rechnerisch rund 31 €/lfm 2021 und 2022, liegen aber deutlich darunter. Sie enthalten Ausbau vorhandener Trassen, der billiger ist als echter Neubau. Wie groß dieser Anteil ist, sagen die Berichte nicht. Für Thüringen passt eine Spanne von etwa 30 €/lfm (Staatswald, mit Ausbau) bis 100 €/lfm (aufwendiger Neubau) besser zu den Belegen als ein fester Wert von 80 €/lfm. Der Widerspruch bleibt offen.
+- **Wegeneubau: 30 oder 80 €/lfm?** Der Eintrag zum Wegebau rechnet für die Simulation mit 60–100 €/lfm (Rechenwert 80). Begründung: Die 17,50–52,50 €/lfm aus Sachsen seien nur ein Materialsatz für den Wegekörper. Die Thüringer Ist-Werte des Staatswaldes, rund 30 €/m 2013 und rechnerisch rund 31 €/lfm 2021 und 2022, liegen aber deutlich darunter. Sie enthalten Ausbau vorhandener Trassen, der billiger ist als echter Neubau. Wie groß dieser Anteil ist, sagen die Berichte nicht. Für Thüringen passt eine Spanne von etwa 30 €/lfm (Staatswald, mit Ausbau) bis 100 €/lfm (aufwendiger Neubau) besser zu den Belegen als ein fester Wert von 80 €/lfm. Ergänzung 23.12.2026: Die Landesforstanstalt selbst nennt Waldbesitzern 35–55 €/lfm für den Neubau eines LKW-Wegs [thueringenforst-2026-waldbesitzerportal-wegebau, Abschnitt Kosten]. Damit ist 45 €/lfm der beste Thüringer Rechenwert; 30 €/lfm bleibt die Untergrenze des Staatswalds, 80–100 €/lfm gelten für aufwendige Fälle. Belegte Einzelabrechnungen fehlen weiter.
 - **Pferd:** Kein Widerspruch, sondern unterschiedliche Systemgrenzen (siehe Tabelle). Die Werte dürfen in Rechnungen nicht gemischt werden.
 - **Erntekosten:** Die Staatswaldwerte sind Mittel über alle Verfahren und Sortimente. Ein Kleinprivatwald mit Unternehmereinsatz kann deutlich darüber oder darunter liegen.
 
 ## Bedeutung für Waldbesitzer
 
-- Für ein Angebot über Wegeneubau in Thüringen sind 30 €/lfm die untere Orientierung aus dem Staatswald; 60–100 €/lfm sind bei schwierigem Gelände oder echtem Neubau plausibel.
+- Für ein Angebot über Wegeneubau in Thüringen sind 30 €/lfm die untere Orientierung aus dem Staatswald und 35–55 €/lfm der Anhalt der Landesforstanstalt; 60–100 €/lfm sind bei schwierigem Gelände oder echtem Neubau plausibel.
 - Wegebau wird bis 70 %, in besonderen Gebieten bis 90 % gefördert [tmuenf-2025-frl-forst, Anlage 1 S. 31–32]. Das Vorhaben ist beim zuständigen Forstamt der Landesforstanstalt nach § 25 Abs. 2 ThürWaldG anzuzeigen, das die Förderwürdigkeit bestätigt; ab 50 ha Betriebsgröße ist zudem ein Waldbewirtschaftungsplan nötig [tmuenf-2025-frl-forst, B 4.2–B 4.3].
 - Pferderückung lohnt vor allem dort, wo Boden und Bestand geschont werden sollen und Gassen weit auseinander liegen. Sie ist im Schwachholz deutlich teurer als Raupe oder Harvester.
 
 ## Bedeutung für die Simulation
 
 - Erntekosten Thüringen Staatswald: Mittel 27,5 €/Fm (eigener arithmetischer Mittelwert der elf Jahreswerte 2014–2024: 302,14 / 11 = 27,47; Prüfvermerk 2026-12-19, vorher irrtümlich 27,6), Spanne 25,5–29,2 €/Fm (Kennzahlen th-erntekosten-staatswald-*).
-- Wegeneubau Thüringen: Spanne 30–100 €/lfm, Status umstritten; Instandsetzung rund 13 €/lfm (Kennzahl th-wege-instandsetzung-2021).
+- Wegeneubau Thüringen: Rechenwert 45 €/lfm (Kennzahl `th-wegeneubau-lkw-weg-kalkulation`), Spanne 30–100 €/lfm, Status umstritten; Instandsetzung rund 13 €/lfm (Kennzahl th-wege-instandsetzung-2021).
 - Wegedichte als Flächenattribut nach Besitzart (14 / 27 / 41 lfm/ha), Ziel 25 lfm/ha.
 - Pferd: zwei getrennte Kennzahlen mit klarer Systemgrenze; die bestehenden Kennzahlen ve-pferd-* bleiben gültig.
 - Nachtrag 2026-12-19, für die Simulation: Erntekosten nach Verfahren für Thüringen jetzt teilweise belegt, und zwar für Seilkran (`pk-erntekosten-th-seilkran-gebirgsharvester-2023-mittel`, `pk-erntekosten-th-seilkran-2025`, `pk-erntekosten-th-baggerseilkran-2023`) und Gebirgsharvester (`pk-erntekosten-th-gebirgsharvester-2025`) in `wissen/zahlen/preise-kosten-nachtrag.json`. Vorschlag: Seilkran 45–55 €/Efm statt des FVA-Werts von 32 €/Fm. Für den Harvester auf befahrbaren Flächen bleibt der FVA-Wert, kalibriert am Staatswaldmittel. Diese Gewichtung ist eine eigene Modellannahme.

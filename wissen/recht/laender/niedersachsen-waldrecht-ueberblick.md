@@ -2,9 +2,9 @@
 titel: Niedersachsen – Wald- und Jagdrecht für Waldbesitzer im Überblick
 thema: recht-wald
 status: belegt
-stand: 2026-12-19
+stand: 2026-12-23
 geltung: Niedersachsen
-quellen: [nwaldlg-2022, njagdg-2026, njagdg-2022, ngrdstlwg-2022, topagrar-2026-nagrarg, bwaldg-2021, bjagdg-2026, bnatschg-2026, grdstvg-2026, dnoti-2026-vorkaufsrechte, dnoti-2019-freigrenzen]
+quellen: [nwaldlg-2022, njagdg-2026, njagdg-2022, ngrdstlwg-2022, topagrar-2026-nagrarg, lt-ni-2026-drs-19-11732-nagrarg, lt-ni-2025-drs-19-8144-nagrarg, lt-ni-2026-drs-19-11777-nagrarg, lt-ni-2026-steno-99-nagrarg, ml-ni-2026-nagrarg, bwaldg-2021, bjagdg-2026, bnatschg-2026, grdstvg-2026, dnoti-2026-vorkaufsrechte, dnoti-2019-freigrenzen]
 ---
 
 # Niedersachsen – Wald- und Jagdrecht im Überblick
@@ -13,7 +13,7 @@ Dieser Eintrag beschreibt, was die Gesetze regeln. Er ist keine Rechtsberatung.
 
 ## Kurzfassung
 
-In Niedersachsen gilt das Niedersächsische Gesetz über den Wald und die Landschaftsordnung (NWaldLG) von 2002, zuletzt geändert 2022. Es regelt zugleich das Betreten der ganzen „freien Landschaft“, also von Wald und Feldflur. Zuständige Waldbehörden sind die Landkreise und kreisfreien Städte, nicht ein Landesforstbetrieb. Kahlschläge über 1 ha sind nicht verboten, aber zwei Monate vorher anzuzeigen. Ein waldrechtliches Vorkaufsrecht gibt es nicht. Beim Grundstückskauf ändert sich 2027 das Recht: Das neue Niedersächsische Agrarstrukturgesetz löst die bisherigen Regeln ab. Im Jagdrecht gilt seit Juni 2026 eine Novelle; für Rehwild gibt es keinen Abschussplan.
+In Niedersachsen gilt das Niedersächsische Gesetz über den Wald und die Landschaftsordnung (NWaldLG) von 2002, zuletzt geändert 2022. Es regelt zugleich das Betreten der ganzen „freien Landschaft“, also von Wald und Feldflur. Zuständige Waldbehörden sind die Landkreise und kreisfreien Städte, nicht ein Landesforstbetrieb. Kahlschläge über 1 ha sind nicht verboten, aber zwei Monate vorher anzuzeigen. Ein waldrechtliches Vorkaufsrecht gibt es nicht. Beim Grundstückskauf ändert sich 2027 das Recht: Das neue Niedersächsische Agrarstrukturgesetz löst die bisherigen Regeln ab, gilt auch für Wald und stellt Grundstücke unter 1 ha frei. Im Jagdrecht gilt seit Juni 2026 eine Novelle; für Rehwild gibt es keinen Abschussplan.
 
 ## Grundlagen
 
@@ -54,7 +54,7 @@ In Niedersachsen gilt das Niedersächsische Gesetz über den Wald und die Landsc
 
 - **Waldrecht:** Das NWaldLG kennt kein Vorkaufsrecht [nwaldlg-2022, §§ 1–50]. Eine notarielle Übersicht bestätigt: kein waldrechtliches Vorkaufsrecht in Niedersachsen [dnoti-2026-vorkaufsrechte, S. 2].
 - **Naturschutz und Wasser:** Laut derselben Übersicht bestehen ein naturschutzrechtliches Vorkaufsrecht nach § 40 NAGBNatSchG (Abweichung von § 66 BNatSchG) und wasserrechtliche nach § 59b NWG und § 99a WHG [dnoti-2026-vorkaufsrechte, S. 2]. Nach Mitteilungen des Umweltministeriums wird das Vorkaufsrecht nach § 99a WHG bis auf Widerruf nicht ausgeübt (Schreiben vom 19.12.2017) und das nach § 59b NWG laut jüngstem Schreiben vom 19.12.2025 zunächst bis 31.12.2026 nicht, mit Widerrufsvorbehalt [dnoti-2026-vorkaufsrechte, S. 6, Fn. 18]. Für Verträge ab 2027 ist zu prüfen, ob der Verzicht verlängert wurde. Die Landesnormen wurden nicht selbst gelesen. Bundesrechtlich erfasst § 66 BNatSchG Grundstücke in Nationalparken, Naturschutzgebieten, mit Naturdenkmalen oder Gewässern [bnatschg-2026, § 66].
-- **Siedlungsrecht:** Das Vorkaufsrecht des gemeinnützigen Siedlungsunternehmens nach § 4 Reichssiedlungsgesetz greift in Niedersachsen schon ab 0,5 ha [ngrdstlwg-2022, § 3 Abs. 1]. Ob und wann es bei reinem Wald greift, ist hier nicht geprüft.
+- **Siedlungsrecht:** Das Vorkaufsrecht des gemeinnützigen Siedlungsunternehmens nach § 4 Reichssiedlungsgesetz greift in Niedersachsen schon ab 0,5 ha [ngrdstlwg-2022, § 3 Abs. 1]. Auch nach dem neuen Agrarstrukturgesetz gilt es nur für landwirtschaftliche oder landwirtschaftlich nutzbare Grundstücke, dann ab 1 ha [lt-ni-2026-drs-19-11732-nagrarg, § 11 Abs. 1, 3]; auf Wald sollte es ausdrücklich nicht ausgeweitet werden [lt-ni-2026-drs-19-11777-nagrarg, zu § 11].
 
 ### (6) Waldschutz und Waldbrand
 
@@ -82,7 +82,12 @@ In Niedersachsen gilt das Niedersächsische Gesetz über den Wald und die Landsc
 ### (9) Besonderheiten für Käufer
 
 - **Grundstückverkehr heute:** Genehmigungsfrei nach dem Grundstückverkehrsgesetz sind in Niedersachsen Grundstücke unter 0,5 ha, bei Erwerb durch Kommunen oder anerkannte Naturschutzvereinigungen unter 1 ha; frühere genehmigungsfreie Verkäufe desselben Verkäufers in den letzten drei Jahren werden mitgezählt [ngrdstlwg-2022, § 1 Abs. 1]. Die notarielle Übersicht von 2019 nannte noch 1 ha; sie gibt den Stand vor dem Gesetz von 2022 wieder [dnoti-2019-freigrenzen, S. 1].
-- **Neues Agrarstrukturgesetz 2027:** Das NGrdstLwG tritt laut NI-VORIS am 14.4.2027 außer Kraft, abgelöst durch das Gesetz zur Verbesserung der Agrarstruktur in Niedersachsen (Niedersächsisches Agrarstrukturgesetz – NAgrarG) vom 7.10.2026 (Nds. GVBl. 2026 Nr. 87) [ngrdstlwg-2022, Hinweis zu allen Paragrafen und VORIS-Katalogeintrag 78310]. Die Fachpresse nennt einen abweichenden Titel („Gesetz zur Sicherung und zur Verbesserung der bäuerlichen Agrarstruktur“) [topagrar-2026-nagrarg]. Nach einer Fachpresse-Meldung soll es unter anderem eine Versagung bei Preisen über 135 % des Verkehrswerts und eine Genehmigungspflicht für Anteilserwerbe (Share Deals) einführen; die Meldung nennt als Inkrafttreten den 10.4.2027 [topagrar-2026-nagrarg]. Der Gesetzestext wurde nicht gelesen.
+- **Neues Agrarstrukturgesetz 2027 (NAgrarG):** Der Landtag beschloss das Gesetz am 7.10.2026 in der Fassung der Beschlussempfehlung [lt-ni-2026-steno-99-nagrarg, S. 8533–8545]. Es löst das NGrdstLwG und in Niedersachsen weite Teile des Grundstückverkehrsgesetzes ab [lt-ni-2026-drs-19-11732-nagrarg, Art. 1 § 34/1, Art. 3]. Gelesen wurde diese Fassung, nicht das Gesetzblatt (Nds. GVBl. 2026 Nr. 87).
+  - **Wald ist erfasst:** Genehmigungspflichtig ist auch die Veräußerung von Wald im Sinne des NWaldLG [lt-ni-2026-drs-19-11732-nagrarg, § 2 Nr. 1, § 3 Abs. 7, § 4].
+  - **Freigrenze:** unter 1 ha, auch für Wald; genehmigungsfreie Verkäufe der letzten drei Jahre zählen mit [lt-ni-2026-drs-19-11732-nagrarg, § 6].
+  - **Versagung:** unter anderem bei einem Preis von mehr als 35 % über dem Verkehrswert, wenn ein Land- oder Forstwirt mindestens zum Verkehrswert kaufen will und kann [lt-ni-2026-drs-19-11732-nagrarg, § 9 Abs. 1, 4]; eine Teilung unter 3,5 ha Wald gilt in der Regel als unwirtschaftlich [lt-ni-2025-drs-19-8144-nagrarg, § 9 Abs. 3 Nr. 3].
+  - **Naturschutz:** Kauft eine Kommune oder eine anerkannte Naturschutzvereinigung für ein konkretes Projekt, ist die Genehmigung zu erteilen [lt-ni-2026-drs-19-11732-nagrarg, § 8 Nr. 8].
+  - **Frist:** zwei Monate, bei Vorkaufsprüfung nach Zwischenbescheid drei; danach gilt die Genehmigung als erteilt [lt-ni-2026-drs-19-11732-nagrarg, § 28 Abs. 1, 2].
 - **Landeswald als Maßstab:** Für den Landeswald schreibt das Gesetz Ziele vor (Laubbaumanteil langfristig 65 %, Verzicht auf Kahlschläge, Totholz im Schnitt mindestens 40 m³/ha) [nwaldlg-2022, § 15 Abs. 3]. Für Privatwald sind sie nicht verbindlich.
 - **Wald-Wild:** Wilddichten, die der Verjüngung angepasst sind, sind ein Kennzeichen ordnungsgemäßer Forstwirtschaft [nwaldlg-2022, § 11 Abs. 2 Nr. 9]; bei der Abschussplanung zählen Verbiss- und Schälschäden [njagdg-2026, § 25 Abs. 1]. Sperrungen für Drückjagden sind ausdrücklich zulässig [nwaldlg-2022, § 31 Abs. 1 Nr. 8].
 
@@ -104,12 +109,15 @@ In Niedersachsen gilt das Niedersächsische Gesetz über den Wald und die Landsc
 | Gemeinschaftlicher Jagdbezirk | 250 ha, ausnahmsweise 200 ha | [njagdg-2026, § 12 Abs. 1] |
 | Abschussplanzeitraum | 3 Jahre | [njagdg-2026, § 25 Abs. 1] |
 | Mindestpachtdauer | 9 Jahre (Bundesrecht, Soll) | [bjagdg-2026, § 11] |
-| Freigrenze Grundstückverkehrsgesetz (bis 14.4.2027) | unter 0,5 ha | [ngrdstlwg-2022, § 1 Abs. 1] |
+| Freigrenze Grundstückverkehrsgesetz (bis April 2027) | unter 0,5 ha | [ngrdstlwg-2022, § 1 Abs. 1] |
+| Freigrenze nach NAgrarG (ab April 2027), auch Wald | unter 1 ha | [lt-ni-2026-drs-19-11732-nagrarg, § 6] |
+| Preisgrenze nach NAgrarG | 35 % über Verkehrswert | [lt-ni-2026-drs-19-11732-nagrarg, § 9 Abs. 4] |
+| Vorkaufsrecht des Siedlungsunternehmens nach NAgrarG (nicht Wald) | ab 1 ha | [lt-ni-2026-drs-19-11732-nagrarg, § 11 Abs. 1, 3] |
 
 ## Streitpunkte
 
 - **Freigrenze beim Grundstückskauf:** Die notarielle Übersicht 2019 nennt 1 ha [dnoti-2019-freigrenzen, S. 1], das seit 1.9.2022 geltende Landesgesetz 0,5 ha [ngrdstlwg-2022, § 1]. Das ist kein fachlicher Streit, sondern eine Rechtsänderung; maßgeblich ist bis April 2027 die Landesnorm.
-- **Inkrafttreten des NAgrarG:** Fachpresse nennt den 10.4.2027 [topagrar-2026-nagrarg], NI-VORIS das Außerkrafttreten des Vorgängergesetzes am 14.4.2027 [ngrdstlwg-2022]. Nicht am Gesetzblatt geklärt.
+- **Inkrafttreten des NAgrarG:** Das Gesetz tritt sechs Monate nach seiner Verkündung in Kraft [lt-ni-2026-drs-19-11732-nagrarg, Art. 3 Abs. 1]. Das Ministerium [ml-ni-2026-nagrarg] und die Fachpresse [topagrar-2026-nagrarg] nennen den 10.4.2027, NI-VORIS das Außerkrafttreten des Vorgängergesetzes am 14.4.2027 [ngrdstlwg-2022]. Der 14.4.2027 passt zu einer Verkündung am 14.10.2026 und ist deshalb wahrscheinlicher (eigener Schluss); der Verkündungstag selbst ist nicht belegt.
 
 ## Bedeutung für Waldbesitzer
 
@@ -126,7 +134,7 @@ Ansprechpartner für Genehmigungen und Anzeigen ist der Landkreis (bzw. die krei
 ## Offene Fragen
 
 - Ob der Verzicht auf das Vorkaufsrecht nach § 59b NWG über den 31.12.2026 hinaus verlängert wurde.
-- Text und Inhalt des NAgrarG (Nds. GVBl. 2026 Nr. 87), insbesondere Freigrenzen und ob Wald erfasst ist.
+- Verkündungstag und verkündete Fassung des NAgrarG (Nds. GVBl. 2026 Nr. 87): Inkrafttreten am 10. oder 14.4.2027?
 - § 40 NAGBNatSchG und § 59b NWG am Gesetzestext lesen (bisher nur über die DNotI-Übersicht).
 - Bestehende Verordnungen der Landkreise nach § 35 Abs. 4 NWaldLG (Waldbrand) und nach § 26 Abs. 2 (Pferdekennzeichen).
 - Aktuelle Förderrichtlinie Forst in Niedersachsen und übliche Kosten von Betreuungsverträgen.

@@ -59,3 +59,8 @@ Grenzen: Für Tanne, Douglasie, Erle und Birke beruhen die Verbisswerte auf sehr
 ## Ergänzung (Vorrat je Baumartengruppe, Thüringen)
 
 Tabelle 3.04 der BWI 2022 (Vorrat je Hektar, rechnerischer Reinbestand), Zeile Thüringen, in m³/ha: Eiche 323, Buche 359, Esche 288, Ahorn 206, sonstiges Laubholz hoher Lebensdauer 247, Birke 144, Erle 279, sonstiges Laubholz niedriger Lebensdauer 134, alle Laubbäume 294; Fichte 372, Tanne 183, Douglasie 313, Kiefer 349, Lärche 288, alle Nadelbäume 358; alle Baumarten 327. Kennzahlen `em-vorrat-*-th-2022`.
+
+## Ergänzung (Alter und Eigentumsart, Thüringen, abgefragt 2026-12-23)
+
+- Kapitel 1.05 (Fläche nach Baumaltersklasse), 3.01 (Vorrat), 4.01 (Veränderung des Vorrats) und 5.01 (Zuwachs) nach Eigentumsart sowie 5.03 (Zuwachs nach Baumartengruppe, rechnerischer Reinbestand), jeweils Zeile Thüringen. Die Werte stehen in `wissen/zahlen/bwi-thueringen-eigentum-alter.json`.
+- Stichprobenfehler wurden für diese Tabellen nicht mit abgefragt. Bundeswald, Tanne und Douglasie haben in Thüringen wenig Fläche.

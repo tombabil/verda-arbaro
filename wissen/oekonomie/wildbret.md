@@ -44,13 +44,13 @@ Das Recht, sich erlegtes Wild anzueignen, gehört zum Jagdrecht [bjagdg-2026, §
 
 ## Bedeutung für die Simulation
 
-- Einnahme Wildbret = Strecke × Wildkörpergewicht × Preis je kg. Preise in den Kennzahlen (Eibenstock 2026). Gewichte je Wildart sind hier nicht belegt, sie stehen gegebenenfalls in `wissen/wild-jagd/`.
+- Einnahme Wildbret = Strecke × Wildkörpergewicht × Preis je kg. Preise in den Kennzahlen (Eibenstock 2026). Gewichte aufgebrochener Stücke liegen als Kennzahlen vor: `wi-wildbret-*` (Reh, Rot, Schwarz; Pfälzerwald) und `wi-koerpermasse-weiblich-alt-*` (Reh, Muffel, Dam, Rot; weiblich ab drei Jahren, Ost- und Mitteldeutschland).
 - Nur wenn der Spieler selbst jagt, bei Verpachtung null.
 
 ## Offene Fragen
 
 - Händler-Ankaufspreise (Wildhandel) und Thüringer Preislisten von ThüringenForst.
-- Durchschnittliche aufgebrochene Wildkörpergewichte für Reh, Rot- und Schwarzwild aus amtlicher Quelle.
+- Amtliche Thüringer Durchschnittsgewichte aufgebrochener Stücke. Werte aus anderen Gebieten: siehe „Bedeutung für die Simulation“.
 - Kosten der Trichinenuntersuchung und der Kühlung. Teilweise beantwortet am 21.12.2026:
   - Die Versorgung bei Verkauf an den Handel kostet 0,45–0,80 €/kg, davon Trichinen 0,16 €/kg (Preisstand 2007) [borchers-2008-wildbret-wertschoepfung, S. 1160].
   - Eine mobile Kühlzelle kostet rund 20.000 €.

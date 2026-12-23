@@ -4,7 +4,7 @@ thema: waldbau
 status: umstritten
 stand: 2026-12-18
 geltung: Deutschland (v. a. Hessen, Baden-Württemberg, Thüringen), Schweiz
-quellen: [hessenforst-2021-waldbaufibel, fva-2023-ueberfuehrung-buche-bu241, weller-2016-buchen-durchforstungskonzepte, hessenmoeller-2018-buchenplenterwald-thueringen, lenk-kenk-2007-sorten-risiken-plenterwald, ruppert-2014-zielgerichtet-naturverjuengen, engel-2026-dauerwald-mythos, kehl-revermann-2024-tab-waldumbau, knoke-2010-dauerwald-oekonomie, allgaier-2017-naturnaher-waldbau-klimawandel, thueringenforst-2015-dienstordnung-waldbau, mund-2015-klimaschutz-wald-holz-thueringen]
+quellen: [hessenforst-2021-waldbaufibel, fva-2023-ueberfuehrung-buche-bu241, weller-2016-buchen-durchforstungskonzepte, hessenmoeller-2018-buchenplenterwald-thueringen, lenk-kenk-2007-sorten-risiken-plenterwald, ruppert-2014-zielgerichtet-naturverjuengen, engel-2026-dauerwald-mythos, kehl-revermann-2024-tab-waldumbau, knoke-2010-dauerwald-oekonomie, allgaier-2017-naturnaher-waldbau-klimawandel, thueringenforst-2015-dienstordnung-waldbau, mund-2015-klimaschutz-wald-holz-thueringen, piotti-2013-genetik-buche-bewirtschaftung]
 ---
 
 # Zielstärkennutzung
@@ -70,7 +70,7 @@ Die Douglasien-Zielstärke wird im Text als „70 cm BHD m. R. (Stärkeklasse 4+
 
 - **Tempo der Nutzung:** Unbeschränkte Zielstärkennutzung räumt alte Buchen in 10–20 Jahren und nähert sich damit einem Schirmschlag; die gebremste Variante (höchstens 30 % je Jahrzehnt) dehnt die Überführung auf über 40 Jahre, mit mehr Struktur, aber höherem Entwertungsrisiko. Welcher Weg besser ist, untersucht die FVA noch [fva-2023-ueberfuehrung-buche-bu241, Informationsblatt].
 - **Höhe der Zielstärke:** Für Buche reichen die Angaben von 50 cm (C-Qualität) über 60 cm (Hessen, Thüringen-Erntedurchmesser) bis 65–70 cm (Buchenplenterwald) und früher über 80 cm. Je nach Qualität, Rotkernrisiko und Markt ist eine andere Zahl richtig.
-- **Genetik:** Kritik im TAB-Bericht [kehl-revermann-2024-tab-waldumbau, S. 73]; die gelesenen waldbaulichen Quellen gehen darauf nicht ein. Empirische Belege für einen genetischen Schaden wurden nicht gefunden.
+- **Genetik:** Kritik im TAB-Bericht [kehl-revermann-2024-tab-waldumbau, S. 73]; die gelesenen waldbaulichen Quellen gehen darauf nicht ein. Ein empirischer Nachweis, dass Auslese die genetische Vielfalt verengt, fehlt weiter. Fünf europäische Buchen-Flächenpaare zeigten bei der Vielfalt keinen einheitlichen Unterschied; die feine räumliche Gliederung war in bewirtschafteten Beständen aber meist einfacher [piotti-2013-genetik-buche-bewirtschaftung, Results, Discussion]. Ausführlich: `../medien/praxisbehauptungen-im-faktencheck.md`, FC-A12.
 
 ## Bedeutung für Waldbesitzer
 

@@ -15,7 +15,7 @@ verlaesslichkeit: mittel
 
 ## Wofür die Quelle taugt
 
-Fachpresse-Meldung zum Beschluss des Niedersächsischen Agrarstrukturgesetzes; nur ergänzend, solange der Gesetzestext nicht gelesen ist.
+Fachpresse-Meldung zum Beschluss des Niedersächsischen Agrarstrukturgesetzes; nur ergänzend. Maßgeblich ist jetzt die beschlossene Fassung (`lt-ni-2026-drs-19-11732-nagrarg`).
 
 ## Kernaussagen (eigene Worte)
 

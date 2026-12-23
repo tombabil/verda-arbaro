@@ -2,9 +2,9 @@
 titel: Rewilding, Prozessschutz, Wildnis – Begriffe und Abgrenzungen
 thema: rewilding
 status: umstritten
-stand: 2026-12-21
+stand: 2026-12-23
 geltung: Europa, Deutschland
-quellen: [bmu-bfn-2018-qualitaetskriterien-wildnisgebiete, perino-2019-rewilding, rewilding-europe-2026-prinzipien, bundesregierung-2007-nbs, bundesregierung-2024-nbs-2030, bmuv-2024-frl-klimawildnis, thuernphg-1997-hainich, smul-2023-koenigsbruecker-heide]
+quellen: [bmu-bfn-2018-qualitaetskriterien-wildnisgebiete, perino-2019-rewilding, rewilding-europe-2026-prinzipien, bundesregierung-2007-nbs, bundesregierung-2024-nbs-2030, bmuv-2024-frl-klimawildnis, thuernphg-1997-hainich, smul-2023-koenigsbruecker-heide, thuerwaldg-2026-amtlich]
 ---
 
 # Rewilding, Prozessschutz, Wildnis – Begriffe und Abgrenzungen
@@ -29,7 +29,7 @@ Zentral ist die Unterscheidung von *wildness* (Eigenständigkeit natürlicher Pr
 
 **Prozessschutz.** Gemeint ist ein Schutzziel, bei dem nicht ein bestimmter Zustand (etwa eine Art oder ein Biotop), sondern der ungesteuerte Ablauf natürlicher Prozesse geschützt wird. Die NBS 2030 unterscheidet „Prozessschutzgebiete“ (Nationalparke, nutzungsfreie Waldschutzgebiete) von streng geschützten Gebieten mit nutzungsabhängigen Lebensräumen, die aktives Management brauchen (z. B. Kalk-Magerrasen) [bundesregierung-2024-nbs-2030, S. 22]. Die Förderrichtlinie KlimaWildnis spricht gleichbedeutend von „eigendynamischer Entwicklung“ und verlangt, die „Naturschutzziele im Sinne des Prozessschutzes“ im Grundbuch zu sichern [bmuv-2024-frl-klimawildnis, Nr. 1.2 und 4.7].
 
-**Natürliche Waldentwicklung (NWE) und Stilllegung.** NWE-Flächen sind Wälder, in denen sich die Natur weitgehend frei von menschlichen Eingriffen entwickelt; die NBS 2030 verlangt, dass dies dauerhaft rechtlich gesichert ist; Schutzgebiete und Flächen außerhalb zählen [bundesregierung-2024-nbs-2030, S. 30]. „Flächenstilllegung“ erscheint in der Fachliteratur als eine Form passiven Rewildings [perino-2019-rewilding, S. 8]; eine eigene amtliche Definition wurde für diesen Eintrag nicht gefunden.
+**Natürliche Waldentwicklung (NWE) und Stilllegung.** NWE-Flächen sind Wälder, in denen sich die Natur weitgehend frei von menschlichen Eingriffen entwickelt; die NBS 2030 verlangt, dass dies dauerhaft rechtlich gesichert ist; Schutzgebiete und Flächen außerhalb zählen [bundesregierung-2024-nbs-2030, S. 30]. „Flächenstilllegung“ erscheint in der Fachliteratur als eine Form passiven Rewildings [perino-2019-rewilding, S. 8]; eine eigene amtliche Definition von „Stilllegung“ wurde für diesen Eintrag nicht gefunden. In Thüringen regelt § 9a ThürWaldG „Waldgebiete ohne forstliche Nutzung“: Fällen und Holzentnahme sind dort untersagt, ausgenommen Verkehrssicherung und Forstschutz für angrenzende Wälder; auf Flächen, die nicht dem Land gehören, geht das nur mit ausdrücklicher Zustimmung des Eigentümers [thuerwaldg-2026-amtlich, § 9a]. Einzelheiten: [nutzungsfreie-waelder-thueringen](nutzungsfreie-waelder-thueringen.md).
 
 **Naturwaldreservat.** Die NBS 2007 nennt Naturwaldreservate als Beispiel für Schutzgebiete, die zum NWE-Anteil beitragen [bundesregierung-2007-nbs, S. 17]. Achtung: Im Thüringer Nationalparkgesetz wird derselbe Begriff für Waldflächen privater und kommunaler Eigentümer im Hainich verwendet, in denen gerade die Plenterwaldbewirtschaftung erhalten werden soll [thuernphg-1997-hainich, § 3 Abs. 2]. Der Begriff ist also nicht überall gleichbedeutend mit „nutzungsfrei“; eine bundeseinheitliche Definition wurde hier nicht geprüft.
 
@@ -52,4 +52,4 @@ Ein Flächenstatus „Prozessschutz/NWE“ sollte als eigener Zustand mit Nutzun
 
 ## Offene Fragen
 
-- Amtliche Definitionen von „Naturwaldreservat“ und „Stilllegung“ (Bund, Thüringen) sind noch zu belegen.
+- Bundesweite amtliche Definitionen von „Naturwaldreservat“ und „Stilllegung“ sind noch zu belegen; für Thüringen ist § 9a ThürWaldG belegt (siehe oben).

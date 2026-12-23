@@ -4,7 +4,7 @@ thema: wasser-landschaft
 status: umstritten
 stand: 2026-12-22
 geltung: Thüringen (Thüringer Wald, Schiefergebirge, Hainich, Thüringer Becken, Talsperren-Einzugsgebiete); Vergleich Rheinland-Pfalz, Hessen, Sachsen, Baden-Württemberg, Bayern, Schweiz, Österreich
-quellen: [morgner-2025-ruhla-masterarbeit, tmuen-2022-niedrigwasserstrategie-thueringen, peters-2022-tlubn-grundwasser-niedrigwasser, ffk-gotha-2022-bodenfeuchte-september, ffk-gotha-2022-bodenfeuchte-oktober, ffk-gotha-2026-bodenfeuchte-august, schroeter-2025-hainich-grundwasser-extreme, kraemer-2010-hainich-bodenwasser, tfw-2025-geschaeftsbericht-2024, rode-2023-egu-talsperre-entwaldung, thueringenforst-2026-waldwegebau, thueringenforst-2025-wald-verteilt-niederschlaege, tmuenf-2026-kleine-anfrage-schutzwaelder, naturstiftung-david-2025-moore-thueringer-wald, diethueringer-2026-moore-thueringer-wald, tmuenf-2025-waldzustandsbericht-thueringen, george-2026-duerrstaender-thueringen, fva-2026-abstractband-wald-und-wasser, meesenburg-2024-wasserrueckhalt-hessen, mueller-2024-fawf-pfaelzerwald-wasserhaushalt, mueller-2024-pollichia-wasserrueckhalt-wald, kellner-jedicke-2025-wasserrueckhalt-forst-rheingau, fva-2025-steckbriefe-wasserrueckhalt, habel-wilbrand-2025-fva-wasserrueckhalt, wald-allianz-2026-video-wasserrueckhalt-hachenburg, sachsenforst-2024-wasserrueckhalt-wald, lwf-2004-wissen-44-hochwasserschutz, bussmann-charran-2025-wsl-entwaesserung, bmluk-2026-aquasilva, ufz-2026-duerremonitor]
+quellen: [thueringenforst-2026-waldbesitzerportal-wegebau, tlt-2023-drs-7-8502-reitwege, morgner-2025-ruhla-masterarbeit, tmuen-2022-niedrigwasserstrategie-thueringen, peters-2022-tlubn-grundwasser-niedrigwasser, ffk-gotha-2022-bodenfeuchte-september, ffk-gotha-2022-bodenfeuchte-oktober, ffk-gotha-2026-bodenfeuchte-august, schroeter-2025-hainich-grundwasser-extreme, kraemer-2010-hainich-bodenwasser, tfw-2025-geschaeftsbericht-2024, rode-2023-egu-talsperre-entwaldung, thueringenforst-2026-waldwegebau, thueringenforst-2025-wald-verteilt-niederschlaege, tmuenf-2026-kleine-anfrage-schutzwaelder, naturstiftung-david-2025-moore-thueringer-wald, diethueringer-2026-moore-thueringer-wald, tmuenf-2025-waldzustandsbericht-thueringen, george-2026-duerrstaender-thueringen, fva-2026-abstractband-wald-und-wasser, meesenburg-2024-wasserrueckhalt-hessen, mueller-2024-fawf-pfaelzerwald-wasserhaushalt, mueller-2024-pollichia-wasserrueckhalt-wald, kellner-jedicke-2025-wasserrueckhalt-forst-rheingau, fva-2025-steckbriefe-wasserrueckhalt, habel-wilbrand-2025-fva-wasserrueckhalt, wald-allianz-2026-video-wasserrueckhalt-hachenburg, sachsenforst-2024-wasserrueckhalt-wald, lwf-2004-wissen-44-hochwasserschutz, bussmann-charran-2025-wsl-entwaesserung, bmluk-2026-aquasilva, ufz-2026-duerremonitor]
 ---
 
 # Wasserrückhalt im Wald in Thüringen
@@ -101,7 +101,7 @@ Für Thüringen gibt es viele Messungen zum Wassermangel, aber kaum Messungen zu
 - Rigole: 450 €
 - Querabschlag: 30 bzw. 45 € (die Arbeit nennt beide Werte)
 
-Zum Vergleich der Neubau von Forstweg: Er kostete 2013 im Mittel rund 30 €/m; das Wegenetz umfasst rund 11.100 km [thueringenforst-2026-waldwegebau].
+Zum Vergleich der Neubau von Forstweg: Er kostete im Staatswald 2013 im Mittel rund 30 €/m [thueringenforst-2026-waldwegebau]; heute nennt die Landesforstanstalt 35–55 €/lfm als groben Anhalt [thueringenforst-2026-waldbesitzerportal-wegebau]. Das Netz befestigter Waldwege umfasst knapp 13.600 km (Anfang 2023) [tlt-2023-drs-7-8502-reitwege, S. 2].
 
 **Talsperren und Wasserqualität**
 

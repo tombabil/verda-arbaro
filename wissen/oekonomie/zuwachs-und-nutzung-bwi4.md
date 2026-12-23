@@ -4,7 +4,7 @@ thema: oekonomie
 status: belegt
 stand: 2026-12-22
 geltung: Deutschland und Thüringen, Inventurperiode 2012–2022
-quellen: [bmel-2024-bwi4-broschuere, ffk-gotha-2024-bwi4-thueringen, bmleh-2026-holzmarktbericht-2025, tls-2025-pm-holzeinschlag-2024, albert-2025-ertragstafeln-praxistest, pretzsch-2014-wachstum-beschleunigt, destatis-2026-genesis-41261-holzeinschlag]
+quellen: [bmel-2024-bwi4-broschuere, ffk-gotha-2024-bwi4-thueringen, bmleh-2026-holzmarktbericht-2025, tls-2025-pm-holzeinschlag-2024, albert-2025-ertragstafeln-praxistest, pretzsch-2014-wachstum-beschleunigt, destatis-2026-genesis-41261-holzeinschlag, thuenen-2026-bwi-ergebnisdatenbank, pefc-thueringen-2015-waldbericht]
 ---
 
 # Holzzuwachs und Holznutzung laut vierter Bundeswaldinventur
@@ -44,7 +44,7 @@ Bei der Fichte übersteigen Nutzung und Absterben den Zuwachs um 63 %; ihr Vorra
 
 | Größe | 2002–2012 | 2012–2022 | Fundstelle |
 |---|---|---|---|
-| Zuwachs alle Baumarten | über 10,5 m³/ha/a (laut Text „mehr als 2 m³ höher“) | 8,5 m³/ha/a | [ffk-gotha-2024-bwi4-thueringen, S. 9] |
+| Zuwachs alle Baumarten | 10,94 Vfm/ha/a | 8,5 m³/ha/a | [pefc-thueringen-2015-waldbericht, S. 86–87] (2002–2012); [ffk-gotha-2024-bwi4-thueringen, S. 9] (2012–2022) |
 | Zuwachs Eiche | 9,5 | 6,5 | [ffk-gotha-2024-bwi4-thueringen, S. 9, Abb. 10] |
 | Zuwachs Buche | 10,2 | 6,7 | ebd. |
 | Zuwachs Fichte | 13,2 | 11,5 | ebd. |
@@ -52,6 +52,23 @@ Bei der Fichte übersteigen Nutzung und Absterben den Zuwachs um 63 %; ihr Vorra
 | Nutzung | 8,6 m³/ha/a (4,443 Mio. m³/a) | 9,4 m³/ha/a (4,831 Mio. m³/a) | [ffk-gotha-2024-bwi4-thueringen, S. 10] |
 | Nutzung Teilperioden | 2012–2017: 6,6 m³/ha/a | 2017–2022: 12,1 m³/ha/a (6,363 Mio. m³/a) | [ffk-gotha-2024-bwi4-thueringen, S. 10] |
 | Vorrat | – | 325 m³/ha, rund 171 Mio. m³ (−18 m³/ha) | [ffk-gotha-2024-bwi4-thueringen, S. 9] |
+
+**Thüringen nach Eigentumsart (BWI 2022, ergänzt 23.12.2026).** Zuwachs 2012–2022 und Vorrat 2022 nach der Ergebnisdatenbank [thuenen-2026-bwi-ergebnisdatenbank, Tab. 5.01, 3.01, 4.01]:
+
+| Eigentumsart | Zuwachs (m³/ha/a) | Vorrat (m³/ha) | Veränderung des Vorrats 2012–2022 (m³/ha) |
+|---|---|---|---|
+| Staatswald (Bund) | 7,47 | 299 | −51 |
+| Staatswald (Land) | 8,76 | 315 | −27 |
+| Körperschaftswald | 8,24 | 314 | −20 |
+| Privatwald bis 20 ha | 8,23 | 342 | −6 |
+| Privatwald über 20 bis 1.000 ha | 8,59 | 336 | −12 |
+| Privatwald über 1.000 ha | 9,70 | 327 | −17 |
+| Privatwald zusammen | 8,56 | 338 | −9 |
+| alle | 8,56 | 325 | −18 |
+
+Im rechnerischen Reinbestand wuchsen 2012–2022 in Thüringen Douglasie 17,25, Tanne 8,51 und Lärche 7,59 m³/ha/a (Tab. 5.03; Tanne und Douglasie stehen auf kleiner Fläche, der Fehler ist entsprechend groß). 2002–2012 lag die Douglasie bei 18,2 Vfm/ha/a [pefc-thueringen-2015-waldbericht, S. 86–87].
+
+**Altersaufbau Thüringen (BWI 2022).** Waldfläche nach Baumaltersklasse im rechnerischen Reinbestand [thuenen-2026-bwi-ergebnisdatenbank, Tab. 1.05]: 1–20 Jahre 46.285 ha, 21–40 62.087, 41–60 76.435, 61–80 89.881, 81–100 70.244, 101–120 65.358, 121–140 45.885, 141–160 26.166, über 160 Jahre 21.921 ha; ohne Angabe 23.157 ha; zusammen 527.420 ha. Kennzahlen `bwi-th-flaeche-alter-*` in `wissen/zahlen/bwi-thueringen-eigentum-alter.json`.
 
 Nach dem Stichtag ging der Schadholzeinschlag weiter: Thüringen schlug 2024 5,6 Mio. m³ ein, davon 82 % Schadholz [tls-2025-pm-holzeinschlag-2024]; der Holzmarktbericht des Bundes nennt für Thüringen 5,618 Mio. m³ o. R. (2024) und 3,148 Mio. m³ o. R. für 2025, ein Rückgang um 44 % [bmleh-2026-holzmarktbericht-2025, S. 7]. Der Bericht nennt den Zeitraum „Forstwirtschaftsjahr“, meint damit aber das Kalenderjahr (01.01.–31.12.2025) [bmleh-2026-holzmarktbericht-2025, PDF-S. 3, Inhaltsverzeichnis]; die Werte stimmen mit der amtlichen Einschlagsstatistik überein [destatis-2026-genesis-41261-holzeinschlag, Tabelle 41261-0010]; seit 2023 wurden mehr als 9 Mio. m³ kalamitätsbedingt entnommen [ffk-gotha-2024-bwi4-thueringen, S. 9]. Bundesweit fiel der Einschlag von 83,0 Mio. m³ (2021) auf 57,3 Mio. m³ (2025) [bmleh-2026-holzmarktbericht-2025, S. 4].
 
@@ -72,6 +89,5 @@ Der Zuwachs bestimmt, wie viel man nachhaltig ernten kann. Für Thüringer Buche
 
 ## Offene Fragen
 
-- Thüringer Zuwachs nach Eigentumsart und nach Altersklasse wurde nicht gefunden.
-- Die Werte für Douglasie und Tanne in Thüringen stehen im Handout nicht.
-- Fehlerrahmen der Thüringer Zuwachswerte sind nicht angegeben.
+- Thüringer Zuwachs nach Altersklasse. Die Werte nach Eigentumsart sowie für Douglasie und Tanne sind seit 23.12.2026 ergänzt.
+- Fehlerrahmen der Thüringer Zuwachswerte: Die Ergebnisdatenbank kann Stichprobenfehler ausgeben; sie wurden noch nicht abgefragt.

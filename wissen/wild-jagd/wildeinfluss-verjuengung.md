@@ -4,7 +4,7 @@ thema: wild-jagd
 status: umstritten
 stand: 2026-12-20
 geltung: Deutschland, Thüringen
-quellen: [bauhus-2024-einordnung-bwi-2022, tlt-2023-drs-7-8217-wiwaldi, tlt-2023-drs-7-7668-rehwild, tlt-2023-drs-7-7755-rotwild, tlt-2017-drs-6-4860-jagd-suedthueringen, thjg-2025, goeckel-2012-wuchshuellen-kostenvergleich, wbw-2021-anpassung-klimawandel, pefc-thueringen-2015-waldbericht, pefc-thueringen-2025-waldbericht]
+quellen: [bauhus-2024-einordnung-bwi-2022, tlt-2023-drs-7-8217-wiwaldi, tlt-2023-drs-7-7668-rehwild, tlt-2023-drs-7-7755-rotwild, tlt-2017-drs-6-4860-jagd-suedthueringen, thjg-2025, goeckel-2012-wuchshuellen-kostenvergleich, wbw-2021-anpassung-klimawandel, pefc-thueringen-2015-waldbericht, pefc-thueringen-2025-waldbericht, thuenen-2026-bwi-ergebnisdatenbank]
 ---
 
 # Wildeinfluss auf die Waldverjüngung
@@ -96,7 +96,7 @@ Status deshalb `umstritten`: Die Höhe des Verbisses ist bundesweit belegt; wie 
 ## Offene Fragen
 
 - Verbissprozente je Baumart und vollständige Kreiswerte des Thüringer forstlichen Gutachtens nach 2013; Landesmittel nach Mischungsform 2007–2022 und Schälprozente 2016–2022 stehen im Eintrag `verbiss-und-schaelgutachten-thueringen`.
-- Offizielle BWI-2022-Tabelle zum Verbiss je Baumart (Thünen-Portal beim Abruf gesperrt).
+- BWI-2022-Tabelle zum Verbiss je Baumart: beantwortet. Verbiss gesamt in Thüringen (Pflanzen 20–130 cm): Eiche 26,8 %, Buche 15,0 %, alle Baumarten 18,6 % [thuenen-2026-bwi-ergebnisdatenbank, Tab. 11.03]. Alle Werte: Kennzahlen `vb-th-bwi2022-*`.
 - Aktuelle Vollkosten für Zaunbau und Einzelschutz in Thüringen (bisher nur Förderpauschalen und bayerische Kalkulationswerte, siehe `zaun-und-einzelschutz`).
 - Die vom Wissenschaftlichen Beirat für Waldpolitik vorgeschlagene Änderung der Jagdgesetze ist im Gutachten nur für selbst jagende Eigentümer skizziert (Wegfall technischer und zeitlicher Beschränkungen). Für Jagdgenossenschaften im Kleinprivatwald nennt es keine konkrete Lösung [wbw-2021-anpassung-klimawandel, S. 87, S. 134].
 - Studien zum Zusammenhang von Wilddichte, Abschuss und Verbissrate für deutsche Verhältnisse mit gemessener Dichte (Stand siehe `verbiss-dosis-wirkung`).

@@ -2,9 +2,9 @@
 titel: Feuersalamander und Salamanderpest (Bsal)
 thema: arten
 status: umstritten
-stand: 2026-12-21
+stand: 2026-12-23
 geltung: Deutschland (Rote Liste, Verbreitung); Thüringen (Rote Liste 2021); Lebensweise und Waldbau nach bayerischer Fachpresse; Bsal-Daten Niederlande, Belgien, Eifel
-quellen: [tlubn-2021-rote-listen-thueringen, rlz-2020-feuersalamander, franz-2023-feuersalamander-blw, spitzen-van-der-sluijs-2016-bsal, castro-monzon-2022-bsal-wirte, rlz-2026-artenlisten-saeugetiere-amphibien, tmuen-2024-lage-der-natur-thueringen, lfu-lwf-2022-handbuch-lrt-bayern, schmidt-2007-feuersalamander-abwanderung, burgstaller-2021-feuersalamander-wienerwald, dieterich-schrell-2022-gelbbauchunke-wirtschaftswald]
+quellen: [tlubn-2021-rote-listen-thueringen, rlz-2020-feuersalamander, franz-2023-feuersalamander-blw, spitzen-van-der-sluijs-2016-bsal, castro-monzon-2022-bsal-wirte, rlz-2026-artenlisten-saeugetiere-amphibien, tmuen-2024-lage-der-natur-thueringen, lfu-lwf-2022-handbuch-lrt-bayern, schmidt-2007-feuersalamander-abwanderung, burgstaller-2021-feuersalamander-wienerwald, dieterich-schrell-2022-gelbbauchunke-wirtschaftswald, kiss-2022-feuersalamander-budapest, seifert-2011-feuersalamander-erzgebirge]
 ---
 
 # Feuersalamander (*Salamandra salamandra*) und Salamanderpest
@@ -17,17 +17,19 @@ Der Feuersalamander ist unter den heimischen Lurchen am engsten an den Wald gebu
 
 - **Lebensraum:** feuchte Laub- und Laubmischwälder bis etwa 1000 m ü. NN, auch Schluchtwälder; Verstecke in Totholz, Baumstümpfen, Kleinsäugergängen, Felsnischen und Höhlen [franz-2023-feuersalamander-blw, S. 56–57]. Bayern führt die Art unter den Tieren der Schlucht- und Hangmischwälder (9180) [lfu-lwf-2022-handbuch-lrt-bayern, Anlage IV, PDF-S. 194].
 - **Larvengewässer:** naturnahe, sauerstoffreiche, fischfreie, strömungsarme Flachwasserbereiche in Quellbächen, Quelltümpeln und Oberläufen von Waldbächen; seltener stehende Kleingewässer [franz-2023-feuersalamander-blw, S. 57]. Das Lückensystem in der Bachsohle ist ein wichtiger Teillebensraum [rlz-2020-feuersalamander, S. 2].
-- **Fortpflanzung:** Das Weibchen setzt lebende Larven ab, meist im März, 10–70 Stück von etwa 2,5–3 cm Länge; die Larven bleiben rund drei Monate im Wasser [franz-2023-feuersalamander-blw, S. 57].
+- **Fortpflanzung:** Das Weibchen setzt lebende Larven ab, meist im März, 10–70 Stück von etwa 2,5–3 cm Länge; die Larven bleiben rund drei Monate im Wasser [franz-2023-feuersalamander-blw, S. 57]. Die Fachliteratur nennt weitere Spannen: 4 bis 75 Larven je Weibchen in Europa [seifert-2011-feuersalamander-erzgebirge, S. 11, nach Klewen 1991] und 3 bis 5 Monate Larvenzeit, je nach Temperatur und Nahrung [kiss-2022-feuersalamander-budapest, S. 323; ebenso seifert-2011-feuersalamander-erzgebirge, S. 11]. In Ostthüringen beginnt die Fortpflanzung mit dem 6. Lebensjahr [seifert-2011-feuersalamander-erzgebirge, S. 23, nach D. Seifert 1991].
 - **Aktivität:** bei Nachttemperaturen über 2 °C und hoher Luftfeuchte, meist nachts oder bei Regen [franz-2023-feuersalamander-blw, S. 56–57].
-- **Alter und Wanderung:** im Freiland bis 20 Jahre nachgewiesen; Wanderstrecken von 500 m und mehr möglich, genaue Daten fehlen [franz-2023-feuersalamander-blw, S. 57].
+- **Alter und Wanderung:** im Freiland bis 20 Jahre nachgewiesen, nach älterer Literatur auch darüber, im Terrarium bis 50 Jahre [seifert-2011-feuersalamander-erzgebirge, S. 12, nach Klewen 1991]; Wanderstrecken von 500 m und mehr möglich, genaue Daten fehlen [franz-2023-feuersalamander-blw, S. 57].
 
 ## Zahlen
 
 | Größe | Wert | Bezug | Quelle |
 |---|---|---|---|
 | Larven je Weibchen | 10–70 | Bayern, Fachpresse 2023 | [franz-2023-feuersalamander-blw, S. 57] |
+| Larven je Weibchen | 4–75 | Europa, nach Klewen 1991 | [seifert-2011-feuersalamander-erzgebirge, S. 11] |
 | Larvenlänge beim Absetzen | 2,5–3 cm | Bayern | [franz-2023-feuersalamander-blw, S. 57] |
-| Larvenzeit | rund 3 Monate | Bayern | [franz-2023-feuersalamander-blw, S. 57] |
+| Larvenzeit | 3–5 Monate (Bayern: rund 3) | Fachliteratur | [kiss-2022-feuersalamander-budapest, S. 323; franz-2023-feuersalamander-blw, S. 57] |
+| Larvenverlust durch Starkregen | im Mittel 63,3 %, bis 80,6 % | ein Stadtwaldbach bei Budapest, 2011–2014 | [kiss-2022-feuersalamander-budapest, S. 321, 328] |
 | Höchstalter Freiland | 20 Jahre | Bayern | [franz-2023-feuersalamander-blw, S. 57] |
 | Anteil Deutschlands am Weltareal | etwas über 10 % | Rote Liste 2020 | [rlz-2020-feuersalamander, S. 1] |
 | Rasterfrequenz (TK25-Viertel) | 17,51 % („mäßig häufig“) | Deutschland 2000–2018 | [rlz-2020-feuersalamander, S. 1] |
@@ -62,7 +64,7 @@ Der Feuersalamander ist unter den heimischen Lurchen am engsten an den Wald gebu
 
 ## Streitpunkte
 
-- **Bundesweite Kategorie:** Die Rote Liste 2020 führt die Art auf der Vorwarnliste [rlz-2020-feuersalamander, S. 1–2]. Der Fachpresse-Beitrag einer Mitarbeiterin der Bayerischen Landesanstalt für Wald und Forstwirtschaft (LWF) im Landwirtschaftlichen Wochenblatt von 2023 schreibt, sie sei in der Roten Liste Deutschlands „ungefährdet“ [franz-2023-feuersalamander-blw, S. 57]. Vermutlich bezieht sich der Artikel auf die vorige Liste; das ist nicht geprüft. Maßgeblich ist die amtliche Liste von 2020.
+- **Bundesweite Kategorie:** Die Rote Liste 2020 führt die Art auf der Vorwarnliste [rlz-2020-feuersalamander, S. 1–2]. Der Fachpresse-Beitrag einer Mitarbeiterin der Bayerischen Landesanstalt für Wald und Forstwirtschaft (LWF) im Landwirtschaftlichen Wochenblatt von 2023 schreibt, sie sei in der Roten Liste Deutschlands „ungefährdet“ [franz-2023-feuersalamander-blw, S. 57]. Maßgeblich ist die amtliche Liste von 2020. Sie vermerkt selbst eine Verschlechterung gegenüber der vorigen Liste [rlz-2020-feuersalamander, S. 1–2]; vor der Vorwarnliste kann das nur „ungefährdet“ gewesen sein. Der Artikel gibt also sehr wahrscheinlich den alten Stand wieder (eigene Schlussfolgerung; die Liste von 2009 wurde nicht gelesen).
 - **Ursache des Verschwindens:** An vielen Stellen in der Eifel fehlt der Feuersalamander inzwischen; ob Bsal die Ursache ist, ist laut Roter Liste noch unklar [rlz-2020-feuersalamander, S. 2].
 
 ## Bedeutung für Waldbesitzer
@@ -74,7 +76,7 @@ Der Feuersalamander ist unter den heimischen Lurchen am engsten an den Wald gebu
 ## Bedeutung für die Simulation
 
 - Habitat: Laub- oder Laubmischwald mit Quellbach im Umkreis von etwa 500 m (Wanderdistanz als grober Richtwert).
-- Fortpflanzung: 10–70 Larven je Weibchen, drei Monate Larvenzeit; Larvenverluste bei Austrocknung der Quellbäche und bei Starkregen.
+- Fortpflanzung: 10–70 Larven je Weibchen, drei bis fünf Monate Larvenzeit, erste Fortpflanzung ab dem 6. Lebensjahr; Larvenverluste bei Austrocknung der Quellbäche und bei Starkregen (Größenordnung 60 %).
 - Störung: Holzernte im Sommerhalbjahr und Befahrung nachts als Mortalitätsfaktor.
 - Bsal als seltenes, aber katastrophales Ereignis: Populationseinbruch bis 99,9 % in wenigen Jahren. Betroffen sein können alle heimischen Molche (Berg-, Kamm-, Teich-, Fadenmolch); im Freiland tödlich belegt sind bisher nur Feuersalamander und Bergmolch [castro-monzon-2022-bsal-wirte, Tab. 1, S. 482].
 
@@ -92,4 +94,5 @@ Der Feuersalamander ist unter den heimischen Lurchen am engsten an den Wald gebu
 - Thüringer Verbreitungsdaten (Rasterkarten) und Ergebnisse des Landesmonitorings Amphibien 2016–2018.
 - Gibt es seit 2021 Bsal-Nachweise in Thüringen oder ein gezieltes Bsal-Monitoring? (Stand Rote Liste 2021: kein Befall.)
 - Ergebnisse des Thüringer BPBV-Projekts (2011–2017): Maßnahmen und Wirkung.
+- Larvenzahl und Höchstalter sind weiter nur sekundär belegt; die Primärarbeiten (siehe Literaturwunsch) wurden nicht gelesen.
 - Die Bsal-Übersicht von Lötters et al. (2020) wurde nicht gelesen (siehe Literaturwunsch).
