@@ -33,6 +33,7 @@
 // Bestände mit Landesmittel-Aktionen ergibt das den Befallsanteil der Region.
 // Gemeldet wird nur der Befall über dem endemischen Niveau e (das steckt in der Grundsterblichkeit des Kerns).
 
+import KT from './kalibrierung-tageswetter.json' with { type: 'json' };
 import { wert, wahl, annahme, KALIBRIERUNG } from './kennzahlen.js';
 import { generationen, temperaturOffset, htiGefahr } from './klima.js';
 import { abgang, begrenze, gammaQuantil, EINZELBAUM } from './hilfen.js';
@@ -69,13 +70,15 @@ const FREI = ['H0', 'r0', 'rS', 'rg', 'delta', 'lambda', 'm', 'omega', 'rD', 'ka
 /**
  * Käferparameter: übergeben (Kalibrierung) oder aus kalibrierung.json; fehlendes κ = Mittelfeld (∞). Die Erneuerung
  * der Disposition ρ ist Spielannahme (kaefer-dispositionserneuerung), nicht kalibriert; übergebene Parameter dürfen
- * sie überschreiben (Prüfungen, Vergleich mit Stand 3: rho 0).
+ * sie überschreiben (Prüfungen, Vergleich mit Stand 3: rho 0). Bringt das Witterungsjahr Generationen aus dem
+ * Tageswetter mit (generationenJeStufe), gilt der dafür geeichte Satz aus kalibrierung-tageswetter.json.
  */
-export function kaeferParameter(p = null) {
+export function kaeferParameter(p = null, witterung = null) {
   let P = p;
   if (!P) {
+    const satz = witterung?.generationenJeStufe && KT.kaefer ? KT.kaefer : KALIBRIERUNG.kaefer;
     P = {};
-    for (const n of FREI) if (KALIBRIERUNG.kaefer?.[n] != null) P[n] = KALIBRIERUNG.kaefer[n];
+    for (const n of FREI) if (satz?.[n] != null) P[n] = satz[n];
     if (P.H0 == null) throw new Error('Kalibrierwert fehlt in kalibrierung.json: kaefer.H0');
   }
   return { r0: 0, delta: 0, m: 1, omega: 0, rD: 0, kappa: Infinity, rho: annahme('kaefer-dispositionserneuerung'), ...P };
@@ -122,8 +125,8 @@ export function mittlereDisposition(kappa, Lam = 0) {
   return Number.isFinite(kappa) ? kappa / (kappa + Lam) : 1;
 }
 
-export function regionKaeferStart(p = null) {
-  const P = kaeferParameter(p);
+export function regionKaeferStart(p = null, witterung = null) {
+  const P = kaeferParameter(p, witterung);
   const e0 = endemisch();
   const f = anteile();
   const stufen = Object.fromEntries(STUFEN.map((k) => [k, {
@@ -143,7 +146,7 @@ export function vermehrung(P, S, g, d = 0, dm = 0) {
  * @param {object} e { hti, g (Landesmittel), witterung (für g je Stufe), sturmholzFichte (Mio. m³ aus Großstürmen), grundlast (Mio. m³) }
  */
 export function regionKaeferJahr(z, { hti, g, witterung = null, sturmholzFichte = 0, grundlast = 0 }, p = null) {
-  const P = kaeferParameter(p);
+  const P = kaeferParameter(p, witterung);
   const e0 = endemisch();
   const f = anteile();
   const sRef = annahme('kaefer-sanierung-referenz');
@@ -279,7 +282,7 @@ export function disposition({ kontext = {}, zustand = {}, st = null, zufall, rho
  */
 export function kaeferBestand({ baeume, rest, flaeche, region, witterung, kontext = {}, zustand = {}, liegendFichte = 0,
   sanierung = null, zufall, vol, p = null, nester = false, bruchFichte = [] }) {
-  const P = kaeferParameter(p);
+  const P = kaeferParameter(p, witterung);
   const e0 = endemisch();
   const sRef = annahme('kaefer-sanierung-referenz');
   const kappaE = annahme('kaefer-anteil-eigenpopulation');

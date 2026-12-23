@@ -2,9 +2,9 @@
 titel: Tageswetter in Thüringen – Verteilungen 1961–1990 und 1991–2020, Auslöseschwellen im Wald und ein einfacher Wettergenerator
 thema: klima-schaeden
 status: belegt
-stand: 2026-12-21
+stand: 2026-12-23
 geltung: Thüringen (sieben DWD-Stationen vom Becken bis zur Kammlage); Schwellen teils Deutschland, Mitteleuropa oder Finnland
-quellen: [dwd-2026-tageswerte-kl-thueringen, dwd-2024-klimamittel-1991-2020, dwd-2026-cdc-opendata, ailliot-2015-wettergeneratoren-ueberblick, dwd-2026-wbi-dokumentation, dwd-2014-kurzbeschreibung-wbi, dwd-2026-wbi-nachberechnung, plothe-2024-wbi-praxis-afz, lau-2026-indikator-e3-waldbrandgefaehrdung, thueringenforst-2026-waldbrandgefahrenstufenkarte, thueringenforst-2026-waldschutzinfo-waldbrand, ufz-2026-duerremonitor, ffk-gotha-2026-bodenfeuchte-august, lenz-2015-dissertation-frostresistenz, vitasse-2014-frostresistenz-phaenologie, traiser-2026-klimawandel-bwi-standorte, nykaenen-1997-schneeschaeden, zubizarreta-2012-wind-schnee-hwind, dwd-2026-warnkriterien, dwd-2026-lexikon-beaufort, zeppenfeld-2023-wintersturm-boeen, hanewinkel-2015-windwurfschaeden]
+quellen: [dwd-2026-tageswerte-kl-thueringen, dwd-2024-klimamittel-1991-2020, dwd-2026-cdc-opendata, ailliot-2015-wettergeneratoren-ueberblick, dwd-2026-wbi-dokumentation, dwd-2014-kurzbeschreibung-wbi, dwd-2026-wbi-nachberechnung, plothe-2024-wbi-praxis-afz, lau-2026-indikator-e3-waldbrandgefaehrdung, thueringenforst-2026-waldbrandgefahrenstufenkarte, thueringenforst-2026-waldschutzinfo-waldbrand, ufz-2026-duerremonitor, ffk-gotha-2026-bodenfeuchte-august, lenz-2015-dissertation-frostresistenz, vitasse-2014-frostresistenz-phaenologie, traiser-2026-klimawandel-bwi-standorte, nykaenen-1997-schneeschaeden, zubizarreta-2012-wind-schnee-hwind, dwd-2026-warnkriterien, dwd-2026-lexikon-beaufort, zeppenfeld-2023-wintersturm-boeen, hanewinkel-2015-windwurfschaeden, baier-2007-phenips, vanwagner-1985-fwi-gleichungen, vanwagner-1987-fwi-entwicklung, allen-1998-fao-56, usno-2026-astronomische-rechenformeln, schlyter-planetenpositionen]
 ---
 
 # Tageswetter in Thüringen
@@ -35,7 +35,7 @@ Vorgeschlagen wird ein einfacher Generator nach dem verbreiteten Grundmuster: Ma
 
 **Maßnahmen je Stufe in Thüringen** (Angaben von ThüringenForst, keine Rechtsauskunft): Stufe 3 Information; Stufe 4 Sperrung öffentlicher Grill- und Feuerstellen möglich, Feuer im Wald generell verboten; Stufe 5 flächige Sperrung besonders gefährdeter Gebiete [thueringenforst-2026-waldbrandgefahrenstufenkarte]. Thüringer Brandfläche 2025 zu 99,6 % an Tagen der Stufe 3–4 [thueringenforst-2026-waldschutzinfo-waldbrand, S. 4].
 
-**Buchdrucker.** Flugschwelle 16,5 °C, Entwicklungsnullpunkt 8,3 °C, 557 Gradtage je Generation und 14,5 h Tageslänge für die Diapause stehen bereits belegt in `buchdrucker-kupferstecher.md`; sie lassen sich direkt aus Tagesmaximum und Tagesmittel des Generators speisen.
+**Buchdrucker.** Flugschwelle 16,5 °C, Entwicklungsnullpunkt 8,3 °C, 557 Gradtage je Generation und 14,5 h Tageslänge für die Diapause stehen bereits belegt in `buchdrucker-kupferstecher.md`; sie lassen sich direkt aus dem Generator speisen: die Wärmesummen bis Schwärmen und Befall aus dem Tagesmaximum, die Brutentwicklung aus der Rindentemperatur [baier-2007-phenips, Abschnitt 3.2.1 und Anhang].
 
 **Spätfrost nach dem Austrieb.** Die Frosthärte ist beim Knospenaufbruch und Blattaustritt am geringsten [vitasse-2014-frostresistenz-phaenologie, S. 7; lenz-2015-dissertation-frostresistenz, PDF-S. 31]. Junge Blätter beim Austritt vertragen bis −8,5 °C (Vogelkirsche) bzw. nur −3,2 °C (Esche) (Temperatur, bei der die Hälfte des Gewebes stirbt); spät austreibende Arten wie Buche, Traubeneiche, Esche und Bergahorn liegen beim Knospenaufbruch über −6 °C [lenz-2015-dissertation-frostresistenz, PDF-S. 32]. Rotbuche: −4,8 °C für austreibende Blätter, −21 °C im Winter (ebd., PDF-S. 65, 31). Nach großem Spätfrost dauerte die Wiederbelaubung 16–34 Tage [vitasse-2014-frostresistenz-phaenologie, S. 7]. Für Fichte, Tanne, Douglasie und Stieleiche nach Austrieb wurde kein frei lesbarer Messwert gefunden.
 
@@ -159,6 +159,14 @@ Befund: Nasse Tage, Eis-, Sommer- und Böentage stimmen; Frosttage im Becken um 
 - Prüfwert: Der Schritt 1961–1990 → 1991–2020 (+1,1 °C) ist an den vier vollständigen Stationen beobachtet (Tabelle oben) und dient als Eichung für die Kopplung.
 
 **Ereignisse aus Tageswerten (Vorschlag):** Waldbrand – Tagesgefahr aus WBI-Stufe; bis ein eigener Index gerechnet wird, Häufigkeit der Stufe ≥ 4 je Monat und Region aus der Tabelle oben ziehen und an Trockenperioden und Hitze knüpfen (Annahme). Spätfrost – Bodenminimum (5 cm) während Austrieb ±5 Tage unter dem artspezifischen Wert (Buche −4,8 °C, Esche −3,2 °C, übrige Laubbäume −6 bis −3 °C; Nadelbäume offen) → Triebverlust. Nassschnee – Niederschlag als Schnee bei −3 bis +0,6 °C, Summe über 40 mm (mäßig) bzw. 60 mm (schwer) in 5 Tagen → Bruch, verstärkt durch Wind und anschließenden Frost. Sturm – Tagesböe ab 25 m/s Einzelwurf und -bruch, ab 29 m/s Flächenschäden in hohen Fichten, gewichtet nach Höhe und Art nach [zeppenfeld-2023-wintersturm-boeen] (Schwellen Schätzung). Dürre – Bodenfeuchte aus Tagesbilanz, Klassen nach UFZ.
+
+**Umgesetzter Generator (Stand 2026-12-23, `simulation/ereignisse/tageswetter.js`, eigene Rechnung):** Statt der Markow-Kette erzeugt er alle Größen gemeinsam aus korrelierten Zufallszahlen mit schneller und langsamer Erhaltung und bildet sie je Monat auf die gemessene Verteilung 1991–2020 ab. Über 300 Jahre trifft er die Streuung der Monatssummen (Artern 22 mm beobachtet und erzeugt, Neuhaus 51 mm) und die längste Trockenperiode (Artern 17 und 18 Tage, Erfurt-Weimar 18 und 17). Der Sommer folgt dem Witterungsjahr des Ereignismoduls, damit Dürrejahre nicht zweimal gezogen werden.
+
+**Brandwetter:** Der kanadische Feuerwetterindex lässt sich aus Tageswerten rechnen [vanwagner-1985-fwi-gleichungen, S. 5–9]. Seine kanadischen Klassen [vanwagner-1987-fwi-entwicklung, S. 29] passen nicht auf Thüringen. Mit eigenen Grenzen (6,1 / 13 / 27,4 / 48,3, geeicht an den nachberechneten WBI-Stufen gerader Jahre 1991–2025) stimmen in den ungeraden Jahren 61–85 % der Tage in der Stufe überein, 94–99 % auf eine Stufe genau. In Schleiz zählt der WBI etwa viermal so viele Tage ab Stufe 4 wie der Generator im Bergland (25,7 gegen 6,3); vermutlich gehört die Station zu einer Region mit höherer Gefährdung [dwd-2026-wbi-nachberechnung] (Deutung).
+
+**Verdunstung:** Klimatische Wasserbilanz aus der Gras-Referenzverdunstung [allen-1998-fao-56, Gl. 6]; mit Generatorwetter 711 mm im Jahr im Becken und 538 mm auf der Kammlage (eigene Rechnung).
+
+**Sonne und Mond:** Zeiten nach [usno-2026-astronomische-rechenformeln] und [schlyter-planetenpositionen], auf eine Minute genau (`simulation/gelaende/himmel.js`).
 
 ## Offene Fragen
 

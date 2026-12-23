@@ -6,7 +6,8 @@
 // Witterungsjahr (Eingabe aller Ereignisse):
 //   { jahr, niederschlagSommer /* mm, Juni–August, Flächenmittel Thüringen */,
 //     temperaturSommer /* °C, Juni–August */, hti? /* Hitze-Trocken-Index, wird sonst berechnet */,
-//     gradtage? /* Wärmesumme über 8,3 °C ab 1. April, für PHENIPS */ }
+//     gradtage? /* Wärmesumme des Tagesmittels über 8,3 °C ab 1. April, für PHENIPS */,
+//     generationenJeStufe? /* fertig gerechnete Generationen je Höhenstufe aus Tageswetter (tageswetter.js) */ }
 // Wer nur einen Trockenheitsindex hat, übergibt { jahr, hti } (Sommertemperatur dann = Mittel 1991–2020).
 
 import { reihe, wert, annahme } from './kennzahlen.js';
@@ -95,20 +96,26 @@ export function temperaturOffset(hoehenstufe = 'planar_kollin') {
 }
 
 /**
- * Buchdrucker-Generationen eines Jahres, drei Wege nach Genauigkeit:
+ * Buchdrucker-Generationen eines Jahres, vier Wege nach Genauigkeit:
+ *  0. witterung.generationenJeStufe: vorab aus dem Tageswetter jeder Höhenstufe gerechnet (käferseitig nur Zahlen, so
+ *     bleiben Spielstände klein); ohne Höhenstufe oder mit eigenem Temperaturabstand linear zwischen den Stufen;
  *  1. witterung.tage (Tageswerte, Stand 5): vereinfachtes PHENIPS mit Schwärm- und Befallsschwelle, Flugschwelle,
  *     Geschwisterbrut und Winterruhe nach Tageslänge (phaenologie.js); zählt `wirksam` (fertige + begonnene);
- *  2. witterung.gradtage: (Gradtage − Befallsbeginn) ÷ Gradtage je Generation (PHENIPS, ohne Winterruhe);
+ *  2. witterung.gradtage (Tagesmittel): (Gradtage − Tagesmittelsumme bis zum Befallsbeginn) ÷ Gradtage je Generation
+ *     (PHENIPS, ohne Winterruhe). Die Schwelle 140,3 gilt für Tageshöchstwerte; bis dahin sind in Tagesmitteln erst
+ *     rund 45 Gradtage aufgelaufen (Spielannahme gradtage-tagesmittel-bis-befall);
  *  3. sonst aus der Sommertemperatur (Spielannahme generationen-bezug).
  * Begrenzt auf 1 bis 3.
  */
 export function generationen(witterung, offsetK = 0, hoehenstufe = null) {
   const [gMin, gMax] = [1, 3];
   let g;
-  if (Array.isArray(witterung.tage) && witterung.tage.length) {
+  if (witterung.generationenJeStufe) {
+    g = generationenDerStufe(witterung.generationenJeStufe, offsetK, hoehenstufe);
+  } else if (Array.isArray(witterung.tage) && witterung.tage.length) {
     g = buchdruckerPhaenologie(witterung.tage, { offsetK, hoehenstufe: hoehenstufe ?? 'planar_kollin' }).generationen.wirksam;
   } else if (witterung.gradtage != null) {
-    g = (witterung.gradtage - wert('buchdrucker-gradtage-befallsbeginn')) / wert('buchdrucker-gradtage-generation');
+    g = (witterung.gradtage - annahme('gradtage-tagesmittel-bis-befall')) / wert('buchdrucker-gradtage-generation');
   } else {
     const b = annahme('generationen-bezug');
     const t3 = TEMPERATUR.get(b.jahr_mit_drei_generationen);
@@ -116,6 +123,20 @@ export function generationen(witterung, offsetK = 0, hoehenstufe = null) {
     g = b.generationen_bei_mittel_1991_2020 + (t - BEZUG.temperaturSommer) / (t3 - BEZUG.temperaturSommer);
   }
   return Math.min(gMax, Math.max(gMin, g));
+}
+
+const STUFENFOLGE = ['planar_kollin', 'submontan', 'montan'];
+
+/** Generationen aus den Stufenwerten: genau die Stufe, sonst linear über den Temperaturabstand der Stufen. */
+function generationenDerStufe(gs, offsetK, hoehenstufe) {
+  if (hoehenstufe && gs[hoehenstufe] != null && Math.abs(offsetK - temperaturOffset(hoehenstufe)) < 1e-9) return gs[hoehenstufe];
+  const p = STUFENFOLGE.filter((k) => gs[k] != null).map((k) => [temperaturOffset(k), gs[k]]).sort((a, b) => a[0] - b[0]);
+  if (!p.length) throw new Error('generationenJeStufe ohne Stufenwerte');
+  if (offsetK <= p[0][0]) return p[0][1];
+  for (let i = 1; i < p.length; i++) {
+    if (offsetK <= p[i][0]) return p[i - 1][1] + (p[i][1] - p[i - 1][1]) * (offsetK - p[i - 1][0]) / (p[i][0] - p[i - 1][0]);
+  }
+  return p.at(-1)[1];
 }
 
 /** Mittel von Sommertemperatur und -niederschlag einer Periode der DWD-Reihe. */

@@ -9,6 +9,7 @@ import {
   regionStart, regionJahr, ereignisseJahr, witterungHistorisch, erzeugeWitterung, schwierigkeit,
   zuwachsfaktor, spaetfrost, escheRate, temperaturOffset, generationen, URSACHEN, SCHWIERIGKEITSGRADE,
 } from '../index.js';
+import { annahme } from '../kennzahlen.js';
 import { bestandAus, zufallAus } from './hilfen.js';
 
 test('ereignisseJahr liefert Abgänge, Summen, Zuwachsfaktor, Region und Zustand', () => {
@@ -41,7 +42,7 @@ test('Zuwachsfaktor: 1 im Normaljahr, 2019 Mitte der Jahrringanomalie, Douglasie
 test('Generationen: 2 beim Mittel, 3 im Jahr 2018, 1 bis 3; PHENIPS mit Gradtagen; montan kühler', () => {
   assert.ok(Math.abs(generationen(witterungHistorisch(2018)) - 3) < 1e-9);
   assert.ok(generationen({ temperaturSommer: 10 }) === 1);
-  assert.ok(Math.abs(generationen({ gradtage: 140.3 + 2 * 557 }) - 2) < 1e-9);
+  assert.ok(Math.abs(generationen({ gradtage: annahme('gradtage-tagesmittel-bis-befall') + 2 * 557 }) - 2) < 1e-9);
   assert.ok(temperaturOffset('montan') < temperaturOffset('submontan') && temperaturOffset('submontan') < 0);
   assert.equal(temperaturOffset('planar_kollin'), 0);
 });

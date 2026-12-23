@@ -1,0 +1,307 @@
+{
+ "_hinweis": "Festwerte veröffentlichter Gleichungen. Jeder Eintrag nennt Steckbrief (quellen/) und Gleichung; keine eigenen Setzungen (die stehen in annahmen.json).",
+ "_lizenz": "Zahlen aus veröffentlichten Gleichungen; Zusammenstellung CC BY-SA 4.0",
+ "formeln": {
+  "rinde-besonnt": {
+   "quelle": "baier-2007-phenips",
+   "gleichung": "Anhang A.3 und A.4 (S. 184)",
+   "bedeutung": "Rindentemperatur aus Lufttemperatur (°C) und Tagessumme der Einstrahlung (Wh/m²)",
+   "wert": {
+    "mittel": [
+     -0.173,
+     0.0008518,
+     1.054
+    ],
+    "max": [
+     1.656,
+     0.002955,
+     0.534,
+     0.01884
+    ]
+   }
+  },
+  "rinde-optimum": {
+   "quelle": "baier-2007-phenips",
+   "gleichung": "Anhang A.5 bis A.7 (S. 184)",
+   "bedeutung": "Abzug von der wirksamen Wärme, wenn das Rindenmaximum über dem Optimum liegt: (a + b·Rindenmaximum) ÷ Stunden",
+   "wert": {
+    "optimum": 30.4,
+    "a": -310.667,
+    "b": 9.603,
+    "stunden": 24
+   }
+  },
+  "rinde-bestand": {
+   "quelle": "ogris-2020-rity-phenologiemodell",
+   "gleichung": "Gl. 1 bis 6",
+   "bedeutung": "Lufttemperatur im Bestand aus der Freilandtemperatur, Rindentemperatur aus der Bestandestemperatur (Achsenabschnitt, Steigung; °C)",
+   "wert": {
+    "luft": {
+     "mittel": [
+      0.5,
+      0.81
+     ],
+     "max": [
+      1.03,
+      0.86
+     ]
+    },
+    "rinde": {
+     "mittel": [
+      -0.48,
+      1.03
+     ],
+     "max": [
+      0.03,
+      0.99
+     ]
+    }
+   }
+  },
+  "fao-strahlung": {
+   "quelle": "allen-1998-fao-56",
+   "gleichung": "Gl. 21 bis 25, 34, 35, 37 (Kap. 3)",
+   "bedeutung": "Außerirdische Strahlung und Globalstrahlung aus der Sonnenscheindauer (Ångström)",
+   "wert": {
+    "solarkonstante": 0.082,
+    "exzentrizitaet": 0.033,
+    "deklination": 0.409,
+    "deklination_phase": 1.39,
+    "as": 0.25,
+    "bs": 0.5,
+    "klar": 0.75,
+    "klar_je_m": 2e-05
+   }
+  },
+  "fao-dampfdruck": {
+   "quelle": "allen-1998-fao-56",
+   "gleichung": "Gl. 7, 8, 11, 13 (Kap. 2 und 3)",
+   "bedeutung": "Sättigungsdampfdruck (kPa), Steigung, Luftdruck, Psychrometerkonstante",
+   "wert": {
+    "e0": 0.6108,
+    "a": 17.27,
+    "b": 237.3,
+    "steigung": 4098,
+    "druck": 101.3,
+    "t0": 293,
+    "gradient": 0.0065,
+    "exponent": 5.26,
+    "psychrometer": 0.000665
+   }
+  },
+  "fao-verdunstung": {
+   "quelle": "allen-1998-fao-56",
+   "gleichung": "Gl. 6 (Kap. 2), Gl. 38, 39, 47 (Kap. 3)",
+   "bedeutung": "Grasreferenzverdunstung nach Penman-Monteith (mm/Tag), Nettostrahlung, Wind auf 2 m",
+   "wert": {
+    "strahlung_mm": 0.408,
+    "wind": 900,
+    "kelvin": 273,
+    "nenner": 0.34,
+    "albedo": 0.23,
+    "sigma": 4.903e-09,
+    "kelvin_ir": 273.16,
+    "feucht_a": 0.34,
+    "feucht_b": 0.14,
+    "wolken_a": 1.35,
+    "wolken_b": 0.35,
+    "wind_zaehler": 4.87,
+    "wind_a": 67.8,
+    "wind_b": 5.42
+   }
+  },
+  "fwi-start": {
+   "quelle": "vanwagner-1985-fwi-gleichungen",
+   "gleichung": "Description of Program (S. 9)",
+   "bedeutung": "Übliche Startwerte der drei Feuchtekennzahlen zu Saisonbeginn",
+   "wert": {
+    "ffmc": 85,
+    "dmc": 6,
+    "dc": 15
+   }
+  },
+  "fwi-ffmc": {
+   "quelle": "vanwagner-1985-fwi-gleichungen",
+   "gleichung": "Gl. 1 bis 10 (S. 5)",
+   "bedeutung": "Feuchte der Streu (Fine Fuel Moisture Code)",
+   "wert": {
+    "a": 147.2,
+    "b": 101,
+    "c": 59.5,
+    "max": 250,
+    "regen_ab": 0.5,
+    "regen": [
+     42.5,
+     100,
+     251,
+     6.93
+    ],
+    "regen_nass": [
+     0.0015,
+     150
+    ],
+    "trocknen": [
+     0.942,
+     0.679,
+     11
+    ],
+    "befeuchten": [
+     0.618,
+     0.753,
+     10
+    ],
+    "temperatur": [
+     0.18,
+     21.1,
+     0.115
+    ],
+    "rate": [
+     0.424,
+     1.7,
+     0.0694,
+     8
+    ],
+    "rate_t": [
+     0.581,
+     0.0365
+    ]
+   }
+  },
+  "fwi-dmc": {
+   "quelle": "vanwagner-1985-fwi-gleichungen",
+   "gleichung": "Gl. 11 bis 17, Tab. 1 (S. 6)",
+   "bedeutung": "Feuchte der Humusauflage (Duff Moisture Code)",
+   "wert": {
+    "regen_ab": 1.5,
+    "regen": [
+     0.92,
+     1.27
+    ],
+    "feuchte": [
+     20,
+     5.6348,
+     43.43
+    ],
+    "b": [
+     [
+      33,
+      100,
+      0.5,
+      0.3
+     ],
+     [
+      65,
+      14,
+      1.3
+     ],
+     [
+      6.2,
+      17.2
+     ]
+    ],
+    "wirkung": [
+     1000,
+     48.77
+    ],
+    "rueck": 244.72,
+    "rate": [
+     1.894,
+     1.1,
+     1e-06
+    ],
+    "tageslaenge": [
+     6.5,
+     7.5,
+     9.0,
+     12.8,
+     13.9,
+     13.9,
+     12.4,
+     10.9,
+     9.4,
+     8.0,
+     7.0,
+     6.0
+    ]
+   }
+  },
+  "fwi-dc": {
+   "quelle": "vanwagner-1985-fwi-gleichungen",
+   "gleichung": "Gl. 18 bis 23, Tab. 2 (S. 6–7)",
+   "bedeutung": "Trockenheit tiefer Schichten (Drought Code)",
+   "wert": {
+    "regen_ab": 2.8,
+    "regen": [
+     0.83,
+     1.27
+    ],
+    "skala": [
+     800,
+     400
+    ],
+    "wirkung": 3.937,
+    "verdunstung": [
+     0.36,
+     2.8
+    ],
+    "halb": 0.5,
+    "tageslaenge": [
+     -1.6,
+     -1.6,
+     -1.6,
+     0.9,
+     3.8,
+     5.8,
+     6.4,
+     5.0,
+     2.4,
+     0.4,
+     -1.6,
+     -1.6
+    ]
+   }
+  },
+  "fwi-index": {
+   "quelle": "vanwagner-1985-fwi-gleichungen",
+   "gleichung": "Gl. 24 bis 31 (S. 7–8)",
+   "bedeutung": "Ausbreitung (ISI), Aufbau (BUI), Feuerwetterindex (FWI) und Tagesschwere (DSR)",
+   "wert": {
+    "wind": 0.05039,
+    "feuchte": [
+     91.9,
+     0.1386,
+     5.31,
+     49300000.0
+    ],
+    "isi": 0.208,
+    "bui": [
+     0.8,
+     0.4,
+     0.92,
+     0.0114,
+     1.7
+    ],
+    "fd": [
+     80,
+     0.626,
+     0.809,
+     2,
+     1000,
+     25,
+     108.64,
+     0.023
+    ],
+    "b": 0.1,
+    "s": [
+     2.72,
+     0.434,
+     0.647
+    ],
+    "dsr": [
+     0.0272,
+     1.77
+    ]
+   }
+  }
+ }
+}

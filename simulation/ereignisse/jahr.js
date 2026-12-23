@@ -28,9 +28,12 @@ export function dokumentierteStuerme() {
   };
 }
 
-/** Neuer Regionalzustand vor dem ersten Jahr (endemische Lage, kein Dürre-Gedächtnis). */
+/**
+ * Neuer Regionalzustand vor dem ersten Jahr (endemische Lage, kein Dürre-Gedächtnis).
+ * @param {object} [p] { kaefer (Parameter statt der Kalibrierung), witterung (Witterungsjahr, wählt den Käfersatz) }
+ */
 export function regionStart(jahr, p = {}) {
-  return { jahr: jahr - 1, kaefer: regionKaeferStart(p.kaefer), duerre: { D: 0, htiVorjahr: 0 }, nonne: { phase: null, jahre: 0 } };
+  return { jahr: jahr - 1, kaefer: regionKaeferStart(p.kaefer, p.witterung), duerre: { D: 0, htiVorjahr: 0 }, nonne: { phase: null, jahre: 0 } };
 }
 
 /**
@@ -80,16 +83,17 @@ export function regionJahr(region, witterung, grad, zufall, o = {}) {
 
 /**
  * Regionalzustand nach der beobachteten Geschichte (DWD-Sommer, dokumentierte Stürme), etwa als Start
- * eines Spiels nach 2026. Deterministisch, ohne Zufall.
+ * eines Spiels nach 2026. Deterministisch, ohne Zufall. `witterung`: Funktion Jahr → Witterungsjahr; mit
+ * witterungHistorischTageswetter (kaeferTageswetter.js) rechnet der Käfer mit Generationen aus Tageswerten.
  */
-export function regionAusGeschichte(bisJahr, { abJahr = 1995, p = {} } = {}) {
+export function regionAusGeschichte(bisJahr, { abJahr = 1995, p = {}, witterung = witterungHistorisch } = {}) {
   if (bisJahr > REIHE_JAHRE[1]) throw new Error(`DWD-Reihe endet ${REIHE_JAHRE[1]}`);
   const st = dokumentierteStuerme();
-  let region = regionStart(abJahr, p);
+  let region = regionStart(abJahr, { ...p, witterung: witterung(abJahr) });
   const verlauf = [];
   for (let j = abJahr; j <= bisJahr; j++) {
     const s = st[j] ? sturmAusMenge(st[j].name, st[j].mioFm) : null;
-    const r = regionJahr(region, witterungHistorisch(j), 'realistisch', () => 0.5, { grosssturm: s, grossschnee: null, mittelsturm: false, nonne: null, spaetfrost: null, kaefer: p.kaefer, duerre: p.duerre });
+    const r = regionJahr(region, witterung(j), 'realistisch', () => 0.5, { grosssturm: s, grossschnee: null, mittelsturm: false, nonne: null, spaetfrost: null, kaefer: p.kaefer, duerre: p.duerre });
     region = r.region;
     verlauf.push(r.info);
   }

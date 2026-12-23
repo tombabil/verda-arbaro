@@ -25,6 +25,7 @@ Lizenz: Code AGPL-3.0-only, `annahmen.json` CC BY-SA 4.0.
 | `raster.js` | Rasterformat, Vergröbern, Ausschneiden, Drehen, Statistik |
 | `relief.js` | Neigung/Exposition (Horn), Expositionsklasse, TPI und Hangposition (Weiss), Horizontwinkel und Topex, Senkenfüllung, Kaltluftlage, Feuchteindex |
 | `strahlung.js` | Wärmebelastung: relative direkte Einstrahlung (eigene Herleitung) |
+| `himmel.js`, `himmel.json` | Auf- und Untergang, Dämmerungen, Höhe und Azimut der Sonne; Phase, Auf- und Untergang des Mondes |
 | `faktoren.js` | Standortfaktoren je Ort mit Herkunft |
 | `gelaende.js` | Gesamtablauf, Faktoren als Raster, Werte je Zelle und je Bestand |
 | `zahlen.js` | Zahlenzugriff über Kennungen (Kennzahlen der Wissensbasis, Spielannahmen) |
@@ -215,6 +216,23 @@ nur dafür Pflegekosten und übernimmt bei `wiederbewaldung` die Fläche als Suk
 Lundquist u. a. (2008) mit den belegten Grenzen `sr-kaltluft-max-neigung` und `sr-kaltluft-perzentil-eben`. Sie ist
 eine Vergleichsgröße; `kaltluftlage` und die Standardrechnung bleiben unverändert. Der Radius und die Krümmung als
 Vorzeichen des Lageindex sind Spielannahme (`sa-kaltluftsee-regel`); die Talachsen-Korrektur der Quelle fehlt.
+
+## Sonne und Mond (`himmel.js`)
+
+```js
+import { sonne, mond, uhrzeit } from './simulation/gelaende/index.js';
+const s = sonne('2027-06-15', 50.98, 11.03, { zone: 'berlin', stunde: 14 });
+// aufgang, untergang, mittag, tageslaenge, buergerlich { beginn, ende }, nautisch { beginn, ende }, hoehe, azimut
+const m = mond({ jahr: 2027, tagImJahr: 166 });   // phase 0–1, name, beleuchtet 0–1, aufgang, untergang, hoehe, azimut
+uhrzeit(s.aufgang);                               // „5:01“
+```
+
+Uhrzeiten sind Dezimalstunden; `zone` ist 1 (MEZ, Vorgabe), eine andere Stundenzahl oder `'berlin'` (mit Sommerzeit).
+Ohne Ort gilt Erfurt. `null` heißt: An diesem Kalendertag geht der Mond nicht auf oder unter, oder die Nacht wird nicht
+so dunkel. Der Horizont ist eben. Eigener Nachbau der Formeln des U.S. Naval Observatory (Sonne) und von Schlyter
+(Mond); Abweichung von den amtlichen Zeiten höchstens eine Minute (PRUEFBERICHT.md, Abschnitt 12). Ein Tag Sonne und
+Mond kostet rund 0,6 ms; einmal je Spieltag rechnen und merken. Das Wildmodul nimmt `sonnenaufgang`,
+`sonnenuntergang` und `mondanteil` als Eingaben; dafür passen `aufgang`, `untergang` und `beleuchtet`.
 
 ## Einsatz in den übrigen Modulen
 

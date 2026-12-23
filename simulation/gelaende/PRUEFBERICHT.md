@@ -309,3 +309,17 @@ Talachsen-Korrektur der Quelle (von Auge beurteilt) fehlt. `kaltluftlage` und `s
 - `jahrNichtwald` liefert zusätzlich `durchgefuehrt` (ausgeführte Verfahren); alle übrigen Rückgaben unverändert.
 - Neue Prüfung in `test/flaechenarten.test.js`. `node --test simulation/gelaende/test/`: 62 Prüfungen, 62 bestanden
   (vorher 61).
+
+## 12. Sonne und Mond (2026-12-23)
+
+Vergleich mit den Zeiten des U.S. Naval Observatory für Erfurt (50,98° N, 11,03° O), je am 15. der zwölf Monate 2027,
+MEZ; die Vergleichszeiten sind auf Minuten gerundet (`test/himmel.test.js`).
+
+| Größe | größte Abweichung |
+|---|---|
+| Sonnenauf- und -untergang, Mittag, bürgerliche Dämmerung | 0,53 min |
+| Mondauf- und -untergang | 0,93 min |
+| beleuchteter Anteil des Mondes | 0,6 Prozentpunkte |
+
+Nicht gegen amtliche Werte geprüft: nautische Dämmerung (gleiche Rechnung mit 12° statt 6°), andere Orte, Azimut außer
+am Mittag. `strahlung.js` rechnet Tagesbögen für die Einstrahlung weiter eigenständig; unverändert.

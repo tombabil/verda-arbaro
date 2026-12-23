@@ -1,0 +1,48 @@
+{
+ "_hinweis": "Erzeugt von werkzeug/eiche_wetter.mjs; nicht von Hand ändern.",
+ "_quelle": "Datenbasis: Deutscher Wetterdienst (Tageswerte KL v24.3; Waldbrandgefahrenindex, Nachberechnung v2-3--0), CC BY 4.0, eigene Auswertung",
+ "_lizenz": "CC BY 4.0",
+ "brandwetter": {
+  "schwellen": [
+   6.1,
+   13,
+   27.4,
+   48.3
+  ],
+  "eichung": "gerade Jahre 1992–2024",
+  "pruefung_ungerade_jahre": {
+   "Artern": {
+    "rang": 0.69,
+    "wbi4": 17.6,
+    "fwi4": 13.3,
+    "treffer": 0.48,
+    "gleich": 0.61,
+    "nah": 0.94
+   },
+   "Erfurt-Weimar": {
+    "rang": 0.68,
+    "wbi4": 9.4,
+    "fwi4": 9.6,
+    "treffer": 0.51,
+    "gleich": 0.64,
+    "nah": 0.94
+   },
+   "Meiningen": {
+    "rang": 0.74,
+    "wbi4": 7.6,
+    "fwi4": 7.3,
+    "treffer": 0.56,
+    "gleich": 0.72,
+    "nah": 0.96
+   },
+   "Schmücke": {
+    "rang": 0.62,
+    "wbi4": 1.1,
+    "fwi4": 1.1,
+    "treffer": 0.5,
+    "gleich": 0.85,
+    "nah": 0.99
+   }
+  }
+ }
+}

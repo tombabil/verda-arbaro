@@ -21,9 +21,9 @@ Verweis im Code und löscht die Annahme.
 
 | Größe | Bedarf | Überbrückung |
 |---|---|---|
-| Rindentemperatur aus Lufttemperatur und Strahlung (PHENIPS) | Phänologie aus Tageswerten | Tagesmittel der Luft (`phenips-tageswerte`) |
+| Mischung schattiger und besonnter Fichten je Höhenstufe | Generationen aus Tageswetter | Stand 6: Rindentemperatur nach Baier u. a. 2007 umgesetzt; Mittel über drei Einstrahlungsanteile und vier Temperaturabstände gesetzt (`kaefer-tageswetter-rinde`) |
 | Grenze Tiefland/Bergland der kritischen Tageslänge | Winterruhe je Höhenstufe | planar-kollin 15 h, sonst 14,5 h (`diapause-tageslaenge-hoehenstufe`) |
-| Thüringer Tageswerte zur Prüfung der dritten Generation | Prüfung gegen `em-phenips-dritte-generation-*` | nicht geprüft |
+| Dritte Generation an weiteren Thüringer Stationen | Prüfung der Phänologie | Stand 6: gegen `em-phenips-dritte-generation-*` geprüft (Schleiz 4 von 5 Jahren, Neuhaus getroffen) |
 | Generationenzahl je Jahr in Thüringen aus der Sommertemperatur (oder Gradtagsummen 1990–2026) | Eingang der Vermehrung | linear zwischen Mittel 1991–2020 (2 Generationen) und 2018 (3) (`generationen-bezug`) |
 | Temperaturgradient mit der Höhe in Thüringen | örtliche Generationenzahl | Abstand Beispielstandorte zum Landesmittel (`temperatur-offset-hoehenstufe`) |
 | Anteil der vor dem Ausflug sanierten Käferbäume im Landesmittel | Wirkung der Spieleraktion | 0,5 (`kaefer-sanierung-referenz`) |
@@ -72,6 +72,7 @@ Verweis im Code und löscht die Annahme.
 | Verteilung der Brandflächen in Thüringen | Größe eines Brands | exponentiell (`brand-flaechenverteilung`) |
 | Anteil Nadel/Laub an der Brandfläche über mehrere Jahre | Artgewicht | nur 2025 (`brand-nadel-laub-gewicht`) |
 | Waldbrandstatistik je Jahr 2010–2025 (Zahl, Fläche) | Kopplung an die Witterung je Jahr | nur zwei Teilperioden (Spannen) |
+| Zusammenhang Gefahrentage → Zahl der Brände in Thüringen | Waldbrand aus dem Brandwetter | nicht gesetzt; die Rate folgt weiter dem HTI |
 
 ## Schnee- und Eisbruch, Esche, Spätfrost
 
@@ -86,7 +87,7 @@ Verweis im Code und löscht die Annahme.
 | Schadanteil Spätfrost je Bestand | Spätfrost als Abgang | nur Schnittstelle; Extremjahr 1/30 als Meldung (`spaetfrost-extremjahr`, Schätzung) |
 | Frosthärte der Nadelbäume nach Austrieb | Spätfrostschwelle | keine (`spaetfrost-schwelle-art`) |
 | Schadholz je ha im Schneebruch April 1980 | Schwere je getroffenem Bestand | Wert von 1981, 180 fm/ha (`nassschnee-typen`) |
-| Zuordnung Tagesklasse (Nassschnee, Böe) → Landesereignis | Ereignisse aus Tageswerten | nicht gesetzt; mit dem Generator zu eichen |
+| Zuordnung Tagesklasse (Nassschnee, Böe) → Landesereignis | Ereignisse aus Tageswerten | Stand 6: umgekehrt gelöst, das Jahresereignis setzt den Tag (`tageswetter-ereignistage`) |
 
 ## Nonne, mittelstarker Sturm
 

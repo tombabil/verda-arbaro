@@ -511,10 +511,10 @@
    "begruendung": "Voreinstellung der Pfade je Schwierigkeitsgrad (schwierigkeit.js; der Pfad ist mit mitKlimapfad frei wählbar). Lehrjahre und Realistisch behalten die beobachteten Sommer ohne Verschiebung wie bis Stand 4; Klimakrise nutzt den Pfad „stark“ (bisher RCP8.5-MDK, den die Wissensbasis nur noch als oberen Prüfwert führt). Die Lage im Ensemble folgt dem Grad (raten: unten/wert/oben; oben = P85 Temperatur und P15 Niederschlag)."
   },
   "phenips-tageswerte": {
-   "wert": "Tagesmittel",
+   "wert": "luft",
    "einheit": "Rechenweise",
    "bereich": "kaefer",
-   "begruendung": "PHENIPS rechnet mit stündlicher Rindentemperatur aus Lufttemperatur und Strahlung. Ohne Stunden- und Strahlungswerte nutzt phaenologie.js Tagesmittel der Luft für die Wärmesumme und die Tageshöchsttemperatur für die Flugschwelle. Dadurch werden besonnte Ränder unterschätzt (PHENIPS rechnet dort mit bis zu 2–4 K höherer Rindentemperatur)."
+   "begruendung": "PHENIPS summiert für die Brut die Rindentemperatur, geschätzt aus Lufttemperatur und Einstrahlung. Ohne Strahlung rechnet phaenologie.js mit dem Tagesmittel der Luft (Vorgabe „luft“). Mit Strahlung ist der Weg „besonnt“ (Baier u. a. 2007, Gl. A.3–A.7) möglich, für das Bestandesinnere „bestand“ (Ogris u. a. 2020). Schwärm- und Befallsbeginn rechnen in allen Wegen mit der Tageshöchsttemperatur der Luft."
   },
   "phenips-rechenbeginn": {
    "wert": 91,
@@ -636,6 +636,135 @@
    "einheit": "Tage",
    "bereich": "weitere",
    "begruendung": "Die Nassschnee-Schwellen der Wissensbasis (tw-schnee-niederschlag-maessig 40 mm, tw-schnee-niederschlag-schwer 60 mm) gelten für Summen über fünf Tage (tageswetter-thueringen.md); das Fenster ist Teil der Schwellendefinition, als Zahl aber nicht als Kennzahl geführt."
+  },
+  "wind-messhoehe": {
+   "wert": 10,
+   "einheit": "m",
+   "bereich": "wetter",
+   "begruendung": "Höhe des Windmessers über Grund, auf die sich die Windangaben des Tageswetters beziehen (Regelhöhe der Wetterstationen). Die tatsächliche Höhe der einzelnen Thüringer Stationen wurde nicht geprüft."
+  },
+  "gradtage-tagesmittel-bis-befall": {
+   "wert": 45,
+   "einheit": "Gradtage",
+   "bereich": "kaefer",
+   "begruendung": "Summe der Tagesmitteltemperatur über 8,3 °C vom 1. April bis zum Befallsbeginn nach PHENIPS (140,3 Gradtage der Tageshöchsttemperatur). Eigene Auswertung der DWD-Tageswerte 1991–2020 an acht Thüringer Stationen: Mittel 43 bis 51 Gradtage, Bad Lobenstein 27. Bis zum 23.12.2026 zog dieser Weg irrtümlich 140,3 von einer Tagesmittelsumme ab und zählte rund 0,17 Generationen zu wenig. Gilt nur, wenn ein Witterungsjahr statt Tageswerten die fertige Gradtagsumme mitbringt."
+  },
+  "schneedecke-verfahren": {
+   "wert": {
+    "grenze_c": 0.5,
+    "uebergang_k": 1,
+    "schmelze_mm_je_k": 3,
+    "regenschmelze": 0.0125,
+    "dichte_neu": 100,
+    "dichte_max": 400,
+    "setzung": 0.05,
+    "setzung_tau": 3,
+    "rest_mm": 0.1
+   },
+   "einheit": "°C, K, mm/(K·Tag), 1/K, kg/m³, 1/Tag, Faktor, mm",
+   "bereich": "wetter",
+   "begruendung": "Einfaches Tagesgradverfahren: Schneeanteil des Niederschlags linear zwischen −0,5 und +1,5 °C Tagesmittel, Schmelze 3 mm Wasserwert je Kelvin und Tag über 0 °C, Dichte setzt sich exponentiell von 100 auf höchstens 400 kg/m³ (bei Tauwetter dreimal so schnell); Regen schmilzt mit seinem Wärmeinhalt (4,19 ÷ 334 kJ/kg je Kelvin). Grenze, Schmelze, Enddichte und Setzung an den DWD-Schneehöhen Erfurt-Weimar, Neuhaus und Schmücke 1991–2005 geeicht (werkzeug/eiche_wetter.mjs), geprüft 2006–2020. Freifläche; im Fichtenwald schmilzt Schnee langsamer (wl-wh-schneeschmelze-fichte)."
+  },
+  "tageswetter-hoehengradient": {
+   "wert": 0.0065,
+   "einheit": "K/m",
+   "bereich": "wetter",
+   "begruendung": "Temperaturabnahme mit der Höhe, wenn die Schneedecke für eine andere Höhe als die der Tageswerte gerechnet wird. Mittlerer Gradient der Normatmosphäre, wie ihn auch FAO-56 (Gl. 7) benutzt; bei winterlichen Inversionslagen falsch."
+  },
+  "tageswetter-vorlauf": {
+   "wert": 62,
+   "einheit": "Tage",
+   "bereich": "wetter",
+   "begruendung": "Vorlauf des Wettergenerators vor dem 1. Januar, damit Schneedecke und Erhaltungsneigung am Jahresanfang nicht bei null beginnen. Zwei Monate, weil die Schneedecke tiefer Lagen selten älter ist. Wer den Zustand des Vorjahres übergibt, braucht den Vorlauf nicht."
+  },
+  "tageswetter-sommerrampe": {
+   "wert": 31,
+   "einheit": "Tage",
+   "bereich": "wetter",
+   "begruendung": "Übergang vor dem 1. Juni und nach dem 31. August, über den die Anpassung an Sommertemperatur und -niederschlag des Witterungsjahrs ausläuft, damit keine Sprünge entstehen."
+  },
+  "tageswetter-klimapfad-tmin-winter": {
+   "wert": 0.675,
+   "einheit": "Anteil",
+   "bereich": "wetter",
+   "begruendung": "Anteil der Temperaturänderung eines Klimapfads, der von Oktober bis März auf das Tagesminimum wirkt. Mitte der Spanne 60–75 % aus tageswetter-thueringen.md: Seit 1961–1990 gingen die Frosttage nur um diesen Teil dessen zurück, was eine volle Verschiebung ergäbe."
+  },
+  "tageswetter-regionen": {
+   "wert": {
+    "becken": "planar_kollin",
+    "huegelland": "planar_kollin",
+    "bergland": "submontan",
+    "kammlage": "montan"
+   },
+   "einheit": "Höhenstufe",
+   "bereich": "wetter",
+   "begruendung": "Zuordnung der Wetterregionen zu den Höhenstufen des Moduls. Becken = Artern (164 m), Hügelland = Erfurt-Weimar (317 m), Bergland = Schleiz im Schiefergebirge (501 m), Kammlage = Neuhaus am Rennweg (845 m). Eine Station steht für eine ganze Region; örtliche Unterschiede (Lee des Thüringer Waldes, Täler) fehlen."
+  },
+  "tageswetter-stufenregion": {
+   "wert": {
+    "planar_kollin": "huegelland",
+    "submontan": "bergland",
+    "montan": "kammlage"
+   },
+   "einheit": "Wetterregion",
+   "bereich": "wetter",
+   "begruendung": "Wetterregion, aus der die Buchdruckergenerationen einer Höhenstufe gerechnet werden. Für planar-kollin das Hügelland (Erfurt-Weimar), weil Fichte im trockenen Becken kaum steht."
+  },
+  "tageswetter-ereignistage": {
+   "wert": {
+    "sturm_monate": [
+     10,
+     11,
+     12,
+     1,
+     2,
+     3
+    ],
+    "schnee_monate": [
+     11,
+     12,
+     1,
+     2,
+     3,
+     4
+    ],
+    "schnee_tage": 5,
+    "schnee_zuschlag": 1.1,
+    "grosssturm_boee": 36,
+    "mittelsturm_boee": 30.5,
+    "boeenfaktor": 2.5
+   },
+   "einheit": "Monate, Tage, Faktor, m/s",
+   "bereich": "wetter",
+   "begruendung": "Damit Stürme und Schneebruch nicht doppelt gewürfelt werden, bleibt das Tageswetter ohne gemeldetes Ereignis unter den Auslöseschwellen (orkanartige Böen, 60 mm Nassschnee in fünf Tagen). Meldet das Ereignismodell einen Großsturm, Mittelsturm oder Großschnee, wird der ohnehin windigste bzw. schneereichste Abschnitt des Winterhalbjahrs auf die Schwelle angehoben. Böen: Großsturm 36 m/s (über der Orkanschwelle 33), Mittelsturm Mitte der orkanartigen Böen; Zuschlag 10 % über der Schneeschwelle. Das Windmittel des Sturmtags beträgt mindestens die Böe geteilt durch 2,5."
+  },
+  "kaefer-tageswetter-rinde": {
+   "wert": {
+    "weg": "besonnt",
+    "strahlungsanteil": [
+     0,
+     0.5,
+     1
+    ],
+    "abstand_k": [
+     -1.5,
+     -0.5,
+     0.5,
+     1.5
+    ]
+   },
+   "einheit": "Rechenweg, Anteil, K",
+   "bereich": "wetter",
+   "begruendung": "Mit Tageswetter rechnet die Käferentwicklung mit der Rindentemperatur nach Baier u. a. 2007. Bei voller Einstrahlung ergeben die Stationsdaten 2016–2025 die amtlich gemeldeten dritten Generationen: Schleiz 2018, 2022, 2024 und 2025 (amtlich zusätzlich 2019), Neuhaus nur 2018 (em-phenips-dritte-generation-schleiz-th, -neuhaus-th). Eine einzelne Station springt aber von 2 auf 3 Generationen; eine Höhenstufe besteht aus schattigen und besonnten, kühleren und wärmeren Lagen. Deshalb gilt das Mittel über drei Einstrahlungsanteile (Bestandesinneres, aufgelichtet, Rand) und vier Temperaturabstände bis ±1,5 K (rund ±230 m Höhe). Die Mischung ist gesetzt, nicht belegt."
+  },
+  "brandwetter-saison": {
+   "wert": [
+    60,
+    304
+   ],
+   "einheit": "Tag im Jahr (erster, letzter)",
+   "bereich": "wetter",
+   "begruendung": "Rechenzeitraum des Feuerwetterindex: 1. März bis 31. Oktober, der Ausgabezeitraum der Thüringer Waldbrandgefahrenstufen (tw-wbi-karte-saison-th, kal-waldbrandgefahrenindex). Bei Schneedecke ab 1 cm beginnt die Rechnung mit den Startwerten neu. Wetter der Mittagszeit wird aus Tageswerten genähert: Tageshöchsttemperatur, Feuchte bei dieser Temperatur aus dem Dampfdruck des Tagesmittels, Windmittel des Tages."
   }
  }
 }

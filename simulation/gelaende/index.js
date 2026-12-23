@@ -13,6 +13,7 @@ export {
   fuelleSenken, senkentiefe, kaltluftlage, KALTLUFTSTUFEN,
   feuchteindex, rang,
 } from './relief.js';
+export { sonne, mond, istSommerzeit, uhrzeit } from './himmel.js';
 export { sonnenstaende, relativeEinstrahlung, waermebelastung, strahlungsOptionen } from './strahlung.js';
 export {
   bonitaetFaktor, thueringerGlied, spaetfrostLage, sturmFaktor, besonnung, besonnungsBezug, dispositionsFaktoren,

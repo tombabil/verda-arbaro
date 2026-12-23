@@ -4,6 +4,8 @@
 // Kalibrierung des Ereignismoduls an den Thüringer Beobachtungen. Schreibt kalibrierung.json.
 //   node simulation/ereignisse/werkzeug/kalibriere.mjs            schreiben
 //   node simulation/ereignisse/werkzeug/kalibriere.mjs --pruefen  nur prüfen, ob die Datei aktuell ist
+// Mit --tageswetter zusätzlich: eigener Käfersatz für Witterungsjahre mit Generationen aus Tageswerten
+// (kalibrierung-tageswetter.json); Beobachtungen, Gewichte und Verfahren sind dieselben.
 // Deterministisch (feste Startwerte, kein Zufall).
 
 import { readFileSync, writeFileSync } from 'node:fs';
@@ -17,6 +19,7 @@ import { fichtenvorratEfm } from '../kaefer.js';
 
 const HIER = dirname(fileURLToPath(import.meta.url));
 const ZIEL = join(HIER, '..', 'kalibrierung.json');
+const ZIEL_TAGESWETTER = join(HIER, '..', 'kalibrierung-tageswetter.json');
 
 // ---------- Beobachtungen ----------
 // Zwei Reihen (Spielannahme kaefer-einschlag-vergleich): Stehendbefall im Befallsjahr und amtlich erfasster
@@ -110,8 +113,8 @@ export function schadholzAusBefall(befall, j, ez = null) {
 // κ wird im Logarithmus gesucht (positiv, weiter Bereich)
 export const KAEFER_FREI = ['H0', 'r0', 'rS', 'rg', 'lambda', 'm', 'omega', 'rD', 'kappa'];
 
-export function laufKaefer(P) {
-  const { verlauf } = regionAusGeschichte(2026, { abJahr: 1995, p: { kaefer: { delta: 0, ...P }, duerre: { theta: 0, mu: 0, q: 0 } } });
+export function laufKaefer(P, witterung = witterungHistorisch) {
+  const { verlauf } = regionAusGeschichte(2026, { abJahr: 1995, witterung, p: { kaefer: { delta: 0, ...P }, duerre: { theta: 0, mu: 0, q: 0 } } });
   const befall = {};
   const stufen = {};
   const H = {};
@@ -125,11 +128,11 @@ export function ueberleben2017bis2025(l) {
 }
 
 /** Fehlermaß (Summe quadrierter Log-Abweichungen); jahre = nur diese Jahre verwenden (Vorhersageprüfung). */
-export function kaeferFehler(P, B = beobachtungKaefer(), ez = einschlagVerzug(B), jahre = null) {
+export function kaeferFehler(P, B = beobachtungKaefer(), ez = einschlagVerzug(B), jahre = null, witterung = witterungHistorisch) {
   const Hmax = fichtenvorratEfm() * 1.2;
   if (!(P.H0 > 5 && P.H0 < Hmax) || P.r0 < 0 || P.rS < 0 || P.rg < 1 || P.rg > 30 || P.lambda < 0 || P.lambda >= 1
     || P.m < 0 || P.m > 1 || P.omega < 0 || P.omega > 1 || P.rD < 0 || !(P.kappa >= 0.05 && (P.kappa <= 1000 || P.kappa === Infinity))) return 1e9;
-  const l = laufKaefer(P);
+  const l = laufKaefer(P, witterung);
   const o = l.befall;
   const mit = (j) => !jahre || jahre.includes(+j);
   const lg = (x) => Math.log(Math.max(1e-9, x));
@@ -177,11 +180,12 @@ const zuP = (q) => Object.fromEntries(KAEFER_FREI.map((n, i) => [n, n === 'kappa
 
 /**
  * Käferkalibrierung. jahre: nur diese Jahre im Fehlermaß (Vorhersageprüfung); fest: Parameter festhalten
- * (z. B. { kappa: Infinity } für das Mittelfeldmodell zum Vergleich); B: Beobachtungen (veränderbar für Prüfungen).
+ * (z. B. { kappa: Infinity } für das Mittelfeldmodell zum Vergleich); B: Beobachtungen (veränderbar für Prüfungen);
+ * witterung: Funktion Jahr → Witterungsjahr.
  */
-export function kalibriereKaefer({ jahre = null, fest = {}, B = beobachtungKaefer(), starts = null } = {}) {
+export function kalibriereKaefer({ jahre = null, fest = {}, B = beobachtungKaefer(), starts = null, witterung = witterungHistorisch } = {}) {
   const ez = einschlagVerzug(B);
-  const f = (q) => kaeferFehler({ ...zuP(q), ...fest }, B, ez, jahre);
+  const f = (q) => kaeferFehler({ ...zuP(q), ...fest }, B, ez, jahre, witterung);
   let best = null;
   const S0 = starts ?? (() => {
     const s = [];
@@ -194,7 +198,7 @@ export function kalibriereKaefer({ jahre = null, fest = {}, B = beobachtungKaefe
     if (!best || r[1] < best[1]) best = r;
   }
   const P = { ...zuP(best[0]), ...fest };
-  const l = laufKaefer(P);
+  const l = laufKaefer(P, witterung);
   const { befall: o, stufen } = l;
   const vergleich = {};
   for (let j = 2000; j <= 2026; j++) {
@@ -309,7 +313,27 @@ export function kalibriere() {
   };
 }
 
-if (process.argv[1] && fileURLToPath(import.meta.url) === process.argv[1]) {
+/** Käfersatz für Generationen aus Tageswerten (Zusatzmodul zusatz/tageswetter-dwd/). */
+export async function kalibriereTageswetter() {
+  await import('../zusatz/tageswetter-dwd/index.js');
+  const { witterungHistorischTageswetter } = await import('../kaeferTageswetter.js');
+  return {
+    _hinweis: 'Erzeugt von werkzeug/kalibriere.mjs --tageswetter; nicht von Hand ändern. Käferparameter für Witterungsjahre mit generationenJeStufe.',
+    _lizenz: 'CC BY-SA 4.0',
+    kaefer: kalibriereKaefer({ witterung: witterungHistorischTageswetter }),
+  };
+}
+
+if (process.argv[1] && fileURLToPath(import.meta.url) === process.argv[1] && process.argv.includes('--tageswetter')) {
+  const text = JSON.stringify(await kalibriereTageswetter(), null, 1) + '\n';
+  if (process.argv.includes('--pruefen')) {
+    if (readFileSync(ZIEL_TAGESWETTER, 'utf8') !== text) { console.error('kalibrierung-tageswetter.json ist nicht aktuell'); process.exit(1); }
+    console.log('kalibrierung-tageswetter.json ist aktuell');
+  } else {
+    writeFileSync(ZIEL_TAGESWETTER, text);
+    console.log(`kalibrierung-tageswetter.json geschrieben (Käfer-Fehler ${JSON.parse(text).kaefer.fehler})`);
+  }
+} else if (process.argv[1] && fileURLToPath(import.meta.url) === process.argv[1]) {
   const k = kalibriere();
   const text = JSON.stringify(k, null, 1) + '\n';
   if (process.argv.includes('--pruefen')) {

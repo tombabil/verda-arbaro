@@ -9,7 +9,12 @@ export { regionStart, regionJahr, regionAusGeschichte, bestandJahr, bestandWinte
 export { witterungHistorisch, erzeugeWitterung, normalisiereWitterung, hti, generationen, temperaturOffset, BEZUG, REIHE_JAHRE } from './klima.js';
 export { SCHWIERIGKEITSGRADE, schwierigkeit, mitKlimapfad } from './schwierigkeit.js';
 export { KLIMAPFADE, klimapfadDelta } from './klimapfade.js';
-export { buchdruckerPhaenologie, tageslaenge, phaenologieSchwellen } from './phaenologie.js';
+export { buchdruckerPhaenologie, brutwaerme, tageslaenge, phaenologieSchwellen, RINDENWEGE } from './phaenologie.js';
+export { tageswetter, tageswetterVerfuegbar, wetterregionen, meldeTageswetterAn } from './tageswetter.js';
+export { witterungMitTageswetter, witterungHistorischTageswetter, generationenDerLage, meldeGenerationenAn } from './kaeferTageswetter.js';
+export { brandwetter, gefahrenstufe, mitGefahrenstufe, brandtag } from './brandwetter.js';
+export { schneedecke } from './schnee.js';
+export { wasserbilanz, referenzverdunstung, globalstrahlung, mittagsfeuchte, mitBodenfeuchte } from './wasserbilanz.js';
 export { ereigniskatalog, nassschneeEreignis, szenarioNachkrieg, grundlastFaktor, nonneRaten } from './grossereignisse.js';
 export { AUSLOESESCHWELLEN, ausloeseschwellen, ereignisseAusTageswerten } from './ausloeser.js';
 export { zuwachsfaktor, duerreRate, lagefaktorBuche } from './duerre.js';

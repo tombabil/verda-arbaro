@@ -1268,3 +1268,126 @@ gleiche Zahl von Ziehungen; Fehler ohne Winterteil). `node --test simulation/ere
 173 bestanden, 0 fehlgeschlagen (vorher 169, 169 bestanden); der Aufruf mit `*.js` führt die Prüfdateien direkt und
 über die Sammeldatei `test/index.js` aus, die zwei neuen Tests zählen darum doppelt. Über das Betriebsmodul: `jahr()` bitgleich mit der Fassung vor der Teilung (Betriebsmodul,
 Prüfbericht Abschnitt 20).
+
+## 12. Stand 6 (2026-12-23): Käferphänologie berichtigt, Tageswetter, Brandwetter, Schnee, Wasserbilanz
+
+Ohne neue Schalter unverändert: Prüfsumme über die Geschichte bis 2026 und 15 Läufe zu 80 Jahren (drei Grade, je fünf
+Startwerte; Witterung, Abgänge, Regionszustand, Meldungen) vorher und nachher gleich, `dfafa45e…38af`.
+
+### 12.1 Fehler in der Phänologie
+
+Baier u. a. (2007) zählen die Wärmesumme bis Schwärmen (60,5) und Befall (140,3 Gradtage) aus Tages**höchst**werten.
+Stand 5 zählte Tagesmittel. Mittlerer Befallsbeginn 1991–2020 (Tag im Jahr) mit DWD-Tageswerten:
+
+| Station | Stand 5 | Stand 6 | Generationen Stand 5 | Stand 6 (Luft) |
+|---|---|---|---|---|
+| Artern | 138 | 115 | 1,96 | 2,03 |
+| Erfurt-Weimar | 142 | 119 | 1,84 | 1,98 |
+| Meiningen | 144 | 120 | 1,78 | 1,95 |
+| Bad Lobenstein | 150 | 119 | 1,52 | 1,77 |
+| Schleiz | 147 | 121 | 1,72 | 1,92 |
+| Kleiner Inselsberg | 157 | 129 | 1,08 | 1,26 |
+| Neuhaus am Rennweg | 160 | 133 | 1,02 | 1,18 |
+| Schmücke | 167 | 138 | 0,94 | 1,03 |
+
+Betroffen ist nur der Weg mit gelieferten Tageswerten (`witterung.tage`) und der Weg `gradtage`; dort werden statt 140,3
+jetzt 45 Gradtage Tagesmittelsumme abgezogen (an den Stationen 43–51, Bad Lobenstein 27). `kalibrierung.json` bleibt
+gleich: Sie beruht auf der Sommertemperatur und hat die fehlerhafte Rechnung nie benutzt.
+
+**Dritte Generation 2016–2025** (besonnte Rinde): Schleiz 2018, 2022, 2024, 2025 (amtlich zusätzlich 2019), Neuhaus nur
+2018 (wie amtlich). Mit Lufttemperatur in Schleiz nur 2018.
+
+**Umgestellte Prüfungen:** `schnittstelle.test.js` und `stand5.test.js` erwarten im Gradtagweg den Abzug 45 statt 140,3
+und den früheren Befallsbeginn; neue Prüfungen für die Gleichungen A.8 und A.10–A.12 und die Rindenwege.
+
+### 12.2 Tageswetter gegen Stationsreihen 1991–2020
+
+300 erzeugte Jahre, `werkzeug/pruefe_tageswetter.mjs`, beobachtet / erzeugt:
+
+| Größe | Artern beob./Gen. | Erfurt-Weimar beob./Gen. | Schleiz beob./Gen. | Neuhaus am Rennweg beob./Gen. |
+|---|---|---|---|---|
+| Jahresmittel °C | 9,8 / 9,7 | 9,1 / 9,0 | 8,2 / 8,2 | 6,1 / 6,0 |
+| Streuung Monatsmittel K | 1,9 / 2,0 | 1,9 / 2,0 | 1,9 / 2,0 | 1,9 / 2,0 |
+| Höchstwert °C (1 % der Tage darüber) | 33 / 33 | 31 / 31 | 31 / 31 | 28 / 27 |
+| Tiefstwert °C (1 % der Tage darunter) | −12 / −11 | −13 / −12 | −13 / −12 | −13 / −13 |
+| Frosttage | 75 / 80 | 87 / 91 | 99 / 102 | 127 / 128 |
+| Eistage | 19 / 19 | 25 / 25 | 32 / 31 | 57 / 55 |
+| Sommertage | 48 / 46 | 34 / 32 | 30 / 27 | 11 / 10 |
+| heiße Tage | 12 / 11 | 6,8 / 5,9 | 5,6 / 5,1 | 0,7 / 0,9 |
+| Jahresniederschlag mm | 485 / 480 | 535 / 528 | 628 / 623 | 1156 / 1145 |
+| nasse Tage (≥ 1 mm) | 93 / 90 | 96 / 94 | 111 / 108 | 148 / 146 |
+| Streuung Monatssummen mm | 22 / 22 | 25 / 25 | 26 / 28 | 51 / 51 |
+| nasser Tag, 99 %-Wert mm | 28 / 26 | 33 / 31 | 31 / 31 | 38 / 36 |
+| längste Trockenperiode April–September, Tage | 17 / 18 | 18 / 17 | 15 / 15 | 14 / 14 |
+| längste Folge heißer Tage | 4,1 / 3,9 | 2,7 / 2,5 | 2,4 / 2,3 | 0,5 / 0,6 |
+| Sonnenschein h/Tag | 4,6 / 4,5 | 4,7 / 4,6 | 4,5 / 4,4 | 4,2 / 4,1 |
+| relative Feuchte % | 77 / 77 | 78 / 78 | 79 / 79 | 84 / 84 |
+| Windmittel m/s | 3,4 / 3,4 | 4,1 / 4,1 | 3,8 / 3,8 | 3,9 / 3,9 |
+| Tage Böen ≥ 17,2 m/s | 35 / 35 | 32 / 32 | 35 / 35 | 35 / 35 |
+| Tage Böen ≥ 24,5 m/s | 4,0 / 4,1 | 3,1 / 3,0 | 2,6 / 2,7 | 2,7 / 2,2 |
+| Schneedeckentage (≥ 1 cm) | 25 / 28 | 35 / 38 | 106 / 58 | 137 / 124 |
+| Schneehöhe Dez–Feb cm | 1,3 / 1,1 | 1,9 / 1,6 | 4,6 / 3,9 | 29 / 34 |
+| Zusammenhang Höchstwert–Sonne (Sommer) | 0,6 / 0,6 | 0,6 / 0,6 | 0,7 / 0,6 | 0,7 / 0,7 |
+| Zusammenhang Höchstwert–Niederschlag (Sommer) | −0,1 / −0,1 | −0,0 / −0,1 | −0,1 / −0,2 | −0,1 / −0,2 |
+
+Schleiz hat nur an gut der Hälfte der Tage Schneewerte, der beobachtete Wert 106 ist nicht vergleichbar. Sonst liegen
+die Schneedeckentage im Becken 3 Tage zu hoch, auf der Kammlage 13 zu niedrig; heiße Tage im Hügelland 0,9 zu niedrig.
+
+**Kopplung:** Sommertemperatur und -niederschlag treffen das Witterungsjahr genau. Pfad „stark“, 2085, Hügelland:
+Frosttage 89 → 60, heiße Tage 6,3 → 15,4, Schneetage 30 → 12.
+
+### 12.3 Käfer mit Generationen aus Tageswetter (wahlweise)
+
+Generationen je Höhenstufe 1995–2026 aus Tageswerten (Erfurt-Weimar, Schleiz, Neuhaus), Mittel über schattige bis
+besonnte Lagen; Ziele, Gewichte und Verfahren der Eichung unverändert.
+
+| | bisher (Sommertemperatur) | mit Tageswetter |
+|---|---|---|
+| Fehler | 10,18 | 11,46 |
+| H0, r0, rS, rg | 52,2 / 0,076 / 0,54 / 4,2 | 62,2 / 0 / 0,34 / 9,3 |
+| λ, m, ω, rD, κ | 0,73 / 1 / 0,33 / 21,4 / 1,4 | 0,57 / 0 / 0,04 / 13,9 / 119 |
+| Überleben 2017 → 2025 | 0,347 | 0,374 |
+
+Befall in Mio. Efm:
+
+| Jahr | beobachtet | bisher | mit Tageswetter |
+|---|---|---|---|
+| 2018 | 0,80 | 0,66 | 1,26 |
+| 2019 | 2,30 | 3,17 | 3,07 |
+| 2020 | 3,61 | 5,04 | 4,60 |
+| 2021 | 3,51 | 3,82 | 4,48 |
+| 2022 | 3,85 | 5,13 | 8,91 |
+| 2023 | 5,90 | 4,69 | 4,74 |
+| 2024 | 3,40 | 2,28 | 2,71 |
+
+Befund: kein Gewinn. 2022 liegt 2,3-fach zu hoch, und κ = 119 hebt die Klumpung zwischen den Beständen praktisch auf.
+Hält man κ bei 1,42 fest, steigt der Fehler auf 16,6. Andere Startwerte der Suche kommen auf 11,27, dann mit κ ≈ 990.
+Nur bis 2022 geeicht, sagt der neue Weg 2023/2024 besser voraus (3,77 / 2,97 gegen 2,12 / 1,32), die ruhigeren Jahre
+2025/2026 schlechter (1,76 / 1,31 gegen 0,74 / 0,94). Der Weg bleibt darum Versuch und Vorgabe aus.
+
+### 12.4 Brandwetter
+
+- Gleichungen: Rechenbeispiel der Originalveröffentlichung, erste elf Tage, auf die gedruckte Nachkommastelle; DMC ±0,1,
+  weil das gedruckte Programm zwei Beiwerte rundet.
+- Stufengrenzen geeicht an geraden, geprüft an ungeraden Jahren 1991–2025 gegen die nachberechneten WBI-Stufen des DWD:
+
+| Station | Rangzusammenhang | Tage ≥ Stufe 4: WBI / FWI | Treffer bei Stufe ≥ 4 |
+|---|---|---|---|
+| Artern | 0,69 | 17,6 / 13,3 | 0,48 |
+| Erfurt-Weimar | 0,68 | 9,4 / 9,6 | 0,51 |
+| Meiningen | 0,74 | 7,6 / 7,3 | 0,56 |
+| Schmücke | 0,62 | 1,1 / 1,1 | 0,50 |
+
+  Die Stufe stimmt an 61–85 % der Tage genau, an 94–99 % auf eine Stufe. Jeder zweite Gefahrentag liegt also an einem
+  anderen Datum als beim DWD; die Zahl der Tage je Jahr trifft besser als der einzelne Tag.
+- Bekannte Abweichung: Schleiz hat nach DWD 25,7 Tage ab Stufe 4, das Bergland im Generator 6,3 (vermutlich andere
+  Gefährdungsregion).
+
+### 12.5 Schnee und Wasserbilanz
+
+Schneedecke ja/nein November–März 2006–2020 richtig: Artern 94 %, Erfurt-Weimar 92 %, Meiningen 89 %, Bad Lobenstein
+88 %, Neuhaus 90 %, Schmücke 91 % der Tage. Referenzverdunstung: FAO-56, Beispiel 18: 3,88 mm (Soll 3,9 mm).
+
+### 12.6 Rechenzeit je Jahr
+
+Tageswetter einer Region 4 ms, Brandwetter 1 ms, Schnee und Wasserbilanz unter 1 ms, Käferweg mit drei Regionen 17 ms.

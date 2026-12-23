@@ -20,7 +20,14 @@ Lizenz: Code AGPL-3.0-only, Daten (`*.json`) CC BY-SA 4.0.
 | `jahr.js` | Jahresablauf: Region (`regionJahr`), Bestand (`bestandJahr` = `bestandWinter` + `bestandSommer`), beides (`ereignisseJahr`), beobachtete Geschichte (`regionAusGeschichte`) |
 | `klima.js` | Witterungsjahr, Hitze-Trocken-Index, DWD-Reihe 1961–2026, Generator, Buchdrucker-Generationen |
 | `klimapfade.js` | Klimapfade „keiner“, „schwach“, „mittel“, „stark“ (Stand 5) |
-| `phaenologie.js` | Buchdrucker-Phänologie aus Tageswerten: Schwärmen, Befall, Generationen, Winterruhe (Stand 5) |
+| `phaenologie.js` | Buchdrucker-Phänologie aus Tageswerten: Schwärmen, Befall, Generationen, Winterruhe (Stand 5, berichtigt Stand 6) |
+| `tageswetter.js` | Tageswetter je Region und Jahr, passend zum Witterungsjahr (Stand 6, braucht `zusatz/tageswetter-dwd/`) |
+| `kaeferTageswetter.js` | Generationen je Höhenstufe aus dem Tageswetter (Stand 6) |
+| `brandwetter.js` | Feuerwetterindex (FWI) und Gefahrenstufe 1–5 je Tag (Stand 6) |
+| `schnee.js` | Schneedecke je Tag und Höhenlage (Stand 6) |
+| `wasserbilanz.js` | Verdunstung und klimatische Wasserbilanz je Tag, Anschluss für Bodenfeuchte (Stand 6) |
+| `formeln.json` | Festwerte der nachgebauten Gleichungen mit Quelle |
+| `zusatz/tageswetter-dwd/` | Parametersatz des Tageswetters aus DWD-Daten (CC BY 4.0, `HERKUNFT.md`) |
 | `grossereignisse.js` | Ereigniskatalog, Nassschnee-Typen, mittelstarker Sturm, Nonne, Spätfrost-Extremjahr, Lehrszenario 1946 (Stand 5) |
 | `ausloeser.js` | Auslöseschwellen aus Tageswerten als Daten und Auswertung gelieferter Tageswerte (Stand 5) |
 | `sturm.js` | Sturm-Grundlast und Großstürme |
@@ -36,7 +43,10 @@ Lizenz: Code AGPL-3.0-only, Daten (`*.json`) CC BY-SA 4.0.
 | `annahmen.json` | Spielannahmen mit Begründung |
 | `kalibrierung.json` | **erzeugt**: kalibrierte Größen mit Vergleich Modell ↔ Beobachtung |
 | `werkzeug/baue_kennzahlen.mjs` | erzeugt `kennzahlen.json` (`--pruefen`: nur prüfen) |
-| `werkzeug/kalibriere.mjs` | erzeugt `kalibrierung.json` (`--pruefen`: nur prüfen) |
+| `kalibrierung-wetter.json` | **erzeugt**: Stufengrenzen des FWI, Schneeverfahren |
+| `kalibrierung-tageswetter.json` | **erzeugt**: Käfersatz für Generationen aus Tageswetter |
+| `werkzeug/kalibriere.mjs` | erzeugt `kalibrierung.json`, mit `--tageswetter` `kalibrierung-tageswetter.json` (`--pruefen`: nur prüfen) |
+| `werkzeug/baue_tageswetter.mjs`, `baue_generationen.mjs`, `eiche_wetter.mjs`, `pruefe_tageswetter.mjs`, `dwd_lesen.mjs` | Auswertung von DWD-Tageswerten (Rohdaten nicht im Repository) |
 | `test/` | Prüfungen: `node --test simulation/ereignisse/test/` |
 | `FEHLENDE-PARAMETER.md` | fehlende Belege |
 | `PRUEFBERICHT.md` | Soll/Ist |
@@ -199,8 +209,9 @@ Die ReKIS/MDK-Werte (RCP8.5, `geo-proj-mdl-rcp85-*`) sind kein Pfad mehr, sonder
 (test/stand5.test.js); die ReKIS-Kreiswerte zu Sommerniederschlag und heißen Tagen 2071–2100 sind umstritten.
 
 **Buchdrucker-Generationen**: Mit Tageswerten (`witterung.tage`, Stand 5) rechnet `phaenologie.js` ein
-vereinfachtes PHENIPS (siehe Abschnitt Buchdrucker). Mit `gradtage` gilt g = (Gradtage − 140,3) / 557
-(`buchdrucker-gradtage-*`, ohne Winterruhe). Sonst gilt g = 2 + (T + Offset − T̄) / (T₂₀₁₈ − T̄), begrenzt auf 1..3
+vereinfachtes PHENIPS (siehe Abschnitt Buchdrucker). Mit `generationenJeStufe` (Stand 6) gelten diese Zahlen. Mit
+`gradtage` (Tagesmittelsumme) gilt g = (Gradtage − 45) / 557 (`gradtage-tagesmittel-bis-befall`; bis Stand 5 wurden
+fälschlich 140,3 abgezogen, das ist eine Summe von Tageshöchstwerten; ohne Winterruhe). Sonst gilt g = 2 + (T + Offset − T̄) / (T₂₀₁₈ − T̄), begrenzt auf 1..3
 (`generationen-bezug`). Der Offset der Höhenstufe ist −1,2 K submontan (Hainich) und −2,1 K montan
 (Mittlerer Thüringer Wald) gegen das Landesmittel (`temperatur-offset-hoehenstufe`).
 
@@ -234,8 +245,12 @@ Sturmmodelle (Albrecht 2009 u. a.) werden nur beschrieben, ihre Koeffizienten ni
 
 ## Buchdrucker
 
-Stand 5 (2026-12-22): **Phänologie aus Tageswerten** (`phaenologie.js`, vereinfachtes PHENIPS mit Tagesmitteln,
-`phenips-tageswerte`). Wärmesumme ab 1. April über 8,3 °C bis 38,9 °C (`buchdrucker-entwicklung-untergrenze`,
+Stand 6 (2026-12-23): Die Wärmesumme bis Schwärm- und Befallsbeginn zählt jetzt wie in der Originalarbeit
+Tages**höchst**werte; Stand 5 zählte Tagesmittel und ließ den Käfer 23 bis 31 Tage zu spät einbohren. Die
+Entwicklung der Brut rechnet wahlweise mit Lufttemperatur, Rinde im Bestand oder besonnter Rinde (`rinde`:
+`'luft'`, `'bestand'`, `'besonnt'` mit `strahlungsanteil`). PRUEFBERICHT.md, Abschnitt 12.
+
+Stand 5 (2026-12-22): **Phänologie aus Tageswerten** (`phaenologie.js`, vereinfachtes PHENIPS, `phenips-tageswerte`). Wärmesumme ab 1. April über 8,3 °C bis 38,9 °C (`buchdrucker-entwicklung-untergrenze`,
 `-obergrenze`); Schwärmbeginn bei 60,5 Gradtagen (`buchdrucker-gradtage-schwaermbeginn`), Befallsbeginn bei 140,3
 (`buchdrucker-gradtage-befallsbeginn`), beide nur an Tagen mit Höchstwert über der Flugschwelle 16,5 °C
 (`buchdrucker-flugschwelle`) und im Frühjahr ohne Tageslängenbedingung (Faktencheck: Schwärmbeginn hängt an
@@ -463,7 +478,7 @@ Immissionsschäden um 1989 sind nur Katalogeintrag (Hintergrund für Starts vor 
 
 ## Ereignisse aus Tageswerten (Schnittstelle, Stand 5)
 
-Es gibt noch keinen Tageswetter-Generator. Vorbereitet ist:
+Seit Stand 6 gibt es einen Tageswetter-Generator (nächster Abschnitt). Die Schnittstelle:
 
 1. **Schwellen als Daten**: `AUSLOESESCHWELLEN` / `ausloeseschwellen()` mit Kennung, Wert, Spanne, Einheit und
    Status für Waldbrand (WBI-Stufe 4 Feuerverbot, 5 Waldsperrung, Saison, Tage ≥ 4 in Gera je Periode), Nassschnee
@@ -481,6 +496,53 @@ Es gibt noch keinen Tageswetter-Generator. Vorbereitet ist:
    werden, dass die Jahreshäufigkeiten der Kennzahlen (0,025, 0,05, 0,35 je Jahr) erhalten bleiben.
    Waldbrand: statt `brandRaten(hti)` künftig Brandtage aus der WBI-Stufe; dazu fehlt noch die Umrechnung
    Brandtage → Brände (Wissensbasis: Vorschlag, Annahme).
+
+## Tageswetter, Brandwetter, Schnee, Wasserbilanz (Stand 6)
+
+Alles hier ist wahlweise. Ohne den Import des Zusatzmoduls und ohne die Aufrufe unten ändert sich nichts.
+
+```js
+import '…/simulation/ereignisse/zusatz/tageswetter-dwd/index.js';           // Schalter
+import { tageswetter, brandwetter, schneedecke, wasserbilanz, witterungMitTageswetter } from '…/simulation/ereignisse/index.js';
+
+const strom = () => erzeugeZufall(startwert + jahr);                        // eigener Strom, nie der des Spiels
+const tage = tageswetter(jahr, 'huegelland', strom(), { witterung, ereignisse: { grosssturm, mittelsturm, grossschnee }, zustand });
+const brand = brandwetter(tage);                                            // [{ tag, …, fwi, stufe }]
+const schnee = schneedecke(tage, 700, { bezugshoehe_m: 317 });              // cm je Tag in 700 m Höhe
+const bilanz = wasserbilanz(tage, 317);                                     // et0, bilanz, summe, defizit je Tag
+const w = witterungMitTageswetter(witterung, strom);                        // Käfer: generationenJeStufe
+```
+
+- **Regionen:** `becken`, `huegelland`, `bergland`, `kammlage`. Mit gleichem Startwert haben alle dieselbe Wetterlage.
+- **Tag:** `tag`, `monat`, `monatstag`, `tmittel`, `tmax`, `tmin` (°C), `niederschlag` (mm), `sonne` (h), `strahlung`
+  (MJ/m²), `feuchte` (%), `wind`, `boe` (m/s), `schnee` (cm).
+- **Verfahren:** Korrelierte Zufallszahlen mit schneller und langsamer Erhaltung werden je Monat auf die gemessene
+  Verteilung abgebildet. `tage.zustand` an das Folgejahr gegeben, hält den Jahreswechsel stetig.
+
+**Wer bestimmt was?** Das Jahresmodell führt, das Tageswetter füllt es aus. So wird nichts doppelt gezogen:
+
+| Größe | bestimmt | Tageswetter |
+|---|---|---|
+| Dürre- und Hitzesommer | `erzeugeWitterung` (zieht ein Witterungsjahr) | Juni–August wird so verschoben, dass Mitteltemperatur und Niederschlag genau dem Witterungsjahr entsprechen; davor und danach klingt die Verschiebung über 31 Tage ab |
+| Klimapfad | `klimaDelta` des Witterungsjahrs | ganzes Jahr um die Temperaturänderung verschoben, Tiefstwerte im Winter um 67,5 % davon |
+| Großsturm, mittelstarker Sturm, schwerer Nassschnee | Jahreswurf in `regionJahr` | erzeugt solche Tage nie selbst (Böen und Schneemengen gedeckelt); gezogene Ereignisse übergibst du in `ereignisse`, dann steht der Tag im Wetter |
+| Waldbrand | `brandRaten(hti)` | liefert nur Gefahrenstufe und mit `brandtag()` ein Datum; die Zahl der Brände bleibt beim Jahresmodell |
+| Buchdrucker | Sommertemperatur | nur mit `witterungMitTageswetter` die Generationen je Höhenstufe |
+
+**Käfer mit Tageswetter:** `generationenJeStufe` wählt den eigenen Käfersatz `kalibrierung-tageswetter.json`. Er ist
+**nicht besser** als der bisherige (Fehler 11,46 gegen 10,18) und verändert das Verhalten der Bestände: κ steigt von
+1,4 auf 119, die Klumpung zwischen den Beständen verschwindet fast. Darum als Versuch behandeln
+(PRUEFBERICHT.md, Abschnitt 12.3).
+
+**Brandwetter:** FWI nach Van Wagner und Pickett (1985), Saison Tag 60 bis 304, null bei Schneedecke. Eingang sind
+Höchsttemperatur, daraus geschätzte Mittagsfeuchte und Tageswind. Die Stufengrenzen 6,1 / 13 / 27,4 / 48,3 sind an
+den nachberechneten Gefahrenstufen des DWD geeicht (gerade Jahre 1991–2025, vier Stationen). Es ist nicht der amtliche
+Waldbrandgefahrenindex.
+
+**Schnee:** Tagesgradverfahren; `hoehe_m` verschiebt die Temperatur mit dem Höhengradienten `tageswetter-hoehengradient`.
+
+**Bodenfeuchte:** `mitBodenfeuchte(tage, tag => nfk)` setzt Werte eines Bodenwassermodells ein; bis dahin gilt
+`defizit` der Wasserbilanz als Vergleichsmaß für trockenes Wetter.
 
 ## Schwierigkeitsgrade
 
@@ -515,7 +577,5 @@ Der Klimapfad ist eine eigene Rahmenbedingung: `mitKlimapfad(grad, pfad)` kombin
   Lage und Befall der Bestände eines Reviers (Mittelpunkt zu Mittelpunkt, grob für große Bestände); der Aufrufer
   gibt den Wert über `kontext.nachbarBefall`.
 - Stand 5: Die Klimapfade sind 30-jährige Mittel (Status Schätzung); die Jahr-zu-Jahr-Schwankung kommt aus den
-  beobachteten Sommern. Der Pfad „schwach“ beruht auf CMIP5 (GERICS), bis der DWD SSP1-2.6 liefert. Die Phänologie
-  rechnet mit Tagesmitteln der Luft statt Rindentemperatur und ist ohne Thüringer Tageswerte nicht gegen die
-  beobachteten dritten Generationen geprüft. Nonne, Mittelsturm und Spätfrost-Extremjahr beruhen auf geschätzten
+  beobachteten Sommern. Der Pfad „schwach“ beruht auf CMIP5 (GERICS), bis der DWD SSP1-2.6 liefert. Nonne, Mittelsturm und Spätfrost-Extremjahr beruhen auf geschätzten
   Häufigkeiten.

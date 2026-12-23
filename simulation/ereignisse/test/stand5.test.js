@@ -15,6 +15,7 @@ import {
   ereigniskatalog, nassschneeEreignis, szenarioNachkrieg, grundlastFaktor, nonneRaten, ereignisseAusTageswerten,
   AUSLOESESCHWELLEN, lagefaktorBuche, duerreRate, URSACHEN, BEZUG,
 } from '../index.js';
+import { brutwaerme } from '../phaenologie.js';
 import { gericsKreise } from '../klimapfade.js';
 import { periodenMittel } from '../klima.js';
 import { htiExtremSchwelle, duerreBestand, zuschlagUnterdrueckt } from '../duerre.js';
@@ -138,22 +139,24 @@ test('Tageslänge: 1. April knapp 12,9 h, 14 h um den 19. April, Sommersonnenwen
 
 test('Phänologie: Schwärmbeginn vor Befallsbeginn, beide erst über der Flugschwelle; keine Tageslängenbedingung im Frühjahr', () => {
   const r = buchdruckerPhaenologie(sinusjahr(9.5));
-  assert.ok(r.schwaermbeginn != null && r.befallsbeginn != null && r.schwaermbeginn < r.befallsbeginn);
+  assert.ok(r.schwaermbeginn != null && r.befallsbeginn != null && r.schwaermbeginn <= r.befallsbeginn);
   // ohne Flug (Höchstwerte unter 16,5 °C) kein Befall, obwohl die Wärmesumme reicht
   const kalt = sinusjahr(9.5, 3, 0).map((d) => ({ ...d, tmax: Math.min(d.tmittel, wert('buchdrucker-flugschwelle') - 0.1) }));
   const k = buchdruckerPhaenologie(kalt);
-  assert.ok(k.gradtage > wert('buchdrucker-gradtage-befallsbeginn'));
+  assert.ok(kalt.reduce((s, d) => s + (d.tag < 91 ? 0 : Math.max(0, d.tmax - 8.3)), 0) > wert('buchdrucker-gradtage-befallsbeginn'));
   assert.equal(k.befallsbeginn, null);
   // Frühjahr: mit 13 h Tageslänge (unter der Diapauseschwelle) ist der Schwärmbeginn nicht verhindert
   const kurz = sinusjahr(9.5).map((d) => ({ ...d, tageslaenge: d.tag < 150 ? 13 : 16 }));
   assert.ok(buchdruckerPhaenologie(kurz).schwaermbeginn != null);
 });
 
-test('Phänologie: ohne Winterruhe gleich (Gradtage − 140,3) ÷ 557; Winterruhe kürzt, im Tiefland früher als im Bergland', () => {
+test('Phänologie: ohne Winterruhe gleich (Gradtage − Gradtage bis Befall) ÷ 557; Winterruhe kürzt, im Tiefland früher als im Bergland', () => {
   const lang = sinusjahr(9.5).map((d) => ({ ...d, tageslaenge: 24 }));
   const r = buchdruckerPhaenologie(lang);
-  // Befallsbeginn liegt am ersten Tag über 140,3 Gradtagen; die Differenz ist höchstens ein Tageszuwachs
-  const alt = (r.gradtage - wert('buchdrucker-gradtage-befallsbeginn')) / wert('buchdrucker-gradtage-generation');
+  // Die Brut entwickelt sich nach dem Tagesmittel; bis zum Befallsbeginn (140,3 Gradtage der Tageshöchstwerte)
+  // sind davon erst gradtageBefall aufgelaufen
+  assert.ok(r.gradtageBefall < wert('buchdrucker-gradtage-befallsbeginn'));
+  const alt = (r.gradtage - r.gradtageBefall) / wert('buchdrucker-gradtage-generation');
   assert.ok(Math.abs(r.generationen.wirksam - alt) < 0.03, `${r.generationen.wirksam} gegen ${alt}`);
   const warm = sinusjahr(11);
   const tief = buchdruckerPhaenologie(warm, { hoehenstufe: 'planar_kollin' });
@@ -162,6 +165,38 @@ test('Phänologie: ohne Winterruhe gleich (Gradtage − 140,3) ÷ 557; Winterruh
   assert.ok(tief.generationen.wirksam <= buchdruckerPhaenologie(warm.map((d) => ({ ...d, tageslaenge: 24 }))).generationen.wirksam);
   assert.ok(tief.generationen.vollstaendig <= tief.generationen.angelegt);
   assert.ok(tief.geschwisterbruten >= 1);
+});
+
+test('Phänologie: Schwärm- und Befallsbeginn aus der Summe der Tageshöchstwerte (Baier u. a. 2007, Gl. A.8)', () => {
+  // konstante 18,3/10 °C: 10 Gradtage je Tag im Maximum, 1,7 im Mittel → Schwärmen am 7. Tag, Befall am 15. Tag ab 1. April
+  const tage = Array.from({ length: 365 }, (_, i) => ({ tag: i + 1, tmittel: 10, tmax: 18.3 }));
+  const r = buchdruckerPhaenologie(tage);
+  assert.equal(r.schwaermbeginn, 97);
+  assert.equal(r.befallsbeginn, 105);
+  assert.equal(buchdruckerPhaenologie(tage.map(({ tag, tmittel }) => ({ tag, tmittel }))).tmaxFehlt, true);
+});
+
+test('Phänologie: neue Bruten warten auf Flugwetter und enden mit der Winterruhe (Gl. A.10–A.12)', () => {
+  const warm = sinusjahr(11);
+  const frei = buchdruckerPhaenologie(warm, { hoehenstufe: 'montan' });
+  // nach der ersten Generation 30 Tage ohne Flugwetter: die zweite beginnt erst danach
+  const t2 = frei.generationsbeginn[1];
+  const kuehl = warm.map((d) => (d.tag >= t2 && d.tag < t2 + 30 ? { ...d, tmax: 16 } : d));
+  const r = buchdruckerPhaenologie(kuehl, { hoehenstufe: 'montan' });
+  assert.equal(r.generationsbeginn[1], t2 + 30);
+  assert.ok(r.generationen.wirksam <= frei.generationen.wirksam);
+  // bleibt es bis zur Winterruhe kühl, beginnt keine zweite Generation
+  const nie = buchdruckerPhaenologie(warm.map((d) => (d.tag >= t2 ? { ...d, tmax: 16 } : d)), { hoehenstufe: 'montan' });
+  assert.equal(nie.generationsbeginn.length, 1);
+});
+
+test('Phänologie: Rindenwege – im Bestand langsamer, besonnt schneller als Luft, über dem Optimum gebremst', () => {
+  const tage = sinusjahr(10).map((d) => ({ ...d, strahlung: 18 }));
+  const g = (rinde) => buchdruckerPhaenologie(tage, { hoehenstufe: 'montan', rinde }).generationen.wirksam;
+  assert.ok(g('bestand') < g('luft') && g('luft') < g('besonnt'));
+  // Gl. A.3/A.4: 20/28 °C und 5.000 Wh/m² → Mittel 25,17 °C, Maximum 46,15 °C, Abzug 5,52 Gradtage
+  assert.ok(nahe(brutwaerme({ tmittel: 20, tmax: 28, strahlung: 18 }, 'besonnt'), 25.166 - 8.3 - (-310.667 + 9.603 * 46.154) / 24, 0.01));
+  assert.throws(() => brutwaerme({ tmittel: 20, tmax: 28 }, 'besonnt'), /Strahlung/);
 });
 
 test('Phänologie: Wärmesummen der Höhenstufen 2011–2024 ergeben Becken mehr Generationen als Kammlage', () => {
@@ -180,7 +215,7 @@ test('generationen(): Tageswerte vor Gradtagen vor Sommertemperatur', () => {
   const tage = sinusjahr(9.5);
   const g = generationen({ temperaturSommer: 30, gradtage: 0, tage });
   assert.ok(nahe(g, Math.max(1, buchdruckerPhaenologie(tage).generationen.wirksam), 1e-12));
-  assert.ok(nahe(generationen({ temperaturSommer: 30, gradtage: 140.3 + 557 * 1.5 }), 1.5, 1e-9));
+  assert.ok(nahe(generationen({ temperaturSommer: 30, gradtage: annahme('gradtage-tagesmittel-bis-befall') + 557 * 1.5 }), 1.5, 1e-9));
 });
 
 // --- Dürre ------------------------------------------------------------------------------------
