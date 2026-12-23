@@ -18548,5 +18548,24 @@
     "nachweis": "verifiziert",
     "nachweis_quelle": "Crossref https://api.crossref.org/works/10.1093/beheco/arl086",
     "anmerkung": "Online 13.12.2006, Heft 2 von 2007."
+  },
+  {
+    "id": "tmuenf-2026-hinweisschreiben-forstfoerderung",
+    "abschnitt": "amtlich-thueringen",
+    "vorrang": true,
+    "autoren": [
+      "Thüringer Ministerium für Umwelt, Energie, Naturschutz und Forsten (TMUENF)"
+    ],
+    "jahr": 2026,
+    "titel": "Hinweisschreiben zur Forstförderung 2026 vom 05.02.2026",
+    "typ": "amtlich",
+    "url_verlag": "https://www.thueringenforst.de/",
+    "sprache": "de",
+    "hindernis": "frei-von-hand",
+    "hindernis_detail": "Dokumentablage der Landesforstanstalt ist in der robots.txt für automatische Abrufe gesperrt (23.12.2026).",
+    "wofuer": "Aufhebung der Stichtage 2026, Stand der Waldumweltmaßnahmen und verfügbare Mittel; prüft sa-foerderung-programmstand-2026.",
+    "suchhilfe": "ThüringenForst Forstförderung Hinweisschreiben 05.02.2026",
+    "nachweis": "teilweise",
+    "nachweis_quelle": "Genannt auf der Förderseite von ThüringenForst (Steckbrief thueringenforst-2026-forstfoerderung)"
   }
 ]

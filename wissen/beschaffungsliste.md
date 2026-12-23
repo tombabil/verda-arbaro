@@ -2,7 +2,7 @@
 titel: Beschaffungsliste – Literatur, die dem Projekt noch fehlt
 thema: beschaffungsliste
 status: offen
-stand: 2026-12-23
+stand: 2026-12-24
 geltung: Deutschland, Schwerpunkt Thüringen
 quellen: []
 ---
@@ -15,11 +15,11 @@ Diese Liste nennt alle Werke, die für die Wissensbasis gebraucht werden, dem Pr
 
 **Regel.** Die Liste wird nach jeder Recherche fortgeschrieben. Neue Lücken kommen hinzu; beschaffte und ausgewertete Werke werden gestrichen und erhalten einen Quellensteckbrief unter `quellen/`. Inhaltliche offene Fragen stehen weiter in `nachrecherche.md`; hier steht nur, was zu beschaffen ist.
 
-**Stand:** 23.12.2026.
+**Stand:** 24.12.2026.
 
 ## Zählung
 
-**Werke gesamt: 784**, davon 256 mit Vorrang; 326 mit DOI, 83 mit ISBN, 102 mit freier Fassung.
+**Werke gesamt: 785**, davon 257 mit Vorrang; 326 mit DOI, 83 mit ISBN, 102 mit freier Fassung.
 
 | Abschnitt | Werke | davon Vorrang |
 |---|---:|---:|
@@ -32,25 +32,25 @@ Diese Liste nennt alle Werke, die für die Wissensbasis gebraucht werden, dem Pr
 | Vögel, Klanglandschaft und akustisches Monitoring | 22 | 3 |
 | Arten, Totholz, Naturschutz und Rewilding | 119 | 40 |
 | Recht, Betrieb, Ökonomie und Holzernte | 102 | 17 |
-| Amtliche Dokumente, Daten und Landesrecht | 75 | 31 |
+| Amtliche Dokumente, Daten und Landesrecht | 76 | 32 |
 
 | Nachweis | Werke |
 |---|---:|
 | verifiziert | 424 |
-| teilweise bestätigt | 259 |
+| teilweise bestätigt | 260 |
 | unbestätigt | 101 |
 
 | Hindernis | Werke |
 |---|---:|
 | Bezahlschranke | 235 |
 | nur gedruckt | 150 |
-| frei, von Hand abrufbar | 228 |
+| frei, von Hand abrufbar | 229 |
 | nicht veröffentlicht | 46 |
 | Zugang ungeklärt | 125 |
 
 | Typ | Werke |
 |---|---:|
-| amtlich | 115 |
+| amtlich | 116 |
 | bericht | 75 |
 | buch | 86 |
 | buchkapitel | 20 |
@@ -1430,6 +1430,11 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Hindernis: nur gedruckt (Staatsanzeiger nicht frei online gefunden; Förderdatenbank des Bundes mit Bot-Prüfung (nicht umgangen)). Wofür: Fördersätze je ha für Teichpflege und extensive Karpfenteichwirtschaft (Nr. 4.2) für das Teichmodul der Simulation.
   Nachweis: verifiziert – Thüringer Landtag Drs. 8/2388, S. 1 (https://parldok.thueringer-landtag.de/ParlDok/dokument/104742) und Drs. 8/1334, S. 1.
   Suche: `"ThürFRL-EMFAF" Staatsanzeiger 42/2024 Aquakultur Fischwirtschaft Thüringen` · Kennung: `tmuenf-2024-thuerfrl-emfaf`
+- **Thüringer Ministerium für Umwelt, Energie, Naturschutz und Forsten (TMUENF) (2026):** Hinweisschreiben zur Forstförderung 2026 vom 05.02.2026.
+  Fundort <https://www.thueringenforst.de/>
+  Hindernis: frei, von Hand abrufbar (Dokumentablage der Landesforstanstalt ist in der robots.txt für automatische Abrufe gesperrt (23.12.2026).). Wofür: Aufhebung der Stichtage 2026, Stand der Waldumweltmaßnahmen und verfügbare Mittel; prüft sa-foerderung-programmstand-2026.
+  Nachweis: teilweise bestätigt – Genannt auf der Förderseite von ThüringenForst (Steckbrief thueringenforst-2026-forstfoerderung).
+  Suche: `ThüringenForst Forstförderung Hinweisschreiben 05.02.2026` · Kennung: `tmuenf-2026-hinweisschreiben-forstfoerderung`
 - **Thüringer Ministerium für Umwelt, Energie, Naturschutz und Forsten (TMUENF), Kompetenzzentrum Wolf, Biber, Luchs (o. J.):** Monitoringbericht Wolf und Luchs in Thüringen (halbjährlich).
   Hindernis: frei, von Hand abrufbar (Veröffentlichung auf umwelt.thueringen.de; die Seite ist für automatischen Abruf durch eine Zugangsprüfung (Captcha) gesperrt). Wofür: Territorien, Individuen, Totfunde mit Ursache, Nutztier- und Wildtierrisse in Thüringen je Halbjahr; Abgleich mit DBBW-Zahlen; amtliche Webfassung des Managementplans 2025 bei derselben Stelle prüfen (FC-T01 bis FC-T07).
   Nachweis: teilweise bestätigt – Managementplan für den Wolf in Thüringen 2025, S. 13 und 45 (halbjährlicher Bericht auf der KWBL-Seite angekündigt): https://www.dbb-wolf.de/files/media/Management/Managementplaene/TH_Wolfsmanagementplan_2025.pdf.

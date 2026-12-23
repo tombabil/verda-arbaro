@@ -603,11 +603,11 @@ Bezug: `waldbau/standort-aus-dem-relief.md`, Kennzahlen `zahlen/standort-relief.
 
 ## Aus dem Wirtschaftsmodul Stand 4 (20.12.2026)
 
-- Stammholzausbeute nach Durchmesser: nicht belegt, bisher fester Faktor je Baumartengruppe. Gesucht sind Sortenanteile nach Brusthöhendurchmesser aus der Praxis.
-- Eiche: nur 82 genutzte Probebäume; die hohe Ausbeute deutet auf eine zu schwache Eichen-Aushaltung im Modell.
-- Testbetriebsnetz: Wird auf dem Stock verkauftes Holz in den Sortenanteilen als Stammholz gebucht?
+- Anteil des Stammholzes nach Brusthöhendurchmesser aus der Praxis; das Modul rechnet mit einem festen Anteil je Baumartengruppe.
+- Aushaltung der Eiche: nur 82 genutzte Probebäume.
+- Testbetriebsnetz: Die Anweisung enthält keine Sonderregel für die Sorten von auf dem Stock verkauftem Holz; ob es als Stammholz gebucht wird, bleibt offen.
 - Untererfassung von Brennholz in der Thüringer Einschlagsstatistik (3–8 % Energieholz gegen 13–20 % im Bund).
-- Nicht frei zugänglich: Jochem u. a. 2015 (Einschlagsrückrechnung), Thünen Report 59, Thünen-Befragung zum Kleinprivatwald; nicht gefunden: Qualitätsstudie zu Käferholz, Clusterstudie Thüringen.
+- Qualitätsstudie zu Käferholz und Clusterstudie Thüringen: nicht gefunden.
 
 ## Aus der Recherche Arten an Strukturen (20.12.2026)
 
@@ -643,16 +643,14 @@ Bezug: `waldbau/standort-aus-dem-relief.md`, Kennzahlen `zahlen/standort-relief.
 
 ## Aus der Recherche Betrieb und Menschen (20.12.2026)
 
-- ThürWaldG §§ 44–56 (Waldgenossenschaften) und das Thüringer Stiftungsgesetz am amtlichen Text lesen; Anpassung an die Bundesreform des Stiftungsrechts prüfen.
-- Thüringer Dienstanweisung zur Forsteinrichtung (Hiebssatz im Altersklassen- und im Dauerwald), Raster und Turnus der Kontrollstichprobe.
-- Planungskosten im Privatwald: bisher nur Lose des Körperschaftswalds als Näherung; aktueller Thüringer Fördersatz für Betriebspläne.
-- Stundensätze von Forstunternehmern in Thüringen; Waldpflegeverträge und Dienstleistermodelle; Kosten eines Einzel-FSC-Audits für 75–1.000 ha.
-- Besoldungsgruppe der Thüringer Revierleiter; Entgelttabelle des TV-Forst (bisher TV-L als Näherung).
-- Waldflurbereinigungen in Thüringen (Zahl, Dauer, Kosten); Zahl und Fläche der Waldgenossenschaften; Kirchenwald aktuell.
-- Ausstieg der Landesforstanstalt aus der Holzvermarktung für Besitzer über 100 ha zum 01.01.2026: bisher nur Verbandsangabe.
-- Einordnung des Forstbetriebs gemeinnütziger Stiftungen (Vermögensverwaltung, Zweckbetrieb oder wirtschaftlicher Geschäftsbetrieb); Anerkennung von Betriebsgutachten nach § 68 EStDV in Thüringen.
+- Thüringer Dienstanweisung zur Forsteinrichtung; Raster und Turnus der Kontrollstichprobe.
+- Planungskosten im Privatwald: bisher nur Lose des Körperschaftswalds.
+- Stundensätze von Forstunternehmern in Thüringen; Kosten eines einzelnen FSC-Audits für 75–1.000 ha.
+- Waldflurbereinigungen in Thüringen (Zahl, Dauer, Kosten); aktuelle Fläche des Kirchenwalds.
+- Holzvermarktung der Landesforstanstalt für Besitzer über 100 ha: angekündigter Ausstieg 2026 weiter ohne amtliche Bestätigung. Stand des Thüringer Schadensersatzverfahrens zur gemeinsamen Holzvermarktung.
+- Thüringer Stelle, die Betriebsgutachten nach § 68 Abs. 3 EStDV anerkennt; steuerliche Einordnung von Nebentätigkeiten gemeinnütziger Stiftungen (Brennholzhandel, Bestattungswald).
+- Abgleich der §§ 44–57 ThürWaldG mit der amtlichen Fassung (gelesen: Lesefassung 2023).
 - Thüringer Bevölkerungsbefragung zum Wald; Statistik zu Klagen gegen Forstmaßnahmen.
-- Nicht frei zugänglich: Lorenz & Elsasser 2018, Thünen Working Paper 254 und 82, KTBL-Daten.
 
 ## Aus der Recherche Wasser und Landschaft (20.12.2026)
 
@@ -693,10 +691,8 @@ Bezug: `waldbau/standort-aus-dem-relief.md`, Kennzahlen `zahlen/standort-relief.
 
 ## Aus den Praxisstimmen (20.12.2026)
 
-- Rund 117 Behauptungen aus Videos und Podcasts brauchen eine schriftliche Quelle; sie sind in den sechs Einträgen nummeriert. Vorrangig: Wirtschaftlichkeit des Lübecker Modells, Mehrzuwachs und Stammholzanteil im Dauerwald, Wirkung der Bekämpfungsverfahren bei Kalamitäten, Verbiss durch Störung statt Dichte, Kosten der Regiejagd, Großweidetiere und Brandlast.
-- Widersprüche zur Wissensbasis prüfen: Tageslänge für den Schwärmbeginn des Buchdruckers (etwa 12 gegen über 14 Stunden); Bewirtschaftungspflicht und Jagdgenossenschaft; Verkehrssicherung an Radwegen.
+- Die Behauptungen sind im Faktencheck geprüft; nicht prüfbare stehen dort in Listen.
 - Ungleiche Lager: Sechs von acht Dauerwald-Videos stammen von einem werbenden Kanal; kritische Stimmen zu Rewilding aus Landwirtschaft, Forst und Jägerschaft fehlen.
-- Namen und Zahlen aus automatischen Untertiteln sind teils unsicher erkannt und in den Steckbriefen markiert.
 
 ## Aus der Recherche zur Klanglandschaft (20.12.2026)
 
@@ -729,10 +725,8 @@ Bezug: `waldbau/standort-aus-dem-relief.md`, Kennzahlen `zahlen/standort-relief.
 
 ## Aus den Praxisstimmen, zweite Runde (20.12.2026)
 
-- Noch ohne Stimmen: Holzverkauf, Waldkauf und Waldbewertung, Praxis der Forstbetriebsgemeinschaften. Holzernte stützt sich auf einen einzigen Unternehmer-Podcast; zum Luchs fehlt eine kritische Stimme, zum Biber eine kritische Jägerstimme; Dauerwald-Kritik kommt nur aus Österreich; Thüringer Behörden zum Wolf kommen nicht selbst zu Wort.
-- Behauptungen mit Belegbedarf: Abschuss senkt Risse oder Rudelentnahme vergrößert Schäden; Wirkung der Aprilbejagung; Fachartikel gegen die Mutterbaumthese ermitteln; Pflichten der Waldbesitzer nach der EU-Entwaldungsverordnung; Genauigkeit des Harvestermaßes; Durchforstung lohnt erst ab 40–50 Fm/ha; Tannenverjüngung durch den Wolf; Wasserrückhalt durch Biber im Wald.
-- Widersprüche zur Wissensbasis prüfen: Fichtenanteil Thüringen (40 gegen 31,2 %); Buchdrucker (Tageslänge, Eizahl, Entwicklungsdauer); Nationalpark als Käferquelle; „mehr Abschuss ohne Wirkung“; Winterfütterung; Haftung für Wisentschäden; Wolfswachstum; Luchs als Rehkonkurrent; Vollbaumnutzung als Gesetz oder Zertifizierungsregel.
-- Namen aus maschinell verschrifteten Tonspuren und automatischen Untertiteln sind teils unsicher und in den Steckbriefen markiert.
+- Fehlende Stimmen: siehe den Abschnitt zur dritten Runde der Praxisstimmen.
+- Namen aus maschinell verschrifteten Tonspuren sind teils unsicher und in den Steckbriefen markiert.
 
 ## Aus der Gegenprüfung der Wildwerte (20.12.2026)
 
@@ -751,11 +745,8 @@ Bezug: `waldbau/standort-aus-dem-relief.md`, Kennzahlen `zahlen/standort-relief.
 
 ## Aus dem Faktencheck der Praxisbehauptungen (20.12.2026)
 
-- In der Wissensbasis zu berichtigen: Herkunft der Daten von Bödeker u. a. 2023 (nicht bayerisch); Schwärmbeginn des Buchdruckers (Tageslänge und Datum widersprechen sich); „gegen Borkenkäfer wirkungslos“ zu absolut; Rechenfehler in `holzernte-und-kulturkosten.md` (13.000 + 6.000); Baumwanderungsgeschwindigkeit (60–260 m/a wahrscheinlicher); Fundstelle und fehlende Werte im Steckbrief zur Biber-Synthese; Fleischmenge Knepp; Ergebnisse von Mund u. a. 2015 ergänzen; Abschussfrage in `wolf-europa.md` (Bradley 2015, Grente 2025); Wachstumsraten im Steckbrief zum Wolfs-Statusbericht; Förderschwerpunkt Gassenabstand ab 40 m; Pflichtmitgliedschaft in der Jagdgenossenschaft; Erstattung Possen (Bezugsfläche); Schreibweise Schick.
-- Abgleichzeilen der Praxisstimmen nachführen (Stammholzanteil im Dauerwald, Lübeck 2011–2013, Abschuss und Risse, Angriffe von Wölfen, Rehdichten, Damwild, Senke oder Quelle).
-- Widerspruch aufnehmen: Betriebsergebnis des Lübecker Stadtwalds 2011 (Fallbeispiel gegen Landesrechnungshof).
-- Restliste: 187 Behauptungen sind noch ungeprüft. Nicht prüfbar blieben neun, unter anderem Umsetzkosten und Mindestmengen beim Harvester.
 - Thüringer Datenlücken: Wirkung der Bekämpfungspflicht 2018–2024, Befall an den Rändern von Nutzungsverzichtsflächen, Brandverhalten auf Käferflächen, gemessene Rehdichten.
+- Mindestmengen beim Harvester und Umsetzkosten je Fahrt (belegt nur als Anteil je Maschinenstunde, Bayern 2011).
 
 ## Stand der Nachführung (20.12.2026)
 
@@ -772,16 +763,17 @@ Bezug: `waldbau/standort-aus-dem-relief.md`, Kennzahlen `zahlen/standort-relief.
 
 ## Nach der Prüfung des Thüringer Jagd- und Stiftungsrechts (20.12.2026)
 
-- Am amtlichen Wortlaut geprüft: Thüringer Jagdgesetz (Stand der Änderung vom 30.12.2025) und Thüringer Stiftungsgesetz (Stand der Änderung vom 2.7.2024).
-- Weiter ungeprüft, weil nur in Verordnungen geregelt: Kirrung und Fütterung, Zuwachsraten und Abschussgliederung, Nachtzieltechnik, Fallenkontrolle (Ausführungsverordnung zum Jagdgesetz, Gesamtausgabe mit Stand 6.7.2026) und die Jagdzeiten im Einzelnen (Jagdzeitenverordnung einschließlich der Änderung von 2026).
-- Offen: Anwendung von § 56 Abs. 1 Nr. 3 ThJG, der auf einen falschen Absatz verweist; Verhältnis von § 8 Abs. 2 ThürStiftG zum Stiftungsrecht des BGB seit 1.7.2023.
-- Bundeswaldgesetz: Stand des Gesetzgebungsverfahrens in der Parlamentsdatenbank nachsehen; Vorentwurf vom November 2023 und gesammelte Verbändestellungnahmen sind frei abrufbar, aber noch nicht ausgewertet.
+- Anwendung von § 56 Abs. 1 Nr. 3 ThJG, der auf einen falschen Absatz verweist.
+- Verhältnis von § 8 Abs. 2 ThürStiftG zum Stiftungsrecht des BGB seit 1.7.2023.
+- Vierte Änderung der Jagdzeitenverordnung: bis 23.12.2026 nur die Anhörung gefunden, keine Verkündung.
 
 ## Nach der Recherche zu den Holzerntekosten (20.12.2026)
 
-- Für das Wirtschaftsmodul: Der bisher angenommene Kostenfaktor 1,166 für die motormanuellen Sätze von 2004 liegt unter allen belegten Reihen; belegt sind 1,52 (Spanne 1,45–1,61) bis 2023 und 1,66 bis 2025. Der Entfernungszuschlag von 10 % je 100 m in der Ebene ist etwa doppelt so hoch wie belegt (rund 4 %). Der Lohnsatz des Tragschleppers hat jetzt eine eigene Kennzahl. Die Umstellung des Moduls steht aus.
-- Noch gesucht: freie deutsche Unternehmerpreistafeln nach Stückmasse; Thüringer Preise für gewöhnliche Harvesterhiebe; Aufteilung Regie und Unternehmer im Thüringer Staatswald; Leistungsentwicklung der Harvester seit 2011; Lohntabellen der Waldarbeiter 2004–2010 und 2013–2019; Umsetzkosten je Fahrt; Zuschläge für Kleinmengen, Käferholz und Entrindung.
-- Kupferstecher in Thüringen: ab 2020 nur als Differenz abgeleitet, Jahreszuordnung 2022–2024 unsicher, im Staatswald nicht aufteilbar.
+- Unternehmerpreistafeln nach Stückmasse; Thüringer Preise für gewöhnliche Harvesterhiebe.
+- Aufteilung Regie und Unternehmer im Thüringer Staatswald; Leistungsentwicklung der Harvester seit 2011.
+- Lohntabellen der Waldarbeiter 2004–2010 und 2013–2019.
+- Umsetzkosten je Fahrt; Zuschläge für Kleinmengen, Käferholz und Entrindung.
+- Kupferstecher in Thüringen: ab 2020 nur als Differenz abgeleitet, Jahreszuordnung 2022–2024 unsicher.
 
 ## Nach der Recherche zu Licht und Buchenverjüngung (20.12.2026)
 
@@ -790,89 +782,60 @@ Bezug: `waldbau/standort-aus-dem-relief.md`, Kennzahlen `zahlen/standort-relief.
 
 ## Nach der zweiten Runde des Faktenchecks (20.12.2026)
 
-- 39 Behauptungen bleiben nicht prüfbar; sie stehen nach Grund gruppiert am Ende des Haupteintrags zum Faktencheck.
-- Vom Faktencheck gemeldete Stellen der Wissensbasis, die nachzuführen sind: Waldzustand („15 % gesund“ ist ein Flächenanteil), Hohe Schrecke (Laufzeit, Summe, Fläche, Zahl der Urwaldreliktarten), Hirschkäfer in der Roten Liste Thüringen, Gassenabstand im Thüringer Staatswald (20 m oder ein Vielfaches), Thüringer Wegedichten, Kosten der Regiejagd, Flächenprämie 2021 und Förderreihe 2015–2024, Steckbrief zur bayerischen Biber-Drucksache, doppelter Steckbrief zur Drucksache 8/2329, Abgleichzeilen in den Einträgen der Praxisstimmen.
-- Nur sekundär belegt und nachzulesen: Mindestherdengröße der früheren Thüringer Herdenschutz-Richtlinie; Finanzierung der Landesforstanstalt nach Drucksache 8/2232.
+- Mindestherdengröße der früheren Thüringer Herdenschutz-Richtlinie: nur sekundär belegt.
+- Nicht einzeln nachgeprüft: ob die Angaben zur Hohen Schrecke und zu den Kosten der Regiejagd außerhalb des Faktenchecks überall nachgeführt sind.
 
 ## Nach der Umstellung des Wirtschaftsmoduls und dem Lichtversuch im Kern (20.12.2026)
 
-- Wirtschaft: Der Reinertrag des Prüfbetriebs liegt mit 15,3 €/ha nur noch knapp im Soll gegen das Testbetriebsnetz und weit unter der Spanne 50–130 €/ha der Wissensbasis; Ursache klären (Erlösseite, Sortierung, Fixkosten mit uneinheitlichem Kostenstand). Fehlende Kennzahlen: Index der vollmechanisierten Ernte 2011–2023, Rückepferd 2023 mit Herleitung, Mehrkosten je 100 m am Hang mit Neigungsklassen, Index 2023–2025 für den Gebirgsharvester.
+- Wirtschaft: Index der vollmechanisierten Ernte 2011–2023; Mehrkosten je 100 m am Hang mit Neigungsklassen; Kostenindex 2023–2025 für den Gebirgsharvester.
 - Kern: Die Lichtfunktion ohne Untergrenze trifft die Verjüngungsziele nur mit einem Kronendach, das heller ist als gemessen, und verfehlt dann zwei bisher bestandene Prüfungen; verworfen. Nächste Kandidaten: Lichtverteilung im Bestand statt Mittelwert; andere Antwort der Verjüngung unter 5 % Licht; ein an Messungen mit Grundfläche angepasster Koeffizient.
 
 ## Nach der dritten Runde der Praxisstimmen (21.12.2026)
 
-- Schieflagen: keine eigene Folge zu Versicherung, Erbe und Generationswechsel; zum Muffelwild keine staatliche Wildbiologie und keine Stimme mit Thüringer Bezug; zum Luchs keine selbst sprechende kritische Jäger- oder Schafhalterstimme; zum Dauerwald weiter keine deutsche forstliche Gegenstimme; ThüringenForst, Waldbesitzerverbände und der Ökologische Jagdverband ohne eigene Sprecher; traditionelle Jagdstimmen schwächer als geplant, weil ein Anbieter den Abruf sperrte (sieben Folgen ausgefallen).
-- Die in Runde 3 gesammelten Behauptungen und Widersprüche zur Wissensbasis sind noch nicht geprüft; die Abgleichzeilen der Einträge sind noch nicht auf den Stand des Faktenchecks gebracht.
-- Der Thüringer Wolf-Managementplan 2025 fehlt in der Wissensbasis.
+- Fehlende Stimmen: Versicherung, Erbe und Generationswechsel; staatliche Wildbiologie und Thüringer Stimmen zum Muffelwild; luchskritische Jäger oder Schafhalter; deutsche forstliche Gegenstimme zum Dauerwald; ThüringenForst, Waldbesitzerverbände und Ökologischer Jagdverband mit eigenen Sprechern.
 
 ## Nach der dritten Runde des Faktenchecks (21.12.2026)
 
-- Erledigt: Die Behauptungen der dritten Runde der Praxisstimmen sind geprüft, die Abgleichzeilen aller Einträge nachgeführt, der Thüringer Wolf-Managementplan 2025 (Stand 15.08.2025) ist eingearbeitet. Er ist kein Managementplan nach § 22d BJagdG; frühere Aussagen dieser Datei zu einem fehlenden Plan betreffen nur diesen.
 - 109 Behauptungen aus drei Runden bleiben nicht prüfbar (Listen im Haupteintrag zum Faktencheck).
-- Noch nachzuführen: Waschbär Thüringen (Peter 2024, Volmer und Müller 2020); Mischungsbelege beim Buchdrucker; Folgebefall nach Schneebruch; Privatwaldanteil 45 % nach Bundeswaldinventur 2022 im Betriebsgrößenvergleich; Wasserstandsanstieg nach Kahlschlag im Moorwald; Kleinprivatwaldanteil im Steckbrief zur Bundeswaldinventur; Nachtjagd nach der geänderten Ausführungsverordnung; Zahl der Thüringer Rudel; drei Faustregeln im Rewilding-Eintrag der Praxisstimmen; Änderung der Pflanzgutförderung zum 1.8.2023.
+- Nicht einzeln nachgeprüft: Folgebefall nach Schneebruch, Mischungsbelege beim Buchdrucker, drei Faustregeln im Rewilding-Eintrag der Praxisstimmen, Änderung der Pflanzgutförderung zum 1.8.2023.
 
 ## Nach der Auswertung von 204 Werken der Beschaffungsliste (21.12.2026)
 
-180 Werke der Beschaffungsliste sind am Original gelesen und eingearbeitet (173 neue Quellensteckbriefe, 212 neue Kennzahlen; zahlreiche Kennzahlen von „Schätzung“ oder Sekundärbeleg auf „belegt“ gehoben oder berichtigt). Nachgetragen sind die Themengruppe Wachstum und Standort (18 Werke, 51 Kennzahlen: Standortindex nach Relief für Fichte, Tanne und Traubeneiche, Feuchte- und Lageindizes, Kaltluftseen, Waldrandklima, Keimung nach Exposition) und Weber 1924. Offen geblieben oder neu entstanden:
-
-- **Weiter zu beschaffen (Liste):** Hoch, Schopf und Weizer 2019 (Buchdrucker); Kautz u. a. 2013 („Sonneneffekt“); Ellenberg, Zeigerwerte; Scherzinger 1996; Glutz von Blotzheim, Bände 10–14; Schall u. a. 2018, Ergänzungsmaterial mit Tab. S1; Kupferschmid 2015; Vera 2000; Kramer-Schadt 2020; Rosenthal 2015; Verwaltungsvorschrift Erholungswege 2012 mit Änderung 2021. Die Anlagen 1–3 der Thüringer Richtlinie Waldumweltmaßnahmen 2024 sind inzwischen gelesen (siehe nächster Abschnitt).
-- **Sanitärhieb-Schwelle:** Die verbreitete „80-%-Schwelle“ steht nicht in der Fachveröffentlichung Stadelmann u. a. 2013; die Modellarbeiten nennen Wirkungen erst ab 80–95 % Räumung. Als Streitstand geführt; für das Ereignismodul ist eine Wirkungskurve statt einer Schwelle zu prüfen.
-- **Griess u. a. 2012:** ist eine Auswertung der Waldzustandserhebung Rheinland-Pfalz, keine Simulation; die über Hlásny u. a. 2019 übernommenen Klimawerte stehen dort nicht. Im Faktencheck berichtigt; weitere Stellen, die Hlásny 2019 dazu zitieren, noch durchsehen.
-- **Für die Module vorgemerkt (Code unverändert):** PHENIPS mit getrennten Schwellen für Schwärmen (60,5 Gradtage) und Befall (140,3 Gradtage); Einzelbaum-Überleben nach Brandl u. a. 2020; Verjüngung mit getrennter Etablierung und lichtabhängigem Überleben; Rissrate, Beutewahl und Verbisswirkung des Wolfs; Erholungszeiten von Rückegassen nach Bodengruppe; Trockenstress-Schwellen der Buche (Umrechnung auf relatives Bodenwasser braucht eine Annahme je Bodenart); Substitutionsfaktor der Holznutzung als Spanne.
-- **Nur teilweise gelesen** (einschlägige Kapitel vollständig, Rest kursorisch; in den Steckbriefen vermerkt): Gossner 2004, Stringer 2016, Heering 1956 (beide Teile), Hlásny 2021, Jenkins 2014, Leverkus 2021, Möller 1921 (Frakturdruck, ausgewählte Seiten), Rautio u. a. 2025, Bossema 1979, Pesendorfer 2016, Gill 1992.
-- **Nicht geprüft:** Rechtskraft der Wisent-Urteile; Seitenangabe Ross u. a. 2023 (nur Vorabfassung gelesen); Lizenzangaben bei Buxton 2018 und da Silva 2014 weichen von der früheren Annahme ab und sind jetzt als urheberrechtlich geschützt geführt.
-- **Nachgetragen:** Dieler 2017, Gasc 2017, Kupferschmid 2019 und 2013, Minasny 2018 und Petriţan 2007 sind gelesen. Neue Streitstände: Sterben der Buchenverjüngung bei wenig Licht (Dickung gegen Urwald, etwa Faktor zehn), Rangfolge der Schattentoleranz von Esche und Bergahorn, Höhe der Verbiss-Grenzwerte (Sättigung schon ab etwa 5–10 % Verbiss). Das Original der Eiberle-Grenzwerte ist weiter ungelesen.
+- Fehlende Werke stehen in der Beschaffungsliste.
+- Sanitärhieb: Wirkungskurve statt Schwelle; Modellarbeiten nennen Wirkung erst ab 80–95 % Räumung.
+- Griess u. a. 2012: weitere Stellen durchsehen, die dazu Hlásny u. a. 2019 zitieren.
+- Für die Module, Stand nicht geprüft: Einzelbaum-Überleben nach Brandl u. a. 2020; Erholungszeiten von Rückegassen; Trockenstress-Schwellen der Buche; Substitutionsfaktor als Spanne.
+- Nur teilweise gelesen: Gossner 2004, Stringer 2016, Heering 1956, Hlásny 2021, Jenkins 2014, Leverkus 2021, Möller 1921, Rautio u. a. 2025, Bossema 1979, Pesendorfer 2016, Gill 1992.
+- Rechtskraft der Wisent-Urteile nicht geprüft.
 
 ## Nach der Auswertung von 14 weiteren Werken (21.12.2026)
 
-Gelesen und eingearbeitet: Bonnot u. a. 2020, Gleich 2008, Müller und Klein 2007, Castro Monzon u. a. 2022, Larrieu u. a. 2012, Großmann u. a. 2023, Meyer u. a. 2022, Schulze u. a. 2022, Klausnitzer 2012, Thüringer Landesprogramm Extremwetter 2024, Richtlinie Waldumweltmaßnahmen 2024 mit Anlagen 1–3, WBW 2019, Müller u. a. 2024, Vollmuth 2021; dazu van Haaften 1974 (Muffelwild des Mittelmeergebiets). 13 neue Quellensteckbriefe, 66 neue Kennzahlen.
-
-- **Berichtigt:** Faktencheck FC-Q01 („Pflanzgut wird zu 100 % bezuschusst“) von „falsch bzw. überholt“ auf „stimmt unter Bedingungen“ (Landesprogramm Extremwetter, nur nach Kalamität, Besitz bis 20 ha, Mischungsvorgaben). Waldumweltmaßnahmen: feste Jahresbeträge statt „bis zu“. Mittelwaldfläche 1883: Vollmuth nennt 895.003 ha; die ihm bei Kamp 2022 zugeschriebenen 790.000 ha stehen dort nicht (Kennzahl jetzt `umstritten`).
-- **Geschlossen:** Herkunft der Empfehlung „10–20 % der Fläche für Habitatbäume“ (Larrieu u. a. 2012, Expertenempfehlung); Stellungnahme des WBW 2019 am Original geprüft; BWI-3-Flächen für Mittel- und Niederwald in Thüringen.
-- **Neue Streitstände:** Flächenanteil der Habitatbaumgruppen in Baden-Württemberg (2,6 % gegen 0,40 %); Buchensterben nach Dürre im Wirtschaftswald gegen Reservat (Meyer u. a. 2022 gegen die Warnung vor aufgelichteten Beständen); Froschlurche als Wirte von Bsal; Holzkäferarten im Hainich (488 gegen 522); Ursache der Krautschichtverarmung im Kalkbuchenwald.
-- **Nur teilweise gelesen:** Vollmuth 2021 (Kapitel zu Waldbau, Flächenentwicklung und Ökonomie vollständig, vegetationskundliche und ideengeschichtliche Kapitel kursorisch; frei zugänglich, daher nicht mehr auf der Beschaffungsliste).
-- **Nicht geprüft:** Zusatzmaterial zu Bonnot u. a. 2020; Bildtabellen 2–27 bei Müller u. a. 2024 nicht zellenweise; drei Zahlen der WBW-Stellungnahme sind dort selbst sekundär; Fehler in Text und Tabellenbeschriftung bei Müller und Klein 2007 (Tabellenwerte verwendet).
-- **Für die Module (Code unverändert):** Tageskurve des Rehs mit Dämmerungsanteil und Wirkung von Störung, Jagdzeit und Luchs; Dürrezuschlag der Buche je nach Bestandesschicht statt pauschal; Flächenanteil der Habitatbaumgruppen als Stellgröße; Landesprogramm Extremwetter als eigenes Förderregime (Kennzahlen `foerderung-th-lp-*` getrennt von der übrigen Thüringer Förderung behandeln); Waldumweltmaßnahmen als Festbeträge; Ausschlagfähigkeit und Kenngrößen des Mittelwalds; weite Toleranzen bei Werten aus dem Testbetriebsnetz.
-- **Weiter zu beschaffen:** Tomiczek und Türcke 2003 (Buch „Das Muffelwild“); zur Klärung der Mittelwaldfläche 1927 wäre Hesmer 1937 nötig (für das Spiel nicht zwingend).
+- Nicht geprüft: Zusatzmaterial zu Bonnot u. a. 2020; Bildtabellen 2–27 bei Müller u. a. 2024; drei Zahlen der Stellungnahme des Beirats von 2019, die dort selbst sekundär sind.
+- Für die Module, Stand nicht geprüft: Tageskurve des Rehs mit Störung; Dürrezuschlag der Buche nach Bestandesschicht; Flächenanteil der Habitatbaumgruppen als Stellgröße; Kenngrößen des Mittelwalds.
+- Fläche des Mittelwalds 1883 und 1927 umstritten.
 
 ## Nach der Nacharbeit früher ausgewerteter Werke (21.12.2026)
 
-Eine Bestandsprüfung hat neun Werke gefunden, die nicht oder nur in Teilen ausgewertet waren; sie sind nachgearbeitet (4 neue Quellensteckbriefe, ein neuer Eintrag `geodaten/naturraum-steckbriefe-thueringen.md`, 150 neue Kennzahlen).
-
-- **Neu ausgewertet:** Hiekel u. a. 2004 (alle 45 Naturräume; Geologie und Gewässer kursorisch), Berichtsdaten des Nationalen FFH-Berichts 2019 für die Wald-Lebensraumtypen (Thüringer Typen vollständig, übrige kursorisch, Bildseiten nicht), Landeswaldprogramm Thüringen 2006, Merkblatt Naturverjüngung (Fassungen 2021 und 2025), DQS-Kontrollstichprobe 2004, Waldentwicklungstypen ForstBW 2014 (als Vergleichsvorgabe aus Baden-Württemberg), Waldumbaukonzepte der Länder (Wissenschaftliche Dienste 2019), Rote Liste Fische und Rundmäuler 2021.
-- **Berichtigt:** Laubholz-Mindestanteil bei geförderter Naturverjüngung 30 % → 40 % (Fassung 2025); Naturraum 7.4 nicht „überwiegend Landwirtschaft“; eine Fundstelle der Naturraum-Kennzahlen; Fachanweisung Waldbau benannt.
-- **Neue Streitstände:** Trends einzelner Wald-Lebensraumtypen im FFH-Bericht 2019 gegen 2025 (9160, 9170, 91E0, 91F0, 9410); Klimareihe 1961–1990 bei Hiekel gegen 1991–2020; Waldanteil im Landeswaldprogramm (35 % gegen 33 %).
-- **Weiter zu beschaffen:** das FFH-Handbuch (Teilband Wälder) selbst; Aktionsplan Wald 2030ff (Thüringen).
+- FFH-Handbuch (Teilband Wälder) und Aktionsplan Wald 2030ff: auf der Beschaffungsliste.
+- Streitstände: Trends einzelner Wald-Lebensraumtypen 2019 gegen 2025 (9160, 9170, 91E0, 91F0, 9410); Waldanteil im Landeswaldprogramm (35 gegen 33 %).
 
 ## Nach der vierten Runde der Praxisstimmen (21.12.2026)
 
-45 weitere Videos ausgewertet (gesamt 250 Beiträge), 45 Quellensteckbriefe; vier Einträge der Praxisstimmen ergänzt (Wolf und Luchs, Borkenkäfer und Waldschutz, Forstunternehmer und Holzernte, Holzmarkt und Waldbesitz). Zwei Steckbriefe betreffen Aufnahmen, die schon in anderer Fassung ausgewertet waren; sie sind als Dubletten vermerkt und werden nicht doppelt gezählt.
-
-- **Noch nicht geprüft:** 88 neue Behauptungen (77 ausdrücklich so gekennzeichnet); die Bilanz des Faktenchecks umfasst weiter nur die Runden 1–3. Darunter zwei Widersprüche zur Wissensbasis: Waldpreise von 1–4 €/m² (Thüringer Median 0,55 €/m²) und „50–100 Käfer töten eine Fichte“ (Wissensbasis: wenige hundert).
-- **Nicht ausgewertet:** zehn der 55 ausgewählten Videos, darunter der ganze Themenblock Wasserrückhalt (fünf Videos), dazu Beiträge zu Jagd, 3D-Forsteinrichtung und CO2.
-- **Lücken der Stimmen:** weiterhin keine luchskritische Stimme aus Thüringen; ThüringenForst spricht in keinem der neuen Videos selbst.
-- **Unsicher:** viele Sprechernamen sind aus automatischen Untertiteln erkannt und in den Steckbriefen als unsicher markiert; in einem Video fehlen etwa 30 Sekunden einer Stellungnahme.
+- Weiter keine luchskritische Stimme aus Thüringen; ThüringenForst spricht in keinem Video selbst.
+- Viele Sprechernamen sind unsicher erkannt und so markiert.
 
 ## Nach dem Zu-Ende-Lesen teilweise ausgewerteter Werke (21.12.2026)
 
-17 Werke nachgelesen, davon 11 jetzt vollständig; 36 neue Kennzahlen. Der Holzmarkt-Block der Praxisstimmen ist vollständig neu ausgewertet (36 statt 24 Behauptungen, mehrere Zuordnungen berichtigt).
-
-- **Berichtigt:** Flugstrecken des Eichelhähers (Mittel 263 m, Median 200 m; der frühere Wert galt für eine andere Häherart); Einordnung der Dichte von 200 Weibchen/m² beim Buchdrucker (Grenze zwischen Begrenzung durch Käferzahl und durch Brutraum, keine Schwelle der Massenvermehrung); Lebensraumtyp 91G0 in Thüringen amtlich nicht geführt.
-- **Weiter teilweise gelesen:** Goßner 2004, Rautio u. a. 2025, Vollmuth 2021 (jeweils die nicht einschlägigen Kapitel).
-- **Weiter zu beschaffen:** die Anhänge mit den Koeffizienten zu Hülsmann u. a. 2018 und Holzwarth u. a. 2013 (auf den Verlagsseiten nicht automatisch abrufbar); Thüringer Richtlinie Waldumweltmaßnahmen in der Fassung 2025.
-- **Nicht geprüft:** Aussage „seit 2026 keine Erstanträge für Waldumweltmaßnahmen“ im Fördereintrag; Thrippleton u. a. 2021 (frei zugänglicher Vergleich von Mortalitätsalgorithmen) ist noch nicht ausgewertet.
-- **Lücken:** freiwilliger Landtausch (§§ 103a ff. FlurbG); Deckung von Waldflächen durch eine Privathaftpflicht.
-- **Für die Module (Code unverändert):** Buchenprachtkäfer (Tagesgrade, Abwehr der Buche als Hauptsterblichkeit), Räumung und Brandgefahr, Hähersaat nur bei heimischen Eichen, Dauerwald (Fällschäden, Keimlingssterblichkeit, Erntekostenaufschlag), Mortalität je Art nur mit Modellform, Koeffizienten fehlen (Ausweg: eigene Schätzung aus frei lizenzierten Kalibrierdaten).
+- Thrippleton u. a. 2021 (freier Vergleich von Mortalitätsalgorithmen) ist nicht ausgewertet.
+- Koeffizienten zu Hülsmann u. a. 2018 und Holzwarth u. a. 2013 sowie die Richtlinie Waldumweltmaßnahmen 2025: auf der Beschaffungsliste.
+- Förderung und Verbreitung des freiwilligen Landtauschs in Thüringen.
 
 ## Nach der vierten Runde des Faktenchecks (21.12.2026)
 
-99 Behauptungen geprüft (10 stimmen, 57 unter Bedingungen, 5 umstritten, 7 falsch oder überholt, 20 nicht prüfbar), dazu 17 Dubletten; über alle Runden 626. 53 neue Quellensteckbriefe, 54 Kennzahlen.
-
-- **Waldpreise:** Die in Videos genannten 1–4 €/m² beschreiben süddeutsche Verhältnisse (Bayern 2015–2024 im Durchschnitt 2,50–3,44 €/m², eigene Rechnung aus Geld- und Flächenumsatz) und widersprechen dem Thüringer Median von 0,55 €/m² nicht. Offen: amtliche Auswertung der Preise nach Flächengröße.
-- **Buchdrucker:** „50–100 Käfer töten eine Fichte“ ist für vitale Fichten falsch; der Erstangriff braucht etwa 200 Käfer und mehr. Offen: bezifferte Schwelle unter Trockenstress; die Originalarbeit dazu steht auf der Beschaffungsliste.
-- **Nachgetragen (21.12.2026):** Die Urteile zum Holzmarkt-Block sind eingetragen, zwölf weitere Behauptungen geprüft (Runde 4 damit 111, alle Runden 638). Ein Urteil geändert: Kiefernrundholz „rund 30 % teurer als 2022“ ist nicht prüfbar (vorher: stimmt unter Bedingungen). Offen: Monatswerte des Kiefernindex, Thüringer Förderung des freiwilligen Landtauschs, Holzverkauf als privates Risiko in der Haftpflicht. Zwei Steckbriefe zur selben Ausgabe des bayerischen Holzmarktberichts sind zusammenzuführen.
-- **Gemeldet, nicht geprüft:** Seitenangabe zu −16 % Fichte im Eintrag zur Bundeswaldinventur (vermutlich S. 34 statt 42–43); Seitenangabe der Befallsmerkmale in einem Steckbrief (S. 10 statt 9).
-- **Nicht prüfbar:** 20 Fälle (unveröffentlichte Betriebsunterlagen, fehlende Statistik, nicht frei lesbare Studien); Liste im Haupteintrag des Faktenchecks.
+- Amtliche Auswertung der Waldpreise nach Flächengröße.
+- Schwelle des Buchdruckerangriffs unter Trockenstress.
+- Monatswerte des Kiefernindex; Holzverkauf als privates Risiko in der Haftpflicht.
+- Nicht geprüft: Seitenangabe zu −16 % Fichte in der Bundeswaldinventur (S. 34 oder 42–43); Seitenangabe der Befallsmerkmale in einem Steckbrief (S. 10 oder 9); zwei Steckbriefe zur selben Ausgabe des bayerischen Holzmarktberichts.
 
 ## Nach der Recherche zum Wasserrückhalt im Wald (21.12.2026)
 
@@ -937,31 +900,22 @@ Neuer Eintrag `wild-jagd/wildkameras.md` (Leistung, Dichteschätzung, Praxis, Ko
 
 ## Nach der Recherche zu vier Betriebsthemen (21.12.2026)
 
-Vier Einträge (Rechtsschutz und Streitkosten; Feinerschließungsrichtlinien im Ländervergleich; Fallzahlen zu Walddelikten; Weihnachtsbäume und Schmuckreisig), 190 Kennzahlen, 41 Quellen.
-
-- **Berichtigt:** Seitenangabe zur Thüringer Dienstordnung Waldbau (S. 13 statt 12).
-- **Noch nachzutragen:** die Plantagenregel aus § 2 ThürWaldG in den Steckbriefen des Waldgesetzes und im Eintrag zum Bundeswaldgesetz; Herkunft der 40 cm Gleistiefe im Faktencheck (Leitfaden von 2022, nicht Landesrichtlinie).
-- **Nicht belegt:** Prämien für Einzelverträge der Waldversicherung und die Versicherungsdichte in Deutschland; Fallzahlen zum Holzdiebstahl (die Kriminalstatistik hat keinen Schlüssel dafür); eine vollständige Deckungsbeitragsrechnung für Weihnachtsbäume; Wirkung von Ortungsgeräten im Holzpolter.
-- **Eigene Rechnung (Schätzung):** Prozesskosten erster Instanz; Erlös je Hektar Weihnachtsbaumkultur vor Kosten.
-- **Für Thüringen ungeregelt:** Gassenbreite, Spurtiefe und Bodenschutz nach Substrat in der Feinerschließung.
+- Prämien für Einzelverträge der Waldversicherung und Versicherungsdichte.
+- Fallzahlen zum Holzdiebstahl (die Kriminalstatistik hat keinen Schlüssel dafür); Wirkung von Ortungsgeräten im Holzpolter.
+- Vollständige Deckungsbeitragsrechnung für Weihnachtsbäume.
+- Für Thüringen ungeregelt: Gassenbreite, Spurtiefe und Bodenschutz nach Substrat.
 
 ## Nach der Recherche zu Bauwerken und Anlagen im Revier (21.12.2026)
 
-Ein Katalog mit 36 Objekten (jagdliche Einrichtungen, Wege und Erschließung, Betriebsgebäude, Erholung, Naturschutz), 66 Kennzahlen, 66 Quellen.
-
-- **Berichtigt:** Hochsitze brauchen nach § 36 des Thüringer Jagdgesetzes die schriftliche Einwilligung des Grundeigentümers (bisher: keine Regel bekannt); der Wortlaut ist an einer Lesefassung geprüft, der Abgleich mit der amtlichen Fassung steht aus. Nutzungsdauer von Kanzeln jetzt belegt (steuerlich 5 bzw. 10 Jahre, in der Praxis 6–12). Bauordnung: „Grundfläche“ statt „Brutto-Grundfläche“.
-- **Widersprüche, nicht aufgelöst:** Länge des Wegenetzes von ThüringenForst (rund 5.000 km gegenüber 11.100 km) und jährlich gepflegte Strecke; Neubaupreis eines Forstwegs (30 €/m gegenüber 60–109 €/m); Lebensdauer einer Holzbrücke (10 Jahre steuerlich gegenüber 30–60 Jahren); Mindestmaße des Drahtschutzes gegen Biber; Annahme von Horstplattformen durch den Schwarzstorch.
-- **Nicht belegt:** Bauzeiten fast aller Objekte; Stückpreise und Lebensdauer der Erholungsausstattung (Bank, Schutzhütte, Infotafel, Wegweiser); Brücken und Durchlässe nach Größe; Biber-Dammdrainage; deutsche Werte für Schussschneisen und Pirschwege; Kühlzelle.
-- **Zu beachten:** Lebensdauern sind amtliche Rechenwerte, keine Messungen. Viele Preise sind Hersteller- oder Listenpreise mit altem Preisstand und so gekennzeichnet.
+- Widersprüche: Neubaupreis eines Forstwegs (30 gegen 60–109 €/m); Lebensdauer einer Holzbrücke; Mindestmaße des Drahtschutzes gegen Biber; Annahme von Horstplattformen durch den Schwarzstorch.
+- Abgrenzung der Angaben zum Wegenetz von ThüringenForst (5.000 oder 11.100 km).
+- Nicht belegt: Bauzeiten fast aller Objekte; Preise und Lebensdauer der Erholungsausstattung; Brücken und Durchlässe nach Größe; Biber-Dammdrainage; Schussschneisen und Pirschwege; Kühlzelle.
+- Abgleich von § 36 ThJG (Einwilligung für Hochsitze) mit der amtlichen Fassung.
 
 ## Nach der Recherche zum Jahreslauf (21.12.2026)
 
-Ein Eintrag zu Arbeiten und Fristen im Jahreslauf, eine Kalendertabelle mit 112 Zeilen nach Höhenstufe und 52 weitere Kennzahlen. Die Angaben zu Vegetationsperiode, Frost, Schnee und Schwärmbeginn sind eine eigene Auswertung der Tageswerte von elf Thüringer Wetterstationen.
-
-- **Berichtigt (18 Stellen):** unter anderem die Horstschutzregel für den Schwarzstorch (§ 20 ThürNatG, 300 m vom 15.2. bis 31.8.), die genaue Reichweite des Schnittverbots nach § 39 Abs. 5 BNatSchG, die Thüringer Abweichungen bei den Jagdzeiten, Förderstichtage, Ästungszeiten und Pflanzzeiten.
-- **Widersprüche, nicht aufgelöst:** Beanstandung des Betriebsplans („kann“ oder „muss“, § 20 Abs. 4 ThürWaldG); Laufzeit des Waldbrandgefahrenindex; Leistungswerte je Person und je Maschine unter derselben Einheit; Startwert des Dauerwald-Turnus; Spanne beim Hecken-Stockhieb.
-- **Nicht belegt:** Mahdtermine im KULAP; Folgen der einzelnen Waldbrandstufen; befahrbare Tage und Tauwettersperren; Zeitbedarf für Kulturpflege, Zaunkontrolle und Inventur; Wartezeit auf Unternehmer nach Kalamität; Auszahlungsdauer der Förderung; Setz- und Brunftzeiten in Thüringen nach Höhenlage.
-- **Zu beachten:** Der Schwärmbeginn ist mit vereinfachten Schwellen gerechnet; die Verschiebung des letzten Frosts ist nicht auf Signifikanz geprüft.
+- Widersprüche: Laufzeit des Waldbrandgefahrenindex; Leistungswerte je Person und je Maschine unter derselben Einheit; Startwert des Dauerwald-Turnus; Spanne beim Hecken-Stockhieb.
+- Nicht belegt: Mahdtermine im KULAP; Folgen der Waldbrandstufen; befahrbare Tage und Tauwettersperren; Zeitbedarf für Kulturpflege, Zaunkontrolle und Inventur; Wartezeit auf Unternehmer nach Kalamität; Auszahlungsdauer der Förderung; Setz- und Brunftzeiten nach Höhenlage.
 
 ## Nach der Recherche zu Weidetieren (21.12.2026)
 
@@ -992,11 +946,8 @@ Zwei neue Einträge (Wirkung der Prädatorenbejagung; Rebhuhn und Fasan), 13 erg
 
 ## Nach dem Nachtrag zu den Praxisstimmen (21.12.2026, abends)
 
-Zehn weitere Videos ausgewertet (260 insgesamt): fünf zum Wasserrückhalt, je eines zu Jagdschein für Waldbesitzer, Forsteinrichtung mit Drohne, Borkenkäfer und Nationalpark, CO2-Honorierung und Großprivatwald.
-
-- **Noch zu prüfen:** Alle neuen Behauptungen sind als „noch nicht geprüft“ vermerkt (Wasser 32–39, Borkenkäfer 53–55, Jagd 103–106, Kleinprivatwald 13–15, Holzmarkt 63–69).
-- **Zu beachten:** Bei mehreren Sprechern ist der Name unsicher erkannt; Sender und Erstausstrahlung einer Reportage sind unbekannt. Die Stimmen zum Wasserrückhalt kommen fast nur von staatlichen Stellen aus Baden-Württemberg und Rheinland-Pfalz; Thüringer Stimmen fehlen.
-- **Widerspruch:** Die Aussage eines Beitrags, der Lübecker Stadtwald arbeite mit Gewinn, widerspricht dem Landesrechnungshof.
+- Thüringer Stimmen zum Wasserrückhalt fehlen.
+- Sender und Erstausstrahlung einer Reportage sind unbekannt; mehrere Sprechernamen unsicher.
 
 ## Nach der Recherche zum Tageswetter (21.12.2026)
 
@@ -1018,12 +969,9 @@ Vier Einträge (Jagdaufwand und Erfolg; Organisation und Zahlen der Bewegungsjag
 
 ## Nach der Recherche zu Besuchern im Wald (21.12.2026)
 
-Zwei Einträge (Besucherzahlen und Wirkung; Besucherlenkung), 91 Kennzahlen, 60 Quellen.
-
-- **Berichtigt:** Die 7 % gestörter Waldbesucher beziehen sich auf Störung durch irgendetwas; durch die jeweils andere Nutzergruppe fühlten sich nur 2,6–2,7 % gestört. Autorenzeile eines Steckbriefs korrigiert; Brandursachen in Thüringen um die Bundesstatistik 2025 ergänzt.
-- **Zu beachten:** Für Thüringen gibt es kaum Zählungen (Hainich nur 2007 und 2008, Rennsteig keine veröffentlichte Sommerzählung). Wie die Besucherzahl je Wegabschnitt mit der Entfernung zum Parkplatz abnimmt, ist eine Annahme. Der Anteil der Besucher an den Brandursachen ist eine eigene Rechnung aus den Bundesübersichten.
-- **Zu prüfen:** Vorname der Erstautorin eines Steckbriefs zur bayerischen Bevölkerungsbefragung.
-- **Nicht belegt:** Fluchtdistanz des Rehs in Mitteleuropa; ein direkter Nachweis, dass Erholung den Verbiss erhöht; Zahl wilder Trails und Sanierungskosten; Müll je km Weg; Wirkung von Parkgebühren; Thüringer Gebühren für Veranstaltungsgenehmigungen und Entgelte für Mountainbike-Strecken.
+- Thüringer Zählungen fehlen weitgehend (Hainich nur 2007 und 2008); die Abnahme der Besucher mit der Entfernung zum Parkplatz ist eine Annahme.
+- Vorname der Erstautorin eines Steckbriefs zur bayerischen Bevölkerungsbefragung.
+- Nicht belegt: Fluchtdistanz des Rehs in Mitteleuropa; Nachweis, dass Erholung den Verbiss erhöht; Zahl wilder Trails und Sanierungskosten; Müll je km Weg; Wirkung von Parkgebühren; Thüringer Gebühren für Veranstaltungen und Entgelte für Mountainbike-Strecken.
 
 ## Nach der Recherche zu Raumnutzung und Bewegung des Wilds (21.12.2026)
 
@@ -1036,11 +984,9 @@ Ein Eintrag mit Kennwerten je Art und einem Vorschlag für ein Bewegungsmodell, 
 
 ## Nach dem Umbau der Module Wirtschaft und Wild (22.12.2026)
 
-- **Erledigt:** Stockverkauf als Absatzweg; Zaun und Einzelschutz je Laufmeter bzw. Stück; Landesprogramm Extremwetter als eigenes Regime; Streifgebiete des Schalenwilds nach einheitlicher Methode; Wolf und Luchs als wählbare Annahme.
-- **Reinertrag des Prüfbetriebs:** steigt mit Stockverkauf von 15,3 auf 23,0 €/ha und bleibt unter der Spanne ganzer Betriebe, weil der Prüfbetrieb keine sonstigen Erträge (Jagd, Nebennutzungen) führt. Offen: Verteilung des Stockverkaufs auf Hiebsarten, veröffentlichte Stockpreise.
-- **Offen in der Wissensbasis:** Spanne der Kennzahl `wi-streifgebiet-reh-sommer` (137 ha ist ein Kerngebiet, keine Untergrenze); Dachs: Thüringer Strecke mit den Werten des Eintrags nicht nachhaltig, Widerspruch im Eintrag vermerken; Ortsfaktor Feldkante (0,49 je Stunde gegen 0,43 je Ansitz); mehrere Werte, die nur in Anmerkungen stehen, als eigene Kennzahlen anlegen; Aussage „keine Erstanträge für Waldumweltmaßnahmen seit 2026“ weiter ungeprüft.
+- Wirtschaft: Verteilung des Stockverkaufs auf Hiebsarten; Preis eines rotwildsicheren Zauns; Index je Erntefestmeter für Gebirgsharvester und Pferd.
+- **Offen in der Wissensbasis:** Spanne der Kennzahl `wi-streifgebiet-reh-sommer` (137 ha ist ein Kerngebiet, keine Untergrenze); Dachs: Thüringer Strecke mit den Werten des Eintrags nicht nachhaltig, Widerspruch im Eintrag vermerken; Ortsfaktor Feldkante (0,49 je Stunde gegen 0,43 je Ansitz); mehrere Werte, die nur in Anmerkungen stehen, als eigene Kennzahlen anlegen.
 - **Offen im Wildmodul:** Verbisschancen nach Höhenklassen, Steilanstieg über 20 Rehen/km², Schnee und Äserhöhe, Referenzdichten für Dam- und Muffelwild; Ansitzerfolg nur gegen eigene Eichwerte geprüft; Weisergatter (sonstiges Laub) und Tanne ohne Zaun als bekannte Abweichungen.
-- **Fehlende Kostenwerte:** rotwildsicherer Zaun, Index je Erntefestmeter für Gebirgsharvester und Pferd.
 
 ## Nach dem Umbau der Module Kern, Betrieb, Gelände und Ereignisse (22.12.2026)
 
