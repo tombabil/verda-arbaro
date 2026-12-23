@@ -28,3 +28,7 @@ Frage, ob die Rechtsform eines Forstbetriebs Gewerbesteuer auslöst.
 ## Grenzen
 
 Kürzungen (§ 9 GewStG, etwa für Grundbesitz), Freibeträge und Befreiungen (§ 3 GewStG) nicht gelesen; die tatsächliche Belastung einer Forst-GmbH ist daher nicht beziffert. Gewerblich geprägte Personengesellschaften (§ 15 Abs. 3 EStG) nicht geprüft.
+
+## Ergänzung (23.12.2026, am Wortlaut gelesen)
+
+- § 3 Nr. 6: Gemeinnützige Körperschaften sind befreit; ein wirtschaftlicher Geschäftsbetrieb ist insoweit steuerpflichtig, ausgenommen Land- und Forstwirtschaft.
