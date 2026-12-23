@@ -2,7 +2,7 @@
 // Copyright (C) 2026 Tom Bombadil
 //
 // Stand 10 (22.12.2026): Beitrag zur landwirtschaftlichen Berufsgenossenschaft nach der Satzungsformel (5–100 ha),
-// Spielannahme über 100 ha, Grundbeitrag über 87,5 BER; Personalkosten großer Betriebe aus dem Testbetriebsnetz
+// Nutzungssatz über 100 ha (23.12.2026), Grundbeitrag über 87,5 BER; Personalkosten großer Betriebe aus dem Testbetriebsnetz
 // (Kennzahldatei betrieb-organisation.json zusätzlich geladen).
 
 import { test } from 'node:test';
@@ -35,7 +35,7 @@ test('SVLFG: Formel schließt bei 5 ha stetig an den Satz bis 5 ha an und bleibt
   }
   assert.equal(W.svlfgBer(z, 50).bereich, 'formel');
   assert.equal(W.svlfgBer(z, 1000).bereich, 'ueber-100ha');
-  nah(W.svlfgBer(z, 1600).ber, 1600 * lo, 1e-9, '1.600 ha: Untergrenze der Spanne');
+  nah(W.svlfgBer(z, 1600).ber, 1.6 * W.svlfgBer(z, 1000).ber, 1e-9, '1.600 ha: Satz je ha wie bei 1.000 ha (nhb-svlfg-degression-ende)');
 });
 
 test('SVLFG: Beitragsbeispiele der Wissensbasis (1, 10, 50 ha) und Tabelle des Eintrags (3, 5, 20 ha) auf 1 € genau', () => {

@@ -131,11 +131,13 @@ test('Erlöse: Preise aus Parametersatz bzw. Kennzahl, Preisfaktor wirkt linear'
   assert.equal(a.preisjahr, 2024);
 });
 
-test('Harvesterkosten fallen mit der Stückmasse; Verfahrenswahl nach Gelände', () => {
+test('Harvesterkosten fallen mit der Stückmasse bis zum Satz des Starkholzverfahrens; Verfahrenswahl nach Gelände', () => {
   let alt = Infinity;
+  const boden = W.fvaSatz(z, 'erntekosten-fva-koenigsbronner-harvester'); // Untergrenze sa-harvester-untergrenze (23.12.2026)
   for (const sv of [0.13, 0.2, 0.31, 0.47, 0.77, 1.2]) {
     const k = W.harvesterkosten(z, sv).satz;
-    assert.ok(k < alt);
+    assert.ok(k < alt || k === boden);
+    assert.ok(k >= boden);
     alt = k;
   }
   // Tafelwert 0,47 Fm (18,17 €/Fm) + 20 % Unternehmergewinn, mal Preisanpassung auf heute

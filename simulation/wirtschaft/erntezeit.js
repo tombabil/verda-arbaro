@@ -2,25 +2,14 @@
 // Copyright (C) 2026 Tom Bombadil
 //
 // Arbeitszeit eines Hiebs. Mit Zusatzmodul „erntezeit“ (HeProMo der WSL) aus dessen Zeitmodellen, ohne aus den
-// Leistungszahlen der Wissensbasis (Bayern, Baden-Württemberg). Verfahren, für die es keine Zahl gibt, werden als Menge
+// Zeiten der Wissensbasis nach Stückmasse (sa-maschinenleistung, sa-motormanuell-zeitkosten). Verfahren, für die es keine Zahl gibt, werden als Menge
 // ohne Zeit ausgewiesen, nicht geschätzt. Die Erntekosten des Moduls (kosten.js) bleiben davon unberührt; kostenVergleich
 // ist nur eine Auskunft.
 
 import { artInfo, summen } from './sortierung.js';
-import { waehleVerfahren, harvesterPreisanpassung } from './kosten.js';
+import { waehleVerfahren, harvesterPreisanpassung, maschinenzeit, motormanuellzeit, schlepperzeit } from './kosten.js';
 
 const NADEL = 'nadel';
-
-/** Stützstellen linear, an den Rändern konstant. */
-function linear(punkte, x) {
-  if (x <= punkte[0][0]) return punkte[0][1];
-  for (let i = 1; i < punkte.length; i++) {
-    const [x0, y0] = punkte[i - 1];
-    const [x1, y1] = punkte[i];
-    if (x <= x1) return y0 + ((x - x0) / (x1 - x0)) * (y1 - y0);
-  }
-  return punkte[punkte.length - 1][1];
-}
 
 /** Stundensätze (€/h) für den Kostenvergleich mit den Zeiten des Zusatzmoduls (sa-erntezeit). */
 export function erntezeitSaetze(zahlen) {
@@ -65,20 +54,19 @@ function mitZusatz(zahlen, mod, v, e, gelaende, menge, flaeche, a) {
   return null;
 }
 
-/** Arbeitsgänge eines Baums aus den Leistungszahlen der Wissensbasis. */
+/** Arbeitsgänge eines Baums aus den Zeiten der Wissensbasis. */
 function ausTafel(zahlen, v, e, a) {
   if (v === 'harvester') {
-    const tafel = (m) => ['0-13', '0-31', '0-47', '0-77', '1-2'].map((k) => [Number(k.replace('-', '.')), zahlen.wert(`ve-hf-leistung-${m}-sv-${k}`)]);
     const gang = (m) => {
-      const h = 1 / linear(tafel(m), e.stueckmasse);
+      const h = maschinenzeit(zahlen, m, e.stueckmasse);
       return { gang: m, stunden: h * a.lohnstunden_je_mas[m], maschinen: { [m]: h }, kosten: null };
     };
     return [gang('harvester'), gang('forwarder')];
   }
   if (v === 'motormanuell') {
-    const h = 1 / linear([15, 20, 25, 30, 35].map((d) => [d, zahlen.wert(`ve-mm-leistung-schlepper-bhd-${d}`)]), e.bhd);
+    const h = schlepperzeit(zahlen, e.bhd);
     return [
-      { gang: 'motormanuell', stunden: 1 / zahlen.wert('ve-mm-leistung-aufarbeitung-hgt'), maschinen: {}, kosten: null },
+      { gang: 'motormanuell', stunden: motormanuellzeit(zahlen, e.art, e.stueckmasse), maschinen: {}, kosten: null },
       { gang: 'schlepper', stunden: h, maschinen: { schlepper: h }, kosten: null },
     ];
   }
@@ -121,6 +109,12 @@ export function erntezeitHieb(sortiert, { zahlen, verfahren = null, gelaende = {
   }
   if (out.menge > 0) out.jeFm = out.stunden / out.menge;
   else out.kostenVergleich = null;
+  if (liste.some(({ e, v, vk }) => vk > 0 && v === 'motormanuell' && artInfo(zahlen, e.art).gruppe !== NADEL && e.bhd <= 35)) {
+    out.hinweise.push('Beim Laubholz bis 35 cm Durchmesser gehen die Belege weit auseinander: Fällen und Aufarbeiten dauern dort je nach Erhebung zwischen 0,1 und 0,9 Stunden je Festmeter.');
+  }
+  if (liste.some(({ e, v, vk }) => vk > 0 && v === 'harvester' && e.bhd < 20)) {
+    out.hinweise.push('In schwachem Holz kann der Harvester deutlich länger brauchen; ein gemessener Hieb im Thüringer Schiefergebirge brauchte zwei Drittel mehr als das Zeitmodell HeProMo.');
+  }
   if (mod) out.hinweise.push('Richtwerte aus deutschen und Schweizer Betrieben, nicht aus Thüringen; dein Hieb kann deutlich davon abweichen.');
   for (const [v, j] of Object.entries(out.jeVerfahren)) if (!j.zeit) out.hinweise.push(`Für das Verfahren ${v} liegt keine Zeitangabe vor.`);
   return out;

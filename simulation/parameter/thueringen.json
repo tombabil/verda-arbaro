@@ -10119,27 +10119,27 @@
         },
         {
           "schluessel": "alterswertfaktor_fichte_u100_a60",
-          "wert": 0.591,
+          "wert": 0.676,
           "einheit": "Faktor (0–1)",
-          "bezugsjahr": 1999,
-          "kennzahl": "kauf-alterswertfaktor-fichte-u100-a60",
-          "quelle": "smul-2000-waldwertr-sachsen",
+          "bezugsjahr": 2019,
+          "kennzahl": "nhb-awf2019-fichte-u100-a60",
+          "quelle": "nds-landesforsten-2019-alterswertfaktoren",
           "status": "belegt",
           "guete": "B",
-          "alternativen": ["kauf-alterswertfaktor-fichte-u100-a40"],
-          "hinweis": ""
+          "alternativen": ["nhb-awf2019-fichte-u100-a40", "kauf-alterswertfaktor-fichte-u100-a60"],
+          "hinweis": "Fassung ab 01.04.2019; die Reihe von 1999 (0,591) ist überholt und steht nur als Alternative."
         },
         {
           "schluessel": "alterswertfaktor_buche_u140_a80",
-          "wert": 0.642,
+          "wert": 0.717,
           "einheit": "Faktor (0–1)",
-          "bezugsjahr": 1999,
-          "kennzahl": "kauf-alterswertfaktor-buche-u140-a80",
-          "quelle": "smul-2000-waldwertr-sachsen",
+          "bezugsjahr": 2019,
+          "kennzahl": "nhb-awf2019-buche-u140-a80",
+          "quelle": "nds-landesforsten-2019-alterswertfaktoren",
           "status": "belegt",
           "guete": "B",
-          "alternativen": [],
-          "hinweis": ""
+          "alternativen": ["kauf-alterswertfaktor-buche-u140-a80"],
+          "hinweis": "Fassung ab 01.04.2019; die Reihe von 1999 (0,642) ist überholt und steht nur als Alternative."
         },
         {
           "schluessel": "zinssatz_waldbewertung",

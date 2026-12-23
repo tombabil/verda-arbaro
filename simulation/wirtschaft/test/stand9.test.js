@@ -69,12 +69,14 @@ test('Jagdeinrichtungen: Preis je Bauart aus der Kennzahl, Spanne, Preisstand, N
   assert.throws(() => W.jagdkosten(z, { art: 'einrichtung', typ: 'kanzel', stueck: -1 }), /ab 0/);
 });
 
-test('Kirrung: Futter = Anzahl × Jahreswert × Tage/365, Spanne 60–113 € je Kirrung und Jahr', () => {
+test('Kirrung: Futter = Anzahl × Jahreswert × 81/365 kg × Tage/365; oben die volle Tageshöchstmenge (113 €)', () => {
+  // 23.12.2026: übliche Menge 81 kg je Kirrung und Jahr (nhb-kirrmenge-je-kirrung) statt 365 kg
+  const m = z.wert('nhb-kirrmenge-je-kirrung') / 365;
   const r = W.jagdkosten(z, { art: 'kirrung', anzahl: 2 });
-  assert.ok(nah(r.betrag, 2 * 86.5));
-  assert.deepEqual(r.spanne, [120, 226]);
+  assert.ok(nah(r.betrag, 2 * 86.5 * m));
+  assert.ok(nah(r.spanne[0], 120 * m) && nah(r.spanne[1], 226));
   const halb = W.jagdkosten(z, { art: 'kirrung', anzahl: 1, tage: 73 });
-  assert.ok(nah(halb.betrag, 86.5 / 5));
+  assert.ok(nah(halb.betrag, (86.5 * m) / 5));
   assert.equal(W.jagdkosten(z, { art: 'kirrung', anzahl: 0 }).betrag, 0);
   assert.ok(r.kennungen.includes('sa-jagdkosten-kirrung-tage'));
 });

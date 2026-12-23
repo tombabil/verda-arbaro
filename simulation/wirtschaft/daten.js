@@ -46,6 +46,12 @@ import gesellschaftsjagdOrganisation from '../../wissen/zahlen/gesellschaftsjagd
 import treibjagdNiederwild from '../../wissen/zahlen/treibjagd-niederwild.json' with { type: 'json' };
 // Stand 10: Personalkosten großer Betriebe (Testbetriebsnetz, Präfix bt-; personalkosten() in kosten.js)
 import betriebOrganisation from '../../wissen/zahlen/betrieb-organisation.json' with { type: 'json' };
+// 23.12.2026: Nachrecherche Holz und Betriebswirtschaft (Präfixe nh-, nhb-, nhv-): Erntezeiten und -kosten, Beitragsformel,
+// Grundsteuer für Nichtwald, Alterswertfaktoren 2019, Weichlaubholz
+import nachrechercheErnte from '../../wissen/zahlen/nachrecherche-holz-ernte.json' with { type: 'json' };
+import nachrechercheBetrieb from '../../wissen/zahlen/nachrecherche-holz-betrieb.json' with { type: 'json' };
+import nachrechercheBewertung from '../../wissen/zahlen/nachrecherche-holz-bewertung.json' with { type: 'json' };
+import nachrechercheVolumen from '../../wissen/zahlen/nachrecherche-holz-volumen.json' with { type: 'json' };
 import { erzeugeZahlen } from './zahlen.js';
 
 export const KENNZAHLENDATEIEN = {
@@ -83,6 +89,10 @@ export const KENNZAHLENDATEIEN = {
   'gesellschaftsjagd-organisation.json': gesellschaftsjagdOrganisation,
   'treibjagd-niederwild.json': treibjagdNiederwild,
   'betrieb-organisation.json': betriebOrganisation,
+  'nachrecherche-holz-ernte.json': nachrechercheErnte,
+  'nachrecherche-holz-betrieb.json': nachrechercheBetrieb,
+  'nachrecherche-holz-bewertung.json': nachrechercheBewertung,
+  'nachrecherche-holz-volumen.json': nachrechercheVolumen,
 };
 
 /** Zahlenzugriff mit Parametersatz Thüringen, Kennzahlen und Spielannahmen; `zusatz` siehe zusatz.js (Vorgabe: keines). */

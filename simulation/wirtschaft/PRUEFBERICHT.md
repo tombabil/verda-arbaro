@@ -1,5 +1,61 @@
 # Prüfbericht Wirtschaftsmodul
 
+## Nachrecherche Holz und Betriebswirtschaft (23.12.2026)
+
+Grundlage sind die Kennzahlen `nh-*`, `nhb-*` und `nhv-*`. Prüfungen in `test/stand11.test.js`.
+
+### 1. Berufsgenossenschaft über 100 ha
+
+Die Satzungsformel mit Nutzungssatz trifft das Rechenbeispiel der Satzung (130 ha, 6,5 Fm/ha: 31,4548 BER) und die Tafel der
+Wissensbasis auf 1 € genau. Bis 1.000 ha ändert sich ohne Angabe des Nutzungssatzes nichts, weil die bisherige Rechnung dem
+Bezugswert 5 Fm/ha entspricht. Darüber war sie zu niedrig.
+
+| Fläche ha | bisher € | neu € (NS 5) | NS 4 | NS 7 |
+|---|---|---|---|---|
+| 100 | 1.818 | 1.818 | 1.818 | 1.818 |
+| 200 | 2.898 | 2.898 | 2.833 | 3.027 |
+| 1.000 | 7.405 | 7.405 | 7.095 | 8.026 |
+| 1.600 | 11.347 | 11.849 | 11.352 | 12.842 |
+
+### 2. Alterswertfaktoren
+
+Neue Näherung an die Reihe 2019: größte Abweichung 0,006, im Mittel 0,002 über 540 Tafelwerte. Fichte mit 60 von 100 Jahren
+hat jetzt 0,676 statt 0,591. Das Rechenbeispiel der Richtlinie (19.622 DM/ha) gilt nur mit der Reihe von 1999; mit den
+Faktoren von 2019 ergeben dieselben Eingaben rund 22.040 DM/ha.
+
+### 3. Erntekosten und Erntezeiten
+
+| Einzelbaum | bisher €/Fm | neu €/Fm (Spanne) | Niedersachsen 2026 €/Fm |
+|---|---|---|---|
+| Fichte 20 cm, Harvester | 42,3 | 42,3 (38,5–47,7) | 23,1 |
+| Fichte 30 cm | 19,7 | 20,4 (17,9–32,5) | 19,9 |
+| Fichte 37 cm | 13,1 | 20,4 (11,9–30,3) | 21,2 |
+| Fichte 40 cm | 20,4 | 20,4 (19,3–29,7) | 21,8 |
+| Buche 20 cm, motormanuell | 30,4 | 30,4 (24,1–53,3) | 24,1 |
+| Buche 30 cm | 30,4 | 30,4 (21,1–32,2) | 21,1 |
+| Buche 40 cm | 30,4 | 23,6 (22,8–32,2) | 22,8 |
+| Buche 50 cm | 30,4 | 23,6 (19,9–32,2) | 19,9 |
+
+- Beim Harvester ist die Senke zwischen 30 und 37 cm samt Sprung an der Tafelgrenze weg.
+- Arbeitszeit ohne Zusatzmodul: Fichte 40 cm 0,168 statt 0,069 h/Fm (HeProMo 0,138), Buche 40 cm 0,490 statt 0,767 (HeProMo 0,378).
+- Betriebsebene: Der Reinertrag I des Prüfbetriebs steigt von 26 auf 31 €/ha (Testbetriebsnetz 55), in der Klasse ab 1.000 ha
+  von 64 auf 70 (74). In der Klasse 500–1.000 ha entfernt er sich weiter (79 → 85, Testbetriebsnetz 51).
+- Der erntekostenfreie Erlös der Mischung weicht etwas weiter ab: 57,8 statt 56,4 €/Fm (Normaljahre 30–44 €/Fm).
+- Stockverkauf bringt dem Prüfbetrieb jetzt 2 €/ha weniger als eigene Aufarbeitung (vorher 0,4 mehr). Die Prüfgrenze in
+  `stand7.test.js` steht deshalb auf −3 statt −1 €/ha.
+
+Nicht geklärt: Schwaches Nadelholz kostet im Modell fast doppelt so viel wie in Niedersachsen. Ein Thüringer Hieb mit
+18 cm BHD kam aber schon ohne Rücken und Gewinn auf 29 €/Efm; das Modul bleibt beim bisherigen Satz. Beim Laubholz bis 35 cm
+streuen die Belege um ein Mehrfaches.
+
+### 4. Kleinere Änderungen
+
+- Kirrung: 81 statt 365 kg Getreide im Jahr, 19 statt 87 € je Kirrung (Spanne 13–113 €).
+- Grundsteuer für Flächen außerhalb des Waldes auf Angabe; Grünland mit Zahl 40 trifft 14,64 €/ha.
+- Personalkosten: Vollzeitkräfte der Lohnarbeit als Spanne. 1.000 ha: 1,4–1,7 Kräfte; Testbetriebe ab 1.000 ha haben 4,5
+  Arbeitskräfte, sind im Mittel aber größer, und Leitung und Büro zählen mit.
+- Schadholz: Faktor 1,15 bleibt, die Begründung ist berichtigt.
+
 ## Zusatzmodule (23.12.2026): Schaftform, Erntezeit, Kalamität; Bestandeswert
 
 **Ohne Schalter ändert sich nichts.** Volumen, Hiebsauswertung aller fünf Verfahren (mit und ohne Schadholz), Vermögen

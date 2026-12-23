@@ -6,7 +6,7 @@
 // jahresabschluss() bleibt unverändert. Jeder Posten trägt Kennungen, Spanne, Preisstand und die Kennzeichnung als
 // Schätzung. Nicht umgerechnet: Jeder Betrag gilt mit dem Preisstand seiner Kennzahl.
 //   Einrichtung:          Stück × Kaufpreis bzw. Materialpreis der Bauart (Spannenmitte, sa-spanne-mitte)
-//   Kirrung:              Anzahl × Futterkosten je Jahr × Tage/365 (sa-jagdkosten-kirrung-tage)
+//   Kirrung:              Anzahl × Futterkosten je Jahr bei üblicher Menge (sa-jagdkosten-kirrmenge) × Tage/365
 //   Gesellschaftsjagd:    Hunde × Tagessatz + neue Böcke × Bockpreis (sa-jagdkosten-bock-spanne) + Material Eigenbau;
 //                         Schützengeld nur als Spielereingabe; Teilnehmerbeiträge durchlaufend (sa-jagdkosten-beitraege-durchlaufend)
 //   Niederwild-Treibjagd: Teilnehmerbeitrag durchlaufend; eigene Kosten nicht belegt
@@ -108,11 +108,15 @@ export function jagdkosten(zahlen, v) {
       const n = anzahl(v.anzahl ?? 1, 'anzahl');
       const tage = anzahl(v.tage ?? 365, 'tage');
       zahlen.eintrag('sa-jagdkosten-kirrung-tage');
-      const p = posten(zahlen, 'Kirrfutter (Getreide, Tageshöchstmenge, Erzeugerpreis)', 're-kirr-futterkosten-jahr-th-max', n, tage / 365);
-      p.kennungen.push('sa-jagdkosten-kirrung-tage');
+      const menge = zahlen.wert('nhb-kirrmenge-je-kirrung');
+      const anteil = menge / zahlen.eintrag('sa-jagdkosten-kirrmenge').wert.hoechstmenge_kg_je_jahr;
+      const p = posten(zahlen, 'Kirrfutter (Getreide, Erzeugerpreis)', 're-kirr-futterkosten-jahr-th-max', n, (anteil * tage) / 365);
+      p.spanne[1] /= anteil; // oben: volle Tageshöchstmenge
+      p.kg = (n * menge * tage) / 365;
+      p.kennungen.push('nhb-kirrmenge-je-kirrung', 'sa-jagdkosten-kirrmenge', 'sa-jagdkosten-kirrung-tage');
       p.tage = tage;
       aus.push(p);
-      hinweise.push('Gerechnet mit der Tageshöchstmenge Getreide zum Erzeugerpreis; wer nur nach Aufnahme nachlegt, braucht meist weniger, im Handel kostet es mehr.');
+      hinweise.push('Gerechnet mit rund 81 kg Getreide je Kirrung und Jahr (Befragung in Bayern) zum Erzeugerpreis. Schöpfst du die erlaubte Tagesmenge jeden Tag aus, kostet es gut das Vierfache; im Handel ist Getreide teurer.');
       break;
     }
     case 'gesellschaftsjagd': {

@@ -128,7 +128,7 @@
     "sortentafel": null
    }
   },
-  "begruendung": "Zuordnung der Artengruppen des Kerns zu Preistabelle, Rindengruppe und Sortentafel. Belegt sind: Tanne in der Rindengruppe Fichte/Tanne, Douglasie in der Sortentafel Fichte, Erle und Birke in der Rindengruppe Esche/Ahorn. Spielannahmen sind: Tanne mit Fichtenpreisen (keine Tannenstatistik), Lärche in der Rindengruppe Kiefer/Douglasie (Lärche fehlt in der Tabelle), ALH mit Eschenpreisen (größte Edellaubholzmenge der Statistik), ALN mit Birkenpreisen.",
+  "begruendung": "Zuordnung der Artengruppen des Kerns zu Preistabelle, Rindengruppe und Sortentafel. Belegt sind: Tanne in der Rindengruppe Fichte/Tanne, Douglasie in der Sortentafel Fichte, Erle und Birke in der Rindengruppe Esche/Ahorn. Spielannahmen sind: Tanne mit Fichtenpreisen (keine Tannenstatistik), Lärche in der Rindengruppe Kiefer/Douglasie (Lärche fehlt in der Tabelle), ALH mit Eschenpreisen (größte Edellaubholzmenge der Statistik), ALN mit Birkenpreisen. Zur Artengruppe ALN (23.12.2026): Birke stellt 48 % des Weichlaubholz-Vorrats in Thüringen, Aspe 12, Weide 11, Erle 11, Vogelkirsche 7, Pappel 5 % (nhv-aln-anteil-vorrat-th-*), am genutzten Volumen etwa 57 % (nur 73 Probebäume). Die Birkentabelle bleibt: Weichlaubholz geht fast ganz als Industrie- und Energieholz weg, und dort unterscheiden sich Birke und Roterle nur um 1–2 €/Fm (46 und 45, 55 und 57 €/Fm).",
   "status": "spielannahme"
  },
  {
@@ -369,8 +369,97 @@
  {
   "id": "sa-harvester-geltungsbereich",
   "regel": "Die Leistungstafel wird unter 0,13 Fm Stückvolumen log-log fortgesetzt. Wo die so gerechneten Harvesterkosten (mit Gewinn und Preisanpassung) über dem Satz für motormanuelles Schwachholz liegen (erntekosten-fva-motormanuell-schwachholz, mit dem Kostenindex hk-kostenindex-holzernte-motormanuell-2004-2023 auf 2023 gebracht), gilt dieser – auch innerhalb der Tafel: Verfahrenswahl nach Kosten. Über 1,2 Fm gilt das kombinierte Starkholzverfahren (motormanuelle Fällung, Aufarbeitung mit Harvester; erntekosten-fva-koenigsbronner-harvester, mit hk-kostenindex-holzernte-koenigsbronner-2007-2023 auf 2023 gebracht) statt des Randwerts.",
-  "begruendung": "Bisher galt außerhalb der Tafel der Randwert. Schwachholz: Die Tafelkosten steigen zur kleinsten Stückmasse steil (46,60 €/Fm bei 0,13 Fm, Preisstand 2011 ohne Gewinn; heute rund 63 €/Fm); die motormanuelle Ernte ist mit 55 €/Fm (FVA-Matrix) dort billiger und damit die belegte Obergrenze. Ein mit sinkender Stückmasse weiter steigender Satz für motormanuelles Schwachholz ist nicht belegt; deshalb bleibt der Satz unterhalb der Grenze konstant (fehlender Parameter). Sehr starkes Holz überschreitet die Aggregatgröße üblicher Harvester (Werke begrenzen den Stockdurchmesser oft auf 60 cm); dafür nennt die FVA-Matrix das Königsbronner Verfahren mit 14 €/Fm. An der Grenze 1,2 Fm springt der Satz von rund 12 auf 14 €/Fm; das ist hingenommen. Stand 5: Der FVA-Satz für motormanuelles Schwachholz hat den Kostenstand 2004 (Referenzstudie Forbrig 2004), der Satz des Königsbronner Verfahrens den Kostenstand 2007 (Heindl & Pausch 2007); beide werden mit sa-fva-kostenstand auf den Kostenstand 2023 der Harvesterkosten gebracht (rund 64 bzw. 16 €/Fm statt 55 bzw. 14 €/Fm). Die Grenze, unter der motormanuell billiger ist, rückt damit zu kleineren Stückmassen (rund 0,12 statt 0,15 Fm); der Sprung an der Grenze 1,2 Fm wird größer (rund 11,8 auf 15,9 €/Fm). Stand 6: Kostenstand jetzt über die belegten Kostenindizes (motormanuell 2004 → 2023 ×1,52, Königsbronner 2007 → 2023 ×1,46) statt sa-fva-kostenstand: Schwachholz 55 → 83,6 €/Fm, Königsbronner 14 → 20,4 €/Fm; Harvester mit Preisanpassung 1,21 statt 1,10. Der Sprung an der Grenze 1,2 Fm wächst auf rund 13,0 → 20,4 €/Fm.",
+  "begruendung": "Bisher galt außerhalb der Tafel der Randwert. Schwachholz: Die Tafelkosten steigen zur kleinsten Stückmasse steil (46,60 €/Fm bei 0,13 Fm, Preisstand 2011 ohne Gewinn; heute rund 63 €/Fm); die motormanuelle Ernte ist mit 55 €/Fm (FVA-Matrix) dort billiger und damit die belegte Obergrenze. Ein mit sinkender Stückmasse weiter steigender Satz für motormanuelles Schwachholz ist nicht belegt; deshalb bleibt der Satz unterhalb der Grenze konstant (fehlender Parameter). Sehr starkes Holz überschreitet die Aggregatgröße üblicher Harvester (Werke begrenzen den Stockdurchmesser oft auf 60 cm); dafür nennt die FVA-Matrix das Königsbronner Verfahren mit 14 €/Fm. An der Grenze 1,2 Fm springt der Satz von rund 12 auf 14 €/Fm; das ist hingenommen. Stand 5: Der FVA-Satz für motormanuelles Schwachholz hat den Kostenstand 2004 (Referenzstudie Forbrig 2004), der Satz des Königsbronner Verfahrens den Kostenstand 2007 (Heindl & Pausch 2007); beide werden mit sa-fva-kostenstand auf den Kostenstand 2023 der Harvesterkosten gebracht (rund 64 bzw. 16 €/Fm statt 55 bzw. 14 €/Fm). Die Grenze, unter der motormanuell billiger ist, rückt damit zu kleineren Stückmassen (rund 0,12 statt 0,15 Fm); der Sprung an der Grenze 1,2 Fm wird größer (rund 11,8 auf 15,9 €/Fm). Stand 6: Kostenstand jetzt über die belegten Kostenindizes (motormanuell 2004 → 2023 ×1,52, Königsbronner 2007 → 2023 ×1,46) statt sa-fva-kostenstand: Schwachholz 55 → 83,6 €/Fm, Königsbronner 14 → 20,4 €/Fm; Harvester mit Preisanpassung 1,21 statt 1,10. Der Sprung an der Grenze 1,2 Fm wächst auf rund 13,0 → 20,4 €/Fm. 23.12.2026: Der Sprung ist beseitigt; ab rund 0,7 Vfm gilt der Satz des Starkholzverfahrens als Untergrenze (sa-harvester-untergrenze).",
   "status": "spielannahme"
+ },
+ {
+  "id": "sa-maschinenleistung",
+  "wert": {
+   "harvester_tafel": [
+    "0-13",
+    "0-31",
+    "0-47"
+   ],
+   "forwarder_tafel": [
+    "0-13"
+   ],
+   "erhebung_efm": {
+    "0-2": 0.2,
+    "0-6": 0.6,
+    "1-1": 1.1
+   },
+   "harvester_erhebung": [
+    "0-6",
+    "1-1"
+   ],
+   "forwarder_erhebung": [
+    "0-2",
+    "0-6",
+    "1-1"
+   ],
+   "bhd_zu_efm": {
+    "0-2": 20,
+    "0-6": 30,
+    "1-1": 40
+   }
+  },
+  "regel": "Maschinenarbeitsstunden je Fm von Harvester und Forwarder nach Stückmasse, log-log zwischen Stützstellen, außerhalb konstant. Harvester: bis 0,47 Vfm Leistungstafel Bayern 2011 (ve-hf-leistung-harvester-sv-*); bei 0,6 und 1,1 Efm das Mittel aus Tagesaufschrieben und Metaanalyse. Forwarder: bei 0,13 Vfm die Leistungstafel, bei 0,2, 0,6 und 1,1 Efm die Metaanalyse. Die Metaanalyse nennt den BHD (20, 30, 40 cm); er wird 0,2, 0,6 und 1,1 Efm je Fichte gleichgesetzt. Efm je Vfm nach wm-efm-vfm-verhaeltnis. Verwendet für die Arbeitszeit ohne Zusatzmodul, den Rückeanteil und die obere Grenze der Harvesterkosten.",
+  "begruendung": "Nachrecherche vom 23.12.2026 (Eintrag verfahren/holzernte-harvester-forwarder.md, Prüfstein): Drei deutsche Grundlagen (Tagesaufschriebe Bayern, Metaanalyse, HeProMo) stimmen beim Harvester ab 30 cm BHD auf rund 20 % überein; die Leistungstafel ist im Starkholz fast doppelt so schnell, beim Forwarder um das Zwei- bis Dreifache. Im schwachen Holz liegt die Tafel beim Harvester zwischen den Erhebungen (20 cm: 0,073 und 0,132 MAS/Efm) und bleibt deshalb. Einzelne Hiebe weichen weit ab: Im Thüringer Schiefergebirge brauchte ein Harvester bei 18 cm BHD 0,21 MAS/Efm.",
+  "status": "spielannahme",
+  "ersetzen_durch": "Leistung nach Stückmasse aus Thüringer Betriebsdaten.",
+  "kennungen": [
+   "nh-harvester-mas-je-fm-tagesaufschriebe-0-6fm",
+   "nh-harvester-mas-je-fm-tagesaufschriebe-1-1fm",
+   "nh-harvester-mas-je-efm-fichte-bhd-30-metaanalyse",
+   "nh-harvester-mas-je-efm-fichte-bhd-40-metaanalyse",
+   "nh-forwarder-mas-je-efm-bhd-20-metaanalyse",
+   "nh-forwarder-mas-je-efm-bhd-30-metaanalyse",
+   "nh-forwarder-mas-je-efm-bhd-40-metaanalyse",
+   "wm-efm-vfm-verhaeltnis"
+  ]
+ },
+ {
+  "id": "sa-harvester-untergrenze",
+  "regel": "Harvesterkosten je Fm sinken im Bereich der Leistungstafel nicht unter den Satz, der darüber für das kombinierte Starkholzverfahren gilt (erntekosten-fva-koenigsbronner-harvester auf Kostenstand 2023, 20,4 €/Fm). Spanne: unten die Tafel ohne diese Grenze, oben Maschinenzeiten nach sa-maschinenleistung × Systemkosten 2011 × Unternehmergewinn × Preisanpassung.",
+  "begruendung": "Die Tafel fällt bis 1,2 Vfm auf 13 €/Fm, weil ihre Leistungen im Starkholz zu hoch sind (sa-maschinenleistung). Die Ansätze der Niedersächsischen Landesforsten von 2026 fallen ab 20 cm BHD kaum noch: Fichte 19,9 €/Fm bei 30 cm, 21,8 bei 40 und 23,1 bei 50 cm, einschließlich Rücken (nh-erntekosten-nds-fichte-*). Die Grenze trifft diese Werte auf 12 %, bei 30 cm auf 3 %, und beseitigt den Sprung an der Tafelgrenze. Zeiten × Sätze allein ergäben rund 30 €/Fm; das übernimmt das Modul nicht, weil Maschinensätze von 2011 und Zeiten um 2000 mit heutigen Kosten nicht zusammenpassen. Schwaches Holz bleibt bei der Tafel, obwohl Niedersachsen bei 20 cm nur 23,1 €/Fm ansetzt: Der einzige Thüringer Messfall (Jungdurchforstung, 0,23 Efm je Baum) kam schon ohne Rücken und Gewinn auf 29 €/Efm.",
+  "status": "spielannahme",
+  "ersetzen_durch": "Unternehmerpreise nach Stückmasse aus Thüringen.",
+  "kennungen": [
+   "erntekosten-fva-koenigsbronner-harvester",
+   "nh-erntekosten-nds-fichte-bhd-20",
+   "nh-erntekosten-nds-fichte-bhd-30",
+   "nh-erntekosten-nds-fichte-bhd-40",
+   "nh-erntekosten-nds-fichte-bhd-50",
+   "sa-maschinenleistung"
+  ]
+ },
+ {
+  "id": "sa-motormanuell-zeitkosten",
+  "wert": {
+   "efm": {
+    "0-2": 0.2,
+    "0-6": 0.6,
+    "1-1": 1.1
+   },
+   "schlepper_index": "hk-kostenindex-holzernte-motormanuell-2004-2023"
+  },
+  "regel": "Motormanuelle Ernte ab der Schwachholzgrenze: Es gilt der FVA-Satz, höchstens aber Arbeitszeit × Lohn + Rücken. Arbeitszeit für Fällen und Aufarbeiten nach Stückmasse (nh-motormanuell-h-je-efm-*, 0,2 / 0,6 / 1,1 Efm je Baum, log-log, außerhalb konstant), Lohn hk-lwf-gesamtlohnkosten-koerperschaftswald-bayern-2024; Rücken = Schleppersatz 2004 × schlepper_index ÷ Leistung nach BHD (ve-mm-leistung-schlepper-bhd-*). Spanne bei Laubholz: unten die niedersächsischen Ansätze 2026 nach BHD (nh-erntekosten-nds-buche-*), oben das Größere aus FVA-Satz und Zeitkosten. Am Hang über der Gassengrenze bleibt es beim belegten Hangsatz.",
+  "begruendung": "Der FVA-Satz kennt keinen Durchmesser. Für starkes Laubholz (ab rund 1,1 Efm, BHD 37 cm) liegen drei Grundlagen darunter: Betriebsdaten bayerischer Reviere (0,39 h/Efm, gerechnet 23,6 €/Fm), HeProMo (rund 17 €/Fm) und die niedersächsischen Ansätze (22,8 €/Fm bei 40 cm, 19,9 bei 50 cm). Bei 30 cm ergeben die bayerischen Zeiten fast genau den FVA-Satz (31,1 gegen 30,4 €/Fm). Bis etwa 35 cm widersprechen sich die Belege im Laubholz: Betriebsdaten 0,5–0,9 h/Efm, HeProMo 0,36–0,52, Zeitstudien in fünf Hieben 0,12–0,26; dort bleibt der FVA-Satz. Nadelholz ändert sich nur wenig (31,0 statt 31,9 €/Fm ab 1,1 Efm). Kosten der Motorsäge fehlen in der Rechnung, der Lohn hat den Stand 2024 statt 2023; beides ist klein und gleicht sich teilweise aus. Über 1,1 Efm bleibt die Zeit konstant, also eher zu hoch.",
+  "status": "spielannahme",
+  "ersetzen_durch": "Motormanuelle Leistung oder Unternehmerpreise nach Stückmasse aus Thüringen.",
+  "kennungen": [
+   "nh-motormanuell-h-je-efm-laubholz-0-2efm",
+   "nh-motormanuell-h-je-efm-laubholz-0-6efm",
+   "nh-motormanuell-h-je-efm-laubholz-1-1efm",
+   "nh-motormanuell-h-je-efm-nadelholz-0-2efm",
+   "nh-motormanuell-h-je-efm-nadelholz-0-6efm",
+   "nh-motormanuell-h-je-efm-nadelholz-1-1efm",
+   "hk-lwf-gesamtlohnkosten-koerperschaftswald-bayern-2024",
+   "hk-cremer-stundensatz-forstspezialschlepper-2008",
+   "ve-mm-leistung-schlepper-bhd-35",
+   "nh-erntekosten-nds-buche-bhd-40",
+   "nh-erntekosten-nds-buche-bhd-50"
+  ]
  },
  {
   "id": "sa-erntekosten-zuschlaege",
@@ -383,7 +472,7 @@
    "hang_mehr_je_100m_prozent": 10,
    "steil_mehr_je_100m_prozent": 20
   },
-  "regel": "Hang: Liegt die Hangneigung über der oberen Grenze für Rückegassen (ve-fe-gassen-hangneigung-max), kommen beim Harvester die Mehrkosten des Hangvollernters gegenüber dem Harvester im Mittelblock (FVA: 21 €/Fm, Kostenstand 2008, − 15 €/Fm, Kostenstand 2016), beim motormanuellen Verfahren die Mehrkosten der Starkholzernte am Hang gegenüber dem Standardverfahren (FVA: 26 €/Fm, Kostenstand 2012, − 21 bzw. 20 €/Fm, Kostenstand 2004) hinzu; beide Werte jeder Differenz zuerst mit ihrem Kostenindex (hk-kostenindex-holzernte-*) auf 2023 gebracht. Rückeentfernung (Stand 6): Über der Bezugsentfernung der Leistungstafel (150 m) steigen die Rückekosten je 100 m um einen Anteil nach Geländeklasse: Hangneigung bis 10 % (eben) 4 % (Kennzahl hk-rueck-forwarder-mehrkosten-je-100m-ebene, Spanne 3,5–5 %), über 10 bis 20 % (befahrbarer Hang) 10 %, über 20 % (steil) 20 %. Der Rückeanteil an den Gesamtkosten kommt aus Maschinen- und Lohnkosten (Harvester 46,35, Tragschlepper 39,22 €/MAS) und Leistung der Tafel (rund 26–31 %).",
+  "regel": "Hang: Liegt die Hangneigung über der oberen Grenze für Rückegassen (ve-fe-gassen-hangneigung-max), kommen beim Harvester die Mehrkosten des Hangvollernters gegenüber dem Harvester im Mittelblock (FVA: 21 €/Fm, Kostenstand 2008, − 15 €/Fm, Kostenstand 2016), beim motormanuellen Verfahren die Mehrkosten der Starkholzernte am Hang gegenüber dem Standardverfahren (FVA: 26 €/Fm, Kostenstand 2012, − 21 bzw. 20 €/Fm, Kostenstand 2004) hinzu; beide Werte jeder Differenz zuerst mit ihrem Kostenindex (hk-kostenindex-holzernte-*) auf 2023 gebracht. Rückeentfernung (Stand 6): Über der Bezugsentfernung der Leistungstafel (150 m) steigen die Rückekosten je 100 m um einen Anteil nach Geländeklasse: Hangneigung bis 10 % (eben) 4 % (Kennzahl hk-rueck-forwarder-mehrkosten-je-100m-ebene, Spanne 3,5–5 %), über 10 bis 20 % (befahrbarer Hang) 10 %, über 20 % (steil) 20 %. Der Rückeanteil an den Gesamtkosten kommt aus Maschinen- und Lohnkosten (Harvester 46,35, Tragschlepper 39,22 €/MAS) und den Maschinenzeiten nach sa-maschinenleistung (rund 27–42 %).",
   "begruendung": "Hangzuschlag: Differenzen der FVA-Bewertungsmatrix (Studien verschiedener Jahre), auf andere Stückmassen übertragen – eigene Vereinfachung. Rückeentfernung: Stand 6 nach dem Eintrag wissen/oekonomie/holzerntekosten-heute.md (Abschnitt Rückeentfernung, Vorschlag in „Bedeutung für die Simulation“): eben +4 % je 100 m aus den Leistungsfaktoren nach Lüthy 1997 (wiedergegeben bei Cremer 2008; Kennzahl hk-rueck-forwarder-mehrkosten-je-100m-ebene, Geltung befahrbares Gelände); steile Rückegassen (Österreich, im Mittel 22 % geneigt) +22 % Spielzeit je 100 m (hk-rueck-forwarder-mehrzeit-je-100m-steil-2007, laut Kennzahl Obergrenze für Hanglagen; Kosten steigen höchstens so stark wie die Zeit), der Eintrag schlägt „steil bis 20 %“ vor; „befahrbarer Hang 10 %“ steht nur im Eintragstext. Die Klassengrenzen 10 und 20 % Hangneigung sind eigene Wahl: Die Wissensbasis nennt keine Hangneigungsklassen für die Rückeleistung; 20 % ist so gewählt, dass die steilen Gassen der österreichischen Studie (Mittel 22 %) in die Klasse „steil“ fallen. Bis Stand 5 galten pauschal 10 % je 100 m (eigene Abschätzung ohne Beleg). Ohne Angabe der Entfernung kein Zuschlag.",
   "status": "spielannahme",
   "belege": [
@@ -575,14 +664,19 @@
    "D"
   ],
   "regel": "Stand 8. Ein nach Maß stammholztauglicher Abschnitt wird in der Güte, die ihm Güteanteile und Mängel zuweisen, nur dann als Stammholz verkauft, wenn es für diese Güte einen Preis gibt: einen Einzelpreis holzpreis-st-… im Parametersatz oder einen Verkauf der Güte in irgendeiner Stärkegruppe der Preistabelle der Artengruppe (wm-holzverkauf-st-<tabelle>). Gibt es für eine der Güten in `wert` (C, D) keinen, wird dieser Teil des Abschnitts Raumholz und durchläuft wie der nicht ausgebeutete Teil (sa-stammholzausbeute) nicht verwertetes Derbholz, Raumübermaß und die Aufteilung in Industrie- und Energieholz nach den Verkaufsmengen der Artengruppe. Nach dem Stand der Tabellen betrifft das nur die Artengruppe ALN (Preistabelle Birke) in den Güten C und D, also abgestuftes Schadholz (sa-schadholz-guete). Güte A ohne Preis (Fichte/Tanne, Buche, Birke) fällt nicht unter die Regel: Sie entsteht nicht, weil ihr Güteanteil dort 0 ist und Mängel nur abstufen; ein Aufruf von preis() mit ihr bleibt ein Fehler.",
-  "begruendung": "Lücke gefunden beim Verbinden der Module (22.12.2026): Schadholz der Kernart aln wird nach sa-schadholz-guete auf C oder D abgestuft (Käfer fortgeschritten C, Bruch eine Klasse tiefer, Dürre, Brand und Eschentriebsterben D). Die Birkentabelle kennt nur B; preis() brach ab und mit ihm der Jahresabschluss. Belegt ist: Der Landesforstbetrieb Sachsen-Anhalt hat 2022–2024 Birken-Stammholz nur in Güte B verkauft, C und D gar nicht, und Birke fast nur als Industrieholz (80 % der Menge) und Energieholz (20 %) abgesetzt; Stammholz liegt gerundet bei 0 % (wm-holzverkauf-st-birke, Tabelle S. 5). Nach RVR ist Güte D Holz, das gerade noch als Stammholz verwendbar ist; für Industrieholz kennt die RVR eigene Qualitäten (normal, fehlerhaft, krank) (Eintrag oekonomie/holzsortierung-rvr.md). Ein Preis für Birken-Stammholz der Güten C und D ist in der Wissensbasis nicht belegt; ihn zu schätzen (etwa aus Roterle C oder aus dem Abstand B zu C anderer Arten) hieße eine Zahl erfinden. Darum kein Stammholzpreis, sondern Absatz als Raumholz zu belegten Preisen derselben Tabelle (Industrieholz 46, Energieholz 55 €/Fm). Nicht belegt: dass Käufer in Thüringen Birken- oder Erlenstammholz der Güten C und D tatsächlich nicht abnehmen. Die Roterlentabelle derselben Quelle weist C-Verkäufe aus (58–69 €/Fm), D nicht; die Zuordnung ALN zur Birkentabelle ist selbst Spielannahme (sa-artzuordnung). Die Einstellung von sa-stammholzausbeute bleibt unberührt: Ungeschädigtes ALN-Holz hat 100 % Güte B und ist nicht betroffen.",
+  "begruendung": "Lücke gefunden beim Verbinden der Module (22.12.2026): Schadholz der Kernart aln wird nach sa-schadholz-guete auf C oder D abgestuft (Käfer fortgeschritten C, Bruch eine Klasse tiefer, Dürre, Brand und Eschentriebsterben D). Die Birkentabelle kennt nur B; preis() brach ab und mit ihm der Jahresabschluss. Belegt ist: Der Landesforstbetrieb Sachsen-Anhalt hat 2022–2024 Birken-Stammholz nur in Güte B verkauft, C und D gar nicht, und Birke fast nur als Industrieholz (80 % der Menge) und Energieholz (20 %) abgesetzt; Stammholz liegt gerundet bei 0 % (wm-holzverkauf-st-birke, Tabelle S. 5). Nach RVR ist Güte D Holz, das gerade noch als Stammholz verwendbar ist; für Industrieholz kennt die RVR eigene Qualitäten (normal, fehlerhaft, krank) (Eintrag oekonomie/holzsortierung-rvr.md). Ein Preis für Birken-Stammholz der Güten C und D ist in der Wissensbasis nicht belegt; ihn zu schätzen (etwa aus Roterle C oder aus dem Abstand B zu C anderer Arten) hieße eine Zahl erfinden. Darum kein Stammholzpreis, sondern Absatz als Raumholz zu belegten Preisen derselben Tabelle (Industrieholz 46, Energieholz 55 €/Fm). Neu geprüft am 23.12.2026: Birke der Güte C wurde früher in kleinen Mengen verkauft (55 €/Fm 2011–2013, 45 €/Fm 2016–2019, nhv-preis-st-birke-c-*), im Zeitraum der Tabelle (2022–2024) nicht mehr. Der letzte Preis liegt unter dem heutigen Industrieholzpreis; die Regel verliert also keinen Erlös. Für übriges Weichlaubholz sind Verkäufe in C und D belegt (74 und 54 €/Fm, 86 und 36 Fm in drei Jahren), für Birke und Erle in D keiner. Nach der RVR wäre D zulässig (Buchentabelle: Weißfäule bis 50 % des Durchmessers); es fehlt der Absatz, nicht die Sortierregel. Nicht belegt: dass Käufer in Thüringen Birken- oder Erlenstammholz der Güten C und D tatsächlich nicht abnehmen. Die Roterlentabelle derselben Quelle weist C-Verkäufe aus (58–69 €/Fm), D nicht; die Zuordnung ALN zur Birkentabelle ist selbst Spielannahme (sa-artzuordnung). Die Einstellung von sa-stammholzausbeute bleibt unberührt: Ungeschädigtes ALN-Holz hat 100 % Güte B und ist nicht betroffen.",
   "status": "spielannahme",
   "kennungen": [
    "wm-holzverkauf-st-birke",
    "wm-holzverkauf-st-roterle",
    "sa-schadholz-guete",
    "sa-artzuordnung",
-   "sa-stammholzausbeute"
+   "sa-stammholzausbeute",
+   "nhv-preis-st-birke-c-2013",
+   "nhv-preis-st-birke-c-2019",
+   "nhv-preis-st-weichlaub-c-2024",
+   "nhv-preis-st-weichlaub-d-2024",
+   "nhv-rvr-weissfaeule-d-buche"
   ]
  },
  {
@@ -610,10 +704,24 @@
  {
   "id": "sa-jagdkosten-kirrung-tage",
   "wert": 365,
-  "regel": "Stand 9. Futterkosten einer Kirrung für einen Teil des Jahres = Jahreswert re-kirr-futterkosten-jahr-th-max × Tage / 365.",
-  "begruendung": "Die Kennzahl ist aus 365 kg je Jahr gerechnet, also aus der Tageshöchstmenge von 1 kg Getreide (§ 15 ThJGAVO) an jedem Tag; der Anteil der Tage gibt deshalb denselben Rechenweg für kürzere Zeiträume. Die Kennzahl ist eine Obergrenze (volle Tageshöchstmenge, Erzeugerpreis ohne Handelsspanne).",
+  "regel": "Stand 9. Futterkosten einer Kirrung für einen Teil des Jahres = Jahreskosten × Tage / 365.",
+  "begruendung": "Gleichmäßige Verteilung über das Jahr. Die Menge selbst steht in sa-jagdkosten-kirrmenge; bis zum 23.12.2026 galt die Tageshöchstmenge an jedem Tag.",
   "status": "spielannahme",
   "kennungen": [
+   "re-kirr-futterkosten-jahr-th-max"
+  ]
+ },
+ {
+  "id": "sa-jagdkosten-kirrmenge",
+  "wert": {
+   "hoechstmenge_kg_je_jahr": 365
+  },
+  "regel": "Futterkosten einer Kirrung im Jahr = re-kirr-futterkosten-jahr-th-max × nhb-kirrmenge-je-kirrung ÷ hoechstmenge_kg_je_jahr. Spanne: unten billigstes Getreide bei dieser Menge, oben die volle Tageshöchstmenge an jedem Tag mit dem teuersten Getreide.",
+  "begruendung": "re-kirr-futterkosten-jahr-th-max rechnet mit der Tageshöchstmenge von 1 kg an 365 Tagen und ist damit eine Obergrenze. Befragte Jäger eines bayerischen Forstbetriebs brachten rund 81 kg Mais je Kirrung und Jahr aus (eigene Division, 2012). Für Thüringen gibt es keine Erhebung.",
+  "status": "spielannahme",
+  "ersetzen_durch": "Ausgebrachte Kirrmengen in Thüringen.",
+  "kennungen": [
+   "nhb-kirrmenge-je-kirrung",
    "re-kirr-futterkosten-jahr-th-max"
   ]
  },
@@ -627,9 +735,10 @@
    "verschiebung_ha": 95,
    "exponent": -0.4933,
    "faktor1": 1.33,
-   "faktor2": 0.96
+   "faktor2": 0.96,
+   "bezug_nutzungssatz": 5
   },
-  "regel": "Stand 10. Berechnungseinheiten Forst nach SVLFG-Satzung Anlage 1 Ziffer 1: bis bis_ha (5 ha) ha × alltag-svlfg-ber-je-ha-bis-5; über 5 bis formel_bis_ha (100 ha) BER gesamt = ((a + b · (ha + verschiebung_ha)^exponent · (ha − bis_ha)) · faktor1) · faktor2.",
+  "regel": "Stand 10. Berechnungseinheiten Forst nach SVLFG-Satzung Anlage 1 Ziffer 1: bis bis_ha (5 ha) ha × alltag-svlfg-ber-je-ha-bis-5; über 5 bis formel_bis_ha (100 ha) BER gesamt = ((a + b · (ha + verschiebung_ha)^exponent · (ha − bis_ha)) · faktor1) · faktor2. Über formel_bis_ha kommt der Nutzungssatz hinzu, bezogen auf bezug_nutzungssatz (sa-svlfg-ber-ueber-100ha).",
   "begruendung": "Keine Annahme über die Sache, nur Zahlenträger: Formel und Grenzen sind belegt (Satzung in der Fassung des 57. Nachtrags, Anlage 1 Ziffer 1; in der Wissensbasis als Anmerkung zur Kennzahl alltag-svlfg-ber-je-ha-spanne und im Quellensteckbrief svlfg-2025-satzung-57-nachtrag), stehen dort aber nicht als Zahlenfelder. Eine Prüfung vergleicht die Koeffizienten mit dem Wortlaut der Anmerkung. Die Formel ergibt bei 5 ha genau 5 × 0,3487 BER und trifft die Beitragsbeispiele der Wissensbasis (10 ha 330 €, 50 ha 1.094 €; Tabelle in alltag/unfallversicherung-svlfg.md).",
   "status": "spielannahme",
   "kennungen": [
@@ -639,11 +748,19 @@
  },
  {
   "id": "sa-svlfg-ber-ueber-100ha",
-  "regel": "Stand 10. Über 100 ha wird die Satzungsformel für 5–100 ha fortgesetzt, aber nicht unter der Untergrenze der belegten Spanne (0,1037 BER/ha, alltag-svlfg-ber-je-ha-spanne). Als Spanne gilt: Untergrenze 0,1037 BER/ha bis zum Satz je ha bei 100 ha (keine weitere Degression).",
-  "begruendung": "Die Satzung rechnet über 100 ha mit dem betriebsindividuellen Nutzungssatz; die Wissensbasis gibt diese Formel nicht wieder (Steckbrief svlfg-2025-satzung-57-nachtrag, Grenzen; Eintrag alltag/unfallversicherung-svlfg.md, Offene Fragen). Belegt ist nur die Spanne 0,3487 bis 0,1037 BER/ha bis 1.000 ha. Die fortgesetzte Formel bleibt bis 1.000 ha in dieser Spanne (1.000 ha: 0,1083 BER/ha) und unterschreitet sie erst darüber (1.600 ha: 0,0871 BER/ha); dort greift die Untergrenze. Über 1.000 ha ist auch die Spanne nicht belegt. Wirkung: 1.000 ha rund 7.405 € (Spanne 7.092–17.488 €) statt 23.554 € bis Stand 9; 1.600 ha 11.347 € (Untergrenze greift) statt 37.628 €.",
+  "wert": 5,
+  "einheit": "Fm je ha und Jahr",
+  "regel": "Nutzungssatz NS für den Beitrag über 100 ha, wenn der Betrieb keinen angibt (Eingabe nutzungssatz). Die Berechnungseinheiten folgen der Satzungsformel: BER = ((a + b · (ha + verschiebung_ha)^exponent · ((ha − bis_ha) + k · (NS − 5) · (ha − formel_bis_ha))) · faktor1) · faktor2 mit k = nhb-svlfg-nutzungssatz-koeffizient, NS mindestens nhb-svlfg-nutzungssatz-min (4 Fm/ha); ab nhb-svlfg-degression-ende (1.000 ha) gilt der Satz je ha von 1.000 ha. Spanne ohne Angabe: NS von 4 bis zur Holznutzung im Privatwald von 100 bis 200 ha (nhb-nutzung-pw-100-200ha, 7,2 Efm/ha·a).",
+  "begruendung": "Die Formel ist belegt (Satzung, Anlage 1 Ziffer 1); Annahme ist nur der Nutzungssatz eines Betriebs, der keinen angibt. 5 Fm/ha ist der Bezugswert der Formel selbst: Der Zusatzterm verschwindet, der Beitrag schließt bei 100 ha ohne Knick an. Bis zum 23.12.2026 stand hier die Fortsetzung der Formel bis 100 ha mit Untergrenze 0,1037 BER/ha; das entspricht bis 1.000 ha genau NS = 5, war darüber aber zu niedrig (1.600 ha: 11.347 statt 11.849 €).",
   "status": "spielannahme",
   "kennungen": [
-   "alltag-svlfg-ber-je-ha-spanne"
+   "alltag-svlfg-ber-je-ha-spanne",
+   "nhb-svlfg-nutzungssatz-koeffizient",
+   "nhb-svlfg-nutzungssatz-min",
+   "nhb-svlfg-degression-ende",
+   "nhb-svlfg-ber-130ha-6-5",
+   "nhb-svlfg-beitrag-100ha-2025",
+   "nhb-nutzung-pw-100-200ha"
   ]
  },
  {
@@ -654,7 +771,7 @@
    "ber_max": 350
   },
   "regel": "Stand 10. Grundbeitrag = BER × Hebesatz (alltag-svlfg-hebesatz-2025) × faktor, mindestens alltag-svlfg-grundbeitrag-min-2025, höchstens alltag-svlfg-grundbeitrag-max-2025. ber_min und ber_max dienen nur der Prüfung.",
-  "begruendung": "Zahlenträger für belegte Werte ohne eigene Kennzahl: Faktor 0,1496 (svlfg-2026-beitrag-lbg-2025, im Eintrag alltag/unfallversicherung-svlfg.md), 87,5 und 350 BER (Satzung § 46, Steckbrief svlfg-2025-satzung-57-nachtrag). 87,5 × 7,49 × 0,1496 = 98,04 € und 350 × 7,49 × 0,1496 = 392,18 € treffen die Kennzahlen des Mindest- und Höchstgrundbeitrags. Bis Stand 9 rechnete das Modul stets mit dem Mindestgrundbeitrag; ein reiner Forstbetrieb erreicht 87,5 BER erst bei mehreren hundert Hektar (mit sa-svlfg-ber-ueber-100ha ab rund 680 ha; 1.000 ha: 121,33 € statt 98,04 €).",
+  "begruendung": "Zahlenträger für belegte Werte ohne eigene Kennzahl: Faktor 0,1496 (svlfg-2026-beitrag-lbg-2025, im Eintrag alltag/unfallversicherung-svlfg.md), 87,5 und 350 BER (Satzung § 46, Steckbrief svlfg-2025-satzung-57-nachtrag). 87,5 × 7,49 × 0,1496 = 98,04 € und 350 × 7,49 × 0,1496 = 392,18 € treffen die Kennzahlen des Mindest- und Höchstgrundbeitrags. Bis Stand 9 rechnete das Modul stets mit dem Mindestgrundbeitrag; ein reiner Forstbetrieb erreicht 87,5 BER erst bei mehreren hundert Hektar (bei einem Nutzungssatz von 5 Fm/ha ab rund 680 ha; 1.000 ha: 121,33 € statt 98,04 €).",
   "status": "spielannahme",
   "kennungen": [
    "alltag-svlfg-hebesatz-2025",
@@ -673,7 +790,8 @@
      "akh": "bt-akh-pw-unter-500",
      "gehaltsanteil": "bt-gehaltsanteil-pw-200-500",
      "aufwand": "bt-aufwand-pw-200-500",
-     "verwaltung": "bt-verwaltung-pw-unter-500"
+     "verwaltung": "bt-verwaltung-pw-unter-500",
+     "ak_je_betrieb": "nhb-ak-je-betrieb-pw-200-500"
     },
     {
      "name": "500-1000",
@@ -681,7 +799,8 @@
      "akh": "bt-akh-pw-500-1000",
      "gehaltsanteil": "bt-gehaltsanteil-pw-500-1000",
      "aufwand": "bt-aufwand-pw-500-1000",
-     "verwaltung": "bt-verwaltung-pw-500-1000"
+     "verwaltung": "bt-verwaltung-pw-500-1000",
+     "ak_je_betrieb": "nhb-ak-je-betrieb-pw-500-1000"
     },
     {
      "name": "ab-1000",
@@ -689,12 +808,13 @@
      "akh": "bt-akh-pw-ab-1000",
      "gehaltsanteil": "bt-gehaltsanteil-pw-ab-1000",
      "aufwand": "bt-aufwand-pw-ab-1000",
-     "verwaltung": "bt-verwaltung-pw-ab-1000"
+     "verwaltung": "bt-verwaltung-pw-ab-1000",
+     "ak_je_betrieb": "nhb-ak-je-betrieb-pw-ab-1000"
     }
    ]
   },
   "regel": "Stand 10. personalkosten() ordnet die Betriebsfläche der Größenklasse des Testbetriebsnetzes zu (unter 500, 500 bis unter 1.000, ab 1.000 ha) und gilt erst ab 200 ha. Die Klasse wählt die Kennzahlen für Arbeitsstunden je ha (Bayern), Gehaltsanteil und Aufwand je ha (Deutschland) und Verwaltungskosten (Bayern, nur Vergleich).",
-  "begruendung": "Klassengrenzen der Quellen (lwf-2025-tbn-mittelwerte-2024: Privatwald unter 500 / 500–1.000 / ab 1.000 ha; bmleh-2026-tbn-forst-2024: 200–500 / 500–1.000 / ab 1.000 ha; beide Testbetriebsnetze erfassen Betriebe ab 200 ha). Die bayerische Klasse unter 500 ha wird der bundesweiten Klasse 200–500 ha gleichgesetzt. Die Kennzahlen gelten je ha Holzboden; die Funktion setzt die übergebene Fläche ein. Nicht belegt und deshalb nicht gerechnet: Jahresstunden je Vollarbeitskraft, Personalbedarf unter 200 ha. Die Lohnkosten je Stunde nennt die Quelle je Klasse (27,4 / 30,5 / 30,4 €/h); die Kennzahl bt-lohnkosten-stunde führt nur die Spanne, deren Mitte gilt (sa-spanne-mitte).",
+  "begruendung": "Klassengrenzen der Quellen (lwf-2025-tbn-mittelwerte-2024: Privatwald unter 500 / 500–1.000 / ab 1.000 ha; bmleh-2026-tbn-forst-2024: 200–500 / 500–1.000 / ab 1.000 ha; beide Testbetriebsnetze erfassen Betriebe ab 200 ha). Die bayerische Klasse unter 500 ha wird der bundesweiten Klasse 200–500 ha gleichgesetzt. Die Kennzahlen gelten je ha Holzboden; die Funktion setzt die übergebene Fläche ein. Vollzeitkräfte (23.12.2026) = Lohnstunden ÷ Jahresstunden, als Spanne zwischen 1.819 produktiven Stunden je Waldarbeiter im Privatwald (nhb-stunden-je-ak-waldarbeiter-pw, eigene Division) und 1.548 Stunden eines Arbeitnehmers im Bund; zum Vergleich die Arbeitskräfte je Betrieb der Klasse. Nicht belegt und deshalb nicht gerechnet: Personalbedarf unter 200 ha. Die Lohnkosten je Stunde nennt die Quelle je Klasse (27,4 / 30,5 / 30,4 €/h); die Kennzahl bt-lohnkosten-stunde führt nur die Spanne, deren Mitte gilt (sa-spanne-mitte).",
   "status": "spielannahme",
   "kennungen": [
    "bt-akh-pw-unter-500",
@@ -707,7 +827,30 @@
    "bt-aufwand-pw-200-500",
    "bt-aufwand-pw-500-1000",
    "bt-aufwand-pw-ab-1000",
-   "bt-vak-je-betrieb-2012"
+   "bt-vak-je-betrieb-2012",
+   "nhb-stunden-je-ak-waldarbeiter-pw",
+   "nhb-jahresstunden-arbeitnehmer-bund",
+   "nhb-ak-je-betrieb-pw-200-500",
+   "nhb-ak-je-betrieb-pw-500-1000",
+   "nhb-ak-je-betrieb-pw-ab-1000"
+  ]
+ },
+ {
+  "id": "sa-grundsteuer-nichtwald",
+  "wert": {
+   "emz_je_ha_und_zahl": 100,
+   "gruenlandzahl": 40
+  },
+  "regel": "Grundsteuer A für Flächen, die kein Wald sind (Eingabe nichtwald: [{ art, flaeche, zahl? }]): Bewertungsfaktor × Kapitalisierungsfaktor × Messzahl × Hebesatz wie beim Wald. Faktor je ha: gruenland und acker = nhb-grst-landw-grundbetrag + nhb-grst-landw-je-emz × 100 × Grünland- oder Ackerzahl; geringstland, unland, wasser nach nhb-grst-*. Ohne Angabe der Zahl Grünlandzahl 40.",
+  "begruendung": "Die Faktoren sind belegt (Bewertungsgesetz, Anlagen 27 und 31). Annahme ist nur die Vorgabe 40, dieselbe Zahl wie im Rechenbeispiel der Wissensbasis (nhb-grst-gruenland-je-ha-gz40, 14,64 €/ha); die Ertragsmesszahl ist Zahl × Fläche in Ar, also 100 je ha und Punkt. Welcher Nutzung eine Lichtung oder Blöße zugeordnet wird, entscheidet das Kataster; das Modul rechnet nur, was angegeben ist.",
+  "status": "spielannahme",
+  "kennungen": [
+   "nhb-grst-landw-grundbetrag",
+   "nhb-grst-landw-je-emz",
+   "nhb-grst-geringstland",
+   "nhb-grst-unland",
+   "nhb-grst-wasserflaeche",
+   "nhb-grst-gruenland-je-ha-gz40"
   ]
  },
  {
@@ -724,14 +867,13 @@
    },
    "schlepper_index": "hk-kostenindex-holzernte-motormanuell-2004-2023"
   },
-  "regel": "Arbeitszeit eines Hiebs (erntezeit.js). Zuordnung: harvester = Harvester und Forwarder; motormanuell = Fällen und Aufarbeiten von Hand und Rücken mit Schlepper; seilkran = Kombiseilgerät. Mit Zusatzmodul Erntezeit gelten dessen Zeiten, ohne die Leistungszahlen der Wissensbasis (Leistungstafel Bayern 2011 mit lohnstunden_je_mas Arbeitsstunden je Maschinenstunde; motormanuelle Aufarbeitung Bayern 1999; Rückeleistung Forstspezialschlepper Bayern 1998; Gebirgsharvester FVA). Pferd und, ohne Zusatzmodul, Seilkran: keine Zeit. Seillinie: Länge, Stützen und erschlossene Fläche je Aufstellung. Durchmesser und Stückmassen außerhalb des Modellbereichs werden auf den Rand gesetzt. Kostenvergleich: Stunden × Sätze (Harvester 2023 und Forwarder einschließlich Fahrer; Schlepper 2004 einschließlich Fahrer, mit schlepper_index fortgeschrieben; Waldarbeit Bayern 2024; Motorsäge ohne eigenen Satz).",
-  "begruendung": "Lohnstunden je Maschinenstunde: Anmerkung der Kennzahlen ve-hf-maschinenkosten-harvester und -forwarder (1,3 bzw. 1,1 Lohnstunden). Die Maße der Seillinie sind nicht belegt; sie bestimmen nur den Anteil von Auf- und Abbau. Die Pferdeleistung der Wissensbasis (ve-pferd-leistung) gilt nur für Stangenholz und für das ganze Team und wird deshalb nicht übertragen. Die Zeiten des Zusatzmoduls stammen für Harvester, Forwarder, Schlepper und motormanuelle Ernte aus deutschen Forstverwaltungen, für Seilgeräte aus der Schweiz; die Erntekosten des Moduls werden daraus nicht berechnet.",
+  "regel": "Arbeitszeit eines Hiebs (erntezeit.js). Zuordnung: harvester = Harvester und Forwarder; motormanuell = Fällen und Aufarbeiten von Hand und Rücken mit Schlepper; seilkran = Kombiseilgerät. Mit Zusatzmodul Erntezeit gelten dessen Zeiten, ohne die Leistungszahlen der Wissensbasis (Maschinenzeiten nach sa-maschinenleistung mit lohnstunden_je_mas Arbeitsstunden je Maschinenstunde; motormanuelle Zeiten nach Stückmasse, sa-motormanuell-zeitkosten; Rückeleistung Forstspezialschlepper Bayern 1998; Gebirgsharvester FVA). Pferd und, ohne Zusatzmodul, Seilkran: keine Zeit. Seillinie: Länge, Stützen und erschlossene Fläche je Aufstellung. Durchmesser und Stückmassen außerhalb des Modellbereichs werden auf den Rand gesetzt. Kostenvergleich: Stunden × Sätze (Harvester 2023 und Forwarder einschließlich Fahrer; Schlepper 2004 einschließlich Fahrer, mit schlepper_index fortgeschrieben; Waldarbeit Bayern 2024; Motorsäge ohne eigenen Satz).",
+  "begruendung": "Lohnstunden je Maschinenstunde: Anmerkung der Kennzahlen ve-hf-maschinenkosten-harvester und -forwarder (1,3 bzw. 1,1 Lohnstunden). Die Maße der Seillinie sind nicht belegt; sie bestimmen nur den Anteil von Auf- und Abbau. Die Pferdeleistung der Wissensbasis (ve-pferd-leistung) gilt nur für Stangenholz und für das ganze Team und wird deshalb nicht übertragen. Die Zeiten des Zusatzmoduls stammen für Harvester, Forwarder, Schlepper und motormanuelle Ernte aus deutschen Forstverwaltungen, für Seilgeräte aus der Schweiz; die Erntekosten des Moduls werden daraus nicht berechnet. Prüfung an deutschen Erhebungen (23.12.2026): Harvester, Forwarder, Schlepper und Nadelholz gestützt; unsicher sind Laubholz bis 35 cm BHD (Belege von 0,12 bis 0,9 h/Efm) und schwaches Nadelholz (Thüringer Einzelfall 0,21 gegen 0,13 MAS/Efm). Bis zum 23.12.2026 rechnete das Modul ohne Zusatzmodul mit der Leistungstafel Bayern 2011 bis ins Starkholz und mit festen 1,5 Fm je Stunde beim Aufarbeiten.",
   "status": "spielannahme",
   "ersetzen_durch": "Arbeitszeitstudien oder Unternehmerleistungen aus Thüringen je Verfahren und Stückmasse.",
   "kennungen": [
    "ve-hf-leistung-harvester-sv-0-13",
    "ve-hf-leistung-forwarder-sv-0-13",
-   "ve-mm-leistung-aufarbeitung-hgt",
    "ve-mm-leistung-schlepper-bhd-15",
    "ve-fva-produktivitaet-gebirgsharvester",
    "wm-hf-dienstleistungssatz-harvester-2023",
@@ -746,15 +888,58 @@
    "ausmass": "bestand"
   },
   "regel": "Mit Zusatzmodul Kalamität werden die Erntekosten von Hieben mit dem Merkmal schadholz mit dessen Kostenfaktor für das Ausmaß `ausmass` vervielfacht (Schaden an einem Bestand: 1,15). Der Hieb kann das Ausmaß mit schadausmass selbst angeben. Der Erlösfaktor des Zusatzmoduls wird nicht angewandt. Ohne Zusatzmodul: kein Zuschlag.",
-  "begruendung": "Mehrkosten sind belegt: 3,9 €/Efm bundesweit 2018–2020 (fc-q-mehrkosten-aufarbeitung-kalamitaet) und 3–4 €/fm in Thüringen 2018 (fc-k-erntekosten-zuschlag-kalamitaet-2018); bei Erntekosten um 22–31 €/Fm ergibt der Faktor 1,15 rund 3,3–4,6 €/Fm. Der Erlös ist im Spiel schon doppelt gemindert (Preisfaktor des Betriebsmoduls für den Markt, sa-schadholz-guete für die Qualität); ein weiterer Faktor würde doppelt zählen.",
+  "begruendung": "Der Faktor 1,15 ist auch bei seinem Erstautor eine Modellannahme (nh-schadholz-erntekosten-aufschlag, 15 %, mit Verweis auf eine hier nicht gelesene Auswertung). Unabhängig davon gestützt ist die Größenordnung: Befragte Forstleute erwarten bei Sturmholz 10 bis 21 % Mehrkosten bei Nadelholz und 12 bis 24 % bei Laubholz (wm-kalamitaet-*), und die Landesforstanstalt nennt für 2018 Mehrkosten von 3–4 €/fm (fc-k-erntekosten-zuschlag-kalamitaet-2018); bei Erntekosten um 22–31 €/Fm ergibt der Faktor rund 3,3–4,6 €/Fm. Kein eigener Beleg sind die 3,9 €/Efm der bundesweiten Schadensberechnung (fc-q-mehrkosten-aufarbeitung-kalamitaet): Sie sind dort selbst pauschal mit +15 % gerechnet. Der Erlös ist im Spiel schon doppelt gemindert (Preisfaktor des Betriebsmoduls für den Markt, sa-schadholz-guete für die Qualität); ein weiterer Faktor würde doppelt zählen.",
   "status": "spielannahme",
   "kennungen": [
-   "fc-q-mehrkosten-aufarbeitung-kalamitaet",
-   "fc-k-erntekosten-zuschlag-kalamitaet-2018"
+   "wm-kalamitaet-erntekosten-sturm-klein-nadel",
+   "wm-kalamitaet-erntekosten-sturm-gross-nadel",
+   "wm-kalamitaet-erntekosten-sturm-klein-laub",
+   "wm-kalamitaet-erntekosten-sturm-gross-laub",
+   "fc-k-erntekosten-zuschlag-kalamitaet-2018",
+   "nh-schadholz-erntekosten-aufschlag",
+   "fc-q-mehrkosten-aufarbeitung-kalamitaet"
   ]
  },
  {
   "id": "sa-alterswertfaktor",
+  "wert": {
+   "fichte": [
+    0.288,
+    3.41,
+    -4.335,
+    1.637
+   ],
+   "kiefer": [
+    0.794,
+    2.499,
+    -4.014,
+    1.721
+   ],
+   "buche": [
+    0.897,
+    2.318,
+    -3.947,
+    1.732
+   ],
+   "eiche": [
+    0.843,
+    2.407,
+    -3.968,
+    1.718
+   ]
+  },
+  "regel": "Alterswertfaktor f(x) = c1·x + c2·x² + c3·x³ + c4·x⁴ mit x = Alter / Umtriebszeit, f(1) = 1 (bestandeswert.js), Fassung ab 01.04.2019. Zuordnung nach dem Tabellenwerk: Fichte auch Tanne und Douglasie, Kiefer auch Lärche, Buche auch übriges Laubholz außer Eiche. Andere Umtriebszeiten werden über x umgerechnet.",
+  "begruendung": "Eigene Ausgleichsrechnung an die seit 01.04.2019 geltenden Alterswertfaktoren (Tabellenwerk der Niedersächsischen Landesforsten, Tab. 1.14, nach der Arbeitsgemeinschaft Waldbewertung). Größte Abweichung 0,006, im Mittel 0,002 (540 Tafelwerte, je eine Umtriebszeit: Fichte 100, Kiefer 120, Buche 140, Eiche 180 Jahre). Dass Alter bei anderer Umtriebszeit im gleichen Verhältnis umgerechnet wird, sagt das Tabellenwerk selbst. Bis zum 23.12.2026 galt die Reihe von 1999 (sa-alterswertfaktor-1999).",
+  "status": "spielannahme",
+  "kennungen": [
+   "nhb-awf2019-fichte-u100-a60",
+   "nhb-awf2019-kiefer-u120-a60",
+   "nhb-awf2019-buche-u140-a80",
+   "nhb-awf2019-eiche-u180-a100"
+  ]
+ },
+ {
+  "id": "sa-alterswertfaktor-1999",
   "wert": {
    "fichte": [
     0.659,
@@ -781,8 +966,8 @@
     -0.286
    ]
   },
-  "regel": "Alterswertfaktor f(x) = c1·x + c2·x² + c3·x³ + c4·x⁴ mit x = Alter / Umtriebszeit, f(1) = 1 (bestandeswert.js). Zuordnung nach Anlage 8 der sächsischen Richtlinien: Fichte auch Tanne und Douglasie, Kiefer auch Lärche, Buche auch übriges Laubholz außer Eiche.",
-  "begruendung": "Eigene Ausgleichsrechnung an die Tafeln der sächsischen Waldwertermittlungsrichtlinien 2000 (Anlage 8), die danach bundesweit eingeführt sind. Die Tafelwerte verschiedener Umtriebszeiten fallen über x auf eine Kurve. Größte Abweichung 0,004, im Mittel 0,001 (3.270 Tafelwerte).",
+  "regel": "Wie sa-alterswertfaktor, aber für die überholte Reihe von 1999; nur auf Verlangen (reihe: '1999').",
+  "begruendung": "Eigene Ausgleichsrechnung an die Tafeln der sächsischen Waldwertermittlungsrichtlinien 2000 (Anlage 8); sie waren ab 1999 bundesweit eingeführt und sind seit dem 01.04.2019 überholt. Die Tafelwerte verschiedener Umtriebszeiten fallen über x auf eine Kurve. Größte Abweichung 0,004, im Mittel 0,001 (3.270 Tafelwerte). Gebraucht nur, um das Rechenbeispiel dieser Richtlinie nachzurechnen und alte Gutachten zu vergleichen.",
   "status": "spielannahme",
   "kennungen": [
    "kauf-alterswertfaktor-fichte-u100-a60",

@@ -9,6 +9,7 @@ import { artInfo, summen } from './sortierung.js';
 export const VERFAHREN = ['harvester', 'motormanuell', 'seilkran', 'gebirgsharvester', 'pferd'];
 
 const HARVESTER_STUETZSTELLEN = ['0-13', '0-31', '0-47', '0-77', '1-2'];
+const alsZahl = (s) => Number(s.replace('-', '.'));
 
 function logLog(x0, y0, x1, y1, x) {
   const t = (Math.log(x) - Math.log(x0)) / (Math.log(x1) - Math.log(x0));
@@ -29,7 +30,7 @@ function interpoliereLogLog(punkte, x) {
 }
 
 function stuetzstellen(zahlen, prefix) {
-  return HARVESTER_STUETZSTELLEN.map((s) => [Number(s.replace('-', '.')), zahlen.wert(`${prefix}${s}`)]);
+  return HARVESTER_STUETZSTELLEN.map((s) => [alsZahl(s), zahlen.wert(`${prefix}${s}`)]);
 }
 
 /**
@@ -43,6 +44,65 @@ export function lohnkostenJeMas(zahlen, maschine) {
   if (maschine === 'harvester') return zahlen.wert('wm-hf-lohnkosten-je-mas-2011');
   if (maschine === 'forwarder') return zahlen.wert('hk-hf-lohnkosten-je-mas-tragschlepper-2011');
   throw new Error(`Wirtschaftsmodul: unbekannte Maschine „${maschine}“ (erlaubt: harvester, forwarder).`);
+}
+
+/** Log-log-Interpolation; außerhalb der Stützstellen der Randwert. */
+function begrenztLogLog(punkte, x) {
+  return interpoliereLogLog(punkte, Math.min(punkte[punkte.length - 1][0], Math.max(punkte[0][0], x)));
+}
+
+/**
+ * Maschinenarbeitsstunden je Fm von Harvester oder Forwarder nach Stückmasse (Vfm), sa-maschinenleistung: im schwachen
+ * Holz die Leistungstafel Bayern 2011, darüber deutsche Erhebungen (Tagesaufschriebe, Metaanalyse).
+ * @param {'harvester'|'forwarder'} maschine
+ */
+export function maschinenzeit(zahlen, maschine, stueckmasse) {
+  const a = zahlen.eintrag('sa-maschinenleistung').wert;
+  if (!a[`${maschine}_tafel`]) throw new Error(`Wirtschaftsmodul: unbekannte Maschine „${maschine}“ (erlaubt: harvester, forwarder).`);
+  const jeVfm = zahlen.wert('wm-efm-vfm-verhaeltnis');
+  const punkte = a[`${maschine}_tafel`].map((s) => [alsZahl(s), 1 / zahlen.wert(`ve-hf-leistung-${maschine}-sv-${s}`)]);
+  for (const s of a[`${maschine}_erhebung`]) {
+    const bhd = a.bhd_zu_efm[s];
+    const h = maschine === 'forwarder'
+      ? zahlen.wert(`nh-forwarder-mas-je-efm-bhd-${bhd}-metaanalyse`)
+      : (zahlen.wert(`nh-harvester-mas-je-fm-tagesaufschriebe-${s}fm`) + zahlen.wert(`nh-harvester-mas-je-efm-fichte-bhd-${bhd}-metaanalyse`)) / 2;
+    punkte.push([a.erhebung_efm[s] / jeVfm, h]);
+  }
+  return begrenztLogLog(punkte, stueckmasse);
+}
+
+/** Arbeitsstunden je Fm für motormanuelles Fällen und Aufarbeiten nach Stückmasse (Vfm), sa-motormanuell-zeitkosten. */
+export function motormanuellzeit(zahlen, art, stueckmasse) {
+  const { efm } = zahlen.eintrag('sa-motormanuell-zeitkosten').wert;
+  const gruppe = artInfo(zahlen, art).gruppe === 'nadel' ? 'nadelholz' : 'laubholz';
+  const punkte = Object.entries(efm).map(([s, m]) => [m, zahlen.wert(`nh-motormanuell-h-je-efm-${gruppe}-${s}efm`)]);
+  return begrenztLogLog(punkte, stueckmasse * zahlen.wert('wm-efm-vfm-verhaeltnis'));
+}
+
+/** Schlepperstunden je Fm nach BHD (Forstspezialschlepper, Bayern 1998), Leistung linear zwischen den Stützstellen. */
+export function schlepperzeit(zahlen, bhd) {
+  const p = [15, 20, 25, 30, 35].map((d) => [d, zahlen.wert(`ve-mm-leistung-schlepper-bhd-${d}`)]);
+  const x = Math.min(35, Math.max(15, bhd));
+  const i = Math.max(1, p.findIndex(([d]) => x <= d));
+  const [[x0, y0], [x1, y1]] = [p[i - 1], p[i]];
+  return 1 / (y0 + ((x - x0) / (x1 - x0)) * (y1 - y0));
+}
+
+/** Motormanuelle Ernte aus Arbeitszeit × Lohn und Schlepperzeit × Satz in €/Fm (sa-motormanuell-zeitkosten). */
+export function motormanuellZeitkosten(zahlen, { art, bhd, stueckmasse }) {
+  const a = zahlen.eintrag('sa-motormanuell-zeitkosten').wert;
+  const schlepper = zahlen.wert('hk-cremer-stundensatz-forstspezialschlepper-2008') * zahlen.wert(a.schlepper_index);
+  return motormanuellzeit(zahlen, art, stueckmasse) * zahlen.wert('hk-lwf-gesamtlohnkosten-koerperschaftswald-bayern-2024') + schlepperzeit(zahlen, bhd) * schlepper;
+}
+
+/** Erntekosten einschließlich Rücken nach BHD, Ansätze der Niedersächsischen Landesforsten 2026 (Fichte ab 10, Buche ab 20 cm). */
+export function erntekostenNiedersachsen(zahlen, art, bhd) {
+  const nadel = artInfo(zahlen, art).gruppe === 'nadel';
+  const p = (nadel ? [10, 20, 30, 40, 50] : [20, 30, 40, 50]).map((d) => [d, zahlen.wert(`nh-erntekosten-nds-${nadel ? 'fichte' : 'buche'}-bhd-${d}`)]);
+  const x = Math.min(50, Math.max(p[0][0], bhd));
+  const i = Math.max(1, p.findIndex(([d]) => x <= d));
+  const [[x0, y0], [x1, y1]] = [p[i - 1], p[i]];
+  return y0 + ((x - x0) / (x1 - x0)) * (y1 - y0);
 }
 
 /** Kostenstand der Erntekosten des Moduls (Stand 6): alle Sätze, soweit belegt, auf 2023. */
@@ -125,13 +185,16 @@ export function harvesterPreisanpassung(zahlen) {
  * Geltungsbereich der Tafel 0,13–1,2 Fm (sa-harvester-geltungsbereich):
  *   - Schwachholz: Tafel (unter 0,13 Fm log-log fortgesetzt), höchstens der Satz für motormanuelles Schwachholz;
  *     das gilt auch innerhalb der Tafel, wo der Harvester teurer wäre (Verfahrenswahl nach Kosten);
- *   - über 1,2 Fm: kombiniertes Starkholzverfahren (Königsbronner Verfahren) statt Randwert.
+ *   - über 1,2 Fm: kombiniertes Starkholzverfahren (Königsbronner Verfahren) statt Randwert; derselbe Satz ist im
+ *     Bereich der Tafel die Untergrenze, weil deren Leistung im Starkholz zu hoch ist (sa-harvester-untergrenze).
  * Beide Ersatzsätze sind FVA-Werte auf dem Kostenstand 2023 (fvaSatz). `spanne`: dieselbe Rechnung mit den
- * Grenzen der Preisanpassung und der Kostenindizes.
+ * Grenzen der Preisanpassung und der Kostenindizes; unten ohne die Untergrenze, oben mindestens
+ * Maschinenzeiten der Erhebungen × Sätze (maschinenzeit).
  */
 export function harvesterkosten(zahlen, stueckmasse) {
   zahlen.eintrag('sa-stueckmasse-vfm');
   zahlen.eintrag('sa-harvester-geltungsbereich');
+  zahlen.eintrag('sa-harvester-untergrenze');
   const punkte = stuetzstellen(zahlen, 'wm-hf-gesamtkosten-sv-');
   const zuschlag = zahlen.wert('ve-hf-unternehmerzuschlag') / 100;
   const pa = harvesterPreisanpassung(zahlen);
@@ -145,11 +208,16 @@ export function harvesterkosten(zahlen, stueckmasse) {
   const rechne = (i) => {
     const f = i === 1 ? faktor : pa.spanne[i / 2];
     const fva = (k) => (i === 1 ? fvaSatz(zahlen, k) : fvaSatzSpanne(zahlen, k)[i / 2]);
-    if (stueckmasse > hi) return { satz: fva(kb), verfahren: 'kombiniert-starkholz' };
+    // Obere Grenze: Maschinenzeiten der Erhebungen × Systemkosten 2011 × Unternehmergewinn × Preisanpassung.
+    const zeitkosten = () => (1 + zuschlag) * faktor * ['harvester', 'forwarder']
+      .reduce((s, m) => s + maschinenzeit(zahlen, m, stueckmasse) * (zahlen.wert(`ve-hf-maschinenkosten-${m}`) + lohnkostenJeMas(zahlen, m)), 0);
+    if (stueckmasse > hi) return { satz: i === 2 ? Math.max(fva(kb), zeitkosten()) : fva(kb), verfahren: 'kombiniert-starkholz' };
     const harv = interpoliereLogLog(punkte, stueckmasse) * (1 + zuschlag) * f;
     // Schwachholz: Wird der Harvester teurer als motormanuelle Schwachholzernte, gilt diese (Verfahrenswahl nach Kosten).
     const mm = fva(sh);
     if (harv > mm) return { satz: mm, verfahren: 'motormanuell-schwachholz' };
+    if (i === 1 && harv < fva(kb)) return { satz: fva(kb), verfahren: 'harvester-untergrenze' };
+    if (i === 2) return { satz: Math.min(mm, Math.max(harv, fva(kb), zeitkosten())), verfahren: 'harvester' };
     return { satz: harv, verfahren: stueckmasse < lo ? 'harvester-fortgesetzt' : 'harvester' };
   };
   const mitte = rechne(1);
@@ -157,15 +225,12 @@ export function harvesterkosten(zahlen, stueckmasse) {
 }
 
 /**
- * Anteil des Rückens (Forwarder) an den Harvester-/Forwarderkosten bei gegebenem Stückvolumen (Leistungstafel 2011).
+ * Anteil des Rückens (Forwarder) an den Harvester-/Forwarderkosten bei gegebenem Stückvolumen (maschinenzeit).
  * Lohnkosten je Maschine getrennt (Harvester 46,35, Tragschlepper 39,22 €/MAS).
  */
 export function rueckeanteil(zahlen, stueckmasse) {
-  const sv = Math.min(Math.max(stueckmasse, 0.13), 1.2);
-  const pH = interpoliereLogLog(stuetzstellen(zahlen, 've-hf-leistung-harvester-sv-'), sv);
-  const pF = interpoliereLogLog(stuetzstellen(zahlen, 've-hf-leistung-forwarder-sv-'), sv);
-  const kH = (zahlen.wert('ve-hf-maschinenkosten-harvester') + lohnkostenJeMas(zahlen, 'harvester')) / pH;
-  const kF = (zahlen.wert('ve-hf-maschinenkosten-forwarder') + lohnkostenJeMas(zahlen, 'forwarder')) / pF;
+  const kH = (zahlen.wert('ve-hf-maschinenkosten-harvester') + lohnkostenJeMas(zahlen, 'harvester')) * maschinenzeit(zahlen, 'harvester', stueckmasse);
+  const kF = (zahlen.wert('ve-hf-maschinenkosten-forwarder') + lohnkostenJeMas(zahlen, 'forwarder')) * maschinenzeit(zahlen, 'forwarder', stueckmasse);
   return kF / (kH + kF);
 }
 
@@ -256,23 +321,33 @@ export function pruefeVerfahren(zahlen, verfahren, gelaende = {}, bhd = null) {
  * mit ihrer Mitte) und `kostenstand` (Jahr des Kostenstands; Gebirgsharvester 2025, siehe README).
  */
 export function erntekostensatz(zahlen, verfahren, baum, gelaende = null) {
-  const grund = grundsatz(zahlen, verfahren, baum);
+  // Am Hang über der Gassengrenze gilt motormanuell der belegte Hangsatz; die Zeitrechnung (ebene Lagen) senkt ihn nicht.
+  const hang = (gelaende?.hangneigung ?? 0) > zahlen.spanne('ve-fe-gassen-hangneigung-max')[1];
+  const grund = grundsatz(zahlen, verfahren, baum, hang);
   if (!gelaende) return grund;
   const z = erntezuschlaege(zahlen, verfahren, baum, gelaende);
   if (!z.teile.length) return grund;
   return { ...grund, satz: (grund.satz + z.betrag) * z.faktor, spanne: grund.spanne.map((s) => (s + z.betrag) * z.faktor), zuschlaege: z.teile };
 }
 
-function grundsatz(zahlen, verfahren, { art, bhd, stueckmasse }) {
+function grundsatz(zahlen, verfahren, { art, bhd, stueckmasse }, hang = false) {
   switch (verfahren) {
     case 'harvester':
       return { ...harvesterkosten(zahlen, stueckmasse), kennung: 've-hf-*' };
     case 'motormanuell': {
-      // FVA-Sätze mit Kostenstand 2004, mit dem Kostenindex motormanuell auf 2023 gebracht.
-      const id = bhd < zahlen.wert('sa-motormanuell-schwachholz-bhd')
-        ? 'erntekosten-fva-motormanuell-schwachholz'
-        : artInfo(zahlen, art).gruppe === 'nadel' ? 'erntekosten-fva-motormanuell-nadelholz' : 'erntekosten-fva-motormanuell-laubholz';
-      return { satz: fvaSatz(zahlen, id), spanne: fvaSatzSpanne(zahlen, id), kostenstand: KOSTENSTAND, kennung: id };
+      // FVA-Sätze mit Kostenstand 2004, mit dem Kostenindex motormanuell auf 2023 gebracht; ab der Schwachholzgrenze
+      // höchstens Arbeitszeit × Lohn + Rücken nach Stückmasse (sa-motormanuell-zeitkosten).
+      const nadel = artInfo(zahlen, art).gruppe === 'nadel';
+      const schwach = bhd < zahlen.wert('sa-motormanuell-schwachholz-bhd');
+      const id = schwach ? 'erntekosten-fva-motormanuell-schwachholz' : nadel ? 'erntekosten-fva-motormanuell-nadelholz' : 'erntekosten-fva-motormanuell-laubholz';
+      const satz = fvaSatz(zahlen, id);
+      const spanne = fvaSatzSpanne(zahlen, id);
+      const fest = { satz, spanne, kostenstand: KOSTENSTAND, kennung: id };
+      if (schwach || hang || !(stueckmasse > 0)) return fest;
+      const zeit = motormanuellZeitkosten(zahlen, { art, bhd, stueckmasse });
+      const wahl = Math.min(satz, zeit);
+      const unten = Math.min(wahl, spanne[0], nadel ? zeit : erntekostenNiedersachsen(zahlen, art, bhd));
+      return { ...fest, satz: wahl, spanne: [unten, Math.max(spanne[1], zeit)], kennung: zeit < satz ? 'sa-motormanuell-zeitkosten' : id };
     }
     case 'seilkran': {
       const id = 'pk-erntekosten-th-seilkran-gebirgsharvester-2023-mittel';
@@ -539,6 +614,7 @@ export function erntekostenAuskunft(zahlen) {
       modell: z('pk-erntekosten-th-seilkran-gebirgsharvester-2023-mittel'),
     },
     pferd: { fortgeschrieben2025: z('nl-pferd-gesamtverfahren-2025-fortgeschrieben'), modell: { wert: zahlen.eintrag('sa-pferd-kostenstand').wert, kennung: 'sa-pferd-kostenstand' } },
+    niedersachsen2026: Object.fromEntries([['fichte', [10, 20, 30, 40, 50]], ['buche', [20, 30, 40, 50]]].map(([a, d]) => [a, d.map((x) => ({ bhd: x, ...z(`nh-erntekosten-nds-${a}-bhd-${x}`) }))])),
     hinweis: 'Nur Vergleich: Das Modell rechnet Seilkran mit dem Thüringer Unternehmerpreis 2023 und Pferd mit 39 €/Efm (Kostenstand 2023).',
   };
 }
@@ -552,15 +628,40 @@ export function weglaenge(zahlen, betrieb) {
 
 // ---------------------------------------------------------------- jährliche Fixkosten
 
-/** Grundsteuer A (Bundesmodell): Fläche × Bewertungsfaktor × Kapitalisierungsfaktor × Messzahl × Hebesatz. */
-export function grundsteuer(zahlen, { flaeche, wuchsgebiet, hebesatz = null, kleineGemeinde = false }) {
+/** Flächenarten außerhalb des Waldes, für die grundsteuer() einen Bewertungsfaktor kennt (sa-grundsteuer-nichtwald). */
+export const NICHTWALD = ['gruenland', 'acker', 'geringstland', 'unland', 'wasser'];
+
+/** Bewertungsfaktor der Grundsteuer A in €/ha für eine Fläche außerhalb des Waldes; zahl: Grünland- oder Ackerzahl. */
+export function bewertungsfaktorNichtwald(zahlen, art, zahl = null) {
+  const a = zahlen.eintrag('sa-grundsteuer-nichtwald').wert;
+  switch (art) {
+    case 'gruenland':
+    case 'acker': {
+      const n = zahl ?? a.gruenlandzahl;
+      if (!(n >= 0)) throw new Error(`Wirtschaftsmodul: ungültige Grünland- oder Ackerzahl „${zahl}“.`);
+      return zahlen.wert('nhb-grst-landw-grundbetrag') + zahlen.wert('nhb-grst-landw-je-emz') * a.emz_je_ha_und_zahl * n;
+    }
+    case 'geringstland': return zahlen.wert('nhb-grst-geringstland');
+    case 'unland': return zahlen.wert('nhb-grst-unland');
+    case 'wasser': return zahlen.wert('nhb-grst-wasserflaeche');
+    default: throw new Error(`Wirtschaftsmodul: kein Bewertungsfaktor der Grundsteuer für „${art}“ (erlaubt: ${NICHTWALD.join(', ')}).`);
+  }
+}
+
+/**
+ * Grundsteuer A (Bundesmodell): Σ Fläche × Bewertungsfaktor × Kapitalisierungsfaktor × Messzahl × Hebesatz.
+ * @param {object} b { flaeche (Wald, ha), wuchsgebiet, hebesatz?, kleineGemeinde?, nichtwald?: [{ art, flaeche (ha), zahl? }] }
+ *   nichtwald: Flächen zusätzlich zu flaeche, art aus NICHTWALD
+ */
+export function grundsteuer(zahlen, { flaeche, wuchsgebiet, hebesatz = null, kleineGemeinde = false, nichtwald = [] }) {
   const bf = zahlen.wert(`rn-kosten-grundsteuer-bewertungsfaktor-wg${wuchsgebiet}`);
   const kap = zahlen.wert('rn-kosten-grundsteuer-kapitalisierungsfaktor');
   const messzahl = zahlen.wert('kauf-grundsteuer-a-messzahl') / 1000;
   const hs =
     hebesatz ??
     zahlen.wert(kleineGemeinde ? 'rn-kosten-grundsteuer-a-hebesatz-th-2025-gemeinden-unter-1000' : 'rn-kosten-grundsteuer-a-hebesatz-th-2025');
-  return flaeche * bf * kap * messzahl * (hs / 100);
+  const wert = nichtwald.reduce((s, n) => s + n.flaeche * bewertungsfaktorNichtwald(zahlen, n.art, n.zahl), flaeche * bf);
+  return wert * kap * messzahl * (hs / 100);
 }
 
 /**
@@ -568,31 +669,41 @@ export function grundsteuer(zahlen, { flaeche, wuchsgebiet, hebesatz = null, kle
  *   bis 5 ha: ha × 0,3487 BER/ha (alltag-svlfg-ber-je-ha-bis-5);
  *   über 5 bis 100 ha: BER gesamt = ((1,3655 + 2,648 · (ha + 95)^−0,4933 · (ha − 5)) · 1,33) · 0,96
  *     (Satzungsformel, Anmerkung zu alltag-svlfg-ber-je-ha-spanne; Koeffizienten in sa-svlfg-ber-formel);
- *   über 100 ha: Die Satzung rechnet mit dem betriebsindividuellen Nutzungssatz (nicht belegt). Spielannahme
- *     sa-svlfg-ber-ueber-100ha: Formel fortgesetzt, nicht unter der Untergrenze der belegten Spanne
- *     (0,1037 BER/ha, alltag-svlfg-ber-je-ha-spanne); `spanne` von dieser Untergrenze bis zum Satz je ha bei 100 ha.
- * Bis Stand 9: über 5 ha derselbe Satz je ha wie bis 5 ha (sa-svlfg-ber-ueber-5ha).
- * @returns {{ ber: number, spanne: [number, number], bereich: 'bis-5ha'|'formel'|'ueber-100ha', kennungen: string[] }}
+ *   über 100 ha: statt (ha − 5) steht (ha − 5) + k · (NS − 5) · (ha − 100) mit dem Nutzungssatz NS des Betriebs in Fm/ha
+ *     (k = nhb-svlfg-nutzungssatz-koeffizient, NS mindestens nhb-svlfg-nutzungssatz-min); ab 1.000 ha
+ *     (nhb-svlfg-degression-ende) bleibt der Satz je ha. Ohne Angabe NS = 5 (sa-svlfg-ber-ueber-100ha), `spanne` dann von
+ *     NS 4 bis zur Nutzung im Privatwald dieser Größe (nhb-nutzung-pw-100-200ha).
+ * Bis Stand 9: über 5 ha derselbe Satz je ha wie bis 5 ha (sa-svlfg-ber-ueber-5ha); bis 23.12.2026 über 100 ha die Formel
+ * ohne Nutzungssatz, nicht unter 0,1037 BER/ha.
+ * @param {number|null} nutzungssatz Hiebsatz des Betriebs in Fm je ha und Jahr, wirkt nur über 100 ha
+ * @returns {{ ber: number, spanne: [number, number], bereich: 'bis-5ha'|'formel'|'ueber-100ha', nutzungssatz?: number, kennungen: string[] }}
  */
-export function svlfgBer(zahlen, flaeche) {
+export function svlfgBer(zahlen, flaeche, nutzungssatz = null) {
+  if (nutzungssatz != null && !(nutzungssatz >= 0)) throw new Error(`Wirtschaftsmodul: ungültiger Nutzungssatz „${nutzungssatz}“ (Fm je ha und Jahr).`);
   const f = zahlen.eintrag('sa-svlfg-ber-formel').wert;
   if (flaeche <= f.bis_ha) {
     const ber = flaeche * zahlen.wert('alltag-svlfg-ber-je-ha-bis-5');
     return { ber, spanne: [ber, ber], bereich: 'bis-5ha', kennungen: ['alltag-svlfg-ber-je-ha-bis-5'] };
   }
-  const formel = (ha) => ((f.a + f.b * (ha + f.verschiebung_ha) ** f.exponent * (ha - f.bis_ha)) * f.faktor1) * f.faktor2;
+  const formel = (ha, zusatz = 0) => ((f.a + f.b * (ha + f.verschiebung_ha) ** f.exponent * (ha - f.bis_ha + zusatz)) * f.faktor1) * f.faktor2;
   if (flaeche <= f.formel_bis_ha) {
     const ber = formel(flaeche);
     return { ber, spanne: [ber, ber], bereich: 'formel', kennungen: ['alltag-svlfg-ber-je-ha-spanne', 'sa-svlfg-ber-formel'] };
   }
-  zahlen.eintrag('sa-svlfg-ber-ueber-100ha');
-  const unten = zahlen.spanne('alltag-svlfg-ber-je-ha-spanne')[0] * flaeche;
-  const oben = (formel(f.formel_bis_ha) / f.formel_bis_ha) * flaeche;
+  const min = zahlen.wert('nhb-svlfg-nutzungssatz-min');
+  const k = zahlen.wert('nhb-svlfg-nutzungssatz-koeffizient');
+  const ha = Math.min(flaeche, zahlen.wert('nhb-svlfg-degression-ende'));
+  const rechne = (ns) => (formel(ha, k * (Math.max(min, ns) - f.bezug_nutzungssatz) * (ha - f.formel_bis_ha)) / ha) * flaeche;
+  const ns = nutzungssatz ?? zahlen.wert('sa-svlfg-ber-ueber-100ha');
+  const ber = rechne(ns);
+  const kennungen = ['alltag-svlfg-ber-je-ha-spanne', 'sa-svlfg-ber-formel', 'nhb-svlfg-nutzungssatz-koeffizient', 'nhb-svlfg-nutzungssatz-min', 'nhb-svlfg-degression-ende'];
+  if (nutzungssatz != null) return { ber, spanne: [ber, ber], bereich: 'ueber-100ha', nutzungssatz: Math.max(min, ns), kennungen };
   return {
-    ber: Math.max(formel(flaeche), unten),
-    spanne: [unten, oben],
+    ber,
+    spanne: [rechne(min), rechne(zahlen.wert('nhb-nutzung-pw-100-200ha'))],
     bereich: 'ueber-100ha',
-    kennungen: ['alltag-svlfg-ber-je-ha-spanne', 'sa-svlfg-ber-formel', 'sa-svlfg-ber-ueber-100ha'],
+    nutzungssatz: ns,
+    kennungen: [...kennungen, 'sa-svlfg-ber-ueber-100ha', 'nhb-nutzung-pw-100-200ha'],
   };
 }
 
@@ -601,14 +712,15 @@ export function svlfgBer(zahlen, flaeche) {
  *   Grundbeitrag = BER × Hebesatz × Faktor, mindestens Mindest-, höchstens Höchstgrundbeitrag (sa-svlfg-grundbeitrag);
  *   Risikobeitrag = BER × Wert je BER Forst; Bundesmittel senken nur den Risikobeitrag, nicht unter einen Gesamtbeitrag
  *   von 305 € (wer ohne Bundesmittel höchstens 305 € schuldet, erhält keine); bis 0,25 ha befreit.
- * Bis Stand 9 stets der Mindestgrundbeitrag; ein Unterschied entsteht erst über 87,5 BER (nach sa-svlfg-ber-ueber-100ha ab rund 680 ha).
+ * Bis Stand 9 stets der Mindestgrundbeitrag; ein Unterschied entsteht erst über 87,5 BER (bei NS = 5 ab rund 680 ha).
+ * nutzungssatz: siehe svlfgBer.
  * @returns {{ betrag, spanne, ber, grundbeitrag, risikobeitrag, bundesmittel, bereich, kennungen }}
  */
-export function berufsgenossenschaftTeile(zahlen, flaeche) {
+export function berufsgenossenschaftTeile(zahlen, flaeche, nutzungssatz = null) {
   if (flaeche <= zahlen.wert('alltag-svlfg-befreiung-grenze')) {
     return { betrag: 0, spanne: [0, 0], ber: 0, grundbeitrag: 0, risikobeitrag: 0, bundesmittel: 0, bereich: 'befreit', kennungen: ['alltag-svlfg-befreiung-grenze'] };
   }
-  const b = svlfgBer(zahlen, flaeche);
+  const b = svlfgBer(zahlen, flaeche, nutzungssatz);
   const g = zahlen.eintrag('sa-svlfg-grundbeitrag').wert;
   const hebesatz = zahlen.wert('alltag-svlfg-hebesatz-2025');
   const gmin = zahlen.wert('alltag-svlfg-grundbeitrag-min-2025');
@@ -640,8 +752,8 @@ export function berufsgenossenschaftTeile(zahlen, flaeche) {
 }
 
 /** Beitrag zur landwirtschaftlichen Berufsgenossenschaft (SVLFG), reiner Forstbetrieb (Betrag von berufsgenossenschaftTeile). */
-export function berufsgenossenschaft(zahlen, flaeche) {
-  return berufsgenossenschaftTeile(zahlen, flaeche).betrag;
+export function berufsgenossenschaft(zahlen, flaeche, nutzungssatz = null) {
+  return berufsgenossenschaftTeile(zahlen, flaeche, nutzungssatz).betrag;
 }
 
 const BETREUUNG = [
@@ -666,13 +778,15 @@ export function betreuung(zahlen, flaeche, fbgMitglied = false) {
 
 /**
  * Jährliche Fixkosten eines Betriebs als Buchungsposten.
- * @param {{ flaeche, wuchsgebiet, hebesatz?, kleineGemeinde?, betreuung?, fbg?, wbv?, versicherung?, zertifizierung?, weglaenge? }} b
+ * @param {{ flaeche, wuchsgebiet, hebesatz?, kleineGemeinde?, nichtwald?, nutzungssatz?, betreuung?, fbg?, wbv?, versicherung?, zertifizierung?, weglaenge? }} b
+ *   flaeche: Wald in ha; nichtwald: siehe grundsteuer; nutzungssatz: Hiebsatz in Fm je ha und Jahr, wirkt über 100 ha
+ *   auf die Berufsgenossenschaft
  */
 export function fixkosten(zahlen, b) {
   const p = [];
   const add = (unterart, betrag, kennungen) => p.push({ art: 'ausgabe', gruppe: 'fixkosten', unterart, betrag, kennungen });
-  add('grundsteuer', grundsteuer(zahlen, b), [`rn-kosten-grundsteuer-bewertungsfaktor-wg${b.wuchsgebiet}`, 'rn-kosten-grundsteuer-kapitalisierungsfaktor', 'kauf-grundsteuer-a-messzahl', 'rn-kosten-grundsteuer-a-hebesatz-th-2025']);
-  const bg = berufsgenossenschaftTeile(zahlen, b.flaeche);
+  add('grundsteuer', grundsteuer(zahlen, b), [`rn-kosten-grundsteuer-bewertungsfaktor-wg${b.wuchsgebiet}`, 'rn-kosten-grundsteuer-kapitalisierungsfaktor', 'kauf-grundsteuer-a-messzahl', 'rn-kosten-grundsteuer-a-hebesatz-th-2025', ...(b.nichtwald?.length ? ['nhb-grst-*', 'sa-grundsteuer-nichtwald'] : [])]);
+  const bg = berufsgenossenschaftTeile(zahlen, b.flaeche, b.nutzungssatz ?? null);
   add('berufsgenossenschaft', bg.betrag, bg.kennungen);
   if (b.betreuung) add('betreuung', betreuung(zahlen, b.flaeche, !!b.fbg), ['alltag-befoersterung-*']);
   if (b.fbg) {
@@ -704,10 +818,12 @@ export function fixkosten(zahlen, b) {
  *   Lohnkosten = Stunden × Lohnkosten je Stunde (bt-lohnkosten-stunde, Mitte; Spanne der Kennzahl);
  *   Gehälter (Leitung, Revierpersonal) = Anteil Gehälter × Unternehmensaufwand je ha der Klasse × ha
  *     (bt-gehaltsanteil-pw-*, bt-aufwand-pw-*, Deutschland).
- * Vollarbeitskräfte leitet die Funktion nicht ab: Jahresstunden je Vollarbeitskraft sind nicht belegt, und die einzige
- * VAK-Kennzahl (bt-vak-je-betrieb-2012) gilt für alle Klassen zusammen (Mittel 699 ha, 2012); sie steht in `vergleich`,
- * ebenso die Verwaltungskosten je ha (Kostenstelle, überschneidet sich mit den Gehältern, daher nicht addiert).
- * @returns {{ klasse, stunden, lohnkosten, gehaelter, summe, spanne, vergleich, preisstand, kennungen, hinweis }}
+ *   Vollzeitkräfte für die Lohnarbeit = Stunden ÷ Jahresstunden, nur als Spanne (nhb-stunden-je-ak-waldarbeiter-pw,
+ *     nhb-jahresstunden-arbeitnehmer-bund); Leitung und Büro stecken in den Gehältern, nicht in dieser Zahl.
+ * In `vergleich` stehen die Arbeitskräfte je Betrieb der Klasse (nhb-ak-je-betrieb-pw-*, 2024, Vollzeit, ohne
+ * Unternehmer), die ältere Zahl für alle Klassen (bt-vak-je-betrieb-2012, Mittel 699 ha) und die Verwaltungskosten je ha
+ * (Kostenstelle, überschneidet sich mit den Gehältern, daher nicht addiert).
+ * @returns {{ klasse, stunden, vollzeitkraefteLohn, lohnkosten, gehaelter, summe, spanne, vergleich, preisstand, kennungen, hinweis }}
  */
 export function personalkosten(zahlen, flaeche) {
   const a = zahlen.eintrag('sa-personal-tbn-klassen').wert;
@@ -727,19 +843,21 @@ export function personalkosten(zahlen, flaeche) {
     klasse: k.name,
     stunden,
     akhJeHa: akh,
+    vollzeitkraefteLohn: { spanne: [stunden / zahlen.wert('nhb-stunden-je-ak-waldarbeiter-pw'), stunden / zahlen.wert('nhb-jahresstunden-arbeitnehmer-bund')], kennungen: ['nhb-stunden-je-ak-waldarbeiter-pw', 'nhb-jahresstunden-arbeitnehmer-bund'] },
     lohnkosten,
     gehaelter,
     summe: lohnkosten.betrag + gehaelter.betrag,
     spanne: [lohnkosten.spanne[0] + gehaelter.betrag, lohnkosten.spanne[1] + gehaelter.betrag],
     vergleich: {
       verwaltungJeHa: { wert: zahlen.wert(k.verwaltung), kennung: k.verwaltung },
+      akJeBetrieb: { wert: zahlen.wert(k.ak_je_betrieb), kennung: k.ak_je_betrieb, anmerkung: zahlen.eintrag(k.ak_je_betrieb).anmerkung },
       vakJeBetrieb: { wert: zahlen.wert('bt-vak-je-betrieb-2012'), kennung: 'bt-vak-je-betrieb-2012', anmerkung: zahlen.eintrag('bt-vak-je-betrieb-2012').anmerkung },
     },
     preisstand,
     kennungen: [...lohnkosten.kennungen, ...gehaelter.kennungen, 'sa-personal-tbn-klassen'],
     hinweis:
       'Lohnstunden aus bayerischen Testbetrieben (sehr kleine Stichprobe), Gehaltsanteil bundesweit; Unternehmerleistungen sind nicht enthalten. ' +
-      'Wie viele Vollarbeitskräfte die Stunden ergeben, ist nicht belegt.',
+      'Die Zahl der Vollzeitkräfte gilt nur für die Lohnarbeit; Leitung und Büro stecken in den Gehältern.',
   };
 }
 

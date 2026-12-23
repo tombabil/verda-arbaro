@@ -146,7 +146,8 @@ test('Zuschläge: Hang über der Gassengrenze und Rückeentfernung über 150 m v
   nah(weit / eben, 1 + W.rueckeanteil(z, 0.5) * (z.wert('hk-rueck-forwarder-mehrkosten-je-100m-ebene') / 100) * 3, 1e-9);
   assert.equal(W.erntekostensatz(z, 'harvester', b, { rueckeentfernung: 100 }).satz, eben);
   const r = W.rueckeanteil(z, 0.5);
-  assert.ok(r > 0.2 && r < 0.4);
+  // 23.12.2026: Maschinenzeiten der Erhebungen (sa-maschinenleistung); bis dahin Leistungstafel, 26 %
+  assert.ok(r > 0.35 && r < 0.5);
 });
 
 test('Stellvertreter: Hieb mit 10 000 Bäumen – Abweichung zur Einzelbaumrechnung unter 0,5 %, deutlich schneller', opt, (t) => {

@@ -28,9 +28,10 @@ test('Lohnkosten je Maschine: Harvester 46,35 und Tragschlepper 39,22 €/MAS re
     nah(k, z.wert(`wm-hf-gesamtkosten-sv-${s}`), 0.01, `Tafel ${s}`);
   }
   // Rückeanteil mit getrennten Sätzen
+  // 23.12.2026: Zeiten aus maschinenzeit (sa-maschinenleistung) statt der Leistungstafel
   const sv = 0.47;
-  const kH = (z.wert('ve-hf-maschinenkosten-harvester') + lH) / z.wert('ve-hf-leistung-harvester-sv-0-47');
-  const kF = (z.wert('ve-hf-maschinenkosten-forwarder') + lF) / z.wert('ve-hf-leistung-forwarder-sv-0-47');
+  const kH = (z.wert('ve-hf-maschinenkosten-harvester') + lH) * W.maschinenzeit(z, 'harvester', sv);
+  const kF = (z.wert('ve-hf-maschinenkosten-forwarder') + lF) * W.maschinenzeit(z, 'forwarder', sv);
   nah(W.rueckeanteil(z, sv), kF / (kH + kF), 1e-12);
   // Preisanpassung nur mit dem Harvestersatz (Stand 6: Marktbeleg = Untergrenze der Preisanpassung, Feld markt)
   const pa = W.harvesterPreisanpassung(z);
@@ -56,7 +57,7 @@ test('Kostenstand FVA: Bezugsjahre laut Kennzahl; motormanuelle Sätze und Zusch
   }
   // Verwendung im Verfahren
   nah(W.erntekostensatz(z, 'motormanuell', { art: 'fichte', bhd: 30, stueckmasse: 0.8 }).satz, W.fvaSatz(z, 'erntekosten-fva-motormanuell-nadelholz'), 1e-12);
-  nah(W.erntekostensatz(z, 'motormanuell', { art: 'buche', bhd: 40, stueckmasse: 1.5 }).satz, W.fvaSatz(z, 'erntekosten-fva-motormanuell-laubholz'), 1e-12);
+  nah(W.erntekostensatz(z, 'motormanuell', { art: 'buche', bhd: 25, stueckmasse: 0.47 }).satz, W.fvaSatz(z, 'erntekosten-fva-motormanuell-laubholz'), 1e-12); // starkes Laubholz seit 23.12.2026: stand11
   nah(W.erntekostensatz(z, 'motormanuell', { art: 'buche', bhd: 15, stueckmasse: 0.1 }).satz, W.fvaSatz(z, 'erntekosten-fva-motormanuell-schwachholz'), 1e-12);
   const b = { art: 'buche', bhd: 40, stueckmasse: 1.5 };
   nah(W.erntekostensatz(z, 'motormanuell', b, { hangneigung: 33 }).satz, W.fvaSatz(z, 'erntekosten-fva-starkholz-hang-motormanuell'), 1e-12, 'Hang = Starkholz am Hang');

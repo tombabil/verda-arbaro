@@ -74,14 +74,16 @@ und die Stammholzausbeute hat einen eigenen Satz. Der Rindenabzug beim Verkauf b
 biologische Rindenstärke liefert `schaftform(art, bhd, hoehe).rinde(h)` als Auskunft.
 
 **Erntezeit** (`erntezeitHieb`, mit Zusatzmodul auch im Feld `erntezeit` von `hiebAuswerten`): Arbeitsstunden und
-Maschinenstunden je Arbeitsgang × verkaufte Menge. Die Erntekosten hängen nicht davon ab. Verfahren ohne Zeitangabe
+Maschinenstunden je Arbeitsgang × verkaufte Menge. Ohne Zusatzmodul gelten
+`maschinenzeit`, `motormanuellzeit` und `schlepperzeit` (Abschnitt Erntekosten). Verfahren ohne Zeitangabe
 stehen in `mengeOhneZeit`.
 
 **Schadholzaufarbeitung** (Zusatzmodul Kalamität): Hiebe mit `schadholz: true` bekommen den Kostenfaktor des Ausmaßes
 (`schadausmass`, Vorgabe `bestand`: 1,15). Der Erlös bleibt, weil Markt und Güte schon eingerechnet sind.
 
 **Bestandeswert** (`bestandeswert`): H = [(Au − c) · f + c] · B nach der sächsischen Richtlinie von 2000; f aus einer
-eigenen Näherung über Alter/Umtriebszeit (`sa-alterswertfaktor`). Mindestens der heutige Abtriebswert, falls angegeben.
+eigenen Näherung über Alter/Umtriebszeit an die seit 01.04.2019 geltenden Faktoren (`sa-alterswertfaktor`); mit
+`reihe: '1999'` an die überholte Reihe, für die das Rechenbeispiel der Richtlinie gilt (`sa-alterswertfaktor-1999`). Mindestens der heutige Abtriebswert, falls angegeben.
 `vermoegen()` rechnet weiter mit dem Abtriebswert.
 
 **Sortierung** (je Baum, `sortiereBaum`):
@@ -147,8 +149,8 @@ Industrieholz Fichte ×0,48, Buche B ×0,84). Wer den Schadholz-Preisfaktor des 
 
 | Verfahren | Satz (Spanne) | Kennung |
 |---|---|---|
-| harvester | Kosten(Stückvolumen) × 1,2 × Preisanpassung (1,21; 1,10–1,32), log-log zwischen 0,13 und 1,2 Fm und darunter fortgesetzt; höchstens motormanuelles Schwachholz (83,60 €/Fm); über 1,2 Fm kombiniertes Verfahren (20,44 €/Fm) | `wm-hf-gesamtkosten-sv-*`, `ve-hf-unternehmerzuschlag`, `sa-harvester-preisanpassung`, `sa-harvester-geltungsbereich`, `hk-kostenindex-holzernte-motormanuell-2004-2023`, `hk-kostenindex-holzernte-koenigsbronner-2007-2023` |
-| motormanuell | 31,92 €/Fm Nadel, 30,40 €/Fm Laub, unter BHD 20 cm 83,60 €/Fm (FVA 21 / 20 / 55 €/Fm, Kostenstand 2004, × 1,52; Spanne × 1,45–1,61) | `erntekosten-fva-motormanuell-*`, `hk-kostenindex-holzernte-motormanuell-2004-2023`, `sa-motormanuell-schwachholz-bhd` |
+| harvester | Kosten(Stückvolumen) × 1,2 × Preisanpassung (1,21; 1,10–1,32), log-log zwischen 0,13 und 1,2 Fm und darunter fortgesetzt; höchstens motormanuelles Schwachholz (83,60 €/Fm); mindestens und über 1,2 Fm immer kombiniertes Verfahren (20,44 €/Fm); Spanne oben: Maschinenzeiten der Erhebungen × Sätze (rund 30 €/Fm im Starkholz) | `wm-hf-gesamtkosten-sv-*`, `ve-hf-unternehmerzuschlag`, `sa-harvester-preisanpassung`, `sa-harvester-geltungsbereich`, `sa-harvester-untergrenze`, `sa-maschinenleistung`, `hk-kostenindex-holzernte-motormanuell-2004-2023`, `hk-kostenindex-holzernte-koenigsbronner-2007-2023` |
+| motormanuell | 31,92 €/Fm Nadel, 30,40 €/Fm Laub, unter BHD 20 cm 83,60 €/Fm (FVA 21 / 20 / 55 €/Fm, Kostenstand 2004, × 1,52; Spanne × 1,45–1,61); ab BHD 20 cm höchstens Arbeitszeit × 39 €/h + Rücken: Laubholz ab rund 1,4 Vfm (BHD 37 cm) 23,57 €/Fm, Nadelholz 31,0 €/Fm; am Hang gilt der Hangsatz | `erntekosten-fva-motormanuell-*`, `sa-motormanuell-zeitkosten`, `nh-motormanuell-h-je-efm-*`, `hk-kostenindex-holzernte-motormanuell-2004-2023`, `sa-motormanuell-schwachholz-bhd` |
 | seilkran | 45,87 €/Efm (43,7–52,0) | `pk-erntekosten-th-seilkran-gebirgsharvester-2023-mittel` (Thüringen 2023) |
 | gebirgsharvester | Mitte von 20,95–30,12 €/Efm (Kostenstand 2025) | `pk-erntekosten-th-gebirgsharvester-2025` |
 | pferd | 39 €/Efm Gesamtverfahren (36–62,21) | `sa-pferd-kostenstand` (36 €/Efm 2022 nach dem Eintrag fortgeschrieben), `th-pferd-gesamtverfahren-runkel`, `th-pferd-mittelblock-brieger` |
@@ -167,10 +169,17 @@ gleicher Leistung 1,32 (nur im Eintrag `wissen/oekonomie/holzerntekosten-heute.m
 Maschine getrennt (`lohnkostenJeMas`): Harvester 46,35 €/MAS (`wm-hf-lohnkosten-je-mas-2011`), Tragschlepper 39,22 €/MAS
 (`hk-hf-lohnkosten-je-mas-tragschlepper-2011`); mit beiden Sätzen ergibt sich die Tafel exakt.
 
+**Maschinen- und Arbeitszeiten** (23.12.2026; `maschinenzeit`, `motormanuellzeit`, `schlepperzeit`). Die Leistungstafel Bayern 2011
+ist im Starkholz zu schnell: beim Harvester fast doppelt, beim Forwarder zwei- bis dreifach gegen deutsche Erhebungen. Ab 0,6 Efm
+rechnet das Modul deshalb mit dem Mittel aus Tagesaufschrieben und Metaanalyse (`nh-harvester-mas-*`), beim Forwarder ab 0,2 Efm mit
+der Metaanalyse (`nh-forwarder-mas-*`). Motormanuell gelten Betriebsdaten nach Stückmasse statt fester 1,5 Fm je Stunde.
+Beim Laubholz bis 35 cm BHD widersprechen sich die Belege (0,12–0,9 h/Efm); dort bleibt der Kostensatz, und die Spanne zeigt die
+Unsicherheit. `erntekostenNiedersachsen(zahlen, art, bhd)` liefert zum Vergleich die Ansätze der Niedersächsischen Landesforsten 2026.
+
 Zuschläge (`sa-erntekosten-zuschlaege`, nur harvester und motormanuell): Hangneigung über der Gassengrenze
 (`ve-fe-gassen-hangneigung-max`) +10,05 €/Fm (Harvester: Hangvollernter 29,40 − Mittelblock 19,35) bzw. +1,62 / +3,14 €/Fm
 (motormanuell Nadel/Laub: Starkholz am Hang 33,54 − 31,92 bzw. 30,40), Differenzen der auf 2023 gebrachten FVA-Sätze;
-Rückeentfernung über 150 m (`rueckeMehrkostenJe100m`): Rückeanteil der Kosten (aus der Leistungstafel, rund 26–31 %) je 100 m
+Rückeentfernung über 150 m (`rueckeMehrkostenJe100m`): Rückeanteil der Kosten (aus den Maschinenzeiten, rund 27–42 %) je 100 m
 +4 % bei Hangneigung bis 10 % (`hk-rueck-forwarder-mehrkosten-je-100m-ebene`, 3,5–5 %), +10 % bis 20 % (befahrbarer Hang), +20 %
 darüber (steil; Obergrenze `hk-rueck-forwarder-mehrzeit-je-100m-steil-2007`, 22 % Mehrzeit). Hangsatz, Steilsatz und
 Klassengrenzen nach dem Eintrag bzw. eigener Wahl (Spielannahme).
@@ -232,11 +241,11 @@ die Umrechnung auf 2023 gibt es im Modul nicht.
 - Berufsgenossenschaft (`berufsgenossenschaftTeile`, Stand 10) = Grundbeitrag + BER × Wert je BER × (1 − Bundesmittelquote),
   mindestens min(Beitrag ohne Bundesmittel, Untergrenze 305 €); bis 0,25 ha befreit. BER (`svlfgBer`): bis 5 ha
   ha × 0,3487; über 5 bis 100 ha Satzungsformel ((1,3655 + 2,648 · (ha + 95)^−0,4933 · (ha − 5)) · 1,33) · 0,96
-  (`alltag-svlfg-ber-je-ha-spanne`, `sa-svlfg-ber-formel`); über 100 ha dieselbe Formel, nicht unter 0,1037 BER/ha,
-  Spanne 0,1037 BER/ha bis Satz bei 100 ha (`sa-svlfg-ber-ueber-100ha`, Spielannahme: die Satzung rechnet dort mit
-  dem Nutzungssatz). Grundbeitrag = BER × 7,49 € × 0,1496, zwischen 98,04 und 392,18 € (`sa-svlfg-grundbeitrag`).
+  (`alltag-svlfg-ber-je-ha-spanne`, `sa-svlfg-ber-formel`); über 100 ha statt (ha − 5) der Term (ha − 5) + 0,047102 · (NS − 5) · (ha − 100)
+  mit dem Nutzungssatz NS in Fm je ha und Jahr (mindestens 4; `nhb-svlfg-*`), ab 1.000 ha gleicher Satz je ha. NS kommt
+  als `nutzungssatz` von außen; ohne Angabe 5 (`sa-svlfg-ber-ueber-100ha`), Spanne dann NS 4 bis 7,2. Grundbeitrag = BER × 7,49 € × 0,1496, zwischen 98,04 und 392,18 € (`sa-svlfg-grundbeitrag`).
   Ergebnis: 1 ha 127 €, 10 ha 330 €, 50 ha 1.094 € (Beispiele der Wissensbasis), 100 ha 1.818 €, 1.000 ha 7.405 €
-  (Spanne 7.092–17.488 €). Bis Stand 9 galt über 5 ha der Satz bis 5 ha (`sa-svlfg-ber-ueber-5ha`).
+  (Spanne 7.095–8.088 €), 1.600 ha 11.849 €. Bis Stand 9 galt über 5 ha der Satz bis 5 ha (`sa-svlfg-ber-ueber-5ha`).
 - Betreuung durch die Landesforstanstalt nach Größenstaffel, für FBG-Mitglieder 30 % Nachlass
   (`alltag-befoersterung-*`).
 - FBG-Beitrag 1,50 €/ha, mindestens 10 € (`rn-kosten-fbg-beitrag-vogtland*`, `sa-fbg-beitrag-ersatz`);
@@ -244,16 +253,18 @@ die Umrechnung auf 2023 gibt es im Modul nicht.
 - Versicherung Haftpflicht 0,89 €/ha, Waldbrand 0,75 €/ha, Sturm 5,77 €/ha + 25 € (`rn-kosten-haftpflicht-…`,
   `rn-kosten-waldbrand-…`, `rn-kosten-vsdw-*`); Zertifizierung PEFC 10 € + 0,18 €/ha oder FSC 1 €/ha.
 - Wegeunterhalt (wie oben), wenn `wegeunterhalt: true`.
-- Grundsteuer nur für die übergebene Fläche mit dem forstlichen Bewertungsfaktor; für Offenland (Wiesen, Lichtungen,
-  Gewässer) belegt die Wissensbasis keine Bewertungsfaktoren (FEHLENDE-PARAMETER.md, Abschnitt B).
+- Grundsteuer außerhalb des Waldes: `nichtwald: [{ art, flaeche, zahl? }]` zusätzlich zu `flaeche` (`art`: gruenland,
+  acker, geringstland, unland, wasser; `zahl` = Grünland- oder Ackerzahl, ohne Angabe 40; `sa-grundsteuer-nichtwald`,
+  `nhb-grst-*`). Grünland mit Zahl 40 kostet 14,64 €/ha. Ohne `nichtwald` rechnet das Modul nur den Wald.
 
 **Personalkosten großer Betriebe** (`personalkosten(zahlen, flaeche)`, Stand 10, nur Auskunft, ab 200 ha): Klasse
 unter 500 / 500 bis unter 1.000 / ab 1.000 ha (`sa-personal-tbn-klassen`); Lohnstunden = Akh/ha × ha (`bt-akh-pw-*`,
 5,5 / 6,1 / 2,6, Bayern 2024); Lohnkosten = Stunden × 28,95 €/h (Mitte von `bt-lohnkosten-stunde`, Spanne 27,4–30,5);
 Gehälter = Gehaltsanteil × Unternehmensaufwand je ha × ha (`bt-gehaltsanteil-pw-*` × `bt-aufwand-pw-*`, Deutschland
-2024: 16,86 / 49,28 / 73,78 €/ha). 1.000 ha: 2.600 h, Lohn 75.270 €, Gehälter 73.784 €, zusammen 149.054 €. Keine
-Vollarbeitskräfte (Jahresstunden je Kraft nicht belegt); `vergleich` nennt `bt-vak-je-betrieb-2012` (2 VAK bei
-699 ha, alle Klassen 2012) und die Verwaltungskosten je ha (`bt-verwaltung-pw-*`, überschneiden sich mit den Gehältern).
+2024: 16,86 / 49,28 / 73,78 €/ha). 1.000 ha: 2.600 h, Lohn 75.270 €, Gehälter 73.784 €, zusammen 149.054 €. Für die
+Lohnarbeit nennt `vollzeitkraefteLohn` eine Spanne (Stunden ÷ 1.819 bis ÷ 1.548 Jahresstunden; 1.000 ha: 1,4–1,7 Kräfte, ohne
+Leitung und Büro); `vergleich` nennt die Arbeitskräfte je Betrieb der Klasse (`nhb-ak-je-betrieb-pw-*`: 0,8 / 1,7 / 4,5),
+`bt-vak-je-betrieb-2012` (2 VAK bei 699 ha, alle Klassen 2012) und die Verwaltungskosten je ha (`bt-verwaltung-pw-*`, überschneiden sich mit den Gehältern).
 Unternehmerleistungen sind nicht enthalten.
 
 Steuern werden nicht gerechnet; `steuerhinweis()` liefert einen Hinweistext für die Oberfläche.
@@ -358,6 +369,10 @@ Aus `wissen/zahlen/betrieb-organisation.json` (Präfix `bt-`, Stand 10): Arbeits
 Unternehmensaufwand und Verwaltungskosten je Größenklasse des Testbetriebsnetzes, Vollarbeitskräfte je Testbetrieb 2012
 (`personalkosten`). Die Datei wird ganz geladen; damit sind alle `bt-`-Kennzahlen über den Zahlenzugriff lesbar.
 
+Aus den Nachrecherche-Dateien `wissen/zahlen/nachrecherche-holz-{ernte, betrieb, bewertung, volumen}.json` (Präfixe `nh-`, `nhb-`, `nhv-`,
+23.12.2026): Erntezeiten und -kosten, Beitragsformel, Grundsteuer außerhalb des Waldes, Jahresstunden, Kirrmenge,
+Alterswertfaktoren 2019, Weichlaubholz.
+
 Welche genutzten Kennzahlen noch nicht im Parametersatz stehen, listet `FEHLENDE-PARAMETER.md`.
 
 ## Spielannahmen
@@ -372,16 +387,21 @@ in Vfm, Harvester-Preisstand 2011, Pflanzkosten aus sächsischen Festbeträgen, 
 quadratischer Fläche, Zaun-, Einzelschutz- und Hordengatterkosten (Stand 7), Stockverkauf (Stand 7), Programmstand der
 Förderung 2026 (Stand 7), Auswahl der Kostenblöcke (Stand 7), Spanne des Drückjagdbocks, durchlaufende Beiträge und
 Kirrfutter nach Tagen (Stand 9), Eigenlohn als Lohnsatz, Ersatz-Wegedichte, SVLFG über 5 ha (bis Stand 9), SVLFG-Formel, Grundbeitrag und
-SVLFG über 100 ha (Stand 10), Klassen des Testbetriebsnetzes für Personalkosten (Stand 10), FBG-Beitrag Vogtland,
-vereinfachter Abtriebswert, Arbeitszeit eines Hiebs, Kostenfaktor bei Schadholz und Alterswertfaktoren (23.12.2026).
+Nutzungssatz über 100 ha, Klassen des Testbetriebsnetzes für Personalkosten (Stand 10), FBG-Beitrag Vogtland,
+vereinfachter Abtriebswert, Arbeitszeit eines Hiebs, Kostenfaktor bei Schadholz, Alterswertfaktoren (Reihe 2019
+und überholte Reihe 1999), Maschinenleistung, Untergrenze der Harvesterkosten, motormanuelle Zeitkosten, Kirrmenge und Grundsteuer
+außerhalb des Waldes (23.12.2026).
 
 ## Grenzen
 
 - Zusatzmodul Schaftform: Mit ihm liefert Eiche weniger Stammholz als die Statistik (31 statt 34 %), auch ohne
   Ausbeuteabzug; der Erlös der Eiche liegt 16 % unter dem Tafelerlös (ohne Modul 10 %). Vorräte und Erlöse mit und ohne
   Modul sind nicht vergleichbar.
-- Erntezeiten: nicht an Thüringer Hieben geprüft. Bei starkem Laubholz liegen die Zeiten des Zusatzmoduls weit unter dem,
-  was die Kostensätze erwarten lassen.
+- Erntezeiten: an deutschen Erhebungen geprüft. Der einzige Thüringer Messfall (Schiefergebirge, 18 cm BHD) brauchte beim
+  Harvester 0,21 statt 0,13 h/Efm. Beim Laubholz bis 35 cm BHD widersprechen sich die Belege; das Zusatzmodul liegt dort im
+  unteren Bereich.
+- Erntekosten in schwachem Nadelholz (BHD 20 cm) liegen mit rund 42 €/Fm fast doppelt so hoch wie die Ansätze der
+  Niedersächsischen Landesforsten (23 €/Fm); der Thüringer Messfall stützt eher den höheren Wert.
 - Bestandeswert: Umtriebszeit, Abtriebswert im Umtriebsalter und Kulturkosten müssen von außen kommen. Ein Abschlag auf
   den Marktpreis (Anpassungsfaktor) ist nicht belegt.
 - Güte: Anteile je Stärkegruppe sind Marktanteile eines Landesbetriebs (einschließlich Kalamitätsholz der Jahre
@@ -405,8 +425,8 @@ vereinfachter Abtriebswert, Arbeitszeit eines Hiebs, Kostenfaktor bei Schadholz 
   Einschlag der Vergleichsgruppe ansetzen.
 - Fixkosten ohne eigenes Personal und Verwaltung eines größeren Betriebs; Betreuung zum verbilligten Kostenbeitrag.
   Personalkosten liefert `personalkosten()` getrennt (Lohn und Gehälter, ohne Unternehmer und ohne Kopfzahl).
-- SVLFG über 100 ha nach Spielannahme (Nutzungssatz der Satzung nicht belegt); Bundesmittel-Kappung, stillgelegter
-  Wald (0,1 BER/ha) und Produktionsverfahrensfaktoren außer Forst nicht gerechnet. Grundsteuer ohne Offenland und
+- SVLFG über 100 ha ohne Angabe eines Nutzungssatzes mit 5 Fm/ha; Bundesmittel-Kappung, stillgelegter
+  Wald (0,1 BER/ha) und Produktionsverfahrensfaktoren außer Forst nicht gerechnet. Grundsteuer für Offenland nur auf Angabe und
   ohne Abrundung des Grundsteuerwerts auf volle 100 € (höchstens rund 0,19 € je Betrieb und Gemeinde).
 - Preise aus Sachsen-Anhalt, nicht Thüringen; Harvesterkosten auf 2023 angepasst zwischen einem österreichischen
   Stundensatz und einem Kostenindex bei gleicher Leistung (Leistungsentwicklung seit 2011 nicht belegt); FVA-Sätze mit
@@ -427,5 +447,5 @@ vereinfachter Abtriebswert, Arbeitszeit eines Hiebs, Kostenfaktor bei Schadholz 
 - Seilkran (Schweier 2020: 32,17 bzw. 33,21 €/Fm, ohne Preisstand) und Pferd 2025 (39,5 €/Efm, eigene Fortschreibung)
   nur als Auskunft (`erntekostenAuskunft`); gerechnet wird weiter mit dem Thüringer Unternehmerpreis 2023 und
   `sa-pferd-kostenstand`. Saat ohne Saatgutpreis bucht nur die Förderpauschale (`sa-saatgut-ohne-preis`).
-- Vermögen ohne Alterswertfaktoren; junge Bestände sind deutlich unterbewertet.
+- Vermögen ohne Alterswertfaktoren; junge Bestände sind deutlich unterbewertet (`bestandeswert` nur als Auskunft).
 - Steuern nur als Hinweistext.
