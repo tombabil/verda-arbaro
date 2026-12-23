@@ -36,6 +36,8 @@ Holz wird in Deutschland nicht „pro Baum“, sondern nach Sortimenten verkauft
 
 A ausgezeichnet; B normal mit wenigen Merkmalen; C normal mit mehr oder stärkeren Merkmalen; D gerade noch als Stammholz verwendbar. Abschnitte der Klassen A und B müssen mindestens 3 m lang sein [dfwr-dhwr-2023-rvr, S. 11–12]. Industrieholz wird nach N (normal), F (fehlerhaft) und K (krank) unterschieden [dfwr-dhwr-2023-rvr, S. 42].
 
+**Birke, Erle und anderes Weichlaubholz:** Die RVR hat dafür keine eigene Sortiertabelle. Sie empfiehlt, je Merkmal die Tabelle der Eiche oder der Buche sinngemäß anzuwenden [dfwr-dhwr-2023-rvr, S. 12–13]. Geschädigtes Holz bleibt danach lange stammholzfähig: In Güte D sind Insektenfraß und nach der Buchentabelle Weißfäule bis 50 % des Durchmessers zulässig, nach der Eichentabelle auch Fäule und Stammtrockenheit. Mehr als 40 % des Volumens müssen verwendbar sein [dfwr-dhwr-2023-rvr, S. 38–41]. In Güte C ist Insektenfraß nach der Buchentabelle unzulässig und Weißfäule nur bis 25 % im Zentrum erlaubt [dfwr-dhwr-2023-rvr, S. 41]. Ob solches Holz einen Käufer als Stammholz findet, entscheidet der Markt (siehe `holzpreise.md`).
+
 ### Stärkeklassen (Mittendurchmesser ohne Rinde)
 
 | Klasse | D0 | 1a | 1b | 2a | 2b | 3a | 3b | 4 | 5 | 6 | 7 | 8 |
@@ -78,5 +80,5 @@ Ob ein Stamm als B oder C, als 3a oder 2b aufgenommen wird, kann den Erlös um 1
 
 ## Offene Fragen
 
-- Die baumartenspezifischen Sortiermerkmale (Anlagen III-a bis III-f) wurden nicht ausgewertet.
+- Die Sortiermerkmale der Nadelhölzer (Anlagen III-a bis III-d) sind nicht ausgewertet.
 - Wie häufig in Thüringen nach RVR gemessen wird (Werksvermessung, Fixlängen), ist nicht belegt. Belegt ist nur, dass die Landesforstanstalt Verkauf nach Gewicht oder Werkseingangsmaß an eine besondere Vereinbarung der Zentrale bindet [thueringenforst-2016-avzb-holz, § 2 Abs. 4, S. 4].

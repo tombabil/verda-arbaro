@@ -4,14 +4,14 @@ thema: betrieb
 status: belegt
 stand: 2026-12-23
 geltung: Deutschland (Einzelbeispiele), Schwerpunkt Thüringen und Nachbarländer; Bundesrecht
-quellen: [lwv-hessen-2025-haina-jahresabschluss-2024, klosterkammer-2018-jahresbericht-2017, klosterkammer-2019-jahresbericht-2018, klosterkammer-2020-jahresbericht-2019, klosterkammer-2021-flyer-klosterforsten, snlb-2025-jahresbericht-2024, dbu-naturerbe-2025-jahresbericht-2024, naturstiftung-david-2025-jahresbericht-2024, nabu-stiftung-2026-jahresbericht-2025, pefc-2014-pm-pflege-schoenau, stift-neuzelle-2022-pm-weihnachtsbaum, lwf-2022-aktuell-137-testbetriebe, spandau-2007-stadtwaldstiftung-laubach, tfm-2026-haushaltsplan-ep09, tmuen-2024-lage-der-natur-thueringen, bmleh-2026-tbn-forst-2024, destatis-2022-strukturerhebung-forstbetriebe, tls-2017-agrarstruktur-betriebe-wald-2016, tlt-2022-drs-7-6807-flaechennutzung, kstg-2026, gewstg-2026, grstg-2026, ao-2026, bgb-2026]
+quellen: [lwv-hessen-2025-haina-jahresabschluss-2024, klosterkammer-2018-jahresbericht-2017, klosterkammer-2019-jahresbericht-2018, klosterkammer-2020-jahresbericht-2019, klosterkammer-2021-flyer-klosterforsten, snlb-2025-jahresbericht-2024, dbu-naturerbe-2025-jahresbericht-2024, naturstiftung-david-2025-jahresbericht-2024, nabu-stiftung-2026-jahresbericht-2025, pefc-2014-pm-pflege-schoenau, stift-neuzelle-2022-pm-weihnachtsbaum, lwf-2022-aktuell-137-testbetriebe, spandau-2007-stadtwaldstiftung-laubach, tfm-2026-haushaltsplan-ep09, tmuen-2024-lage-der-natur-thueringen, bmleh-2026-tbn-forst-2024, destatis-2022-strukturerhebung-forstbetriebe, tls-2017-agrarstruktur-betriebe-wald-2016, tlt-2022-drs-7-6807-flaechennutzung, kstg-2026, gewstg-2026, grstg-2026, ao-2026, bgb-2026, klosterkammer-2021-jahresbericht-2020, klosterkammer-2022-jahresbericht-2021, klosterkammer-2023-jahresbericht-2022, klosterkammer-2024-jahresbericht-2023, klosterkammer-2025-jahresbericht-2024, klosterkammer-2026-jahresbericht-2025, nds-landesforsten-2026-tabellen-waldbewertung, thuer-5-dvo-waldg-2014, dbu-naturerbe-2024-pm-114-uebertragung, dbu-naturerbe-2026-pm-jahresbericht-2025]
 ---
 
 # Stiftungswald – Größe, Personal und Finanzen
 
 ## Kurzfassung
 
-Stiftungswald reicht von einigen hundert bis über 25.000 ha. Betriebe um 1.600 bis 1.900 ha gibt es wirklich: den Stiftsforstbetrieb Ilfeld in Thüringen (1.600 ha), eine fränkische Familienstiftung (1.900 ha) und die Stadtwaldstiftung Laubach (1.881 ha). Bewirtschaftete Stiftungswälder beschäftigen etwa 2,3 bis 3,3 Menschen je 1.000 ha, Naturschutzstiftungen mit viel Prozessschutz etwa einen. Bewirtschaftende Stiftungen leben vom Holz. Naturschutzstiftungen leben von Pacht, Fördermitteln, Spenden und Kapitalerträgen. Einen selbst bewirtschafteten Forstbetrieb besteuert das Körperschaftsteuerrecht bei gemeinnützigen Stiftungen nicht [kstg-2026, § 5 Abs. 1 Nr. 9 Satz 3]. Keine Rechts- oder Steuerberatung.
+Stiftungswald reicht von einigen hundert bis über 25.000 ha. Betriebe um 1.600 bis 1.900 ha gibt es wirklich: den Stiftsforstbetrieb Ilfeld in Thüringen (1.600 bis 1.700 ha), eine fränkische Familienstiftung (1.900 ha) und die Stadtwaldstiftung Laubach (1.881 ha). Bewirtschaftete Stiftungswälder beschäftigen etwa 1,8 bis 3,3 Menschen je 1.000 ha, Naturschutzstiftungen mit viel Prozessschutz etwa einen. Bewirtschaftende Stiftungen leben vom Holz. Naturschutzstiftungen leben von Pacht, Fördermitteln, Spenden und Kapitalerträgen. Einen selbst bewirtschafteten Forstbetrieb besteuert das Körperschaftsteuerrecht bei gemeinnützigen Stiftungen nicht [kstg-2026, § 5 Abs. 1 Nr. 9 Satz 3]. Keine Rechts- oder Steuerberatung.
 
 ## Grundlagen
 
@@ -21,7 +21,7 @@ Stiftungswald reicht von einigen hundert bis über 25.000 ha. Betriebe um 1.600 
 
 | Stiftung | Fläche | Personal | Quelle |
 |---|---|---|---|
-| Stiftsforstbetrieb Ilfeld, Thüringen | 1.600 ha | nicht genannt; Bewirtschaftung durch eine Tochtergesellschaft | [klosterkammer-2021-flyer-klosterforsten] |
+| Stiftsforstbetrieb Ilfeld, Thüringen | rund 1.700 ha (Faltblatt: 1.600 ha) | 3 Vollzeitkräfte 2021 und 2022, 4 seit 2023; Bewirtschaftung durch eine Tochtergesellschaft | [klosterkammer-2022-jahresbericht-2021, S. 57; klosterkammer-2026-jahresbericht-2025, PDF-S. 65; klosterkammer-2021-flyer-klosterforsten] |
 | Stadtwaldstiftung Laubach, Hessen (kommunal) | 1.881 ha Holzboden | privates Management, städtische Waldarbeiter, Unternehmer | [spandau-2007-stadtwaldstiftung-laubach, Folien 2–6] |
 | Familienstiftung in Franken | rund 1.900 ha | 2 Revierleitungen, 3 Forstwirte | [lwf-2022-aktuell-137-testbetriebe, S. 9] |
 | Evangelische Stiftung Pflege Schönau (Stand 2014) | rund 7.500 ha | 17 Beschäftigte | [pefc-2014-pm-pflege-schoenau, S. 1–2] |
@@ -56,13 +56,26 @@ Werte je Hektar sind eigene Rechnungen aus den Berichtszahlen (`wissen/zahlen/st
 
 | Größe | Bewirtschaftet | Naturschutz |
 |---|---|---|
-| Personal je 1.000 ha | 2,3 (Schönau) bis 3,3 (Haina) | 1,05 (Brandenburg), 1,07 (NABU); 0,36 plus Dienstleister (DBU) |
+| Personal je 1.000 ha | 1,8 bis 2,4 (Ilfeld), 2,3 (Schönau), 3,3 (Haina) | 1,05 (Brandenburg), 1,07 (NABU); 0,36 plus Dienstleister (DBU) |
 | Personalaufwand | 216 €/ha, mit Pensionen 279 €/ha (Haina) | 64 €/ha (Brandenburg), 73 €/ha (NABU) |
 | Gesamtaufwand | 830 €/ha (Haina 2024) | 125 €/ha (Brandenburg), 233 €/ha (DBU) |
 | Ergebnis | 41 €/ha (Ilfeld 2017); 17 bis 294 €/ha (Haina 2022–2024) | −18 €/ha vor Finanzergebnis (Brandenburg 2024) |
 | Laufender Flächenunterhalt | – | 20 €/ha (NABU) |
 
 - **Ilfeld, Normaljahr und Kalamität:** 2017 brachten 10.134 fm rund 631.000 € Umsatz bei 10,4 % Umsatzrendite [klosterkammer-2018-jahresbericht-2017, S. 57]. 2018 fielen 22.617 fm Schadholz an [klosterkammer-2019-jahresbericht-2018], 2019 rund 25.000 fm zu im Mittel 45 €/fm [klosterkammer-2020-jahresbericht-2019, S. 60–61].
+- **Ilfeld nach der Kalamität** (Betriebsergebnis je ha eigene Rechnung mit 1.700 ha; Kennzahlen `nhb-ilfeld-*` in `wissen/zahlen/nachrecherche-holz-bewertung.json`):
+
+| Jahr | Einschlag | Erlös je fm | Kulturen | Betriebsergebnis | je ha | Quelle |
+|---|---|---|---|---|---|---|
+| 2021 | 38.200 m³ (430 % des Solls) | 46,69 € | 160.000 € | rund +848.000 € | +499 € | [klosterkammer-2022-jahresbericht-2021, S. 57] |
+| 2022 | 23.482 m³ (267 %) | 62,43 € | 1.468.866 € | −605.245 € | −356 € | [klosterkammer-2023-jahresbericht-2022, PDF-S. 40] |
+| 2023 | 6.731 m³ (77 %) | 73,35 € | 138.816 € | +291.005 € | +171 € | [klosterkammer-2024-jahresbericht-2023, PDF-S. 37] |
+| 2024 | 6.967 m³ (79 %) | 66,82 € | 271.878 € | −293.941 € | −173 € | [klosterkammer-2025-jahresbericht-2024, PDF-S. 66] |
+| 2025 | 6.777 m³ (77 %) | 68,65 € | 123.450 € | −3.312 € | −2 € | [klosterkammer-2026-jahresbericht-2025, PDF-S. 65] |
+
+  Über die fünf Jahre bleiben im Mittel rund 28 € je ha und Jahr (eigene Rechnung). 2020 lag der Fehlbetrag bei rund 180.500 € [klosterkammer-2021-jahresbericht-2020, S. 60]. Der Gewinn von 2021 war ein Einmaleffekt; ihm stand ein hoher Substanzverlust gegenüber [klosterkammer-2022-jahresbericht-2021, S. 59].
+- **Wald ohne Nutzung, nur ein Bewertungsansatz:** Niedersachsen rechnet 2026 mit 110 €/ha Verwaltungskosten im Jahr, wenn die forstliche Nutzung verhindert ist, statt 180 €/ha im genutzten Wald. Bleiben die Wege in Betrieb, kommen 30 €/ha hinzu [nds-landesforsten-2026-tabellen-waldbewertung, Tab. 1.16]. Das ist ein Satz für Entschädigungen, keine gemessene Ausgabe.
+- **Betreuung durch ThüringenForst:** Einen eigenen Satz für ungenutzten Wald gibt es in der Verordnung nicht. Die kleinste Vertragsform, nur forsttechnische Leitung, kostet über 50 ha 8 €/ha im Jahr. Der volle Betrieb kostet bei über 1.000 ha 33 €/ha [thuer-5-dvo-waldg-2014, § 3 Abs. 5 und 6]. Die Sätze von 2014 standen bei der Prüfung im Dezember 2026 unverändert im Landesrechtsportal.
 - **Vergleich Privatwald ab 1.000 ha 2024:** Aufwand 401 €/ha, Reinertrag I 74 €/ha [bmleh-2026-tbn-forst-2024, Übersicht 8].
 - **Einnahmen der Brandenburger Wildnisstiftung:** Pachten 39,1 %, Fördermittel 16,5 %, Sonderposten aus Spenden 12,9 %, Finanzanlagen 12,4 % [snlb-2025-jahresbericht-2024, S. 37].
 - **Öffentliche Mittel in Thüringen:** Das Land deckt den Fehlbedarf der Verwaltung der Stiftung Naturschutz Thüringen, Ansatz 2026 1,32 Mio. € [tfm-2026-haushaltsplan-ep09, S. 117].
@@ -71,7 +84,8 @@ Werte je Hektar sind eigene Rechnungen aus den Berichtszahlen (`wissen/zahlen/st
 
 - **Köpfe und Vollzeitstellen:** Haina und die NABU-Stiftung nennen Vollzeitstellen, die übrigen Quellen Köpfe. Die Werte je 1.000 ha sind deshalb nur grob vergleichbar.
 - **Wald und Offenland:** Die Naturschutzstiftungen besitzen auch Heiden, Moore und Grünland. Pacht und Pflegekosten lassen sich nicht auf reinen Wald übertragen.
-- **Fläche DBU Naturerbe:** Der Jahresbericht 2024 nennt rund 70.000 ha, die Mitteilung zum Jahresbericht 2025 63.058 ha; siehe `wissen/rewilding/dbu-naturerbe.md`.
+- **Fläche Ilfeld:** Das Faltblatt nennt 1.600 ha [klosterkammer-2021-flyer-klosterforsten], die Jahresberichte 2021 bis 2025 rund 1.700 ha. Die Werte für 2017 sind mit 1.600 ha gerechnet.
+- **Fläche DBU Naturerbe:** Der Jahresbericht 2024 nennt rund 70.000 ha, die Mitteilung zum Jahresbericht 2025 63.058 ha [dbu-naturerbe-2026-pm-jahresbericht-2025, S. 1], beide für 66 Flächen. Für Rechnungen je Hektar ist die genaue Zahl vorzuziehen; siehe `wissen/rewilding/dbu-naturerbe.md`.
 
 ## Bedeutung für Waldbesitzer
 
@@ -81,17 +95,16 @@ Werte je Hektar sind eigene Rechnungen aus den Berichtszahlen (`wissen/zahlen/st
 
 ## Bedeutung für die Simulation
 
-- 1.600 ha sind als Fläche der Stiftungsstufe belegt (Ilfeld).
-- Bewirtschaftend: 2,3 bis 3,3 Kräfte je 1.000 ha, bei 1.600 ha also 4 bis 5, davon etwa 3 im Wald. Nur diese verkürzen Waldarbeiten.
+- 1.600 bis 1.700 ha sind als Fläche der Stiftungsstufe belegt (Ilfeld).
+- Bewirtschaftend: 1,8 bis 3,3 Kräfte je 1.000 ha. Der Betrieb in passender Größe, Ilfeld, kommt mit 3 bis 4 Vollzeitkräften aus, bei viel Unternehmereinsatz sind auch 4 bis 5 mit eigenen Waldarbeitern plausibel. Nur diese verkürzen Waldarbeiten.
 - Naturschutzstiftung: rund 1 Stelle je 1.000 ha, Personalaufwand 64 bis 73 €/ha.
 - Regeln, die der Privatbetrieb nicht hat: Grundstock erhalten, Überschuss in Zweck oder Rücklage, Jahresbericht an die Aufsicht. Die Dreijahresrechnung (Zuflussjahr plus zwei) gilt nur für die gemeinnützige Stiftung.
 - Rücklage je ha als Anzeige: rund 1.900 €/ha (Haina) als Vergleichswert für einen gut abgesicherten Betrieb.
-- Kalamitätsfolge nach dem Muster Ilfeld: zwei Jahre mit mehr als doppeltem Einschlag bei fallendem Preis.
+- Kalamitätsfolge nach dem Muster Ilfeld: mehrere Jahre mit dem Zwei- bis Vierfachen des Solls bei niedrigem Preis, danach ein Jahr mit sehr hohen Kulturkosten und Verlust. Fördermittel kommen erst im Folgejahr oder später.
 
 ## Offene Fragen
 
 - Gesamtfläche und Größenverteilung des Stiftungswalds in Deutschland und Thüringen.
-- Personal des Stiftsforstbetriebs Ilfeld.
 - Betriebszahlen einer privaten Familienstiftung; gefunden wurde nur ein Porträt ohne Beträge.
-- Kosten einer reinen Waldfläche ohne Nutzung, getrennt von Offenlandpflege.
+- Gemessene Kosten einer reinen Waldfläche ohne Nutzung, getrennt von Offenlandpflege; belegt ist nur der niedersächsische Bewertungsansatz.
 - Der Anwendungserlass zu § 64 AO wurde nur in Auszügen gelesen; Nebentätigkeiten wie Brennholzhandel oder Bestattungswald sind steuerlich nicht eingeordnet.

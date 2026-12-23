@@ -2,9 +2,9 @@
 titel: Laufende Lasten und Steuern für Waldbesitzer – Überblick mit Normen
 thema: kauf
 status: belegt
-stand: 2026-12-20
+stand: 2026-12-23
 geltung: Deutschland; Grundsteuer-Hebesätze und Gewässerunterhaltung Thüringen
-quellen: [grstg-2026, sgb-vii-2026, estg-2026, forstschausglg-2026, ustg-2026, erbstg-2026, bewg-2026, tls-2026-realsteuervergleich-2025, tlt-2025-drs-8-1269-grundsteuer, thuerwg-2026-gewaesserunterhaltung, estdv-2026, ao-2026, gewstg-2026, kstg-2026]
+quellen: [grstg-2026, sgb-vii-2026, estg-2026, forstschausglg-2026, ustg-2026, erbstg-2026, bewg-2026, tls-2026-realsteuervergleich-2025, tlt-2025-drs-8-1269-grundsteuer, thuerwg-2026-gewaesserunterhaltung, estdv-2026, ao-2026, gewstg-2026, kstg-2026, finanzbehoerden-2025-aebewgrst-luf]
 ---
 
 # Laufende Lasten und Steuern
@@ -88,6 +88,19 @@ Thüringen wendet das Bundesmodell an. Ein Gesetzentwurf von 2025 sieht nur getr
 - Nutzungssatz für Kalamitätsnutzungen: Er wird auf Grundlage eines amtlich anerkannten Betriebsgutachtens oder Betriebswerks für zehn Jahre festgesetzt [estdv-2026, § 68].
 - Buchführungspflicht ab 800.000 € Umsatz oder 80.000 € Gewinn, nach Mitteilung der Finanzbehörde [ao-2026, § 141].
 - Rechtsform: GmbH und Genossenschaft sind stets gewerbesteuerpflichtig, rechtsfähige Stiftungen und Vereine mit Forstbetrieb nicht [gewstg-2026, § 2 Abs. 2–3]. Stiftungen und Familienstiftung: siehe `wissen/betrieb/rechtsformen-stiftungen-eigentum.md`.
+
+**Ergänzung 23.12.2026: Grundsteuer für Wiesen, Wasser und unproduktive Flächen (keine Steuerberatung)**
+
+| Fläche | Reinertrag je ha | Steuer je ha bei 344 % (eigene Rechnung) |
+|---|---|---|
+| Grünland | 252 € + 4,10 € × Grünlandzahl [bewg-2026, Anlage 27] | 14,64 € bei Grünlandzahl 40 |
+| Wasserfläche ohne Fischerei | 100 € [bewg-2026, Anlage 31] | 3,52 € |
+| Geringstland (unkultivierte Moore und Heiden, verbuschte Hutungen) | 38 € [bewg-2026, Anlage 31] | 1,34 € |
+| Unland (Fels, Steinriegel) | 0 € [bewg-2026, Anlage 31] | 0 € |
+
+- Grünland kostet damit je ha mehr Grundsteuer als Wald im Thüringer Gebirge (5,72 €).
+- Wildwiesen, Wildäcker, Waldwege und Blößen zählen in der Regel zur Forstfläche [finanzbehoerden-2025-aebewgrst-luf, A 237.3].
+- Wald ohne Nutzung wird nur dann wie Geringstland bewertet, wenn eine im Kataster geführte Beschränkung die Nutzung ausschließt; der Erlass nennt die Nationalpark-Zone I [finanzbehoerden-2025-aebewgrst-luf, A 237.3 Abs. 3]. Freiwilliger Nutzungsverzicht ist dort nicht genannt.
 
 ## Streitpunkte
 

@@ -4,7 +4,7 @@ thema: alltag
 status: belegt
 stand: 2026-12-23
 geltung: Deutschland (BGB), Thüringen (ThürWaldG)
-quellen: [bgb-2026, thuerwaldg-2026-amtlich, bgh-2012-vi-zr-311-11, bgh-2010-v-zr-207-09, olg-stuttgart-2022-4-u-229-21, bgh-2013-v-zr-278-12]
+quellen: [bgb-2026, thuerwaldg-2026-amtlich, bgh-2012-vi-zr-311-11, bgh-2010-v-zr-207-09, olg-stuttgart-2022-4-u-229-21, bgh-2013-v-zr-278-12, bgh-2015-v-zr-138-14]
 ---
 
 # Zufahrt, Notweg, Dienstbarkeiten und Holzabfuhr über fremde Grundstücke
@@ -35,12 +35,13 @@ Das Gesetz nennt keine Beträge. Die Höhe der Notwegrente richtet sich nach dem
 
 ## Streitpunkte
 
-Keine inhaltlichen Widersprüche in den gelesenen Quellen. Ob der Notweg nach § 917 BGB auch für reine Waldnutzung (Holzabfuhr wenige Male im Jahrzehnt) einen dauerhaften Fahrweg rechtfertigt, entscheidet die Rechtsprechung im Einzelfall; dazu wurde keine Entscheidung gelesen. Der allgemeine Maßstab des BGH ist die objektiv angemessene, den wirtschaftlichen Verhältnissen des Grundstücks entsprechende Nutzung; persönliche Wünsche genügen nicht [bgh-2013-v-zr-278-12, Rn. 11].
+Keine inhaltlichen Widersprüche in den gelesenen Quellen. Ob der Notweg nach § 917 BGB auch für reine Waldnutzung (Holzabfuhr wenige Male im Jahrzehnt) einen dauerhaften Fahrweg rechtfertigt, entscheidet die Rechtsprechung im Einzelfall; eine Entscheidung zur Holzabfuhr wurde bei gezielter Suche nicht gefunden. Der allgemeine Maßstab des BGH ist die objektiv angemessene, den wirtschaftlichen Verhältnissen des Grundstücks entsprechende Nutzung; persönliche Wünsche genügen nicht [bgh-2013-v-zr-278-12, Rn. 11]. Warum der Zugang fehlt, ist dafür ohne Belang [bgh-2015-v-zr-138-14, Leitsatz]. Gibt es einen anderen rechtlich gesicherten Zugang, geht er vor, auch wenn er umständlicher oder teurer ist [bgh-2015-v-zr-138-14, Abschnitt II.3 a]. Beide Fälle betrafen Wohngrundstücke.
 
 ## Bedeutung für Waldbesitzer
 
 - Vor einem Kauf prüfen: Gibt es eine eingetragene Dienstbarkeit für die Zufahrt? Ohne sie bleibt nur der Notweg (mit Rente) oder die Thüringer Duldungspflicht unter Waldnachbarn.
 - Für die Holzabfuhr über fremden Wald lohnt eine schriftliche Absprache vorab (Weg, Zeitraum, Schadensausgleich); scheitert sie, entscheidet die untere Forstbehörde.
+- Eine bloße Erlaubnis des Nachbarn endet mit dem Verkauf seines Grundstücks: Sie bindet den neuen Eigentümer nicht [bgh-2015-v-zr-138-14, Abschnitt II.1 a]. Sicher ist nur die Eintragung im Grundbuch.
 - Leitungsrechte im Grundbuch einsehen; sie begrenzen, was im Schutzstreifen wachsen darf.
 
 ## Bedeutung für die Simulation

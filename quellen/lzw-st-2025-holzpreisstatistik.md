@@ -29,3 +29,10 @@ Seltene frei zugängliche Liste echter Euro-Preise je Baumart, Güte- und Stärk
 ## Grenzen
 
 Nicht angegeben ist, ob Umsatzsteuer enthalten ist und auf welche Lieferbedingung („frei Waldstraße“) sich die Preise beziehen. Verkäufe eines Landesbetriebs; Kleinprivatwald erzielt oft andere Preise. Die übergeordnete Vorschrift, zu der die Anlage gehört, ist im Dokument nur als Nummer angegeben. Keine Thüringer Werte.
+
+## Ergänzung 2026-12-23 (Weichlaubholz, Platzhalter)
+
+- Birke B (11 Fm), Roterle B (9 Fm) und Roterle C (9 Fm) stehen fast durchweg mit genau 1 Fm je Stärkeklasse (S. 5–6). Das sind vermutlich gesetzte Werte für das Bewertungsprogramm, keine Verkäufe (eigene Deutung). Der Güteanteil „50 % B, 50 % C“ bei der Roterle folgt nur daraus.
+- Übriges Weichlaubholz: B 35 Fm zu 108,91, C 86 Fm zu 74,06, D 36 Fm zu 54,21, Industrieholz kurz 1.358 Fm zu 44,02 €/Fm (S. 7). Güte D verteilt sich auf die Stärkeklassen 2b bis 6 mit 52 bis 55 €/Fm.
+- Pappel: B 379 Fm zu 42,88 €/Fm, C ohne Preis; Industrieholz kurz 1.181 Fm zu 37,64 €/Fm (S. 6).
+- Die Preise gelten nach der zugehörigen Richtlinie für unentrindetes, an den Lkw-Weg gerücktes Holz (mlu-lsa-2014-waldbewertungsrichtlinie). Damit ist die unter „Grenzen“ genannte Frage zur Lieferbedingung beantwortet, die zur Umsatzsteuer nicht.

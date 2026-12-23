@@ -2,9 +2,9 @@
 titel: Holzpreise – Preisindex, Euro-Preise je Sortiment und der Preissturz nach den Kalamitäten
 thema: oekonomie
 status: belegt
-stand: 2026-12-19
+stand: 2026-12-23
 geltung: Deutschland (Index, Staatsforsten, 2015–2026); Sachsen-Anhalt (Euro-Preise Landesbetrieb); Wertholz Thüringen und Sachsen; keine Thüringer Preisreihe nach Sortiment
-quellen: [destatis-2026-erzeugerpreise-holz, bmleh-2026-holzmarktbericht-2025, lzw-st-2025-holzpreisstatistik, lzw-st-2020-holzpreisstatistik, bmleh-2026-tbn-forst-2024, bmel-2024-bwi4-broschuere, bmel-2022-holzmarktbericht-2021, thueringenforst-2026-holzsubmission, sachsenforst-2026-submission-baumartenerloese]
+quellen: [nwfva-2021-merkblatt-weichlaubbaeume-sh, mlu-lsa-2014-waldbewertungsrichtlinie, lfb-bb-2014-waldbewertungsrichtlinie, nds-landesforsten-2024-preismatrix, nds-landesforsten-2026-tabellen-waldbewertung, thuenen-2026-bwi-rohdaten-api, destatis-2026-erzeugerpreise-holz, bmleh-2026-holzmarktbericht-2025, lzw-st-2025-holzpreisstatistik, lzw-st-2020-holzpreisstatistik, bmleh-2026-tbn-forst-2024, bmel-2024-bwi4-broschuere, bmel-2022-holzmarktbericht-2021, thueringenforst-2026-holzsubmission, sachsenforst-2026-submission-baumartenerloese]
 ---
 
 # Holzpreise
@@ -89,6 +89,26 @@ Industrieholz Kiefer lag danach bei 61,4 (2020), 70,2 (2021) [bmel-2022-holzmark
 ### Durchschnittserlöse von Forstbetrieben (Testbetriebsnetz, alle Sortimente)
 
 Privatwald ab 200 ha: 2019 49,8; 2020 39,8; 2022 68,9; 2024 68,3 €/m³. Körperschaftswald: 2020 39,9; 2024 75,2 €/m³. Staatswald 2024: 75,9 €/m³ [bmleh-2026-tbn-forst-2024, Übersichten 1, 6, 11].
+
+### Birke, Erle und anderes Weichlaubholz (ergänzt 23.12.2026)
+
+Landesforstbetrieb Sachsen-Anhalt, Preis in €/Fm ohne Rinde, in Klammern die verkaufte Menge in Fm. Die Preise gelten für unentrindetes, an den Lkw-Weg gerücktes Holz [mlu-lsa-2014-waldbewertungsrichtlinie, S. 565–566; lzw-st-2020-holzpreisstatistik, S. 5–7].
+
+| Art | Güte B 2011–2013 | Güte C 2011–2013 | Industrieholz kurz 2011–2013 | Güte B 2016–2019 | Güte C 2016–2019 | Industrieholz kurz 2016–2019 |
+|---|---|---|---|---|---|---|
+| Birke | 68 (25) | 55 (147) | 35 | 59 (11) | 45 (100) | 29 |
+| Roterle | 157 (22) | 55 (208) | 33 | 100 (30) | 53 (24) | 33 |
+| Pappel | 42 (121) | 41 (258) | 24 | 38 (348) | 36 (312) | 17 |
+| übriges Weichlaubholz | 80 (135) | 55 (349) | 33 | 88 (182) | 56 (328) | 25 |
+
+- Güte C wird also verkauft, bei der Birke sogar mehr als Güte B, aber nur in kleinen Mengen: Stammholz macht bei der Birke rund 1 % des Verkaufs aus.
+- Güte D kommt bei Birke, Erle und Pappel praktisch nicht vor. Beim übrigen Weichlaubholz ist sie belegt: 70 Fm zu 47 €/Fm (2016–2019) [lzw-st-2020-holzpreisstatistik, S. 7] und 36 Fm zu 54 €/Fm (2022–2024) [lzw-st-2025-holzpreisstatistik, S. 7].
+- Dieselbe Sammelgruppe erzielte 2022–2024 für Güte C 74 €/Fm (86 Fm) und für Industrieholz kurz 44 €/Fm. Welche Baumarten sie enthält, sagt die Preistabelle nicht [lzw-st-2025-holzpreisstatistik, S. 7].
+- In der Ausgabe 2022–2024 stehen Birke B sowie Roterle B und C fast nur mit 1 Fm je Stärkeklasse. Das sind vermutlich gesetzte Werte, keine Verkäufe (eigene Deutung) [lzw-st-2025-holzpreisstatistik, S. 5–6].
+- Die Niedersächsischen Landesforsten bewerten Roterle einschließlich Birke mit 113 €/Fm für die Standardsorte 3b und setzen Güte C mit 0,55–0,60, Güte D mit 0,50–0,55 davon an. Das ergibt etwa 62–68 und 57–62 €/Fm (eigene Rechnung) [nds-landesforsten-2026-tabellen-waldbewertung, Tab. 1.8; nds-landesforsten-2024-preismatrix, S. 2].
+- Brandenburg wies 2011–2013 für Erle Güte B 83 und Güte C 93 €/Fm aus, für Birke nur Industrieholz [lfb-bb-2014-waldbewertungsrichtlinie, Anlage 6].
+- Unter den Weichlaubbäumen hatte bisher nur die Roterle wirtschaftliches Gewicht. Als Ziel nennt ein Merkblatt aus Schleswig-Holstein Erdstammstücke ab 45 cm bei der Roterle und ab 40 cm bei der Birke, bevor Graukern und Stammfäule das Holz entwerten [nwfva-2021-merkblatt-weichlaubbaeume-sh, S. 4 und Abschn. 2.2, 3.2].
+- Zusammensetzung in Thüringen: Birke stellt 48 % des Weichlaubholz-Vorrats, Aspe 12, Weide 11, Erle 11, Vogelkirsche 7, Pappel 5 und andere 6 %. Am genutzten Volumen 2012–2022 hatte die Birke etwa 57 % (Bereich 41–73), die Erle 14 % (3–24) (eigene Auswertung, nur 73 genutzte Probebäume) [thuenen-2026-bwi-rohdaten-api].
 
 ## Streitpunkte
 

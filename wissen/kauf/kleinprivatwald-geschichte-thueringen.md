@@ -4,7 +4,7 @@ thema: kauf
 status: belegt
 stand: 2026-12-23
 geltung: Thüringen (Struktur); Sowjetische Besatzungszone, DDR und neue Länder (Geschichte)
-quellen: [tlt-2019-drs-6-7613-grundeigentum, pefc-thueringen-2025-waldbericht, pefc-thueringen-2015-waldbericht, thueringenforst-2015-mi-waldbesitz, harnischfeger-2021-waldgenossenschaft-trusen, bauernzeitung-2026-erbschein-waldparzellen, forschungsbeirat-1969-forstwirtschaft-mitteldeutschland, ortschronik-rostocker-heide-forst-1952-1990, woetzel-2007-waldprivatisierung, bvvg-2026-faktenbroschuere-2025, bgb-2026, gbl-ddr-1982-lpg-gesetz, ddr-1959-gbl-i-11-betreuung-privatwald, ddr-1959-gbl-i-lpg-gesetz, ddr-1963-gbl-ii-22-grundstuecksverkehr, ddr-1966-gbl-ii-20-genossenschafts-privatwald, ddr-1966-gbl-ii-78-musterstatut-zew, ddr-1975-gbl-i-27-egzgb, ddr-1990-gbl-i-17-bodenreformgrundstuecke, lwanpg-2026, schurr-2006-kleinprivatwald, ddr-handbuch-1979-forstwirtschaft, breitenbach-2026-ortsgeschichte-wald, fbg-heberndorf-2026-ueber-uns, wbv-thueringen-2025-broschuere]
+quellen: [tlt-2019-drs-6-7613-grundeigentum, pefc-thueringen-2025-waldbericht, pefc-thueringen-2015-waldbericht, thueringenforst-2015-mi-waldbesitz, harnischfeger-2021-waldgenossenschaft-trusen, bauernzeitung-2026-erbschein-waldparzellen, forschungsbeirat-1969-forstwirtschaft-mitteldeutschland, ortschronik-rostocker-heide-forst-1952-1990, woetzel-2007-waldprivatisierung, bvvg-2026-faktenbroschuere-2025, bgb-2026, gbl-ddr-1982-lpg-gesetz, ddr-1959-gbl-i-11-betreuung-privatwald, ddr-1959-gbl-i-lpg-gesetz, ddr-1963-gbl-ii-22-grundstuecksverkehr, ddr-1966-gbl-ii-20-genossenschafts-privatwald, ddr-1966-gbl-ii-78-musterstatut-zew, ddr-1975-gbl-i-27-egzgb, ddr-1990-gbl-i-17-bodenreformgrundstuecke, lwanpg-2026, schurr-2006-kleinprivatwald, ddr-handbuch-1979-forstwirtschaft, breitenbach-2026-ortsgeschichte-wald, fbg-heberndorf-2026-ueber-uns, wbv-thueringen-2025-broschuere, gaggermeier-2011-waldflurbereinigung, hartung-2020-flurbereinigung-wald, smekul-2020-flurbereinigung-im-wald, tlt-2023-drs-7-8940-befoersterung]
 ---
 
 # Kleinprivatwald in Thüringen
@@ -82,14 +82,16 @@ Die mittlere Flurstücksgröße ist eher eine Obergrenze: Auch Flurstücke mit n
 
 Zum 1. Januar 1990 zählte die DDR 865.000 ha Nichtvolkswald. Davon bewirtschafteten die StFB 743.000 ha (86 %), einzelne Eigentümer 66.000 ha (8 %) [schurr-2006-kleinprivatwald, S. 3-180, Tab. 18]. Für Thüringen sind 1990 154.600 ha Privatwald genannt, 31 % der Waldfläche [schurr-2006-kleinprivatwald, S. 3-181, Tab. 19].
 
+**Maße schmaler Waldstreifen (Nachbarländer).** Thüringer Maße wurden nicht gefunden. In einem schwäbischen Fichtenwald waren die Grundstücke oft nur 5 bis 6 m breit, im Mittel 0,2 ha groß [gaggermeier-2011-waldflurbereinigung, Abschnitt 6.3]. In einem sächsischen Verfahren waren sie 150 bis 250 m lang und ab 6 m breit [hartung-2020-flurbereinigung-wald, PDF-S. 2]; als Extrem nennt Sachsen 500 × 8 m [smekul-2020-flurbereinigung-im-wald, Abschnitt Eigentumsverhältnisse]. Beide Verfahren wurden wegen starker Zersplitterung geführt und sind keine Durchschnittsfälle.
+
 Kennzahlen: `../zahlen/prolog-erbe.json` (`pe-wald-*`) und `../zahlen/dorf-lebenswege-thueringen.json` (`dlt-privatwald-*`).
 
 ## Streitpunkte
 
-- **Wie viel Wald hat ungeklärte Eigentümer?** Die Angaben reichen von 28.000 ha [harnischfeger-2021-waldgenossenschaft-trusen, S. 23–29] über 30.000–40.000 ha [bauernzeitung-2026-erbschein-waldparzellen] bis 56.000 ha, die laut Waldbericht 2015 wegen unbekannter Eigentümer als blockiert galten [pefc-thueringen-2015-waldbericht, S. 50]. Die höhere Zahl passt zu den 58.000 ha, die mit blockierten Nachbarflächen gerechnet sind [harnischfeger-2021-waldgenossenschaft-trusen, S. 23–29]; dass beide dasselbe meinen, ist eine Vermutung.
+- **Wie viel Wald hat ungeklärte Eigentümer?** Die Angaben reichen von 28.000 ha [harnischfeger-2021-waldgenossenschaft-trusen, S. 23–29] über 30.000–40.000 ha [bauernzeitung-2026-erbschein-waldparzellen] bis 56.000 ha, die laut Waldbericht 2015 wegen unbekannter Eigentümer als blockiert galten [pefc-thueringen-2015-waldbericht, S. 50]. Die höhere Zahl passt zu den 58.000 ha, die mit blockierten Nachbarflächen gerechnet sind [harnischfeger-2021-waldgenossenschaft-trusen, S. 23–29]; dass beide dasselbe meinen, ist eine Vermutung. Eine amtliche Zahl gibt es nicht: Der Landesregierung lagen 2023 dazu keine Informationen vor [tlt-2023-drs-7-8940-befoersterung, Antwort 8].
 - **Ab wann bewirtschaftete der StFB den Privatwald?** Genannt werden 1972 für den LPG-Wald [schurr-2006-kleinprivatwald, S. 3-174], 1974 für den LPG-Wald und 1978 für fast allen Privatwald [ddr-handbuch-1979-forstwirtschaft] sowie 1975 [woetzel-2007-waldprivatisierung, Folie 3]. Der Übergang lief wohl örtlich verschieden; ein fester Stichtag ist nicht belegt.
 - **Welche Fläche?** Rund 600.000 ha [woetzel-2007-waldprivatisierung, Folie 3] gegen 743.000 ha [schurr-2006-kleinprivatwald, S. 3-180]. Die höhere Zahl umfasst den ganzen Nichtvolkswald in StFB-Bewirtschaftung; ob das den Unterschied erklärt, ist offen.
-- **Körperschaftliche Waldbesitzer:** rund 600 [tlt-2019-drs-6-7613-grundeigentum, S. 9] gegen etwa 800 [thueringenforst-2015-mi-waldbesitz]. Der Unterschied ist nicht erklärt.
+- **Körperschaftliche Waldbesitzer:** rund 600 [tlt-2019-drs-6-7613-grundeigentum, S. 9] gegen etwa 800 [thueringenforst-2015-mi-waldbesitz]. Die Zahlen stammen aus verschiedenen Jahren (2019 und 2015). Dazwischen sank die Zahl der Beförsterungsverträge im Körperschaftswald von 653 (2015) auf 559 (2019), am stärksten von 2018 auf 2019 [tlt-2023-drs-7-8940-befoersterung, Antwort 1]. Das passt zu Gemeindezusammenschlüssen; diese Erklärung ist eine Vermutung.
 
 ## Bedeutung für Waldbesitzer
 
@@ -97,7 +99,7 @@ Wer ein Waldstück erbt, hat oft Nachbarn, die selbst nichts von ihrem Besitz wi
 
 ## Bedeutung für die Simulation
 
-- **Startfläche:** 1 ha entspricht genau dem amtlichen Mittel. Glaubwürdig sind ein bis zwei Flurstücke; Streifenform ist erzählerisch passend, aber ohne Maßangabe belegt.
+- **Startfläche:** 1 ha entspricht genau dem amtlichen Mittel. Glaubwürdig sind ein bis zwei Flurstücke; Streifenform ist erzählerisch passend. Ein Streifen von 1 ha wäre bei 250 m Länge 40 m breit; Breiten von 5 bis 8 m sind nur aus Bayern und Sachsen belegt.
 - **Nachbarn:** Ein Teil der angrenzenden Flurstücke hat keinen erreichbaren Eigentümer. Als Anteil taugen 12–16 % der Privatwaldfläche (30.000–40.000 von 249.916 ha, eigene Rechnung).
 - **Rückblende:** Bis Anfang der 1970er Jahre arbeitet der Eigentümer mit Einschlagsgenehmigung selbst und liefert Rohholz an den StFB. Zwischen 1972 und 1978 übernimmt der StFB, Ende 1990 endet das. Das genaue Jahr bleibt je Ort eine Annahme.
 
@@ -106,4 +108,4 @@ Wer ein Waldstück erbt, hat oft Nachbarn, die selbst nichts von ihrem Besitz wi
 - **Praxis in Thüringen:** Die Rechtsgrundlagen sind im Original gelesen. Wie viele Eigentümer in den Bezirken Erfurt, Gera und Suhl selbst wirtschafteten und wann der StFB jeweils übernahm, ist unbelegt; nur Ortsbeispiele liegen vor.
 - Der Text der Anordnung, mit der die StFB-Bewirtschaftung Ende 1990 endete, und das Außerkrafttreten der Anordnung von 1966 in Thüringen wurden nicht gefunden.
 - Waldfläche der Bodenreform nur für Thüringen: weiter keine Zahl gefunden.
-- Verteilung der Flurstücksgrößen (Median) und typische Breiten.
+- Verteilung der Flurstücksgrößen (Median) und typische Breiten in Thüringen.

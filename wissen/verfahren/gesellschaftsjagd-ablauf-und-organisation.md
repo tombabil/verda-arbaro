@@ -2,9 +2,9 @@
 titel: Gesellschaftsjagd auf Schalenwild – Pflichten des Jagdleiters, Rechtsrahmen Thüringen, Planung, Nachbereitung, Störungen
 thema: verfahren
 status: schaetzung
-stand: 2026-12-22
+stand: 2026-12-23
 geltung: Thüringen (Landesrecht, Landeswald); Deutschland (Bundesrecht, Unfallverhütungsvorschrift, EU-Hygienerecht); Praxiswerte aus Nordrhein-Westfalen und Baden-Württemberg
-quellen: [svlfg-2024-vsg-4-4-jagd, svlfg-2022-b11-broschuere-jagd, thjg-2025, ljv-th-2019-thjg-lesefassung, bjagdg-2026, sgb-vii-2026, svlfg-2025-versichert-bei-der-jagd, thuerwaldg-2026-amtlich, thuer-1-dvo-waldg-2024, stvo-2026-par45, vm-bw-2024-verkehrssicherung-bewegungsjagden, lra-bodenseekreis-2025-verkehrsanordnung-drueckjagden, markett-2017-revieruebergreifende-bewegungsjagden, djv-1998-position-drueckjagd-schalenwild, thuerjzvo-2019, thueringenforst-2024-schiessnachweis, thueringenforst-2026-jagdmoeglichkeiten, tlt-2014-drs-5-7552-jagd-landesforst, tlt-2017-drs-6-4860-jagd-suedthueringen, eu-2004-vo-853-hygiene-tierische-lebensmittel, tier-lmhv-2026, tier-lmuev-2026, lra-gotha-2023-trichinenuntersuchung, eggersmann-2015-abpraller-jagdgeschosse, svlfg-2026-pm-unfallzahlen-2025, ofb-2026-bilan-accidents-chasse-2025-26, adamkova-2025-wildschwein-angriffe-jagdhunde, golter-2024-drueckjagd-asp-bw, schwpestv-2026, deutz-pless-2006-oebf-stoeberjagd-wildbret, wiedemer-2023-regiejagd-offenburg]
+quellen: [svlfg-2024-vsg-4-4-jagd, svlfg-2022-b11-broschuere-jagd, thjg-2025, ljv-th-2019-thjg-lesefassung, bjagdg-2026, sgb-vii-2026, svlfg-2025-versichert-bei-der-jagd, thuerwaldg-2026-amtlich, thuer-1-dvo-waldg-2024, stvo-2026-par45, vm-bw-2024-verkehrssicherung-bewegungsjagden, lra-bodenseekreis-2025-verkehrsanordnung-drueckjagden, markett-2017-revieruebergreifende-bewegungsjagden, djv-1998-position-drueckjagd-schalenwild, thuerjzvo-2019, thueringenforst-2024-schiessnachweis, thueringenforst-2026-jagdmoeglichkeiten, tlt-2014-drs-5-7552-jagd-landesforst, tlt-2017-drs-6-4860-jagd-suedthueringen, eu-2004-vo-853-hygiene-tierische-lebensmittel, tier-lmhv-2026, tier-lmuev-2026, lra-gotha-2023-trichinenuntersuchung, eggersmann-2015-abpraller-jagdgeschosse, svlfg-2026-pm-unfallzahlen-2025, ofb-2026-bilan-accidents-chasse-2025-26, adamkova-2025-wildschwein-angriffe-jagdhunde, golter-2024-drueckjagd-asp-bw, schwpestv-2026, deutz-pless-2006-oebf-stoeberjagd-wildbret, wiedemer-2023-regiejagd-offenburg, hfr-2026-handbuch-regiejagd]
 ---
 
 # Gesellschaftsjagd auf Schalenwild: Ablauf und Organisation
@@ -173,6 +173,8 @@ Die Gesamtzahlen stehen im Organisationseintrag: 460 meldepflichtige Jagdunfäll
 ## Zahlen
 
 Maschinenwerte in `../zahlen/gesellschaftsjagd-organisation.json`, Kennungen `go-*`.
+
+**Zeitaufwand der Jagdleitung (Ergänzung 23.12.2026).** Das Handbuch Regiejagd plant für eine Drückjagd mit 30 Ständen 35 Stunden: Standkarten 5, Standkontrolle 10, Einladungen 4, Jagdtag 8, Vermarktung und Nachbereitung 8 [hfr-2026-handbuch-regiejagd, S. 46, Tab. 4] (Planwerte). Wer die Standkontrolle gesondert je Stand rechnet, darf nur 25 Stunden ansetzen. Kosten der Verpflegung je Jagd wurden nicht gefunden.
 
 ## Streitpunkte
 

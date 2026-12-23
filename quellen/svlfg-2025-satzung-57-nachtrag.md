@@ -30,4 +30,11 @@ Beitragsmaßstab der landwirtschaftlichen Berufsgenossenschaft (LBG) für Forstf
 
 ## Grenzen
 
-Die Formel für Betriebe über 100 ha ist hier nicht vollständig wiedergegeben. Der Euro-Wert einer BER wird jährlich festgesetzt (siehe svlfg-2026-beitrag-lbg-2025).
+Der Euro-Wert einer BER wird jährlich festgesetzt (siehe svlfg-2026-beitrag-lbg-2025).
+
+## Ergänzung 23.12.2026: Formel über 100 ha (Anlage 1 Ziffer 1, PDF-S. 97)
+
+- BER gesamt = ((1,3655 + 2,648 · (ha + 95)^-0,4933 · ((ha − 5) + 0,047102 · (NS − 5) · (ha − 100))) · 1,33) · 0,96. NS ist der Nutzungssatz des Betriebs.
+- Fehlt ein steuerlicher Nutzungssatz, gilt der Hiebsatz der Forsteinrichtung; angesetzt werden mindestens 4 Festmeter.
+- Die Untergrenze 0,1037 BER/ha ist der Wert für 1.000 ha bei 4 Festmetern (nachgerechnet). Der Bereich der Degression endet bei 1.000 ha.
+- Die Rechenbeispiele in `svlfg-2023-vortrag-beitraege-forst` werden von der Formel getroffen (130 ha mit 6,5 Efm: 31,4548 BER).

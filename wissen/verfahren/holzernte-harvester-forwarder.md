@@ -2,9 +2,9 @@
 titel: Vollmechanisierte Holzernte mit Harvester und Forwarder
 thema: verfahren
 status: belegt
-stand: 2026-12-18
+stand: 2026-12-23
 geltung: Deutschland, befahrbares Gelände (Schwerpunkt Bayern und Baden-Württemberg); Preisstände 2008–2025
-quellen: [lwf-2012-vollmechanisierte-nadelholzernte, fva-2025-bewertungsmatrix-holzernte, lwf-2017-merkblatt-38-feinerschliessung, lwf-2019-merkblatt-13-steilhang, lwf-2012-merkblatt-22-bodenschutz, lwf-2026-merkblatt-53-schadholzernte, nill-2014-rindenschaeden-holzernte, pefc-2020-d-1002-1-standards, fsc-2024-umsetzungshilfe-standard-3-1, kieser-teuffel-2002-koenigsbronner-harvesterverfahren]
+quellen: [lwf-2012-vollmechanisierte-nadelholzernte, fva-2025-bewertungsmatrix-holzernte, lwf-2017-merkblatt-38-feinerschliessung, lwf-2019-merkblatt-13-steilhang, lwf-2012-merkblatt-22-bodenschutz, lwf-2026-merkblatt-53-schadholzernte, nill-2014-rindenschaeden-holzernte, pefc-2020-d-1002-1-standards, fsc-2024-umsetzungshilfe-standard-3-1, kieser-teuffel-2002-koenigsbronner-harvesterverfahren, holm-2020-hepromo, pausch-2002-waldstruktur-holzernte, cremer-2008-infor-107-industrieholzbereitstellung, kwf-lwf-unique-2022-bestharvest, nds-lt-2018-drs-18-1343-harvester]
 ---
 
 # Vollmechanisierte Holzernte mit Harvester und Forwarder
@@ -46,6 +46,20 @@ Beim vollmechanisierten Verfahren fällt ein **Harvester** (Vollernter: Fahrzeug
 | Investitionsbedarf Vollernter-Verfahren (20 m Gassen) | 597 Tsd. € | [fva-2025-bewertungsmatrix-holzernte, Zeile 21] |
 | Grenze Radmaschinen ohne Hilfsmittel | ca. 30–35 % Hangneigung | [lwf-2019-merkblatt-13-steilhang, S. 3] |
 
+### Prüfstein: Zeitbedarf nach Baumgröße
+
+Vergleich der Zeiten nach HeProMo mit deutschen Erhebungen (eigene Rechnung vom 23.12.2026, Fichte; Efm ohne Rinde aus 0,8 × Vorratsfestmeter):
+
+| BHD | Efm je Baum | Harvester HeProMo | Tagesaufschriebe | Metaanalyse | LWF-Tafel 2011 | Forwarder HeProMo | Metaanalyse | LWF-Tafel 2011 |
+|---|---|---|---|---|---|---|---|---|
+| 20 cm | 0,20 | 0,106 | 0,133 | 0,073 | 0,126 | 0,121 | 0,111 | 0,090 |
+| 30 cm | 0,57 | 0,065 | 0,068 | 0,059 | 0,058 | 0,093 | 0,092 | 0,041 |
+| 40 cm | 1,13 | 0,051 | 0,056 | 0,061 | 0,032 | 0,076 | 0,084 | 0,028 |
+
+Angaben in Maschinenarbeitsstunden je Efm, Forwarder bei 20 m Gassenabstand. Quellen: HeProMo [holm-2020-hepromo], Tagesaufschriebe von 13 Fahrern [pausch-2002-waldstruktur-holzernte, Gl. 44, S. 105], Metaanalyse [cremer-2008-infor-107-industrieholzbereitstellung, Tab. 64 und 67, S. 170–172], [lwf-2012-vollmechanisierte-nadelholzernte, Tab. 1, S. 75]. Ab etwa 30 cm BHD stimmen HeProMo, Tagesaufschriebe und Metaanalyse beim Harvester auf rund 20 % überein. Die LWF-Tafel ist dort deutlich schneller, beim Forwarder um das Zwei- bis Dreifache.
+
+Einzelfälle streuen weit. Im Thüringer Schiefergebirge brauchte ein Harvester 0,21 Stunden je Efm bei BHD 18 cm, HeProMo rechnet 0,13; in Mittelschwaben waren es 0,05 gegen 0,07 [kwf-lwf-unique-2022-bestharvest, S. 39–41 und 55–56]. Eigene Harvester laufen in den Niedersächsischen Landesforsten im Zweischichtbetrieb knapp 1.850 Maschinenarbeitsstunden im Jahr [nds-lt-2018-drs-18-1343-harvester, S. 1].
+
 ## Streitpunkte
 
 - Die Kosten liegen je nach Quelle und Annahmen weit auseinander. Die LWF-Tabelle (2011) zeigt die Abhängigkeit vom Stückvolumen; die FVA-Matrix nennt Einzelwerte aus Studien verschiedener Jahre (2004–2023) ohne Stückvolumen. Beide sind keine aktuellen Marktpreise.
@@ -65,5 +79,6 @@ Heutige Kostensätze und Kostenindex: Eintrag `oekonomie/holzerntekosten-heute.m
 
 ## Offene Fragen
 
+- Leistung nach Stückmasse aus Thüringer Betriebsdaten ist nicht veröffentlicht; belegt ist nur ein einzelner Hieb im Schiefergebirge.
 - Aktuelle (nach 2020) Kostensätze für Thüringen fehlen.
 - Eine Schadquote je Hieb, getrennt nach Verfahren, wurde in frei zugänglichen Quellen nicht gefunden.

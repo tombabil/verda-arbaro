@@ -46,3 +46,12 @@ Abgefragt über die Tabellenseiten https://bwi.info/inhalt1.3.aspx?Text=11.03&pr
 Nachprüfung 2026-12-20 (Tabelle 11.03, Land Thüringen, je Baumartengruppe einzeln abgefragt): Die Spalten heißen „einfacher Verbiss der Terminalknospe innerhalb der letzten 12 Monate“, „Verbiss im oberen Drittel an mindestens drei Seitentrieben bei intakter Terminalknospe“, „… an mindestens drei Seitentrieben UND der Terminalknospe“ und „Verbiss mit oder ohne“ (= gesamt). „Verbiss gesamt“ enthält also reinen Seitentriebverbiss und ist kein Leittriebverbiss. Terminaltriebverbiss (einfach + mit Seitentrieben) Thüringen: Eiche 22,1, Buche 11,2, Esche 17,9, Ahorn 24,7, sonstiges Laubholz hoher Lebensdauer 28,9, niedriger Lebensdauer 39,3, alle Laubbäume 19,8, Fichte 0,7, Kiefer 4,9, alle Nadelbäume 1,0, alle Baumarten 14,5 %. Werte und Stichprobenfehler bestätigen die obigen Angaben.
 
 Grenzen: Für Tanne, Douglasie, Erle und Birke beruhen die Verbisswerte auf sehr wenigen Pflanzen (Fehler über ± 50 % oder nicht ausgewiesen). Die Datenbank liefert je Abfrage gerundete Tabellen; Abfragen hintereinander in derselben Sitzung lieferten teils zwischengespeicherte Ergebnisse und wurden einzeln wiederholt.
+
+## Ergänzung (Weichlaubholz Thüringen und Volumenverfahren, abgefragt 2026-12-23)
+
+- Abgefragt über https://bwi.info/inhalt1.3.aspx mit den Kapiteln 1.04, 3.03, 5.02, 6.03 und 7.02 der BWI 2022, Zeile Thüringen.
+- Fläche: Birke 21.354, Erle 2.372, sonstige Laubbäume niedriger Lebensdauer 18.086 ha (Tab. 1.04).
+- Vorrat je ha Holzboden: Birke 6, Erle 1, sonstige 5 von zusammen 325 m³/ha (Tab. 3.03).
+- Zuwachs 2012–2022: 0,18 / 0,03 / 0,13 von 8,56 m³/ha·a (Tab. 5.02). Nutzung 0,1 / 0,0 / 0,0 von 7,6 (Tab. 6.03); ausgeschieden insgesamt 0,2 / 0,0 / 0,1 von 11,1 m³/ha·a (Tab. 7.02).
+- Die Fußzeile der Volumentabellen 2022 nennt als Baumvolumen „BDat3.0 (Spline-Funktion, 2013)“.
+- Die Werte sind stark gerundet; Anteile innerhalb des Weichlaubholzes besser aus den Rohdaten rechnen (thuenen-2026-bwi-rohdaten-api).

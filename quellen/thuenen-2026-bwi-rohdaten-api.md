@@ -47,3 +47,10 @@ Einzige gefundene frei lizenzierte Quelle für Einzelbaumdaten mit Wiederholungs
 - Eigene Auswertung für Thüringen und fünf Nachbarländer (lebende Probebäume, Gewicht 1/BHD² für Stammzahlanteile): Anteil geschälter Fichten in Thüringen 33,1 % (2002), 38,4 % (2012), 34,5 % (2022); Buche 1,5 / 5,2 / 6,6 %; Edellaubholz 2,0 / 4,5 / 3,5 %; Kiefer, Lärche, Eiche unter 2,5 %; Douglasie um 20 % bei nur 37–105 Probebäumen. Frische Schäle (unter 12 Monate) an Fichte 1,85 / 0,61 / 0,99 %, an Buche 0 / 0,79 / 0,23 % der Stammzahl.
 - Methodenprobe: Für Sachsen 2002 ergibt dasselbe Verfahren bei Fichte 32,6 % (amtlich 31,6 %), frisch 0,82 % (amtlich 0,8 %), Kiefer 9,6 % (9,1 %), alle Baumarten 15,9 % (15,4 %) (lfp-sachsen-2004-bwi2-stammschaeden). Die Abweichung von etwa 3 % relativ dürfte von der Hochrechnung der amtlichen Tabelle herrühren.
 - Grenze: Frische Schäle ist an wenigen Probebäumen erfasst (Thüringen 2012: 13 Fichten und 4 Buchen; 2022: 16 Fichten, je 1 Buche, Edellaubbaum, Tanne); Werte einzelner Inventuren schwanken entsprechend. Bäume unter 7 cm BHD, in denen ein großer Teil der Neuschäle stattfindet, sind nicht enthalten.
+
+## Ergänzung (Volumen je Probebaum, Auswertung 2026-12-23)
+
+- Schema `derived_tmp`, Tabelle `tree`: je Probebaum unter anderem Derbholzvolumen mit Rinde, Höhe, Durchmesser in 30 % der Höhe und in 7 m, Stammzahl je ha. Für Thüringen 2022 lagen 18.118 Bäume vor, für 2012 keine.
+- Eigene Auswertung Weichlaubholz (ALN) in Thüringen, 900 Bäume auf 301 Trakten: Anteil am ALN-Vorrat 2022 Birke 48,4 %, Aspe 12,3, Weide 11,0, Erle 10,6, Vogelkirsche 7,1, Pappel 5,0, übrige 5,6 %. ALN hält 3,8 % des Gesamtvorrats (amtlich 12 von 325 m³/ha).
+- Entnommen 2012–2022, nur 73 Bäume auf 44 Trakten: Birke 57 % (95-%-Bereich 41–73), Erle 14 (3–24), Pappel 9 (0–23), Weide 7, Aspe 5, Vogelkirsche 4, übrige 6 %. Volumen aus dem BHD von 2012 geschätzt.
+- Vergleich der BWI-Volumen mit freien Volumenfunktionen: siehe Eintrag `wissen/waldbau/volumenfunktionen-derbholz.md`.

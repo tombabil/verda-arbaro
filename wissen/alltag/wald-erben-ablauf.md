@@ -4,7 +4,7 @@ thema: alltag
 status: belegt
 stand: 2026-12-23
 geltung: Deutschland (BGB, FamFG, GBO, GNotKG, ErbStG); Rechenbeispiele für 1 ha in Thüringen
-quellen: [bgb-2026, famfg-2026, gbo-2026, gnotkg-2026, erbstg-2026, zvg-2026, sgb-vii-2026, svlfg-2026-beitrag-lbg-2025, grdstvg-2026, grestg-2026, bjagdg-2026, gutachterausschuss-th-2026-umsatz-preisuebersichten, bauernzeitung-2026-erbschein-waldparzellen, bgh-2012-vi-zr-311-11, thuerwaldg-2026-amtlich]
+quellen: [bgb-2026, famfg-2026, gbo-2026, gnotkg-2026, erbstg-2026, zvg-2026, sgb-vii-2026, svlfg-2026-beitrag-lbg-2025, grdstvg-2026, grestg-2026, bjagdg-2026, gutachterausschuss-th-2026-umsatz-preisuebersichten, bauernzeitung-2026-erbschein-waldparzellen, bgh-2012-vi-zr-311-11, thuerwaldg-2026-amtlich, tlt-2026-drs-8-4023-erbschein]
 ---
 
 # Wald erben – vom Brief des Nachlassgerichts bis zum Grundbuch
@@ -54,6 +54,8 @@ Wer erbt, ist mit dem Todestag Eigentümer, auch ohne Grundbucheintrag [bgb-2026
 
 Das Grundbuchamt verlangt einen Erbschein oder ein Europäisches Nachlasszeugnis. Bei einem notariellen Testament genügt meist dieses mit der Eröffnungsniederschrift. Ist das Grundstück weniger als 3.000 € wert, kann das Amt andere Nachweise zulassen, wenn der Erbschein unverhältnismäßig aufwendig wäre [gbo-2026, § 35]. Bleibt der Verstorbene eingetragen, soll das Amt die Erben zum Antrag anhalten und kann notfalls selbst berichtigen [gbo-2026, §§ 82, 82a]; das kostet dann die doppelte Gebühr [gnotkg-2026, Nr. 14111].
 
+**Wie lange das dauert:** Eine Statistik gibt es in Thüringen nicht. Die Landesregierung sieht keine generell längere Dauer, nennt aber Personalengpässe, fehlende Unterlagen und unklare Testamente als Gründe für einzelne Verzögerungen. Betroffene berichteten einer Abgeordneten von einem Jahr und mehr bis zum Erbschein [tlt-2026-drs-8-4023-erbschein, S. 1–2]. Wer die Unterlagen vollständig einreicht, vermeidet Rückfragen.
+
 ### Erbschaftsteuer (nur Hinweis)
 
 Selbst der kleinste Freibetrag von 20.000 €, etwa für Neffen oder Nichtverwandte, liegt über dem Wert eines typischen Hektars Wald in Thüringen. Kinder haben 400.000 €, Ehegatten 500.000 € [erbstg-2026, § 16]. Entscheidend ist aber der gesamte Erwerb, also auch Haus und Geld. Die Verschonung für forstwirtschaftliches Vermögen steht in `../kauf/laufende-lasten-steuern.md`.
@@ -96,12 +98,13 @@ Die Sechs-Wochen-Frist ist kurz, und sie betrifft den ganzen Nachlass. Die Zwei-
 - **Erste Entscheidung:** „Annehmen“ oder „Ausschlagen“ mit 6 Wochen Frist; keine Antwort gilt als Annahme. Ausschlagen beendet die Geschichte, weil der Wald nicht vom übrigen Nachlass getrennt werden kann.
 - **Kosten beim Start:** Erbschein und Versicherung 102 €, dazu 109 € bei Testament (`pe-erbe-erbschein-1ha`, `pe-erbe-testamentseroeffnung`).
 - **Aufgabe mit Frist:** Grundbuch binnen 24 Monaten, sonst 51 €. Das passt in die ersten drei Jahre.
+- **Wartezeit auf Brief und Erbschein:** als Spielannahme kennzeichnen; belegt ist nur, dass einzelne Fälle ein Jahr dauern können.
 - **Variante Erbengemeinschaft:** Verkauf nur einstimmig, Pflege mit Mehrheit, Notmaßnahmen allein; ein Miterbe kann die Versteigerung auslösen.
 - Laufende Kosten ab dem ersten Jahr: rund 130 € Berufsgenossenschaft und Grundsteuer, dagegen wenige Euro Jagdpacht.
 
 ## Offene Fragen
 
-- Dauer vom Erbfall bis zum Brief des Gerichts und bis zum Erbschein (keine Statistik gefunden).
+- Dauer vom Erbfall bis zum Brief des Gerichts und bis zum Erbschein: Thüringen erhebt sie nicht [tlt-2026-drs-8-4023-erbschein, Antwort 3]. Ein belegter Mittelwert ist deshalb nicht zu erwarten.
 - Ob Sanitärhieb in der Erbengemeinschaft als notwendige Erhaltungsmaßnahme gilt.
 - Ob Eltern für die Aufteilung eines Waldgrundstücks neben § 1643 Abs. 3 BGB eine Genehmigung nach § 1850 BGB brauchen.
 - Ob und wann der Bund den vergünstigten Erbschein einführt.

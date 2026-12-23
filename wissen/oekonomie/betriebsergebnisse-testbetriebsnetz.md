@@ -2,9 +2,9 @@
 titel: Was ein Forstbetrieb verdient – Reinerträge im Testbetriebsnetz Forst
 thema: oekonomie
 status: belegt
-stand: 2026-12-22
+stand: 2026-12-23
 geltung: Deutschland, Betriebe ab 200 ha Wald; Forstwirtschaftsjahre 2019–2024
-quellen: [bmleh-2026-tbn-forst-2024, bmleh-2026-holzmarktbericht-2025, bmleh-2026-tbn-forst-2024-tabellen, bmel-2023-tbn-ausfuehrungsanweisung, mueller-2024-testbetriebsnetz-forst, bmel-2021-tbn-forst-2020-tabellen, bmel-2022-tbn-forst-2021-tabellen, bmel-2024-tbn-forst-2022-tabellen, bmel-2025-tbn-forst-2023-tabellen]
+quellen: [bmleh-2026-tbn-forst-2024, bmleh-2026-holzmarktbericht-2025, bmleh-2026-tbn-forst-2024-tabellen, bmel-2023-tbn-ausfuehrungsanweisung, mueller-2024-testbetriebsnetz-forst, bmel-2021-tbn-forst-2020-tabellen, bmel-2022-tbn-forst-2021-tabellen, bmel-2024-tbn-forst-2022-tabellen, bmel-2025-tbn-forst-2023-tabellen, bmel-2024-bwi4-broschuere, destatis-2026-genesis-41261-holzeinschlag, ffk-gotha-2024-bwi4-thueringen]
 ---
 
 # Reinerträge im Testbetriebsnetz Forst
@@ -73,6 +73,13 @@ Privatwald ab 200 ha, €/ha Holzboden (Tabelle 1 der Tabellenbände):
 | 2024 | 19,7 | 23,5 | 7,3 | 14,3 | 64,8 | 32,2 | [bmleh-2026-tbn-forst-2024-tabellen, Tab. 1, PDF-S. 2] |
 
 Nach Größe 2024 (200–500 / 500–1.000 / über 1.000 ha): Jagd 12 / 16 / 26, Liegenschaften 24 / 6 / 30, Nebenerzeugnisse 0 / 8 / 12, Sonstige 3 / 11 / 23 €/ha [bmleh-2026-tbn-forst-2024-tabellen, Tab. 2, PDF-S. 5]. Größere Betriebe nehmen je ha also mehr außerhalb des Holzverkaufs ein. Zum Vergleich Körperschaftswald 2024: Jagd 7,9, Liegenschaften 7,0, Nebenerzeugnisse 3,0, Sonstige 8,1 €/ha [ebd., Tab. 1, PDF-S. 2]. Die Fördermittel aller Produktbereiche machten im Privatwald 2024 9,3 % des Unternehmensertrags aus, rechnerisch rund 53 €/ha (eigene Rechnung: 370.249 € × 0,093 ÷ 649 ha) [ebd.]. Der Liegenschaftssprung 2023 (36 €/ha) beruht auf der Klasse 500–1.000 ha (86 €/ha) [bmel-2025-tbn-forst-2023-tabellen, Tab. 2, PDF-S. 5] und dürfte von wenigen Betrieben getragen sein.
+
+**Ergänzung 23.12.2026: Einschlag eines Privatbetriebs um 100 ha**
+
+- Bundesweit nutzten Betriebe mit 50–100 ha und mit 100–200 ha in den Jahren 2012–2022 jeweils 7,2 Efm/ha·a [bmel-2024-bwi4-broschuere, S. 40].
+- Im Thüringer Privatwald lag der gemeldete Einschlag 2009–2017 bei rund 3,3 und 2018–2024 bei rund 7,3 m³/ha·a (eigene Rechnung aus der Einschlagsstatistik und 249.916 ha Privatwald) [destatis-2026-genesis-41261-holzeinschlag, Tabelle 41261-0011; ffk-gotha-2024-bwi4-thueringen, S. 3]. Die Statistik schätzt den Kleinprivatwald teils zu.
+- Der Hiebsatz großer Privatbetriebe liegt bei 5,4–6,0 m³/ha [bmleh-2026-tbn-forst-2024-tabellen, Tab. 2].
+- Eine Thüringer Zahl allein für Betriebe um 100 ha wurde nicht gefunden.
 
 ## Streitpunkte
 

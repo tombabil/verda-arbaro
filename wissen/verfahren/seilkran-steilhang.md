@@ -2,9 +2,9 @@
 titel: Seilkranbringung im Steilhang
 thema: verfahren
 status: belegt
-stand: 2026-12-22
+stand: 2026-12-23
 geltung: Deutschland, Hang über etwa 50 % Neigung (auf Weichböden auch darunter); Daten Bayern um 2000, Baden-Württemberg bis 2017, Thüringer Staatswald 2023 und 2025
-quellen: [lwf-2002-wissen-36-holzernte-hang, lwf-2019-merkblatt-13-steilhang, lwf-2017-merkblatt-38-feinerschliessung, fva-2025-bewertungsmatrix-holzernte, tmuenf-2025-frl-forst, pefc-2020-d-1002-1-standards, ted-2023-2025-thueringenforst-vergaben, schweier-2020-seilkran-kostenanalyse, fottner-2016-kleinseilbahn, bml-2024-standardkosten-waldfonds]
+quellen: [lwf-2002-wissen-36-holzernte-hang, lwf-2019-merkblatt-13-steilhang, lwf-2017-merkblatt-38-feinerschliessung, fva-2025-bewertungsmatrix-holzernte, tmuenf-2025-frl-forst, pefc-2020-d-1002-1-standards, ted-2023-2025-thueringenforst-vergaben, schweier-2020-seilkran-kostenanalyse, fottner-2016-kleinseilbahn, bml-2024-standardkosten-waldfonds, holm-2020-hepromo]
 ---
 
 # Seilkranbringung im Steilhang
@@ -52,6 +52,8 @@ Ein Seilkran ist eine vorübergehend aufgebaute Seilbahn: Entlang einer Trasse w
 | Kleinseilbahn am Schlepper (bis rund 250 m), Durchforstung, 25 Grad, Fällen bis Polter | 33,60 / 38,90 / 52,40 €/Fm bei 5,0 / 3,5 / 2,0 Fm/h (2016) | [fottner-2016-kleinseilbahn, Tab. 2 S. 53] |
 | Leistung Kleinseilbahn nach Last und Distanz | 2,5 Fm/h bei 0,3 Fm je Fuhre, knapp 6 Fm/h bei 0,8 Fm; etwa 4 Fm/h bei 50 m, 3 Fm/h bei 200 m | [fottner-2016-kleinseilbahn, S. 52] |
 | Österreich, Förder-Standardkosten: Mehrkosten Seilkranbringung Endnutzung; Erstdurchforstung mit / ohne Seilgerät | 19,80 €/Efm; 3.250 / 1.650 €/ha (ab 2021) | [bml-2024-standardkosten-waldfonds, S. 3 von 12] |
+
+Prüfstein (23.12.2026): Für 885 Fm je Hieb, den Mittelwert der baden-württembergischen Hiebe, ergibt das Zeitmodell HeProMo 0,09 Maschinenstunden je Fm; gemessen wurden beim Seilen 13,3 Fm/MAS, also 0,075 [holm-2020-hepromo; schweier-2020-seilkran-kostenanalyse, Abschnitte „Datengrundlage“ und „Maschinenleistungen“]. Angenommen sind vier Aufstellungen, 300 m Linie, eine Stütze und 50 % Hang. Der gemessene Wert enthält den Aufbau vermutlich nicht.
 
 ## Streitpunkte
 
