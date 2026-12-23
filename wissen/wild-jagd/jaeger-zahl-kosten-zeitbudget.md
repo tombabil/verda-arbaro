@@ -4,7 +4,7 @@ thema: wild-jagd
 status: schaetzung
 stand: 2026-12-23
 geltung: Thüringen (Jagdschein, Jagdabgabe, Prüfungen); Deutschland (Befragungen, Tarif); Bayern und Hessen (Entgelte, Eingruppierung Berufsjäger als Vergleich)
-quellen: [djv-2026-zahlen-jagd-jaeger, djv-2018-jagdscheininhaber-ljv-mitglieder, djv-2015-jagdscheingebuehren, djv-2025-verbandsbericht, djv-2022-mitgliederbefragung-grafiken, djv-2021-jungjaegerbefragung-grafiken, tlt-2022-drs-7-6845-jagdschulen, tlt-2024-drs-7-9808-jagdabgabe-bildung, thueringen-2021-leistung-auslaenderjagdschein, ljv-th-2019-thjg-lesefassung, lra-sm-2021-thjgavo-lesefassung, bjagdg-2026, thjg-2025, thueringenforst-2026-jagdmoeglichkeiten, tlt-2017-drs-6-4860-jagd-suedthueringen, baysf-2023-jagdangebot, hlt-2023-drs-20-10944-jagderlaubnisse-hessenforst, bundestag-2025-drs-21-2948-bundesforst-ansitzdrueckjagden, baymbl-2024-607-eingruppierung-berufsjaeger, dbb-2026-entgelttabelle-tv-l, dbb-2026-entgelttabelle-tva-l, bibb-2026-dazubi-revierjaeger, landtag-mv-2023-drs-8-1977-jagd-landeswald, gvbl-th-2024-nr6-verwaltungskosten-jagd]
+quellen: [djv-2026-zahlen-jagd-jaeger, djv-2018-jagdscheininhaber-ljv-mitglieder, djv-2015-jagdscheingebuehren, djv-2025-verbandsbericht, djv-2022-mitgliederbefragung-grafiken, djv-2021-jungjaegerbefragung-grafiken, tlt-2022-drs-7-6845-jagdschulen, tlt-2024-drs-7-9808-jagdabgabe-bildung, thueringen-2021-leistung-auslaenderjagdschein, ljv-th-2019-thjg-lesefassung, lra-sm-2021-thjgavo-lesefassung, bjagdg-2026, thjg-2025, thueringenforst-2026-jagdmoeglichkeiten, tlt-2017-drs-6-4860-jagd-suedthueringen, baysf-2023-jagdangebot, hlt-2023-drs-20-10944-jagderlaubnisse-hessenforst, bundestag-2025-drs-21-2948-bundesforst-ansitzdrueckjagden, baymbl-2024-607-eingruppierung-berufsjaeger, dbb-2026-entgelttabelle-tv-l, dbb-2026-entgelttabelle-tva-l, bibb-2026-dazubi-revierjaeger, landtag-mv-2023-drs-8-1977-jagd-landeswald, gvbl-th-2024-nr6-verwaltungskosten-jagd, dpa-2025-jaegerinnen-thueringen]
 ---
 
 # Die Jäger
@@ -164,6 +164,10 @@ Maschinenwerte in `../zahlen/jagdablauf.json`, Kennungen `ja-jaeger-*`.
 - **Einnahmen aus Jagderlaubnissen:**
   - 6 €/ha·a als Mindestwert (Thüringen 2013).
   - Bis rund 800 € je Erlaubnis und Jahr (Landeswald Mecklenburg-Vorpommern).
+
+## Ergänzung: Alter und Frauenanteil in Thüringen
+
+Nach Angaben des Landesjagdverbands vom Mai 2025 sind Jäger in Thüringen im Schnitt 57 und Jägerinnen 46 Jahre alt. Rund 630 Mitglieder sind Frauen (9 %), 2021 waren es rund 490 (7 %). Für alle etwa 13.000 Jäger im Land schätzt der Verband 1.200 Frauen [dpa-2025-jaegerinnen-thueringen]. Eine Auswertung nur für Pächter wurde nicht gefunden.
 
 ## Offene Fragen
 

@@ -47,6 +47,8 @@ Das Jagdrecht gehört in Deutschland zum Grundeigentum. Ausüben darf man es abe
 
 Alle Thüringer Angaben dieses Eintrags wurden am Wortlaut der amtlichen Gesamtausgabe geprüft (Stand: zuletzt geändert durch Art. 3 G v. 30.12.2025, GVBl. 2026 S. 19, 20; Prüfung 20.12.2026). Ausführungsverordnung (ThJGAVO) und Jagdzeitenverordnung wurden dafür nicht erneut gelesen.
 
+Zum Ablauf in der Jagdgenossenschaft siehe `jagdgenossenschaft-jagdvorsteher-thueringen.md`, zum Schutz führender Muttertiere `muttertierschutz-strafrecht.md`, zur Zeit vor 1992 `jagd-ddr-und-uebergang-thueringen.md`.
+
 ## Zahlen
 
 | Größe | Wert | Fundstelle |
