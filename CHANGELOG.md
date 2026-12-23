@@ -6,6 +6,7 @@ Das Format folgt [Keep a Changelog](https://keepachangelog.com/de/1.1.0/), die V
 
 ### Hinzugefügt
 
+- Nachrecherche Natur: Kosten und Haltbarkeit von Totholz im Bach, Entstehung von Spechthöhlen, Totholzzunahme nach Stilllegung, Rückkehrzeiten von Artengruppen, Kosten der Hüteschafhaltung, Thüringer Waldweidefall, Hörkalender je Waldgesellschaft (eigene Folgerung); 69 Quellen, 138 Kennzahlen.
 - Wild: wählbare zweite Fassung „gemessener Zuwachs“ mit unbemerkten Verlusten (Reh 7,87 statt 5,51 je 100 ha, Kitzüberleben 0,73); die Vorgabe bleibt unverändert.
 - Nachrecherche Betrieb: Stand der Forstförderung 2026/2027 mit Haushaltsansätzen, Erntepreise im schwachen Nadelholz aus Vergaben, Reinerträge von sechs Thüringer Jagdgenossenschaften, Grundsteuer auf Käferflächen, Freigrenze gemeinnütziger Stiftungen; 43 Quellen, 48 Kennzahlen.
 - Nachrecherche Wild und Jagd: Zaunversuche mit dem Verbiss am Versuchsort nachgerechnet, dänischer Ersatzwert für den Kälberzuwachs, Schäle nach Stammdicke und Wertverlust, erste Messwerte zu Ansitz und Pirsch, drei Gerichtsbeschlüsse zum Wolf; 41 Quellen, 125 Kennzahlen.
