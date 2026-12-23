@@ -279,8 +279,8 @@
   },
   {
     "id": "sa-raster-verbiss",
-    "regel": "Verbiss und Fegen wirken in allen Zellen eines Bestands mit denselben Raten je Baumart und Höhenklasse. Das Äsungsangebot kommt weiter aus dem Flächenmittel der Verjüngung, der Zaun gilt für den ganzen Bestand.",
-    "begruendung": "Eine räumliche Verteilung des Verbisses innerhalb eines Bestands führt das Wildmodul nicht; gleiche Raten sind die einfachste Form. Zwei Unschärfen bleiben: Die Dichten der Sturmflächen, aus denen die Ansamung der Öffnungen stammt, sind mit dem dortigen, nicht bezifferten Wildeinfluss gemessen, der Verbiss zählt also womöglich zum Teil doppelt. Und das Angebot zählt im offenen Teil die nicht geführten Pflanzen des Wildmoduls zusätzlich zur Vorausverjüngung mit; wegen des kleinen Exponenten der Verdünnung ändert das die Verbissrate nur um wenige Prozent.",
+    "regel": "In offenen Flecken gilt die höhere Verbissrate der Öffnung (Wildmodul, ort: 'oeffnung'), auf der übrigen Fläche die des Bestands. Fegen, Äsungsangebot und Zaun gelten für den ganzen Bestand. Das Verbissgutachten mittelt beide Raten nach Pflanzenzahl.",
+    "begruendung": "Auf geräumten Käferflächen in reinen Rehwildgebieten war der Leittriebverbiss 1,4- bis 1,7-mal so hoch wie im Bestand daneben (Schwegmann u. a. 2026). In der Höhe zählt der Wildeinfluss der Sturmflächen nicht doppelt, weil der Höhenzuwachs mit Verbiss geeicht ist (Kern, sa-raster-hoehenzuwachs). Bei der Stückzahl bleibt eine kleine Doppelzählung: Der Verbiss senkt sie im Modell in zehn Jahren um 4 bis 8 %, weniger als der Standardfehler der Sturmflächen (17 %). Das Angebot kommt weiter aus dem Flächenmittel; wegen des kleinen Exponenten ändert das die Rate nur um wenige Prozent.",
     "ersetzen_durch": "Verbiss nach Lage (Rand, Freifläche, Deckung) aus Aufnahmen in Lücken und auf Schadflächen.",
     "status": "spielannahme"
   }

@@ -933,3 +933,40 @@ Größte Kostenstelle war die Himmelssicht mit rund zwei Dritteln der Rechenzeit
 ### 22.1 Prüfläufe
 
 `node --test simulation/betrieb/test/`: 67 Prüfungen, 67 bestanden (neu `test/verjuengungsraster.test.js`, 10).
+
+## 23. Verbiss am Ort (23.12.2026)
+
+Die Tafel in Abschnitt 22 zeigte kaum Wirkung. Ursache: Das Wildmodul gibt das Verbissprozent der BWI, gemittelt über alle Bestände, und dieser Wert galt auch in der Lücke. Der Satz, eine Änderung sei nicht nötig, ist damit überholt. Neu gilt in offenen Flecken die Rate der Öffnung (`sa-raster-verbiss`, Wildmodul `sa-verbiss-oeffnung`). Ohne Schalter bleibt alles bitgleich.
+
+Verhältnis ohne Zaun zu mit Zaun, neu. Mischbestand aus Buche 40, Fichte 30, Bergahorn, Eiche und Tanne je 10 % (100 Jahre), Mittel aus fünf Zufallsreihen. „Empfindlich“: Eiche, Edellaub, sonstiges Laub, Tanne; „robust“: Buche, Fichte.
+
+| Fall | Rehe je 100 ha | Jahr | Stückzahl | über 1,3 m, alle | empfindlich | robust | Höhe Eiche / Edellaub / sonst. Laub / Tanne |
+|---|---|---|---|---|---|---|---|
+| Lücke 0,1 ha | 3,75 | 5 | 0,99 | 0,90 | 0,63 | 0,97 | 0,84 / 0,84 / 0,84 / 0,88 |
+|  | 12 | 5 | 0,98 | 0,85 | 0,46 | 0,95 | 0,76 / 0,76 / 0,78 / 0,81 |
+|  | 33,75 | 5 | 0,97 | 0,83 | 0,39 | 0,94 | 0,73 / 0,72 / 0,75 / 0,79 |
+|  | 3,75 | 10 | 0,98 | 0,90 | 0,66 | 0,98 | 0,78 / 0,81 / 0,75 / 0,83 |
+|  | 12 | 10 | 0,96 | 0,85 | 0,47 | 0,96 | 0,67 / 0,70 / 0,64 / 0,73 |
+|  | 33,75 | 10 | 0,95 | 0,83 | 0,38 | 0,95 | 0,63 / 0,65 / 0,59 / 0,68 |
+| Freifläche 1 ha | 3,75 | 5 | 0,99 | 0,80 | 0,59 | 0,96 | 0,78 / 0,82 / 0,72 / 0,85 |
+|  | 12 | 5 | 0,97 | 0,71 | 0,40 | 0,94 | 0,67 / 0,72 / 0,60 / 0,77 |
+|  | 33,75 | 5 | 0,96 | 0,67 | 0,33 | 0,94 | 0,63 / 0,68 / 0,56 / 0,73 |
+|  | 3,75 | 10 | 0,98 | 0,89 | 0,77 | 0,98 | 0,81 / 0,86 / 0,79 / 0,84 |
+|  | 12 | 10 | 0,95 | 0,81 | 0,58 | 0,97 | 0,70 / 0,77 / 0,65 / 0,73 |
+|  | 33,75 | 10 | 0,92 | 0,77 | 0,49 | 0,97 | 0,65 / 0,73 / 0,59 / 0,68 |
+
+Belegt (ohne Zaun zu mit Zaun):
+
+| Größe | belegt | Modell bei 33,75 Rehen |
+|---|---|---|
+| über 1,3 m in Lücken, alle Arten, 4 Jahre, 20–30 Rehe | 0,19 beobachtet, 0,40 im Modell der Autoren (laubholzreich) | empfindliche Arten 0,39 (5 Jahre), alle Arten 0,83 |
+| über 1,3 m, 5 Jahre, meist unter Schirm | alle 0,37; Buche 0,63; Bergahorn 0,26 | 0,83; Buche und Fichte 0,94 |
+| Höhe Eiche, 5 Jahre | 0,41–0,72 | 0,63–0,73 |
+| Höhe Eberesche, 3 bis 5 Jahre | 0,33–0,69 | 0,56–0,75 |
+| Höhe Fichte | 0,98–1,07 | 1,00 |
+| Höhe Buche, 5 Jahre | 0,76 | 0,94 |
+| Stückzahl, 9 bis 18 Jahre | 0,47–0,93 | 0,92–0,95 (10 Jahre) |
+
+Höhenverlust und Entmischung der empfindlichen Arten liegen in den belegten Spannen, bei den Höhen eher am milden Ende. Über alle Arten bleibt das Modell milder, weil Buche und Fichte hier überwiegen und der Verlust der Buche zu klein ist. Mehrere Belege stammen aus Gebieten mit Rot- oder Gamswild. Es gibt auch Gegenbefunde: Auf einer Schweizer Sturmfläche mit viel Wild unterschied sich die Stückzahl nicht, und die zwölf Thüringer Zaunpaare des BioWild-Projekts zeigten keinen gesicherten Unterschied. Zwischen 12 und 34 Rehen ändert sich wenig, weil der Verbiss flach von der Dichte abhängt (`sa-verbiss-dichte-exponent`); das ist unverändert und unsicher.
+
+Neue Tests: Höhe und Dichte der Freifläche nach zehn Jahren, Zaunvergleich. `node --test simulation/betrieb/test/`: 69 Prüfungen, 69 bestanden.

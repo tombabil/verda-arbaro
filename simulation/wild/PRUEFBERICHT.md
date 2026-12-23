@@ -552,3 +552,11 @@ Das Modell rechnet `Zuwachsfaktor = 1 − p · L`; L sind verlorene Jahre Höhen
 | Tanne | 2 | 0,51 (0,36–0,65) | 0,15 (−0,07–0,42) | nicht entscheidbar |
 
 Grenzen: Die Daten zeigen nur den letzten Trieb. Das abgebissene Stück und spätere Jahre fehlen; bei der Tanne, die über Jahre nachhinkt, ist das der größere Teil. Die Pflanzen sind meist unter 40 cm hoch und stammen aus Berglagen. Wild wählt eher wüchsige Pflanzen, das verdeckt Verluste.
+
+## 18. Verbiss in Öffnungen (2026-12-23)
+
+`verbiss({ …, ort: 'oeffnung' })` vervielfacht die Verbissrate je Baumart (`sa-verbiss-oeffnung`); ohne `ort` ist das Ergebnis unverändert. Grundlage ist der Vergleich geräumter Käferflächen mit dem Bestand daneben in reinen Rehwildgebieten (Leittriebverbiss Tanne 29 gegen 21 %, Bergahorn 33 gegen 21, Eberesche 34 gegen 20, Buche 15 gegen 9). Zaunvergleich am Ort: Prüfbericht des Betriebsmoduls, Abschnitt 23.
+
+Eine Unsicherheit bleibt: Die BWI-Prozente enthalten selbst einige Öffnungen; der Faktor ist deshalb eher etwas zu hoch angesetzt. Weil er auf die Rate statt auf den Anteil wirkt, ist er zugleich etwas zu niedrig. Beides ist nicht beziffert.
+
+`node --test simulation/wild/test/*.test.js`: 112 Prüfungen, 112 bestanden (neu 1).

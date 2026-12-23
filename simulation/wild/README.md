@@ -353,7 +353,7 @@ Das Raster liefert nur das Verhältnis zum Landesmittel. Beim Reh fehlt ihm eine
 Alle in `annahmen.json` mit Begründung und dem, was sie ersetzen würde. Die wichtigsten:
 
 1. Leittriebverbiss der BWI 2022 gilt bei der aus den Strecken 2021/22–2022/23 abgeleiteten Referenzdichte (`sa-referenz-verbiss-dichte`, `sa-verbiss-referenz-bwi2022`); bis zur Wildkopplung 2 waren es die Verbissprozente 2013.
-2. Form `p = 1 − exp(−λ · B^ε)` der Dichte-Verbiss-Beziehung mit flachem ε = 0,15 (`sa-dichte-verbiss-form`, `sa-verbiss-dichte-exponent`); Verbissgewicht nach Körpermasse^0,75; Höhenverlust und Zusatzsterben artweise (`sa-hoehenverlust-artweise`, `sa-zusatzsterben-artfaktor`).
+2. Form `p = 1 − exp(−λ · B^ε)` der Dichte-Verbiss-Beziehung mit flachem ε = 0,15 (`sa-dichte-verbiss-form`, `sa-verbiss-dichte-exponent`); Verbissgewicht nach Körpermasse^0,75; Höhenverlust und Zusatzsterben artweise (`sa-hoehenverlust-artweise`, `sa-zusatzsterben-artfaktor`). In einer Öffnung (`ort: 'oeffnung'`) wird λ mit 1,38 (Tanne) bis 1,70 (sonstiges Laub) malgenommen, bei Fichte und Douglasie mit 1 (`sa-verbiss-oeffnung`).
 3. Austauschform `e = A_s/(A_s + A)` mit Kernel-95-Streifgebieten je Geschlecht und Abwanderung junger Rehe (`sa-austausch-form`, `sa-austausch-abwanderung`, `sa-austauschflaeche-reh-landschaft`, `sa-austauschflaeche-dam`).
 4. Kapazität = 3 × Referenzdichte × Äsungsindex, θ = 2.
 5. Keine unerfasste Sterblichkeit (m = 0); Wolf und Luchs nur als gewählte Stufe (`sa-praedation-stufen`, `sa-praedation-wolf-stueckanteil`, `sa-praedation-luchs-flaeche-je-tier`), Verlagerung des Verbisses nur als Wahl (`sa-praedation-wolf-verbiss-verlagerung`).

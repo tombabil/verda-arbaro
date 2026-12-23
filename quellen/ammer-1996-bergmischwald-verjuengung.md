@@ -31,3 +31,5 @@ Langzeitbeleg aus dem deutschen Bergmischwald, dass Wild vor allem die Baumarten
 ## Grenzen
 
 Ein Versuchsgebiet, drei Wildarten gemeinsam, keine Wilddichte. Nur sechs Parzellen ausgewertet.
+
+Ergänzung 23.12.2026 (Höhe je Hiebsform): Tab. 4 (S. 47) nennt mittlere Höhen gleich alter Bergahorne im Jahr 1993. Keimjahr 1976, Zaun gegen ohne Zaun: Kahlschlag 245,1/77,5 cm (hoch signifikant, n = 41/19), Schirmhieb mit 30 % Grundflächenentnahme 42,5/24,1 cm, Schirmhieb mit 50 % Entnahme 23,2/19,4 cm. Keimjahr 1980, 30 % Entnahme: 22,5/12,3 cm (hoch signifikant). „Light“ und „heavy shelterwood cutting“ bezeichnen die Stärke des Eingriffs (30 % und 50 % der Grundfläche, Tab. 1), nicht die Stärke des verbliebenen Schirms; der „starke Schirmschlag“ ist also die hellere Variante. Der Höhenunterschied war auf dem Kahlschlag am größten, stieg über die Schirmhiebe aber nicht gleichmäßig mit dem Licht.

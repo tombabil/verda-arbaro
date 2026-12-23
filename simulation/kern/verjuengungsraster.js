@@ -21,7 +21,7 @@
 //   ohne Karte). Ohne Umriss gelten die Lagen in der quadratisch gedachten Fläche, alle Zellen sind gleich groß.
 
 import { ARTEN, KOEFFIZIENTEN as K } from './arten.js';
-import { bodenlicht, konkurrenz } from './modell.js';
+import { bodenlicht, konkurrenz, grundflaeche } from './modell.js';
 import { seitenlaenge, oberhoehe } from './bestand.js';
 import { HOEHENKLASSEN, leereVerjuengung, verjuengungsJahr, ansamungsanteile, ansamungsrate, sterberate } from './verjuengung.js';
 import { kulturMischung } from './kultur.js';
@@ -32,9 +32,13 @@ const H_SCHWELLE = K.verjuengung.ansamung_kalibrierung.hoehe_derbholzschwelle_m_
 const kopie = (v) => Object.fromEntries(ARTEN.map((a) => [a, v[a].map((k) => ({ ...k }))]));
 
 /** Kronenradius (m) aus dem BHD (cm): Laubholz wie Buche, Nadelholz wie Fichte (sa-raster-kronenrand). */
+let radien = null;
 function kronenradien() {
+  if (radien) return radien;
   const [f, b] = ['fichte', 'buche'].map((a) => [wert(`kronenradius_${a}_steigung`), wert(`kronenradius_${a}_achse`)]);
-  return (t) => { const k = NADEL.has(t.art) ? f : b; return k[0] * t.bhd + k[1]; };
+  const je = Object.fromEntries(ARTEN.map((a) => [a, NADEL.has(a) ? f : b]));
+  radien = (t) => { const k = je[t.art]; return k[0] * t.bhd + k[1]; };
+  return radien;
 }
 
 // --- Umriss ---------------------------------------------------------------------------------------
@@ -102,38 +106,169 @@ const restFlaeche = (g, R) => { const rest = g.alle - offeneFlaeche(g, R); retur
  * Durchgang über alle Bestände bauen und jedem Schritt mitgeben (optionen.umgebung): Dann sieht jeder Bestand den
  * Zustand der Nachbarn vor dem Durchgang, und die Reihenfolge ist gleichgültig. Eigene Bäume nimmt der Bestand immer
  * aus sich selbst.
+ * @param {object[]} [fuer] nur diese Bestände werden die Umgebung nutzen: Was außerhalb ihrer Reichweite steht, fehlt dann
+ *   (gleiches Ergebnis, weniger Aufwand); ohne Angabe für alle
  */
-export function baumumgebung(bestaende) {
+export function baumumgebung(bestaende, fuer = null) {
   const hMin = annahme('sa-raster-licht').schirmhoehe_m;
   const radius = kronenradien();
   const karten = new Map();
   const nummer = new Map();
   const jeKarte = new Map();
+  const reichweite = annahme('sa-raster-umriss').reichweite_m;
+  const blicke = fuer?.filter((b) => b.umriss).map((b) => ({ karte: b.umriss.karte, ...umrissRahmen(b.umriss) }));
   bestaende.forEach((bestand, nr) => {
     const u = bestand.umriss;
     if (!u || u.karte == null) return;
+    if (blicke) {
+      // Bäume dürfen eine Zelle neben dem Umriss stehen, der Blick reicht in ganzen Zellen
+      const a = reichweite + 3 * u.seite;
+      const w = umrissRahmen(u);
+      if (!blicke.some((v) => v.karte === u.karte && w.x0 <= v.x1 + a && w.x1 >= v.x0 - a && w.y0 <= v.y1 + a && w.y1 >= v.y0 - a)) return;
+    }
     nummer.set(bestand, nr);
     if (!jeKarte.has(u.karte)) jeKarte.set(u.karte, []);
     jeKarte.get(u.karte).push([bestand, nr]);
   });
   for (const [name, liste] of jeKarte) {
     const g = liste[0][0].umriss;
-    const k = { ...feld(liste.map(([b]) => b.umriss)), jeBestand: new Map(), hMax: 0, rMax: 0 };
+    const k = feld(liste.map(([b]) => b.umriss));
+    // Dieselben Umrisse wie beim letzten Bau: dasselbe Feld, dann genügt den Merkern ein Blick darauf
+    const zuletzt = merkerVon(g).umrisse;
+    if (zuletzt && gleicheListe(zuletzt, k.umrisse)) k.umrisse = zuletzt;
+    k.bau = ++bauNummer;
+    // Ein gemeinsamer Speicher für alle neu gelesenen Bäume, erst angelegt, wenn sich welche geändert haben
+    let platz = null;
+    let belegt = 0;
     for (const [{ umriss: u, baeume }, nr] of liste) {
       if (g.x0 !== u.x0 || g.y0 !== u.y0 || g.seite !== u.seite || g.spalten !== u.spalten) throw new Error(`baumumgebung: Umrisse der Karte ${name} haben verschiedene Gitter`);
-      const eigene = faecherVon(k, u, baeume, hMin, radius);
-      k.jeBestand.set(nr, new Set(eigene.faecher.keys()));
-      k.hMax = Math.max(k.hMax, eigene.hMax);
-      k.rMax = Math.max(k.rMax, eigene.rMax);
-      for (const [f, l] of eigene.faecher) {
-        (k.teile[f] ??= []).push({ nr, liste: l });
-        k.listen[f] = k.listen[f] ? k.listen[f].concat(l) : l;
-        k.hoch[f] = Math.max(k.hoch[f], hoechster(l));
+      const merker = merkerVon(u);
+      let { stand } = merker;
+      if (!stand || !sindGleich(stand, baeume, hMin, radius)) {
+        platz ??= new Float64Array(liste.reduce((s, [b]) => s + 5 * b.baeume.length, 0));
+        stand = schirmbaeume(baeume, hMin, radius, platz.subarray(belegt, belegt + 5 * baeume.length));
+        belegt += 5 * baeume.length;
+        if (merker.stand) for (const w of verschwunden(merker.stand, stand)) merker.abgaenge.push(w);
+        merker.stand = stand;
+        stand.abgaenge = merker.abgaenge.length;
       }
+      k.gelesen.set(u, stand.abgaenge);
+      k.stand.set(nr, stand);
+      k.wartet.push({ nr, u, stand });
+      k.hMax = Math.max(k.hMax, stand.hMax);
+      k.rMax = Math.max(k.rMax, stand.rMax);
     }
     karten.set(name, k);
   }
   return { karten, nummer };
+}
+
+/** Kann ein Baum des Umrisses w vom Umriss u aus zu sehen sein? Bäume dürfen eine Zelle daneben stehen, der Blick reicht in ganzen Zellen. */
+function inReichweite(u, w) {
+  const a = annahme('sa-raster-umriss').reichweite_m + 3 * u.seite;
+  const v = umrissRahmen(u);
+  const x = umrissRahmen(w);
+  return x.x0 <= v.x1 + a && x.x1 >= v.x0 - a && x.y0 <= v.y1 + a && x.y1 >= v.y0 - a;
+}
+
+/** Reiht die Bäume der Bestände, die von u aus zu sehen sein können, in die Fächer der Umgebung ein, soweit noch nicht geschehen. */
+function sortiereEin(k, u) {
+  if (!k.wartet.length) return;
+  if (!k.daten.length) {
+    const platz = k.wartet.reduce((s, w) => s + w.stand.ende, 0); // reicht für alle
+    Object.assign(k, { daten: new Float64Array(platz), naechster: new Int32Array(platz / 5), von: new Int32Array(platz / 5) });
+  }
+  k.wartet = k.wartet.filter((w) => {
+    if (!k.n && !inReichweite(u, w.u)) return true;
+    const { daten, ende } = w.stand;
+    const ab = k.baeume;
+    k.daten.set(daten.subarray(0, ende), 5 * ab);
+    k.baeume += ende / 5;
+    k.von.fill(w.nr, ab, k.baeume);
+    reiheEin(k, w.u, k.daten, ab, k.baeume, k.kopf, k.naechster, k.hoch);
+    return false;
+  });
+}
+
+// --- Merker für sicher geschlossene Zellen (nur Tempo, ändert kein Ergebnis) ---
+// Bäume werden höher und breiter, nie kleiner: Eine Zelle, deren Sicht unter einem Maß lag, bleibt darunter, solange kein
+// Baum fehlt, der sie verdeckt hat. Der Merker hält je Zelle fest, bis zu welcher Entfernung solche Bäume standen. Was
+// seit dem letzten Blick verschwand oder kleiner wurde, stellt ein Vergleich der Baumlisten fest; angenommen wird nichts.
+// Er hängt am Umriss-Objekt und nie am Zustand: Nach dem Laden rechnet der erste Blick alles neu.
+
+const MERKER = new WeakMap(); // Umriss → Merker
+let bauNummer = 0;
+
+function merkerVon(u) {
+  let m = MERKER.get(u);
+  if (!m) {
+    const { x0, y0, x1, y1 } = umrissRahmen(u);
+    const [sx, sy, bx, by] = [(x0 - u.x0) / u.seite, (y0 - u.y0) / u.seite, (x1 - x0) / u.seite, (y1 - y0) / u.seite].map(Math.round);
+    m = {
+      sx, sy, bx, by, mass: new Float64Array(bx * by).fill(NaN), weit: new Float64Array(bx * by), weiteste: 0,
+      // beim letzten Blick: eigene Bäume, Umrisse der Umgebung, davon in Reichweite und wie weit deren Abgänge gelesen sind
+      eigene: null, umrisse: null, nah: [], gelesen: [], bau: 0,
+      platz: Int32Array.from(u.zellen, (i) => (Math.floor(i / u.spalten) - sy) * bx + (i % u.spalten) - sx), // Platz jeder Zelle in mass und weit
+      stand: null, abgaenge: [], // Bäume beim letzten Bau einer Umgebung; was seitdem fehlt: [x, y, …]
+    };
+    MERKER.set(u, m);
+  }
+  return m;
+}
+
+/** Lagen [x, y, …] der Bäume aus alt (schirmbaeume), die in neu fehlen, versetzt oder kleiner sind. */
+function verschwunden(alt, neu) {
+  const weg = [];
+  const [a, b] = [alt.daten, neu.daten];
+  const [na, nb] = [alt.ende, neu.ende];
+  let j = 0;
+  for (let i = 0; i < na; i += 5) {
+    while (j < nb && b[j] < a[i]) j += 5;
+    if (!(j < nb && b[j] === a[i] && b[j + 1] === a[i + 1] && b[j + 2] === a[i + 2] && b[j + 3] >= a[i + 3] && b[j + 4] >= a[i + 4])) weg.push(a[i + 1], a[i + 2]);
+  }
+  return weg;
+}
+
+/** Löscht die Merker aller Zellen, zu deren verdeckenden Bäumen einer der Abgänge gehört haben kann. */
+function vergiss(m, u, weg, ab = 0, bis = weg.length) {
+  const { seite } = u;
+  const w = m.weiteste + 1e-6;
+  const rand = w / seite + 1;
+  for (let q = ab; q < bis; q += 2) {
+    const zx = (weg[q] - u.x0) / seite - m.sx;
+    const zy = (weg[q + 1] - u.y0) / seite - m.sy;
+    if (zx < -rand || zy < -rand || zx > m.bx + rand || zy > m.by + rand) continue;
+    for (let y = Math.max(0, Math.floor(zy - w / seite - 1)); y <= Math.min(m.by - 1, zy + w / seite + 1); y++) {
+      for (let x = Math.max(0, Math.floor(zx - w / seite - 1)); x <= Math.min(m.bx - 1, zx + w / seite + 1); x++) {
+        const i = y * m.bx + x;
+        const [dx, dy, weit] = [(x + 0.5 - zx) * seite, (y + 0.5 - zy) * seite, m.weit[i] + 1e-6];
+        if (dx * dx + dy * dy <= weit * weit) m.mass[i] = NaN;
+      }
+    }
+  }
+}
+
+const gleicheListe = (a, b) => a === b || (a.length === b.length && a.every((x, i) => x === b[i]));
+
+/** Bringt die Merker eines Bestands auf den Stand dieses Blicks: eigene Bäume jetzt, Nachbarn wie in der Umgebung k. */
+function pruefeMerker(u, k, eigene) {
+  const m = merkerVon(u);
+  const gleich = m.umrisse != null && gleicheListe(m.umrisse, k.umrisse);
+  const nah = gleich ? m.nah : k.umrisse.filter((x) => x !== u && inReichweite(u, x));
+  // Ältere Umgebung als zuletzt oder ein Nachbar, der jetzt fehlt: nichts davon gilt mehr
+  if (!m.eigene || k.bau < m.bau || (!gleich && m.nah.some((x) => !nah.includes(x)))) m.mass.fill(NaN);
+  else {
+    // Beide Male die Bäume vom Bau der Umgebung: Ihr Unterschied ist schon festgestellt
+    if (eigene.abgaenge !== undefined && m.eigene.abgaenge !== undefined) vergiss(m, u, m.abgaenge, m.eigene.abgaenge, eigene.abgaenge);
+    else vergiss(m, u, verschwunden(m.eigene, eigene));
+    m.nah.forEach((x, i) => vergiss(m, u, MERKER.get(x).abgaenge, m.gelesen[i]));
+  }
+  m.eigene = eigene;
+  m.umrisse = k.umrisse;
+  m.nah = nah;
+  m.gelesen = nah.map((x) => k.gelesen.get(x));
+  m.bau = k.bau;
+  return m;
 }
 
 /** Leeres Feld über die Zellen mehrerer Umrisse und den Umkreis, den ein Blick daraus erreicht. */
@@ -144,35 +279,65 @@ function feld(umrisse) {
   const zeilen = n || Math.max(...umrisse.map((u) => Math.round((umrissRahmen(u).y1 - u.y0) / seite)));
   const breite = (n || umrisse[0].spalten) + 2 * m;
   const hoehe = zeilen + 2 * m;
-  const leer = () => new Array(breite * hoehe).fill(null);
-  // je Fach: Bäume nach Beständen, alle Bäume, Höhe des höchsten
-  return { n, m, breite, hoehe, teile: leer(), listen: leer(), hoch: new Float64Array(breite * hoehe) };
+  const leer = () => new Int32Array(breite * hoehe).fill(-1);
+  return {
+    n, m, breite, hoehe, umrisse, hMax: 0, rMax: 0,
+    bau: 0, gelesen: new Map(), stand: new Map(), // für die Merker; stand: Bäume je Bestand beim Bau
+    wartet: [], // Bestände, deren Bäume noch nicht eingereiht sind
+    // Bäume der Bestände [id, x, y, h, r, …] und Nummer ihres Bestands; je Fach verkettet: erster Baum, je Baum der nächste (-1: Ende)
+    baeume: 0, daten: new Float64Array(0), von: new Int32Array(0), naechster: new Int32Array(0), kopf: leer(), hoch: new Float64Array(breite * hoehe),
+    eigenKopf: leer(), eigenHoch: new Float64Array(breite * hoehe), // Fächer des Bestands, der gerade schaut; danach wieder leer
+  };
 }
 
-/** Schirmbäume [x, y, h, r, …] je Fach eines Felds; Bäume außerhalb zählen zum Randfach. */
-function faecherVon(k, u, baeume, hMin, radius) {
-  const faecher = new Map();
+/** Schirmbäume eines Bestands mit Lage in seiner Reihenfolge: daten (freiwillig vorgegebener Platz) [id, x, y, h, r, …] bis ende, größte Höhe und Kronenbreite. */
+function schirmbaeume(baeume, hMin, radius, daten = new Float64Array(5 * baeume.length)) {
+  let ende = 0;
   let hMax = 0;
   let rMax = 0;
   for (const b of baeume) {
-    if (b.hoehe < hMin || !Number.isFinite(b.x) || !Number.isFinite(b.y)) continue;
+    const { hoehe, x, y } = b;
+    if (hoehe < hMin || !Number.isFinite(x) || !Number.isFinite(y)) continue;
     const r = radius(b);
-    const sx = Math.min(k.breite - 1, Math.max(0, Math.floor((b.x - u.x0) / u.seite) + k.m));
-    const sy = Math.min(k.hoehe - 1, Math.max(0, Math.floor((b.y - u.y0) / u.seite) + k.m));
-    const f = sy * k.breite + sx;
-    if (!faecher.has(f)) faecher.set(f, []);
-    faecher.get(f).push(b.x, b.y, b.hoehe, r);
-    if (b.hoehe > hMax) hMax = b.hoehe;
+    daten[ende] = b.id;
+    daten[ende + 1] = x;
+    daten[ende + 2] = y;
+    daten[ende + 3] = hoehe;
+    daten[ende + 4] = r;
+    ende += 5;
+    if (hoehe > hMax) hMax = hoehe;
     if (r > rMax) rMax = r;
   }
-  return { faecher, hMax, rMax };
+  return { daten, ende, hMax, rMax };
 }
 
-/** Größte Höhe einer Baumliste [x, y, h, r, …]. */
-function hoechster(liste) {
-  let h = 0;
-  for (let q = 2; q < liste.length; q += 4) if (liste[q] > h) h = liste[q];
-  return h;
+/** Sind das (noch) genau diese Schirmbäume? */
+function sindGleich({ daten, ende }, baeume, hMin, radius) {
+  let q = 0;
+  for (const b of baeume) {
+    const { hoehe, x, y } = b;
+    if (hoehe < hMin || !Number.isFinite(x) || !Number.isFinite(y)) continue;
+    if (q >= ende || daten[q] !== b.id || daten[q + 1] !== x || daten[q + 2] !== y || daten[q + 3] !== hoehe || daten[q + 4] !== radius(b)) return false;
+    q += 5;
+  }
+  return q === ende;
+}
+
+/** Fach des Baums t einer Baumliste; Bäume außerhalb zählen zum Randfach. */
+function fach(k, u, daten, t) {
+  const sx = Math.min(k.breite - 1, Math.max(0, Math.floor((daten[5 * t + 1] - u.x0) / u.seite) + k.m));
+  const sy = Math.min(k.hoehe - 1, Math.max(0, Math.floor((daten[5 * t + 2] - u.y0) / u.seite) + k.m));
+  return sy * k.breite + sx;
+}
+
+/** Verkettet die Bäume ab … bis in ihren Fächern und führt je Fach die größte Höhe nach. */
+function reiheEin(k, u, daten, ab, bis, kopf, naechster, hoch) {
+  for (let t = ab; t < bis; t++) {
+    const f = fach(k, u, daten, t);
+    naechster[t] = kopf[f];
+    kopf[f] = t;
+    if (daten[5 * t + 3] > hoch[f]) hoch[f] = daten[5 * t + 3];
+  }
 }
 
 /**
@@ -185,7 +350,8 @@ export function lageBekannt(bestand) {
   if (bestand.umriss) {
     const { x0, y0, x1, y1 } = umrissRahmen(bestand.umriss);
     const s = bestand.umriss.seite;
-    if (bs.some((b) => b.n * bestand.flaeche > 1 + 1e-6 || !(b.x >= x0 - s && b.x <= x1 + s && b.y >= y0 - s && b.y <= y1 + s))) return false;
+    const { flaeche } = bestand;
+    for (const { n, x, y } of bs) if (n * flaeche > 1 + 1e-6 || !(x >= x0 - s && x <= x1 + s && y >= y0 - s && y <= y1 + s)) return false;
     return bs.length < 2 || bs.some((b) => b.x !== bs[0].x || b.y !== bs[0].y);
   }
   const L = seitenlaenge(bestand) + 1e-6;
@@ -238,12 +404,17 @@ function achtel(dx, dy) {
  * Himmelssicht am Mittelpunkt einer Zelle. Gleiche Werte wie himmelssicht(), aber die Bäume werden nach Entfernung in
  * Ringen von Zellen abgesucht, bis kein weiterer Baum einen Kronenrand mehr heben kann.
  * @param {object} o { ringe: je Ring Versätze [dx, dy, …] in Zellen, w: Zellbreite, hMax, rMax: größte Höhe und Krone,
- *   L: Länge der gleichen Fortsetzung (0: keine), ort(zx, zy): Fach einer Zelle, listen: Bäume je Fach [x, y, h, r, …],
- *   hoch: Höhe des höchsten Baums je Fach (0: keiner),
- *   genug: darunter ist der genaue Wert gleichgültig, die Suche hört auf (Standard 0: immer genau),
+ *   L: Länge der gleichen Fortsetzung (0: keine), ort(zx, zy): Fach einer Zelle, eigene und andere: Bäume
+ *   { daten, kopf, naechster, hoch } nach Fächern verkettet (feld), eines davon kann fehlen; bei den anderen zählen die mit von = nr nicht,
+ *   Die Suche nimmt je Zelle ein Maß „genug“: Liegt der Wert darunter, ist er gleichgültig und kann kleiner ausfallen (0: immer genau);
  *   blick: aus blickwinkel(); damit fallen Zellen weg, die keinen Kronenrand heben (nur ohne L) }
  */
-function sichtsuche({ ringe, w, hMax, rMax, L, ort, listen, hoch, genug = 0, blick = null }) {
+function sichtsuche({ ringe, w, hMax, rMax, L, ort, eigene, andere = null, nr = -1, blick = null }) {
+  const eKopf = eigene?.kopf;
+  const eHoch = eigene?.hoch;
+  const aKopf = andere?.kopf;
+  const aHoch = andere?.hoch;
+  const von = andere?.von;
   const sek = annahme('sa-raster-licht').richtungen;
   const RAND = 1 - 1e-9; // Vorauswahl nur, wo der Abstand sicher reicht; sonst entscheidet die genaue Rechnung
   const steil = new Float64Array(sek);
@@ -256,10 +427,73 @@ function sichtsuche({ ringe, w, hMax, rMax, L, ort, listen, hoch, genug = 0, bli
     for (let i = 0; i < sek; i++) summe += 1 / (1 + steil[i] * steil[i]);
     return summe / sek;
   };
-  return (zx, zy, x, y) => {
+  // Untergrenze der Kronenränder je Richtung aus der Vorprüfung; ein Baum darunter hebt keinen
+  const vor = new Float64Array(sek);
+  const mindest = (i) => (steil[i] > vor[i] ? steil[i] : vor[i]);
+  let flachste = 0;
+  const merke = () => {
+    flachste = mindest(0);
+    for (let i = 1; i < sek; i++) flachste = Math.min(flachste, mindest(i));
+    if (ringsum) for (let i = 0; i < 8; i++) ringsum[i] = Math.min(mindest((i + 7) % 8), mindest(i), mindest((i + 1) % 8));
+  };
+  /**
+   * Rasche Vorprüfung der nächsten drei Ringe ohne Winkelrechnung: Jeder Baum verdeckt mindestens das Achtel, in dem
+   * er steht. Reicht das schon für eine Sicht unter „genug“, liegt auch der genaue Wert darunter.
+   */
+  let weit = 0; // Entfernung des fernsten Baums, auf den sich die Vorprüfung stützt
+  const sicherZu = (zx, zy, x, y, genug) => {
     steil.fill(0);
-    if (ringsum) ringsum.fill(0);
-    let flachste = 0;
+    weit = 0;
+    for (let k = 0; k < Math.min(ringe.length, 3); k++) {
+      const ring = ringe[k];
+      for (let v = 0; v < ring.length; v += 2) {
+        const f = ort(zx + ring[v], zy + ring[v + 1]);
+        for (let teil = andere ? 0 : 1; teil < (eigene ? 2 : 1); teil++) {
+          const { daten, naechster } = teil ? eigene : andere;
+          for (let b = teil ? eKopf[f] : aKopf[f]; b >= 0; b = naechster[b]) {
+            if (!teil && von[b] === nr) continue;
+            const q = 5 * b;
+            let dx = daten[q + 1] - x;
+            let dy = daten[q + 2] - y;
+            if (L) {
+              dx -= L * Math.round(dx / L);
+              dy -= L * Math.round(dy / L);
+            }
+            const d = Math.sqrt(dx * dx + dy * dy);
+            const frei = d - daten[q + 4];
+            if (frei < -1e-9) {
+              weit = d;
+              return true;
+            }
+            if (frei < 1e-9) continue; // Kronenrand genau über der Zellmitte: entscheidet die genaue Rechnung
+            // Auf der Grenze zweier Achtel entscheidet die Rundung, welches der Baum verdeckt: auch das nur genau
+            const [ax, ay] = [Math.abs(dx), Math.abs(dy)];
+            if (ax < 1e-9 * d || ay < 1e-9 * d || Math.abs(ax - ay) < 1e-9 * d) continue;
+            const i = achtel(dx, dy);
+            if (daten[q + 3] > steil[i] * frei) {
+              steil[i] = daten[q + 3] / frei;
+              if (d > weit) weit = d;
+            }
+          }
+        }
+      }
+      if (k > 0 && anteil() < genug * RAND) return true;
+    }
+    return false;
+  };
+  /** Entfernung, aus der ohne genaue Rechnung schon „unter genug“ folgte; NaN, wenn genau gerechnet wurde. */
+  const weite = () => weit;
+  // vorab: Vorprüfung versuchen; bei schon lichten Zellen führt sie fast nie zum Ziel
+  const sicht = (zx, zy, x, y, genug = 0, vorab = true) => {
+    weit = NaN;
+    vor.fill(0);
+    if (vorab && sek === 8) {
+      if (sicherZu(zx, zy, x, y, genug)) return 0;
+      weit = NaN;
+      for (let i = 0; i < 8; i++) vor[i] = steil[i] * RAND;
+    }
+    steil.fill(0);
+    merke();
     for (let k = 0; k < ringe.length; k++) {
       const nah = (k - 0.5) * w - rMax;
       if (nah > 0 && hMax <= flachste * nah * RAND) break;
@@ -267,41 +501,44 @@ function sichtsuche({ ringe, w, hMax, rMax, L, ort, listen, hoch, genug = 0, bli
       const ring = ringe[k];
       for (let v = 0; v < ring.length; v += 2) {
         const f = ort(zx + ring[v], zy + ring[v + 1]);
-        const hZelle = hoch[f];
+        const hZelle = !eigene || (andere && aHoch[f] > eHoch[f]) ? aHoch[f] : eHoch[f];
         if (hZelle === 0) continue;
         if (blick && ringsum && hZelle <= ringsum[blick.achtel[k][v / 2]] * blick.nah[k][v / 2] * RAND) continue;
-        const liste = listen[f];
-        for (let q = 0; q < liste.length; q += 4) {
-          let dx = liste[q] - x;
-          let dy = liste[q + 1] - y;
-          if (L) {
-            dx -= L * Math.round(dx / L);
-            dy -= L * Math.round(dy / L);
+        for (let teil = andere ? 0 : 1; teil < (eigene ? 2 : 1); teil++) {
+          const { daten, naechster } = teil ? eigene : andere;
+          for (let b = teil ? eKopf[f] : aKopf[f]; b >= 0; b = naechster[b]) {
+            if (!teil && von[b] === nr) continue;
+            const q = 5 * b;
+            let dx = daten[q + 1] - x;
+            let dy = daten[q + 2] - y;
+            if (L) {
+              dx -= L * Math.round(dx / L);
+              dy -= L * Math.round(dy / L);
+            }
+            const h = daten[q + 3];
+            const r = daten[q + 4];
+            const grob = Math.sqrt(dx * dx + dy * dy) - r;
+            if (grob > 1e-6 && h <= flachste * grob * RAND) continue;
+            if (ringsum && grob > 0.12 * r && h <= ringsum[achtel(dx, dy)] * grob * RAND) continue;
+            const d = Math.hypot(dx, dy);
+            if (d <= r) return 0;
+            const s = h / (d - r);
+            if (s <= flachste) continue;
+            const richtung = Math.atan2(dy, dx) + Math.PI;
+            const halb = Math.max(Math.asin(r / d), Math.PI / sek);
+            for (let i = 0; i < sek; i++) {
+              let dw = Math.abs(richtung - mitten[i]);
+              if (dw > Math.PI) dw = 2 * Math.PI - dw;
+              if (dw <= halb && s > steil[i]) steil[i] = s;
+            }
+            merke();
           }
-          const h = liste[q + 2];
-          const r = liste[q + 3];
-          const grob = Math.sqrt(dx * dx + dy * dy) - r;
-          if (grob > 1e-6 && h <= flachste * grob * RAND) continue;
-          if (ringsum && grob > 0.12 * r && h <= ringsum[achtel(dx, dy)] * grob * RAND) continue;
-          const d = Math.hypot(dx, dy);
-          if (d <= r) return 0;
-          const s = h / (d - r);
-          if (s <= flachste) continue;
-          const richtung = Math.atan2(dy, dx) + Math.PI;
-          const halb = Math.max(Math.asin(r / d), Math.PI / sek);
-          for (let i = 0; i < sek; i++) {
-            let dw = Math.abs(richtung - mitten[i]);
-            if (dw > Math.PI) dw = 2 * Math.PI - dw;
-            if (dw <= halb && s > steil[i]) steil[i] = s;
-          }
-          flachste = steil[0];
-          for (let i = 1; i < sek; i++) if (steil[i] < flachste) flachste = steil[i];
-          if (ringsum) for (let i = 0; i < 8; i++) ringsum[i] = Math.min(steil[(i + 7) % 8], steil[i], steil[(i + 1) % 8]);
         }
       }
     }
     return anteil();
   };
+  return { sicht, weite };
 }
 
 /**
@@ -351,71 +588,107 @@ function umkreisFuer(m, w, rMax) {
   return umkreis;
 }
 
-/** Himmelssicht aller Zellen der quadratisch gedachten Fläche, zeilenweise; der Bestand setzt sich über den Rand fort. */
-export function sichtkarte(bestand, n) {
+/**
+ * Himmelssicht aller Zellen der quadratisch gedachten Fläche, zeilenweise; der Bestand setzt sich über den Rand fort.
+ * genug(i): Unter diesem Maß ist der Wert der Zelle i nur als „kleiner“ zu lesen (ohne Angabe immer genau).
+ */
+export function sichtkarte(bestand, n, genug = () => 0) {
   const L = seitenlaenge(bestand);
   const hMin = annahme('sa-raster-licht').schirmhoehe_m;
-  const radius = kronenradien();
   const w = L / n;
   const zelle = (v) => Math.min(n - 1, Math.max(0, Math.floor(v / w)));
-  const listen = Array.from({ length: n * n }, () => []);
-  let hMax = 0;
-  let rMax = 0;
-  for (const b of bestand.baeume) {
-    if (b.hoehe < hMin) continue;
-    const r = radius(b);
-    listen[zelle(b.y) * n + zelle(b.x)].push(b.x, b.y, b.hoehe, r);
-    if (b.hoehe > hMax) hMax = b.hoehe;
-    if (r > rMax) rMax = r;
+  const { daten, ende, hMax, rMax } = schirmbaeume(bestand.baeume, hMin, kronenradien());
+  const eigene = { daten, naechster: new Int32Array(ende / 5), kopf: new Int32Array(n * n).fill(-1), hoch: new Float64Array(n * n) };
+  for (let t = 0; t < ende / 5; t++) {
+    const f = zelle(daten[5 * t + 2]) * n + zelle(daten[5 * t + 1]);
+    eigene.naechster[t] = eigene.kopf[f];
+    eigene.kopf[f] = t;
+    eigene.hoch[f] = Math.max(eigene.hoch[f], daten[5 * t + 3]);
   }
-  const sicht = sichtsuche({ ringe: ringePeriodisch(n), w, hMax, rMax, L, listen, hoch: Float64Array.from(listen, hoechster), ort: (zx, zy) => ((zy + n) % n) * n + ((zx + n) % n) });
+  const { sicht } = sichtsuche({ ringe: ringePeriodisch(n), w, hMax, rMax, L, eigene, ort: (zx, zy) => ((zy + n) % n) * n + ((zx + n) % n) });
   const karte = new Array(n * n);
-  for (let i = 0; i < n * n; i++) karte[i] = sicht(i % n, Math.floor(i / n), (((i % n) + 0.5) * L) / n, ((Math.floor(i / n) + 0.5) * L) / n);
+  for (let i = 0; i < n * n; i++) karte[i] = sicht(i % n, Math.floor(i / n), (((i % n) + 0.5) * L) / n, ((Math.floor(i / n) + 0.5) * L) / n, genug(i));
   return karte;
 }
 
 /**
- * Himmelssicht der Zellen eines Umrisses als lückenhaftes Feld nach Zellindex. Schatten werfen die eigenen Bäume und die
+ * Himmelssicht der Zellen eines Umrisses als Feld nach Zellindex. Schatten werfen die eigenen Bäume und die
  * der Umgebung (baumumgebung) bis zur Reichweite; was dahinter oder außerhalb der Karte steht, ist nicht bekannt und
  * gilt als offen. Mit periode setzt sich das Gebiet gleich fort (sa-raster-umriss).
  */
-function sichtkarteUmriss(bestand, umgebung) {
+function sichtkarteUmriss(bestand, umgebung, genug) {
   const u = bestand.umriss;
   const nr = umgebung?.nummer.get(bestand);
   const nachbarn = u.karte != null ? umgebung?.karten.get(u.karte) : null;
   if (nachbarn && nr === undefined) throw new Error('Kern: Die Umgebung (baumumgebung) muss den Bestand selbst enthalten');
-  const k = nachbarn ?? { ...feld([u]), jeBestand: new Map(), hMax: 0, rMax: 0 };
-  const eigene = faecherVon(k, u, bestand.baeume, annahme('sa-raster-licht').schirmhoehe_m, kronenradien());
-  const hMax = Math.max(k.hMax, eigene.hMax);
-  const rMax = Math.max(k.rMax, eigene.rMax);
-  // Für diesen Blick stehen die eigenen Bäume so in der Umgebung, wie der Bestand sie jetzt führt; danach wieder zurück
-  const vorher = new Map();
-  for (const f of new Set([...eigene.faecher.keys(), ...(k.jeBestand.get(nr) ?? [])])) {
-    vorher.set(f, [k.listen[f], k.hoch[f]]);
-    const liste = [...(eigene.faecher.get(f) ?? [])];
-    for (const t of k.teile[f] ?? []) if (t.nr !== nr) liste.push(...t.liste);
-    k.listen[f] = liste;
-    k.hoch[f] = hoechster(liste);
+  const k = nachbarn ?? feld([u]);
+  const { n, m, breite, hoehe } = k;
+  const hMin = annahme('sa-raster-licht').schirmhoehe_m;
+  // Meist stehen die eigenen Bäume noch so da wie beim Bau der Umgebung; dann genügt deren Liste
+  const stand = nachbarn?.stand.get(nr);
+  const unveraendert = stand && sindGleich(stand, bestand.baeume, hMin, kronenradien());
+  const jetzt = unveraendert ? stand : schirmbaeume(bestand.baeume, hMin, kronenradien());
+  const hMax = Math.max(k.hMax, jetzt.hMax);
+  const rMax = Math.max(k.rMax, jetzt.rMax);
+  // Ein Feld für alle Bestände einer Karte: Es gilt bis zum nächsten Blick, gelesen werden nur die eigenen Zellen
+  const karte = (k.karte ??= new Float64Array(u.spalten * hoehe));
+  const merker = n ? null : pruefeMerker(u, k, jetzt);
+  const suchzellen = []; // Zellen ohne gültigen Merker
+  for (let q = 0; q < u.zellen.length; q++) {
+    const i = u.zellen[q];
+    if (merker && merker.mass[merker.platz[q]] <= genug(i)) karte[i] = 0;
+    else suchzellen.push(i);
   }
-  const { n, m, breite, listen, hoch } = k;
-  const suche = { w: u.seite, hMax, rMax, listen, hoch, genug: annahme('sa-raster-oeffnung').geschlossen };
-  let sicht;
-  if (n) sicht = sichtsuche({ ...suche, ringe: ringePeriodisch(n), L: u.periode, ort: (zx, zy) => mod(zy, n) * n + mod(zx, n) });
+  if (!suchzellen.length) return karte;
+  sortiereEin(k, u);
+  // Sonst zählen die eigenen Bäume, wie der Bestand sie jetzt führt, nicht wie sie in der Umgebung stehen
+  let eigene = null;
+  if (!unveraendert) {
+    eigene = { daten: jetzt.daten, naechster: new Int32Array(jetzt.ende / 5), kopf: k.eigenKopf, hoch: k.eigenHoch };
+    reiheEin(k, u, jetzt.daten, 0, jetzt.ende / 5, eigene.kopf, eigene.naechster, eigene.hoch);
+  }
+  const suche = { w: u.seite, hMax, rMax, eigene, andere: nachbarn ? k : null, nr: unveraendert ? -1 : nr };
+  let suchen;
+  if (n) suchen = sichtsuche({ ...suche, ringe: ringePeriodisch(n), L: u.periode, ort: (zx, zy) => mod(zy, n) * n + mod(zx, n) });
   else {
     const { ringe, blick } = umkreisFuer(m - 1, u.seite, rMax);
-    sicht = sichtsuche({ ...suche, ringe, blick, L: 0, ort: (zx, zy) => (zy + m) * breite + zx + m });
+    suchen = sichtsuche({ ...suche, ringe, blick, L: 0, ort: (zx, zy) => (zy + m) * breite + zx + m });
   }
-  const karte = [];
-  for (const i of u.zellen) {
+  const { sicht, weite } = suchen;
+  const { offen } = annahme('sa-raster-oeffnung');
+  for (const i of suchzellen) {
     const zx = i % u.spalten;
     const zy = Math.floor(i / u.spalten);
-    karte[i] = sicht(zx, zy, u.x0 + (zx + 0.5) * u.seite, u.y0 + (zy + 0.5) * u.seite);
+    const mass = genug(i);
+    karte[i] = sicht(zx, zy, u.x0 + (zx + 0.5) * u.seite, u.y0 + (zy + 0.5) * u.seite, mass, mass >= offen);
+    if (merker && weite() >= 0) {
+      const z = (zy - merker.sy) * merker.bx + zx - merker.sx;
+      merker.mass[z] = mass;
+      merker.weit[z] = weite();
+      if (weite() > merker.weiteste) merker.weiteste = weite();
+    }
   }
-  for (const [f, [l, h]] of vorher) { k.listen[f] = l; k.hoch[f] = h; }
+  if (eigene) {
+    // Nur die benutzten Fächer leeren
+    for (let t = 0; t < jetzt.ende / 5; t++) {
+      const f = fach(k, u, jetzt.daten, t);
+      k.eigenKopf[f] = -1;
+      k.eigenHoch[f] = 0;
+    }
+  }
   return karte;
 }
 
-const sichtJeZelle = (bestand, n, umgebung) => (bestand.umriss ? sichtkarteUmriss(bestand, umgebung) : sichtkarte(bestand, n));
+/**
+ * Himmelssicht je Zelle, so genau wie nötig: Wo weder ein Flecken noch eine bekannte Lichtung steht, zählt nur, ob die
+ * Schwelle zum Öffnen erreicht ist; sonst auch die zum Schließen. Werte darüber sind immer genau.
+ */
+function sichtJeZelle(bestand, R, umgebung) {
+  const { offen, geschlossen } = annahme('sa-raster-oeffnung');
+  const belegt = new Set(R.flecken.flatMap((f) => f.zellen));
+  const genug = (i) => (belegt.has(i) || R.alt[i] != null ? geschlossen : offen);
+  return bestand.umriss ? sichtkarteUmriss(bestand, umgebung, genug) : sichtkarte(bestand, R.zellen, genug);
+}
 
 function merkeVorbestand(bestand, R, kon = null, ho = null) {
   if (!bestand.baeume.length) return;
@@ -441,7 +714,7 @@ export function legeVerjuengungsrasterAn(bestand, umgebung = null) {
   merkeVorbestand(bestand, R);
   const offen = annahme('sa-raster-oeffnung').offen;
   if (bestand.baeume.length || bestand.sukzession) {
-    const karte = sichtJeZelle(bestand, n, umgebung);
+    const karte = sichtJeZelle(bestand, R, umgebung);
     for (const i of gitter(bestand, R).indizes) if (karte[i] >= offen) R.alt[i] = karte[i];
   } else R.geraeumt = (bestand.letzteNutzung ?? bestand.jahr) + 1;
   // Licht unter dem Schirm vor der ersten Öffnung; ohne Umriss wie bisher erst aus dem ersten Schritt
@@ -544,10 +817,11 @@ export function pionierAnsamung(standort = {}, samenbaumImBestand = false) {
   return { arten: n, summe, zuwachs: z };
 }
 
-/** Anteil der Zehnjahressumme, der im Jahr t nach der Öffnung 0,1 m Höhe erreicht (sa-raster-ansamung). */
-export function ansamungsgang(t) {
+/** Anteil der Zehnjahressumme, der im Jahr t nach der Öffnung bei diesem Licht (%) 0,1 m Höhe erreicht (sa-raster-ansamung). */
+export function ansamungsgang(t, licht = 100) {
   if (t < 2 || t > 10) return 0;
-  const frueh = wert('luecke_ansamung_anteil_jahr1_4') / 100;
+  // Auf der Freifläche kommt der größte Teil früh, im Schatten verteilt er sich gleichmäßig auf die neun Jahre
+  const frueh = 1 / 3 + (wert('luecke_ansamung_anteil_jahr1_4') / 100 - 1 / 3) * (licht / 100);
   return t <= 4 ? frueh / 3 : (1 - frueh) / 6;
 }
 
@@ -568,10 +842,10 @@ function schliesse(bestand, R, zellen) {
 /** Öffnet und schließt Zellen nach dem jetzigen Kronendach; liefert die Himmelssicht je Zelle. */
 function aktualisiere(bestand, R, jahr, vorlicht, umgebung) {
   const { offen, geschlossen, zuwachs_alt: mehr, lichtstufen } = annahme('sa-raster-oeffnung');
-  const karte = sichtJeZelle(bestand, R.zellen, umgebung);
+  const karte = sichtJeZelle(bestand, R, umgebung);
   gleicheAb(bestand, R);
   const { indizes } = gitter(bestand, R);
-  schliesse(bestand, R, new Set(indizes.filter((i) => karte[i] < geschlossen)));
+  if (R.flecken.length) schliesse(bestand, R, new Set(R.flecken.flatMap((f) => f.zellen).filter((i) => karte[i] < geschlossen)));
   const belegt = new Set(R.flecken.flatMap((f) => f.zellen));
   const seit = R.geraeumt ?? jahr;
   delete R.geraeumt;
@@ -663,7 +937,7 @@ export function zelleVon(bestand, x, y) {
  * Ein Jahr Verjüngung mit Raster. Gibt null zurück, solange der Bestand keine offene Stelle hat (dann rechnet der Schritt wie
  * ohne Raster), sonst { teile, kulturRate }: teile sind die Einwuchsflüsse je Flecken und Rest [{ fluss, flaeche (ha), zellen,
  * speicher }], kulturRate(art, kultur) die Sterberate beim Licht am Ort der Kultur (null: Rate des Bestandesmittels).
- * @param {object} o { jahr, wild, extra, dichte, umgebung } wie im Jahresschritt; konkurrenz und oberhoehe der jetzigen
+ * @param {object} o { jahr, wild, wildOeffnung (in offenen Flecken, sonst wild; Wert oder Funktion, die ihn bei Bedarf liefert), extra, dichte, umgebung } wie im Jahresschritt; konkurrenz und oberhoehe der jetzigen
  *   Bäume, wenn der Schritt sie schon kennt
  */
 export function rasterJahr(bestand, o) {
@@ -686,11 +960,14 @@ export function rasterJahr(bestand, o) {
   const je = new Map();
   for (const b of bestand.baeume) {
     const i = zelleVon(bestand, b.x, b.y);
-    if (!je.has(i)) je.set(i, []);
-    je.get(i).push(b);
+    const liste = je.get(i);
+    if (liste) liste.push(b);
+    else je.set(i, [b]);
   }
-  const auswahl = (zellen, nur = () => true) => {
-    const kon = konkurrenz(zellen.flatMap((i) => (je.get(i) ?? []).filter(nur)));
+  const auswahl = (zellen, unter = Infinity) => {
+    const liste = [];
+    for (const i of zellen) for (const b of je.get(i) ?? []) if (b.hoehe < unter) liste.push(b);
+    const kon = grundflaeche(liste);
     kon.G *= (alle / g.von(zellen)) * o.dichte;
     return kon;
   };
@@ -737,13 +1014,15 @@ export function rasterJahr(bestand, o) {
     alh: wert('luecke_hoehenzuwachs_ahorn_weide_aspe') / 100,
     aln: pioniere.zuwachs,
   };
+  const { ab_m: mindestAb, faktor: mittelFaktor } = annahme('sa-raster-hoehenzuwachs');
+  const wildOffen = (typeof o.wildOeffnung === 'function' ? o.wildOeffnung() : o.wildOeffnung) ?? o.wild;
   for (const f of R.flecken) {
     const t = o.jahr - f.seit + 1;
     const v = f.zellen.reduce((s, i) => s + karte[i] * g.gewicht(i), 0) / g.von(f.zellen);
     // Himmelslicht der Lücke + Schirmlicht; darin Schatten der eingewachsenen Bäume unter der Schirmhöhe
     const oben = 100 * v + (1 - v) * (lichtRest ?? f.vorlicht);
-    f.licht = (oben * bodenlicht(auswahl(f.zellen, (b) => b.hoehe < hMin))) / 100;
-    const gang = st.ansamung === 0 ? 0 : ansamungsgang(t) * farn;
+    f.licht = (oben * bodenlicht(auswahl(f.zellen, hMin))) / 100;
+    const gang = st.ansamung === 0 ? 0 : ansamungsgang(t, f.licht) * farn;
     const rate = {};
     for (const a of ARTEN) {
       rate[a] = t >= 2 && t <= 10
@@ -753,9 +1032,9 @@ export function rasterJahr(bestand, o) {
     // Höhenreaktion mit Verzögerung: bis lag Jahre nach der Öffnung wirkt noch das frühere Licht
     const reaktion = Math.max(0, Math.min(1, t - lag));
     const hLicht = f.vorlicht + (f.licht - f.vorlicht) * reaktion;
-    const freiland = Object.fromEntries(Object.entries(z).map(([a, w]) => [a, (w * f.licht * reaktion) / 100]));
+    const freiland = Object.fromEntries(Object.entries(z).map(([a, w]) => [a, (w * (a === 'aln' ? 1 : mittelFaktor) * f.licht * reaktion) / 100]));
     erg.push({
-      fluss: verjuengungsJahr(f.schicht, f.licht, rate, 1 / o.dichte, o.wild, { ...extraFuer(f, f.schicht, f.licht), lichtHoehe: hLicht, mindestzuwachs: freiland }),
+      fluss: verjuengungsJahr(f.schicht, f.licht, rate, 1 / o.dichte, wildOffen, { ...extraFuer(f, f.schicht, f.licht), lichtHoehe: hLicht, mindestzuwachs: freiland, mindestAb }),
       flaeche: (F * g.von(f.zellen)) / alle, zellen: f.zellen, speicher: f.speicher,
     });
   }
@@ -838,6 +1117,29 @@ export function verjuengungAmOrt(bestand) {
     teile.push({ offen: false, seit: null, jahre: 0, licht: R.lichtSchirm ?? null, flaeche: bestand.flaeche * (1 - offeneFlaeche(g, R) / g.alle), zellen: null, ...beschreibe(R.rest) });
   }
   return { ...kopf, teile };
+}
+
+/**
+ * Pflanzen eines Teils aus verjuengungAmOrt ab einer Zählschwelle (m), wie sie Aufnahmen verwenden (meist 0,2 oder 0,5).
+ * Innerhalb einer Höhenklasse gelten die Pflanzen als gleichmäßig verteilt.
+ * @param {string[]} [arten] nur diese Arten
+ * @returns {{ n: number, hoehe: number|null }} Pflanzen je ha und ihre mittlere Höhe
+ */
+export function pflanzenAb(teil, schwelle, arten = Object.keys(teil.arten)) {
+  let n = 0;
+  let h = 0;
+  for (const a of arten) {
+    (teil.arten[a]?.klassen ?? []).forEach((k, i) => {
+      const [lo, hiRoh] = HOEHENKLASSEN[i];
+      const hi = hiRoh ?? H_SCHWELLE;
+      if (schwelle >= hi) return;
+      const u = Math.max(lo, schwelle);
+      const z = (k * (hi - u)) / (hi - lo);
+      n += z;
+      h += (z * (u + hi)) / 2;
+    });
+  }
+  return { n, hoehe: n > 0 ? h / n : null };
 }
 
 // --- Teilung eines Bestands (teileBestand) ----------------------------------------------------------

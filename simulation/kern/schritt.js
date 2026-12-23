@@ -11,6 +11,8 @@
 //                           kommt die Ansamung von Buche und Eiche nur aus Mastjahren (sa-mast-ansamung)
 //   optionen.verjuengungsraster  true: Lücken und Freiflächen erhalten eine eigene Verjüngung am Ort
 //                           (verjuengungsraster.js); ohne offene Stelle rechnet der Schritt wie zuvor
+//   optionen.wildOeffnung   Wildfaktoren in offenen Flecken der Verjüngung am Ort (ohne Angabe wie optionen.wild); auch als
+//                           Funktion, die nur gerufen wird, wenn es offene Flecken gibt
 //   optionen.umgebung       Bäume der Nachbarbestände (baumumgebung); nur mit Umriss und Verjüngung am Ort
 // Bestandeseigenschaften (ohne sie rechnet der Schritt wie zuvor):
 //   bestand.erschliessung   Rückegassen (erschliessung.js): Konkurrenz und Licht je ha bestockter Fläche, Ansamung
@@ -219,7 +221,7 @@ export function schritt(bestand, jahr, zufall, optionen = {}) {
   const extraOderNull = Object.keys(extra).length ? extra : null;
   const wild = optionen.wild ?? null;
   const L = seitenlaenge(bestand);
-  const raster = optionen.verjuengungsraster ? rasterJahr(bestand, { jahr, wild, extra: extraOderNull, dichte: fD, umgebung: optionen.umgebung, konkurrenz: fD === 1 ? kon3 : null, oberhoehe: bestand.baeume.length === nVorDichte ? ho : null }) : null;
+  const raster = optionen.verjuengungsraster ? rasterJahr(bestand, { jahr, wild, wildOeffnung: optionen.wildOeffnung, extra: extraOderNull, dichte: fD, umgebung: optionen.umgebung, konkurrenz: fD === 1 ? kon3 : null, oberhoehe: bestand.baeume.length === nVorDichte ? ho : null }) : null;
   const teile = raster?.teile ?? [{
     fluss: verjuengungsJahr(bestand.verjuengung, licht, anteile, ansamung, wild, extraOderNull),
     flaeche: F, zellen: null, speicher: bestand.einwuchsSpeicher,
