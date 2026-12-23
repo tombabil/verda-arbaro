@@ -31,3 +31,9 @@ Wortlaut der Thüringer Regeln zu Weihnachtsbaum- und Schmuckreisigplantagen (Wa
 ## Grenzen
 
 Fassung 2008 bzw. Lesefassung 2019. Die Änderung von 2024 (`gvbl-th-2024-nr2-thuerwaldg`) fügte in § 2 Abs. 2 Satz 1 nur die kahlgeschlagenen und verlichteten Flächen ein; laut amtlichem Portal gilt § 2 in der Fassung seit 23.02.2024 (`thuerwaldg-2026-amtlich`). Der aktuelle Volltext von § 2 wurde für diesen Steckbrief nicht am amtlichen Portal gelesen; die Lesefassung mit Stand 2023 (`thuerwaldg-2023-lexaris`) enthält die Plantagenregel in Abs. 2 und 3 wortgleich, und das Änderungsgesetz 2024 lässt sie unberührt (Nachtrag 22.12.2026). Verbindlich ist das Gesetzblatt. Keine Rechtsberatung.
+
+## Ergänzung 23.12.2026: Betreuung und Forstschutz
+
+- § 28 Abs. 1 bis 3: Betreuung, Beratung und Anleitung im Privat- und Körperschaftswald sind kostenfrei; forsttechnischer Betrieb und forsttechnische Leitung im Privatwald gibt es auf Antrag gegen Kostenbeitrag. Der Text nennt auch die Belange des bäuerlichen Waldeigentums (gelesen in der Lesefassung 2019).
+- § 64 Abs. 1: Forstschutz heißt, Gefahren für den Wald abzuwehren, Störungen zu beseitigen und Straftaten und Ordnungswidrigkeiten zum Schutz des Waldes zu verfolgen.
+- § 64 Abs. 3 Nr. 1: Forstschutzbeauftragte kraft Amtes sind die zu Ermittlungspersonen der Staatsanwaltschaft erklärten, im Revierdienst tätigen Forstbediensteten der Landesforstanstalt, der Gemeinden und anderer Körperschaften (Lesefassung 2019). Der Status als Beamter ist dafür im Gesetz nicht ausdrücklich verlangt.
