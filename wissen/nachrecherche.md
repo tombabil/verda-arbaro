@@ -1188,36 +1188,34 @@ Nachtrag zum Betriebsmodul (23.12.2026), offen:
 
 ## Forst- und jagdnahe Berufe (23.12.2026)
 
-Eingearbeitet: 28 Einträge zu Berufen und Rollen rund um Wald und Jagd.
+Eingearbeitet: 28 Einträge zu Berufen und Rollen rund um Wald und Jagd; acht Berufseinträge sind am Original geprüft.
 
 Offen:
 
-- Berufe, Forst: tatsächliche Besoldung der Thüringer Revier- und Forstamtsleiter; Zahl und Honorare freier Förster und Sachverständiger; Ablauf der Forstschutz-Bestätigung; § 58 ThürWaldG nur in Lesefassung 2023 gelesen.
-- Berufe, Unternehmer: Wartezeiten, Zahl der Betriebe und Marktstundensätze in Thüringen; Zahl der Pferderücker; Qualifikation für Seilkran; Provisionen im Holzhandel; Vergütung der FBG-Geschäftsführung.
-- Berufe, Jagd: Jagdscheingebühr seit 2024; Vergütung der Wildschadensschätzer; Zahl bestätigter Jagdaufseher; ThürAPOJ 2016; Rechtsprechung zum Anhalterecht.
-- Berufe, Naturschutz: Zahl, Eingruppierung und Befugnisse der Ranger; Zahl und Vergütung der Rissgutachter; Kartierkosten je Hektar Wald.
-- Berufe, Sonstiges: Löhne der Schäfer und Fischwirte; Marktpreise für Waldgutachten; Median-Entgelt Forstwirt 4.054 € liegt über der höchsten Tarifstufe EG 5 (3.720 €), ungeklärt.
-- Die Fachtexte sind erst teilweise am Original gegengelesen (nachgeprüft: Vermessungs- und Jagdscheingebühren, Arbeitsmarktstatistik, BWaldG §§ 18, 37, 38, FoVG §§ 7, 17, BGB § 831).
+- Berufe, Forst: Zahl und Honorare freier Förster und Sachverständiger; Ablauf der Forstschutz-Bestätigung (das Verfahren legt die untere Forstbehörde fest); § 58 ThürWaldG amtlich gegenlesen; Medianentgelt der Forstwirte für Thüringen.
+- Berufe, Unternehmer: Wartezeiten, Zahl der Betriebe und Marktstundensätze in Thüringen; Qualifikation für Seilkran; Provisionen im privaten Holzhandel; Vergütung der FBG-Geschäftsführung. Rückepferde: nur Schätzung „niedriger zweistelliger Bereich“ (2022).
+- Berufe, Jagd: Vergütung der Wildschadensschätzer; Zahl bestätigter Jagdaufseher; Wortlaut der ThürAPOJ 2016; Rechtsprechung zum Anhalterecht.
+- Berufe, Naturschutz: Zahl und tatsächliche Eingruppierung der Ranger; wer im Nationalpark Hainich die ordnungsrechtlichen Befugnisse ausübt; Zahl der Rissgutachter; Kartierkosten je Hektar Wald.
+- Berufe, Sonstiges: heutige Löhne der Schäfer und Fischwirte; Marktpreise für Waldgutachten.
+- Anteil der Beamten unter heutigen Revierleitern und ihre Besoldungsgruppen: aktueller Stellenplan der Landesforstanstalt.
+- Nicht am Original prüfbar waren: Beispielvergütung der Revierjäger, Vergabepreise der Unternehmer, Förderbagatelle.
 
 ## Forstlaufbahn, Jagdgenossenschaft, Schäferei: Geschichte und Laufbahnrecht (23.12.2026)
 
 Offen:
 
-- Forst: Übernahmequote und Verbleib der Forstabsolventen um 1999; Zahl der Reviere 1991; Anteil der Beamten unter heutigen Revierleitern; Dienstwaffe; Entgelte im Privatwald vor 2015; bundesweite Zeitreihe zum Frauenanteil; Dauer des Grundwehrdienstes nur an Gesetzentwürfen belegt; Zwischenänderungen des § 25 ThürBG nicht lückenlos geprüft; das Praktikumsjahr vor dem Studium ist für Thüringen nur mittelbar belegt.
-- Landwirtschaft: Wald der LPG-Mitglieder und Staatlicher Forstwirtschaftsbetrieb ohne Primärbeleg; Zahl der Wiedereinrichter nur in Thüringen; Einkommen der Schäfereien vor 2010.
-- Jagd: Haftung und Entschädigung des Jagdvorstehers; Marktpreise für Jagdpacht in Thüringen und Alter der Pächter; Wortlaut des Thüringer Jagdgesetzes von 1991 (nur Fundstelle belegt); Recht des Begehungsscheins 1994; Mustersatzung nur in der Fassung von 2021 gelesen; Strafentscheidungen zum Muttertierschutz beim Rehwild nicht gefunden.
-- Gesetzblätter der DDR liegen nur als private Digitalisierung vor; amtliche Ausgaben gegenlesen.
+- Forst: Übernahmequote um 1999; Zahl der Reviere 1991; Anteil der Beamten unter heutigen Revierleitern; Dienstwaffe; Entgelte im Privatwald vor 2015; bundesweite Reihe zum Frauenanteil in der Revierleitung; Änderungen des § 25 ThürBG 2014–2024; Praktikumsjahr im gehobenen Dienst in Thüringen: Ausbildungsordnung für den gehobenen Dienst vom 13.1.1995 (GVBl. 1995 S. 75) im Wortlaut lesen.
+- Landwirtschaft: Wiedereinrichter getrennt von Neugründungen; Einkommen der Schäfereien vor 2005; DDR-Gesetzblätter an amtlicher Ausgabe gegenlesen.
+- Jagd: Pachtpreise und Alter der Pächter in Thüringen; Haftung des Jagdvorstehers nach Thüringer Recht; Änderungen des ThJG 1991 in den 1990er Jahren; Strafurteil gegen einen Jäger wegen einer Ricke im September oder Oktober.
 
 ## Privatwald in der DDR, Ausbildungswege, Dorfalltag (23.12.2026)
 
 Offen:
 
-- Waldfläche der Bodenreform nur für Thüringen; Jahr, in dem die Staatlichen Forstwirtschaftsbetriebe im Schiefergebirge die Bewirtschaftung übernahmen (Quellen nennen 1972, 1974, 1975 und 1978); Wortlaut der Anordnung zum Ende der Bewirtschaftung 1990.
-- Fläche des von den Forstwirtschaftsbetrieben bewirtschafteten Nichtvolkswalds: rund 600.000 ha gegen 743.000 ha je nach Quelle; die Kennzahl `pe-privatwald-ddr-stfb` ist noch nicht angepasst.
-- Zahl der Poststellen in Thüringen 1990–2000.
-- Thüringer Vorschrift zum Schülerbetriebspraktikum und ihre heutige Geltung; Plätze für das Freiwillige Ökologische Jahr in Forstämtern; Schulgesetz nur in einer Lesefassung von 2021 gelesen.
-- Belegte Wald-, Jagd- und Pilzwörter der Mundart im Schiefergebirge.
-
+- Waldfläche der Bodenreform nur für Thüringen: John, „Die Ära Paul in Thüringen 1945 bis 1947“, Teilband 2, S. 910 und 1595 einsehen.
+- Jahr der Übernahme durch die Staatlichen Forstwirtschaftsbetriebe im Schiefergebirge (Beginn DDR-weit 1972): Akten in Meiningen und Rudolstadt.
+- Wortlaut der Grundsätze zur Beendigung der Verträge, bestätigt am 12.9.1990: Bundesarchiv DK 1.
+- Alltag: Poststellen in Thüringen 1990–2000; Wortlaut der Verwaltungsvorschrift zum Betriebspraktikum vom 20.4.2022; FÖJ-Plätze bei weiteren Trägern; Jagdwörter der Mundart.
 
 ## Nach dem Einbau der Zusatzmodule und der Verjüngung am Ort (23.12.2026)
 

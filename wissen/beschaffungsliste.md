@@ -19,7 +19,7 @@ Diese Liste nennt alle Werke, die für die Wissensbasis gebraucht werden, dem Pr
 
 ## Zählung
 
-**Werke gesamt: 766**, davon 250 mit Vorrang; 316 mit DOI, 81 mit ISBN, 102 mit freier Fassung.
+**Werke gesamt: 769**, davon 252 mit Vorrang; 316 mit DOI, 81 mit ISBN, 102 mit freier Fassung.
 
 | Abschnitt | Werke | davon Vorrang |
 |---|---:|---:|
@@ -31,19 +31,19 @@ Diese Liste nennt alle Werke, die für die Wissensbasis gebraucht werden, dem Pr
 | Wolf, Luchs, Muffelwild und weitere Wildarten | 90 | 35 |
 | Vögel, Klanglandschaft und akustisches Monitoring | 22 | 3 |
 | Arten, Totholz, Naturschutz und Rewilding | 119 | 40 |
-| Recht, Betrieb, Ökonomie und Holzernte | 95 | 16 |
-| Amtliche Dokumente, Daten und Landesrecht | 74 | 30 |
+| Recht, Betrieb, Ökonomie und Holzernte | 97 | 17 |
+| Amtliche Dokumente, Daten und Landesrecht | 75 | 31 |
 
 | Nachweis | Werke |
 |---|---:|
-| verifiziert | 413 |
-| teilweise bestätigt | 252 |
+| verifiziert | 414 |
+| teilweise bestätigt | 254 |
 | unbestätigt | 101 |
 
 | Hindernis | Werke |
 |---|---:|
 | Bezahlschranke | 230 |
-| nur gedruckt | 142 |
+| nur gedruckt | 145 |
 | frei, von Hand abrufbar | 225 |
 | nicht veröffentlicht | 46 |
 | Zugang ungeklärt | 123 |
@@ -52,12 +52,12 @@ Diese Liste nennt alle Werke, die für die Wissensbasis gebraucht werden, dem Pr
 |---|---:|
 | amtlich | 114 |
 | bericht | 75 |
-| buch | 84 |
+| buch | 85 |
 | buchkapitel | 20 |
 | datensatz | 17 |
 | dissertation | 19 |
 | sonstiges | 46 |
-| zeitschriftenartikel | 391 |
+| zeitschriftenartikel | 393 |
 
 ## Legende
 
@@ -1245,7 +1245,7 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Nachweis: teilweise bestätigt – Suchtreffer mit Titel und Adresse; Dokument nicht gelesen.
   Anmerkung: Titel aus dem Dateinamen; Herausgeber angenommen.
   Suche: `"Stiftung Hospital" Schwäbisch Hall Forsteinrichtungserneuerung 2025-2034` · Kennung: `hospital-schwaebisch-hall-2025-forsteinrichtung`
-- **Säglitz (1991):** Beitrag von Säglitz (1991) zur Rückgabe des Privatwalds in den neuen Ländern; genauer Titel nicht geprüft.
+- **Säglitz (1991):** Perspektiven für die künftige Entwicklung der Forstwirtschaft in den neuen Bundesländern. Holz-Zentralblatt Nr. 92/1991, S. 1446.
   Hindernis: nur gedruckt. Wofür: Ende der staatlichen Bewirtschaftung zum Jahresende 1990 und Rückgabe an die Eigentümer.
   Nachweis: teilweise bestätigt – Literaturangabe bei Schurr 2006 (Dissertation Freiburg), Kapitel DDR.
   Suche: `Literaturverzeichnis der Dissertation Schurr 2006 unter Säglitz 1991` · Kennung: `saeglitz-1991-privatwald-neue-laender`
@@ -1253,6 +1253,10 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Hindernis: Zugang ungeklärt (Frei lesbare Fassung nicht gefunden; TVT-Merkblätter werden teils nur gegen Entgelt abgegeben). Wofür: Von Veterinärbehörden zitierter Maßstab für Witterungsschutz, Liegeflächen, Kontrolle und Winterfütterung bei Ganzjahresweide (Spielregeln Halterpflichten).
   Nachweis: teilweise bestätigt – Literaturverzeichnis in tvt-naturstiftung-david-2025-leitlinien-ganzjahresweide (Kap. 7) und lbt-bw-2025-witterungsschutz-weidetiere (S. 3).
   Suche: `TVT Merkblatt Nr. 85 "Ganzjährige Freilandhaltung von Rindern" Belm 2006, 21 S.` · Kennung: `tvt-2006-merkblatt-85-freilandhaltung-rinder`
+- **Weidermann, Klaus (1990):** Zur Frage des Waldeigentums auch in Thüringen. *Allgemeine Forstzeitschrift*, Heft 33-34: 864.
+  Hindernis: nur gedruckt. Wofür: Lage des Privatwalds in Thüringen im Jahr der Rückgabe.
+  Nachweis: teilweise bestätigt – Literaturangabe bei Schurr 2006 (Dissertation Freiburg), Kapitel DDR; am Werk selbst nicht geprüft.
+  Suche: `AFZ 1990, Heft 33-34` · Kennung: `weidermann-1990-waldeigentum-thueringen`
 - **Witticke; Heinze (2009):** Forstausbildung in Thüringen. Schwarzburg 1946–2008. Bürgel: EchinoMedia.
   ISBN 978-3-937107-18-9
   Hindernis: nur gedruckt (Kein freier Volltext gefunden; Bibliothek oder Antiquariat). Wofür: Jahrgangsstärken, Studienablauf, Zugang und Verbleib der Absolventen von Ingenieurschule und Fachhochschule Schwarzburg.
@@ -1285,6 +1289,10 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Hindernis: frei, von Hand abrufbar (In der Parlamentsdokumentation über die Suche nicht gefunden; das Landesrechtsportal war nicht nutzbar). Wofür: Aktuelle Gebühren für Grenzfeststellung und Abmarkung.
   Nachweis: teilweise bestätigt – Genannt als offene Änderung in der Wissensbasis (wissen/alltag/grenzen-vermessung-grenzabstaende.md).
   Suche: `GVBl. Thüringen 2024 S. 77 Verwaltungskostenordnung Vermessung` · Kennung: `gvbl-th-2024-kostenordnung-vermessung-april`
+- **John, Jürgen (2023):** Die „Ära Paul“ in Thüringen 1945 bis 1947, Teilband 2. Böhlau, Wien und Köln.
+  Hindernis: nur gedruckt. Wofür: Waldfläche der Bodenreform nur für Thüringen: Abschnitt „Aufteilung des Bodenreformwaldes“ (S. 910) und Tabelle „Bodenreform im Land Thüringen“ (S. 1595).
+  Nachweis: verifiziert – Deutsche Nationalbibliothek, https://d-nb.info/1306953596 und Inhaltsverzeichnis https://d-nb.info/1306953596/04.
+  Suche: `Deutsche Nationalbibliothek, Datensatz 1306953596` · Kennung: `john-2023-aera-paul-thueringen-tb2`
 - **Land Thüringen (o. J.):** Bodenreformstatistik Thüringen mit Waldflächen (Bodenfonds und Verteilung 1945–1950).
   Hindernis: nicht veröffentlicht. Wofür: Waldfläche der Bodenreform nur für Thüringen.
   Nachweis: unbestätigt.
@@ -1295,7 +1303,7 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Nachweis: verifiziert – DNB-Katalog (SRU-Abfrage, IDN 1100381147), https://d-nb.info/1100381147; Hinweis auf Heft 28 im TLUG-Faltblatt Offenland-Biotopkartierung (2017): https://umwelt.jena.de/system/files/2019-01/faltblatt_obk.pdf.
   Anmerkung: Der Vorname des Erstautors steht im DNB-Datensatz uneinheitlich (Titelangabe Peter, Personenfeld Rolf); hier nach der Titelangabe.
   Suche: `Lauser Howein Rothgänger van Hengel Westhus 2015 Gesetzlich geschützte Biotope in Thüringen Naturschutzreport 28` · Kennung: `lauser-2015-gesetzlich-geschuetzte-biotope-thueringen`
-- **Ministerium für Ernährung, Land- und Forstwirtschaft der DDR (1990):** Anordnung des Landwirtschaftsministeriums der DDR zur Beendigung der Bewirtschaftung des Privatwalds durch Staatliche Forstwirtschaftsbetriebe zum Jahresende 1990.
+- **Ministerium für Ernährung, Land- und Forstwirtschaft der DDR (1990):** Grundsätze für die Beendigung der Vertragsverhältnisse zwischen StFB und LPGen (bestätigt am 12.9.1990), abgedruckt in der Niederschrift der Konsultation vom 20.9.1990; dazu Runderlass Az. 611-0074 vom 5.11.1990.
   Hindernis: Zugang ungeklärt. Wofür: Rechtsgrundlage der Rückgabe des Kleinprivatwalds.
   Nachweis: unbestätigt.
   Suche: `Gesetzblatt der DDR 1990 und Verfügungen des Ministeriums; Bundesarchiv, Bestand DK 1` · Kennung: `ddr-1990-anordnung-ende-stfb-privatwald`
@@ -3055,7 +3063,7 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Hindernis: Bezahlschranke (laut OpenAlex keine freie Fassung; Zugang über Bibliothek oder Fernleihe). Wofür: Leakage-Raten bei Einschlagsminderung (Verlagerung der Holzernte ins Ausland).
   Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.1080/02827581.2018.1427787.
   Suche: `"Leakage of forest harvest changes in a small open economy" Kallio Solberg 2018` · Kennung: `kallio-2018-leakage-norwegen`
-- **Kienitz (1958):** Arbeit von Kienitz (1958) zur Privatwaldbetreuung in der DDR; genauer Titel nicht geprüft.
+- **Kienitz (1958):** Denkschrift über forstwirtschaftsorganisatorische Reformen, insbesondere des Bauernwaldes der DDR. TH Dresden 1958.
   Hindernis: nur gedruckt. Wofür: Zustand und Betreuung des Privatwalds in den 1950er Jahren.
   Nachweis: teilweise bestätigt – Literaturangabe bei Schurr 2006 (Dissertation Freiburg), Kapitel DDR.
   Suche: `Literaturverzeichnis der Dissertation Schurr 2006 unter Kienitz 1958` · Kennung: `kienitz-1958-privatwald-ddr`
@@ -3181,6 +3189,10 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Hindernis: Bezahlschranke. Wofür: Rechtslage für Kunststoff im Wald (Hüllen, Netze, Spiralen, Bindedraht) und Praxisvorschläge.
   Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.1399/nul.2022.11.03.
   Suche: `Schnabl Hein 2022 "Rechtliche Bewertung von Kunststoffen als Betriebsmittel in der Waldwirtschaft"` · Kennung: `schnabl-2022-kunststoffe-waldwirtschaft`
+- **Schwartz, Ekkehard (1992):** Bodenreform und Waldeigentum. *Der Wald* 42: 123–125.
+  Hindernis: nur gedruckt. Wofür: Wald in der Bodenreform, möglichst nach Ländern.
+  Nachweis: teilweise bestätigt – Literaturangabe bei Schurr 2006 (Dissertation Freiburg), Kapitel DDR; am Werk selbst nicht geprüft.
+  Suche: `Der Wald 1992, S. 123` · Kennung: `schwartz-1992-bodenreform-waldeigentum`
 - **Sozialversicherung für Landwirtschaft, Forsten und Gartenbau (SVLFG) (o. J.):** Gutachterliche Stellungnahme zum Beitragsmaßstab der landwirtschaftlichen Unfallversicherung.
   Hindernis: Zugang ungeklärt. Wofür: Begründung des Beitragsmaßstabs der LBG für Forstbetriebe.
   Nachweis: unbestätigt.

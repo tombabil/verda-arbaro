@@ -6,6 +6,7 @@ Das Format folgt [Keep a Changelog](https://keepachangelog.com/de/1.1.0/), die V
 
 ### Hinzugefügt
 
+- Nachrecherche Berufe und Lebenswege: Jagdscheinkosten Thüringen auf 78/150 € (seit Juni 2024), Wald in Bewirtschaftung der Staatlichen Forstwirtschaftsbetriebe auf 743.000 ha, acht Berufseinträge am Original geprüft und berichtigt, Wehrdienst und Jagdgesetz 1991 am Gesetzblatt belegt, neuer Eintrag Wald- und Pilzwörter im Schiefergebirge.
 - Betriebsmodul: reicht die Zusatzmodule durch (Erntezeit je Hieb im Protokoll, Schadausmaß im Plan, Rehwild in Altersklassen, Schwarzwildstand, Käfergenerationen aus dem Tageswetter); alles wahlweise, ohne Angaben unveränderte Ergebnisse.
 - Zusatzmodule: fremde, frei lizenzierte Modelle und Daten als austauschbare Teile hinter festen Schnittstellen (Vorgabe aus, Ergebnisse ohne sie unverändert); Übersicht in `simulation/ZUSATZMODULE.md`.
 - Wirtschaftsmodul: Zusatzmodule Schaftform, Rinde und Derbholz nach TapeS der FVA Baden-Württemberg, Ernte- und Rückezeiten nach HeProMo der WSL, Mehrkosten bei Schadholz nach woodValuationDE; Bestandeswert nach dem Alterswertfaktorenverfahren als Auskunft. Kern: `setzeVolumenmodell`.

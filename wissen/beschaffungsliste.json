@@ -17732,7 +17732,7 @@
     "id": "saeglitz-1991-privatwald-neue-laender",
     "abschnitt": "recht-betrieb",
     "vorrang": true,
-    "titel": "Beitrag von Säglitz (1991) zur Rückgabe des Privatwalds in den neuen Ländern; genauer Titel nicht geprüft",
+    "titel": "Perspektiven für die künftige Entwicklung der Forstwirtschaft in den neuen Bundesländern. Holz-Zentralblatt Nr. 92/1991, S. 1446",
     "typ": "zeitschriftenartikel",
     "sprache": "de",
     "hindernis": "nur-gedruckt",
@@ -17749,7 +17749,7 @@
     "id": "kienitz-1958-privatwald-ddr",
     "abschnitt": "recht-betrieb",
     "vorrang": false,
-    "titel": "Arbeit von Kienitz (1958) zur Privatwaldbetreuung in der DDR; genauer Titel nicht geprüft",
+    "titel": "Denkschrift über forstwirtschaftsorganisatorische Reformen, insbesondere des Bauernwaldes der DDR. TH Dresden 1958",
     "typ": "sonstiges",
     "sprache": "de",
     "hindernis": "nur-gedruckt",
@@ -17766,7 +17766,7 @@
     "id": "ddr-1990-anordnung-ende-stfb-privatwald",
     "abschnitt": "amtlich-thueringen",
     "vorrang": true,
-    "titel": "Anordnung des Landwirtschaftsministeriums der DDR zur Beendigung der Bewirtschaftung des Privatwalds durch Staatliche Forstwirtschaftsbetriebe zum Jahresende 1990",
+    "titel": "Grundsätze für die Beendigung der Vertragsverhältnisse zwischen StFB und LPGen (bestätigt am 12.9.1990), abgedruckt in der Niederschrift der Konsultation vom 20.9.1990; dazu Runderlass Az. 611-0074 vom 5.11.1990",
     "typ": "amtlich",
     "sprache": "de",
     "hindernis": "unbekannt",
@@ -18132,5 +18132,63 @@
     "nachweis": "verifiziert",
     "nachweis_quelle": "Crossref https://api.crossref.org/works/10.1007/s10344-017-1087-4",
     "anmerkung": "Artikelnummer bei Crossref nicht angegeben. Ob Zaunpaare ausgewertet wurden, ist nicht geprüft."
+  },
+  {
+    "id": "john-2023-aera-paul-thueringen-tb2",
+    "abschnitt": "amtlich-thueringen",
+    "vorrang": true,
+    "autoren": [
+      "John, Jürgen"
+    ],
+    "jahr": 2023,
+    "titel": "Die „Ära Paul“ in Thüringen 1945 bis 1947, Teilband 2",
+    "typ": "buch",
+    "verlag": "Böhlau, Wien und Köln",
+    "sprache": "de",
+    "hindernis": "nur-gedruckt",
+    "wofuer": "Waldfläche der Bodenreform nur für Thüringen: Abschnitt „Aufteilung des Bodenreformwaldes“ (S. 910) und Tabelle „Bodenreform im Land Thüringen“ (S. 1595)",
+    "suchhilfe": "Deutsche Nationalbibliothek, Datensatz 1306953596",
+    "nachweis": "verifiziert",
+    "nachweis_quelle": "Deutsche Nationalbibliothek, https://d-nb.info/1306953596 und Inhaltsverzeichnis https://d-nb.info/1306953596/04"
+  },
+  {
+    "id": "schwartz-1992-bodenreform-waldeigentum",
+    "abschnitt": "recht-betrieb",
+    "vorrang": false,
+    "autoren": [
+      "Schwartz, Ekkehard"
+    ],
+    "jahr": 1992,
+    "titel": "Bodenreform und Waldeigentum",
+    "typ": "zeitschriftenartikel",
+    "zeitschrift": "Der Wald",
+    "band": "42",
+    "seiten": "123–125",
+    "sprache": "de",
+    "hindernis": "nur-gedruckt",
+    "wofuer": "Wald in der Bodenreform, möglichst nach Ländern",
+    "suchhilfe": "Der Wald 1992, S. 123",
+    "nachweis": "teilweise",
+    "nachweis_quelle": "Literaturangabe bei Schurr 2006 (Dissertation Freiburg), Kapitel DDR; am Werk selbst nicht geprüft"
+  },
+  {
+    "id": "weidermann-1990-waldeigentum-thueringen",
+    "abschnitt": "recht-betrieb",
+    "vorrang": true,
+    "autoren": [
+      "Weidermann, Klaus"
+    ],
+    "jahr": 1990,
+    "titel": "Zur Frage des Waldeigentums auch in Thüringen",
+    "typ": "zeitschriftenartikel",
+    "zeitschrift": "Allgemeine Forstzeitschrift",
+    "heft": "33-34",
+    "seiten": "864",
+    "sprache": "de",
+    "hindernis": "nur-gedruckt",
+    "wofuer": "Lage des Privatwalds in Thüringen im Jahr der Rückgabe",
+    "suchhilfe": "AFZ 1990, Heft 33-34",
+    "nachweis": "teilweise",
+    "nachweis_quelle": "Literaturangabe bei Schurr 2006 (Dissertation Freiburg), Kapitel DDR; am Werk selbst nicht geprüft"
   }
 ]
