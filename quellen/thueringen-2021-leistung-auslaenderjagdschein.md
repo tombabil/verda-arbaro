@@ -27,4 +27,4 @@ Amtliche Thüringer Gebührenangabe für Jagdscheine (Ausländer; die Beträge s
 
 ## Grenzen
 
-Leistungsbeschreibung, nicht der Verordnungstext; Aufteilung Gebühr/Abgabe nicht beziffert. Wer Ermäßigung erhält, nennt die Seite nicht.
+Stand 2021 und überholt: Seit Juni 2024 gelten höhere Gebühren (gvbl-th-2024-nr6-verwaltungskosten-jagd). Leistungsbeschreibung, nicht der Verordnungstext; Aufteilung Gebühr/Abgabe nicht beziffert. Wer Ermäßigung erhält, nennt die Seite nicht.

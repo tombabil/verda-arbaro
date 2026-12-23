@@ -4,7 +4,7 @@ thema: wild-jagd
 status: belegt
 stand: 2026-12-23
 geltung: Deutschland
-quellen: [bjagdg-2026, olg-hamm-2015-5-rvs-64-15, ovg-mv-2024-1-lb-59-23, ljv-bw-2006-muttertierschutz]
+quellen: [bjagdg-2026, olg-hamm-2015-5-rvs-64-15, ovg-mv-2024-1-lb-59-23, ljv-bw-2006-muttertierschutz, ag-emmendingen-2009-5-cs-520-js-33839]
 ---
 
 # Schutz der Elterntiere: Folgen eines Fehlabschusses
@@ -29,11 +29,12 @@ Elterntiere, die ihre Jungen noch aufziehen, dürfen auch während der Jagdzeit 
 |---|---|---|
 | Strafrahmen fahrlässig | bis 1 Jahr oder Geldstrafe | [bjagdg-2026, § 38 Abs. 2] |
 | Geldstrafe Alttier, bedingter Vorsatz | 70 Tagessätze zu 20 € | [olg-hamm-2015-5-rvs-64-15] |
+| Geldstrafe Ricke im September, fahrlässig, Hundehalter | 30 Tagessätze zu 50 € | [ag-emmendingen-2009-5-cs-520-js-33839, Rn. 16] |
 | Hauptsäugezeit Reh | bis etwa Ende August | [ovg-mv-2024-1-lb-59-23]; [ljv-bw-2006-muttertierschutz] |
 
 ## Streitpunkte
 
-**Ricke im September.** Die Jagdzeit ist dann offen, die Hauptsäugezeit vorbei, das Kitz aber noch nicht sicher selbständig. Eine Strafentscheidung genau dazu wurde nicht gefunden. Nach der weiten Auslegung aus Hamm spricht viel dafür, dass der Schutz noch gilt; entschieden ist das für Rehwild nicht.
+**Ricke im September.** Die Jagdzeit ist dann offen, die Hauptsäugezeit vorbei, das Kitz aber noch nicht sicher selbständig. Ein Amtsgericht hat den Schutz für diese Zeit bejaht: Am 5. September 2008 riss ein frei laufender Hund eine Ricke mit rund vier Monate altem Kitz. Der Halter wurde wegen fahrlässigen Bejagens eines nötigen Elterntiers verurteilt. Das Gericht hielt das Kitz bis zum nächsten Frühjahr für unselbständig [ag-emmendingen-2009-5-cs-520-js-33839, Rn. 5–8, 14]. Das passt zur weiten Auslegung aus Hamm. Ein Urteil gegen einen Jäger, der im September eine Ricke schoss, wurde nicht gefunden, eine Entscheidung höherer Gerichte zum Rehwild auch nicht.
 
 ## Bedeutung für Waldbesitzer
 
@@ -49,5 +50,5 @@ Elterntiere, die ihre Jungen noch aufziehen, dürfen auch während der Jagdzeit 
 
 ## Offene Fragen
 
-- Entscheidungen zu Rehwild im September oder Oktober.
+- Entscheidungen gegen Jäger zu Rehwild im September oder Oktober; Entscheidungen höherer Gerichte.
 - Wie viele Kitze ohne Ricke ab September überleben.

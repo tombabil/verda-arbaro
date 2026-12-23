@@ -19,7 +19,7 @@ verlaesslichkeit: mittel
 
 ## Kernaussagen (eigene Worte)
 
-- Folie 3: 1990 rund 3,0 Mio. ha Wald, davon rund 600.000 ha Privatwald, den 1975–1990 die Staatlichen Forstwirtschaftsbetriebe bewirtschafteten, und 2,1 Mio. ha volkseigener Wald.
+- Folie 3: 1990 rund 3,0 Mio. ha Wald, davon rund 600.000 ha Privatwald, den 1975–1990 die Staatlichen Forstwirtschaftsbetriebe bewirtschafteten, 2,1 Mio. ha volkseigener und rund 300.000 ha militärisch genutzter Wald.
 - Folie 5: Vom volkseigenen Wald gingen rund 1 Mio. ha an die Länder und rund 300.000 ha an Kommunen und Stiftungen; rund 800.000 ha waren früherer Privatwald.
 - Folien 12 und 21: Enteignungen der Jahre 1945–1949 wurden nicht rückgängig gemacht; Berechtigte konnten Wald verbilligt kaufen (etwa ein Drittel des Verkehrswerts).
 - Folien 28–30: Bis Ende 2006 13.368 Verträge über 510.627 ha.

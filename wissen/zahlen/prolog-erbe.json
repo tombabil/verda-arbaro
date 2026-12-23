@@ -235,15 +235,15 @@
   },
   {
     "id": "pe-privatwald-ddr-stfb",
-    "groesse": "Privatwald, 1975–1990 von Staatlichen Forstwirtschaftsbetrieben bewirtschaftet",
-    "wert": 600000,
+    "groesse": "Privatwald aus LPG-Bestand, von Staatlichen Forstwirtschaftsbetrieben bewirtschaftet (1.1.1990)",
+    "wert": 743000,
     "einheit": "ha",
     "bezugsjahr": 1990,
-    "geltung": "neue Länder",
-    "quelle": "woetzel-2007-waldprivatisierung",
-    "fundstelle": "Folie 3",
-    "status": "schaetzung",
-    "anmerkung": "gerundete Vortragsangabe"
+    "geltung": "DDR",
+    "quelle": "schurr-2006-kleinprivatwald",
+    "fundstelle": "S. 3-180, Tab. 18",
+    "status": "belegt",
+    "anmerkung": "86 % von 865.000 ha Nichtvolkswald; Wald unter Kreispachtverträgen kommt vermutlich hinzu. Ältere Angabe rund 600.000 ha: gerundete Vortragsfolie (woetzel-2007-waldprivatisierung, Folie 3)"
   },
   {
     "id": "pe-kauf-1ha-spanne",

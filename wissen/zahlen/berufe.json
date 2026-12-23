@@ -129,7 +129,7 @@
     "quelle": "studis-online-2026-gehalt-foerster-forstwirt",
     "fundstelle": "Seite Forstwirt",
     "status": "belegt",
-    "anmerkung": "Sekundärangabe nach Entgeltatlas"
+    "anmerkung": "Sekundärangabe nach Entgeltatlas; Berufsgattung 11712; enthält Einmalzahlungen, Zuschläge und Überstunden, daher nicht mit Tariftabellen vergleichbar"
   },
   {
     "id": "bf-meister-praxis-zulassung",
@@ -177,7 +177,7 @@
     "quelle": "studis-online-2026-gehalt-foerster-forstwirt",
     "fundstelle": "Seite Förster",
     "status": "belegt",
-    "anmerkung": "Sekundärangabe nach Entgeltatlas; ohne Beamte"
+    "anmerkung": "Sekundärangabe nach Entgeltatlas; ohne Beamte; Berufsgattung 11794 mit Forstbetriebsleitern; enthält Einmalzahlungen und Zuschläge"
   },
   {
     "id": "bf-foerster-frauenanteil-d",
@@ -864,7 +864,19 @@
     "quelle": "ba-2026-beschaeftigte-berufe-2026-03",
     "fundstelle": "Zeilen 57–60",
     "status": "belegt",
-    "anmerkung": "nur sozialversicherungspflichtig, nach Tätigkeit"
+    "anmerkung": "nur sozialversicherungspflichtig, nach Tätigkeit; ohne Revierjagdmeister"
+  },
+  {
+    "id": "bf-berufsjaeger-beschaeftigte-th",
+    "groesse": "Beschäftigte in Jagdwirtschaft und Wildhege",
+    "wert": 20,
+    "einheit": "Personen",
+    "bezugsjahr": 2026,
+    "geltung": "Thüringen",
+    "quelle": "ba-2026-beschaeftigte-berufe-2026-03",
+    "fundstelle": "Landestabelle Thüringen, KldB 1173",
+    "status": "belegt",
+    "anmerkung": "nur sozialversicherungspflichtig, nach Tätigkeit; alle in Vollzeit; ohne Revierjagdmeister"
   },
   {
     "id": "bf-berufsjaeger-frauenanteil-d",

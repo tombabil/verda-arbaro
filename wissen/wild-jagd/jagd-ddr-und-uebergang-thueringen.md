@@ -4,7 +4,7 @@ thema: wild-jagd
 status: belegt
 stand: 2026-12-23
 geltung: DDR; Thüringen
-quellen: [gbl-ddr-1984-jagdgesetz, bpb-2022-jagd-ddr, einigungsvertrag-1990, mueller-klein-2014-jagd-thueringen, thuerjagdzvo-1999, bjagdg-2026]
+quellen: [gbl-ddr-1984-jagdgesetz, bpb-2022-jagd-ddr, einigungsvertrag-1990, mueller-klein-2014-jagd-thueringen, thuerjagdzvo-1999, bjagdg-2026, gvbl-th-1991-nr25-thjg]
 ---
 
 # Jagd in der DDR und der Übergang in Thüringen 1990–1992
@@ -31,7 +31,9 @@ In der DDR hing die Jagd nicht am Grundeigentum. Wild gehörte dem Staat, gejagt
 - **Pacht:** Zeiten mit DDR-Jagderlaubnis zählen für die drei Jahre Jagdschein mit, die ein Pächter braucht [einigungsvertrag-1990, Nr. 1 b]; [bjagdg-2026, § 11 Abs. 5].
 - **Nachholen:** Ab 1. Juni 1991 galt in Thüringen eine vorläufige Jägerprüfungsordnung. Bis Mitte 1992 wurden rund 800 Personen zugelassen, darunter Forstleute; die meisten bestanden. Die Zahl der Jagdscheininhaber stieg binnen zehn Monaten von 8.500 auf 9.300 [mueller-klein-2014-jagd-thueringen, S. 86–87].
 - **Landesgesetz:** Der Landtag beschloss das Jagdgesetz am 7. November 1991 [mueller-klein-2014-jagd-thueringen]. Ausgefertigt ist es am 11. November 1991 (GVBl. S. 571) [thuerjagdzvo-1999, Eingangsformel].
-- **Überprüfung:** Von 8.299 Anträgen auf Jagdscheine wurden 8 nach Bundesrecht und 145 nach dem neuen § 26 des Landesgesetzes abgelehnt, der auf die Vergangenheit der Bewerber abstellte [mueller-klein-2014-jagd-thueringen, S. 87].
+- **Überprüfung:** Von 8.299 Anträgen auf Jagdscheine wurden 8 nach Bundesrecht und 145 nach dem neuen § 26 des Landesgesetzes abgelehnt, der auf die Vergangenheit der Bewerber abstellte [mueller-klein-2014-jagd-thueringen, S. 87]. Er verlangte eine Einzelfallprüfung unter anderem bei Mitarbeitern der Staatssicherheit und bei Führungskräften aus Partei, Staat und Wirtschaft der DDR [gvbl-th-1991-nr25-thjg, § 26 Abs. 6].
+- **Pacht ab 1991:** mindestens neun Jahre bei Niederwild, zwölf bei Hochwild. Bis 250 ha waren höchstens zwei Pächter erlaubt [gvbl-th-1991-nr25-thjg, §§ 14, 15].
+- **Begehungsschein:** Der Pächter konnte einem Gast einen Jagderlaubnisschein geben. Wer dafür zahlte, musste wie ein Pächter drei Jahre lang einen Jagdschein gehabt haben; für unentgeltliche Scheine und kurze Einzelabschüsse galt das nicht [gvbl-th-1991-nr25-thjg, § 17; bjagdg-2026, § 11 Abs. 5].
 
 ## Zahlen
 
@@ -56,5 +58,5 @@ Viele Reviere haben eine kurze Pachtgeschichte: Verpachtet wird erst seit Anfang
 
 ## Offene Fragen
 
-- Wortlaut des Thüringer Jagdgesetzes von 1991, besonders zu Erlaubnisschein und Pacht.
+- Änderungen des Thüringer Jagdgesetzes in den 1990er Jahren; gelesen ist die Ausgangsfassung von 1991.
 - Zahl der bestandenen Prüfungen 1991/92.

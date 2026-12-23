@@ -4,7 +4,7 @@ thema: betrieb
 status: belegt
 stand: 2026-12-23
 geltung: Thüringen; DDR (Ausbildung); EU (alte Prämie)
-quellen: [anders-1994-viehbestaende-thueringen, anders-1994-strukturwandel-thueringen, tls-2026-schafreihe-1995-2026, tls-2026-schafbestand-2025, gbl-ddr-1985-facharbeiterberufe, einigungsvertrag-1990, twirtausbv-2005, eu-2001-2529-schafpraemie, bundestag-wd-2020-schafhaltung, tlt-2024-drs-7-9483-muttertierpraemie, tls-2021-pm-269-hofnachfolge, dpa-2026-schaefernachwuchs]
+quellen: [anders-1994-viehbestaende-thueringen, anders-1994-strukturwandel-thueringen, tls-2026-schafreihe-1995-2026, tls-2026-schafbestand-2025, gbl-ddr-1985-facharbeiterberufe, einigungsvertrag-1990, twirtausbv-2005, eu-2001-2529-schafpraemie, bundestag-wd-2020-schafhaltung, tlt-2024-drs-7-9483-muttertierpraemie, tls-2021-pm-269-hofnachfolge, dpa-2026-schaefernachwuchs, slfl-2007-schafbetriebe-2005-06, tll-2013-wirtschaftliche-lage-2011-12, tll-2009-entwicklung-landwirtschaft]
 ---
 
 # Schäferei in Thüringen: Bestand, Beruf und Nachfolge seit 1989
@@ -28,6 +28,17 @@ Heutige Prämien, Einkommen und Kosten stehen in `../oekonomie/weidetierhaltung-
 - Bis 2004 zahlte die EU eine Prämie je Mutterschaf: 21 €, in benachteiligten Gebieten unter Bedingungen weitere 7 € [eu-2001-2529-schafpraemie, Art. 4–5]. Für 300 Mutterschafe waren das höchstens 8.400 € im Jahr (eigene Rechnung).
 - 2005 fiel sie weg; seither gab es Zahlungen nach Fläche [bundestag-wd-2020-schafhaltung, S. 4].
 - Seit 2023 gibt es wieder eine Prämie je Muttertier [tlt-2024-drs-7-9483-muttertierpraemie].
+
+### Neuanfang nach 1990
+
+Im August 1992 zählte Thüringen 722 Einzelunternehmen im Haupterwerb mit im Mittel 100 ha und 1.886 im Nebenerwerb mit 11 ha [tll-2009-entwicklung-landwirtschaft, S. 7, Tab. 1.3]. Wie viele davon frühere Höfe wieder aufnahmen, ist nicht ausgewiesen.
+
+### Einkommen vor und um 2010
+
+Einkommen heißt hier: ordentliches Ergebnis plus Personalaufwand, geteilt durch die Arbeitskräfte.
+
+- **2005/06:** 22.367 € je Arbeitskraft im Mittel von 76 ostdeutschen Schäfereien, 41 davon aus Thüringen. Das beste Viertel kam auf 37.185 €, das schwächste auf 10.785 € [slfl-2007-schafbetriebe-2005-06, Tab. 1, 7].
+- **2009/10 bis 2011/12:** 22.196, 25.156 und 23.953 € in 27 Thüringer Schäfereien [tll-2013-wirtschaftliche-lage-2011-12, S. 18].
 
 ### Nachfolge
 
@@ -67,4 +78,5 @@ Magerrasen und Waldränder bleiben nur mit Beweidung offen. Wer dafür einen Sch
 
 - Lückenlose Reihe der Schafbetriebe 1990 bis 2010 mit gleicher Erfassungsgrenze.
 - Hofnachfolge gesondert für Schafbetriebe.
-- Einkommen der Schäfereien vor 2010.
+- Einkommen der Schäfereien vor 2005; die gemeinsame Auswertung der ostdeutschen Länder beginnt mit 2005/06.
+- Zahl der Wiedereinrichter in Thüringen, getrennt von neu gegründeten Höfen.

@@ -4,7 +4,7 @@ thema: berufe
 status: belegt
 stand: 2026-12-23
 geltung: Thüringen; Baden-Württemberg als Vergleich
-quellen: [tlt-2026-drs-8-4025-wolf, tmuenf-2025-managementplan-wolf, tlt-2025-drs-8-1171-wolfsrisse-trusetal, tlt-2023-drs-7-8260-rissgutachten, bjagdg-2026, tmuen-2024-lage-der-natur-thueringen, tlt-2024-drs-7-9635-biber, jwmg-bw-2014-lexaris, ltbw-2025-drs-17-9242-wildtiere-siedlungsraum, thjg-2025]
+quellen: [tlt-2026-drs-8-4025-wolf, tmuenf-2025-managementplan-wolf, tlt-2025-drs-8-1171-wolfsrisse-trusetal, tlt-2023-drs-7-8260-rissgutachten, tlt-2023-plpr-7-124-rissgutachter-kosten, bjagdg-2026, tmuen-2024-lage-der-natur-thueringen, tlt-2024-drs-7-9635-biber, jwmg-bw-2014-lexaris, ltbw-2025-drs-17-9242-wildtiere-siedlungsraum, thjg-2025]
 ---
 
 # Wolf, Biber, Luchs: Kompetenzzentrum, Rissgutachter und Wildtierberatung
@@ -25,7 +25,7 @@ Nach einem Riss kommt ein Gutachter. Er stellt fest, wer der Verursacher war, za
 
 **Wildtierbeauftragte (Vergleich).** In Baden-Württemberg sind sie die Fachberatung der unteren Jagdbehörde: informieren, beraten, koordinieren [jwmg-bw-2014-lexaris, § 61]. Jeder Kreis hat eine Stelle des gehobenen Dienstes [ltbw-2025-drs-17-9242-wildtiere-siedlungsraum, S. 3–4]. Stadtjäger werden von der Gemeinde eingesetzt und brauchen Jagdschein und Zusatzausbildung [jwmg-bw-2014-lexaris, § 13a]. In Thüringen kommt der ehrenamtliche Jagdberater dem am nächsten [thjg-2025, § 51].
 
-**Ausbildung und Bezahlung.** Für Rissgutachter und Biberberater wurden keine Prüfungsordnung, Honorare oder Frauenanteile gefunden.
+**Ausbildung und Bezahlung.** Für Rissgutachter und Biberberater wurden keine Prüfungsordnung, Honorarsätze oder Frauenanteile gefunden. Für externe Rissgutachter zahlte das Land zusammen 29.295,50 € (2020), 22.669,50 € (2021), nichts (2022) und 14.729,82 € (2023 bis 4. Dezember) [tlt-2023-plpr-7-124-rissgutachter-kosten, S. 10306].
 
 ## Zahlen
 
@@ -61,5 +61,5 @@ Ableitung, nicht als Statistik belegt:
 
 ## Offene Fragen
 
-- Zahl, Bestellung und Vergütung der Thüringer Rissgutachter; Dauer von Genanalyse und Auszahlung.
+- Zahl, Bestellung und Vergütung je Fall der Thüringer Rissgutachter; Dauer von Genanalyse und Auszahlung.
 - Ob Rissgutachter und „bestellter Sachverständiger“ nach Bundesjagdgesetz in Thüringen dieselben Personen sind.

@@ -327,26 +327,26 @@
   {
     "id": "ja-jaeger-jagdschein-1j-th",
     "groesse": "Jahresjagdschein Thüringen für 1 Jahr, einschließlich Jagdabgabe",
-    "wert": 70,
+    "wert": 78,
     "einheit": "EUR",
-    "bezugsjahr": 2021,
+    "bezugsjahr": 2026,
     "geltung": "Thüringen",
-    "quelle": "thueringen-2021-leistung-auslaenderjagdschein",
-    "fundstelle": "Leistungsbeschreibung, Gebühren",
+    "quelle": "lk-hildburghausen-2026-jagdschein",
+    "fundstelle": "Leistungsbeschreibung, Kosten",
     "status": "belegt",
-    "anmerkung": "ermäßigt 35 €; nach § 9 ThJGAVO 35 € Gebühr + 35 € Abgabe (eigene Rechnung)"
+    "anmerkung": "gilt seit 8.6.2024 (vorher 70 €); ermäßigt 39 €; 39 € Gebühr nach gvbl-th-2024-nr6-verwaltungskosten-jagd, Nr. 4.2.25.1, plus 39 € Abgabe nach § 9 ThJGAVO"
   },
   {
     "id": "ja-jaeger-jagdschein-3j-th",
     "groesse": "Jahresjagdschein Thüringen für 3 Jahre, einschließlich Jagdabgabe",
-    "wert": 135,
+    "wert": 150,
     "einheit": "EUR",
-    "bezugsjahr": 2021,
+    "bezugsjahr": 2026,
     "geltung": "Thüringen",
-    "quelle": "thueringen-2021-leistung-auslaenderjagdschein",
-    "fundstelle": "Leistungsbeschreibung, Gebühren",
+    "quelle": "lk-hildburghausen-2026-jagdschein",
+    "fundstelle": "Leistungsbeschreibung, Kosten",
     "status": "belegt",
-    "anmerkung": "ermäßigt 67,50 €"
+    "anmerkung": "gilt seit 8.6.2024 (vorher 135 €); ermäßigt 75 €; 50 € Gebühr nach gvbl-th-2024-nr6-verwaltungskosten-jagd, Nr. 4.2.25.1, plus 100 € Abgabe nach § 9 ThJGAVO"
   },
   {
     "id": "ja-jaeger-haftpflicht-personen-min",

@@ -4,7 +4,7 @@ thema: berufe
 status: belegt
 stand: 2026-12-23
 geltung: Thüringen (Landesrecht); Deutschland (Bundesrecht)
-quellen: [bjagdg-2026, thjg-2025, stpo-2026-127, stgb-2026, waffg-2026-13, gvbl-th-2024-nr6-verwaltungskosten-jagd, ljv-th-2026-jaegerpruefung, tlt-2022-drs-7-6060-jagdwilderei, landtag-mv-2023-drs-8-1977-jagd-landeswald]
+quellen: [bjagdg-2026, thjg-2025, stpo-2026-127, stgb-2026, waffg-2026-13, gvbl-th-2024-nr6-verwaltungskosten-jagd, ljv-th-2026-jaegerpruefung, tlt-2022-drs-7-6060-jagdwilderei, landtag-mv-2023-drs-8-1977-jagd-landeswald, thuernphg-1997-hainich, thuerobg-2018-lexaris]
 ---
 
 # Jagdschutz: Wer darf wen anhalten?
@@ -33,6 +33,8 @@ Die Darstellung ist eine Lesart des Wortlauts und keine Rechtsberatung.
 Fundstellen: [bjagdg-2026, § 25; thjg-2025, §§ 41, 42]. Die Nein-Einträge folgen daraus, dass das Gesetz diese Personen nicht nennt. Wer mehrere Rollen hat, etwa Jagdvorsteher und Pächter ist, hat die Befugnisse der weiter reichenden Rolle.
 
 Jede Person darf eine andere vorläufig festhalten, die sie bei einer **Straftat** auf frischer Tat trifft, wenn Flucht droht oder die Identität unklar ist [stpo-2026-127, Abs. 1]. Jagdwilderei ist eine Straftat [stgb-2026, § 292 Abs. 1].
+
+**Sonderfall Nationalpark Hainich:** Die Nationalparkverwaltung hat Befugnisse einer Ordnungsbehörde. Sie darf Personen zur Gefahrenabwehr anhalten, ihre Personalien feststellen und Platzverweise erteilen [thuernphg-1997-hainich, § 18 Abs. 3; thuerobg-2018-lexaris, §§ 15, 17]. Welche Bediensteten das ausüben, ist offen.
 
 ### Jagdpächter und Jagdausübungsberechtigter
 
