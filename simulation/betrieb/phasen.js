@@ -28,7 +28,7 @@ import { betriebsgroessen, vorratswert, zielKennzahlen } from './kennzahlen.js';
 import { pruefePlan, tageDerPhase } from './kalender.js';
 import {
   ableiten, aesungsindexAusOffenland, pflegeKostenkennung, wz, fuehreEingriffAusVoll, schadholzPreisfaktor,
-  WINTERURSACHEN, regionsmeldungen, mitRaster, legeRasterAn, baumumgebung,
+  WINTERURSACHEN, regionsmeldungen, mitRaster, legeRasterAn, baumumgebung, rehklassenFuer, wildParameter,
 } from './betrieb.js';
 
 /** Schadursachen mit Termin im Jahr, in der festen Reihenfolge der Terminziehung (ereignistermine). */
@@ -78,6 +78,13 @@ function aufarbeitungFuer(plan, id) {
   return !!a;
 }
 
+/** Ausmaß des Schadens aus dem Plan, ein Wert für alle Bestände oder je Bestand; ohne Angabe kein Feld. */
+function ausmassFuer(plan, id) {
+  const a = plan.schadausmass;
+  const wert = a && typeof a === 'object' ? a[id] : a;
+  return wert == null ? {} : { schadausmass: wert };
+}
+
 function gesamtG(baeume) {
   return baeume.reduce((s, b) => s + K.kreisflaeche(b.bhd) * b.n, 0);
 }
@@ -93,7 +100,7 @@ function summeVN(liste, F) {
 }
 
 /** Hiebe für das Wirtschaftsmodul, getrennt nach geschälten und ungeschälten Bäumen (sa-schaele-erloes). */
-function hiebeFuer(B, liste, { verfahren = null, schadholz = false, absatz = null, stockpreis = null } = {}) {
+function hiebeFuer(B, liste, { verfahren = null, schadholz = false, absatz = null, stockpreis = null, schadausmass = null } = {}) {
   if (!liste.length) return [];
   const wertverlust = W.PARAMETER.schaele.wertverlustAnteil;
   const teile = [liste.filter((b) => b.geschaelt == null), liste.filter((b) => b.geschaelt != null)];
@@ -106,6 +113,8 @@ function hiebeFuer(B, liste, { verfahren = null, schadholz = false, absatz = nul
     // Verzahnung 22.12.2026: Absatzweg je Hieb (Stockverkauf, Wirtschaftsmodul Stand 7); ohne Angabe wie bisher
     if (absatz) h.absatz = absatz;
     if (stockpreis != null) h.stockpreis = stockpreis;
+    // 23.12.2026: Ausmaß des Schadens für das Zusatzmodul Kalamität; ohne Angabe gilt dessen Vorgabe
+    if (schadausmass != null) h.schadausmass = schadausmass;
     out.push(h);
   });
   return out;
@@ -149,7 +158,12 @@ function gradDes(betrieb) {
 function regionsjahr(betrieb, s0, s1, witterungVorgabe) {
   const J = betrieb.jahr + 1;
   const grad = gradDes(betrieb);
-  const witterung = witterungVorgabe ?? E.erzeugeWitterung(J, grad, K.erzeugeZufall(s0));
+  let witterung = witterungVorgabe ?? E.erzeugeWitterung(J, grad, K.erzeugeZufall(s0));
+  // Käfergenerationen aus dem Tageswetter (optionen.kaeferTageswetter): eigener Strom, die Ziehungen bleiben gleich
+  if (betrieb.optionen?.kaeferTageswetter === true && !witterung.generationenJeStufe) {
+    annahme('sa-kaefer-tageswetter');
+    witterung = E.witterungMitTageswetter(witterung, () => K.erzeugeZufall(ableiten(s0, `tageswetter:${J}`)));
+  }
   return E.regionJahr(betrieb.region, witterung, betrieb.klimapfad ? grad : betrieb.grad, K.erzeugeZufall(s1));
 }
 
@@ -695,7 +709,7 @@ export function wachstum(betrieb, lauf) {
       : [];
     const schaden = LB.schaden;
     const schadholz = schaden.filter((x) => x.aufgearbeitet);
-    if (schadholz.length) LB.holz.push({ entnommen: schadholz, verfahren: plan.schadholzVerfahren ?? null, schadholz: true });
+    if (schadholz.length) LB.holz.push({ entnommen: schadholz, verfahren: plan.schadholzVerfahren ?? null, schadholz: true, ...ausmassFuer(plan, B.id) });
 
     // --- Herbst: Verbissbilanz des Bestands -------------------------------------------
     const g = W.verbissgutachten({ verbiss: verbissAmOrt(LB, b), verjuengung: b.verjuengung, schaele: lauf.schaele });
@@ -817,7 +831,7 @@ export function abschluss(betrieb, lauf) {
   }
 
   // --- Herbst: Jagdjahr ------------------------------------------------------------
-  const jagd = W.wildJahr(betrieb.revier, { abschuss: plan.abschuss, abschussGenossenschaft: plan.abschussGenossenschaft, praedation: plan.praedation ?? betrieb.praedation ?? undefined });
+  const jagd = W.wildJahr(betrieb.revier, { abschuss: plan.abschuss, abschussGenossenschaft: plan.abschussGenossenschaft, praedation: plan.praedation ?? betrieb.praedation ?? undefined, rehbestand: rehklassenFuer(betrieb) }, null, wildParameter(betrieb));
   let strecke = 0;
   let wildbretKg = 0;
   let streckeJe100 = 0;
@@ -898,7 +912,7 @@ export function abschluss(betrieb, lauf) {
     kasse: { anfang: kasseAnfang, einnahmen: ab.einnahmen.summe, ausgaben: ab.ausgaben.summe, ende: ab.kasse.ende },
     einnahmen: ab.einnahmen,
     ausgaben: ab.ausgaben,
-    hiebe: ab.hiebe.map((h, i) => ({ bestand: h.bestand, schadholz: hiebeListe[i].schadholz, geschaelt: hiebeListe[i].geschaelt, absatz: h.absatz, verkaufFm: h.mengen.verkauf, erloes: h.erloes.summe, erntekosten: h.erntekosten.summe })),
+    hiebe: ab.hiebe.map((h, i) => ({ bestand: h.bestand, schadholz: hiebeListe[i].schadholz, geschaelt: hiebeListe[i].geschaelt, absatz: h.absatz, verkaufFm: h.mengen.verkauf, erloes: h.erloes.summe, erntekosten: h.erntekosten.summe, ...(h.erntezeit ? { erntezeit: h.erntezeit } : {}) })),
     foerderung: ab.foerderung ? ab.foerderung.summe : 0,
     hinweise: ab.hinweise,
     meldungen,
@@ -906,7 +920,7 @@ export function abschluss(betrieb, lauf) {
     offenland,
     jagd: {
       jagdrecht: betrieb.revier.jagdrecht, strecke, streckeJe100ha: streckeJe100, wildbretKg,
-      dichte: lauf.dichte, arten: Object.fromEntries(Object.entries(jagd.arten).map(([a, x]) => [a, { strecke: x.strecke, abschuss: x.abschuss, abschussQuelle: x.abschussQuelle, dichteNachher: x.dichteNachher, praedationVerlust: x.praedationVerlust ?? 0 }])),
+      dichte: lauf.dichte, arten: Object.fromEntries(Object.entries(jagd.arten).map(([a, x]) => [a, { strecke: x.strecke, abschuss: x.abschuss, abschussQuelle: x.abschussQuelle, dichteNachher: x.dichteNachher, praedationVerlust: x.praedationVerlust ?? 0, ...(x.klassen ? { klassen: x.klassen } : {}) }])),
     },
     verbiss: { ...verbissBetrieb, jeBestand: gutachten.map((g) => ({ id: g.id, mischbaumartenProzent: g.mischbaumartenProzent, leittriebverbissProzent: g.leittriebverbissProzent })) },
     groessen,

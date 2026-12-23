@@ -970,3 +970,22 @@ Belegt (ohne Zaun zu mit Zaun):
 Höhenverlust und Entmischung der empfindlichen Arten liegen in den belegten Spannen, bei den Höhen eher am milden Ende. Über alle Arten bleibt das Modell milder, weil Buche und Fichte hier überwiegen und der Verlust der Buche zu klein ist. Mehrere Belege stammen aus Gebieten mit Rot- oder Gamswild. Es gibt auch Gegenbefunde: Auf einer Schweizer Sturmfläche mit viel Wild unterschied sich die Stückzahl nicht, und die zwölf Thüringer Zaunpaare des BioWild-Projekts zeigten keinen gesicherten Unterschied. Zwischen 12 und 34 Rehen ändert sich wenig, weil der Verbiss flach von der Dichte abhängt (`sa-verbiss-dichte-exponent`); das ist unverändert und unsicher.
 
 Neue Tests: Höhe und Dichte der Freifläche nach zehn Jahren, Zaunvergleich. `node --test simulation/betrieb/test/`: 69 Prüfungen, 69 bestanden.
+
+## 24. Zusatzmodule durchgereicht (23.12.2026)
+
+Der Betrieb reicht jetzt weiter, was die übrigen Module seit dem 23.12.2026 anbieten. Alles ist freiwillig.
+
+| Angabe | Wirkung |
+|---|---|
+| `plan.schadausmass` (Text oder je Bestand) | Ausmaß des Schadens für den Kostenzuschlag des Zusatzmoduls Kalamität |
+| Zusatzmodul Erntezeit angemeldet | `hiebe[].erntezeit` im Protokoll, keine Buchung |
+| `optionen.schwarzwildStand` | Zahlen von 2013 oder 2024 für das Jagdjahr und das Startrevier |
+| `optionen.rehklassen` mit `meldeRehbestandAn` | Rehwild in Altersklassen, `jagd.arten.reh.klassen` |
+| `optionen.kaeferTageswetter` | Käfergenerationen je Höhenstufe aus dem Tageswetter (`sa-kaefer-tageswetter`) |
+| `plan.witterung` mit `generationenJeStufe` | fertiges Witterungsjahr aus dem Tageswetter |
+
+**Ohne Angaben bitgleich.** Prüfsummen der Szenarien (20 Jahre, Startwerte 1 und 7) und eines Prüfbetriebs (12 Jahre, Startwerte 1 bis 3) vor und nach der Änderung sind gleich, 13 von 13.
+
+**Mit Angaben.** Die Erntezeit ändert keine Buchung. Der Zuschlag trifft nur Schadholz. Das Tageswetter ändert die Käfergenerationen; Sommertemperatur, Niederschlag und alle übrigen Ziehungen bleiben gleich, und die Vorschau der Region stimmt mit dem Jahr überein. Mit allen Schaltern laufen die Szenarien ohne Fehler; ihre Ergebnisse sind nicht neu gegen Vergleichswerte geprüft.
+
+`node --test simulation/betrieb/test/`: 75 Prüfungen, 75 bestanden (neu `test/zusatz.test.js`, 6).

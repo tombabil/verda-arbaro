@@ -65,6 +65,7 @@ Witterung, Großereignisse und die Zufallsfolgen der Ereignisse und des Kerns ko
   foerderantraege: [...],           // laufende Förderung (z. B. Hiebsruhe), Format des Wirtschaftsmoduls
   abschuss:    { reh, rot, … },     // Abschussvorgabe, nur bei Eigenjagd wirksam
   aufarbeitung: true | false | { <bestand>: bool },
+  schadausmass: 'bestand' | … | { <bestand>: … },   // Ausmaß eines Schadens für das Zusatzmodul Kalamität (Wirtschaftsmodul), freiwillig
 }
 ```
 
@@ -226,6 +227,11 @@ Betriebseinstellungen (`erzeugeBetrieb`):
 | `offenflaechen` | `[{ id, art, flaeche, standort, hoehenstufe?, brachejahre?, gehoelz?, kernStandort? }]`: Flächen des Geländemoduls |
 | `optionen.kalenderpruefung` | Standard `true`: Plan gegen den Arbeitskalender prüfen (nur Meldungen) |
 | `optionen.verjuengungsraster` | Standard aus; `true`: Verjüngung am Ort in Lücken und auf Freiflächen (nächster Abschnitt) |
+| `optionen.schwarzwildStand` | `2024` (Standard) oder `2013`: Zahlen des Schwarzwilds im Wildmodul (`sa-schwarz-stand`) |
+| `optionen.rehklassen` | Standard aus; `true`: Rehwild in Altersklassen, wenn das Zusatzmodul mit `meldeRehbestandAn` angemeldet ist |
+| `optionen.kaeferTageswetter` | Standard aus; `true`: Käfergenerationen je Höhenstufe aus dem Tageswetter, wenn das Zusatzmodul geladen ist (`sa-kaefer-tageswetter`) |
+
+Zusatzmodule: Ohne Anmeldung und ohne Schalter rechnet der Betrieb genau wie bisher. Ist im Wirtschaftsmodul das Zusatzmodul Erntezeit an, steht im Protokoll je Hieb `erntezeit` (Auskunft, keine Buchung); mit Kalamität kostet Schadholz den Zuschlag des Moduls, sein Ausmaß kommt aus `plan.schadausmass`. Mit Rehklassen führt `jagd.arten.reh` zusätzlich `klassen`. Ein Witterungsjahr aus dem Tageswetter lässt sich auch fertig übergeben (`plan.witterung` mit `generationenJeStufe`).
 
 Neue Planangaben (`jahr`): `eingriffe[].absatz` (`stockverkauf`) und `stockpreis`; Regeln `niederwaldhieb` und
 `mittelwaldhieb` (Stockausschlag im Protokoll unter `ausschlag`); `teilflaechen` (Kreis-, Femel-, Saumteil, mit
@@ -299,6 +305,7 @@ Alle neuen Größen stehen mit Begründung in `annahmen.json`; das Wirtschaftsmo
 - Verzahnung: `sa-zufall-abgeleitet`, `sa-mast-zufallsstrom`, `sa-aesungsindex-offenland`, `sa-spaetfrost-verjuengung`, `sa-teilflaeche-betrieb`.
 - Laufende Zeit: `sa-phasen` (Phasen des Jahres, Eingriff nach dem Winterwurf), `sa-ereignistermin` (Tag je Schadursache, gleichverteilt in der Phase).
 - Verjüngung am Ort: `sa-raster-betrieb`, `sa-raster-verbiss`.
+- Zusatzmodule: `sa-kaefer-tageswetter`.
 - Arbeitskalender: `sa-kalender-hoehenstufen`, `sa-kalender-normaljahr`, `sa-kalender-monatsende`, `sa-kalender-phasen`, `sa-kalender-wind-alle-arbeit`, `sa-kalender-pflanzen-nass`, `sa-kalender-leistung-interpolation`, `sa-kalender-verjuengungsnutzung`, `sa-kalender-natur-als-hinweis`, `sa-kalender-schwaermbeginn-frueh` (siehe Abschnitt Arbeitskalender).
 
 Szenariovorgaben (Mischungsanteile, Eingriffsjahre und -stärken, Abteilungsgröße) sind Spielerentscheidungen und stehen im jeweiligen Szenario unter `erlaeuterung`.
@@ -320,7 +327,7 @@ Szenariovorgaben (Mischungsanteile, Eingriffsjahre und -stärken, Abteilungsgrö
 ## Ausführen
 
 ```
-node --test simulation/betrieb/test/                  # Prüfläufe (rund 1,5 min)
+node --test simulation/betrieb/test/                  # Prüfläufe (rund 2,5 min)
 node simulation/betrieb/test/bericht.js               # Zeitreihen, Streuung, Laufzeit (einige Minuten)
 node simulation/betrieb/test/bericht.js --ergebnis ergebnis.json --gross
 ```

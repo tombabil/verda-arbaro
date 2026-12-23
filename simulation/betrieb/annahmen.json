@@ -283,5 +283,11 @@
     "begruendung": "Auf geräumten Käferflächen in reinen Rehwildgebieten war der Leittriebverbiss 1,4- bis 1,7-mal so hoch wie im Bestand daneben (Schwegmann u. a. 2026). In der Höhe zählt der Wildeinfluss der Sturmflächen nicht doppelt, weil der Höhenzuwachs mit Verbiss geeicht ist (Kern, sa-raster-hoehenzuwachs). Bei der Stückzahl bleibt eine kleine Doppelzählung: Der Verbiss senkt sie im Modell in zehn Jahren um 4 bis 8 %, weniger als der Standardfehler der Sturmflächen (17 %). Das Angebot kommt weiter aus dem Flächenmittel; wegen des kleinen Exponenten ändert das die Rate nur um wenige Prozent.",
     "ersetzen_durch": "Verbiss nach Lage (Rand, Freifläche, Deckung) aus Aufnahmen in Lücken und auf Schadflächen.",
     "status": "spielannahme"
+  },
+  {
+    "id": "sa-kaefer-tageswetter",
+    "regel": "Mit optionen.kaeferTageswetter: true kommt das Tageswetter eines Betriebsjahres aus einem eigenen Strom, abgeleitet aus dem Startwert der Witterung ('tageswetter:Jahr'). Es ergänzt das Witterungsjahr um die Käfergenerationen je Höhenstufe; alle übrigen Ziehungen bleiben gleich. Ein Witterungsjahr, das die Generationen schon trägt, bleibt unverändert.",
+    "begruendung": "Ein eigener Strom hält Läufe mit und ohne Schalter vergleichbar: gleiche Sommer, gleiche Stürme, nur der Käfer rechnet anders. Vorgabe ist aus, damit bestehende Läufe gleich bleiben.",
+    "status": "spielannahme"
   }
 ]

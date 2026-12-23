@@ -94,6 +94,27 @@ export function wz() {
   return wirtschaftsZahlen;
 }
 
+let rehbestandModul = null;
+/**
+ * Meldet das Zusatzmodul Altersklassen Rehwild an (REHKLASSEN aus wild/zusatz/rehbestand/index.js); null meldet ab. Es
+ * wirkt nur in Betrieben mit optionen.rehklassen: true. Ohne Anmeldung rechnet das Rehwild nach Geschlecht.
+ */
+export function meldeRehbestandAn(modul) {
+  rehbestandModul = modul ?? null;
+}
+
+/** Eingabe rehbestand des Jagdjahres: das angemeldete Zusatzmodul, wenn der Betrieb es eingeschaltet hat. */
+export const rehklassenFuer = (betrieb) => (betrieb.optionen?.rehklassen === true && rehbestandModul) || undefined;
+
+const wildsaetze = new Map();
+/** Parametersatz des Wildmoduls für den Schwarzwildstand des Betriebs (optionen.schwarzwildStand; ohne Angabe der Standard). */
+export function wildParameter(betrieb) {
+  const stand = betrieb.optionen?.schwarzwildStand;
+  if (stand == null) return W.PARAMETER;
+  if (!wildsaetze.has(stand)) wildsaetze.set(stand, W.erzeugeParameter({}, { schwarzwildStand: stand }));
+  return wildsaetze.get(stand);
+}
+
 /**
  * Erzeugt einen Betrieb aus Stammdaten.
  * @param {object} def { name, startjahr, grad, kasse, wuchsgebiet, zusammenhaengend_ha?, rotwildgebiet?, wild?,
@@ -131,7 +152,7 @@ export function erzeugeBetrieb(def, zufall) {
     zusammenhaengend_ha: def.zusammenhaengend_ha ?? flaeche + offenHa,
     rotwildgebiet: def.rotwildgebiet ?? null,
     ...wildDef,
-  });
+  }, wildParameter(def));
   const vorjahr = start - 1;
   const geschichte = annahme('sa-region-start') === 'geschichte' && vorjahr >= 1995 && vorjahr <= E.REIHE_JAHRE[1];
   const region = geschichte ? E.regionAusGeschichte(vorjahr).region : E.regionStart(start);
@@ -263,7 +284,9 @@ export function schadholzPreisfaktor(art) {
  *   nonneBekaempfung: true | { bestand: bool }
  *   massnahmen: weitere Maßnahmen des Wirtschaftsmoduls (z. B. kulturpflege), foerderantraege: [...]
  *   abschuss: { reh, rot, … } (nur Eigenjagd), praedation?: { wolf, luchs } (sonst Betriebseinstellung)
- *   aufarbeitung: true | false | { bestand: bool }, schadholzVerfahren?, witterung? (vorgegebenes Witterungsjahr)
+ *   aufarbeitung: true | false | { bestand: bool }, schadholzVerfahren?, witterung? (vorgegebenes Witterungsjahr,
+ *     auch mit generationenJeStufe aus witterungMitTageswetter)
+ *   schadausmass: Ausmaß des Schadens (Text oder { bestand: Text }) für das Zusatzmodul Kalamität
  * @param {() => number} zufall
  * @returns {object} Jahresprotokoll
  */
