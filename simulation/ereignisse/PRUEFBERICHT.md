@@ -1338,6 +1338,8 @@ Frosttage 89 → 60, heiße Tage 6,3 → 15,4, Schneetage 30 → 12.
 
 ### 12.3 Käfer mit Generationen aus Tageswetter (wahlweise)
 
+(Überholt durch 13.1; hier der Stand 6.)
+
 Generationen je Höhenstufe 1995–2026 aus Tageswerten (Erfurt-Weimar, Schleiz, Neuhaus), Mittel über schattige bis
 besonnte Lagen; Ziele, Gewichte und Verfahren der Eichung unverändert.
 
@@ -1391,3 +1393,163 @@ Schneedecke ja/nein November–März 2006–2020 richtig: Artern 94 %, Erfurt-We
 ### 12.6 Rechenzeit je Jahr
 
 Tageswetter einer Region 4 ms, Brandwetter 1 ms, Schnee und Wasserbilanz unter 1 ms, Käferweg mit drei Regionen 17 ms.
+
+## 13. Stand 7 (2026-12-23): Käfer mit Luftweg neu geeicht, Zahl der Brände aus dem Brandwetter
+
+Beide Wege sind wahlweise. Ohne die Felder `generationenJeStufe` und `braendeJe1000Ha` im Witterungsjahr rechnet das
+Modul bitgleich wie zuvor.
+
+### 13.1 Käfer: Rinde so warm wie die Luft
+
+**Änderung.** Bisher Mittel über schattige bis voll besonnte Rinde, jetzt Rinde = Luft in vier Lagen (±1,5 K). Der Weg ist
+nach dem Beleg gewählt (Baier u. a. 2007, S. 181: im geschlossenen Bestand Rinde etwa wie Luft), nicht nach dem Fehler.
+
+| Generationen | planar-kollin | submontan | montan |
+|---|---|---|---|
+| 2003 | 2,00 | 2,21 | 1,72 |
+| 2018 | 2,50 | 2,48 | 1,85 |
+| 2019 | 2,00 | 1,98 | 1,60 |
+| 2021 | 1,91 | 1,79 | 1,25 |
+| 2022 | 2,00 | 2,24 | 1,75 |
+| 2024 | 2,00 | 2,00 | 1,63 |
+| 2025 | 1,98 | 1,94 | 1,49 |
+| 2026 | 2,00 | 2,25 | 1,79 |
+
+Dritte Generation: 2018 im Hügel- und Bergland, 2021, 2024 und 2025 nirgends. Der frühere Weg ergab sie fast jedes Jahr.
+Verfehlt: Gemeldet war 2018 eine dritte Generation fast überall, gerechnet bleibt die Kammlage bei 1,85. Die amtlichen
+Angaben je Station sind selbst Modellrechnungen und taugen nur als Vergleich, nicht als Beobachtung.
+
+**Eichung.** Vor der Rechnung festgelegt: κ fest auf 1,42, dazu fünf Bedingungen für „robust besser“. Nach Sicht der ersten
+Ergebnisse kam eine zweite Schranke dazu: höchstens 12 Nachkommen-Weibchen je Weibchen und Generation
+(`buchdrucker-netto-reproduktion-25c`). Ohne sie lief der Wert auf 25.
+
+| | Sommertemperatur | Stand 6 | Stand 7 |
+|---|---|---|---|
+| Fehler an den Eichjahren | 10,18 | 11,46 | 10,53 |
+| H0, r0, rS, rg | 52,2 / 0,076 / 0,54 / 4,2 | 62,2 / 0 / 0,34 / 9,3 | 57,9 / 0 / 0,75 / 12 (Schranke) |
+| λ, m, ω, rD, κ | 0,73 / 1 / 0,33 / 21,4 / 1,42 | 0,57 / 0 / 0,04 / 13,9 / 119 | 0,60 / 0,91 / 0,50 / 26,1 / 1,42 (fest) |
+| Überleben 2017 → 2025 (Band 0,35–0,40) | 0,347 | 0,374 | 0,404 |
+
+Das Überleben liegt mit 0,404 knapp über der Obergrenze des Bandes (0,399).
+
+Fehler an den Eichjahren je nach κ (Vermehrung höchstens 12):
+
+| κ | 0,7 | 1 | 1,42 | 2,5 | 4 | 10 | frei |
+|---|---|---|---|---|---|---|---|
+| Sommertemperatur | 10,53 | 10,25 | 10,17 | 10,29 | 10,41 | 10,50 | 10,18 (κ 1,46) |
+| Rinde = Luft | 13,53 | 11,35 | 10,53 | 9,06 | 8,10 | 7,35 | 6,96 (κ rund 900) |
+
+Der kleine Fehler 7,0 entsteht also nur, wenn die Klumpung zwischen den Beständen wegfällt. Der frühere gemischte Weg
+kommt mit festem κ auf 16,55.
+
+**Güte außerhalb der Eichjahre.** Jeweils ohne die genannten Jahre geeicht, Fehler nur an diesen Jahren:
+
+| Zurückgehalten | Sommertemperatur, κ fest | Luft, κ fest, Vermehrung ≤ 12 | Luft, κ fest, Vermehrung ≤ 30 | Sommertemperatur, κ frei | Luft, κ frei |
+|---|---|---|---|---|---|
+| 25 Einzeljahre, Summe | 16,37 | 14,56 | 13,62 | 23,66 | 12,24 |
+| 8 Blöcke, Summe | 37,66 | 17,76 | 16,59 | 45,18 | 20,20 |
+| ab 2020 | 10,31 | 5,57 | 148,05 | 18,41 | 9,13 |
+| ab 2022 | 9,82 | 6,20 | 6,20 | 13,81 | 10,85 |
+| ab 2023 | 10,46 | 6,09 | 6,09 | 15,14 | 11,48 |
+
+Bewertung nach den vorher festgelegten Bedingungen:
+
+| Bedingung | Vermehrung ≤ 30 (wie festgelegt) | Vermehrung ≤ 12 (nachträglich) |
+|---|---|---|
+| a) Fehler an den Eichjahren kleiner | ja (9,74 gegen 10,17) | nein (10,53 gegen 10,17) |
+| b) Einzeljahre kleiner | ja, in 12 von 25 Jahren besser | ja, in 15 von 25 Jahren besser |
+| c) Blöcke kleiner | ja, 5 von 8 | ja, 5 von 8 |
+| d) vorwärts mindestens zwei von drei | ja, aber ab 2020 völlig verfehlt | ja, drei von drei |
+| e) Vorteil bleibt ohne den günstigsten Fall | ja | ja |
+
+**Urteil.** Der neue Weg ist kein bloßer Gewinn an der Eichreihe: Mit festem κ liegt sein Vorteil gerade außerhalb. Gesichert
+ist er trotzdem nicht. Die ursprüngliche Festlegung ist dem Buchstaben nach erfüllt, liefert aber eine unbrauchbare
+Vorhersage ab 2020. Mit der nachträglichen Schranke fehlt Bedingung a. Zwei Drittel des Vorteils bei den Blöcken stammen
+aus 2010–2013, der Vorteil vorwärts fast ganz aus 2025 und 2026. Ohne die zwei günstigsten Einzeljahre
+schrumpft er dort auf 0,04. In 34 von 37 Eichungen liegt die Vermehrung an der Schranke, r0 ist immer null.
+
+Befall in Mio. Efm:
+
+| Jahr | beobachtet | Sommertemperatur | Stand 6 | Stand 7 |
+|---|---|---|---|---|
+| 2018 | 0,80 | 0,66 | 1,26 | 0,80 |
+| 2019 | 2,30 | 3,17 | 3,07 | 3,56 |
+| 2020 | 3,61 | 5,04 | 4,60 | 4,90 |
+| 2021 | 3,51 | 3,82 | 4,48 | 4,17 |
+| 2022 | 3,85 | 5,13 | 8,91 | 5,26 |
+| 2023 | 5,90 | 4,69 | 4,74 | 4,82 |
+| 2024 | 3,40 | 2,28 | 2,71 | 2,09 |
+| 2025 | 0,53 | 0,53 | – | 0,58 |
+| 2026 | 0,06 | 0,21 | – | 0,25 |
+
+2025 und 2026 sind auf das Jahr hochgerechnet. 2022 ist nicht mehr 2,3-fach, sondern 1,4-fach zu hoch.
+
+**Bestände 2018–2025** (400 gleiche Fichtenbestände je Höhenstufe, Anteil ganz gefallen / weniger als die Hälfte verloren):
+
+| | planar-kollin | submontan | montan |
+|---|---|---|---|
+| Sommertemperatur | 0,69 / 0,09 | 0,21 / 0,23 | 0,01 / 0,62 |
+| Stand 7 | 0,29 / 0,18 | 0,34 / 0,17 | 0,00 / 0,86 |
+
+Die Klumpung bleibt. Der Schaden rückt vom Tiefland ins Hügelland.
+
+**Lange Läufe** (12 Läufe je 50 Jahre ab 2027, Anteil der Jahre mit mindestens 0,2 % Befall / mittlerer Befall in Mio. Efm):
+
+| | Sommertemperatur | Stand 7 | Jahre mit mehr als 2,3 Generationen, submontan |
+|---|---|---|---|
+| Realistisch | 0,33 / 0,036 | 0,26 / 0,037 | 2,2 % → 0,8 % |
+| Realistisch, Pfad „mittel“ | 0,54 / 0,096 | 0,49 / 0,094 | 12,5 % → 3,7 % |
+| Realistisch, Pfad „stark“ | 0,66 / 0,250 | 0,62 / 0,249 | 29,5 % → 16,2 % |
+| Klimakrise, Pfad „stark“ | 0,87 / 0,173 | 0,85 / 0,216 | 43,8 % → 29,8 % |
+
+Im Klima „Realistisch“ kommt eine neue Welle in 7 statt 11 von 12 Läufen. Das erzeugte Tageswetter trifft die Generationen im
+Mittel (submontan 1,86 gegen 1,88 gemessen), dämpft aber Extremjahre (2018: 2,04 statt 2,48).
+
+**Vorgabe bleibt aus.** Wieder prüfen, wenn der besonnte Anteil belegt ist oder der Generator Extremjahre besser trifft.
+
+**Berichtigt am Werkzeug:** Lag H0 an der Obergrenze, schob das Runden den Wert knapp darüber, und jede Prüfung ergab den
+Strafwert statt eines Fehlers. `kalibrierung.json` ist davon nicht berührt.
+
+### 13.2 Zahl der Brände aus dem Brandwetter
+
+**Weg.** Brände je Gefahrenstufe und Tag aus 216 Einzelbränden 2015–2022, getrennt für Ostthüringen und das übrige Land.
+Ein Faktor von 1,23 gleicht das Mittel der Sommer 2010–2025 ab: 31,2 Brände je Jahr, wie beobachtet und wie im
+Jahresmodell. Die Zahl ersetzt die des Jahresmodells, Dürrejahre zählen also nicht doppelt.
+
+| Sommer 2010–2025 | Zusammenhang mit der beobachteten Zahl (r) | mittlere Abweichung | größtes Jahr (beobachtet 72) |
+|---|---|---|---|
+| Jahresmodell (Hitze-Trocken-Index) | 0,68 | 12,3 | 85 |
+| Brandwetter, erzeugtes Tageswetter | 0,62 | 11,5 | 65 |
+| Brandwetter, gemessenes Tageswetter | 0,81 | 9,0 | 60 |
+
+Mit gemessenem Wetter ist der Weg besser, mit dem erzeugten Tageswetter des Spiels nicht. Sein Nutzen im Spiel ist die
+Stimmigkeit: Es brennt häufiger, wenn die Anzeige Gefahr zeigt, auch im Frühjahr, und im Bergland öfter.
+
+**Extremjahre werden unterschätzt:** 2022 beobachtet 72, Brandwetter 55, Jahresmodell 76. Umgekehrt 2018: beobachtet 43,
+Brandwetter 65, Jahresmodell 85. Ruhige Jahre liegen zu hoch (2013: 35 statt 9).
+
+| Brände je 1.000 ha und Jahr | Jahresmodell | Brandwetter | Brandfläche in % je Jahr |
+|---|---|---|---|
+| Lehrjahre | 0,037 | 0,053 | 0,0004 → 0,0006 |
+| Realistisch | 0,043 | 0,056 | 0,0012 → 0,0011 |
+| Realistisch, Pfad „mittel“, 2085 | 0,058 | 0,069 | 0,0022 → 0,0020 |
+| Realistisch, Pfad „stark“, 2085 | 0,089 | 0,075 | 0,0050 → 0,0039 |
+| Klimakrise, 2085 | 0,122 | 0,081 | 0,0101 → 0,0066 |
+
+Das Mittel ist nur für 2010–2025 gleich. Im langjährigen Klima „Realistisch“ brennt es 29 % öfter, im heißen
+Klima seltener. Die Fläche je Brand bleibt beim Jahresmodell; die Gesamtfläche 2010–2025 sinkt von 0,0025 auf 0,0020 % je
+Jahr, weil weniger Brände in die Extremjahre fallen.
+
+**Bergland als eigene Region.** Rückschluss aus Daten, keine amtliche Karte: Mit den Ostthüringer Stufengrenzen hat das Bergland
+23,5 Tage ab Stufe 4 statt 7,0; der DWD nennt für Schleiz 25,7. Dort brennt es 2,4-mal so oft wie im Jahresmodell. Ein Teil davon
+kann der höhere Nadelholzanteil sein, den das Modell für Nadelbestände schon einrechnet; er ist je Region nicht belegt.
+
+### 13.3 Rechenzeit je Jahr
+
+Median aus 40 Jahren auf einem stark belasteten Rechner: Käferweg 15 ms, Brandweg 16 ms, beide nacheinander 32 ms, beide mit gemeinsamem
+Tageswetter (`o.tage`, vier Regionen) 23 ms.
+
+### 13.4 Prüfungen
+
+`test/brandzahl.test.js` (Mittel wie Jahresmodell, ersetzt statt addiert, Rückfall, Reproduzierbarkeit) und
+`test/kaefertageswetter.test.js` (Rechenweg, Schranken, dritte Generationen, Klumpung, Reproduzierbarkeit).

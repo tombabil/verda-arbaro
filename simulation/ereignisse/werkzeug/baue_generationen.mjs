@@ -51,7 +51,7 @@ function reihe(ordner, S) {
 const ordner = process.argv.slice(2).filter((a) => !a.startsWith('--'));
 if (ordner.length < 2) { console.error('Ordner der historischen und der laufenden Tageswerte angeben'); process.exit(2); }
 const aus = {
-  _hinweis: 'Erzeugt von werkzeug/baue_generationen.mjs; nicht von Hand ändern. Wirksame Generationen des Buchdruckers je Höhenstufe (fertige + Anteil der begonnenen), Mittel über schattige bis besonnte Lagen (Spielannahme kaefer-tageswetter-rinde).',
+  _hinweis: 'Erzeugt von werkzeug/baue_generationen.mjs; nicht von Hand ändern. Wirksame Generationen des Buchdruckers je Höhenstufe (fertige + Anteil der begonnenen), Mittel über kühlere bis wärmere Lagen, Rinde so warm wie die Luft (Spielannahme kaefer-tageswetter-rinde).',
   _quelle: 'Datenbasis: Deutscher Wetterdienst, Climate Data Center, Tägliche Stationsbeobachtungen (KL) v24.3 und laufende Werte 2026, eigene Auswertung', _lizenz: 'CC BY 4.0',
   stationen: {}, generationen: {}, befallsbeginn: {},
 };

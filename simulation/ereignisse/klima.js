@@ -7,7 +7,8 @@
 //   { jahr, niederschlagSommer /* mm, Juni–August, Flächenmittel Thüringen */,
 //     temperaturSommer /* °C, Juni–August */, hti? /* Hitze-Trocken-Index, wird sonst berechnet */,
 //     gradtage? /* Wärmesumme des Tagesmittels über 8,3 °C ab 1. April, für PHENIPS */,
-//     generationenJeStufe? /* fertig gerechnete Generationen je Höhenstufe aus Tageswetter (tageswetter.js) */ }
+//     generationenJeStufe? /* fertig gerechnete Generationen je Höhenstufe aus Tageswetter (tageswetter.js) */,
+//     braendeJe1000Ha? /* Zahl der Brände je Höhenstufe aus dem Brandwetter (brandzahl.js) */ }
 // Wer nur einen Trockenheitsindex hat, übergibt { jahr, hti } (Sommertemperatur dann = Mittel 1991–2020).
 
 import { reihe, wert, annahme } from './kennzahlen.js';

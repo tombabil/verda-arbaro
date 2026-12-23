@@ -22,8 +22,9 @@ Lizenz: Code AGPL-3.0-only, Daten (`*.json`) CC BY-SA 4.0.
 | `klimapfade.js` | Klimapfade „keiner“, „schwach“, „mittel“, „stark“ (Stand 5) |
 | `phaenologie.js` | Buchdrucker-Phänologie aus Tageswerten: Schwärmen, Befall, Generationen, Winterruhe (Stand 5, berichtigt Stand 6) |
 | `tageswetter.js` | Tageswetter je Region und Jahr, passend zum Witterungsjahr (Stand 6, braucht `zusatz/tageswetter-dwd/`) |
-| `kaeferTageswetter.js` | Generationen je Höhenstufe aus dem Tageswetter (Stand 6) |
-| `brandwetter.js` | Feuerwetterindex (FWI) und Gefahrenstufe 1–5 je Tag (Stand 6) |
+| `kaeferTageswetter.js` | Generationen je Höhenstufe aus dem Tageswetter (Stand 6, Rinde = Luft seit Stand 7) |
+| `brandwetter.js` | Feuerwetterindex (FWI) und Gefahrenstufe 1–5 je Tag (Stand 6), eigene Grenzen für Ostthüringen (Stand 7) |
+| `brandzahl.js` | wahlweise: Zahl der Brände aus den Gefahrenstufen des Jahres (Stand 7) |
 | `schnee.js` | Schneedecke je Tag und Höhenlage (Stand 6) |
 | `wasserbilanz.js` | Verdunstung und klimatische Wasserbilanz je Tag, Anschluss für Bodenfeuchte (Stand 6) |
 | `formeln.json` | Festwerte der nachgebauten Gleichungen mit Quelle |
@@ -45,7 +46,9 @@ Lizenz: Code AGPL-3.0-only, Daten (`*.json`) CC BY-SA 4.0.
 | `werkzeug/baue_kennzahlen.mjs` | erzeugt `kennzahlen.json` (`--pruefen`: nur prüfen) |
 | `kalibrierung-wetter.json` | **erzeugt**: Stufengrenzen des FWI, Schneeverfahren |
 | `kalibrierung-tageswetter.json` | **erzeugt**: Käfersatz für Generationen aus Tageswetter |
-| `werkzeug/kalibriere.mjs` | erzeugt `kalibrierung.json`, mit `--tageswetter` `kalibrierung-tageswetter.json` (`--pruefen`: nur prüfen) |
+| `kalibrierung-brandwetter.json` | **erzeugt**: Niveau der Brandzahl aus dem Brandwetter |
+| `werkzeug/kalibriere.mjs` | erzeugt `kalibrierung.json`, mit `--tageswetter` `kalibrierung-tageswetter.json`, mit `--brandwetter` `kalibrierung-brandwetter.json` (`--pruefen`: nur prüfen) |
+| `werkzeug/pruefe_kaefer_tageswetter.mjs` | Käferwege im Vergleich mit zurückgehaltenen Jahren (schreibt nichts) |
 | `werkzeug/baue_tageswetter.mjs`, `baue_generationen.mjs`, `eiche_wetter.mjs`, `pruefe_tageswetter.mjs`, `dwd_lesen.mjs` | Auswertung von DWD-Tageswerten (Rohdaten nicht im Repository) |
 | `test/` | Prüfungen: `node --test simulation/ereignisse/test/` |
 | `FEHLENDE-PARAMETER.md` | fehlende Belege |
@@ -429,6 +432,23 @@ P(Brand im Bestand) = 1 − exp(−n·F/1000·w)    w = Σ Grundflächenanteil �
 - Die Brandfläche ist exponentialverteilt, höchstens 82,5 ha (`waldbrand-einzelbrand-max-th`) und höchstens
   der Bestand. In ihr gilt Vollschaden.
 
+**Zahl der Brände aus dem Brandwetter** (Stand 7, wahlweise, Vorgabe aus; `brandzahl.js`):
+
+```
+n = f · Σ_Tage r(Stufe)        Brände je 1.000 ha und Jahr, je Höhenstufe
+```
+
+- r sind Brände je Million Hektar und Tag bei Gefahrenstufe 1–5, aus 216 Thüringer Einzelbränden 2015–2022
+  (`wbg-brandrate-*`, `brandzahl-raten`). Das Bergland rechnet mit den Raten und Stufengrenzen Ostthüringens.
+- f = 1,23 (`kalibrierung-brandwetter.json`) gleicht das Landesmittel der Sommer 2010–2025 auf 0,056 Brände/1.000 ha ab,
+  denselben Wert wie im Jahresmodell.
+- Die Zahl **ersetzt** n aus dem HTI. Sie kommt nicht dazu, denn das Tageswetter trägt den Dürresommer schon in sich.
+- Die Fläche je Brand bleibt A = cA·exp(βA·HTI): Sie folgt der Gefahrenstufe nicht.
+- Schalter ist das Feld `braendeJe1000Ha` im Witterungsjahr (`witterungMitBrandwetter`).
+- Grenzen: Extremjahre werden unterschätzt (2022: 55 statt 72 Brände), ruhige überschätzt. Über das ganze Klima
+  „Realistisch“ liegt die Zahl 29 % über dem Jahresmodell, im Pfad „stark“ um 2085 16 % darunter. Im Bergland brennt es
+  rund 2,4-mal so oft wie im Jahresmodell, das keine Regionen kennt. PRUEFBERICHT.md, Abschnitt 13.2.
+
 ## Schnee-/Eisbruch
 
 - **Grundlast**: 0,017–0,024 m³/(ha·a) (`rn-schnee-je-ha-holzboden-2024-2025-th`) ÷ 325, verteilt nach
@@ -494,8 +514,7 @@ Seit Stand 6 gibt es einen Tageswetter-Generator (nächster Abschnitt). Die Schn
    schwerem Nassschnee im November/Dezember in der Schneelage, `{ schadholzMioFm }` für `o.mittelsturm` bei
    Böen ab 25 m/s. Die Zuordnung Tagesklasse → Landesereignis ist nicht belegt; sie muss am Generator so geeicht
    werden, dass die Jahreshäufigkeiten der Kennzahlen (0,025, 0,05, 0,35 je Jahr) erhalten bleiben.
-   Waldbrand: statt `brandRaten(hti)` künftig Brandtage aus der WBI-Stufe; dazu fehlt noch die Umrechnung
-   Brandtage → Brände (Wissensbasis: Vorschlag, Annahme).
+   Waldbrand: seit Stand 7 wahlweise Brandzahl aus den Gefahrenstufen (`witterungMitBrandwetter`).
 
 ## Tageswetter, Brandwetter, Schnee, Wasserbilanz (Stand 6)
 
@@ -503,14 +522,15 @@ Alles hier ist wahlweise. Ohne den Import des Zusatzmoduls und ohne die Aufrufe 
 
 ```js
 import '…/simulation/ereignisse/zusatz/tageswetter-dwd/index.js';           // Schalter
-import { tageswetter, brandwetter, schneedecke, wasserbilanz, witterungMitTageswetter } from '…/simulation/ereignisse/index.js';
+import { tageswetter, brandwetter, schneedecke, wasserbilanz, witterungMitTageswetter, witterungMitBrandwetter } from '…/simulation/ereignisse/index.js';
 
 const strom = () => erzeugeZufall(startwert + jahr);                        // eigener Strom, nie der des Spiels
 const tage = tageswetter(jahr, 'huegelland', strom(), { witterung, ereignisse: { grosssturm, mittelsturm, grossschnee }, zustand });
-const brand = brandwetter(tage);                                            // [{ tag, …, fwi, stufe }]
+const brand = brandwetter(tage, { region: 'huegelland' });                  // [{ tag, …, fwi, stufe }]
 const schnee = schneedecke(tage, 700, { bezugshoehe_m: 317 });              // cm je Tag in 700 m Höhe
 const bilanz = wasserbilanz(tage, 317);                                     // et0, bilanz, summe, defizit je Tag
-const w = witterungMitTageswetter(witterung, strom);                        // Käfer: generationenJeStufe
+let w = witterungMitTageswetter(witterung, strom);                          // Käfer: generationenJeStufe
+w = witterungMitBrandwetter(w, strom);                                      // Waldbrand: braendeJe1000Ha
 ```
 
 - **Regionen:** `becken`, `huegelland`, `bergland`, `kammlage`. Mit gleichem Startwert haben alle dieselbe Wetterlage.
@@ -526,18 +546,21 @@ const w = witterungMitTageswetter(witterung, strom);                        // K
 | Dürre- und Hitzesommer | `erzeugeWitterung` (zieht ein Witterungsjahr) | Juni–August wird so verschoben, dass Mitteltemperatur und Niederschlag genau dem Witterungsjahr entsprechen; davor und danach klingt die Verschiebung über 31 Tage ab |
 | Klimapfad | `klimaDelta` des Witterungsjahrs | ganzes Jahr um die Temperaturänderung verschoben, Tiefstwerte im Winter um 67,5 % davon |
 | Großsturm, mittelstarker Sturm, schwerer Nassschnee | Jahreswurf in `regionJahr` | erzeugt solche Tage nie selbst (Böen und Schneemengen gedeckelt); gezogene Ereignisse übergibst du in `ereignisse`, dann steht der Tag im Wetter |
-| Waldbrand | `brandRaten(hti)` | liefert nur Gefahrenstufe und mit `brandtag()` ein Datum; die Zahl der Brände bleibt beim Jahresmodell |
+| Waldbrand | `brandRaten(hti)` | liefert Gefahrenstufe und mit `brandtag()` ein Datum; nur mit `witterungMitBrandwetter` ersetzt es die Zahl der Brände. Die Fläche je Brand bleibt immer beim Jahresmodell |
 | Buchdrucker | Sommertemperatur | nur mit `witterungMitTageswetter` die Generationen je Höhenstufe |
 
 **Käfer mit Tageswetter:** `generationenJeStufe` wählt den eigenen Käfersatz `kalibrierung-tageswetter.json`. Er ist
-**nicht besser** als der bisherige (Fehler 11,46 gegen 10,18) und verändert das Verhalten der Bestände: κ steigt von
-1,4 auf 119, die Klumpung zwischen den Beständen verschwindet fast. Darum als Versuch behandeln
-(PRUEFBERICHT.md, Abschnitt 12.3).
+an den Eichjahren etwas schlechter als der bisherige (Fehler 10,53 gegen 10,18), sagt zurückgehaltene Jahre aber eher
+besser voraus. Dieser Vorteil hängt an wenigen Jahren und gilt nicht als gesichert. Seit Stand 7 ist die Rinde so warm
+wie die Luft, κ steht fest auf 1,42, und die Vermehrung je Generation ist auf den Laborwert 12 begrenzt. Vorgabe bleibt
+aus (PRUEFBERICHT.md, Abschnitt 13.1). Prüfung außerhalb der Eichjahre: `werkzeug/pruefe_kaefer_tageswetter.mjs`.
 
 **Brandwetter:** FWI nach Van Wagner und Pickett (1985), Saison Tag 60 bis 304, null bei Schneedecke. Eingang sind
 Höchsttemperatur, daraus geschätzte Mittagsfeuchte und Tageswind. Die Stufengrenzen 6,1 / 13 / 27,4 / 48,3 sind an
-den nachberechneten Gefahrenstufen des DWD geeicht (gerade Jahre 1991–2025, vier Stationen). Es ist nicht der amtliche
-Waldbrandgefahrenindex.
+den nachberechneten Gefahrenstufen des DWD geeicht (gerade Jahre 1991–2025, vier Stationen). Für das Bergland gelten mit
+`{ region: 'bergland' }` die Grenzen 7,0 / 11,5 / 19,3 / 31,8 (`wbg-fwi-grenze-stufe*-ost`): Schleiz liegt in einer eigenen
+Ostthüringer Gefährdungsregion. Das ist aus Daten erschlossen, eine amtliche Karte fehlt. Ohne `region` rechnet
+`brandwetter()` wie bisher. Es ist nicht der amtliche Waldbrandgefahrenindex.
 
 **Schnee:** Tagesgradverfahren; `hoehe_m` verschiebt die Temperatur mit dem Höhengradienten `tageswetter-hoehengradient`.
 

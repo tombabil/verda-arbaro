@@ -6,10 +6,11 @@
 // Die Gefahrenstufen 1–5 sind an den Waldbrandgefahrenindex des DWD angepasst (kalibrierung-wetter.json). Er ist ein
 // eigenes, aufwendigeres Modell; die Stufe hier ist eine Schätzung, keine amtliche Stufe.
 //
-// Das Jahresmodell der Brände (brand.js) bleibt unverändert: Zahl und Fläche der Brände kommen weiter aus dem
-// Hitze-Trocken-Index und sind an der Thüringer Statistik geeicht. brandtag() legt nur den Kalendertag fest.
+// Zahl der Brände: In der Vorgabe kommt sie aus dem Hitze-Trocken-Index (brand.js). Mit witterungMitBrandwetter()
+// (brandzahl.js) ersetzt die Summe der Gefahrentage diese Zahl; die Fläche je Brand bleibt beim Jahresmodell.
+// brandtag() legt nur den Kalendertag fest.
 
-import { formel, annahme } from './kennzahlen.js';
+import { formel, annahme, wert } from './kennzahlen.js';
 import { mittagsfeuchte } from './wasserbilanz.js';
 import KW from './kalibrierung-wetter.json' with { type: 'json' };
 
@@ -82,6 +83,25 @@ export function feuerindex(F, P, D, W) {
   return { isi, bui, fwi, dsr: f.dsr[0] * fwi ** f.dsr[1] };
 }
 
+/**
+ * Untergrenzen des FWI für die Stufen 2–5 einer Wetterregion. Das Bergland (Schleiz) liegt in Ostthüringen; dort
+ * vergibt der DWD dieselbe Stufe schon bei niedrigerem FWI. Diese eigene Gefährdungsregion ist aus den Tagesstufen
+ * erschlossen, keine amtliche Karte (Spielannahme brandwetter-gefaehrdungsregion).
+ * @param {string|null} [region] 'becken' | 'huegelland' | 'bergland' | 'kammlage'; ohne Angabe gelten die Grenzen des
+ *   übrigen Landes
+ */
+export function stufengrenzen(region = null) {
+  return gefaehrdungsregion(region) === 'ost' ? [2, 3, 4, 5].map((s) => wert(`wbg-fwi-grenze-stufe${s}-ost`)) : KW.brandwetter.schwellen;
+}
+
+/** Gefährdungsregion einer Wetterregion: 'ost' oder 'uebrig'. */
+export function gefaehrdungsregion(region = null) {
+  if (region == null) return 'uebrig';
+  const g = annahme('brandwetter-gefaehrdungsregion')[region];
+  if (!g) throw new Error(`unbekannte Wetterregion: ${region}`);
+  return g;
+}
+
 /** Gefahrenstufe 1–5 zu einem FWI (Schwellen aus kalibrierung-wetter.json). */
 export function gefahrenstufe(fwi, schwellen = KW.brandwetter.schwellen) {
   let s = 1;
@@ -92,10 +112,13 @@ export function gefahrenstufe(fwi, schwellen = KW.brandwetter.schwellen) {
 /**
  * Brandwetter eines Jahres.
  * @param {Array<object>} tage Tageswetter eines Jahres { tag, monat, tmittel, tmax, feuchte, wind, niederschlag, schnee? }
+ * @param {{ region?: string }} [o] Wetterregion der Tage; wählt die Stufengrenzen (stufengrenzen). Ohne Angabe wie
+ *   bisher die Grenzen des übrigen Landes, auch für das Bergland
  * @returns {Array<{ tag, fwi, stufe, ffmc, dmc, dc, isi, bui }>} außerhalb der Saison (März–Oktober) und bei
  *   Schneedecke FWI 0 und Stufe 1
  */
-export function brandwetter(tage) {
+export function brandwetter(tage, o = {}) {
+  const grenzen = stufengrenzen(o.region);
   const [von, bis] = annahme('brandwetter-saison');
   const start = formel('fwi-start');
   let k = { ...start };
@@ -109,7 +132,7 @@ export function brandwetter(tage) {
     const r = d.niederschlag;
     k = { ffmc: ffmc(d.tmax, H, W, r, k.ffmc), dmc: dmc(d.tmax, H, r, d.monat, k.dmc), dc: dc(d.tmax, r, d.monat, k.dc) };
     const { isi, bui, fwi } = feuerindex(k.ffmc, k.dmc, k.dc, W);
-    return { tag: d.tag, fwi, stufe: gefahrenstufe(fwi), ...k, isi, bui };
+    return { tag: d.tag, fwi, stufe: gefahrenstufe(fwi, grenzen), ...k, isi, bui };
   });
 }
 

@@ -21,9 +21,9 @@ Verweis im Code und löscht die Annahme.
 
 | Größe | Bedarf | Überbrückung |
 |---|---|---|
-| Mischung schattiger und besonnter Fichten je Höhenstufe | Generationen aus Tageswetter | Stand 6: Rindentemperatur nach Baier u. a. 2007 umgesetzt; Mittel über drei Einstrahlungsanteile und vier Temperaturabstände gesetzt (`kaefer-tageswetter-rinde`) |
+| Mischung schattiger und besonnter Fichten je Höhenstufe | Generationen aus Tageswetter | Stand 7: Rinde so warm wie die Luft (geschlossener Bestand nach Baier u. a. 2007), Mittel über vier gesetzte Temperaturabstände (`kaefer-tageswetter-rinde`); der besonnte Anteil an Rändern und Lücken fehlt |
 | Grenze Tiefland/Bergland der kritischen Tageslänge | Winterruhe je Höhenstufe | planar-kollin 15 h, sonst 14,5 h (`diapause-tageslaenge-hoehenstufe`) |
-| Dritte Generation an weiteren Thüringer Stationen | Prüfung der Phänologie | Stand 6: gegen `em-phenips-dritte-generation-*` geprüft (Schleiz 4 von 5 Jahren, Neuhaus getroffen) |
+| Dritte Generation an weiteren Thüringer Stationen | Prüfung der Phänologie | Stand 6: Rechenweg gegen `em-phenips-dritte-generation-*` geprüft (Schleiz 4 von 5 Jahren, Neuhaus getroffen); diese Werte sind selbst gerechnet, nicht beobachtet. Stand 7, Rinde = Luft: 2018 dritte Generation unter der Kammlage, 2021, 2024 und 2025 keine; auf der Kammlage fehlt sie 2018 |
 | Generationenzahl je Jahr in Thüringen aus der Sommertemperatur (oder Gradtagsummen 1990–2026) | Eingang der Vermehrung | linear zwischen Mittel 1991–2020 (2 Generationen) und 2018 (3) (`generationen-bezug`) |
 | Temperaturgradient mit der Höhe in Thüringen | örtliche Generationenzahl | Abstand Beispielstandorte zum Landesmittel (`temperatur-offset-hoehenstufe`) |
 | Anteil der vor dem Ausflug sanierten Käferbäume im Landesmittel | Wirkung der Spieleraktion | 0,5 (`kaefer-sanierung-referenz`) |
@@ -71,8 +71,10 @@ Verweis im Code und löscht die Annahme.
 | Schadgrad in der Brandfläche (Boden-/Kronenfeuer) | Abgang je Brand | Vollschaden (`brand-vollschaden`) |
 | Verteilung der Brandflächen in Thüringen | Größe eines Brands | exponentiell (`brand-flaechenverteilung`) |
 | Anteil Nadel/Laub an der Brandfläche über mehrere Jahre | Artgewicht | nur 2025 (`brand-nadel-laub-gewicht`) |
-| Waldbrandstatistik je Jahr 2010–2025 (Zahl, Fläche) | Kopplung an die Witterung je Jahr | nur zwei Teilperioden (Spannen) |
-| Zusammenhang Gefahrentage → Zahl der Brände in Thüringen | Waldbrand aus dem Brandwetter | nicht gesetzt; die Rate folgt weiter dem HTI |
+| Zusammenhang Gefahrentage → Zahl der Brände in Thüringen | Waldbrand aus dem Brandwetter | Stand 7: belegt (`wbg-brandrate-*`), wahlweise umgesetzt |
+| Nadelholzanteil Ostthüringens und des übrigen Landes | Trennung von Region und Baumart in den Brandraten | nicht getrennt; Nadelbestände im Bergland zählen teils doppelt (`brandzahl-raten`) |
+| Amtliche Karte der Gefährdungsregionen des Waldbrandgefahrenindex | Stufengrenzen je Region | Bergland = Ostthüringen, aus Daten erschlossen (`brandwetter-gefaehrdungsregion`) |
+| Waldanteile der Wetterregionen außerhalb Ostthüringens | Landesmittel der Brandzahl | 0,1 / 0,6 / 0,3 (`brandzahl-landesgewichte`) |
 
 ## Schnee- und Eisbruch, Esche, Spätfrost
 
