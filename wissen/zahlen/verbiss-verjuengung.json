@@ -6156,5 +6156,835 @@
     "fundstelle": "S. 22, Abb. 3.2",
     "status": "belegt",
     "anmerkung": "eigene Rechnung aus rund 15 und 20 cm je Jahr; die Arbeit selbst nennt 20 % Einbruch"
+  },
+  {
+    "id": "vb-zo-biowild-leittrieb-buche",
+    "groesse": "Leittriebverbiss auf ungezäunten Flächen eines Zaunversuchs, Buche, 50–500 cm",
+    "wert": 20.5,
+    "einheit": "%",
+    "bezugsjahr": 2020,
+    "geltung": "Deutschland (fünf Pilotregionen)",
+    "quelle": "goltz-2022-biowild-schlussbericht",
+    "fundstelle": "S. 72, Abb. 49",
+    "status": "belegt",
+    "anmerkung": "Flächen mit hoher Verjüngungswahrscheinlichkeit ausgewählt, deshalb höher als das Landesmittel der Bundeswaldinventur"
+  },
+  {
+    "id": "vb-zo-biowild-ueber50-buche",
+    "groesse": "Stückzahl ohne Zaun / im Zaun, Buche, 50–500 cm, 5 Vegetationsperioden",
+    "wert": 0.62,
+    "einheit": "Verhältnis",
+    "bezugsjahr": 2020,
+    "geltung": "Deutschland (fünf Pilotregionen)",
+    "quelle": "goltz-2022-biowild-schlussbericht",
+    "fundstelle": "S. 72, Abb. 49",
+    "status": "schaetzung",
+    "anmerkung": "aus der Abbildung ausgemessen; Fichte ohne nennenswerten Verbiss 0,80, also etwa ±0,2 Versuchsstreuung"
+  },
+  {
+    "id": "vb-zo-biowild-leittrieb-alh",
+    "groesse": "Leittriebverbiss auf ungezäunten Flächen eines Zaunversuchs, anderes Laubholz hoher Lebensdauer, 50–500 cm",
+    "wert": 59.6,
+    "einheit": "%",
+    "bezugsjahr": 2020,
+    "geltung": "Deutschland (fünf Pilotregionen)",
+    "quelle": "goltz-2022-biowild-schlussbericht",
+    "fundstelle": "S. 72, Abb. 49",
+    "status": "belegt",
+    "anmerkung": "Flächen mit hoher Verjüngungswahrscheinlichkeit ausgewählt, deshalb höher als das Landesmittel der Bundeswaldinventur"
+  },
+  {
+    "id": "vb-zo-biowild-ueber50-alh",
+    "groesse": "Stückzahl ohne Zaun / im Zaun, anderes Laubholz hoher Lebensdauer, 50–500 cm, 5 Vegetationsperioden",
+    "wert": 0.76,
+    "einheit": "Verhältnis",
+    "bezugsjahr": 2020,
+    "geltung": "Deutschland (fünf Pilotregionen)",
+    "quelle": "goltz-2022-biowild-schlussbericht",
+    "fundstelle": "S. 72, Abb. 49",
+    "status": "schaetzung",
+    "anmerkung": "aus der Abbildung ausgemessen; Fichte ohne nennenswerten Verbiss 0,80, also etwa ±0,2 Versuchsstreuung"
+  },
+  {
+    "id": "vb-zo-biowild-leittrieb-aln",
+    "groesse": "Leittriebverbiss auf ungezäunten Flächen eines Zaunversuchs, anderes Laubholz niedriger Lebensdauer, 50–500 cm",
+    "wert": 38.4,
+    "einheit": "%",
+    "bezugsjahr": 2020,
+    "geltung": "Deutschland (fünf Pilotregionen)",
+    "quelle": "goltz-2022-biowild-schlussbericht",
+    "fundstelle": "S. 72, Abb. 49",
+    "status": "belegt",
+    "anmerkung": "Flächen mit hoher Verjüngungswahrscheinlichkeit ausgewählt, deshalb höher als das Landesmittel der Bundeswaldinventur"
+  },
+  {
+    "id": "vb-zo-biowild-ueber50-aln",
+    "groesse": "Stückzahl ohne Zaun / im Zaun, anderes Laubholz niedriger Lebensdauer, 50–500 cm, 5 Vegetationsperioden",
+    "wert": 0.38,
+    "einheit": "Verhältnis",
+    "bezugsjahr": 2020,
+    "geltung": "Deutschland (fünf Pilotregionen)",
+    "quelle": "goltz-2022-biowild-schlussbericht",
+    "fundstelle": "S. 72, Abb. 49",
+    "status": "schaetzung",
+    "anmerkung": "aus der Abbildung ausgemessen; Fichte ohne nennenswerten Verbiss 0,80, also etwa ±0,2 Versuchsstreuung"
+  },
+  {
+    "id": "vb-zo-biowild-leittrieb-tanne",
+    "groesse": "Leittriebverbiss auf ungezäunten Flächen eines Zaunversuchs, Tanne, 50–500 cm",
+    "wert": 7.6,
+    "einheit": "%",
+    "bezugsjahr": 2020,
+    "geltung": "Deutschland (fünf Pilotregionen)",
+    "quelle": "goltz-2022-biowild-schlussbericht",
+    "fundstelle": "S. 72, Abb. 49",
+    "status": "belegt",
+    "anmerkung": "Flächen mit hoher Verjüngungswahrscheinlichkeit ausgewählt, deshalb höher als das Landesmittel der Bundeswaldinventur"
+  },
+  {
+    "id": "vb-zo-biowild-ueber50-tanne",
+    "groesse": "Stückzahl ohne Zaun / im Zaun, Tanne, 50–500 cm, 5 Vegetationsperioden",
+    "wert": 0.76,
+    "einheit": "Verhältnis",
+    "bezugsjahr": 2020,
+    "geltung": "Deutschland (fünf Pilotregionen)",
+    "quelle": "goltz-2022-biowild-schlussbericht",
+    "fundstelle": "S. 72, Abb. 49",
+    "status": "schaetzung",
+    "anmerkung": "aus der Abbildung ausgemessen; Fichte ohne nennenswerten Verbiss 0,80, also etwa ±0,2 Versuchsstreuung"
+  },
+  {
+    "id": "vb-zo-biowild-leittrieb-fichte",
+    "groesse": "Leittriebverbiss auf ungezäunten Flächen eines Zaunversuchs, Fichte, 50–500 cm",
+    "wert": 0.8,
+    "einheit": "%",
+    "bezugsjahr": 2020,
+    "geltung": "Deutschland (fünf Pilotregionen)",
+    "quelle": "goltz-2022-biowild-schlussbericht",
+    "fundstelle": "S. 72, Abb. 49",
+    "status": "belegt",
+    "anmerkung": "Flächen mit hoher Verjüngungswahrscheinlichkeit ausgewählt, deshalb höher als das Landesmittel der Bundeswaldinventur"
+  },
+  {
+    "id": "vb-zo-biowild-ueber50-fichte",
+    "groesse": "Stückzahl ohne Zaun / im Zaun, Fichte, 50–500 cm, 5 Vegetationsperioden",
+    "wert": 0.8,
+    "einheit": "Verhältnis",
+    "bezugsjahr": 2020,
+    "geltung": "Deutschland (fünf Pilotregionen)",
+    "quelle": "goltz-2022-biowild-schlussbericht",
+    "fundstelle": "S. 72, Abb. 49",
+    "status": "schaetzung",
+    "anmerkung": "aus der Abbildung ausgemessen; Fichte ohne nennenswerten Verbiss 0,80, also etwa ±0,2 Versuchsstreuung"
+  },
+  {
+    "id": "vb-zo-biowild-ueber130-bw",
+    "groesse": "Zahl der Bäumchen über 1,3 m ohne Zaun / im Zaun, alle Arten, 5 Vegetationsperioden",
+    "wert": 0.45,
+    "einheit": "Verhältnis",
+    "bezugsjahr": 2020,
+    "geltung": "Baden-Württemberg (Pilotregion)",
+    "quelle": "goltz-2022-biowild-schlussbericht",
+    "fundstelle": "S. 66–70",
+    "status": "belegt",
+    "anmerkung": "1 minus angegebener Verlust"
+  },
+  {
+    "id": "vb-zo-biowild-ueber130-nw",
+    "groesse": "Zahl der Bäumchen über 1,3 m ohne Zaun / im Zaun, alle Arten, 5 Vegetationsperioden",
+    "wert": 0.4,
+    "einheit": "Verhältnis",
+    "bezugsjahr": 2020,
+    "geltung": "Nordrhein-Westfalen (Pilotregion)",
+    "quelle": "goltz-2022-biowild-schlussbericht",
+    "fundstelle": "S. 66–70",
+    "status": "belegt",
+    "anmerkung": "1 minus angegebener Verlust"
+  },
+  {
+    "id": "vb-zo-biowild-ueber130-th",
+    "groesse": "Zahl der Bäumchen über 1,3 m ohne Zaun / im Zaun, alle Arten, 5 Vegetationsperioden",
+    "wert": 0.52,
+    "einheit": "Verhältnis",
+    "bezugsjahr": 2020,
+    "geltung": "Thüringen (Pilotregion)",
+    "quelle": "goltz-2022-biowild-schlussbericht",
+    "fundstelle": "S. 66–70",
+    "status": "belegt",
+    "anmerkung": "1 minus angegebener Verlust; nur 12 Zaunpaare, Unterschied nicht gesichert (S. 31)"
+  },
+  {
+    "id": "vb-zo-biowild-ueber130-st",
+    "groesse": "Zahl der Bäumchen über 1,3 m ohne Zaun / im Zaun, alle Arten, 5 Vegetationsperioden",
+    "wert": 0.21,
+    "einheit": "Verhältnis",
+    "bezugsjahr": 2020,
+    "geltung": "Sachsen-Anhalt (Pilotregion)",
+    "quelle": "goltz-2022-biowild-schlussbericht",
+    "fundstelle": "S. 66–70",
+    "status": "belegt",
+    "anmerkung": "1 minus angegebener Verlust"
+  },
+  {
+    "id": "vb-zo-biowild-ueber130-sl",
+    "groesse": "Zahl der Bäumchen über 1,3 m ohne Zaun / im Zaun, alle Arten, 5 Vegetationsperioden",
+    "wert": 0.5,
+    "einheit": "Verhältnis",
+    "bezugsjahr": 2020,
+    "geltung": "Saarland (Pilotregion)",
+    "quelle": "goltz-2022-biowild-schlussbericht",
+    "fundstelle": "S. 66–70",
+    "status": "belegt",
+    "anmerkung": "1 minus angegebener Verlust"
+  },
+  {
+    "id": "vb-zo-biowild-rehstrecke-th",
+    "groesse": "Rehstrecke der Thüringer Pilotregion, Mittel 2016/17–2020/21",
+    "wert": 14,
+    "spanne": [
+      11,
+      17
+    ],
+    "einheit": "Stück/100 ha/Jahr",
+    "bezugsjahr": 2020,
+    "geltung": "Thüringen (Pilotregion)",
+    "quelle": "goltz-2022-biowild-schlussbericht",
+    "fundstelle": "S. 39, Abb. 19",
+    "status": "belegt",
+    "anmerkung": "aus der Abbildung abgelesen, ±0,5; ein Mehrfaches des Landesmittels"
+  },
+  {
+    "id": "vb-zo-duerrenstein-bis25",
+    "groesse": "Stückzahl ohne Zaun / im Zaun nach 9 Jahren, bis 25 cm, je sechs höchste Bäumchen je Art",
+    "wert": 1.47,
+    "einheit": "Verhältnis",
+    "bezugsjahr": 2013,
+    "geltung": "Bergwald Niederösterreich",
+    "quelle": "reimoser-2015-duerrenstein-kontrollzaeune",
+    "fundstelle": "S. 81, Tab. 2",
+    "status": "belegt",
+    "anmerkung": "15 Flächenpaare, Reh, Gams und Rotwild"
+  },
+  {
+    "id": "vb-zo-duerrenstein-26-100",
+    "groesse": "Stückzahl ohne Zaun / im Zaun nach 9 Jahren, 26–100 cm, je sechs höchste Bäumchen je Art",
+    "wert": 0.84,
+    "einheit": "Verhältnis",
+    "bezugsjahr": 2013,
+    "geltung": "Bergwald Niederösterreich",
+    "quelle": "reimoser-2015-duerrenstein-kontrollzaeune",
+    "fundstelle": "S. 81, Tab. 2",
+    "status": "belegt",
+    "anmerkung": "15 Flächenpaare, Reh, Gams und Rotwild"
+  },
+  {
+    "id": "vb-zo-duerrenstein-100-200",
+    "groesse": "Stückzahl ohne Zaun / im Zaun nach 9 Jahren, 100–200 cm, je sechs höchste Bäumchen je Art",
+    "wert": 0.73,
+    "einheit": "Verhältnis",
+    "bezugsjahr": 2013,
+    "geltung": "Bergwald Niederösterreich",
+    "quelle": "reimoser-2015-duerrenstein-kontrollzaeune",
+    "fundstelle": "S. 81, Tab. 2",
+    "status": "belegt",
+    "anmerkung": "15 Flächenpaare, Reh, Gams und Rotwild"
+  },
+  {
+    "id": "vb-zo-duerrenstein-ueber200",
+    "groesse": "Stückzahl ohne Zaun / im Zaun nach 9 Jahren, über 200 cm, je sechs höchste Bäumchen je Art",
+    "wert": 0.2,
+    "einheit": "Verhältnis",
+    "bezugsjahr": 2013,
+    "geltung": "Bergwald Niederösterreich",
+    "quelle": "reimoser-2015-duerrenstein-kontrollzaeune",
+    "fundstelle": "S. 81, Tab. 2",
+    "status": "belegt",
+    "anmerkung": "15 Flächenpaare, Reh, Gams und Rotwild"
+  },
+  {
+    "id": "vb-zo-duerrenstein-leittrieb-bergahorn",
+    "groesse": "Leittriebverbiss Bergahorn, 11–130 cm, am Ort des Zaunversuchs",
+    "wert": 52.5,
+    "spanne": [
+      30,
+      78
+    ],
+    "einheit": "%",
+    "bezugsjahr": 2013,
+    "geltung": "Bergwald Niederösterreich",
+    "quelle": "reimoser-2015-duerrenstein-kontrollzaeune",
+    "fundstelle": "S. 82, Tab. 3",
+    "status": "belegt",
+    "anmerkung": "Mittel aus vier Aufnahmen 2004–2013 (eigene Rechnung)"
+  },
+  {
+    "id": "vb-zo-st297-leittrieb-unter20",
+    "groesse": "Leittriebverbiss im Winter, Pflanzen unter 20 cm, ohne Zaun",
+    "wert": 1.1,
+    "einheit": "%",
+    "bezugsjahr": 2014,
+    "geltung": "Bayern (7 Standorte)",
+    "quelle": "kudernatsch-2015-abschlussbericht-st297",
+    "fundstelle": "S. 20, Tab. 6",
+    "status": "belegt",
+    "anmerkung": "davon Schalenwild 0,5; Pflanzen ab 20 cm am selben Ort 7,5 %"
+  },
+  {
+    "id": "vb-zo-modell-alh-landesmittel",
+    "groesse": "Modellrechnung: Edellaub über 1,3 m ohne Zaun / im Zaun nach 5 Jahren bei Thüringer Verbiss",
+    "wert": 0.66,
+    "einheit": "Verhältnis",
+    "bezugsjahr": 2026,
+    "geltung": "Modell Thüringen",
+    "quelle": "goltz-2022-biowild-schlussbericht",
+    "fundstelle": "eigene Rechnung mit dem Wild- und Kernmodul, 20 Zufallsreihen",
+    "status": "schaetzung",
+    "anmerkung": "Verbiss Klasse 0,5–1,3 m 23 %"
+  },
+  {
+    "id": "vb-zo-modell-alh-versuchsort",
+    "groesse": "Modellrechnung: dasselbe bei dem im Versuch gemessenen Verbiss",
+    "wert": 0.22,
+    "einheit": "Verhältnis",
+    "bezugsjahr": 2026,
+    "geltung": "Modell",
+    "quelle": "goltz-2022-biowild-schlussbericht",
+    "fundstelle": "eigene Rechnung; Verbiss aus S. 72, Abb. 49",
+    "status": "schaetzung",
+    "anmerkung": "Verbiss 59,6 %; gemessen für Bergahorn 0,26, aber aus kleinen Balken und sehr unsicher (vb-lf-biowild-ueber130-bergahorn). Ab 0,5 m passt die Rechnung nicht: 0,42 gegen gemessen 0,76"
+  },
+  {
+    "id": "vb-zo-modell-buche-versuchsort",
+    "groesse": "Modellrechnung: Buche über 1,3 m ohne Zaun / im Zaun nach 5 Jahren bei Verbiss des Versuchs",
+    "wert": 0.84,
+    "einheit": "Verhältnis",
+    "bezugsjahr": 2026,
+    "geltung": "Modell",
+    "quelle": "goltz-2022-biowild-schlussbericht",
+    "fundstelle": "eigene Rechnung; Verbiss aus S. 72, Abb. 49",
+    "status": "schaetzung",
+    "anmerkung": "Verbiss 20,5 %; gemessen 0,63 (2020) und rund 0,85 (2019)"
+  },
+  {
+    "id": "nr3-sc-kosten-fichte-rate4",
+    "groesse": "Kapitalwertverlust eines Fichtenbestands bei 4 % Neuschäle je Jahr",
+    "wert": 20,
+    "einheit": "% des Kapitalwerts",
+    "bezugsjahr": 2021,
+    "geltung": "Wallonien, Oberhöhe 27 m mit 50 Jahren, Zins 2,5 %",
+    "quelle": "ligot-2023-ecorcement-kosten",
+    "fundstelle": "S. 7",
+    "status": "belegt",
+    "anmerkung": "Simulation; 46 €/ha und Jahr"
+  },
+  {
+    "id": "nr3-sc-kosten-fichte-rate10",
+    "groesse": "Kapitalwertverlust eines Fichtenbestands bei 10 % Neuschäle je Jahr",
+    "wert": 40,
+    "spanne": [
+      32,
+      64
+    ],
+    "einheit": "% des Kapitalwerts",
+    "bezugsjahr": 2021,
+    "geltung": "Wallonien, Zins 2,5 %; Spanne wüchsige bis schwache Standorte",
+    "quelle": "ligot-2023-ecorcement-kosten",
+    "fundstelle": "S. 7",
+    "status": "belegt",
+    "anmerkung": "Simulation; 95 €/ha und Jahr (67–134)"
+  },
+  {
+    "id": "nr3-sc-wertverlust-fichte-bestand",
+    "groesse": "Wertverlust geschälter Fichtenbestände durch Fäule",
+    "wert": 8,
+    "spanne": [
+      7,
+      9
+    ],
+    "einheit": "% des Bestandeswerts",
+    "bezugsjahr": 2003,
+    "geltung": "Tschechien, Revier Mořkov, Altersklassen II–V",
+    "quelle": "cermak-2004-schaele-morkov",
+    "fundstelle": "S. 26, Tab. 2",
+    "status": "belegt",
+    "anmerkung": "Untergrenze: ohne Zuwachsverlust und Bruch. Wert = Mitte der Spanne"
+  },
+  {
+    "id": "nr3-sc-wertverlust-fichte-je-geschaeltem-baum",
+    "groesse": "Erlösminderung je geschälter Fichte bei der Ernte",
+    "wert": 15,
+    "spanne": [
+      11,
+      24
+    ],
+    "einheit": "%",
+    "bezugsjahr": 2023,
+    "geltung": "Fichte, Mitteleuropa",
+    "quelle": "cermak-2004-schaele-morkov",
+    "fundstelle": "S. 26–27; ligot-2023-ecorcement-kosten, S. 6",
+    "status": "schaetzung",
+    "anmerkung": "Eigene Rechnung: 9 % Bestandesverlust bei 81 % geschälten Bäumen = 11 %; 20 % weniger Holzerlös bei bis zu 85 % entwerteten Stämmen = 24 %. Mittelwert gegriffen"
+  },
+  {
+    "id": "nr3-sc-wertverlust-sitka-alle-geschaelt",
+    "groesse": "Wertverlust, wenn alle Bäume geschält sind, Sitkafichte",
+    "spanne": [
+      3.8,
+      6.8
+    ],
+    "einheit": "% des Bestandeswerts",
+    "bezugsjahr": 1999,
+    "geltung": "Schottland, Ertragsklassen 12 und 16, Umtrieb 45 und 60 Jahre",
+    "quelle": "gill-2000-deer-damage-economics",
+    "fundstelle": "S. 25, Tab. 6",
+    "status": "belegt",
+    "anmerkung": "Rechnung mit 1,13 oder 1,40 m Faulstück"
+  },
+  {
+    "id": "nr3-sc-faeule-fichte-anteil-spanne",
+    "groesse": "Anteil geschälter Fichten mit Wundfäule, zwei Reviere",
+    "spanne": [
+      49,
+      82
+    ],
+    "einheit": "%",
+    "bezugsjahr": 2003,
+    "geltung": "Tschechien, Mořkov und Proklest",
+    "quelle": "cermak-2004-wundfaeule-stabilitaet",
+    "fundstelle": "S. 362",
+    "status": "belegt",
+    "anmerkung": ""
+  },
+  {
+    "id": "nr3-sc-faeule-fichte-fortschritt-jung",
+    "groesse": "Fäulefortschritt bei bis zu 5 Jahren Befallsdauer, Fichte",
+    "wert": 30.4,
+    "einheit": "cm/Jahr",
+    "bezugsjahr": 2003,
+    "geltung": "Tschechien, Mořkov",
+    "quelle": "cermak-2004-wundfaeule-stabilitaet",
+    "fundstelle": "S. 362, Abb. 1",
+    "status": "belegt",
+    "anmerkung": "Zahlen aus der Abbildung"
+  },
+  {
+    "id": "nr3-sc-faeule-fichte-fortschritt-alt",
+    "groesse": "Fäulefortschritt bei über 20 Jahren Befallsdauer, Fichte",
+    "wert": 6.5,
+    "spanne": [
+      6.4,
+      6.7
+    ],
+    "einheit": "cm/Jahr",
+    "bezugsjahr": 2003,
+    "geltung": "Tschechien, zwei Reviere",
+    "quelle": "cermak-2004-wundfaeule-stabilitaet",
+    "fundstelle": "S. 362, Abb. 1",
+    "status": "belegt",
+    "anmerkung": "Länge geteilt durch Jahre, kein Momentanwert"
+  },
+  {
+    "id": "nr3-sc-faeule-fichte-laenge-max",
+    "groesse": "Größte Fäulelänge am Stamm, Fichte",
+    "wert": 5.5,
+    "spanne": [
+      2,
+      4.5
+    ],
+    "einheit": "m",
+    "bezugsjahr": 2003,
+    "geltung": "Tschechien; Spanne = häufigste Längen",
+    "quelle": "cermak-2004-wundfaeule-stabilitaet",
+    "fundstelle": "S. 362",
+    "status": "belegt",
+    "anmerkung": "Als Deckel für die Fäulelänge geeignet"
+  },
+  {
+    "id": "nr3-sc-faeule-tanne-laenge",
+    "groesse": "Mittlere Fäulelänge nach Schäle, Tanne",
+    "wert": 1.5,
+    "einheit": "m",
+    "bezugsjahr": 2024,
+    "geltung": "Tschechien, Jeseníky, Rotwild",
+    "quelle": "brabec-2024-wildschaeden-klimawandel",
+    "fundstelle": "S. 214, Tab. 3",
+    "status": "belegt",
+    "anmerkung": ""
+  },
+  {
+    "id": "nr3-sc-faeule-tanne-volumen",
+    "groesse": "Faules Volumen nach Schäle, Tanne",
+    "wert": 19.3,
+    "einheit": "%",
+    "bezugsjahr": 2024,
+    "geltung": "Tschechien, Jeseníky, Rotwild",
+    "quelle": "brabec-2024-wildschaeden-klimawandel",
+    "fundstelle": "S. 214, Tab. 3",
+    "status": "belegt",
+    "anmerkung": ""
+  },
+  {
+    "id": "nr3-sc-faeule-tanne-fortschritt",
+    "groesse": "Fäulefortschritt nach Schäle, Tanne",
+    "wert": 6.3,
+    "einheit": "cm/Jahr",
+    "bezugsjahr": 2024,
+    "geltung": "Tschechien, Jeseníky, Rotwild",
+    "quelle": "brabec-2024-wildschaeden-klimawandel",
+    "fundstelle": "S. 214, Tab. 3",
+    "status": "belegt",
+    "anmerkung": ""
+  },
+  {
+    "id": "nr3-sc-faeule-kiefer-laenge",
+    "groesse": "Mittlere Fäulelänge nach Schäle, Kiefer",
+    "wert": 0.7,
+    "einheit": "m",
+    "bezugsjahr": 2024,
+    "geltung": "Tschechien, Pilsen, Sikawild",
+    "quelle": "brabec-2024-wildschaeden-klimawandel",
+    "fundstelle": "S. 214, Tab. 3",
+    "status": "belegt",
+    "anmerkung": ""
+  },
+  {
+    "id": "nr3-sc-faeule-kiefer-volumen",
+    "groesse": "Faules Volumen nach Schäle, Kiefer",
+    "wert": 14.7,
+    "einheit": "%",
+    "bezugsjahr": 2024,
+    "geltung": "Tschechien, Pilsen, Sikawild",
+    "quelle": "brabec-2024-wildschaeden-klimawandel",
+    "fundstelle": "S. 214, Tab. 3",
+    "status": "belegt",
+    "anmerkung": ""
+  },
+  {
+    "id": "nr3-sc-faeule-kiefer-fortschritt",
+    "groesse": "Fäulefortschritt nach Schäle, Kiefer",
+    "wert": 0.9,
+    "einheit": "cm/Jahr",
+    "bezugsjahr": 2024,
+    "geltung": "Tschechien, Pilsen, Sikawild",
+    "quelle": "brabec-2024-wildschaeden-klimawandel",
+    "fundstelle": "S. 214, Tab. 3",
+    "status": "belegt",
+    "anmerkung": ""
+  },
+  {
+    "id": "nr3-sc-wind-chance-stammschaden",
+    "groesse": "Chancenverhältnis Windschaden, Fichte mit gegen ohne Stammschaden",
+    "wert": 1.68,
+    "spanne": [
+      1.41,
+      2.0
+    ],
+    "einheit": "Faktor",
+    "bezugsjahr": 2018,
+    "geltung": "Lettland, Fichten über 14 cm BHD",
+    "quelle": "snepsts-2020-stammschaden-windwurf",
+    "fundstelle": "Abschnitt 3, Tab. 3",
+    "status": "belegt",
+    "anmerkung": "71 % der Stammschäden durch Hirsche und Elche"
+  },
+  {
+    "id": "nr3-sc-zweitschaele-anteil",
+    "groesse": "Anteil geschälter Bäume, die erneut geschält werden",
+    "wert": 30,
+    "einheit": "%",
+    "bezugsjahr": 2014,
+    "geltung": "Schottland, Sitkafichte, 645 Bäume",
+    "quelle": "welch-scott-2017-schaele-sitkafichte",
+    "fundstelle": "S. 7 (Manuskript)",
+    "status": "belegt",
+    "anmerkung": ""
+  },
+  {
+    "id": "nr3-sc-abschlag-kumulativ",
+    "groesse": "Abschlag des Endanteils geschälter Bäume gegen Jahresrate mal Dauer",
+    "wert": 30,
+    "einheit": "%",
+    "bezugsjahr": 2014,
+    "geltung": "Schottland, Sitkafichte",
+    "quelle": "welch-scott-2017-schaele-sitkafichte",
+    "fundstelle": "Zusammenfassung; Tab. 7",
+    "status": "belegt",
+    "anmerkung": ""
+  },
+  {
+    "id": "nr3-sc-sika-geschaelt-hoch",
+    "groesse": "Anteil geschälter Fichten bei hohem Sikabestand",
+    "wert": 92.7,
+    "einheit": "%",
+    "bezugsjahr": 2017,
+    "geltung": "Westböhmen, 41–43 Jahre",
+    "quelle": "cukor-2019-sika-schaele-fichte",
+    "fundstelle": "Abschnitt 3.3",
+    "status": "belegt",
+    "anmerkung": "Bei niedrigem Bestand 16,6 %; keine Dichte je Fläche angegeben"
+  },
+  {
+    "id": "nr3-sc-artgewicht-dam",
+    "groesse": "Schälgewicht Damwild gegen Rotwild nach Tagesbedarf",
+    "wert": 0.4,
+    "einheit": "Faktor",
+    "bezugsjahr": 1978,
+    "geltung": "nur Hilfsgröße",
+    "quelle": "konopka-2023-rindenaesung-bestand",
+    "fundstelle": "S. 27",
+    "status": "schaetzung",
+    "anmerkung": "Eigene Rechnung 0,8/2,0 kg Trockenmasse; Bedarf dort sekundär nach Hofmann 1978"
+  },
+  {
+    "id": "nr3-sc-artgewicht-muffel",
+    "groesse": "Schälgewicht Muffelwild gegen Rotwild nach Tagesbedarf",
+    "wert": 0.25,
+    "einheit": "Faktor",
+    "bezugsjahr": 1978,
+    "geltung": "nur Hilfsgröße",
+    "quelle": "konopka-2023-rindenaesung-bestand",
+    "fundstelle": "S. 27",
+    "status": "schaetzung",
+    "anmerkung": "Eigene Rechnung 0,5/2,0 kg; eher Obergrenze, Muffelwild schälte dort nur wenig"
+  },
+  {
+    "id": "nr3-sc-bwi-fichte-frisch-bhd7-15",
+    "groesse": "Frische Schäle (unter 12 Monate), Fichte, BHD 7–15 cm",
+    "wert": 1.23,
+    "spanne": [
+      0.93,
+      1.55
+    ],
+    "einheit": "% der Stammzahl",
+    "bezugsjahr": 2022,
+    "geltung": "Thüringen, Hessen, Niedersachsen, Sachsen, Sachsen-Anhalt, Bayern; lebende Probebäume",
+    "quelle": "thuenen-2026-bwi-rohdaten-api",
+    "fundstelle": "Tabelle tree, damage_peel_new/_old, Inventuren 2002, 2012, 2022; eigene Auswertung",
+    "status": "schaetzung",
+    "anmerkung": "Eigene Auswertung, drei Inventuren zusammen, Gewicht 1/BHD²; Spanne = 95-%-Bereich aus Bootstrap über Trakte"
+  },
+  {
+    "id": "nr3-sc-bwi-fichte-frisch-bhd15-30",
+    "groesse": "Frische Schäle (unter 12 Monate), Fichte, BHD 15–30 cm",
+    "wert": 0.36,
+    "spanne": [
+      0.29,
+      0.45
+    ],
+    "einheit": "% der Stammzahl",
+    "bezugsjahr": 2022,
+    "geltung": "Thüringen, Hessen, Niedersachsen, Sachsen, Sachsen-Anhalt, Bayern; lebende Probebäume",
+    "quelle": "thuenen-2026-bwi-rohdaten-api",
+    "fundstelle": "Tabelle tree, damage_peel_new/_old, Inventuren 2002, 2012, 2022; eigene Auswertung",
+    "status": "schaetzung",
+    "anmerkung": "Eigene Auswertung, drei Inventuren zusammen, Gewicht 1/BHD²; Spanne = 95-%-Bereich aus Bootstrap über Trakte"
+  },
+  {
+    "id": "nr3-sc-bwi-buche-frisch-bhd7-15",
+    "groesse": "Frische Schäle (unter 12 Monate), Buche, BHD 7–15 cm",
+    "wert": 0.36,
+    "spanne": [
+      0.17,
+      0.61
+    ],
+    "einheit": "% der Stammzahl",
+    "bezugsjahr": 2022,
+    "geltung": "Thüringen, Hessen, Niedersachsen, Sachsen, Sachsen-Anhalt, Bayern; lebende Probebäume",
+    "quelle": "thuenen-2026-bwi-rohdaten-api",
+    "fundstelle": "Tabelle tree, damage_peel_new/_old, Inventuren 2002, 2012, 2022; eigene Auswertung",
+    "status": "schaetzung",
+    "anmerkung": "Eigene Auswertung, drei Inventuren zusammen, Gewicht 1/BHD²; Spanne = 95-%-Bereich aus Bootstrap über Trakte"
+  },
+  {
+    "id": "nr3-sc-bwi-buche-frisch-bhd15-30",
+    "groesse": "Frische Schäle (unter 12 Monate), Buche, BHD 15–30 cm",
+    "wert": 0.03,
+    "spanne": [
+      0.01,
+      0.07
+    ],
+    "einheit": "% der Stammzahl",
+    "bezugsjahr": 2022,
+    "geltung": "Thüringen, Hessen, Niedersachsen, Sachsen, Sachsen-Anhalt, Bayern; lebende Probebäume",
+    "quelle": "thuenen-2026-bwi-rohdaten-api",
+    "fundstelle": "Tabelle tree, damage_peel_new/_old, Inventuren 2002, 2012, 2022; eigene Auswertung",
+    "status": "schaetzung",
+    "anmerkung": "Eigene Auswertung, drei Inventuren zusammen, Gewicht 1/BHD²; Spanne = 95-%-Bereich aus Bootstrap über Trakte"
+  },
+  {
+    "id": "nr3-sc-bwi-alh-frisch-bhd7-15",
+    "groesse": "Frische Schäle (unter 12 Monate), Edellaubholz, BHD 7–15 cm",
+    "wert": 0.1,
+    "spanne": [
+      0.02,
+      0.24
+    ],
+    "einheit": "% der Stammzahl",
+    "bezugsjahr": 2022,
+    "geltung": "Thüringen, Hessen, Niedersachsen, Sachsen, Sachsen-Anhalt, Bayern; lebende Probebäume",
+    "quelle": "thuenen-2026-bwi-rohdaten-api",
+    "fundstelle": "Tabelle tree, damage_peel_new/_old, Inventuren 2002, 2012, 2022; eigene Auswertung",
+    "status": "schaetzung",
+    "anmerkung": "Eigene Auswertung, drei Inventuren zusammen, Gewicht 1/BHD²; Spanne = 95-%-Bereich aus Bootstrap über Trakte"
+  },
+  {
+    "id": "nr3-sc-bwi-alh-frisch-bhd15-30",
+    "groesse": "Frische Schäle (unter 12 Monate), Edellaubholz, BHD 15–30 cm",
+    "wert": 0.01,
+    "spanne": [
+      0,
+      0.03
+    ],
+    "einheit": "% der Stammzahl",
+    "bezugsjahr": 2022,
+    "geltung": "Thüringen, Hessen, Niedersachsen, Sachsen, Sachsen-Anhalt, Bayern; lebende Probebäume",
+    "quelle": "thuenen-2026-bwi-rohdaten-api",
+    "fundstelle": "Tabelle tree, damage_peel_new/_old, Inventuren 2002, 2012, 2022; eigene Auswertung",
+    "status": "schaetzung",
+    "anmerkung": "Eigene Auswertung, drei Inventuren zusammen, Gewicht 1/BHD²; Spanne = 95-%-Bereich aus Bootstrap über Trakte"
+  },
+  {
+    "id": "nr3-sc-bwi-douglasie-frisch-bhd7-15",
+    "groesse": "Frische Schäle (unter 12 Monate), Douglasie, BHD 7–15 cm",
+    "wert": 1.93,
+    "spanne": [
+      0.73,
+      3.42
+    ],
+    "einheit": "% der Stammzahl",
+    "bezugsjahr": 2022,
+    "geltung": "Thüringen, Hessen, Niedersachsen, Sachsen, Sachsen-Anhalt, Bayern; lebende Probebäume",
+    "quelle": "thuenen-2026-bwi-rohdaten-api",
+    "fundstelle": "Tabelle tree, damage_peel_new/_old, Inventuren 2002, 2012, 2022; eigene Auswertung",
+    "status": "schaetzung",
+    "anmerkung": "Eigene Auswertung, drei Inventuren zusammen, Gewicht 1/BHD²; Spanne = 95-%-Bereich aus Bootstrap über Trakte"
+  },
+  {
+    "id": "nr3-sc-bwi-douglasie-frisch-bhd15-30",
+    "groesse": "Frische Schäle (unter 12 Monate), Douglasie, BHD 15–30 cm",
+    "wert": 0.37,
+    "spanne": [
+      0,
+      0.97
+    ],
+    "einheit": "% der Stammzahl",
+    "bezugsjahr": 2022,
+    "geltung": "Thüringen, Hessen, Niedersachsen, Sachsen, Sachsen-Anhalt, Bayern; lebende Probebäume",
+    "quelle": "thuenen-2026-bwi-rohdaten-api",
+    "fundstelle": "Tabelle tree, damage_peel_new/_old, Inventuren 2002, 2012, 2022; eigene Auswertung",
+    "status": "schaetzung",
+    "anmerkung": "Eigene Auswertung, drei Inventuren zusammen, Gewicht 1/BHD²; Spanne = 95-%-Bereich aus Bootstrap über Trakte"
+  },
+  {
+    "id": "nr3-sc-bwi-douglasie-verhaeltnis-fichte",
+    "groesse": "Geschälter Anteil Douglasie im Verhältnis zur Fichte, BHD 7–30 cm",
+    "wert": 0.5,
+    "spanne": [
+      0.35,
+      0.66
+    ],
+    "einheit": "Faktor",
+    "bezugsjahr": 2022,
+    "geltung": "Thüringen, Hessen, Niedersachsen, Sachsen, Sachsen-Anhalt, Bayern; lebende Probebäume",
+    "quelle": "thuenen-2026-bwi-rohdaten-api",
+    "fundstelle": "Tabelle tree, damage_peel_new/_old, Inventuren 2002, 2012, 2022; eigene Auswertung",
+    "status": "schaetzung",
+    "anmerkung": "Eigene Auswertung, geschichtet nach Land, Inventur und BHD-Klasse; alte und frische Schäle zusammen; nur frische Schäle 0,84 (0,41–1,65), 17 Bäume"
+  },
+  {
+    "id": "nr3-sc-bwi-tanne-verhaeltnis-fichte",
+    "groesse": "Geschälter Anteil Tanne im Verhältnis zur Fichte, BHD 7–30 cm",
+    "wert": 0.46,
+    "spanne": [
+      0.24,
+      0.68
+    ],
+    "einheit": "Faktor",
+    "bezugsjahr": 2022,
+    "geltung": "Thüringen, Hessen, Niedersachsen, Sachsen, Sachsen-Anhalt, Bayern; lebende Probebäume",
+    "quelle": "thuenen-2026-bwi-rohdaten-api",
+    "fundstelle": "Tabelle tree, damage_peel_new/_old, Inventuren 2002, 2012, 2022; eigene Auswertung",
+    "status": "schaetzung",
+    "anmerkung": "Eigene Auswertung, geschichtet nach Land, Inventur und BHD-Klasse; alte und frische Schäle zusammen; nur frische Schäle 0,46 (0,05–0,98), 4 Bäume"
+  },
+  {
+    "id": "nr3-sc-bwi-buche-verhaeltnis-fichte",
+    "groesse": "Geschälter Anteil Buche im Verhältnis zur Fichte, BHD 7–30 cm",
+    "wert": 0.28,
+    "spanne": [
+      0.23,
+      0.33
+    ],
+    "einheit": "Faktor",
+    "bezugsjahr": 2022,
+    "geltung": "Thüringen, Hessen, Niedersachsen, Sachsen, Sachsen-Anhalt, Bayern; lebende Probebäume",
+    "quelle": "thuenen-2026-bwi-rohdaten-api",
+    "fundstelle": "Tabelle tree, damage_peel_new/_old, Inventuren 2002, 2012, 2022; eigene Auswertung",
+    "status": "schaetzung",
+    "anmerkung": "Eigene Auswertung, geschichtet nach Land, Inventur und BHD-Klasse; alte und frische Schäle zusammen; nur frische Schäle 0,17 (0,08–0,31), 24 Bäume"
+  },
+  {
+    "id": "nr3-sc-bwi-alh-verhaeltnis-fichte",
+    "groesse": "Geschälter Anteil Edellaubholz im Verhältnis zur Fichte, BHD 7–30 cm",
+    "wert": 0.11,
+    "spanne": [
+      0.09,
+      0.14
+    ],
+    "einheit": "Faktor",
+    "bezugsjahr": 2022,
+    "geltung": "Thüringen, Hessen, Niedersachsen, Sachsen, Sachsen-Anhalt, Bayern; lebende Probebäume",
+    "quelle": "thuenen-2026-bwi-rohdaten-api",
+    "fundstelle": "Tabelle tree, damage_peel_new/_old, Inventuren 2002, 2012, 2022; eigene Auswertung",
+    "status": "schaetzung",
+    "anmerkung": "Eigene Auswertung, geschichtet nach Land, Inventur und BHD-Klasse; alte und frische Schäle zusammen; nur frische Schäle 0,06 (0,01–0,14), 10 Bäume"
+  },
+  {
+    "id": "nr3-sc-bwi-kiefer-verhaeltnis-fichte",
+    "groesse": "Geschälter Anteil Kiefer im Verhältnis zur Fichte, BHD 7–30 cm",
+    "wert": 0.2,
+    "spanne": [
+      0.16,
+      0.23
+    ],
+    "einheit": "Faktor",
+    "bezugsjahr": 2022,
+    "geltung": "Thüringen, Hessen, Niedersachsen, Sachsen, Sachsen-Anhalt, Bayern; lebende Probebäume",
+    "quelle": "thuenen-2026-bwi-rohdaten-api",
+    "fundstelle": "Tabelle tree, damage_peel_new/_old, Inventuren 2002, 2012, 2022; eigene Auswertung",
+    "status": "schaetzung",
+    "anmerkung": "Eigene Auswertung, geschichtet nach Land, Inventur und BHD-Klasse; alte und frische Schäle zusammen; nur frische Schäle 0,04 (0,01–0,09), 13 Bäume"
+  },
+  {
+    "id": "nr3-sc-bwi-laerche-verhaeltnis-fichte",
+    "groesse": "Geschälter Anteil Lärche im Verhältnis zur Fichte, BHD 7–30 cm",
+    "wert": 0.08,
+    "spanne": [
+      0.04,
+      0.12
+    ],
+    "einheit": "Faktor",
+    "bezugsjahr": 2022,
+    "geltung": "Thüringen, Hessen, Niedersachsen, Sachsen, Sachsen-Anhalt, Bayern; lebende Probebäume",
+    "quelle": "thuenen-2026-bwi-rohdaten-api",
+    "fundstelle": "Tabelle tree, damage_peel_new/_old, Inventuren 2002, 2012, 2022; eigene Auswertung",
+    "status": "schaetzung",
+    "anmerkung": "Eigene Auswertung, geschichtet nach Land, Inventur und BHD-Klasse; alte und frische Schäle zusammen; nur frische Schäle 0,19 (0,00–0,39), 3 Bäume"
+  },
+  {
+    "id": "nr3-sc-bwi-eiche-verhaeltnis-fichte",
+    "groesse": "Geschälter Anteil Eiche im Verhältnis zur Fichte, BHD 7–30 cm",
+    "wert": 0.02,
+    "spanne": [
+      0.02,
+      0.03
+    ],
+    "einheit": "Faktor",
+    "bezugsjahr": 2022,
+    "geltung": "Thüringen, Hessen, Niedersachsen, Sachsen, Sachsen-Anhalt, Bayern; lebende Probebäume",
+    "quelle": "thuenen-2026-bwi-rohdaten-api",
+    "fundstelle": "Tabelle tree, damage_peel_new/_old, Inventuren 2002, 2012, 2022; eigene Auswertung",
+    "status": "schaetzung",
+    "anmerkung": "Eigene Auswertung, geschichtet nach Land, Inventur und BHD-Klasse; alte und frische Schäle zusammen; nur frische Schäle 0,06 (0,00–0,20), 4 Bäume"
   }
 ]

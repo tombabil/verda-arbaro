@@ -2,9 +2,9 @@
 titel: Heimisches Raubwild in Thüringen – Fuchs, Dachs, Stein- und Baummarder, Iltis, Hermelin, Mauswiesel
 thema: arten
 status: belegt
-stand: 2026-12-21
+stand: 2026-12-23
 geltung: Thüringen (Recht, Strecken, Gefährdung); Deutschland (Bundesstrecken, Bundesrecht)
-quellen: [bjagdg-2026, jagdzeitv-2018, thuerjzvo-2019, djv-2026-jahresstrecken-raubwild-feldhase, ffh-richtlinie-2025, tlubn-2021-rote-listen-thueringen, lana-2018-mmb-waschbaer, fuerjes-miko-2025-waldameisen, bund-th-2026-stellungnahme-thuerjzvo, tlt-2025-drs-8-550-feldhase-rebhuhn, djv-2017-wild-bericht-2015, djv-2018-wild-bericht-2016, djv-2021-wild-bericht-2019, djv-2025-wild-bericht-2023, lieury-2015-kompensation-fuchsbejagung, kaemmerle-2019-fuchsbejagung-kunstnester, pepin-2025-fuchsmanagement-jura, kowalczyk-2000-dachsdichte-bialowieza, byrne-2024-dachs-irland, rlz-2026-artensteckbriefe-kleine-marder, lehmann-2009-raubwildfang-roehrenfalle, fellwechsel-2021-annahmestopp, nordkurier-2019-fellwechsel-vorpommern, topagrar-2021-fellwechsel-saison, zvl-jena-2022-trichinenprobenahme]
+quellen: [bjagdg-2026, jagdzeitv-2018, thuerjzvo-2019, djv-2026-jahresstrecken-raubwild-feldhase, ffh-richtlinie-2025, tlubn-2021-rote-listen-thueringen, lana-2018-mmb-waschbaer, fuerjes-miko-2025-waldameisen, bund-th-2026-stellungnahme-thuerjzvo, tlt-2025-drs-8-550-feldhase-rebhuhn, djv-2017-wild-bericht-2015, djv-2018-wild-bericht-2016, djv-2021-wild-bericht-2019, djv-2025-wild-bericht-2023, lieury-2015-kompensation-fuchsbejagung, kaemmerle-2019-fuchsbejagung-kunstnester, pepin-2025-fuchsmanagement-jura, kowalczyk-2000-dachsdichte-bialowieza, byrne-2024-dachs-irland, rlz-2026-artensteckbriefe-kleine-marder, lehmann-2009-raubwildfang-roehrenfalle, fellwechsel-2021-annahmestopp, nordkurier-2019-fellwechsel-vorpommern, topagrar-2021-fellwechsel-saison, zvl-jena-2022-trichinenprobenahme, goretzki-2011-rotfuchs-ruegen, stier-1998-baummarder-mecklenburg, stubbe-1970-dachs-hakel, stubbe-stubbe-1977-rotfuchs-hakel]
 ---
 
 # Heimisches Raubwild in Thüringen
@@ -42,7 +42,7 @@ Fuchs, Dachs, Stein- und Baummarder, Iltis, Hermelin und Mauswiesel sind Haarwil
 
 **Fuchs.**
 - Geheckdichte (Revierangaben, WILD): Thüringen 0,77 (2013, 1.673 Reviere) und 0,71 Gehecke je 100 ha Jagdbezirksfläche (2019, 2.720 Reviere); Bund 0,89, Länder 0,47–1,42. Der Fuchs kam 2019 in 87 % der Thüringer Reviere vor, dem niedrigsten Länderwert [djv-2021-wild-bericht-2019, S. 30, 32].
-- Umrechnung nach dem WILD-Verfahren: etwa 2,5 Altfüchse je Geheck (1,5 Fähen je Rüde, nur sekundär), Welpen 4–5 je Geheck (nur sekundär), im Biologiekasten 3–7 [djv-2017-wild-bericht-2015, S. 22; djv-2021-wild-bericht-2019, S. 30]. Streifgebiet 100–500 ha [djv-2021-wild-bericht-2019, S. 30]; im Südschwarzwald rund 197 ha, Dichte dort unter 5 Füchse je km² [kaemmerle-2019-fuchsbejagung-kunstnester, S. 3, 5].
+- Umrechnung nach dem WILD-Verfahren: etwa 2,5 Altfüchse je Geheck (im WILD-Bericht mit 1,5 Fähen je Rüde begründet; die Grundlagenarbeit rechnet umgekehrt mit 1,5 Rüden je Fähe, und nur das ergibt 2,5), Welpen 4–5 je Geheck, im Biologiekasten 3–7 [djv-2017-wild-bericht-2015, S. 22; djv-2021-wild-bericht-2019, S. 30]. Streifgebiet 100–500 ha [djv-2021-wild-bericht-2019, S. 30]; im Südschwarzwald rund 197 ha, Dichte dort unter 5 Füchse je km² [kaemmerle-2019-fuchsbejagung-kunstnester, S. 3, 5].
 - Eigene Rechnung (Schätzung): 0,71 × 2,5 ≈ 1,8 Altfüchse je 100 ha im Frühjahr (Mindestwert, da Gehecke übersehen werden) und 2,8–3,6 Welpen je 100 ha; im Spätsommer also rund 4,6–5,4 Füchse je 100 ha.
 - Nordfrankreich (Agrarland, 2002–2012): Februardichte 0,3–2,5 Füchse je km² (Mittel 1,02); Tragfähigkeit im Mittel 1,5 (je Gebiet 0,9–8,3) Füchse je km²; höchste jährliche Wachstumsrate einschließlich Zuwanderung 1,56 [lieury-2015-kompensation-fuchsbejagung, S. 428–429, Tab. 1].
 
@@ -55,6 +55,14 @@ Fuchs, Dachs, Stein- und Baummarder, Iltis, Hermelin und Mauswiesel sind Haarwil
 - Würfe: Stein- und Baummarder 2–4 Junge (Tragzeit rund 9 Monate mit Keimruhe), Iltis 4–8 Junge (Tragzeit rund 42 Tage) [djv-2018-wild-bericht-2016, S. 28, 30, 32]. Steinmarderstrecke in Niederwildregionen 0,4–1,1 je 100 ha [ebd., S. 29]. Nach 1990 brach die ostdeutsche Marderstrecke durch den Wegfall der Raubwildprämie und das Tellereisenverbot ein [ebd., S. 28].
 - Rote Liste Deutschland 2020: Iltis gefährdet (3), Hermelin und Mauswiesel „Daten unzureichend“ [rlz-2026-artensteckbriefe-kleine-marder].
 - Dichten von Mardern, Iltis und Hermelin in mitteleuropäischen Wäldern wurden nicht aus einer gelesenen Primärquelle gefunden (offen).
+
+- Primärquellen aus Ostdeutschland: 4,76 Welpen je Wurf im Hakel (108 Würfe, 1962–1976) [stubbe-stubbe-1977-rotfuchs-hakel, S. 167, Tab. 5] und 4,64 auf Rügen (253 Gehecke) [goretzki-2011-rotfuchs-ruegen, S. 237]. Der Faktor 2,5 Altfüchse je Geheck folgt aus einem angenommenen Verhältnis von 1,5 Rüden je Fähe [stubbe-stubbe-1977-rotfuchs-hakel, S. 172].
+- Zuwachs je Jahr: 190 % des Elternbestands im Hakel [stubbe-stubbe-1977-rotfuchs-hakel, S. 165–167], mindestens 200 % auf Rügen [goretzki-2011-rotfuchs-ruegen, S. 243–244]. Bei gleichbleibendem Bestand überlebt damit rechnerisch nur rund ein Drittel aller Füchse das Jahr, Jagd und Abwanderung eingerechnet (eigene Rechnung, Schätzung).
+- Frühjahrsdichte: unter Tollwut 0,69 je 100 ha im Hakel [stubbe-stubbe-1977-rotfuchs-hakel, S. 173] und 1,3–1,5 auf Rügen, nach der Tilgung dort 2,9–3,5 [goretzki-2011-rotfuchs-ruegen, S. 240].
+- Freie Reviere füllten sich im Hakel bis zur nächsten Fortpflanzung durch Zuwanderung wieder auf [stubbe-stubbe-1977-rotfuchs-hakel, S. 173]. Junge Rüden wandern weiter als Fähen: 75 % bis 12,5 km gegen unter 2 km [goretzki-2011-rotfuchs-ruegen, S. 237–238].
+- Zuwachs im Hakel 30–40 % des Bestands zu Jahresbeginn, gemessen 39,5 % im Jahr 1962; 2,36 Welpen je beobachtetem Wurf [stubbe-1970-dachs-hakel, S. 119, 122].
+- **Widerspruch zur Strecke:** Bei mindestens 0,84 Altdachsen je 100 ha ergibt das 0,25–0,34 Jungdachse je 100 ha und Jahr (eigene Rechnung). Die Thüringer Strecke von 0,18 einschließlich Fallwild liegt darunter und ist damit tragbar. Die Bestandsgleichung mit r = 0,3 und K = 1,2 erlaubt dagegen höchstens 0,09. Der Fehler liegt eher in der Gleichung oder im zu niedrigen Startbestand als in der Strecke (Einordnung).
+- Baummarder in Mecklenburger Waldinseln: Aktionsraum Rüden 227 ha (n = 3), Fähen 152 ha (n = 2) [stier-1998-baummarder-mecklenburg, S. 183, Tab. 2]. Ein Paar auf 136–201 ha Wald entspricht höchstens 1,0–1,5 Tieren je 100 ha Wald (eigene Rechnung). In großen Wäldern sind die Aktionsräume ein Vielfaches größer [stier-1998-baummarder-mecklenburg, S. 188, dort nach anderen Arbeiten].
 
 ### Jagd, Verwertung, Kosten
 

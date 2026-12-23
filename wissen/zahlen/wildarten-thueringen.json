@@ -9244,5 +9244,237 @@
     "quelle": "djv-2025-wild-bericht-2023",
     "fundstelle": "S. 44–45",
     "status": "belegt"
+  },
+  {
+    "id": "nr3-fuchs-zuwachs-hakel",
+    "groesse": "Jährlicher Zuwachs des Fuchses, Welpen mit vier Wochen gegen Elternbestand im Frühjahr",
+    "wert": 190,
+    "spanne": [
+      139,
+      265
+    ],
+    "einheit": "%",
+    "bezugsjahr": 1976,
+    "geltung": "Hakel (Harzvorland), Tollwutzeit, scharf bejagt, 1962–1976",
+    "quelle": "stubbe-stubbe-1977-rotfuchs-hakel",
+    "fundstelle": "S. 165–167, Tab. 5",
+    "status": "belegt",
+    "anmerkung": "Spanne: Einzeljahre 1962–1976. Elternbestand aus der Geheckzahl gerechnet."
+  },
+  {
+    "id": "nr3-fuchs-welpen-je-wurf-hakel",
+    "groesse": "Beobachtete Welpen je Wurf, Fuchs",
+    "wert": 4.76,
+    "einheit": "Welpen je Wurf",
+    "bezugsjahr": 1976,
+    "geltung": "Hakel (Harzvorland), Tollwutzeit, scharf bejagt, 108 Würfe",
+    "quelle": "stubbe-stubbe-1977-rotfuchs-hakel",
+    "fundstelle": "S. 167, Tab. 5",
+    "status": "belegt",
+    "anmerkung": "Mit den Verlusten der ersten vier Wochen 5,68."
+  },
+  {
+    "id": "nr3-fuchs-welpenverlust-vier-wochen",
+    "groesse": "Verlust an Fuchswelpen in den ersten vier Wochen",
+    "wert": 16,
+    "einheit": "%",
+    "bezugsjahr": 1976,
+    "geltung": "Hakel (Harzvorland), Tollwutzeit, scharf bejagt",
+    "quelle": "stubbe-stubbe-1977-rotfuchs-hakel",
+    "fundstelle": "S. 167, Tab. 5",
+    "status": "belegt",
+    "anmerkung": "Beobachtete Verluste, eher Mindestwert."
+  },
+  {
+    "id": "nr3-fuchs-fruehjahrsdichte-hakel",
+    "groesse": "Frühjahrsdichte Fuchs",
+    "wert": 0.69,
+    "spanne": [
+      0.46,
+      1.04
+    ],
+    "einheit": "Füchse je 100 ha",
+    "bezugsjahr": 1976,
+    "geltung": "Hakel (Harzvorland), Tollwutzeit, scharf bejagt; Revierfläche Feld und Wald 1:1",
+    "quelle": "stubbe-stubbe-1977-rotfuchs-hakel",
+    "fundstelle": "S. 167, Tab. 5; S. 173",
+    "status": "belegt",
+    "anmerkung": "Unter Tollwut und scharfer Bejagung; nicht als heutige Dichte verwenden."
+  },
+  {
+    "id": "nr3-fuchs-altfuechse-je-geheck",
+    "groesse": "Altfüchse je Geheck (Umrechnungsfaktor)",
+    "wert": 2.5,
+    "einheit": "Füchse je Geheck",
+    "bezugsjahr": 1976,
+    "geltung": "DDR, Rechenregel",
+    "quelle": "stubbe-stubbe-1977-rotfuchs-hakel",
+    "fundstelle": "S. 172",
+    "status": "belegt",
+    "anmerkung": "Aus angenommenem Geschlechterverhältnis 1,5 Rüden je Fähe; berücksichtigt nicht tragende Fähen nur pauschal."
+  },
+  {
+    "id": "nr3-fuchs-welpen-je-wurf-ruegen",
+    "groesse": "Welpen je vollständig gefangenem Geheck, Fuchs",
+    "wert": 4.64,
+    "spanne": [
+      1,
+      12
+    ],
+    "einheit": "Welpen je Geheck",
+    "bezugsjahr": 2007,
+    "geltung": "Insel Rügen, 253 Gehecke",
+    "quelle": "goretzki-2011-rotfuchs-ruegen",
+    "fundstelle": "S. 237, Tab. 1",
+    "status": "belegt",
+    "anmerkung": "Spanne: kleinster und größter Wurf."
+  },
+  {
+    "id": "nr3-fuchs-fruehjahrsdichte-ruegen-ohne-tollwut",
+    "groesse": "Frühjahrsdichte Fuchs nach Tilgung der Tollwut",
+    "spanne": [
+      2.9,
+      3.5
+    ],
+    "einheit": "Füchse je 100 ha",
+    "bezugsjahr": 1993,
+    "geltung": "Insel Rügen, 1992 und 1993, Rückrechnung",
+    "quelle": "goretzki-2011-rotfuchs-ruegen",
+    "fundstelle": "S. 240",
+    "status": "belegt",
+    "anmerkung": "Mit Tollwut (Markierungsjahre 1988/89) 1,3–1,5. Wenig Austausch mit dem Festland."
+  },
+  {
+    "id": "nr3-fuchs-abwanderung-faehe-p75",
+    "groesse": "Entfernung vom Wurfbau, in der 75 % der markierten Fähen zurückgemeldet wurden",
+    "wert": 2,
+    "einheit": "km",
+    "bezugsjahr": 2007,
+    "geltung": "Insel Rügen",
+    "quelle": "goretzki-2011-rotfuchs-ruegen",
+    "fundstelle": "S. 237",
+    "status": "belegt",
+    "anmerkung": "„Unter 2 km“; Obergrenze."
+  },
+  {
+    "id": "nr3-fuchs-abwanderung-ruede-p75",
+    "groesse": "Entfernung vom Wurfbau, in der 75 % der markierten Rüden zurückgemeldet wurden",
+    "wert": 12.5,
+    "einheit": "km",
+    "bezugsjahr": 2007,
+    "geltung": "Insel Rügen",
+    "quelle": "goretzki-2011-rotfuchs-ruegen",
+    "fundstelle": "S. 238",
+    "status": "belegt",
+    "anmerkung": "Größte Entfernung beider Geschlechter 32,5 km."
+  },
+  {
+    "id": "nr3-fuchs-jahresueberleben-gleichgewicht",
+    "groesse": "Mittleres Jahresüberleben des Fuchses bei gleichbleibendem Bestand, Jung- und Altfüchse zusammen",
+    "wert": 0.34,
+    "spanne": [
+      0.33,
+      0.35
+    ],
+    "einheit": "Anteil je Jahr",
+    "bezugsjahr": 2011,
+    "geltung": "rechnerisch, aus Hakel und Rügen",
+    "quelle": "stubbe-stubbe-1977-rotfuchs-hakel",
+    "fundstelle": "eigene Rechnung: 1/(1 + Zuwachs) mit 190 % (S. 167, Tab. 5) und 200 % (goretzki-2011-rotfuchs-ruegen, S. 243–244)",
+    "status": "schaetzung",
+    "anmerkung": "Eigene Rechnung, keine Messung. Gilt ab vier Wochen Alter, enthält Jagd und Abwanderung; Zuwanderung senkt den wahren Wert."
+  },
+  {
+    "id": "nr3-dachs-zuwachs-hakel",
+    "groesse": "Jährlicher Zuwachs des Dachses, bezogen auf den Gesamtbestand zu Jahresbeginn",
+    "spanne": [
+      30,
+      40
+    ],
+    "einheit": "%",
+    "bezugsjahr": 1969,
+    "geltung": "Hakel (Harzvorland)",
+    "quelle": "stubbe-1970-dachs-hakel",
+    "fundstelle": "S. 122; Messung 1962: 39,5 % (S. 119)",
+    "status": "belegt",
+    "anmerkung": "Vollständige Erfassung nur 1962. Bruttozuwachs, natürliche Sterblichkeit älterer Tiere nicht abgezogen."
+  },
+  {
+    "id": "nr3-dachs-welpen-je-wurf-hakel",
+    "groesse": "Beobachtete Welpen je Wurf, Dachs",
+    "wert": 2.36,
+    "spanne": [
+      1,
+      4
+    ],
+    "einheit": "Welpen je Wurf",
+    "bezugsjahr": 1969,
+    "geltung": "Hakel, 14 Würfe 1962–1969",
+    "quelle": "stubbe-1970-dachs-hakel",
+    "fundstelle": "S. 119, Tab. 2",
+    "status": "belegt",
+    "anmerkung": "Am Bau beobachtet, nach den ersten Verlusten."
+  },
+  {
+    "id": "nr3-dachs-zuwachs-je-100ha-th-schaetzung",
+    "groesse": "Jährlicher Bruttozuwachs des Dachses in Thüringen",
+    "spanne": [
+      0.25,
+      0.34
+    ],
+    "einheit": "Dachse je 100 ha",
+    "bezugsjahr": 2019,
+    "geltung": "Thüringen, rechnerisch",
+    "quelle": "stubbe-1970-dachs-hakel",
+    "fundstelle": "eigene Rechnung: 0,84 Altdachse je 100 ha (Mindestwert aus wa-dachs-gehecke-th-2019 × 2) × 0,30 bis 0,40 (S. 122)",
+    "status": "schaetzung",
+    "anmerkung": "Eigene Rechnung. Vergleich: Strecke 0,18 je 100 ha einschließlich Fallwild."
+  },
+  {
+    "id": "nr3-baummarder-aktionsraum-ruede",
+    "groesse": "Aktionsraum Baummarder, Rüde (MCP)",
+    "wert": 227,
+    "spanne": [
+      114,
+      354
+    ],
+    "einheit": "ha",
+    "bezugsjahr": 1998,
+    "geltung": "Waldinseln Südwest-Mecklenburg, n = 3",
+    "quelle": "stier-1998-baummarder-mecklenburg",
+    "fundstelle": "S. 183, Tab. 2",
+    "status": "belegt",
+    "anmerkung": "In großen Wäldern anderer Länder 900–2.800 ha (S. 188, sekundär)."
+  },
+  {
+    "id": "nr3-baummarder-aktionsraum-faehe",
+    "groesse": "Aktionsraum Baummarder, Fähe (MCP)",
+    "wert": 152,
+    "spanne": [
+      138,
+      166
+    ],
+    "einheit": "ha",
+    "bezugsjahr": 1998,
+    "geltung": "Waldinseln Südwest-Mecklenburg, n = 2",
+    "quelle": "stier-1998-baummarder-mecklenburg",
+    "fundstelle": "S. 183, Tab. 2",
+    "status": "belegt",
+    "anmerkung": "In großen Wäldern anderer Länder 300–1.000 ha (S. 188, sekundär)."
+  },
+  {
+    "id": "nr3-baummarder-dichte-waldinsel-schaetzung",
+    "groesse": "Sesshafte Baummarder je 100 ha Wald in kleinen Waldinseln",
+    "spanne": [
+      1.0,
+      1.5
+    ],
+    "einheit": "Tiere je 100 ha Wald",
+    "bezugsjahr": 1998,
+    "geltung": "Waldinseln von 136 und 201 ha",
+    "quelle": "stier-1998-baummarder-mecklenburg",
+    "fundstelle": "eigene Rechnung: ein Rüde und eine Fähe auf 201 und 136 ha (S. 185, 191)",
+    "status": "schaetzung",
+    "anmerkung": "Eigene Rechnung, Obergrenze: Aktionsräume reichten über die Waldinsel hinaus. Nicht für geschlossene Mittelgebirgswälder."
   }
 ]

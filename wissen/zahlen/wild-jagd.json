@@ -3635,5 +3635,366 @@
     "fundstelle": "§ 17 Abs. 1 Nr. 4 BJagdG",
     "status": "belegt",
     "anmerkung": "Sachschäden 50.000 €; Hunde nicht erwähnt"
+  },
+  {
+    "id": "nr3-pirsch-rot-nz-gesehen-je-tag",
+    "groesse": "Gesehene Hirsche je Jagdtag auf der Pirsch",
+    "spanne": [
+      0.46,
+      0.63
+    ],
+    "einheit": "Stück/Jagdtag",
+    "bezugsjahr": 1993,
+    "geltung": "Neuseeland, Pureora, Rothirsch, Pirsch im Wald (Fremdwert)",
+    "quelle": "fraser-1996-pureora-jagderfolg",
+    "fundstelle": "S. 16",
+    "status": "belegt",
+    "anmerkung": "Tiere, nicht Anblickereignisse; 1989/90–1993"
+  },
+  {
+    "id": "nr3-pirsch-rot-nz-erlegt-je-tag",
+    "groesse": "Erlegte Hirsche je Jagdtag auf der Pirsch",
+    "spanne": [
+      0.13,
+      0.21
+    ],
+    "einheit": "Stück/Jagdtag",
+    "bezugsjahr": 1993,
+    "geltung": "Neuseeland, Pureora, Rothirsch, Pirsch im Wald (Fremdwert)",
+    "quelle": "fraser-1996-pureora-jagderfolg",
+    "fundstelle": "S. 17",
+    "status": "belegt",
+    "anmerkung": "1989/90–1993"
+  },
+  {
+    "id": "nr3-pirsch-rot-nz-tage-je-stueck-sommer",
+    "groesse": "Jagdtage je erlegtem Hirsch, Sommer",
+    "wert": 5.0,
+    "einheit": "Tage/Stück",
+    "bezugsjahr": 1993,
+    "geltung": "Neuseeland, Pureora, Rothirsch, Pirsch im Wald (Fremdwert)",
+    "quelle": "fraser-1996-pureora-jagderfolg",
+    "fundstelle": "S. 17",
+    "status": "belegt",
+    "anmerkung": "Unterschiede zwischen den Jagdzeiten signifikant"
+  },
+  {
+    "id": "nr3-pirsch-rot-nz-tage-je-stueck-brunft",
+    "groesse": "Jagdtage je erlegtem Hirsch, Brunft",
+    "wert": 6.7,
+    "einheit": "Tage/Stück",
+    "bezugsjahr": 1993,
+    "geltung": "Neuseeland, Pureora, Rothirsch, Pirsch im Wald (Fremdwert)",
+    "quelle": "fraser-1996-pureora-jagderfolg",
+    "fundstelle": "S. 17",
+    "status": "belegt",
+    "anmerkung": "Viele Jäger warten in der Brunft auf Hirsche"
+  },
+  {
+    "id": "nr3-pirsch-rot-nz-tage-je-stueck-winter",
+    "groesse": "Jagdtage je erlegtem Hirsch, Winter",
+    "wert": 8.3,
+    "einheit": "Tage/Stück",
+    "bezugsjahr": 1993,
+    "geltung": "Neuseeland, Pureora, Rothirsch, Pirsch im Wald (Fremdwert)",
+    "quelle": "fraser-1996-pureora-jagderfolg",
+    "fundstelle": "S. 17",
+    "status": "belegt",
+    "anmerkung": "Auch die Sichtungsrate ist im Winter signifikant niedriger"
+  },
+  {
+    "id": "nr3-pirsch-rot-nz-erlegt-je-gesehen",
+    "groesse": "Erlegte je gesehenem Hirsch auf der Pirsch",
+    "wert": 0.32,
+    "spanne": [
+      0.3,
+      0.39
+    ],
+    "einheit": "Anteil",
+    "bezugsjahr": 1993,
+    "geltung": "Neuseeland, Pureora, Rothirsch, Pirsch im Wald (Fremdwert)",
+    "quelle": "fraser-1996-pureora-jagderfolg",
+    "fundstelle": "S. 17",
+    "status": "belegt",
+    "anmerkung": "Blöcke mit mehr Offenfläche 0,46 und 0,55, übrige 0,28–0,39 (S. 19)"
+  },
+  {
+    "id": "nr3-pirsch-rot-nz-gesehen-je-stunde",
+    "groesse": "Gesehene Hirsche je Pirschstunde",
+    "spanne": [
+      0.08,
+      0.14
+    ],
+    "einheit": "Stück/h",
+    "bezugsjahr": 1993,
+    "geltung": "Neuseeland, Pureora, Rothirsch, Pirsch im Wald (Fremdwert)",
+    "quelle": "fraser-1996-pureora-jagderfolg",
+    "fundstelle": "S. 12 Tab. 2, S. 16",
+    "status": "schaetzung",
+    "anmerkung": "Eigene Rechnung: 0,46–0,63 je Tag geteilt durch 4,5 h (Tabellensummen) bis 5,5 h (Textangabe)"
+  },
+  {
+    "id": "nr3-pirsch-rot-nz-stunden-je-stueck",
+    "groesse": "Pirschstunden je erlegtem Hirsch, nach Jagdzeit",
+    "spanne": [
+      23,
+      46
+    ],
+    "einheit": "h/Stück",
+    "bezugsjahr": 1993,
+    "geltung": "Neuseeland, Pureora, Rothirsch, Pirsch im Wald (Fremdwert)",
+    "quelle": "fraser-1996-pureora-jagderfolg",
+    "fundstelle": "S. 12 Tab. 2, S. 17",
+    "status": "schaetzung",
+    "anmerkung": "Eigene Rechnung: Tage je Stück mal Stunden je Tag (Tabelle 4,5/4,75/4,1; Text 5,4/5,6/5,5): Sommer 23–27, Brunft 32–38, Winter 34–46 h"
+  },
+  {
+    "id": "nr3-pirsch-sika-nz-erlegt-je-tag",
+    "groesse": "Erlegte Hirsche je Jagdtag auf der Pirsch",
+    "spanne": [
+      0.14,
+      0.18
+    ],
+    "einheit": "Stück/Jagdtag",
+    "bezugsjahr": 1994,
+    "geltung": "Neuseeland, Kaimanawa, überwiegend Sika, Pirsch (Fremdwert)",
+    "quelle": "fraser-speedy-1997-kaimanawa-jagddruck",
+    "fundstelle": "S. 15",
+    "status": "belegt",
+    "anmerkung": "0,14 für 1983–1988, 0,18 für 1989–1994; Erfassung 1989 umgestellt"
+  },
+  {
+    "id": "nr3-pirsch-sika-nz-stunden-je-stueck",
+    "groesse": "Pirschstunden je erlegtem Hirsch",
+    "spanne": [
+      33,
+      44
+    ],
+    "einheit": "h/Stück",
+    "bezugsjahr": 1994,
+    "geltung": "Neuseeland, Kaimanawa, überwiegend Sika, Pirsch (Fremdwert)",
+    "quelle": "fraser-speedy-1997-kaimanawa-jagddruck",
+    "fundstelle": "S. 11, 15",
+    "status": "schaetzung",
+    "anmerkung": "Eigene Rechnung: 5,5–7,3 Tage mal 6 h je Tag; die 6 h sind in der Quelle eine Annahme"
+  },
+  {
+    "id": "nr3-pirsch-sika-nz-erlegt-je-gesehen",
+    "groesse": "Erlegte je gesehenem Hirsch auf der Pirsch",
+    "wert": 0.21,
+    "spanne": [
+      0.15,
+      0.26
+    ],
+    "einheit": "Anteil",
+    "bezugsjahr": 1995,
+    "geltung": "Neuseeland, Kaimanawa, überwiegend Sika, Pirsch (Fremdwert)",
+    "quelle": "fraser-speedy-1997-kaimanawa-jagddruck",
+    "fundstelle": "S. 15–16",
+    "status": "belegt",
+    "anmerkung": "Spanne nach Monat: Juni 15 %, Dezember 26 %; nach Block 18–30 %"
+  },
+  {
+    "id": "nr3-begegnung-rot-nz-nur-gehoert",
+    "groesse": "Anteil der Begegnungen, bei denen Hirsche nur gehört wurden",
+    "wert": 0.52,
+    "einheit": "Anteil",
+    "bezugsjahr": 2015,
+    "geltung": "Neuseeland, South Westland, Beobachter zu Fuß im dichten Wald (Fremdwert)",
+    "quelle": "malham-2019-rothirsch-begegnungsrate-westland",
+    "fundstelle": "S. 4",
+    "status": "schaetzung",
+    "anmerkung": "Eigene Rechnung: 228 von 442 Begegnungen; Beobachter, keine Jäger"
+  },
+  {
+    "id": "nr3-aufwand-wiederkaeuer-at-stunden",
+    "groesse": "Reine Jagdzeit je Stück wiederkäuendes Schalenwild",
+    "wert": 20,
+    "einheit": "h/Stück",
+    "bezugsjahr": 2017,
+    "geltung": "Österreich, alle Einzeljagdarten",
+    "quelle": "reimoser-2017-leistungen-jagd",
+    "fundstelle": "S. 57–58",
+    "status": "schaetzung",
+    "anmerkung": "Zugrunde liegende Studien nicht einzeln genannt; Schwarzwild erheblich mehr"
+  },
+  {
+    "id": "nr3-aufwand-gesamtzeit-faktor",
+    "groesse": "Gesamtzeit je Stück im Verhältnis zur reinen Jagdzeit",
+    "wert": 3,
+    "einheit": "Faktor",
+    "bezugsjahr": 2017,
+    "geltung": "Österreich",
+    "quelle": "reimoser-2017-leistungen-jagd",
+    "fundstelle": "S. 58",
+    "status": "schaetzung",
+    "anmerkung": "Mit Anfahrt, Wegen, Nachsuche, Wildbretversorgung, Bau von Einrichtungen; nach Umfragen"
+  },
+  {
+    "id": "nr3-aufwand-schwarzwild-cz-stunden",
+    "groesse": "Jagdstunden je erlegter Sau, Selbstauskunft",
+    "wert": 47.6,
+    "einheit": "h/Stück",
+    "bezugsjahr": 2022,
+    "geltung": "Tschechien",
+    "quelle": "drimaj-2022-schwarzwild-jaegerbefragung-tschechien",
+    "fundstelle": "S. 1",
+    "status": "schaetzung",
+    "anmerkung": "Vorläufig, alle Jagdarten gemischt"
+  },
+  {
+    "id": "nr3-aufwand-pirschanteil-schwarzwild-cz",
+    "groesse": "Anteil der Pirsch an der Schwarzwildjagd",
+    "wert": 0.25,
+    "einheit": "Anteil",
+    "bezugsjahr": 2022,
+    "geltung": "Tschechien",
+    "quelle": "drimaj-2022-schwarzwild-jaegerbefragung-tschechien",
+    "fundstelle": "S. 1, Diagramm",
+    "status": "schaetzung",
+    "anmerkung": "Vorläufige Selbstauskunft; Ansitz nahe Kirrung oder Fütterung 47 %"
+  },
+  {
+    "id": "nr3-jagd-rot-no-gesehen-je-jaegertag",
+    "groesse": "Gesehene Hirsche je Jägertag, alle Jagdarten",
+    "spanne": [
+      1.57,
+      1.84
+    ],
+    "einheit": "Stück/Jägertag",
+    "bezugsjahr": 2020,
+    "geltung": "Norwegen, Gemeinde Bergen, Rothirsch (Fremdwert)",
+    "quelle": "bergen-2021-statusrapport-hjort",
+    "fundstelle": "S. 4",
+    "status": "belegt",
+    "anmerkung": "2016–2020; Doppelzählungen möglich"
+  },
+  {
+    "id": "nr3-jagd-rot-no-erlegt-je-jaegertag",
+    "groesse": "Erlegte Hirsche je Jägertag, alle Jagdarten",
+    "spanne": [
+      0.12,
+      0.2
+    ],
+    "einheit": "Stück/Jägertag",
+    "bezugsjahr": 2020,
+    "geltung": "Norwegen, Gemeinde Bergen, Rothirsch (Fremdwert)",
+    "quelle": "bergen-2021-statusrapport-hjort",
+    "fundstelle": "S. 4",
+    "status": "belegt",
+    "anmerkung": "2016–2020"
+  },
+  {
+    "id": "nr3-sitzmeidung-jagdstunden-je-ansitz",
+    "groesse": "Nutzung des Umkreises eines Sitzes in den Jagdstunden je weiterem Ansitz",
+    "wert": 0.976,
+    "spanne": [
+      0.924,
+      1.031
+    ],
+    "einheit": "Faktor",
+    "bezugsjahr": 2015,
+    "geltung": "USA, South Carolina, weiblicher Weißwedelhirsch (Fremdwert)",
+    "quelle": "sullivan-2016-hochsitz-meidung-weisswedelhirsch",
+    "fundstelle": "S. 41",
+    "status": "belegt",
+    "anmerkung": "Nicht signifikant verschieden von 1 (p = 0,37); Umkreis unter 200 m"
+  },
+  {
+    "id": "nr3-ansitz-anblick-reh-je-stunde",
+    "groesse": "Anblickrate Reh je Ansitzstunde",
+    "spanne": [
+      0.14,
+      0.19
+    ],
+    "einheit": "1/h",
+    "bezugsjahr": 2021,
+    "geltung": "Nordrhein-Westfalen",
+    "quelle": "heute-2022-rehwildprojekt-nrw",
+    "fundstelle": "jv-ansitz-anblick-reh-nrw mit jv-ansitz-dauer-mittel",
+    "status": "schaetzung",
+    "anmerkung": "Eigene Rechnung: −ln(1−p)/3,3 h mit p = 0,38–0,47; Dauer aus einer Schwarzwildstudie übertragen"
+  },
+  {
+    "id": "nr3-ansitz-anblick-schwarzwild-je-stunde",
+    "groesse": "Anblickrate Schwarzwild je Ansitzstunde",
+    "wert": 0.07,
+    "einheit": "1/h",
+    "bezugsjahr": 2007,
+    "geltung": "Baden-Württemberg, Böblingen",
+    "quelle": "linderoth-2008-aufwand-schwarzwildjagd",
+    "fundstelle": "jv-ansitz-anblick-schwarzwild mit jv-ansitz-dauer-mittel",
+    "status": "schaetzung",
+    "anmerkung": "Eigene Rechnung: −ln(1−0,2)/3,3 h"
+  },
+  {
+    "id": "nr3-sw-minderbesuch-nach-drueckjagd",
+    "groesse": "Dauer, für die nach einer Drückjagd weniger Sauen im Gebiet erscheinen",
+    "wert": 45,
+    "spanne": [
+      45,
+      60
+    ],
+    "einheit": "Tage",
+    "bezugsjahr": 2016,
+    "geltung": "Schongebiete Montseny (Katalonien), Kameras ohne Köder",
+    "quelle": "colomer-2021-drueckjagd-schongebiet-wildschwein",
+    "fundstelle": "S. 5–6",
+    "status": "belegt",
+    "anmerkung": "Gesichert in 6 von 7 Fällen; nach 60 Tagen nur noch in 1 von 4. Keine Strecke einer zweiten Jagd."
+  },
+  {
+    "id": "nr3-dam-verlassen-jagdgebiet",
+    "groesse": "Anteil der Damtiere, die das Jagdgebiet während der Bewegungsjagd verlassen",
+    "wert": 40,
+    "einheit": "%",
+    "bezugsjahr": 2012,
+    "geltung": "Schweden, 11 Tiere, 25 Fälle",
+    "quelle": "svensson-2012-damwild-drueckjagd",
+    "fundstelle": "S. 13, Tab. 9 (10 von 25)",
+    "status": "belegt",
+    "anmerkung": "Studentenarbeit. Am Folgetag standen 21 von 25 im Gebiet."
+  },
+  {
+    "id": "nr3-wolf-freigabequote-jungwoelfe-hessen",
+    "groesse": "Zur Jagd freigegebener Anteil der erwarteten Jungwölfe",
+    "wert": 40,
+    "einheit": "%",
+    "bezugsjahr": 2026,
+    "geltung": "Hessen, Jagdjahr 2026/27",
+    "quelle": "vgh-hessen-2026-8-b-2289-26-wolf",
+    "fundstelle": "Rn. 34, 39",
+    "status": "belegt",
+    "anmerkung": "Vier Jungwölfe, abzüglich zweier Totfunde (Rn. 2). In Thüringen gibt es noch keinen solchen Plan."
+  },
+  {
+    "id": "nr3-rebhuhn-jagdzeit-th",
+    "groesse": "Jagdzeit Rebhuhn",
+    "spanne": [
+      274,
+      334
+    ],
+    "einheit": "Tag im Jahr (erster, letzter)",
+    "bezugsjahr": 2019,
+    "geltung": "Thüringen",
+    "quelle": "thuerjzvo-2019",
+    "fundstelle": "§ 2 Nr. 1 i",
+    "status": "belegt",
+    "anmerkung": "1.10. bis 30.11.; Fundstelle nach dem Eintrag verfahren/treibjagd-niederwild.md, in dieser Runde nicht neu am Text geprüft."
+  },
+  {
+    "id": "nr3-rehbock-jagdzeit-gesellschaftsjagd-th",
+    "groesse": "Zusätzliche Jagdzeit für Rehböcke auf Gesellschaftsjagden",
+    "spanne": [
+      289,
+      15
+    ],
+    "einheit": "Tag im Jahr (erster, letzter des Folgejahrs)",
+    "bezugsjahr": 2019,
+    "geltung": "Thüringen",
+    "quelle": "thuerjzvo-2019",
+    "fundstelle": "§ 2",
+    "status": "belegt",
+    "anmerkung": "16.10. bis 15.1.; Tag 15 liegt im Folgejahr. Nach dem vorhandenen Steckbrief, nicht neu am Text geprüft."
   }
 ]

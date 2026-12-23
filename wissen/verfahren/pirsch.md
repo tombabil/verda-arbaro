@@ -1,17 +1,17 @@
 ---
 titel: Pirsch – Einzeljagd in Bewegung
 thema: verfahren
-status: offen
+status: schaetzung
 stand: 2026-12-23
 geltung: Deutschland; Rechtsrahmen Thüringen
-quellen: [sigmund-2018-schwarzwildbewirtschaftung-bw, martin-2017-bleifreie-munition-jagd, thjg-2025, svlfg-2024-vsg-4-4-jagd, tlt-2017-drs-6-4860-jagd-suedthueringen, heute-2022-rehwildprojekt-nrw, deutz-pless-2006-oebf-stoeberjagd-wildbret, baur-2021-wetter-rehwildstrecke-bayern, gordigiani-2021-mondlicht-wildschwein, deboer-2004-fluchtdistanz-reh-damwild]
+quellen: [sigmund-2018-schwarzwildbewirtschaftung-bw, martin-2017-bleifreie-munition-jagd, thjg-2025, svlfg-2024-vsg-4-4-jagd, tlt-2017-drs-6-4860-jagd-suedthueringen, heute-2022-rehwildprojekt-nrw, deutz-pless-2006-oebf-stoeberjagd-wildbret, baur-2021-wetter-rehwildstrecke-bayern, gordigiani-2021-mondlicht-wildschwein, deboer-2004-fluchtdistanz-reh-damwild, fraser-1996-pureora-jagderfolg, fraser-speedy-1997-kaimanawa-jagddruck, malham-2019-rothirsch-begegnungsrate-westland]
 ---
 
 # Pirsch
 
 ## Kurzfassung
 
-Bei der **Pirsch** geht der Jäger langsam und leise durch das Revier und schießt, wenn er Wild ausreichend nah und ruhig antrifft. Frei zugängliche Messwerte zu Stunden je erlegtem Stück wurden nicht gefunden. In der Befragung aus Baden-Württemberg ist die Pirsch als eigene Jagdart abgefragt, der Zahlenwert steht aber nur in einer Abbildung, die sich nicht ablesen ließ [sigmund-2018-schwarzwildbewirtschaftung-bw, Abb. 3]. Der Eintrag hat deshalb den Status `offen`.
+Bei der **Pirsch** geht der Jäger langsam und leise durch das Revier und schießt, wenn er Wild ausreichend nah und ruhig antrifft. Messwerte aus Mitteleuropa zu Stunden je erlegtem Stück wurden nicht gefunden; aus Neuseeland gibt es zwei Auswertungen von Jagdtagebüchern (23 bis 46 Stunden je Hirsch, eigene Rechnung). In der Befragung aus Baden-Württemberg ist die Pirsch als eigene Jagdart abgefragt, der Zahlenwert steht aber nur in einer Abbildung, die sich nicht ablesen ließ [sigmund-2018-schwarzwildbewirtschaftung-bw, Abb. 3]. Der Eintrag hat deshalb den Status `schaetzung`.
 
 ## Grundlagen
 
@@ -29,7 +29,19 @@ Bei der **Pirsch** geht der Jäger langsam und leise durch das Revier und schie�
 
 ## Zahlen
 
-Keine belastbaren Zahlen gefunden. Für das Spiel wird vorgeschlagen, die Pirsch beim Aufwand zwischen Ansitz und Drückjagd einzuordnen (Spielannahme, siehe `einzelansitz-und-gemeinschaftsansitz`).
+Für die Pirsch in Mitteleuropa fehlen weiter Messwerte. Aus Neuseeland gibt es zwei große Auswertungen von Jagdtagebüchern. Sie sind Fremdwerte: dichter Wald, andere Wilddichte, keine Hochsitze.
+
+| Größe | Rothirsch, Pureora | Sika, Kaimanawa |
+|---|---|---|
+| gesehen je Jagdtag | 0,46–0,63 [fraser-1996-pureora-jagderfolg, S. 16] | – |
+| erlegt je Jagdtag | 0,13–0,21 [ebd., S. 17] | 0,14–0,18 [fraser-speedy-1997-kaimanawa-jagddruck, S. 15] |
+| Jagdtage je Stück | Sommer 5,0, Brunft 6,7, Winter 8,3 [fraser-1996-pureora-jagderfolg, S. 17] | 5,5–7,3 [fraser-speedy-1997-kaimanawa-jagddruck, S. 15] |
+| Stunden je Stück (eigene Rechnung) | 23–46 | 33–44 |
+| erlegt je gesehenem Stück | 0,32 [fraser-1996-pureora-jagderfolg, S. 17] | 0,21 [fraser-speedy-1997-kaimanawa-jagddruck, S. 15] |
+
+Im Winter sahen die Jäger in Pureora signifikant weniger Hirsche [fraser-1996-pureora-jagderfolg, S. 17]. Wo der Wald offener war, kam auf jeden gesehenen Hirsch häufiger ein erlegter: 0,46 und 0,55 gegenüber 0,28 bis 0,39 [ebd., S. 19]; in Kaimanawa 30 % gegenüber 18 % [fraser-speedy-1997-kaimanawa-jagddruck, S. 16]. Bei Begehungen im dichten Wald wurden Hirsche in rund der Hälfte der Begegnungen nur gehört [malham-2019-rothirsch-begegnungsrate-westland, S. 4]. Ein direkter Vergleich von Pirsch und Ansitz im selben Revier wurde nicht gefunden.
+
+Für das Spiel wird vorgeschlagen, die Pirsch beim Aufwand zwischen Ansitz und Drückjagd einzuordnen (Spielannahme, siehe `einzelansitz-und-gemeinschaftsansitz`).
 
 ## Streitpunkte
 

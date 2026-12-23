@@ -80,5 +80,290 @@
 {"id": "wd-rot-dichte-einstand-thueringer-wald-1998", "groesse": "Rotwilddichte im Frühjahr in den Einstandsgebieten, aus der Strecke zurückgerechnet", "wert": 7.0, "spanne": [7.0, 8.1], "einheit": "Stück/100 ha Bewirtschaftungsfläche", "bezugsjahr": 1998, "geltung": "Großraum Thüringer Wald, 173.000 ha Bewirtschaftungsfläche", "quelle": "eckhardt-gaertner-2002-rotwild-thueringer-wald", "fundstelle": "S. 158–159; eigene Rechnung: 14.000 × 0,87 / 173.000 ha", "status": "schaetzung", "anmerkung": "Oberwert ohne Abzug der 13 % Strecke außerhalb der Gebiete. Die Losungszählung 1997/98 ergab im Mittel nur 3,7 (bs-losung-rotwild-dichte-th-1998)."},
 {"id": "wd-schwarz-dichte-brandenburg-losung", "groesse": "Winterdichte Schwarzwild nach Losungszählung", "wert": 2.6, "spanne": [1.5, 3.7], "einheit": "Stück/100 ha", "bezugsjahr": 2002, "geltung": "Brandenburg, zwei Oberförstereien, 8.352 ha, Winter 2000/01–2002/03", "quelle": "ahrens-dobias-2004-schalenwild-brandenburg", "fundstelle": "S. 132–133, Tab. 1; eigene Umrechnung", "status": "schaetzung", "anmerkung": "125, 216 und 310 Stück auf 8.352 ha. Nach Angabe der Autoren zurückhaltend zu beurteilen."},
 {"id": "wd-schwarz-sterblichkeit-jagd-europa", "groesse": "Jährliche Jagdsterblichkeit Schwarzwild, Gesamtpopulation, Mittel europäischer Studien", "wert": 56, "spanne": [1.7, 100], "einheit": "%", "bezugsjahr": 2022, "geltung": "Europa, 64 Werte", "quelle": "enetwild-2022-wildschwein-demographie-europa", "fundstelle": "S. 16–17, Tab. 12", "status": "belegt", "anmerkung": "Ungewichtetes Mittel sehr verschiedener Studien."},
-{"id": "wd-schwarz-sterblichkeit-natuerlich-europa", "groesse": "Jährliche natürliche Sterblichkeit Schwarzwild, Gesamtpopulation, Mittel europäischer Studien", "wert": 35.5, "spanne": [1.7, 100], "einheit": "%", "bezugsjahr": 2022, "geltung": "Europa, 13 Werte", "quelle": "enetwild-2022-wildschwein-demographie-europa", "fundstelle": "S. 16–17, Tab. 12", "status": "belegt", "anmerkung": "Ungewichtetes Mittel sehr verschiedener Studien."}
+{"id": "wd-schwarz-sterblichkeit-natuerlich-europa", "groesse": "Jährliche natürliche Sterblichkeit Schwarzwild, Gesamtpopulation, Mittel europäischer Studien", "wert": 35.5, "spanne": [1.7, 100], "einheit": "%", "bezugsjahr": 2022, "geltung": "Europa, 13 Werte", "quelle": "enetwild-2022-wildschwein-demographie-europa", "fundstelle": "S. 16–17, Tab. 12", "status": "belegt", "anmerkung": "Ungewichtetes Mittel sehr verschiedener Studien."},
+  {
+    "id": "nr3-rot-kalb-je-tier-2j-sept",
+    "groesse": "Anteil führender (Milch gebender) Tiere, zweijährig, am 1. September",
+    "wert": 0.57,
+    "einheit": "Kälber je Tier",
+    "bezugsjahr": 2013,
+    "geltung": "Djursland (Dänemark), 2008/09–2012/13",
+    "quelle": "sunde-haugaard-2014-krondyr-forvaltning",
+    "fundstelle": "S. 48, Abb. 29",
+    "status": "belegt",
+    "anmerkung": "Milch als Nachweis für ein Kalb."
+  },
+  {
+    "id": "nr3-rot-kalb-je-tier-ab3j-sept",
+    "groesse": "Anteil führender (Milch gebender) Tiere, älter als zwei Jahre, am 1. September",
+    "wert": 0.82,
+    "einheit": "Kälber je Tier",
+    "bezugsjahr": 2013,
+    "geltung": "Djursland (Dänemark), 2008/09–2012/13",
+    "quelle": "sunde-haugaard-2014-krondyr-forvaltning",
+    "fundstelle": "S. 48, Abb. 29",
+    "status": "belegt",
+    "anmerkung": "Milch als Nachweis für ein Kalb."
+  },
+  {
+    "id": "nr3-rot-zuwachs-weiblich-sept",
+    "groesse": "Kälber am 1. September je weiblichem Stück des Frühjahrsbestands einschließlich Schmaltiere",
+    "wert": 0.6,
+    "spanne": [
+      0.595,
+      0.63
+    ],
+    "einheit": "Kälber je weibliches Stück",
+    "bezugsjahr": 2013,
+    "geltung": "Dänemark, Altersaufbau Djursland und Oksbøl",
+    "quelle": "sunde-haugaard-2014-krondyr-forvaltning",
+    "fundstelle": "S. 5–7 und 48–49; eigene Rechnung: 0,18 × 0,57 + 0,60 × 0,82 = 0,595; Oksbøl (0,13 × 0,57 + 0,66 × 0,82) / 0,98 = 0,63",
+    "status": "schaetzung",
+    "anmerkung": "Fruchtbarkeit von Djursland auch für Oksbøl eingesetzt. Verordnung Thüringen: 0,75."
+  },
+  {
+    "id": "nr3-rot-zuwachs-gesamt-sept",
+    "groesse": "Kälber am 1. September je Stück Frühjahrsbestand bei Geschlechterverhältnis 1:1",
+    "wert": 0.3,
+    "spanne": [
+      0.3,
+      0.315
+    ],
+    "einheit": "Kälber je Stück",
+    "bezugsjahr": 2013,
+    "geltung": "Dänemark",
+    "quelle": "sunde-haugaard-2014-krondyr-forvaltning",
+    "fundstelle": "eigene Rechnung: nr3-rot-zuwachs-weiblich-sept × 0,5",
+    "status": "schaetzung"
+  },
+  {
+    "id": "nr3-rot-traechtig-1j",
+    "groesse": "Trächtige Tiere, einjährig",
+    "wert": 64,
+    "einheit": "%",
+    "bezugsjahr": 2013,
+    "geltung": "Djursland (Dänemark), 2008/09–2012/13",
+    "quelle": "sunde-haugaard-2014-krondyr-forvaltning",
+    "fundstelle": "S. 47",
+    "status": "belegt"
+  },
+  {
+    "id": "nr3-rot-traechtig-2j",
+    "groesse": "Trächtige Tiere, zweijährig",
+    "wert": 91,
+    "einheit": "%",
+    "bezugsjahr": 2013,
+    "geltung": "Djursland (Dänemark), 2008/09–2012/13",
+    "quelle": "sunde-haugaard-2014-krondyr-forvaltning",
+    "fundstelle": "S. 47",
+    "status": "belegt"
+  },
+  {
+    "id": "nr3-rot-traechtig-ab3j",
+    "groesse": "Trächtige Tiere, älter als zwei Jahre",
+    "wert": 93,
+    "einheit": "%",
+    "bezugsjahr": 2013,
+    "geltung": "Djursland (Dänemark), 2008/09–2012/13",
+    "quelle": "sunde-haugaard-2014-krondyr-forvaltning",
+    "fundstelle": "S. 47",
+    "status": "belegt"
+  },
+  {
+    "id": "nr3-rot-kalbverlust-weiblich-sept-folgejahr",
+    "groesse": "Sterblichkeit weiblicher Kälber vom 1. September bis zum Folgejahr, Jagd eingeschlossen",
+    "spanne": [
+      23,
+      33
+    ],
+    "einheit": "%",
+    "bezugsjahr": 2013,
+    "geltung": "Djursland (23) und Oksbøl (33)",
+    "quelle": "sunde-haugaard-2014-krondyr-forvaltning",
+    "fundstelle": "S. 49, Tab. 6",
+    "status": "belegt",
+    "anmerkung": "Jagd und andere Ursachen sind nicht getrennt."
+  },
+  {
+    "id": "nr3-rot-wachstum-unbejagt",
+    "groesse": "Wachstumsfaktor eines unbejagten Rotwildbestands",
+    "wert": 1.21,
+    "einheit": "Faktor je Jahr",
+    "bezugsjahr": 2014,
+    "geltung": "Dänemark, Modell",
+    "quelle": "sunde-haugaard-2014-krondyr-forvaltning",
+    "fundstelle": "S. 49–50",
+    "status": "schaetzung",
+    "anmerkung": "Angenommen: 99 % Überleben bis zum 8. Jahr, danach 80 %."
+  },
+  {
+    "id": "nr3-rot-sterberate-harz-weiblich",
+    "groesse": "Sterberate markierter weiblicher Tiere, Alter 1 bis 12 Jahre, Jagd eingeschlossen",
+    "spanne": [
+      2.7,
+      14.7
+    ],
+    "einheit": "% je Jahr",
+    "bezugsjahr": 1982,
+    "geltung": "Westharz, markiert 1965–1982",
+    "quelle": "siefke-stubbe-2012-mortalitaet-schalenwild",
+    "fundstelle": "S. 249–250, Tab. 1",
+    "status": "belegt",
+    "anmerkung": "Je Alter 1–12: 8,7; 11,1; 14,3; 14,7; 4,7; 5,2; 2,7; 11,2; 2,9; 6,5; 6,9; 7,5. Markierte wurden meist geschont."
+  },
+  {
+    "id": "nr3-rot-wachstum-harz-daenemark",
+    "groesse": "Wachstumsfaktor aus Harzer Überleben und dänischem Kälberanteil",
+    "wert": 1.15,
+    "spanne": [
+      1.11,
+      1.17
+    ],
+    "einheit": "Faktor je Jahr",
+    "bezugsjahr": 1982,
+    "geltung": "Rechenbeispiel, nur weibliche Tiere",
+    "quelle": "siefke-stubbe-2012-mortalitaet-schalenwild",
+    "fundstelle": "S. 249–250, Tab. 1; Kälberanteil aus sunde-haugaard-2014-krondyr-forvaltning, S. 48; eigene Rechnung",
+    "status": "schaetzung",
+    "anmerkung": "Angenommen: 80–95 % der Kälber überleben vom 1. September bis zum Frühjahr. Zwei Zählweisen des Alters."
+  },
+  {
+    "id": "nr3-rot-losung-dichte-thueringer-wald-1998",
+    "groesse": "Winterdichte Rotwild nach Losungszählung, nur Forstämter im Raum Thüringer Wald und Zillbach-Pleß",
+    "wert": 3.9,
+    "spanne": [
+      3.9,
+      4.2
+    ],
+    "einheit": "Stück/100 ha",
+    "bezugsjahr": 1998,
+    "geltung": "22 Zählgebiete, 151.770 ha; oberer Wert ohne Bad Salzungen, Breitungen, Wasungen",
+    "quelle": "tottewitz-1999-losungszaehlung-thueringen-landesweit",
+    "fundstelle": "S. 217, Tab. 3; eigene Rechnung, flächengewichtet",
+    "status": "schaetzung",
+    "anmerkung": "Ohne Ellrich, Ilfeld, Schleiz, Lobenstein, Greiz und Weida; Zuordnung der Forstämter durch uns."
+  },
+  {
+    "id": "nr3-rot-noetiger-zuwachs-losung-1998",
+    "groesse": "Zuwachs, den der gezählte Losungsbestand für die gemeldete Strecke bräuchte (Geschlechter 1:1)",
+    "spanne": [
+      0.89,
+      1.25
+    ],
+    "einheit": "Kälber je weibliches Stück",
+    "bezugsjahr": 1998,
+    "geltung": "Raum Thüringer Wald",
+    "quelle": "tottewitz-1999-losungszaehlung-thueringen-landesweit",
+    "fundstelle": "Tab. 3 und eckhardt-gaertner-2002-rotwild-thueringer-wald, S. 158–159; eigene Rechnung: 2 × 3.758 / (3,95 je 100 ha × 215.000 bzw. 151.770 ha)",
+    "status": "schaetzung",
+    "anmerkung": "Bei gleichbleibendem Bestand. Höher als jede gelesene Trächtigkeitsrechnung (0,60–0,71)."
+  },
+  {
+    "id": "nr3-schwarz-feten-frischling",
+    "groesse": "Feten je trächtiger Bache, Frischlingsbachen",
+    "wert": 5.4,
+    "einheit": "Feten",
+    "bezugsjahr": 2012,
+    "geltung": "Niedersachsen, Referenzgebiet, 2003–2012",
+    "quelle": "keuling-2014-schwarzwildmanagement-niedersachsen",
+    "fundstelle": "S. 108, Tab. 28",
+    "status": "belegt"
+  },
+  {
+    "id": "nr3-schwarz-feten-ueberlaeufer",
+    "groesse": "Feten je trächtiger Bache, Überläuferbachen",
+    "wert": 7.1,
+    "einheit": "Feten",
+    "bezugsjahr": 2012,
+    "geltung": "Niedersachsen, Referenzgebiet, 2003–2012",
+    "quelle": "keuling-2014-schwarzwildmanagement-niedersachsen",
+    "fundstelle": "S. 108, Tab. 28",
+    "status": "belegt"
+  },
+  {
+    "id": "nr3-schwarz-feten-bache",
+    "groesse": "Feten je trächtiger Bache, ältere Bachen",
+    "wert": 7.2,
+    "einheit": "Feten",
+    "bezugsjahr": 2012,
+    "geltung": "Niedersachsen, Referenzgebiet, 2003–2012",
+    "quelle": "keuling-2014-schwarzwildmanagement-niedersachsen",
+    "fundstelle": "S. 108, Tab. 28",
+    "status": "belegt"
+  },
+  {
+    "id": "nr3-schwarz-traechtig-frischling",
+    "groesse": "Trächtige Frischlingsbachen",
+    "wert": 65,
+    "spanne": [
+      40,
+      80
+    ],
+    "einheit": "%",
+    "bezugsjahr": 2013,
+    "geltung": "Niedersachsen",
+    "quelle": "sodeikat-linderoth-2011-schwarzwildseminar",
+    "fundstelle": "S. 21–25; Spanne: keuling-2014-schwarzwildmanagement-niedersachsen",
+    "status": "umstritten",
+    "anmerkung": "In Böblingen waren über alle Klassen nur 16 % sichtbar trächtig (0–44 %)."
+  },
+  {
+    "id": "nr3-schwarz-traechtig-aeltere",
+    "groesse": "Trächtige Überläufer- und Altbachen, Rechenansatz",
+    "wert": 90,
+    "einheit": "%",
+    "bezugsjahr": 2013,
+    "geltung": "Niedersachsen",
+    "quelle": "keuling-2014-schwarzwildmanagement-niedersachsen",
+    "fundstelle": "S. 108",
+    "status": "schaetzung",
+    "anmerkung": "Ansatz der Autoren."
+  },
+  {
+    "id": "nr3-schwarz-frischlingsverlust",
+    "groesse": "Natürlicher Frischlingsverlust, Rechenansatz",
+    "wert": 15,
+    "einheit": "%",
+    "bezugsjahr": 2014,
+    "geltung": "Literaturwert, nicht in Deutschland gemessen",
+    "quelle": "keuling-2014-schwarzwildmanagement-niedersachsen",
+    "fundstelle": "S. 153",
+    "status": "schaetzung"
+  },
+  {
+    "id": "nr3-schwarz-zuwachs-gerechnet-nds",
+    "groesse": "Zuwachs Schwarzwild nach Abzug angenommener Frischlingsverluste",
+    "wert": 204,
+    "einheit": "% des Grundbestands je Jahr",
+    "bezugsjahr": 2014,
+    "geltung": "Niedersachsen",
+    "quelle": "keuling-2014-schwarzwildmanagement-niedersachsen",
+    "fundstelle": "S. 153–154",
+    "status": "schaetzung",
+    "anmerkung": "Aus Feten und Altersaufbau gerechnet."
+  },
+  {
+    "id": "nr3-schwarz-sterblichkeit-deutschland",
+    "groesse": "Jährliche Sterblichkeit Schwarzwild in Deutschland, alle Ursachen",
+    "wert": 54,
+    "einheit": "%",
+    "bezugsjahr": 2013,
+    "geltung": "Deutschland",
+    "quelle": "keuling-2014-schwarzwildmanagement-niedersachsen",
+    "fundstelle": "S. 154, nach Keuling u. a. 2013",
+    "status": "schaetzung",
+    "anmerkung": "Nur sekundär gelesen; Originalarbeit nicht zugänglich."
+  },
+  {
+    "id": "nr3-schwarz-zuwachs-aus-sterblichkeit",
+    "groesse": "Nettozuwachs, der eine Sterblichkeit von 54 % gerade ausgleicht",
+    "wert": 117,
+    "einheit": "% des Frühjahrsbestands je Jahr",
+    "bezugsjahr": 2013,
+    "geltung": "Deutschland, gleichbleibender Bestand",
+    "quelle": "keuling-2014-schwarzwildmanagement-niedersachsen",
+    "fundstelle": "S. 154; eigene Rechnung: 0,54 / (1 − 0,54)",
+    "status": "schaetzung",
+    "anmerkung": "Setzt voraus, dass sich die 54 % auf den Sommerbestand beziehen. Wächst der Bestand, ist der Zuwachs höher."
+  }
 ]

@@ -2,9 +2,9 @@
 titel: Wolf – Rechtslage in EU, Bund und Thüringen (Stand Ende 2026)
 thema: wild-jagd
 status: umstritten
-stand: 2026-12-21
+stand: 2026-12-23
 geltung: EU, Deutschland, Thüringen
-quellen: [rl-eu-2025-1237-wolf, ffh-richtlinie-2013, ffh-richtlinie-2025, eugh-2007-c-342-05, eugh-2019-c-674-17, eugh-2024-c-601-22, eugh-2024-c-436-22, eugh-2025-c-629-23, bundestag-2026-drs-21-3546, bundestag-2026-kw10-bjagdg, bundesregierung-2026-wolf-bjagdg, bjagdg-2026, bnatschg-2026, bundestag-2025-drs-21-2315, bundestag-2026-drs-21-8879, ovg-lueneburg-2024-4-me-73-24, tlt-2026-drs-8-4025-wolf, tlt-2026-drs-8-4007-wolf, tlt-2026-drs-8-3567-wolf, bund-th-2026-stellungnahme-thuerjzvo, thuerjzvo-2019, naturvardsverket-2026-licensjakt-2027]
+quellen: [rl-eu-2025-1237-wolf, ffh-richtlinie-2013, ffh-richtlinie-2025, eugh-2007-c-342-05, eugh-2019-c-674-17, eugh-2024-c-601-22, eugh-2024-c-436-22, eugh-2025-c-629-23, bundestag-2026-drs-21-3546, bundestag-2026-kw10-bjagdg, bundesregierung-2026-wolf-bjagdg, bjagdg-2026, bnatschg-2026, bundestag-2025-drs-21-2315, bundestag-2026-drs-21-8879, ovg-lueneburg-2024-4-me-73-24, tlt-2026-drs-8-4025-wolf, tlt-2026-drs-8-4007-wolf, tlt-2026-drs-8-3567-wolf, bund-th-2026-stellungnahme-thuerjzvo, thuerjzvo-2019, naturvardsverket-2026-licensjakt-2027, ovg-niedersachsen-2026-8-me-63-26-wolf, ovg-nrw-2026-16-b-674-26-wolf, vgh-hessen-2026-8-b-2289-26-wolf]
 ---
 
 # Wolf – Rechtslage in EU, Bund und Thüringen
@@ -50,6 +50,12 @@ Ungeklärt bleibt, wie weit die Rechtsprechung des EuGH zum günstigen Erhaltung
 - **Managementpläne der Länder:** Im September 2026 waren sie nur in Hessen und Niedersachsen in Kraft. Hessen erlaubt im Jagdjahr 2026/27 bis zu 4 Jungwölfe, Niedersachsen höchstens 22 bzw. 5 adulte Wölfe je biogeografischer Region, jeweils einschließlich Fallwild. Für Thüringen nennt die Bundesregierung keinen Termin [bundestag-2026-drs-21-8879, Anlage].
 - **Rechtsprechung zum alten Recht:** Das OVG Lüneburg hielt einen Schnellabschuss (21 Tage, 1.000 m) wegen fehlender Verbandsbeteiligung und materieller Mängel für rechtswidrig. Den Grundgedanken eines erhöhten Wiederholungsrisikos nach einem Riss trug es mit [ovg-lueneburg-2024-4-me-73-24]. Weitere Entscheidungen (OVG NRW 16 B 674/26 vom 13.7.2026, VGH Baden-Württemberg 16.2.2026) kennt diese Recherche nur aus Pressemitteilungen.
 
+- **Rechtsprechung zu § 22d BJagdG (alle im Eilverfahren):**
+  - Managementplan (Abs. 2): Der VGH Hessen ließ die hessische Freigabe von vier Jungwölfen für Juli bis Oktober 2026 bestehen. Sie entspricht 40 % der erwarteten Jungwölfe; zwei Totfunde wurden angerechnet. Die Behörde darf sich auf den FFH-Bericht 2025 stützen, Herdenschutz ist hier keine Voraussetzung [vgh-hessen-2026-8-b-2289-26-wolf, Leitsätze, Rn. 2, 34, 38].
+  - Einzelabschuss (Abs. 3): Das OVG Nordrhein-Westfalen hielt einen Abschuss vorläufig auf. Die Behörde muss prüfen, ob Herdenschutz das mildere Mittel ist [ovg-nrw-2026-16-b-674-26-wolf, Rn. 3–13].
+  - Das OVG Niedersachsen ließ den Abschuss zweier Wölfe zu, entschied aber nur nach Abwägung der Folgen und ließ die Rechtmäßigkeit offen [ovg-niedersachsen-2026-8-me-63-26-wolf, Abs. 1–2, 11].
+  - Ohne Managementplan gilt auch bei günstigem Erhaltungszustand Abs. 3 entsprechend [ovg-niedersachsen-2026-8-me-63-26-wolf, Abs. 7]. Für Thüringen wurde kein verkündeter Managementplan gefunden.
+
 ### Thüringen
 
 - Für das Jagdrecht ist das TMUENF zuständig, zugleich oberste Naturschutz- und Jagdbehörde. Monitoring und Rissbegutachtung liegen beim Kompetenzzentrum Wolf, Biber, Luchs im Ministerium [tlt-2026-drs-8-4025-wolf, Frage 5].
@@ -93,7 +99,7 @@ Die Daten sind in `wissen/zahlen/wolf.json` unter den Kennungen `wo-recht-…` a
 ## Offene Fragen
 
 - Erlässt Thüringen 2027 die ThürJZVO-Änderung und einen Managementplan?
-- Wie entscheiden Gerichte über § 22d Abs. 3 und 4 BJagdG, insbesondere über die Rudelentnahme ohne Schadenszuordnung?
+- Hauptsacheentscheidungen zu § 22d Abs. 2 und 3 BJagdG; zur Rudelentnahme nach Abs. 4 wurde keine Entscheidung gelesen.
 - Welche Verordnungen erlässt das BMLEH nach §§ 22b und 22d?
 - Wann setzen die 19 säumigen Mitgliedstaaten die Richtlinie um?
 - Wie stehen § 38 BJagdG und § 71 BNatSchG strafrechtlich zueinander?

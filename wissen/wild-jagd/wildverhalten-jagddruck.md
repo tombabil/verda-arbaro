@@ -2,9 +2,9 @@
 titel: Wildverhalten unter Jagddruck – Aktivität, Raumnutzung, Flucht, Sichtbarkeit
 thema: wild-jagd
 status: schaetzung
-stand: 2026-12-22
+stand: 2026-12-23
 geltung: Mitteleuropa (Telemetrie aus Deutschland, Frankreich, Tschechien/Schweden; Rehwild aus zwölf europäischen Populationen); keine Thüringer Telemetriestudie gefunden
-quellen: [johann-2020-aktivitaet-wildschwein, johann-2020-tagesstreifgebiete-wildschwein, keuling-stier-2009-raumnutzung-schwarzwild-mv, olejarz-2024-fluchtverhalten-wildschwein-jagd, chassagneux-2020-rotwild-drueckjagd-flucht, coppes-2017-rotwild-wege-erholung, fiederer-heurich-2023-huftiermonitoring-nlp-bw, heute-2022-rehwildprojekt-nrw, hohmann-2018-jagdruhe-pfaelzerwald, franke-ebert-2020-befliegung-reinhardswald, troeger-hohmann-2021-drohne-waermebild, bonnot-2020-fear-of-the-dark, servanty-2011-schwarzwild-jagddruck-demografie, linderoth-2010-schwarzwildprojekt-boeblingen, lvwa-st-2024-pm-jagdstrecke-2023-24, nitze-2018-schwarzwildbejagung-sachsen, ml-ni-2024-landesjagdbericht-2023-24, jarnemo-2014-rotwild-drueckjagd, pegel-2000-rehwildprojekt-borgerhau]
+quellen: [johann-2020-aktivitaet-wildschwein, johann-2020-tagesstreifgebiete-wildschwein, keuling-stier-2009-raumnutzung-schwarzwild-mv, olejarz-2024-fluchtverhalten-wildschwein-jagd, chassagneux-2020-rotwild-drueckjagd-flucht, coppes-2017-rotwild-wege-erholung, fiederer-heurich-2023-huftiermonitoring-nlp-bw, heute-2022-rehwildprojekt-nrw, hohmann-2018-jagdruhe-pfaelzerwald, franke-ebert-2020-befliegung-reinhardswald, troeger-hohmann-2021-drohne-waermebild, bonnot-2020-fear-of-the-dark, servanty-2011-schwarzwild-jagddruck-demografie, linderoth-2010-schwarzwildprojekt-boeblingen, lvwa-st-2024-pm-jagdstrecke-2023-24, nitze-2018-schwarzwildbejagung-sachsen, ml-ni-2024-landesjagdbericht-2023-24, jarnemo-2014-rotwild-drueckjagd, pegel-2000-rehwildprojekt-borgerhau, fraser-speedy-1997-kaimanawa-jagddruck, sullivan-2016-hochsitz-meidung-weisswedelhirsch]
 ---
 
 # Wildverhalten unter Jagddruck
@@ -47,6 +47,8 @@ Jagd verschiebt die Aktivität von Schalenwild in die Nacht, lässt es nach Bewe
 - Stark gegen schwach bejagt: Anteil fortpflanzender Frischlings-/Jährlingsbachen 0,51 gegen 0,14, Wurfgröße 3,88 gegen 1,17; Überlebensrate 0,484 gegen 0,745 [servanty-2011-schwarzwild-jagddruck-demografie, Tab. 1].
 - Böblingen: nach Mast 2001/02 trächtig Frischlinge 14 %, Überläufer 75 %, Bachen 75 %, Föten 3,7 / 5,6 / 8,0; nach Fehlmast 2002/03 nur 6 % aller untersuchten weiblichen Stücke; im Mittel 5,82 Embryonen je trächtiger Bache [linderoth-2010-schwarzwildprojekt-boeblingen, Kap. 4.1.4–4.1.5, Tab. 6].
 - Frischlingsanteil an der Strecke: Böblingen über 70 % in Zuwachsjahren, 56–59 % sonst [linderoth-2010-schwarzwildprojekt-boeblingen, Tab. 34]; Niedersachsen 2023/24 47,6 % (eigene Division aus [ml-ni-2024-landesjagdbericht-2023-24, Tab. 3]); Sachsen-Anhalt 2023/24 43 % bei Zielwert 60 % [lvwa-st-2024-pm-jagdstrecke-2023-24]; Sachsen: Zielwert 70 % in keinem Projektrevier erreicht, höchstens 67 % [nitze-2018-schwarzwildbejagung-sachsen, S. 35–36].
+
+**Meidung am Hochsitz.** In South Carolina nutzten weibliche Weißwedelhirsche den einsehbaren Bereich um einen Sitz in den Jagdstunden nach einem Ansitz nicht messbar seltener, auch nicht nach mehreren Ansitzen. Tagsüber außerhalb der Jagdstunden mieden sie ihn zunächst und kehrten mit den Tagen zurück [sullivan-2016-hochsitz-meidung-weisswedelhirsch, S. 41–42]. In Kaimanawa wurde in stark bejagten Blöcken weniger gesehen und erlegt, aber nicht signifikant [fraser-speedy-1997-kaimanawa-jagddruck, S. 14].
 
 ## Zahlen
 

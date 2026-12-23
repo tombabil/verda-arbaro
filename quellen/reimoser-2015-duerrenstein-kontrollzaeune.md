@@ -27,3 +27,5 @@ Neunjährige Kontrollzaunreihe in einem Schutzgebiet. Zeigt, wie viele Zaunpaare
 ## Grenzen
 
 Schutzgebiet ohne normale Bewirtschaftung, kleine Stichprobe (15 Paare). Seitenangaben nach dem Heft.
+
+Ergänzung 23.12.2026 (Stückzahl und Verbiss je Art, Fassung bei ZOBODAT): Stückzahl ohne Zaun geteilt durch Stückzahl im Zaun, 2004 → 2013: bis 25 cm 1,20 → 1,47; 26–100 cm 0,95 → 0,84; 100–200 cm 0,90 → 0,73; über 200 cm 2013 0,20; gesamt 1,09 → 0,96 (S. 80–81, Tab. 1–2). Gezählt sind nur die höchsten Bäumchen je Art. Leittriebverbiss des Vorjahrs 2004 / 2007 / 2010 / 2013, 11–130 cm: Bergahorn 58 / 44 / 30 / 78 %, Buche 7 / 13 / 21 / 19 %, Tanne 19 / 11 / 15 / 11 %, Fichte 2 / 0 / 0 / 7 %, alle Arten 24 / 19 / 22 / 28 % (S. 82, Tab. 3; die Zusammenfassung S. 77 nennt etwas andere Jahreswerte). Bergahorn, Esche und Mehlbeere wuchsen nur im Zaun über 1 m; außen kamen Buche, Fichte und Tanne durch (S. 81). Wildarten: Reh, Gams und Rotwild; eine Wilddichte nennt der Aufsatz nicht.
