@@ -2,9 +2,9 @@
 titel: Betreuung durch ThüringenForst, Forstbetriebsgemeinschaften und Strukturprobleme im Kleinprivatwald
 thema: alltag
 status: belegt
-stand: 2026-12-21
+stand: 2026-12-23
 geltung: Thüringen; FBG-Recht bundesweit (BWaldG)
-quellen: [thuerwaldg-2026-amtlich, thuer-5-dvo-waldg-2014, tlt-2023-drs-7-8940-befoersterung, bwaldg-2021, flurbg-2026, thueringenforst-geschaeftsberichte-2015-2024, pefc-thueringen-2015-waldbericht, thueringenforst-2016-avzb-holz, thueringenforst-2025-agb-forstbetriebsarbeiten, umwelt-online-2026-5-dvo-thuerwaldg, thueringenforst-2026-beratung-betreuung, wbv-thueringen-2023-beitragsordnung, fbg-vogtland-2024-beitraege-versicherung, thueringenforst-2025-geschaeftsbericht-2024, wbv-thueringen-2025-tagung-mittlerer-privatwald, nrw-2022-entgelte-einzelleistungen-forst, harnischfeger-2021-waldgenossenschaft-trusen, naturpark-tw-2024-zuschrift-7-3379, grestg-2026, stmelf-2018-privatwaldneuordnung]
+quellen: [thuerwaldg-2026-amtlich, thuer-5-dvo-waldg-2014, tlt-2023-drs-7-8940-befoersterung, bwaldg-2021, flurbg-2026, thueringenforst-geschaeftsberichte-2015-2024, pefc-thueringen-2015-waldbericht, thueringenforst-2016-avzb-holz, thueringenforst-2025-agb-forstbetriebsarbeiten, umwelt-online-2026-5-dvo-thuerwaldg, thueringenforst-2026-beratung-betreuung, wbv-thueringen-2023-beitragsordnung, fbg-vogtland-2024-beitraege-versicherung, thueringenforst-2025-geschaeftsbericht-2024, wbv-thueringen-2025-tagung-mittlerer-privatwald, nrw-2022-entgelte-einzelleistungen-forst, harnischfeger-2021-waldgenossenschaft-trusen, naturpark-tw-2024-zuschrift-7-3379, grestg-2026, stmelf-2018-privatwaldneuordnung, bgh-2026-kzr-11-24]
 ---
 
 # Betreuung durch ThüringenForst, Forstbetriebsgemeinschaften und Strukturprobleme im Kleinprivatwald
@@ -72,7 +72,7 @@ Die Holzvermarktung bündeln 2020 und 2021 drei, ab 2022 zwei Forstwirtschaftlic
 **Ergänzung 20.12.2026: Organisation, Holzvermarktung, Vergleichssätze**
 
 - 2024 war ThüringenForst an 495.100 Fm Einschlag im Körperschaftswald und 1.194.300 Fm im Privatwald beteiligt; zwei Körperschaften haben eigene Forstverwaltungen mit zusammen rund 29.500 ha, der Waldbesitzerservice Schleiz betreut rund 30.000 ha [thueringenforst-2025-geschaeftsbericht-2024].
-- Laut Waldbesitzerverband wollte ThüringenForst zum 01.01.2026 aus der Holzvermarktung für private und körperschaftliche Besitzer über 100 ha aussteigen (Verbandsbericht, Umsetzung nicht geprüft) [wbv-thueringen-2025-tagung-mittlerer-privatwald].
+- Laut Waldbesitzerverband wollte ThüringenForst zum 01.01.2026 aus der Holzvermarktung für private und körperschaftliche Besitzer über 100 ha aussteigen (Verbandsbericht) [wbv-thueringen-2025-tagung-mittlerer-privatwald]. Nachgeprüft am 23.12.2026: Eine amtliche Bestätigung fehlt. Die Webseite von ThüringenForst nennt den Holzverkauf weiter als Dienstleistung, ohne Größengrenze [thueringenforst-2026-beratung-betreuung]. Hintergrund ist das Kartellrecht: Der gemeinsame Verkauf von Nadelstammholz durch eine Landesforstverwaltung ist unternehmerische Tätigkeit [bgh-2026-kzr-11-24, Leitsatz 1].
 - Vergleich NRW: Der Landesbetrieb berechnet Privatwaldbesitzern 81,00 € je Stunde für Auszeichnen und gehobenen Dienst, 78,20 € für die Betreuung forstlicher Zusammenschlüsse (Stand 2022) [nrw-2022-entgelte-einzelleistungen-forst].
 - Zersplitterung: rund 100.000 ha kleinstflächig geprägter Privatwald, 28.000 ha mit ungeklärtem Eigentum [harnischfeger-2021-waldgenossenschaft-trusen]; Beispiel 45 ha mit 160 Eigentümern und 250 Flurstücken im Thüringer Wald, Flurneuordnungen dauern nach Verbandsangabe in der Regel 30 Jahre [naturpark-tw-2024-zuschrift-7-3379].
 - Vertiefung zu Personal und Reviergrößen: `wissen/betrieb/personal-rollen-tarife.md`.

@@ -30,4 +30,4 @@ Pauschale Gewinnermittlung für kleine Forstbetriebe und Grundlage des steuerlic
 
 ## Grenzen
 
-Welche Stelle in Thüringen Betriebsgutachten nach § 68 Abs. 3 anerkennt, wurde nicht ermittelt. Verwaltungsanweisungen (EStR R 34b) nicht gelesen.
+Welche Stelle in Thüringen Betriebsgutachten nach § 68 Abs. 3 anerkennt, wurde nicht ermittelt. Zur Praxis der Finanzverwaltung siehe `estr-2025-r-34b-6`.

@@ -2,9 +2,9 @@
 titel: Forstliche Planung – Forsteinrichtung, Betriebsplan, Hiebssatz und Inventur
 thema: betrieb
 status: belegt
-stand: 2026-12-20
+stand: 2026-12-23
 geltung: Thüringen (Planungspflicht, Ist-Preise); Bayern (Richtlinien und Förderbeträge als Vergleich); Steuerrecht bundesweit
-quellen: [thuerwaldg-2026-amtlich, ted-2022-thueringenforst-forsteinrichtung-581923, ted-2023-thueringenforst-forsteinrichtung-595543, stmelf-2012-fer-koew, stmelf-2025-waldfoepr, nothdurft-2009-betriebsinventur-zweiphasig, estdv-2026, estg-2026, ao-2026, bmleh-2026-tbn-forst-2024, hastreiter-2025-lwf-testbetriebe-2024, thueringenforst-2025-geschaeftsbericht-2024]
+quellen: [thuerwaldg-2026-amtlich, ted-2022-thueringenforst-forsteinrichtung-581923, ted-2023-thueringenforst-forsteinrichtung-595543, stmelf-2012-fer-koew, stmelf-2025-waldfoepr, nothdurft-2009-betriebsinventur-zweiphasig, estdv-2026, estg-2026, ao-2026, bmleh-2026-tbn-forst-2024, hastreiter-2025-lwf-testbetriebe-2024, thueringenforst-2025-geschaeftsbericht-2024, thuerwaldg-2023-lexaris, estr-2025-r-34b-6]
 ---
 
 # Forstliche Planung – Forsteinrichtung, Betriebsplan, Hiebssatz und Inventur
@@ -15,7 +15,7 @@ Forsteinrichtung heißt: den Wald alle zehn (Thüringen) bzw. zwanzig Jahre (bay
 
 ## Grundlagen
 
-**Planungspflicht in Thüringen (Rechtsstand 20.12.2026).** § 20 ThürWaldG in der Fassung ab 13.01.2026 verlangt für Körperschaftswald über 50 ha und Staatswald zehnjährige Betriebspläne, für Privatwald über 50 ha einen vereinfachten Betriebsplan; ein befristeter höchstzulässiger Hiebssatz ist möglich, Umtriebszeit, Baumarten und Betriebsform bleiben Sache des Eigentümers, solange die Grundpflichten gewahrt sind [thuerwaldg-2026-amtlich, § 20 Abs. 1–3 und 5]. Die Pläne erstellen Forstsachverständige oder staatlich anerkannte Sachverständige; sie werden der Forstbehörde angezeigt, die binnen drei Monaten beanstanden kann und den Vollzug überwacht [thuerwaldg-2026-amtlich, § 20 Abs. 4].
+**Planungspflicht in Thüringen (Rechtsstand 20.12.2026).** § 20 ThürWaldG in der Fassung ab 13.01.2026 verlangt für Körperschaftswald über 50 ha und Staatswald zehnjährige Betriebspläne, für Privatwald über 50 ha einen vereinfachten Betriebsplan; ein befristeter höchstzulässiger Hiebssatz ist möglich, Umtriebszeit, Baumarten und Betriebsform bleiben Sache des Eigentümers, solange die Grundpflichten gewahrt sind [thuerwaldg-2026-amtlich, § 20 Abs. 1–3 und 5]. Die Pläne erstellen Forstsachverständige oder staatlich anerkannte Sachverständige; sie werden der Forstbehörde angezeigt, die einen Plan binnen drei Monaten beanstanden muss, wenn er gegen Waldrecht verstößt, und den Vollzug überwacht [thuerwaldg-2023-lexaris, § 20 Abs. 4; thuerwaldg-2026-amtlich, § 20 Abs. 4].
 
 **Körperschaftswald.** Die Landesforstanstalt erstellt die periodischen Betriebspläne unentgeltlich, kann das an freiberufliche Sachverständige übertragen, und die Körperschaft stellt Hilfskräfte [thuerwaldg-2026-amtlich, § 33 Abs. 8]. Dazu kommt ein jährlicher Wirtschaftsplan mit Haushaltsvoranschlag, aufgestellt von der unteren Forstbehörde [thuerwaldg-2026-amtlich, § 33 Abs. 7]. Weicht der Einschlag um mehr als 20 % vom jährlichen Anteil des Hiebssatzes ab, braucht das eine Genehmigung [thuerwaldg-2026-amtlich, § 33 Abs. 9]. Mehreinschläge bis zur Höhe eines Jahreshiebssatzes sind anzuzeigen, darüber zu genehmigen und binnen fünf Jahren einzusparen (außer bei Kalamitäten) [thuerwaldg-2026-amtlich, § 36].
 
@@ -29,7 +29,7 @@ Forsteinrichtung heißt: den Wald alle zehn (Thüringen) bzw. zwanzig Jahre (bay
 
 **Altersklassenwald und Dauerwald.** Im Altersklassenwald leitet sich der Hiebssatz aus Flächen und Altersklassen ab (Flächenfachwerk, Nachhaltsweiser), im Dauerwald stärker aus gemessenem Zuwachs und Zielvorrat, wofür eine permanente Stichprobe die Grundlage liefert. Diese Unterscheidung ist Lehrbuchwissen; eine frei zugängliche Thüringer Dienstanweisung dazu wurde nicht gefunden (siehe Offene Fragen).
 
-**Steuerliche Anknüpfung.** Für die Tarifermäßigung bei Kalamitätsnutzungen knüpft das Steuerrecht an einen Nutzungssatz an, der auf Grundlage eines amtlich anerkannten Betriebsgutachtens oder Betriebswerks für zehn Jahre festgesetzt wird [estdv-2026, § 68]. Forstbetriebe bis 50 ha ohne Buchführungspflicht können Betriebsausgaben pauschal mit 55 % (bei Verkauf auf dem Stock 20 %) der Einnahmen aus Holznutzungen ansetzen [estdv-2026, § 51; estg-2026, § 13a Abs. 5]. Buchführungspflichtig wird ein land- und forstwirtschaftlicher Betrieb ab 800.000 € Umsatz oder 80.000 € Gewinn [ao-2026, § 141]. Keine Steuerberatung.
+**Steuerliche Anknüpfung.** Für die Tarifermäßigung bei Kalamitätsnutzungen knüpft das Steuerrecht an einen Nutzungssatz an, der auf Grundlage eines amtlich anerkannten Betriebsgutachtens oder Betriebswerks für zehn Jahre festgesetzt wird [estdv-2026, § 68]. Das Gutachten prüft der Forstsachverständige der Finanzbehörde. Es muss spätestens auf den Anfang des Wirtschaftsjahres aufgestellt sein, in dem der Schaden eintritt; ein Gutachten nach dem Sturm hilft für diesen Sturm also nur, wenn der Stichtag passt. Betriebe bis 50 ha ohne Gutachten können auf die Festsetzung verzichten; dann gelten pauschal **5 Efm o. R. je ha** als Nutzungssatz. Kalamitätsholz ist vor Beginn der Aufarbeitung auf amtlichem Vordruck zu melden [estr-2025-r-34b-6, Abs. 1–3 und 6]. Forstbetriebe bis 50 ha ohne Buchführungspflicht können Betriebsausgaben pauschal mit 55 % (bei Verkauf auf dem Stock 20 %) der Einnahmen aus Holznutzungen ansetzen [estdv-2026, § 51; estg-2026, § 13a Abs. 5]. Buchführungspflichtig wird ein land- und forstwirtschaftlicher Betrieb ab 800.000 € Umsatz oder 80.000 € Gewinn [ao-2026, § 141]. Keine Steuerberatung.
 
 ## Zahlen
 
@@ -68,6 +68,5 @@ Umgerechnet kostet eine Kontrollstichprobe mit 1 Punkt je 2 ha rund 39 €/ha Ho
 
 - Raster und Wiederholungsturnus der Thüringer Kontrollstichprobe im Staatswald sind nicht frei veröffentlicht.
 - Thüringer Dienstanweisung zur Forsteinrichtung (Hiebssatzherleitung Altersklassen- und Dauerwald) nicht gefunden.
-- Förderung von Betriebsplänen im Thüringer Privatwald: Satz und Fundstelle in der aktuellen Förderrichtlinie nicht im Volltext gelesen (Hinweis auf 50 % bis 12,50 €/ha siehe Eintrag zur Betreuung).
 - Naturalbuchführung (Holzeinschlags- und Kulturbuch) als Pflicht: keine frei zugängliche Thüringer Vorschrift gefunden.
-- Wer in Thüringen Betriebsgutachten im Sinne von § 68 EStDV amtlich anerkennt, ist nicht belegt.
+- Welche Thüringer Stelle Betriebsgutachten nach § 68 Abs. 3 EStDV amtlich anerkennt, ist nicht belegt; die steuerliche Prüfung liegt bei der Finanzbehörde.

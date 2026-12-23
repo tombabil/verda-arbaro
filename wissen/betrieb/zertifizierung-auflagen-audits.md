@@ -2,9 +2,9 @@
 titel: Zertifizierung als Managementsystem – Auflagen, Audits und Verbreitung (PEFC, FSC, Naturland)
 thema: betrieb
 status: belegt
-stand: 2026-12-20
+stand: 2026-12-23
 geltung: Deutschland; Flächen- und Auditangaben Thüringen
-quellen: [hwzert-2024-auditbericht-pefc-thueringen, statistikportal-2025-fsc-pefc-flaechen, fsc-2025-fsc-im-wald, fsc-2024-umsetzungshilfe-standard-3-1, naturland-2026-richtlinien-waldnutzung, pefc-2020-d-1002-1-standards, ekm-2014-waldkonzept]
+quellen: [hwzert-2024-auditbericht-pefc-thueringen, statistikportal-2025-fsc-pefc-flaechen, fsc-2025-fsc-im-wald, fsc-2024-umsetzungshilfe-standard-3-1, naturland-2026-richtlinien-waldnutzung, pefc-2020-d-1002-1-standards, ekm-2014-waldkonzept, hwzert-2026-auditbericht-pefc-thueringen]
 ---
 
 # Zertifizierung als Managementsystem – Auflagen, Audits und Verbreitung
@@ -15,7 +15,7 @@ Gebühren und Marktwirkung der Zertifikate stehen im Eintrag zu Holzvermarktung 
 
 ## Grundlagen
 
-**PEFC Thüringen.** Teilnehmer zum Stichtag 27.11.2023: 1.258 mit 402.179 ha, darunter 890 Privatwaldbesitzer mit 82.913 ha, 124 forstliche Zusammenschlüsse mit 43.902 ha, 220 Kommunen mit 67.313 ha und Landes- und Bundeswald mit 187.990 ha [hwzert-2024-auditbericht-pefc-thueringen, Abschn. 3.1]. Das Audit 2024 stellte zwei Hauptabweichungen fest, beide zum Wild (Schälschäden, Wildbestände) [hwzert-2024-auditbericht-pefc-thueringen]. Im Privatwald nehmen damit nur wenige Besitzer direkt teil; die Fläche läuft überwiegend über Zusammenschlüsse und die großen öffentlichen Eigentümer.
+**PEFC Thüringen.** Teilnehmer zum Stichtag 27.11.2023: 1.258 mit 402.179 ha, darunter 890 Privatwaldbesitzer mit 82.913 ha, 124 forstliche Zusammenschlüsse mit 43.902 ha, 220 Kommunen mit 67.313 ha und Landes- und Bundeswald mit 187.990 ha [hwzert-2024-auditbericht-pefc-thueringen, Abschn. 3.1]. Das Audit 2024 stellte zwei Hauptabweichungen fest, beide zum Wild (Schälschäden, Wildbestände) [hwzert-2024-auditbericht-pefc-thueringen]. Für das Audit 2025 wurden 74 von 1.262 Betrieben gezogen, rund 6 % (eigene Zählung der Namensliste). Es gab 1 Hauptabweichung, 30 Nebenabweichungen und 34 Hinweise; am häufigsten ging es wieder um das Wild (12 Feststellungen) [hwzert-2026-auditbericht-pefc-thueringen, Abschn. 3 und 4]. Im Privatwald nehmen damit nur wenige Besitzer direkt teil; die Fläche läuft überwiegend über Zusammenschlüsse und die großen öffentlichen Eigentümer.
 
 **FSC.** Ein Zertifikat gilt fünf Jahre, jedes Jahr gibt es ein Überwachungsaudit vor Ort; ab 50.000 ha und bei Gruppen ist ein Voraudit Pflicht [fsc-2025-fsc-im-wald]. Kleine Betriebe sollen sich in Gruppen zertifizieren lassen, weil die Kosten je ha sonst überproportional hoch sind [fsc-2025-fsc-im-wald]. Inhaltlich wichtig für den Betrieb (Standard 3-1):
 - Mindestens 10 % Naturwaldentwicklungsflächen bzw. Flächen mit besonderer Naturschutzfunktion für alle Betriebe, bei Gruppen auf Gruppenebene (6.5.1–6.5.2); spätestens fünf Jahre nach Zertifikatserteilung Landes- und Bundeswald mindestens 10 % Naturwaldentwicklungsflächen, Kommunalwald ab 1.000 ha mindestens 5 % (6.5.3); Privatwald und Kommunalwald unter 1.000 ha streben 5 % an, sofern sie einen angemessenen finanziellen Ausgleich durch Dritte erhalten (6.5.4); Einzelflächen möglichst über 25 ha, mindestens 0,3 ha (6.5.5) [fsc-2024-umsetzungshilfe-standard-3-1, S. 24–25].
@@ -51,9 +51,9 @@ Gebühren und Marktwirkung der Zertifikate stehen im Eintrag zu Holzvermarktung 
 ## Bedeutung für die Simulation
 
 - Zertifikat als Betriebsentscheidung mit laufenden Kosten (siehe Ökonomie-Eintrag) und Auflagen-Flags: Biotopbäume je ha, Anteil ungenutzter Fläche, Kahlschlagverbot.
-- Audit als Zufallsereignis (Stichprobe) mit möglichen Abweichungen; Wildschäden als häufigster Abweichungsgrund in Thüringen.
+- Audit als Zufallsereignis (Stichprobe, im Mittel etwa 6 % je Jahr; große Betriebe dürften öfter gezogen werden, das ist nicht belegt) mit möglichen Abweichungen; Wildschäden als häufigster Abweichungsgrund in Thüringen.
 
 ## Offene Fragen
 
 - Kosten eines Einzel-FSC-Audits für 75–1.000 ha in Thüringen: kein frei zugängliches Angebot gefunden.
-- Wie viele Thüringer Teilnehmer jährlich in die PEFC-Stichprobe fallen, steht nur als Bild im Auditbericht.
+- Nach welchem Schlüssel (Fläche, Besitzart) die PEFC-Stichprobe in Thüringen gezogen wird.

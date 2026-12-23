@@ -4,7 +4,7 @@ thema: betrieb
 status: belegt
 stand: 2026-12-23
 geltung: Bundesrecht (BGB, AO, GewStG, ErbStG, EStG); Thüringen (ThürWaldG, ThürStiftG, Beispiele)
-quellen: [bgb-2026, ao-2026, gewstg-2026, kstg-2026, grstg-2026, erbstg-2026, estg-2026, estdv-2026, thuerwaldg-2026-amtlich, thuerstiftg-2024, harnischfeger-2021-waldgenossenschaft-trusen, tlt-2023-drs-7-8424-waldinteressentengemeinschaft, tlt-2025-drs-8-411-wildnisziele, thueringenforst-2015-mi-waldbesitz, kirchen-th-2019-zuschrift-6-3270, ekm-2014-waldkonzept, tls-2017-agrarstruktur-betriebe-wald-2016, klosterkammer-2021-flyer-klosterforsten, klosterkammer-2019-jahresbericht-2018, naturstiftung-david-2026-jahresbericht-2025, feil-2019-privatwaldeigentuemer]
+quellen: [bgb-2026, ao-2026, gewstg-2026, kstg-2026, grstg-2026, erbstg-2026, estg-2026, estdv-2026, thuerwaldg-2026-amtlich, thuerstiftg-2024, harnischfeger-2021-waldgenossenschaft-trusen, tlt-2023-drs-7-8424-waldinteressentengemeinschaft, tlt-2025-drs-8-411-wildnisziele, thueringenforst-2015-mi-waldbesitz, kirchen-th-2019-zuschrift-6-3270, ekm-2014-waldkonzept, tls-2017-agrarstruktur-betriebe-wald-2016, klosterkammer-2021-flyer-klosterforsten, klosterkammer-2019-jahresbericht-2018, naturstiftung-david-2026-jahresbericht-2025, feil-2019-privatwaldeigentuemer, thuerwaldg-2023-lexaris, thueringenforst-geschaeftsberichte-2015-2024]
 ---
 
 # Rechtsformen und Eigentümer – Hinweise
@@ -21,7 +21,15 @@ Dieser Eintrag ordnet nur ein; er ist **keine Rechts- oder Steuerberatung**. Die
 
 **Kapitalgesellschaft und Genossenschaft.** GmbH, AG und eingetragene Genossenschaft gelten stets in vollem Umfang als Gewerbebetrieb, auch mit reiner Forstwirtschaft [gewstg-2026, § 2 Abs. 2].
 
-**Waldgenossenschaft nach Thüringer Recht.** Eine Körperschaft des öffentlichen Rechts, die einen Gemeinschaftswald vertritt; Neugründungen sind nur in Thüringen und Nordrhein-Westfalen möglich [harnischfeger-2021-waldgenossenschaft-trusen, S. 23]. Sie entsteht mit Genehmigung der Satzung durch die oberste Forstbehörde; die Anteile richten sich nach dem forstlichen Ertragswert der eingebrachten Flächen [harnischfeger-2021-waldgenossenschaft-trusen, S. 23–29]. Beispiel Trusen: Von 101 Eigentümer-Ordnungsnummern auf 67 ha gründeten 48 im Zuge einer Flurbereinigung eine Waldgenossenschaft [harnischfeger-2021-waldgenossenschaft-trusen, S. 23–29]. Altrechtliche Waldgemeinschaften wurden 1947 aufgelöst; Nutzungsrechte erloschen, wenn sie nicht bis 31.12.2000 geltend gemacht wurden; Kommunen dürfen Waldgrundstücke aus besonders wichtigem Grund bis zum reinen Bodenwert an Waldgenossenschaften verkaufen [tlt-2023-drs-7-8424-waldinteressentengemeinschaft]. Mehr zu Waldgenossenschaften (§§ 38–49 ThürWaldG) im Eintrag `wissen/kauf/besondere-eigentumsformen.md`.
+**Waldgenossenschaft nach Thüringer Recht.** Eine Körperschaft des öffentlichen Rechts, die einen Gemeinschaftswald vertritt; Neugründungen sind nur in Thüringen und Nordrhein-Westfalen möglich [harnischfeger-2021-waldgenossenschaft-trusen, S. 23]. Sie entsteht mit Genehmigung der Satzung durch die oberste Forstbehörde; die Anteile richten sich nach dem forstlichen Ertragswert der eingebrachten Flächen [harnischfeger-2021-waldgenossenschaft-trusen, S. 23–29]. Beispiel Trusen: Von 101 Eigentümer-Ordnungsnummern auf 67 ha gründeten 48 im Zuge einer Flurbereinigung eine Waldgenossenschaft [harnischfeger-2021-waldgenossenschaft-trusen, S. 23–29]. Altrechtliche Waldgemeinschaften wurden 1947 aufgelöst; Nutzungsrechte erloschen, wenn sie nicht bis 31.12.2000 geltend gemacht wurden; Kommunen dürfen Waldgrundstücke aus besonders wichtigem Grund bis zum reinen Bodenwert an Waldgenossenschaften verkaufen [tlt-2023-drs-7-8424-waldinteressentengemeinschaft]. Ende 2024 gab es 336 Waldgenossenschaften mit rund 29.220 ha [thueringenforst-geschaeftsberichte-2015-2024, Bericht 2024, S. 16]. Mehr zu Waldgenossenschaften (§§ 38–57 ThürWaldG) im Eintrag `wissen/kauf/besondere-eigentumsformen.md`.
+
+**Wie eine Waldgenossenschaft arbeitet (Ergänzung 23.12.2026).** Gelesen an einer Lesefassung mit Stand 2023 [thuerwaldg-2023-lexaris, §§ 44–57]:
+- **Entscheiden:** Die Mitglieder treffen sich mindestens einmal im Jahr. Sie stimmen nach Anteilen ab. Beschlussfähig ist die Versammlung, wenn mehr als die Hälfte der Mitglieder da oder vertreten ist; sonst folgt binnen eines Monats eine zweite, die immer entscheiden kann. Wer mehrere Mitglieder vertritt, darf höchstens zwei Fünftel aller Stimmen vertreten (§ 48).
+- **Führen:** Meist leiten drei gewählte Vorstandsmitglieder die Geschäfte (§ 49). Für Schulden haftet nur das gemeinsame Vermögen (§ 50).
+- **Gründen:** Alle Eigentümer müssen zustimmen; die untere Forstbehörde lädt mit vier Wochen Frist ein (§§ 52–53).
+- **Unbekannte Miteigentümer:** Wer über zehn Jahre unbekannt und untätig ist, kann beim Amtsgericht ausgeschlossen werden. Sein Anteil fällt der Gemeinschaft zu (§ 44).
+- **Auflösen:** Nötig sind drei Viertel aller Stimmen, die mehr als zwei Drittel der Fläche vertreten (§§ 55–56).
+- **Aufsicht:** untere Forstbehörde (§ 57); Satzungsänderungen genehmigt die oberste (§ 46).
 
 **Körperschaftswald.** Gemeinden und andere Körperschaften dürfen Wald ab 1 ha nur mit Genehmigung der obersten Forstbehörde verkaufen, nicht zur Haushaltskonsolidierung [thuerwaldg-2026-amtlich, § 33 Abs. 2]. Etwa 800 Thüringer Körperschaften besitzen Wald [thueringenforst-2015-mi-waldbesitz].
 
@@ -81,8 +89,7 @@ Dieser Eintrag ordnet nur ein; er ist **keine Rechts- oder Steuerberatung**. Die
 
 ## Offene Fragen
 
-- §§ 44–56 ThürWaldG (Aufsicht über Waldgenossenschaften) nicht gelesen; amtliches Landesrechtsportal war nicht erreichbar.
+- Abgleich der §§ 44–57 ThürWaldG mit der amtlichen Fassung (gelesen ist eine Lesefassung von 2023).
 - Wird das Thüringer Stiftungsverzeichnis online geführt (Verordnung nach § 5 Abs. 7 ThürStiftG)? Plant das Land eine Anpassung an das Bundesstiftungsrecht?
 - Wie die Finanzverwaltung forstliche Nebentätigkeiten gemeinnütziger Stiftungen einordnet (etwa Brennholzhandel, Bestattungswald); der Forstbetrieb selbst ist im Gesetz geregelt (siehe oben).
-- Gesamtzahl und Fläche der Thüringer Waldgenossenschaften.
 - Hat das Bistum Erfurt Wald? Aktuelle Fläche des EKM-Waldes in Thüringen.

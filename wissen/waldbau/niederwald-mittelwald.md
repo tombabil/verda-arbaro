@@ -158,4 +158,3 @@ Kamp führt den Artenreichtum auf das Mosaik verschieden alter Schläge auf enge
 - Gibt es in Thüringen noch aktiv genutzten Niederwald? Kamp hat Kreise mit weniger als 5 % Niederwald im Jahr 1927 nicht per Fernerkundung durchsucht [kamp-2022-niederwald-deutschland, S. 3].
 - Zahlen des Artikels zum Mittelwald (1883, 1927, 2008) und die Länderzahlen sind aus Vollmuth 2021, Hesmer 1937, Albrecht und Müller 2008, Borchert 2007 und Helfrich und Konold 2010 übernommen. Stand 21.12.2026: An Vollmuth 2021 geprüft; der Wert 1883 weicht ab (siehe Streitpunkte), und auch die Angabe zu den rund 5.000 ha aktivem Mittelwald seit 2008 steht nicht bei Vollmuth. Hesmer 1937, Albrecht und Müller 2008, Borchert 2007 sowie Helfrich und Konold 2010 sind weiter ungeprüft.
 - Ergebnisse des MaLiWa-Projekts (bis 2029) und Umsetzungsstand in der Östlichen Hainleite.
-- Ob in der Thüringer Waldumweltförderung derzeit noch Erstanträge möglich sind.

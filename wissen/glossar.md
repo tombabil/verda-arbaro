@@ -117,7 +117,7 @@ Dieses Glossar erklärt Fachbegriffe, die in den Einträgen der Wissensbasis vor
 
 **Kupferstecher** – Kleinerer Borkenkäfer der Fichte (*Pityogenes chalcographus*), der dünnrindige Teile wie Wipfel, Äste und junge Fichten befällt. → `klima-schaeden/buchdrucker-kupferstecher.md` [lwf-2025-merkblatt-14-borkenkaefer, S. 3]
 
-**KWM PLUS** – Ergänzungsprogramm des Bundes zum Klimaangepassten Waldmanagement mit strengeren Kriterien und 160 bis 240 € je Hektar und Jahr. Dazu kommen individuell berechnete Beträge für die Stilllegung alter Laubwälder (ab 120 Jahren) oder für Totholz auf Kalamitätsflächen, gebunden für 20 Jahre. → `oekonomie/vertragsnaturschutz-nutzungsverzicht.md` [bmuv-2024-rl-kwm-plus, Nr. 5.2, 7.1, Anlage B-1, B-2]
+**KWM PLUS** – Ergänzungsprogramm des Bundes zum Klimaangepassten Waldmanagement mit strengeren Kriterien und 160 bis 240 € je Hektar und Jahr. Dazu kommen individuell berechnete Beträge für die Stilllegung alter Laubwälder (ab 120 Jahren) oder für Totholz auf Kalamitätsflächen, gebunden für 20 Jahre. In dieser Fassung nicht umgesetzt, eine Neufassung ist angekündigt. → `oekonomie/vertragsnaturschutz-nutzungsverzicht.md` [bmuv-2024-rl-kwm-plus, Nr. 5.2, 7.1, Anlage B-1, B-2]
 
 **Lebensraumtyp (FFH-LRT)** – Nach der Fauna-Flora-Habitat-Richtlinie der EU geschützter Typ von Lebensraum mit Nummer, etwa 9110 Hainsimsen-Buchenwald oder 9130 Waldmeister-Buchenwald. Auch vom Menschen geprägte Ersatzgesellschaften wie manche Eichen-Hainbuchenwälder können als LRT zählen. → `waldtypen/eichen-hainbuchenwald-9160-9170.md`, `waldtypen/hainsimsen-buchenwald-9110.md` [tlwjf-2003-steckbriefe-wald-lrt-thueringen, Einleitung S. 4]
 

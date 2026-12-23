@@ -15,6 +15,8 @@ verlaesslichkeit: hoch
 
 Gelesen habe ich die Richtlinie (13 Seiten) und die Anlage mit den Förderkriterien (7 Seiten): https://www.bundesumweltministerium.de/fileadmin/Daten_BMU/Download_PDF/Foerderprogramme/foerderkriterien_klimaangepasstes_waldmanagement_plus_bf.pdf. Die Fundstelle im Bundesanzeiger habe ich nicht geprüft.
 
+Stand 23.12.2026: Die Richtlinie wird nach Angabe des Projektträgers nicht in dieser Fassung umgesetzt, sondern überarbeitet (`fnr-2026-kwm-plus-hinweis`).
+
 ## Wofür die Quelle taugt
 
 Staatliches Programm, das Waldbesitzer für zusätzliche Klimaschutz- und Biodiversitätsleistungen bezahlt. Für Waldbesitzer ist es die öffentliche Alternative zum freiwilligen CO2-Markt und zu Nutzungsverzichtsverträgen.

@@ -207,4 +207,3 @@ Die meisten Leistungswerte stehen schon in den Verfahrenseinträgen; hier nur di
 - Zeitbedarf für Kulturpflege, Zaunkontrolle und Zaunabbau, Graderleistung, Holzaufnahme, Inventur je Probekreis.
 - Wartezeiten auf Unternehmer nach Kalamitäten; Bearbeitungs- und Auszahlungsdauer der Forstförderung.
 - Setz- und Brunftzeiten in Thüringen nach Höhe; Thüringer Hochwasser-Jahresgang; Frühjahrszug des Kranichs.
-- Wortlaut von § 20 Abs. 4 ThürWaldG zur Beanstandung von Betriebsplänen („kann“ oder „muss“; die Einträge `forstliche-planung-forsteinrichtung.md` und `../recht/laender/thueringen-bewirtschaftung-kahlschlag.md` weichen ab).

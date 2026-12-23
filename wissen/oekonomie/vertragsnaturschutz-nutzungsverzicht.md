@@ -2,9 +2,9 @@
 titel: Vertragsnaturschutz und bezahlter Nutzungsverzicht im Wald – Bund (KWM, KWM PLUS) und Thüringen (Waldumweltmaßnahmen)
 thema: oekonomie
 status: belegt
-stand: 2026-12-21
+stand: 2026-12-23
 geltung: Deutschland (Bundesprogramme); Thüringen (Landesrichtlinie Waldumweltmaßnahmen, Staatswald)
-quellen: [bmel-2023-rl-kwm, bmuv-2024-rl-kwm-plus, foerderdatenbank-2026-waldumweltmassnahmen-thueringen, thueringenforst-2020-geschaeftsbericht-2019, hastreiter-2024-tbn-kleinprivatwald-bayern, pefc-thueringen-2025-waldbericht, thueringenforst-2024-geschaeftsbericht-2023, gvbl-th-2026-nr1, tmil-2024-richtlinie-waldumweltmassnahmen, kownatzki-2018-naturschutz-gegen-entgelt, wbv-thueringen-2025-beantragung-forstfoerderung, thueringenforst-2026-forstfoerderung]
+quellen: [bmel-2023-rl-kwm, bmuv-2024-rl-kwm-plus, foerderdatenbank-2026-waldumweltmassnahmen-thueringen, thueringenforst-2020-geschaeftsbericht-2019, hastreiter-2024-tbn-kleinprivatwald-bayern, pefc-thueringen-2025-waldbericht, thueringenforst-2024-geschaeftsbericht-2023, gvbl-th-2026-nr1, tmil-2024-richtlinie-waldumweltmassnahmen, kownatzki-2018-naturschutz-gegen-entgelt, wbv-thueringen-2025-beantragung-forstfoerderung, thueringenforst-2026-forstfoerderung, fnr-2026-kwm-plus-hinweis]
 ---
 
 # Vertragsnaturschutz und Nutzungsverzicht
@@ -24,6 +24,8 @@ Drei öffentliche Programme bezahlen Thüringer Waldbesitzer für Naturschutzlei
 - Im bayerischen Testbetriebsnetz Kleinprivatwald lag der ausgezahlte Förderzuschuss 2023 über alle Betriebe bei 110 €/ha. Das betrifft alle Förderungen, vor allem Wiederaufforstung, Schadholzbeseitigung und bayerischen Vertragsnaturschutz; KWM hatten nur vier Betriebe beantragt [hastreiter-2024-tbn-kleinprivatwald-bayern, S. 9]. Ein KWM-spezifischer Wert ist das nicht. In Thüringen nahmen laut PEFC rund 100.000 ha Nichtstaatswald teil [pefc-thueringen-2025-waldbericht, S. 88].
 
 ### Bund: KWM PLUS (Richtlinie vom 23.12.2024, gültig bis 31.12.2026)
+
+**Stand 23.12.2026:** KWM PLUS wird nicht in der veröffentlichten Fassung umgesetzt; eine auf Natura-2000-Lebensraumtypen ausgerichtete Neufassung ist für Ende 2026 oder Anfang 2027 angekündigt [fnr-2026-kwm-plus-hinweis]. Die folgenden Sätze beschreiben die Richtlinie von 2024, kein laufendes Angebot.
 
 - **Modul A** (ganze Betriebsfläche, 10 Jahre): 240 €/ha·a bis 500 ha, 200 € ab 500 ha, 160 € ab 1.000 ha. Für die 5 % natürliche Waldentwicklung (A-9, Pflicht ab 20 ha) gibt es in den Jahren 11 bis 20 weitere 100 €/ha [bmuv-2024-rl-kwm-plus, Nr. 5.2, Anlage A-9].
 - Die neun Kriterien gelten zusammen auf der ganzen Betriebsfläche: Baumartenwahl, Verjüngung, Waldinnenklima, Bodenzustand, Totholz, Habitatbäume, Wasserrückhaltung, Fremdstofffreiheit und natürliche Waldentwicklung [bmuv-2024-rl-kwm-plus, Nr. 2.3]. Unter anderem sind Kahlschläge über 0,3 ha verboten, ebenso ein Absenken des Kronenschlusses unter 50 % auf mehr als 0,3 ha [ebd., Anlage A-3]. Die genauen Schwellen der übrigen Kriterien (Anlagen A-1, A-2, A-4 bis A-8) habe ich nicht ausgewertet.
@@ -79,4 +81,4 @@ Drei öffentliche Programme bezahlen Thüringer Waldbesitzer für Naturschutzlei
 - Die Berechnungsanlage für KWM PLUS Modul B (€/ha nach Baumart und Vorrat).
 - ~~Die exakten Thüringer WUM-Sätze aus Anlage 3~~ – erledigt: Richtlinie 2024 samt Nr. 12 und Anlagen 1–3 gelesen (50/200/130 €/ha·a fest, siehe oben). Geklärt am 21.12.2026: Seit 2026 werden keine Erstanträge mehr angenommen, nur Auszahlungsanträge bis 15. Mai [thueringenforst-2026-forstfoerderung].
 - Die 2025 geänderte Fassung der Thüringer Richtlinie mit dem neuen Fördergegenstand „Verzicht auf die Nutzung von Habitatbäumen und stehendem Totholz“ (Laubbäume ab 35 cm BHD, 1,8 Mio. € Budget laut Waldbesitzerverband) ist nicht gelesen; Satz je Baum oder je ha und Qualitätskriterien unbekannt [wbv-thueringen-2025-beantragung-forstfoerderung, S. 2].
-- Ob KWM PLUS über 2026 hinaus verlängert wird.
+- Sätze und Bedingungen der Neufassung von KWM PLUS.

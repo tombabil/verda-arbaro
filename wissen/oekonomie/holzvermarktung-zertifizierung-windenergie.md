@@ -2,9 +2,9 @@
 titel: Holzvermarktung im Kleinprivatwald, Zertifizierung und Windenergie im Wald – Rahmenbedingungen in Thüringen
 thema: oekonomie
 status: offen
-stand: 2026-12-19
+stand: 2026-12-23
 geltung: Deutschland; Thüringen (Windenergie, Förderung von Zusammenschlüssen)
-quellen: [bgh-2018-kvr-38-17, bwaldg-2021, tmuenf-2025-frl-forst, pefc-2026-jahresbericht-2025, bmel-2023-rl-kwm, bverfg-2022-1-bvr-2661-21, windbg-2023, tlt-2023-drs-7-9074-windenergie-thueringenforst, thueringenforst-2016-avzb-holz, thueringenforst-2025-agb-forstbetriebsarbeiten, thuer-5-dvo-waldg-2014, thuerwaldg-2026-amtlich, pefc-2026-gebuehrenordnung, fsc-2024-kommunalwald-leitfaden]
+quellen: [bgh-2018-kvr-38-17, bwaldg-2021, tmuenf-2025-frl-forst, pefc-2026-jahresbericht-2025, bmel-2023-rl-kwm, bverfg-2022-1-bvr-2661-21, windbg-2023, tlt-2023-drs-7-9074-windenergie-thueringenforst, thueringenforst-2016-avzb-holz, thueringenforst-2025-agb-forstbetriebsarbeiten, thuer-5-dvo-waldg-2014, thuerwaldg-2026-amtlich, pefc-2026-gebuehrenordnung, fsc-2024-kommunalwald-leitfaden, bgh-2026-kzr-11-24]
 ---
 
 # Vermarktung, Zertifizierung und Windenergie
@@ -25,6 +25,7 @@ Kleine Waldbesitzer verkaufen Holz meist nicht allein, sondern über forstwirtsc
 
 - Das Bundeskartellamt untersagte 2015 Baden-Württemberg den gebündelten Verkauf von Nadelstammholz für Privat- und Körperschaftswaldbesitzer mit über 100 ha und weitere Dienstleistungen durch Landespersonal [bgh-2018-kvr-38-17, Rn. 6–7]. Vorher galten nach Zusagen von 2008 Schwellen von 3.000 ha je Betrieb und 8.000 ha je Kooperation [bgh-2018-kvr-38-17, Rn. 4].
 - Der Bundesgerichtshof hob die Verfügung 2018 aus verfahrensrechtlichen Gründen auf (keine ausreichende Änderung der Verhältnisse gegenüber 2008) [bgh-2018-kvr-38-17, Tenor, Leitsätze].
+- 2026 entschied der Bundesgerichtshof in einem Schadensersatzprozess: Der gemeinsame Verkauf von Nadelstammholz aus Staats- und Kommunalwald durch das Land ist unternehmerische Tätigkeit im Sinne des Kartellrechts. Über den Schaden muss das Oberlandesgericht neu verhandeln [bgh-2026-kzr-11-24, Leitsatz 1, Tenor].
 - § 46 BWaldG stellt Vereinbarungen über waldbauliche Planung, Auszeichnen, Ernte und Bereitstellung bis zur Registrierung des Rohholzes kartellrechtlich frei; der Holzverkauf ist ausgenommen [bwaldg-2021, § 46 Abs. 1].
 
 ### Thüringer Förderung für Zusammenschlüsse

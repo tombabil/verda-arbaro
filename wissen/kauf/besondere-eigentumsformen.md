@@ -4,7 +4,7 @@ thema: kauf
 status: belegt
 stand: 2026-12-23
 geltung: Thüringen
-quellen: [thuerwaldg-2026-amtlich, pefc-thueringen-2025-waldbericht, pefc-thueringen-2015-waldbericht, grdstvg-2026, grestg-2026, gutachterausschuss-th-2020-immobilienmarktbericht, feil-2019-privatwaldeigentuemer, destatis-2022-strukturerhebung-forstbetriebe, tls-2017-agrarstruktur-betriebe-wald-2016, thueringenforst-2015-mi-waldbesitz, kirchen-th-2019-zuschrift-6-3270, harnischfeger-2021-waldgenossenschaft-trusen, tlt-2023-drs-7-8424-waldinteressentengemeinschaft, tlt-2019-drs-6-7613-grundeigentum, bauernzeitung-2026-erbschein-waldparzellen, bgb-2026]
+quellen: [thuerwaldg-2026-amtlich, pefc-thueringen-2025-waldbericht, pefc-thueringen-2015-waldbericht, grdstvg-2026, grestg-2026, gutachterausschuss-th-2020-immobilienmarktbericht, feil-2019-privatwaldeigentuemer, destatis-2022-strukturerhebung-forstbetriebe, tls-2017-agrarstruktur-betriebe-wald-2016, thueringenforst-2015-mi-waldbesitz, kirchen-th-2019-zuschrift-6-3270, harnischfeger-2021-waldgenossenschaft-trusen, tlt-2023-drs-7-8424-waldinteressentengemeinschaft, tlt-2019-drs-6-7613-grundeigentum, bauernzeitung-2026-erbschein-waldparzellen, bgb-2026, thuerwaldg-2023-lexaris]
 ---
 
 # Besondere Eigentumsformen
@@ -35,7 +35,7 @@ Laut regionalem PEFC-Waldbericht nach Zahlen der Bundeswaldinventur 4 [pefc-thue
 - Grundstückserwerbe von Todes wegen und durch Miterben bei der Teilung des Nachlasses sind grunderwerbsteuerfrei [grestg-2026, § 3 Nr. 2, 3].
 - Verwalten können die Erben mit Mehrheit, verkaufen nur gemeinsam; jeder kann die Auseinandersetzung verlangen, notfalls durch Versteigerung [bgb-2026, §§ 2038, 2040, 2042, 753]. Einzelheiten in `../alltag/wald-erben-ablauf.md`.
 
-### Waldgenossenschaften (§§ 38–56 ThürWaldG)
+### Waldgenossenschaften (§§ 38–57 ThürWaldG)
 
 [thuerwaldg-2026-amtlich, §§ 38–49]:
 
@@ -46,6 +46,7 @@ Laut regionalem PEFC-Waldbericht nach Zahlen der Bundeswaldinventur 4 [pefc-thue
 - **Vorkaufsrecht an Anteilen:** Das waldrechtliche Vorkaufsrecht gilt auch für Anteile an Gemeinschaftswald, soweit die Satzung nichts anderes bestimmt (§ 17 Abs. 5); siehe `vorkaufsrechte.md`.
 - **Verschollene Anteile:** Ist ein Berechtigter länger als zehn Jahre unbekannt und hat er keine Rechte ausgeübt, kann er im Aufgebotsverfahren ausgeschlossen werden; sein Anteil fällt der Gemeinschaft zu (§ 44).
 - **Bewirtschaftung:** Genossenschaftswald gilt als Privatwald; über 50 ha ist ein vereinfachter Betriebsplan für zehn Jahre Pflicht (§ 41 Abs. 3).
+- **Grundbuch:** Eingetragen ist die Gesamthandsgemeinschaft, ohne Namen und Zahl der Mitglieder. Für einzelne Anteile kann das Grundbuchamt Anteilsblätter führen; sie gelten als Grundbuch des Anteils [thuerwaldg-2023-lexaris, §§ 54, 54a].
 - **Kommunaler Wald:** Gemeinden dürfen Wald bei besonders wichtigem Grund unter Wert bis zum reinen Bodenwert an die Waldgenossenschaft verkaufen; für Nutzungsrechte an Gemeindewald (Interessentenwaldungen) kann ein Entgelt bis 20 % des jährlichen Wirtschaftsergebnisses vereinbart werden (§ 40 Abs. 3).
 
 ## Zahlen

@@ -763,10 +763,10 @@
   ],
   "einheit": "EUR/Monat brutto",
   "bezugsjahr": 2026,
-  "geltung": "Länderdienst, TV-L als Näherung für TV-Forst",
+  "geltung": "Länderdienst; TV-L, für diese Entgeltgruppe gleich TV-Forst",
   "quelle": "dbb-2026-entgelttabelle-tv-l",
   "fundstelle": "Anlage B, ab 01.04.2026",
-  "anmerkung": "Stufe 3: 3.430,99 €",
+  "anmerkung": "Stufe 3: 3.430,99 €. Nachgerechnet 23.12.2026 für Stufe 1 und 6: TV-Forst-Tabelle ab 01.02.2025 (lsf-2025-tv-forst-entgelttabelle) plus 2,8 %, mindestens 100 €, ergibt dieselben Werte",
   "status": "belegt"
  },
  {
@@ -778,10 +778,11 @@
   ],
   "einheit": "EUR/Monat brutto",
   "bezugsjahr": 2026,
-  "geltung": "Länderdienst, TV-L als Näherung",
+  "geltung": "Länderdienst; TV-L, für diese Entgeltgruppe gleich TV-Forst",
   "quelle": "dbb-2026-entgelttabelle-tv-l",
   "fundstelle": "Anlage B, ab 01.04.2026",
-  "status": "belegt"
+  "status": "belegt",
+  "anmerkung": "Nachgerechnet 23.12.2026 für Stufe 1 und 6: TV-Forst-Tabelle ab 01.02.2025 (lsf-2025-tv-forst-entgelttabelle) plus 2,8 %, mindestens 100 €, ergibt dieselben Werte"
  },
  {
   "id": "bt-entgelt-eg11",
@@ -1632,6 +1633,54 @@
   "quelle": "thueringenforst-2020-geschaeftsbericht-2019",
   "fundstelle": "Abschnitt Waldpädagogik",
   "anmerkung": "rund 59.000 Besucher",
+  "status": "belegt"
+ },
+ {
+  "id": "bt-nutzungssatz-pauschal-bis-50ha",
+  "groesse": "Pauschaler steuerlicher Nutzungssatz für Betriebe bis 50 ha ohne Betriebsgutachten",
+  "wert": 5,
+  "einheit": "Efm o. R./ha und Jahr",
+  "bezugsjahr": 2025,
+  "geltung": "Deutschland",
+  "quelle": "estr-2025-r-34b-6",
+  "fundstelle": "R 34b.6 Abs. 3 EStR",
+  "anmerkung": "Vereinfachung auf Verzicht der Festsetzung; Grundlage der Tarifermäßigung bei Kalamitätsholz (§ 34b EStG)",
+  "status": "belegt"
+ },
+ {
+  "id": "bt-pefc-teilnehmer-th-2024",
+  "groesse": "Teilnehmer der PEFC-Regionalzertifizierung",
+  "wert": 1262,
+  "einheit": "Teilnehmer",
+  "bezugsjahr": 2024,
+  "geltung": "Thüringen",
+  "quelle": "hwzert-2026-auditbericht-pefc-thueringen",
+  "fundstelle": "Abschn. 3.1, S. 8",
+  "anmerkung": "Stand Dezember 2024; 404.331 ha",
+  "status": "belegt"
+ },
+ {
+  "id": "bt-pefc-stichprobe-th-2025",
+  "groesse": "Für das Vor-Ort-Audit ausgewählte Betriebe",
+  "wert": 74,
+  "einheit": "Betriebe",
+  "bezugsjahr": 2025,
+  "geltung": "Thüringen",
+  "quelle": "hwzert-2026-auditbericht-pefc-thueringen",
+  "fundstelle": "Abschn. 3.2, S. 9–10",
+  "anmerkung": "eigene Zählung der Namensliste; rund 6 % der Teilnehmer; zwei Audits auf 2026 verschoben",
+  "status": "belegt"
+ },
+ {
+  "id": "bt-pefc-feststellungen-th-2025",
+  "groesse": "Feststellungen der Vor-Ort-Audits",
+  "wert": 65,
+  "einheit": "Feststellungen",
+  "bezugsjahr": 2025,
+  "geltung": "Thüringen",
+  "quelle": "hwzert-2026-auditbericht-pefc-thueringen",
+  "fundstelle": "Abschn. 4.7, S. 15",
+  "anmerkung": "1 Hauptabweichung, 30 Nebenabweichungen, 34 Entwicklungspotenziale; 12 davon zu Wildbeständen",
   "status": "belegt"
  }
 ]

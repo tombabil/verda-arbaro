@@ -2,7 +2,7 @@
 titel: Betriebsgrößen im Vergleich – Kostenstruktur, Schwellenwerte und Struktur des Privatwalds in Thüringen
 thema: betrieb
 status: belegt
-stand: 2026-12-22
+stand: 2026-12-23
 geltung: Deutschland (Testbetriebsnetz, Eigentümerstruktur); Thüringen (Betriebsstruktur, Schwellenwerte); Bayern und Österreich als Vergleich
 quellen: [bmleh-2026-tbn-forst-2024, bmel-2013-tbn-forst-2012, lwf-2025-tbn-mittelwerte-2024, hastreiter-2025-lwf-testbetriebe-2024, bmluk-2025-forstbericht-2024, feil-2019-privatwaldeigentuemer, destatis-2022-strukturerhebung-forstbetriebe, tls-2017-agrarstruktur-betriebe-wald-2016, thueringenforst-2015-mi-waldbesitz, harnischfeger-2021-waldgenossenschaft-trusen, naturpark-tw-2024-zuschrift-7-3379, wbv-thueringen-2025-tagung-mittlerer-privatwald, thuerwaldg-2026-amtlich, thuer-5-dvo-waldg-2014, grdstvg-2026, dnoti-2019-freigrenzen, estg-2026, estdv-2026, ao-2026, ustg-2026, erbstg-2026, thjg-2025, bjagdg-2026, ffk-gotha-2024-bwi4-thueringen]
 ---
@@ -82,4 +82,4 @@ Kleine Betriebe arbeiten also fast ohne eigenes Personal und schlagen in Kalamit
 
 - Aktuelle Thüringer Betriebsstruktur nach Größenklassen (GENESIS-Tabelle 41161-0011) nicht abrufbar (Registrierung erforderlich).
 - Wie viele Thüringer Privatwaldbesitzer unter 10 ha es gibt, ist nur grob ableitbar.
-- Ob der Ausstieg der Landesforstanstalt aus der Holzvermarktung über 100 ha zum 01.01.2026 so umgesetzt wurde, ist nicht geprüft.
+- Ob der für 2026 angekündigte Ausstieg der Landesforstanstalt aus der Holzvermarktung über 100 ha umgesetzt wurde, ist weiter nicht amtlich belegt (Stand 23.12.2026, siehe `../alltag/betreuung-thueringenforst-fbg.md`).
