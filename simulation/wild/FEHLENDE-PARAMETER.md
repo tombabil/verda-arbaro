@@ -44,3 +44,10 @@ Stand 2026-12-22 (Nachträge zu 2, 9, 11, 15 und 20–22). Je Lücke: Ersatz im 
 26. **Strecke einer zweiten Drückjagd nach Abstand zur ersten.** Ersatz: lineare Erholung über vier Wochen (`sa-gj-erholung`). Weg: öffentlich.
 27. **Gesamtstunden je Drückjagd nach Größe** (mit Anfahrt, Bergen, Nachsuche). Ersatz: `sa-gj-aufwand`. Weg: öffentlich.
 28. **Niederwild: Strecke je Schütze nach Besatz** und die Stufen der Entnahmeregeln als eigene Kennzahlen (`sa-tn-strecke-dichte`, `sa-tn-sb-stufen`, `sa-tn-he-dichtegrenze`); Jagdzeiten Feldhase und Rebhuhn als Kennzahlen. Weg: öffentlich.
+
+## Nachtrag Wilddichten und Sinne 23.12.2026
+
+29. **Schwarzwild in Thüringen: gemessene Dichte und Zuwachs.** Betrifft auch Nr. 7. Ersatz: Zuwachs 115 % aus Nordostpolen, Dichte aus der Strecke zurückgerechnet (`sa-schwarz-stand`, Spanne 1,2–4,3). Weg: öffentlich (Kamerafallen, Forschungsberichte), sonst Anfrage.
+30. **Kitzüberleben beim Reh bis zur Jagdzeit im Mittelgebirge.** Ersatz: aus Strecke und Dichte geeicht (0,95), auffällig hoch gegen norwegische Messwerte. Weg: öffentlich (Kitzmarkierung).
+31. **Risse je Luchs nach Rehdichte.** Ersatz: angenommene Halbsättigung im Zusatzmodul Rehbestand. Weg: Literatur (Nilsen u. a. 2009).
+32. **Bemerken des Jägers**: Reaktion auf pirschende und sitzende Menschen, Wirkung von Windrichtung und Windstärke je Art, Reichweite der Witterung, Lautstärke von Schritten. Ersatz: Annahmen im Zusatzmodul Wahrnehmung, geeicht an Fluchtdistanzen vor gehenden Menschen. Weg: öffentlich, eigene Auswertung.

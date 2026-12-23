@@ -478,3 +478,77 @@ Bei Walddichten zur Veranschaulichung (Reh 11,3 = 6,28 · 6,04 / 3,35 nach `jagd
 
 - `node --test simulation/wild/test/*.js`: 225 Prüfungen, 225 bestanden (vorher 219).
 - Spielkern mit diesem Modulstand (`VA_SIMULATION`): 46 Prüfungen, 46 bestanden.
+
+## 17. Schwarzwildstand, Zusatzmodule und Verbiss-Prüfsteine (23.12.2026)
+
+### 17.1 Schwarzwild: alt gegen neu
+
+| Größe | bis 22.12.2026 | neu |
+|---|---|---|
+| Streckendichte (Stück/100 ha und Jahr) | 1,49 (2013/14) | 2,14 (Mittel 2014/15–2024/25; 1,64–2,90) |
+| Zuwachs (% des Frühjahrsbestands) | 200 | 115,2 |
+| Referenzdichte Frühjahr (Stück/100 ha) | 0,84 | 2,09 (Spanne 1,2–4,3) |
+| Strecke auf 300 ha, landesüblich | 4,5 Stück, 116 kg Wildbret | 6,4 Stück, 167 kg |
+| Dichte auf 300 ha nach 10 Jahren ohne eigenen Abschuss | 1,83 | 3,76 |
+| Gesellschaftsjagd 300 ha, 30 Schützen, 6 Hunde: Sauen | 0,34 | 0,85 |
+| Thüringer Beispiel (500 ha, 75 Stände, 22 Hunde), alle Arten | 7,8 | 9,0 (Oberhof 14,9, Fläche unbekannt) |
+| Wolf Stufe mittel: Rate beim Schwarzwild | 12,5 % | 5,0 % |
+| Anblick je Ansitz bei Referenzdichte | unverändert | unverändert (Eichung relativ zur Referenz) |
+
+Prüfsteine:
+
+| Prüfstein | Wert | Modell 2,09 | Art |
+|---|---|---|---|
+| Kamerafallen in vier deutschen Gebieten (`wd-schwarz-dichte-eow-deutschland`) | 2,3–3,4 | knapp darunter | unabhängig, keine Thüringer Gebiete |
+| ENETWILD-Raster Thüringen (`wd-raster-th-schwarz`) | 4,35 | halb so hoch | Rahmen; aus Höchststrecken, in Deutschland schwach geeicht |
+| Pfälzerwald, Strecke zu Winterbestand | rund 0,5 | 1,02 | widerspricht; bestimmt die obere Grenze der Spanne |
+| Nordostpolen, Strecke zu Februarbestand | 0,92 | 1,02 | dieselbe Quelle wie der Zuwachs, nicht unabhängig |
+
+Reh, Rot-, Dam- und Muffelwild, Verbiss und Schäle ändern sich nicht. Der Stand 2013 ergibt über drei Reviere und zwölf Jahre dieselbe Prüfsumme wie die Fassung vor der Änderung (`test/zusatz.test.js`).
+
+Raster gegen Modell bei den anderen Arten: Reh 5,63 gegen 6,28, Rotwild 0,91 gegen 0,89 im Landesmittel. Beim Reh ist das keine Bestätigung, weil dem Raster eine tragfähige Eichung fehlt.
+
+### 17.2 Rehbestand in Altersklassen
+
+Eichung: Kitzüberleben bis zur Jagdzeit 0,953. Damit bleibt der Bestand bei 6,28 Stück/100 ha und einer Strecke von 3,35 stehen (Schmalrehe 1,15, Geißen vor dem ersten Setzen 0,68, ältere Geißen 1,32, Jährlinge 1,15, Böcke 1,99). In Norwegen nahm allein der Fuchs 26 % der Kitze. 0,95 ist also keine Naturgröße, sondern die Folge der Verordnungslogik. Mit den norwegischen Raten und dem Thüringer Abschuss erlischt der Bestand im Modell binnen fünf Jahren, auch ohne Luchs. Mit Kitzverlusten wie dort müsste die wahre Dichte in Thüringen über der zurückgerechneten liegen.
+
+Dichte nach 20 Jahren (Stück/100 ha), gleicher Gesamtabschuss, verschieden verteilt:
+
+| Fläche | Abschuss | ohne Klassen | mit Klassen |
+|---|---|---|---|
+| 150 ha | landesüblich | 6,28 | 6,28 |
+| 150 ha | keiner | 10,66 | 11,20 |
+| 150 ha | nur Kitze und Schmalrehe | 3,09 | 5,72 |
+| 150 ha | nur Geißen | 4,62 | 2,31 |
+| 150 ha | nur Böcke | 8,39 | 8,75 |
+
+Der Unterschied ist gewollt: Ohne Klassen zählt ein Schmalreh für den Nachwuchs so viel wie eine Geiß.
+
+Vermehrungsfaktor je Jahr mit norwegischen Raten: alle Ursachen 0,65, ohne Luchs 0,80, ohne Luchs und Jagd 0,98, dazu ohne Fuchs 1,11. Fällt eine Ursache weg, steigen im Modell die Verluste durch die übrigen (unabhängige Risiken). Wer die Jahresanteile nur addiert, erhält höhere Faktoren.
+
+Mittelgebirge ohne Luchs: Der Schalter bleibt sinnvoll, weil der Nutzen in der getrennten Freigabe liegt. Der Luchs ist im Standard null. Ein Luchs je 122 km² nimmt rechnerisch 7–8 % der Rehe, ähnlich wie die Stufe im Wildmodul.
+
+### 17.3 Wahrnehmung
+
+Die mittlere Bemerkdistanz trifft die Eichwerte: Reh 44 m bei Windstille, 65 m mit dem Wind, 42 m gegen den Wind; Rotwild 57 m. Das ist Eichung, keine Prüfung. Wahrscheinlichkeit, dass ein Reh dich bemerkt:
+
+| Entfernung | gehend, Wind zum Reh | gehend, Wind vom Reh | pirschend, Wind vom Reh | Hochsitz, Dämmerung, Wind zum Reh | Hochsitz, Dämmerung, Wind vom Reh |
+|---|---|---|---|---|---|
+| 40 m | 0,76 | 0,35 | 0,16 | 0,41 | 0,03 |
+| 60 m | 0,38 | 0,13 | 0,06 | 0,16 | 0,01 |
+| 100 m | 0,11 | 0,04 | 0,01 | 0,04 | unter 0,01 |
+
+Belegt sind Fluchtdistanz und Windwirkung beim Gehen. Pirschen, Stillsitzen, Hochsitz, Licht und Lärm sind Annahmen.
+
+### 17.4 Verbiss: Modell gegen Felddaten
+
+Das Modell rechnet `Zuwachsfaktor = 1 − p · L`; L sind verlorene Jahre Höhenzuwachs je Leittriebverbiss. Aus den Felddaten folgt `L = 1 − Trieb verbissen / Trieb unverbissen` (`wd-verbiss-triebverhaeltnis-*`). An der Rechnung ist nichts geändert.
+
+| Baumart | L im Modell | L aus Felddaten (95-%-Bereich) | ab 10 cm Höhe | Urteil |
+|---|---|---|---|---|
+| Buche | 0,5 | 0,47 (0,24–0,61) | 0,49 (0,25–0,61) | passt |
+| Bergahorn (Edellaub) | 1 | 0,29 (0,19–0,42) | 0,26 (0,13–0,43) | Modell zu hoch |
+| Fichte | 0,3 | −0,04 (−0,29–0,18) | −0,10 (−0,37–0,12) | Modell eher zu hoch |
+| Tanne | 2 | 0,51 (0,36–0,65) | 0,15 (−0,07–0,42) | nicht entscheidbar |
+
+Grenzen: Die Daten zeigen nur den letzten Trieb. Das abgebissene Stück und spätere Jahre fehlen; bei der Tanne, die über Jahre nachhinkt, ist das der größere Teil. Die Pflanzen sind meist unter 40 cm hoch und stammen aus Berglagen. Wild wählt eher wüchsige Pflanzen, das verdeckt Verluste.

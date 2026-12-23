@@ -198,6 +198,8 @@ function poisson(mittel, zufall) {
  * @param {object} [e.praedation] { wolf, luchs }: je Tier entweder eine Zahl (zusätzliche Sterblichkeit je Jahr
  *   für alle Arten, wie bisher), ein Objekt je Art { reh: …, rot: … } oder eine Stufe 'keine'|'niedrig'|'mittel'|'hoch'
  *   (wählbare Annahme, praedation.js; Raten aus der Frühjahrsdichte)
+ * @param {object} [e.rehbestand] Zusatzmodul Altersklassen Rehwild (REHKLASSEN aus zusatz/rehbestand/index.js); ohne
+ *   diese Eingabe rechnet das Rehwild wie bisher
  * @param {object} [e.umland] neue Umlanddichten je Art (sonst unverändert)
  * @param {boolean} [e.stochastisch] Zuwachs und Fallwild als Poisson-Ziehung ganzer Stücke
  * @param {function} [zufall] Zufallsfunktion in [0, 1); Pflicht bei stochastisch
@@ -219,6 +221,9 @@ export function wildJahr(revier, e = {}, zufall = null, P = PARAMETER) {
     // 1. Zuwachs
     const K = kapazitaet(art, revier, P);
     let zuwachs = a.zuwachsrate * s.w * kapazitaetsfaktor(vorher, K, P);
+    // Zusatzmodul Altersklassen Rehwild (zusatz/rehbestand), nur wenn der Aufrufer es übergibt
+    const klassen = art === 'reh' && e.rehbestand ? e.rehbestand.beginne({ revier, w: s.w, m: s.m, K, winter: e.winter }, P) : null;
+    if (klassen) zuwachs = klassen.zuwachs;
     if (e.stochastisch) zuwachs = poisson(zuwachs / je100, zufall) * je100;
 
     // 2. Abschuss (Stück im Revier → je 100 ha). Eingabe als Zahl (Verteilung nach der Richtwert-
@@ -233,6 +238,7 @@ export function wildJahr(revier, e = {}, zufall = null, P = PARAMETER) {
       quelle = 'jagdgenossenschaft';
       eingabe = e.abschussGenossenschaft?.[art];
     }
+    if (klassen) eingabe = klassen.abschuss(eingabe);
     let soll;
     let g;
     if (eingabe == null) {
@@ -280,6 +286,8 @@ export function wildJahr(revier, e = {}, zufall = null, P = PARAMETER) {
     w *= ueberleben;
     m *= ueberleben;
 
+    if (klassen) ({ w, m } = klassen.nachJagd({ zuwachs, ist, ueberleben }));
+
     // 4. Austausch mit dem Umland (je Geschlecht, Umland mit ausgeglichenem Verhältnis): Streifgebiete
     //    (Kernel 95 % je Geschlecht) und beim Reh die Abwanderung der Jungtiere
     const opt = { landschaft: revier.landschaft };
@@ -292,6 +300,7 @@ export function wildJahr(revier, e = {}, zufall = null, P = PARAMETER) {
     w += exW * (uw - w);
     m += exM * (um - m);
     revier.wild[art] = { w: Math.max(0, w), m: Math.max(0, m) };
+    if (klassen) r.klassen = klassen.schliesse(revier);
 
     r.zuwachs = zuwachs;
     r.abschussQuelle = quelle;

@@ -1526,6 +1526,16 @@
       "status": "spielannahme",
       "begruendung": "Die Grenze von 10 Hasen je 100 ha steht nur in den Größenbezeichnungen von tn-he-entnahme-3-10-zuwachs und tn-he-entnahme-ueber10-*, nicht als eigener Wert. Sie wird wie in der Thüringer Beispielrechnung tn-th-hessenregel-2024 auf die Herbstdichte angewandt.",
       "ersetzen_durch": "Dichtegrenze der hessischen Regel als eigene Kennzahl"
+    },
+    {
+      "id": "sa-schwarz-stand",
+      "groesse": "Ausgangsdichte des Schwarzwilds: Strecke der Jahre 2014/15–2024/25 geteilt durch einen gemessenen Nettozuwachs",
+      "wert": "Streckendichte 2,14 Stück/100 ha, Zuwachs 115,2 % des Frühjahrsbestands, Frühjahrsdichte 2,09 Stück/100 ha",
+      "spanne": [1.2, 4.3],
+      "einheit": "Stück/100 ha (Spanne der Frühjahrsdichte)",
+      "status": "spielannahme",
+      "begruendung": "Der frühere Stand (Strecke 2013/14, Zuwachs 200 %) ergab 0,84 Stück/100 ha. Die Strecke lag seither im Mittel 44 % höher (wd-schwarz-streckendichte-th-2014-2024). 200 % ist ein Literaturwert für gute Jahre; gemessen sind in Nordostpolen 115,2 % des Februarbestands (wd-schwarz-nettozuwachs-polen). Untere Grenze der Spanne: Zuwachs 200 % wie bisher. Obere Grenze: Im Pfälzerwald entsprach die mittlere Strecke von 2,4 Stück/km² nur rund der Hälfte des Winterbestands von 4,5–5,0 (ebert-2012-wildschwein-kot-dna-pfaelzerwald). Vier deutsche Gebiete mit Kamerafallen liegen bei 2,3–3,4 (wd-schwarz-dichte-eow-deutschland), das europäische Raster für Thüringen bei 4,35 (wd-raster-th-schwarz), dort aus der Höchststrecke und in Deutschland schwach geeicht. Der Wert ist eine Rückrechnung, keine Zählung; der Zuwachs eines einzelnen polnischen Jahres ist auf Thüringen übertragen.",
+      "ersetzen_durch": "Gemessene Schwarzwilddichte und Zuwachs in Thüringen"
     }
   ]
 }

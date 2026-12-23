@@ -20,6 +20,7 @@ Reines JavaScript (ES-Module), ohne Abhängigkeiten, Node ab Version 22 und Brow
 | `schaele.js` | Schälschäden je Baumart und BHD-Bereich |
 | `jagdarten.js` | Pirsch, Gesellschaftsjagd auf Schalenwild (Rechtsprüfung, Strecke, Aufwand, Störung, Risiken), Niederwild-Treibjagd mit Besatzschwellen |
 | `jagd.js` | Jagdrechtsform, Planart, Abschussplan-Prüfung, Gliederung, Wildbret, Kirrungsregeln |
+| `zusatz/` | austauschbare Zusatzmodule: Rehbestand in Altersklassen, Wahrnehmung, Wilddichte je Region |
 | `gutachten.js` | Verbissgutachten (Leittriebverbiss je Baumartengruppe) |
 | `test/` | Tests (`node --test simulation/wild/test/`) |
 
@@ -33,8 +34,8 @@ Messwerte (Verbiss- und Schälprozente, Gewichte, Strecken, Streifgebiete) werde
 |---|---|---|
 | Zuwachsrate Reh 120 %, Rot/Dam/Muffel 75 % der Weibchen | `jagd-zuwachsrate-*-th` | ThJGAVO § 18 |
 | Abschussgliederung | `jagd-abschussgliederung-*`, `wi-abschussgliederung-muffel-*`, `-damwild-*` | ThJGAVO § 20 |
-| Zuwachs Schwarzwild 200 % des Bestands | `wi-zuwachs-schwarzwild-gesamtbestand` | Landesjagdbericht Niedersachsen (Literaturzitat), Schätzung |
-| Streckendichten Reh 3,35, Rot 1,41, Schwarz 1,49 Stück/100 ha | `wi-streckendichte-*` | Landtagsdrucksachen, PEFC-Bericht 2015; eigene Rechnung |
+| Zuwachs Schwarzwild 115 % des Bestands (seit 23.12.2026, vorher 200 %) | `wd-schwarz-nettozuwachs-polen` (vorher `wi-zuwachs-schwarzwild-gesamtbestand`) | Zähltreiben Nordostpolen, ein Jahr; Übertragung ist Annahme (`sa-schwarz-stand`) |
+| Streckendichten Reh 3,35, Rot 1,41 Stück/100 ha; Schwarz 2,14 (Mittel 2014/15–2024/25, vorher 1,49) | `wi-streckendichte-*`, `wd-schwarz-streckendichte-th-2014-2024` | Landtagsdrucksachen, DJV-Jahresstrecken; eigene Rechnung |
 | Fallwildanteil an der Strecke | `wi-fallwild-anteil-strecke-*-ni` | Landesjagdbericht Niedersachsen 2023/24 |
 | Streifgebiete (Kernel 95 %): Reh 69 ha Mischlandschaft bzw. 351 ha Waldgebiet, Rot 543 (weiblich) / 949 (männlich), Muffel 544, Schwarz 460 ha | `rn-reh-streifgebiet-kde95`, `wi-streifgebiet-reh-sommer`, `wi-streifgebiet-rothirsch-jahr`, `wa-muffel-aktionsraum-kernel95`, `rn-sw-streifgebiet-kde95-mv` | Telemetrie; Thüringer MCP-Werte (`rn-rot-streifgebiet-*-th`) nur als Prüfstein |
 | Abwanderung junger Rehe: Anteil 34 % (Mischlandschaft) bzw. 12 % (Waldgebiet), mittlere Distanz 12,85 km | `rn-reh-abwanderung-anteil`, `rn-reh-abwanderung-distanz` | |
@@ -307,6 +308,45 @@ Aufwand (`sa-gj-aufwand`): Teilnehmer × (Anstellen 0,5 h + Jagdzeit) + 35 h Vor
 Erwartete Strecke: `min(Besatz der bejagten Fläche, Schützen · 2 · Herbstdichte / 28,4)` (`tn-strecke-je-gast`, `tn-he-hase-herbst-2024`, `sa-tn-strecke-dichte`); ein Kessel bejagt rund 79 ha (`tn-kessel-durchmesser-start`). Liegt die erwartete Strecke über der erlaubten, heißt das Ergebnis `nachhaltig: false` mit Begründung in der Du-Form; die Jagd wird nicht verboten. Mit den Thüringer Referenzdichten 2024 (Frühjahr 9,85, Herbst 13,53) ergibt die hessische Regel 3,3 Hasen je 100 ha (`tn-th-hessenregel-2024`), die beiden anderen keine Jagd. Rebhuhn: nur die hessische Schwelle (3 Paare/100 ha) und 15 % des Herbstbesatzes; die Bedingung „Herbstzuwachs über 250 %“ steht nur in einer Anmerkung und wird nicht geprüft. Jagdzeiten prüft das Modul nicht (keine Kennzahl).
 
 **Kirrung** (`kirrungenZulaessig(flaecheHa)`, `pruefeKirrung(e)` in `jagd.js`): zwei Kirrungen auf den ersten 150 ha, je weitere volle 150 ha eine mehr; 100 m zur Reviergrenze; 1 kg Getreide am Tag, 5 kg andere Kirrmittel; keine Kirrung in Schutzgebieten (`jv-kirrung-*`, ThJGAVO §§ 15–16).
+
+## Schwarzwildstand und Zusatzmodule (Stand 23.12.2026)
+
+**Schwarzwild.** Die Referenzdichte ist 2,09 Stück/100 ha im Frühjahr, begründete Spanne 1,2–4,3 (`sa-schwarz-stand`). Der Stand davor (0,84) bleibt wählbar und rechnet bitgleich:
+
+```js
+const P = erzeugeParameter({}, { schwarzwildStand: '2013' }); // als letztes Argument an erzeugeRevier, jahr, wildJahr … geben
+```
+
+**Zusatzmodule** liegen unter `zusatz/`. Das Wildmodul bindet sie nicht ein; wer eines nutzt, lädt es selbst und übergibt es. Ohne Ordner läuft alles wie bisher. Übersicht mit Lizenzen: `../ZUSATZMODULE.md`.
+
+*Rehbestand in Altersklassen* (`zusatz/rehbestand`):
+
+```js
+import { REHKLASSEN, rehbestand } from './zusatz/rehbestand/index.js';
+wildJahr(revier, { rehbestand: REHKLASSEN, abschuss: { reh: { kitz: 3, schmalreh: 2, geiss: 2, bock: 3 } } }); // Eigenjagd
+const { klassen, kitze, erlegt, verluste } = rehbestand(klassenVorher, abschuss, luchseJe100km2, 'streng');   // für sich allein
+```
+
+Gezählt wird am 1. April: `schmalreh`, `geissErst` (vor dem ersten Setzen), `geiss`, `jaehrling`, `bock`. Gekoppelt steht der Stand in `revier.rehklassen`; Fallwild, Wolf, Luchs und Austausch rechnet weiter das Wildmodul. Der Satz „thueringen“ ist auf Strecke und Dichte des Wildmoduls geeicht, einzige Eichgröße ist das Kitzüberleben bis zur Jagdzeit. Der Satz „norwegen“ enthält gemessene Raten und dient nur dem Vergleich.
+
+*Wahrnehmung* (`zusatz/wahrnehmung`):
+
+```js
+import { wahrnehmung, zuwachs } from './zusatz/wahrnehmung/index.js';
+const r = wahrnehmung('reh', { x: 0, y: 60 }, { x: 0, y: 0, bewegung: 'still', hochsitz: true }, { wind: { aus: 180, ms: 3 }, licht: 0.4, deckung: 0.5, laerm: 0 });
+// r.bemerkt, r.reaktion { flucht, sichern, fluchtstreckeM }, r.leitsinn, r.hinweis
+```
+
+`P = 1 − exp(−(s/d)^n · (Sehen + Hören + Wittern))`. n = 2,7 aus Mittel und Streuung der Fluchtdistanz beim Rotwild, s aus der mittleren Fluchtdistanz der Art, der Anteil des Witterns aus den Fluchtdistanzen mit und gegen den Wind. Die Wahrscheinlichkeit gilt für eine Lage, nicht je Sekunde; bei Änderung der Lage liefert `zuwachs(vorher, jetzt)` den neuen Anteil. Der Jagderfolg kommt weiter aus `aktAnsitzErfolg`: Wer die Wahrnehmung auf der Karte nutzt, lässt dort den Windfaktor weg (`sa-akt-wind-auf-wechsel`), sonst zählt der Wind doppelt.
+
+*Wilddichte je Region* (`zusatz/wilddichte-enetwild`):
+
+```js
+import { umlandDichten, REGIONEN } from './zusatz/wilddichte-enetwild/index.js';
+erzeugeRevier({ flaeche_ha: 100, umland: umlandDichten('landschaft-thueringer-wald') }); // Reh 5,57 statt 6,28
+```
+
+Das Raster liefert nur das Verhältnis zum Landesmittel. Beim Reh fehlt ihm eine tragfähige Eichung; die Unterschiede sind ein Hinweis, keine Messung.
 
 ## Spielannahmen
 

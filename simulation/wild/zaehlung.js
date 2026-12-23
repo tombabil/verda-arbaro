@@ -238,7 +238,7 @@ const STRECKE = {
   verzug: ST.fw('bs-kohorte-verzug-jahre'),
   zuwachsKennung: {
     reh: 'jagd-zuwachsrate-reh-th', rot: 'jagd-zuwachsrate-rot-th', dam: 'jagd-zuwachsrate-dam-th',
-    muffel: 'jagd-zuwachsrate-muffel-th', schwarz: 'wi-zuwachs-schwarzwild-gesamtbestand',
+    muffel: 'jagd-zuwachsrate-muffel-th', schwarz: 'wd-schwarz-nettozuwachs-polen', // älterer Stand: P.arten.schwarz.kennungen
   },
 };
 ST.fv('sa-geschlechterverhaeltnis-zuwachs');
@@ -549,7 +549,7 @@ export function zaehlStreckenrueckrechnung(o, P = PARAMETER) {
   if (F < STRECKE.mindestflaeche) hinweise.push(`Empfohlen sind etwa ${STRECKE.mindestflaeche} ha; auf kleiner Fläche verfälschen Wechselwild und Zufall die Strecke.`);
   hinweise.push('Die Rechnung „Strecke = Zuwachs“ ergibt einen Mindestbestand: Was nicht in der Strecke erscheint (Prädation, unentdecktes Fallwild, Abwanderung), fehlt.');
   hinweise.push(`Eine Kohortenanalyse mit Altersansprache folgt dem Bestand verlässlich erst etwa ${STRECKE.verzug} Jahre rückwirkend.`);
-  const s = { fehler: new Set([...ST.fehler, STRECKE.zuwachsKennung[art]]), aufwand: ST.aufwand };
+  const s = { fehler: new Set([...ST.fehler, a.kennungen?.zuwachs ?? STRECKE.zuwachsKennung[art]]), aufwand: ST.aufwand };
   return {
     verfahren: 'streckenrueckrechnung',
     art,

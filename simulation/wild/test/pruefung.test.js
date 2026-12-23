@@ -27,7 +27,7 @@ test('Strecke je 100 ha bei stabilem Bestand: Reh, Rot, Schwarz in der Thüringe
   // Reh: Spanne von den Jagdbezirken außer Landesforst bis zu den Landesjagdbezirken
   zwischen(e.arten.reh.streckeJe100ha, [kz('jagd-streckendichte-rehwild-th-gjb-ejb').spanne[0], kz('jagd-streckendichte-rehwild-th-landesforst').spanne[1]], 'Reh');
   zwischen(e.arten.rot.streckeJe100ha, kz('wi-streckendichte-rotwild-einstandsgebiete-th-2021').spanne, 'Rot');
-  zwischen(e.arten.schwarz.streckeJe100ha, [0.5 * 1.49, 2 * 1.49], 'Schwarz');
+  zwischen(e.arten.schwarz.streckeJe100ha, kz('wd-schwarz-streckendichte-th-2014-2024').spanne, 'Schwarz');
 });
 
 test('Höhere Rehdichte mit entsprechend höherer Kapazität trägt die Strecke der Landesjagdbezirke (Konsistenz)', () => {

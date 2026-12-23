@@ -1,0 +1,33 @@
+{
+  "titel": "Annahmen des Zusatzmoduls Wahrnehmung",
+  "annahmen": [
+    { "id": "za-sinn-bemerken-gleich-flucht", "groesse": "Entfernung, in der ein Tier den Menschen bemerkt", "wert": "gleich der gemessenen Fluchtdistanz", "einheit": "–", "status": "spielannahme",
+      "begruendung": "Gemessen ist nur, wann Tiere fliehen. Sie bemerken den Menschen meist früher; die Wahrscheinlichkeit ist deshalb eher zu niedrig.", "ersetzen_durch": "Messung der Aufmerkdistanz" },
+    { "id": "za-sinn-form", "groesse": "Verteilung der Bemerkdistanz", "wert": "Fréchet-Verteilung: P = 1 − exp(−(s/d)^n)", "einheit": "–", "status": "spielannahme",
+      "begruendung": "n folgt aus Mittel und Streuung beim Rotwild (57 ± 48 m), s aus dem Mittel je Art. Die Form ist nicht geprüft; die gleiche Streuung gilt für alle Arten.", "ersetzen_durch": "Einzelwerte von Fluchtdistanzen je Art" },
+    { "id": "za-sinn-windstill", "groesse": "Fluchtdistanz ohne Angabe des Windes", "wert": "gilt als Windstille", "einheit": "–", "status": "spielannahme",
+      "begruendung": "Für Rotwild, Muffelwild und Sauen ist keine Fluchtdistanz nach Wind gemessen. Das Verhältnis mit Wind, gegen Wind und windstill wird vom Reh und Damwild übertragen.", "ersetzen_durch": "Fluchtdistanz nach Windrichtung je Art" },
+    { "id": "za-sinn-sehanteil", "groesse": "Anteil des Sehens an der Wahrnehmung ohne Wittern", "wert": { "reh": 0.5, "rot": 0.5, "dam": 0.6, "muffel": 0.8, "schwarz": 0.2 }, "einheit": "Anteil", "status": "spielannahme",
+      "begruendung": "Jägerwissen ohne Messung: Muffelwild äugt sehr gut, Sauen äugen schlecht. Der Rest entfällt auf das Hören.", "ersetzen_durch": "Versuche mit getrennten Reizen" },
+    { "id": "za-sinn-windkegel", "groesse": "Exponent, mit dem die Witterung seitlich der Windrichtung abnimmt", "wert": 2, "einheit": "–", "status": "spielannahme",
+      "begruendung": "Witterung zieht mit dem Wind; quer dazu und gegen den Wind kommt nichts an. Keine Messung der Reichweite gefunden.", "ersetzen_durch": "Ausbreitung menschlicher Witterung im Wald" },
+    { "id": "za-sinn-wind-voll", "groesse": "Windgeschwindigkeit, ab der die Windrichtung voll wirkt", "wert": 2, "einheit": "m/s", "status": "spielannahme",
+      "begruendung": "Die Quelle nennt in der Zusammenfassung keine Windstärke. Darunter wird zwischen Windstille und Wind gemittelt.", "ersetzen_durch": "Windstärken aus dem Volltext de Boer u. a. 2004" },
+    { "id": "za-sinn-bewegung", "groesse": "Seh- und Hörreiz des Jägers gegenüber einem gehenden Menschen", "wert": { "gehend": 1, "pirschend": 0.4, "still": 0.08 }, "einheit": "Faktor", "status": "spielannahme",
+      "begruendung": "Gemessen ist nur der gehende Mensch. Langsames Pirschen und Stillsitzen sind gesetzt.", "ersetzen_durch": "Reaktion auf sitzende und pirschende Menschen" },
+    { "id": "za-sinn-hochsitz", "groesse": "Witterung von einem Hochsitz gegenüber dem Boden", "wert": 0.5, "einheit": "Faktor", "status": "spielannahme",
+      "begruendung": "Jägerwissen: Von oben zieht die Witterung zum Teil über das Wild hinweg. Nicht gemessen.", "ersetzen_durch": "Vergleich Hochsitz und Boden" },
+    { "id": "za-sinn-deckung", "groesse": "Minderung des Sehens bei voller Deckung (Bezug: halbe Deckung)", "wert": 0.8, "einheit": "Anteil", "status": "spielannahme",
+      "begruendung": "Gemessen ist nur die Richtung: In dichter Vegetation fliehen Rehe und Damwild später (deboer-2004-fluchtdistanz-reh-damwild).", "ersetzen_durch": "Fluchtdistanz nach Sichtweite" },
+    { "id": "za-sinn-licht", "groesse": "Sehen bei Dunkelheit gegenüber Tageslicht", "wert": 0.4, "einheit": "Faktor", "status": "spielannahme",
+      "begruendung": "Jägerwissen: Schalenwild sieht auch in der Dämmerung noch gut. Wie viel bei Nacht bleibt, ist gesetzt.", "ersetzen_durch": "Fluchtdistanz nach Helligkeit" },
+    { "id": "za-sinn-laerm", "groesse": "Minderung des Hörens bei vollem Umgebungslärm (Regen, Sturm im Laub)", "wert": 0.8, "einheit": "Anteil", "status": "spielannahme",
+      "begruendung": "Keine Messung der Lautstärke von Schritten gegen Umgebungsgeräusch gefunden.", "ersetzen_durch": "Pegel von Schritten im Wald und Hörschwellen" },
+    { "id": "za-sinn-flucht-anteil", "groesse": "Anteil der Tiere, die nach dem Bemerken fliehen, wo nicht gemessen", "wert": { "reh": 0.8, "dam": 0.8, "muffel": 0.8 }, "einheit": "Anteil", "status": "spielannahme",
+      "begruendung": "Zwischen Schwarzwild (69 %) und Rotwild (89 %) gesetzt.", "ersetzen_durch": "Reaktion je Art" },
+    { "id": "za-sinn-flucht-still", "groesse": "Fluchtneigung vor einem stillen Jäger gegenüber einem gehenden", "wert": 0.5, "einheit": "Faktor", "status": "spielannahme",
+      "begruendung": "Ein Tier, das einen reglosen Menschen bemerkt, sichert oft erst. Nicht gemessen; gilt nur, wenn die Witterung nicht überwiegt.", "ersetzen_durch": "Beobachtungen vom Ansitz" },
+    { "id": "za-sinn-fluchtstrecke", "groesse": "Fluchtstrecke nach dem Bemerken, wo nicht als Mittel gemessen", "wert": { "reh": 250, "dam": 250, "muffel": 100 }, "einheit": "m", "status": "spielannahme",
+      "begruendung": "Reh: Bei Störung abseits der Wege floh die Hälfte über 250 m (wyttenbach-2016-reh-mountainbike-stoerung); Damwild ebenso gesetzt. Muffelwild: meist Flucht bis 100 m (stier-2004-muffelwild-hinterlandswald).", "ersetzen_durch": "Mittlere Fluchtstrecken nach Annäherung zu Fuß" }
+  ]
+}
