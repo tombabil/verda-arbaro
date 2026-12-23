@@ -660,5 +660,32 @@
     "fundstelle": "eigene Rechnung aus Abschn. 3.2, S. 7 (Abstand 30–60 m) und 2–3 m Trassenbreite (wuh-nrw-2013, Nr. 2.1)",
     "status": "schaetzung",
     "anmerkung": "Seiltrassen werden nicht befahren; Flächenverlust nur durch Bestockungsfreiheit"
+  },
+  {
+    "id": "fe-gasse-zuwachsausgleich-fichte",
+    "groesse": "Anteil des Zuwachsverlusts auf der Gassenfläche, den die Randbäume ausgleichen (Grundfläche, 12 Jahre)",
+    "wert": 58,
+    "einheit": "%",
+    "bezugsjahr": 2026,
+    "geltung": "Norwegen, ungleichaltrige Fichte",
+    "quelle": "kuehne-2026-rueckegassen-zuwachs",
+    "fundstelle": "PDF-S. 13, 17",
+    "status": "belegt",
+    "anmerkung": "Gassenanteil im Mittel 19 % der Fläche, Zuwachs der Fläche im Mittel 8 % niedriger (1–20 %). Auf Thüringen übertragen: Annahme."
+  },
+  {
+    "id": "fe-gasse-ausgleich-kiefer",
+    "groesse": "Ausgleich von entnommenem Holz und entgangenem Zuwachs durch Randbäume nach 13 Jahren",
+    "spanne": [
+      28,
+      35
+    ],
+    "einheit": "%",
+    "bezugsjahr": 2021,
+    "geltung": "Polen, Kiefer",
+    "quelle": "stempski-2021-rueckegassen-kiefer",
+    "fundstelle": "Zusammenfassung",
+    "status": "belegt",
+    "anmerkung": "28 % bei 2,5 m, 35 % bei 3,5 m breiten Gassen; andere Bezugsgröße als fe-gasse-zuwachsausgleich-fichte."
   }
 ]

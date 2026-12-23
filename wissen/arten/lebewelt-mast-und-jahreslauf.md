@@ -2,9 +2,9 @@
 titel: Mast und Jahreslauf im Wald – Buchen- und Eichenmast, Folgen für Tiere und Verjüngung, phänologische Daten für Thüringen
 thema: arten
 status: belegt
-stand: 2026-12-21
+stand: 2026-12-23
 geltung: Thüringen (Phänologie, eigene Auswertung DWD); Mast: Sachsen-Anhalt, Deutschland, Mittel- und Nordeuropa
-quellen: [nussbaumer-2020-hitze-buchenmast, dwd-2026-phaenologie-jahresmelder, nwfva-2024-waldzustandsbericht-st, nussbaumer-2016-mastjahre-europa, hacket-pain-2021-mast-klimawandel, szymkowiak-2026-buchenmast-duerre, foest-2024-mastzusammenbruch-buche, reil-2015-buchenmast-roetelmaus, lanz-godt-2018-klimwald-wildbiologie, bmleh-2026-wze-2025, gethoeffer-2023-gewicht-bachen]
+quellen: [nussbaumer-2020-hitze-buchenmast, dwd-2026-phaenologie-jahresmelder, nwfva-2024-waldzustandsbericht-st, nussbaumer-2016-mastjahre-europa, hacket-pain-2021-mast-klimawandel, szymkowiak-2026-buchenmast-duerre, foest-2024-mastzusammenbruch-buche, reil-2015-buchenmast-roetelmaus, lanz-godt-2018-klimwald-wildbiologie, bmleh-2026-wze-2025, gethoeffer-2023-gewicht-bachen, nussbaumer-2020-dissertation-mast]
 ---
 
 # Mast und Jahreslauf im Wald
@@ -37,6 +37,8 @@ Der Jahreslauf der Pflanzen hat sich in Thüringen messbar verschoben (eigene Au
 | Abstand starker Buchenmasten historisch | 3,3–7,1 Jahre (20-Jahres-Abschnitte) | 1839–1987, Literaturauswertung | ebd. |
 | mittlerer Mastabstand Buche | 2,6–5,5 Jahre; Nordrhein-Westfalen 3, Baden-Württemberg 3,17, Bayern 5 | Mittel- und Nordeuropa, etwa 1990–2014 | [nussbaumer-2016-mastjahre-europa, S. 13–14, Tab. 4] |
 | mittlerer Mastabstand Eiche | 2,11–3,67 Jahre (Stieleiche Dänemark 6,33) | ebd. | [nussbaumer-2016-mastjahre-europa, S. 14] |
+| mittlerer Mastabstand Fichte | Baden-Württemberg 3,8, Nordrhein-Westfalen und Bayern je 5 Jahre | 1995–2013, Reihen von 10–19 Jahren | [nussbaumer-2020-dissertation-mast, S. 187, Tab. 6] |
+| mittlerer Mastabstand Kiefer | Baden-Württemberg 1,9, Bayern 10 Jahre; kein Gleichlauf | ebd. | [nussbaumer-2020-dissertation-mast, S. 188, Tab. 7] |
 | Buchenmast im 20. Jahrhundert (zitiert) | Deutschland etwa alle 8,5 Jahre | – | [nussbaumer-2016-mastjahre-europa, S. 20–21] |
 | mittlere Mastintensität Deutschland | 27–44 % fruchtende Buchen (2000–2006) gegenüber 58 % (2009) und 71 % (2011) | 11 Länder | [reil-2015-buchenmast-roetelmaus, Results] |
 | Buchenmast 2024 | 46 % der älteren Buchen mittel bis stark fruchtend | Sachsen-Anhalt | [nwfva-2024-waldzustandsbericht-st, PDF-S. 15] |

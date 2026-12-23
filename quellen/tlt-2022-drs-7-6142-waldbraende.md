@@ -30,3 +30,5 @@ Amtliche Aussage, wer in Thüringen die Waldbrandgefahrenstufe bestimmt und in w
 ## Grenzen
 
 Stand 2022. Die Verwaltungsvereinbarung selbst und die Rechtsfolgen einzelner Stufen (z. B. Sperrungen) nennt die Antwort nicht. Keine Rechtsberatung.
+
+Ergänzung 23.12.2026 (Anlage S. 6–9 vollständig gelesen): Die Anlage „Waldbrände in Thüringen Januar 2015 bis Ende Juni 2022 (ohne Bundesforst)“ nennt aus dem Waldschutzmeldedienst jeden der 216 Brände mit Datum, Kreis, Fläche und Ursache, zusammen 53,57 ha (eigene Summe, gleich der Druckfassung). 124 Brände liegen in den sieben Kreisen und Städten mit mittlerem bis hohem Risiko (`foerderdatenbank-2026-forstwirtschaftliche-massnahmen-thueringen`), 92 im übrigen Land (eigene Zählung).

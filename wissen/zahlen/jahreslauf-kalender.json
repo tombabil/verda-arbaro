@@ -357,8 +357,8 @@
     "id": "kal-buchdrucker-schwaermbeginn-becken",
     "groesse": "Schwärmbeginn Buchdrucker (vereinfachtes PHENIPS-Kriterium)",
     "spanne": [
-      102,
-      134
+      96,
+      117
     ],
     "einheit": "Tag im Jahr (frühester, spätester)",
     "bezugsjahr": 2024,
@@ -369,20 +369,20 @@
     "art": "kalender",
     "kategorie": "natur",
     "hoehenstufe": "becken",
-    "frueh": "04-12",
-    "spaet": "05-14",
+    "frueh": "04-06",
+    "spaet": "04-27",
     "ueber_jahreswechsel": false,
-    "ausloeser": "temperatursumme: 60 Gradtage über 8,3 °C ab 1. April und Tmax ≥ 16,5 °C",
-    "mittel": "29.04.–01.05.",
+    "ausloeser": "temperatursumme: 60 Gradtage der Tageshöchsttemperatur über 8,3 °C ab 1. April und Tmax ≥ 16,5 °C",
+    "mittel": "13.04.",
     "sperrgrund": "Winterholz Fichte muss vorher abgefahren sein; ab jetzt Kontrollpflicht",
-    "anmerkung": "Stationen Artern 164 m, Dachwig 170 m. Schwellen nach baier-2007-phenips, Tab. 3; Tagesmittel statt Stundenwerte, Freilandstation statt Bestand (Näherung). 8–14 Tage früher als 1961–1990."
+    "anmerkung": "Stationen Artern 164 m, Dachwig 170 m. Schwellen nach baier-2007-phenips, Tab. 3; Tageshöchstwerte wie dort (bis 23.12.2026 irrtümlich Tagesmittel, dadurch rund zwei bis drei Wochen zu spät), Freilandstation statt Bestand (Näherung). 3–10 Tage früher als 1961–1990."
   },
   {
     "id": "kal-buchdrucker-schwaermbeginn-huegelland",
     "groesse": "Schwärmbeginn Buchdrucker (vereinfachtes PHENIPS-Kriterium)",
     "spanne": [
-      103,
-      141
+      96,
+      127
     ],
     "einheit": "Tag im Jahr (frühester, spätester)",
     "bezugsjahr": 2024,
@@ -393,20 +393,20 @@
     "art": "kalender",
     "kategorie": "natur",
     "hoehenstufe": "huegelland",
-    "frueh": "04-13",
-    "spaet": "05-21",
+    "frueh": "04-06",
+    "spaet": "05-07",
     "ueber_jahreswechsel": false,
-    "ausloeser": "temperatursumme: 60 Gradtage über 8,3 °C ab 1. April und Tmax ≥ 16,5 °C",
-    "mittel": "01.05.–11.05.",
+    "ausloeser": "temperatursumme: 60 Gradtage der Tageshöchsttemperatur über 8,3 °C ab 1. April und Tmax ≥ 16,5 °C",
+    "mittel": "15.04.–19.04.",
     "sperrgrund": "Winterholz Fichte muss vorher abgefahren sein; ab jetzt Kontrollpflicht",
-    "anmerkung": "Stationen Gera-Leumnitz 311 m, Erfurt-Weimar 317 m, Meiningen 450 m, Bad Lobenstein 496 m, Schleiz 501 m. Schwellen nach baier-2007-phenips, Tab. 3; Tagesmittel statt Stundenwerte, Freilandstation statt Bestand (Näherung). 8–14 Tage früher als 1961–1990."
+    "anmerkung": "Stationen Gera-Leumnitz 311 m, Erfurt-Weimar 317 m, Meiningen 450 m, Bad Lobenstein 496 m, Schleiz 501 m. Schwellen nach baier-2007-phenips, Tab. 3; Tageshöchstwerte wie dort (bis 23.12.2026 irrtümlich Tagesmittel, dadurch rund zwei bis drei Wochen zu spät), Freilandstation statt Bestand (Näherung). 3–10 Tage früher als 1961–1990."
   },
   {
     "id": "kal-buchdrucker-schwaermbeginn-kammlage",
     "groesse": "Schwärmbeginn Buchdrucker (vereinfachtes PHENIPS-Kriterium)",
     "spanne": [
-      110,
-      159
+      100,
+      152
     ],
     "einheit": "Tag im Jahr (frühester, spätester)",
     "bezugsjahr": 2024,
@@ -417,13 +417,13 @@
     "art": "kalender",
     "kategorie": "natur",
     "hoehenstufe": "kammlage",
-    "frueh": "04-20",
-    "spaet": "06-08",
+    "frueh": "04-10",
+    "spaet": "06-01",
     "ueber_jahreswechsel": false,
-    "ausloeser": "temperatursumme: 60 Gradtage über 8,3 °C ab 1. April und Tmax ≥ 16,5 °C",
-    "mittel": "12.05.–21.05.",
+    "ausloeser": "temperatursumme: 60 Gradtage der Tageshöchsttemperatur über 8,3 °C ab 1. April und Tmax ≥ 16,5 °C",
+    "mittel": "25.04.–01.05.",
     "sperrgrund": "Winterholz Fichte muss vorher abgefahren sein; ab jetzt Kontrollpflicht",
-    "anmerkung": "Stationen Kleiner Inselsberg 732 m, Birx 747 m, Neuhaus am Rennweg 845 m, Schmücke 938 m. Schwellen nach baier-2007-phenips, Tab. 3; Tagesmittel statt Stundenwerte, Freilandstation statt Bestand (Näherung). 8–14 Tage früher als 1961–1990."
+    "anmerkung": "Stationen Kleiner Inselsberg 732 m, Birx 747 m, Neuhaus am Rennweg 845 m, Schmücke 938 m. Schwellen nach baier-2007-phenips, Tab. 3; Tageshöchstwerte wie dort (bis 23.12.2026 irrtümlich Tagesmittel, dadurch rund zwei bis drei Wochen zu spät), Freilandstation statt Bestand (Näherung). 3–10 Tage früher als 1961–1990."
   },
   {
     "id": "kal-buchdrucker-befallsbeginn-becken",

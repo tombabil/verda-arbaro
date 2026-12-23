@@ -2,9 +2,9 @@
 titel: Waldbrand – Statistik, Risikofaktoren, Thüringen
 thema: klima-schaeden
 status: umstritten
-stand: 2026-12-19
+stand: 2026-12-23
 geltung: Deutschland, Thüringen, Brandenburg, Sachsen
-quellen: [ble-2026-waldbrandstatistik-2025, ble-2026-pm-waldbrandstatistik-2025, ble-2023-waldbrandstatistik-2022, ble-2019-waldbrandstatistik-2018, thueringenforst-2026-waldschutzinfo-waldbrand, mik-bb-2023-waldbrandbericht-2022, sachsen-2023-expertenkommission-waldbraende, mueller-2023-gutachten-waldbrand-totholz, thuerwaldg-2026-amtlich, ble-2011-2025-waldbrandstatistik-reihe, tmuenf-2025-waldzustandsbericht-thueringen]
+quellen: [ble-2026-waldbrandstatistik-2025, ble-2026-pm-waldbrandstatistik-2025, ble-2023-waldbrandstatistik-2022, ble-2019-waldbrandstatistik-2018, thueringenforst-2026-waldschutzinfo-waldbrand, mik-bb-2023-waldbrandbericht-2022, sachsen-2023-expertenkommission-waldbraende, mueller-2023-gutachten-waldbrand-totholz, thuerwaldg-2026-amtlich, ble-2011-2025-waldbrandstatistik-reihe, tmuenf-2025-waldzustandsbericht-thueringen, tlt-2022-drs-7-6142-waldbraende, dwd-2026-wbi-nachberechnung, tls-2022-kreiszahlen, foerderdatenbank-2026-forstwirtschaftliche-massnahmen-thueringen]
 ---
 
 # Waldbrand
@@ -62,6 +62,25 @@ Quellen: [ble-2019-waldbrandstatistik-2018, Übersicht 1B; ble-2023-waldbrandsta
 - Brandfläche 85,7 ha, Rekord; davon 82,5 ha ein einziger Brand am 02.07.2025 bei Gösselsdorf (Forstamt Saalfeld-Rudolstadt). Vorjahresrekord 34,9 ha, davon 29 ha bei Ronneburg [thueringenforst-2026-waldschutzinfo-waldbrand, Seite 2; Anlage Nr. 34].
 - Brände nach Monat (inkl. Bundeswald): März 4, April 10, Mai 13, Juni 7, Juli 12, August 3, September 1, Oktober 1 [ble-2026-waldbrandstatistik-2025, Übersicht 5B].
 - 69 % der Brände in Ostthüringer Gebieten mit mittlerem Waldbrandrisiko [thueringenforst-2026-waldschutzinfo-waldbrand, Seite 4].
+
+### Gefahrenstufe und Zahl der Brände in Thüringen (Ergänzung 23.12.2026)
+
+Für 2015 bis Juni 2022 nennt eine Landtagsdrucksache jeden Waldbrand mit Tag, Kreis und Fläche [tlt-2022-drs-7-6142-waldbraende, Anlage S. 6–9]. Mit den nachberechneten Tagesstufen des Waldbrandgefahrenindex (WBI) [dwd-2026-wbi-nachberechnung] und der Waldfläche der Kreise [tls-2022-kreiszahlen, S. 74–75] ergeben sich Brände je Million Hektar Wald und Tag, März bis Oktober (eigene Rechnung):
+
+| WBI-Stufe | Thüringen | Ostthüringen | übriges Land |
+|---|---|---|---|
+| 1 | 0,056 | 0,116 | 0,028 |
+| 2 | 0,101 | 0,161 | 0,082 |
+| 3 | 0,275 | 0,353 | 0,248 |
+| 4 | 1,125 | 1,378 | 0,764 |
+| 5 | 2,509 | 2,601 | – (kaum Tage) |
+
+- Ostthüringen heißt hier: Altenburger Land, Greiz, Saale-Orla-Kreis, Saalfeld-Rudolstadt, Saale-Holzland-Kreis, Jena und Gera, also die Kreise mit mittlerem bis hohem Waldbrandrisiko [foerderdatenbank-2026-forstwirtschaftliche-massnahmen-thueringen, Nr. K 4.7].
+- 46 % der Brände fielen auf die 5,4 % der Flächentage mit Stufe 4 oder 5.
+- Gegen die Jahreszahlen der Bundesstatistik 2010–2025 gerechnet, erreichen diese Raten eine Korrelation von 0,83. In den nicht zur Eichung benutzten Jahren 2010–2014 und 2023–2025 sind es 193 gerechnete gegen 213 gemeldete Brände (Korrelation 0,76). Extremjahre wie 2022 (40 statt 72) werden unterschätzt, März, September und Oktober überschätzt.
+- Die Fläche je Brand folgt der Stufe nicht: im Mittel 0,38 ha bei Stufe 3, 0,30 ha bei Stufe 4, 0,04 ha bei Stufe 5. Wenige große Brände bestimmen die Summe.
+
+Kennzahlen: `wissen/zahlen/waldbrand-gefahrenstufen.json` (`wbg-*`).
 
 ## Streitpunkte
 

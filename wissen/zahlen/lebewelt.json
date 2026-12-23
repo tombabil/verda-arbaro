@@ -2667,5 +2667,35 @@
     "fundstelle": "S. 1–2, 4",
     "status": "belegt",
     "anmerkung": "p = 0,024; kleine Stichprobe (5 gegen 5 Jahre)"
+  },
+  {
+    "id": "lw-mast-fichte-intervall-de",
+    "groesse": "mittlerer Abstand regionaler Mastjahre der Fichte",
+    "spanne": [
+      3.8,
+      5
+    ],
+    "einheit": "Jahre",
+    "bezugsjahr": 2020,
+    "geltung": "Baden-Württemberg, Nordrhein-Westfalen, Bayern",
+    "quelle": "nussbaumer-2020-dissertation-mast",
+    "fundstelle": "S. 187, Tab. 6",
+    "status": "belegt",
+    "anmerkung": "Baden-Württemberg 3,8; Nordrhein-Westfalen und Bayern je 5. Reihen von 10–19 Jahren."
+  },
+  {
+    "id": "lw-mast-kiefer-intervall-de",
+    "groesse": "mittlerer Abstand regionaler Mastjahre der Kiefer",
+    "spanne": [
+      1.9,
+      10
+    ],
+    "einheit": "Jahre",
+    "bezugsjahr": 2020,
+    "geltung": "Baden-Württemberg, Bayern",
+    "quelle": "nussbaumer-2020-dissertation-mast",
+    "fundstelle": "S. 188, Tab. 7",
+    "status": "belegt",
+    "anmerkung": "Baden-Württemberg 1,9; Bayern 10. Zwischen Regionen kein Gleichlauf, daher unsicher."
   }
 ]

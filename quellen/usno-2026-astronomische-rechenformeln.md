@@ -27,3 +27,5 @@ Amtliche Rechenformeln für den Ort der Sonne, die Sternzeit und die Definitione
 ## Grenzen
 
 Ebener Horizont und mittlere Brechung; Berge, Wald und Wetterlage verschieben die sichtbaren Zeiten um Minuten. Die Seiten nennen keine Lizenz.
+
+Ergänzung 23.12.2026: Jahrestafeln der bürgerlichen und nautischen Dämmerung 2027 für 50,98° N, 11,03° O (MEZ; Dienst „Table of Sunrise/Sunset, Moonrise/Moonset, or Twilight Times for an Entire Year“, /data/RS_OneYear). Der Nachbau in `simulation/gelaende/himmel.js` weicht an allen 365 Tagen höchstens 0,54 Minuten (bürgerlich) und 0,55 Minuten (nautisch) ab, also innerhalb der Rundung (eigener Vergleich).
