@@ -2,9 +2,9 @@
 titel: Rotwild-Einstandsgebiete in Thüringen – Lage, Rechtslage, Rotwild außerhalb, genetische Isolation
 thema: wild-jagd
 status: umstritten
-stand: 2026-12-21
+stand: 2026-12-23
 geltung: Thüringen; Vergleich Hessen und Bayern
-quellen: [thueregvo-2014, tlt-2023-drs-7-7755-rotwild, tlt-2023-drs-7-7753-rotwild-verinselung, tlt-2023-drs-7-7754-rotwild-verinselung, thjgavo-2026, lra-sm-2021-thjgavo-lesefassung, gvbl-th-2026-nr6-entlastungsgesetz, reiner-2021-rotwild-hessen-genetik, tum-lwf-2026-rotwildgenetik-bayern, mueller-2007-zerschneidung-rotwild-thueringen]
+quellen: [thueregvo-2014, tlt-2023-drs-7-7755-rotwild, tlt-2023-drs-7-7753-rotwild-verinselung, tlt-2023-drs-7-7754-rotwild-verinselung, thjgavo-2026, lra-sm-2021-thjgavo-lesefassung, gvbl-th-2026-nr6-entlastungsgesetz, reiner-2021-rotwild-hessen-genetik, tum-lwf-2026-rotwildgenetik-bayern, mueller-2007-zerschneidung-rotwild-thueringen, eckhardt-gaertner-2002-rotwild-thueringer-wald]
 ---
 
 # Rotwild-Einstandsgebiete in Thüringen
@@ -61,7 +61,11 @@ Der Wald im großen Gebiet Thüringer Wald – Schiefergebirge ist zu rund 55 % 
 - Stand 2006: acht Hegegemeinschaften mit 277.100 ha, davon 201.300 ha Wald; Fernstraßen 334,9 km Bundesstraße und 66,0 km Autobahn, Dichte 1,38 m/ha (1,90 m/ha Wald) [mueller-2007-zerschneidung-rotwild-thueringen, Tab. 1, 3–4, 9–10]; Kennungen `wa-rotwildgebiet-2006-*`.
 - Rechnerische Streckendichte in den Gebieten 2021/22 rund 1,4 Stück je 100 ha (Kennung `wi-streckendichte-rotwild-einstandsgebiete-th-2021`).
 
+- Großraum Thüringer Wald 1995/96–1999/2000: im Mittel 4.320 Stück Strecke im Jahr, 87 % davon in den Einstandsgebieten; Kerngebiete 2,5, Randgebiete 1,9 Stück je 100 ha. Zurückgerechnet rund 14.000 bis 15.000 Stück, wenn 30 % nutzbarer Zuwachs angenommen werden [eckhardt-gaertner-2002-rotwild-thueringer-wald, S. 158–159]; Kennungen `wd-rot-*-1998`.
+
 ## Streitpunkte
+
+- **Bestand im Thüringer Wald:** Die Rückrechnung aus der Strecke ergibt um 1998 rund 7 bis 8 Stück je 100 ha, die Losungszählung 1997/98 im Mittel aller Thüringer Rotwildgebiete 3,7. Welcher Weg richtig liegt, ist offen (Einzelheiten in `wildzuwachs-und-strecken.md`).
 
 - **Verinselung:** Landesregierung (keine Hinweise, 500 Tiere genügen; schon 2007 hielt die Jagdverwaltung alle Gebiete für vernetzt) gegen Wildgenetik aus Nachbarländern (Ne 500–1.000 selten erreicht, rotwildfreie Zonen mindern Genfluss). Thüringer Messungen fehlen; Status deshalb „umstritten“.
 - **Abschuss außerhalb:** Befürworter sehen Schutz von Wald und Landwirtschaft vor Rotwild, Kritiker (laut Vorbemerkung der Anfrage „Wildbiologen“) eine Ursache genetischer Verarmung [tlt-2023-drs-7-7753-rotwild-verinselung, S. 1].
