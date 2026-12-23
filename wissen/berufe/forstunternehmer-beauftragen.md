@@ -4,7 +4,7 @@ thema: berufe
 status: umstritten
 stand: 2026-12-23
 geltung: Deutschland (Betriebszahlen Bayern 2013; Vertragsmuster und Preise Thüringen)
-quellen: [borchert-benker-2015-unternehmerbefragung, dfuv-2026-lobbyregister-r001386, fuv-thueringen-2020-zuschrift-7-339, baysf-2024-statistikband, pefc-2020-d-1002-1-standards, pefc-2020-d-4004-unternehmerzertifikate, iff-2015-vergleich-unternehmerzertifikate, lwf-harvestereinsatz-gerne-wieder, lwf-2012-vollmechanisierte-nadelholzernte, thueringenforst-2025-agb-forstbetriebsarbeiten, ted-2023-2025-thueringenforst-vergaben, svlfg-2017-vsg-4-3, bgb-2026, olg-hamm-2008-6-u-115-08, tmuenf-2025-frl-forst]
+quellen: [borchert-benker-2015-unternehmerbefragung, dfuv-2026-lobbyregister-r001386, fuv-thueringen-2020-zuschrift-7-339, baysf-2024-statistikband, pefc-2020-d-1002-1-standards, pefc-2020-d-4004-unternehmerzertifikate, iff-2015-vergleich-unternehmerzertifikate, lwf-harvestereinsatz-gerne-wieder, lwf-2012-vollmechanisierte-nadelholzernte, thueringenforst-2025-agb-forstbetriebsarbeiten, ted-2023-2025-thueringenforst-vergaben, svlfg-2017-vsg-4-3, bgb-2026, olg-hamm-2008-6-u-115-08, tmuenf-2025-frl-forst, tlt-2022-drs-7-5731-pferdeeinsatz]
 ---
 
 # Forstunternehmer
@@ -27,13 +27,13 @@ Forstunternehmer sind selbständige Dienstleister. Sie fällen, rücken, pflegen
 
 1. Gewerbeanmeldung, steuerliche Unbedenklichkeitsbescheinigung, Berufsgenossenschaft, Sozial- und Haftpflichtversicherung, bei Kräften von außerhalb der EU die Arbeitserlaubnis [pefc-2020-d-4004-unternehmerzertifikate, S. 3].
 2. Motorsägen-Lehrgang, qualifiziertes Personal, Schutzausrüstung, Havarie-Set [ebenda, S. 2].
-3. Keine Alleinarbeit mit Motorsäge oder Seilwinde ohne ständige Verbindung zu einem Ersthelfer [svlfg-2017-vsg-4-3, § 3 Abs. 3].
+3. Keine Alleinarbeit mit Motorsäge oder Seilwinde ohne ständige Verbindung zu einem Ersthelfer; für bäuerliche Betriebe gibt es eine enge Ausnahme [svlfg-2017-vsg-4-3, § 3 Abs. 3].
 
 **Was der Auftraggeber selbst vorbereitet.** Er sichert den Absatz vor dem Einschlag, markiert Grenzen, Gassen und Entnahmebäume, sorgt für einen Lagerplatz an einem Lkw-fähigen Weg und erteilt den Auftrag schriftlich mit Karte [lwf-harvestereinsatz-gerne-wieder, S. 18–19]. Rettungspunkt und Absperrung werden vor Beginn geklärt [ebenda, S. 19].
 
 **Vertrag.** Die Geschäftsbedingungen der Landesforstanstalt dürfen auch andere Waldeigentümer verwenden [thueringenforst-2025-agb-forstbetriebsarbeiten, Ziff. 1]. Sie sehen unter anderem vor: Abnahme spätestens eine Woche nach Fertigmeldung (Ziff. 8.2), Abschläge höchstens 80 % (Ziff. 8.4), 200 € je beschädigtem Z-Baum und 250 € je Verlassen der Gasse, zusammen höchstens 5 % der Auftragssumme (Ziff. 12).
 
-**Haftung.** Wer jemanden zu einer Verrichtung bestellt, haftet nach § 831 BGB für dessen Schäden, kann sich aber mit sorgfältiger Auswahl und Leitung entlasten [bgb-2026, § 831]. Ob ein selbständiger Unternehmer Verrichtungsgehilfe ist, hängt vom Einzelfall ab und wurde hier nicht geprüft. Unabhängig davon bleibt eine Aufsichtspflicht: Das OLG Hamm ließ eine Eigentümerin haften, obwohl sie die Baumkontrolle übertragen hatte, weil sie die Überwachung nicht dargelegt hatte [olg-hamm-2008-6-u-115-08, Rn. 36]. Der Fall betraf Pappeln an einer Grundstücksgrenze, nicht einen Holzeinschlag.
+**Haftung.** Wer jemanden zu einer Verrichtung bestellt, haftet nach § 831 BGB für dessen Schäden, kann sich aber mit sorgfältiger Auswahl und Leitung entlasten [bgb-2026, § 831]. Ob ein selbständiger Unternehmer Verrichtungsgehilfe ist, hängt vom Einzelfall ab und wurde hier nicht geprüft. Unabhängig davon bleibt eine Aufsichtspflicht: Das OLG Hamm ließ eine Eigentümerin haften, obwohl sie die Baumkontrolle einem fachkundigen Mitarbeiter übertragen hatte, weil sie die Überwachung nicht dargelegt hatte [olg-hamm-2008-6-u-115-08, Rn. 36]. Der Fall betraf Pappeln an einer Grundstücksgrenze, nicht einen Holzeinschlag.
 
 ## Zahlen
 
@@ -52,6 +52,8 @@ Forstunternehmer sind selbständige Dienstleister. Sie fällen, rücken, pflegen
 | dieselbe Quelle: große Lose | 19,48–19,85 €/Efm | ebenda |
 | Zertifikate 2015 | RAL rund 1.800, DFSZ rund 1.300, KFP rund 430, KUQS 129 Betriebe | [iff-2015-vergleich-unternehmerzertifikate, S. 18, 32, 46, 58] |
 | Kosten des Zertifikats für den Betrieb | 300–800 € im ersten Jahr (KUQS) | ebenda, S. 46 |
+
+**Rückepferde.** Die Landesregierung schätzte 2022 die Zahl der Unternehmer mit Rückepferden in Thüringen auf einen niedrigen zweistelligen Wert; in der Regel hält jeder zwei Pferde. Einen eigenen Ausbildungsberuf gibt es nicht, Kurse bietet die Interessengemeinschaft Zugpferde an [tlt-2022-drs-7-5731-pferdeeinsatz, Antwort 5].
 
 Weitere Preise je Verfahren stehen unter [Holzerntekosten heute](../oekonomie/holzerntekosten-heute.md).
 

@@ -25,4 +25,4 @@ Mediangehälter von Förstern und Forstwirten.
 
 ## Grenzen
 
-Sekundärquelle; der Entgeltatlas selbst wurde nicht abgerufen. Beamte und Selbständige fehlen; die Berufsgruppe „Förster“ schließt Forstwirtschaftssachverständige ein.
+Sekundärquelle; der Entgeltatlas selbst wurde nicht abgerufen. Beamte und Selbständige fehlen; die Berufsgruppe „Förster“ schließt Forstwirtschaftssachverständige und Forstbetriebsleiter ein. Die Werte enthalten Einmalzahlungen und Zuschläge (`ba-2025-entgelte-nach-berufen-kurzinfo`).

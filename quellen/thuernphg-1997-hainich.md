@@ -29,7 +29,7 @@ Gesetzestext. Gelesen wurde die Druckansicht des Landesrechtsportals Thüringen 
 - § 5: in Zone 1 ungestörte Entwicklung sichern; in Zone 2 biotoptypische Vielfalt nach Pflege- und Entwicklungsplan; nicht freigegebene naturnahe Wälder durch Bewirtschaftung erhalten, übrige Forstflächen naturnah umbauen.
 - § 8: umfangreiche Verbote; in Zone 1 jede Nutzung und Pflege untersagt, soweit der Plan nichts anderes vorsieht.
 - § 14: Waldbewirtschaftung in Schutzzone 2 muss dem Schutzzweck dienen; jährliche Wirtschaftspläne nach § 20 ThürWaldG, genehmigt von der Forstbehörde im Einvernehmen mit der Nationalparkverwaltung.
-- § 18: Nationalparkverwaltung beim für Naturschutz zuständigen Ministerium; sie nimmt auch die Aufgaben der unteren Naturschutzbehörde wahr.
+- § 18: Nationalparkverwaltung beim für Naturschutz zuständigen Ministerium; sie nimmt auch die Aufgaben der unteren Naturschutzbehörde wahr. Abs. 3 (ergänzt 23.12.2026, Wortlaut gleich in der Lesefassung mit Stand 2019): Sie wehrt Gefahren für die öffentliche Sicherheit und Ordnung ab und hat die Befugnisse einer Ordnungsbehörde nach § 5 Abs. 1, §§ 9–13, 15–20, 22–26 des Ordnungsbehördengesetzes (`thuerobg-2018-lexaris`).
 - § 15: Ordnungsgemäße Jagdausübung ist im Nationalpark zulässig; Einzelheiten per Rechtsverordnung.
 - § 17: Das Land soll das Eigentum an der gesamten Fläche erwerben, um Entschädigungen gering zu halten.
 

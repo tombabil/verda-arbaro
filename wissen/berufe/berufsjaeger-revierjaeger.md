@@ -4,7 +4,7 @@ thema: berufe
 status: belegt
 stand: 2026-12-23
 geltung: Deutschland (Ausbildung, Beschäftigung); Bayern (Eingruppierung als Vergleich); Thüringen (Recht, Gebühren)
-quellen: [revjausbv-2010, revierjausbsteignv-2011, revjagdmprv-2019, ba-2026-berufenet-revierjaeger, lwk-ni-flyer-revierjaeger, bibb-2026-dazubi-revierjaeger, ba-2026-beschaeftigte-berufe-2026-03, baymbl-2024-607-eingruppierung-berufsjaeger, dbb-2026-entgelttabelle-tv-l, dbb-2026-entgelttabelle-tva-l, bjagdg-2026, thjg-2025, waffg-2026-13, gvbl-th-2024-nr6-verwaltungskosten-jagd, thueringenforst-2017-geschaeftsbericht-2016]
+quellen: [revjausbv-2010, revierjausbsteignv-2011, revjagdmprv-2019, ba-2026-berufenet-revierjaeger, lwk-ni-flyer-revierjaeger, bibb-2026-dazubi-revierjaeger, ba-2026-beschaeftigte-berufe-2026-03, ba-2021-kldb-alphabetisches-verzeichnis, baymbl-2024-607-eingruppierung-berufsjaeger, dbb-2026-entgelttabelle-tv-l, dbb-2026-entgelttabelle-tva-l, bjagdg-2026, thjg-2025, waffg-2026-13, gvbl-th-2024-nr6-verwaltungskosten-jagd, thueringenforst-2017-geschaeftsbericht-2016]
 ---
 
 # Berufsjäger
@@ -39,6 +39,7 @@ Zugelassen wird, wer nach dem Abschluss als Revierjäger zwei Jahre im Berufsjag
 | Größe | Wert | Quelle |
 |---|---|---|
 | Beschäftigte Jagdwirtschaft und Wildhege, D, März 2026 | 381, davon 38 Frauen (rund 10 %, eigene Rechnung) | [ba-2026-beschaeftigte-berufe-2026-03, Zeilen 57–60] |
+| dieselbe Berufsgruppe, Thüringen, März 2026 | 20, alle in Vollzeit, keine Frau | [ba-2026-beschaeftigte-berufe-2026-03, Landestabelle Thüringen] |
 | Auszubildende D 2025 | 51, davon 3 in Thüringen | [bibb-2026-dazubi-revierjaeger, S. 1–2] |
 | Neuabschlüsse D 2025 | 21, davon 6 Frauen (rund 29 %, eigene Rechnung) | [bibb-2026-dazubi-revierjaeger, S. 1–2] |
 | Ausbildungsvergütung, Tarif der Länder | 1.297–1.401 € im Monat | [dbb-2026-entgelttabelle-tva-l] |
@@ -47,7 +48,7 @@ Zugelassen wird, wer nach dem Abschluss als Revierjäger zwei Jahre im Berufsjag
 | Revierjagdmeister, Landesdienst Bayern | EG 8 oder 9a: 3.420–4.616 € im Monat | wie zuvor |
 | Jagdscheingebühr Thüringen | halbe Gebühr für tätige Berufsjäger und deren Azubis | [gvbl-th-2024-nr6-verwaltungskosten-jagd, Nr. 4.2.25.2.4] |
 
-Die Beschäftigtenzahl enthält keine Beamten und Selbständigen und zählt nach Tätigkeit, nicht nach Abschluss. Berufsbildungszahlen sind auf Vielfache von drei gerundet.
+Die Beschäftigtenzahl enthält keine Beamten und Selbständigen und zählt nach Tätigkeit, nicht nach Abschluss. Revierjagdmeister und Wildmeister fehlen: Sie gehören zur Aufsicht in Forst und Landschaftspflege (11793), Revierjäger, Berufsjäger und Wildhüter zur Gruppe 1173 [ba-2021-kldb-alphabetisches-verzeichnis]. Berufsbildungszahlen sind auf Vielfache von drei gerundet.
 
 ## Streitpunkte und Verwechslungen
 
@@ -74,5 +75,5 @@ Ableitung aus Recht und Entgelten, keine Erhebung:
 ## Offene Fragen
 
 - Zahl der ausgebildeten Berufsjäger in Deutschland und Thüringen (Verbandszahl nicht gefunden).
-- Eingruppierung und Zahl angestellter Berufsjäger in Thüringen.
+- Eingruppierung angestellter Berufsjäger in Thüringen; Zahl der dort angestellten Revierjagdmeister.
 - Honorare selbständiger Berufsjäger.

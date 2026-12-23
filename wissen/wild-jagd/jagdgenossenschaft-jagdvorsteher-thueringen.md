@@ -4,12 +4,12 @@ thema: wild-jagd
 status: belegt
 stand: 2026-12-23
 geltung: Thüringen; Bundesrecht
-quellen: [bjagdg-2026, thjg-2025, lra-sm-2021-thjgavo-lesefassung, geratal-2023-satzung-jg-geschwenda]
+quellen: [bjagdg-2026, thjg-2025, lra-sm-2021-thjgavo-lesefassung, geratal-2023-satzung-jg-geschwenda, gvbl-th-2026-nr6-entlastungsgesetz, geratal-2026-beschluesse-jg-geschwenda, molsdorf-2026-jagdgenossenschaft, olg-brandenburg-2024-3-u-97-23]
 ---
 
 # Jagdgenossenschaft und Jagdvorsteher in Thüringen
 
-Beschreibung der Normen, keine Rechtsberatung. Die Paragrafen der Mustersatzung stammen aus der Lesefassung der Ausführungsverordnung (ThJGAVO) mit Stand September 2021; die Änderung vom Juli 2026 ist darin nicht enthalten.
+Beschreibung der Normen, keine Rechtsberatung. Die Paragrafen der Mustersatzung stammen aus der Lesefassung der Ausführungsverordnung (ThJGAVO) mit Stand September 2021; die Änderung vom Juli 2026 lässt die Mustersatzung (Anlage 1) unberührt [gvbl-th-2026-nr6-entlastungsgesetz, S. 155–156].
 
 ## Kurzfassung
 
@@ -29,7 +29,9 @@ Die Eigentümer der Flächen eines gemeinschaftlichen Jagdbezirks bilden die Jag
 
 **Aufgaben.** Der Vorsteher führt die laufenden Geschäfte, bereitet Beschlüsse vor, stellt den Verteilungsplan auf und vertritt die Genossenschaft nach außen, aber nur im Rahmen der Beschlüsse [lra-sm-2021-thjgavo-lesefassung, Anlage 1 § 11].
 
-**Was der Versammlung vorbehalten ist.** Dazu gehören der Zuschlag bei der Pacht, Änderung und Verlängerung von Pachtverträgen, Dauererlaubnisscheine, die Verwendung des Reinertrags und eine Aufwandsentschädigung [lra-sm-2021-thjgavo-lesefassung, Anlage 1 § 6 Abs. 2]. Eine Höhe der Entschädigung nennt die Mustersatzung nicht.
+**Was der Versammlung vorbehalten ist.** Dazu gehören der Zuschlag bei der Pacht, Änderung und Verlängerung von Pachtverträgen, Dauererlaubnisscheine, die Verwendung des Reinertrags und eine Aufwandsentschädigung [lra-sm-2021-thjgavo-lesefassung, Anlage 1 § 6 Abs. 2]. Eine Höhe der Entschädigung nennt die Mustersatzung nicht. Zwei Beispiele: Geschwenda zahlt ab 2026 jedem Vorstandsmitglied 90 € im Jahr, wenn die Kasse es zulässt [geratal-2026-beschluesse-jg-geschwenda]; Molsdorf setzte für den Jagdvorstand 200 € fest [molsdorf-2026-jagdgenossenschaft].
+
+**Haftung.** Setzt sich der Vorstand über Beschlüsse hinweg und schadet damit der Genossenschaft, kann er ihr gegenüber haften, etwa wenn er billiger an jemanden ohne Zuschlag verpachtet. So äußert sich ein Gericht aus Brandenburg am Rande [olg-brandenburg-2024-3-u-97-23]. Eine Thüringer Entscheidung wurde nicht gefunden.
 
 **Beschlüsse.** Nötig ist die Mehrheit der anwesenden und vertretenen Jagdgenossen und zugleich der von ihnen vertretenen Fläche [bjagdg-2026, § 9 Abs. 3]. Eine Enthaltung wirkt nach der Mustersatzung wie ein Nein. Ein Bevollmächtigter darf höchstens drei Jagdgenossen vertreten [lra-sm-2021-thjgavo-lesefassung, Anlage 1 § 8].
 
@@ -53,6 +55,8 @@ Zusammen sind das rund zehn Wochen Mindestvorlauf (eigene Rechnung: 2 + 3 + 2 + 
 | Bekanntmachung vor Geboten | mind. 3 Wochen | [lra-sm-2021-thjgavo-lesefassung, § 4 Abs. 5] |
 | Beanstandungsfrist der Behörde | 3 Wochen | [bjagdg-2026, § 12] |
 | Sicherheit bei Geboten | höchstens 1.000 € | [lra-sm-2021-thjgavo-lesefassung, § 4 Abs. 8] |
+| Entschädigung des Vorstands, zwei Beispiele | 90 € je Mitglied; 200 € für den Vorstand | [geratal-2026-beschluesse-jg-geschwenda]; [molsdorf-2026-jagdgenossenschaft] |
+| Reinertrag Geschwenda, Jagdjahr 2025 | 5,19 € je ha | [geratal-2026-beschluesse-jg-geschwenda] |
 
 Kennzahlen: `ljl-…` in `../zahlen/landwirt-jaeger-lebenswege.json`.
 
@@ -76,6 +80,6 @@ Kennzahlen: `ljl-…` in `../zahlen/landwirt-jaeger-lebenswege.json`.
 
 ## Offene Fragen
 
-- Übliche Höhe der Aufwandsentschädigung eines Jagdvorstehers in Thüringen.
-- Persönliche Haftung des Jagdvorstehers: Eine eigene Regel enthält die Mustersatzung nur für den Kassenführer.
-- Ob die Mustersatzung durch die Änderung vom Juli 2026 angepasst wurde.
+- Übliche Höhe der Aufwandsentschädigung in Thüringen; belegt sind nur zwei Beispiele.
+- Persönliche Haftung des Jagdvorstehers nach Thüringer Recht: Eine eigene Regel enthält die Mustersatzung nur für den Kassenführer.
+- Übliche Pachtpreise in Thüringen und Alter der Pächter: keine amtliche Zahl gefunden.

@@ -4,7 +4,7 @@ thema: berufe
 status: belegt
 stand: 2026-12-23
 geltung: Deutschland (Ausbildungsordnungen, Zahlen); Thüringen (Beschäftigte, Revierleitung)
-quellen: [forstwiausbv-1998, baytw-2025-forsttechniker-lehrgang, thuerwaldg-2023-lexaris, bibb-2026-dazubi-forstwirt, haefner-2011-forstberufe-lwf, forstwimeistprv-2004, vft-2018-forsttechniker-flyer, bayagrscho-110, staeding-2023-unser-wald-wird-weiblicher, tlt-2023-drs-7-7376-personal-thueringenforst, ba-2026-beschaeftigte-berufe-2026-03, studis-online-2026-gehalt-foerster-forstwirt, jobfluencer-2026-video-foerster-thueringer-wald, dbb-2026-entgelttabelle-tv-l]
+quellen: [forstwiausbv-1998, baytw-2025-forsttechniker-lehrgang, thuerwaldg-2023-lexaris, bibb-2026-dazubi-forstwirt, haefner-2011-forstberufe-lwf, forstwimeistprv-2004, vft-2018-forsttechniker-flyer, bayagrscho-110, staeding-2023-unser-wald-wird-weiblicher, tlt-2023-drs-7-7376-personal-thueringenforst, ba-2026-beschaeftigte-berufe-2026-03, studis-online-2026-gehalt-foerster-forstwirt, jobfluencer-2026-video-foerster-thueringer-wald, dbb-2026-entgelttabelle-tv-l, ba-2025-entgelte-nach-berufen-kurzinfo, ba-2021-kldb-alphabetisches-verzeichnis, bayern-2025-tv-l-forst-anlage-b, tdl-2024-aetv10-tv-l-forst]
 ---
 
 # Forstwirt, Forstwirtschaftsmeister, Forsttechniker
@@ -43,14 +43,20 @@ Forstwirte machen die Arbeit im Wald: pflanzen, pflegen, fällen. Die Lehre daue
 - **Ausbildungsvergütung:** 1.202 / 1.255 / 1.306 € im ersten, zweiten und dritten Jahr [bibb-2026-dazubi-forstwirt].
 - **Frauenanteil:** 7,1 % der Auszubildenden 1998, 10,8 % 2025 (eigene Rechnung) [bibb-2026-dazubi-forstwirt]; unter Forstwirten und Meistern im öffentlichen Dienst 4,5 % [staeding-2023-unser-wald-wird-weiblicher]; bei ThüringenForst 2022 10 von 476 [tlt-2023-drs-7-7376-personal-thueringenforst, Tab. 1].
 - **Beschäftigte:** 25.414 in Berufen der Forstwirtschaft in Deutschland (9,1 % Frauen), 1.013 in Thüringen [ba-2026-beschaeftigte-berufe-2026-03].
-- **Entgelt:** Median für Forstwirte 4.054 € brutto im Monat (2025, Vollzeit) [studis-online-2026-gehalt-foerster-forstwirt], Sekundärangabe. Der Wert liegt über den Tarifstufen der Entgeltgruppe 5, siehe Streitpunkte.
+- **Entgelt:** Median für Forstwirte 4.054 € brutto im Monat (2025, Vollzeit) [studis-online-2026-gehalt-foerster-forstwirt], Sekundärangabe nach dem Entgeltatlas. Der Wert enthält Weihnachtsgeld, Zulagen und Überstunden und ist deshalb nicht direkt mit der Tariftabelle vergleichbar, siehe Streitpunkte. Tabellenentgelt im Landesdienst 2025, Entgeltgruppe 5: 2.973,97 bis 3.618,92 € [bayern-2025-tv-l-forst-anlage-b, Anlage B].
 
 ## Streitpunkte und Verwechslungen
 
 - **„Der Förster fällt die Bäume.“** Er wählt sie aus; das Fällen übernehmen Forstwirte oder Unternehmer [jobfluencer-2026-video-foerster-thueringer-wald].
 - **„Forstwirt ist ein anderes Wort für Förster.“** Lehre gegenüber Studium; siehe Tabelle in `foerster-wer-ist-das.md`.
 - **„Meister oder Techniker können jedes Revier übernehmen.“** Im Thüringer Privatwald kommt es auf „angemessene forstliche Ausbildung“ an, im Staats- und Körperschaftswald auf die Befähigung für den gehobenen Dienst [thuerwaldg-2023-lexaris, § 58 Abs. 2].
-- **Medianentgelt gegen Tarif:** 4.054 € übersteigen die höchste Stufe der Entgeltgruppe 5 von 3.720,25 € [dbb-2026-entgelttabelle-tv-l]. Mögliche Gründe sind Zulagen, höhere Eingruppierung oder die Abgrenzung der Berufsgruppe; geklärt ist das nicht.
+- **Medianentgelt gegen Tarif:** 4.054 € übersteigen die höchste Stufe der Entgeltgruppe 5 (3.720,25 € ab April 2026 [dbb-2026-entgelttabelle-tv-l]). Das ist im Wesentlichen ein Vergleich ungleicher Größen:
+  - Der Median zählt alle laufenden und einmaligen Bezüge, auch Weihnachtsgeld, Zuschläge und Überstunden, und nur Vollzeitkräfte ohne Auszubildende [ba-2025-entgelte-nach-berufen-kurzinfo]. Die Tariftabelle zeigt nur das Monatsentgelt.
+  - Er stammt von Ende 2025; damals endete die Entgeltgruppe 5 bei 3.618,92 € [bayern-2025-tv-l-forst-anlage-b, Anlage B].
+  - Die Jahressonderzahlung beträgt in den Gruppen 5 bis 8 88,14 % eines Monatsentgelts. In neun Ländern kommt eine Forstzulage von 92,03 € im Monat hinzu, nicht in Thüringen [tdl-2024-aetv10-tv-l-forst, Nr. 8 und 9].
+  - Eigene Rechnung für 2025 mit Jahressonderzahlung: Entgeltgruppe 5 Stufe 6 rund 3.870 €, mit Forstzulage rund 3.970 €; Gruppe 6 Stufe 6 rund 4.020 und 4.120 €. Den Rest können höhere Gruppen (Maschinen, Schutzgebiete), Vorarbeiterzuschlag und Überstunden erklären; gemessen ist das nicht.
+  - Meister sind nicht der Grund: Sie zählen zu einer anderen Berufsgattung (11793) als Forstwirte (11712) [ba-2021-kldb-alphabetisches-verzeichnis].
+  - Für Thüringen sind im Landesdienst ohne Überstunden eher 3.690 bis 3.870 € plausibel (Gruppe 5, Stufe 4 bis 6, eigene Rechnung).
 
 ## Bedeutung für Waldbesitzer (je Größe)
 
@@ -69,5 +75,6 @@ Ableitung:
 
 ## Offene Fragen
 
+- Medianentgelt der Forstwirte für Thüringen; der Entgeltatlas selbst war nicht lesbar, nur Seiten, die ihn wiedergeben.
 - Zahl der Forstwirtschaftsmeister und Forsttechniker in Deutschland und Thüringen.
 - Ob Thüringen Techniker im Privatwald als angemessen ausgebildet anerkennt: keine veröffentlichte Entscheidung gefunden.

@@ -24,7 +24,7 @@ Zahl der abhängig Beschäftigten und Frauenanteil je Berufsuntergruppe, amtlich
 - Deutschland, Berufe in der Forstwirtschaft (1171): 25.414 Beschäftigte, davon 2.303 Frauen; 2.410 Auszubildende, davon 294 Frauen (Zeile 56).
 - Natur- und Landschaftspflege (1172): 6.825, davon 2.584 Frauen; Jagdwirtschaft und Wildhege (1173): 381, davon 38 Frauen; Aufsicht und Führung in Forst und Landschaftspflege (1179): 2.914, davon 259 Frauen (Zeilen 57–60).
 - Tiermedizin (815): 17.769, davon 14.042 Frauen; Notare (7312): 3.420, davon 1.754 Frauen.
-- Thüringen: Forstwirtschaft 1.013, davon 99 Frauen; Natur- und Landschaftspflege 252; Vermessungstechnik 963, davon 281 Frauen; Tiermedizin 329, davon 261 Frauen.
+- Thüringen: Forstwirtschaft 1.013, davon 99 Frauen; Natur- und Landschaftspflege 252; Vermessungstechnik 963, davon 281 Frauen; Tiermedizin 329, davon 261 Frauen; Jagdwirtschaft und Wildhege (1173) 20, alle in Vollzeit, keine Frau; Aufsicht in Forst und Landschaftspflege (1179) 183.
 
 ## Grenzen der Quelle
 

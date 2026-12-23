@@ -17,7 +17,7 @@ Der Öffentlich bestellte Vermessungsingenieur und der Notar üben ein öffentli
 
 ### Öffentlich bestellter Vermessungsingenieur (ÖbVI)
 
-**Aufgaben und Befugnisse.** Er stellt Grenzen fest und wieder her, markiert sie, teilt Flurstücke und beurkundet dies. Er trägt ein öffentliches Amt, führt das Landessiegel und ist freier Beruf, kein Gewerbe. Er darf anordnen, dass Eigentümer das Betreten dulden; Zwang gegen Personen übt nur die Polizei aus [thuergoebvi-2024, §§ 1, 2]. Er ist unparteiisch und haftet selbst, nicht das Land [thuergoebvi-2024, § 3].
+**Aufgaben und Befugnisse.** Er stellt Grenzen fest und wieder her, markiert sie, teilt Flurstücke und beurkundet dies. Er trägt ein öffentliches Amt, führt das Landessiegel und ist freier Beruf, kein Gewerbe. Er darf anordnen, dass Eigentümer das Betreten und Befahren dulden; Zwang gegen Personen übt nur die Polizei aus [thuergoebvi-2024, §§ 1, 2]. Er ist unparteiisch und haftet selbst, nicht das Land [thuergoebvi-2024, § 3].
 
 **Zugang.** Studium der Geodäsie, Laufbahnprüfung und ein Jahr Praxis (nach höherem Dienst) oder vier Jahre (nach gehobenem Dienst) [thuergoebvi-2024, § 4]. Erste Bestellung nicht nach vollendetem 60. Lebensjahr, Amt bis 70, verlängerbar bis 72 [thuergoebvi-2024, §§ 5, 6].
 
@@ -37,7 +37,7 @@ Die Änderung vom Juni 2024 betrifft andere Nummern [gvbl-th-2024-nr10-kostenord
 
 **Aufgaben und Befugnisse.** Der Notar ist unabhängiger Träger eines öffentlichen Amtes [bnoto-2026, § 1]. Er klärt den Willen beider Seiten und belehrt über die rechtliche Tragweite [beurkg-2026, § 17 Abs. 1]. Er vertritt keine Partei und darf keine Grundstücke vermitteln [bnoto-2026, § 14 Abs. 1 und 4]. Er muss die gesetzlichen Gebühren erheben [bnoto-2026, § 17 Abs. 1].
 
-**Zugang.** Befähigung zum Richteramt, Erstbestellung nicht mehr mit vollendetem 60. Lebensjahr [bnoto-2026, § 5 Abs. 4 und 5].
+**Zugang.** Befähigung zum Richteramt, Erstbestellung nicht mehr, wenn bei Ablauf der Bewerbungsfrist das 60. Lebensjahr vollendet ist [bnoto-2026, § 5 Abs. 4 und 5].
 
 **Zahl.** Thüringen hatte am 1. Januar 2026 59 Notare [bnotk-2026-notarstatistik], davon 15 Frauen (25 %). 2000 waren es 108, davon 40 Frauen (37 %) [bt-2026-drs-21-5337-notarberuf, S. 15; Anteile eigene Rechnung].
 
@@ -53,7 +53,7 @@ Die Änderung vom Juni 2024 betrifft andere Nummern [gvbl-th-2024-nr10-kostenord
 
 **Aufgaben.** Der Anwalt ist unabhängiger Berater und Vertreter einer Seite [brao-2026, § 3]. Bei Wegerecht, Grenzstreit, Jagdpacht oder Erbengemeinschaft hilft er, bevor geklagt wird; Prozesskosten stehen in `../alltag/rechtsschutz-und-streitkosten.md`.
 
-**Fachanwalt.** Den Titel verleiht die Anwaltskammer [brao-2026, § 43c]. Für Agrarrecht sind 80 Fälle nötig, darunter 20 förmliche Verfahren; Jagd- und Jagdpachtrecht gehört zum Stoff [brak-2023-fachanwaltsordnung, § 5 Abs. 1 Buchst. t, § 14m Nr. 1 Buchst. c].
+**Fachanwalt.** Den Titel verleiht die Anwaltskammer [brao-2026, § 43c]. Für Agrarrecht sind 80 Fälle nötig, darunter mindestens 20 rechtsförmliche Verfahren; Jagd- und Jagdpachtrecht gehört zum Stoff [brak-2023-fachanwaltsordnung, § 5 Abs. 1 Buchst. t, § 14m Nr. 1 Buchst. c].
 
 **Zahl.** Thüringen hatte Anfang 2026 zwei Fachanwälte für Agrarrecht, beide Männer; bundesweit waren es 199, davon 46 Frauen. Insgesamt hat Thüringen 1.606 Rechtsanwälte, davon 34 % Frauen [brak-2026-mitglieder-fachanwaltsstatistik; Anteil eigene Rechnung].
 
@@ -80,7 +80,7 @@ Eigene Rechnungen nach den genannten Sätzen, Status `schaetzung`. Vermessung: B
 | Grundbuch mit Vormerkung und Löschung | 93 € | 273 € |
 | **Summe mit Vormerkung** | **313 €** | **885 €** |
 
-Dazu kommt die Grunderwerbsteuer, siehe `../kauf/nebenkosten.md`. Kopien, Registerabrufe und Gebühren für Bescheide fehlen in der Rechnung. Die Vollzugsgebühr kann niedriger sein, wenn der Notar nur eine Behördenerklärung einholt (höchstens 50 € je Tätigkeit) [gnotkg-2026, Anlage 1 Nr. 22112].
+Dazu kommt die Grunderwerbsteuer, siehe `../kauf/nebenkosten.md`. Kopien, Registerabrufe und Gebühren für Bescheide fehlen in der Rechnung. Die Vollzugsgebühr kann niedriger sein, wenn der Notar nur eine Behördenerklärung einholt (höchstens 50 € je Tätigkeit) [gnotkg-2026, Anlage 1 Nr. 22112]. Nicht enthalten ist die Gebühr für strukturierte Daten an das Grundbuchamt: 0,2-fach, höchstens 125 € [gnotkg-2026, Anlage 1 Nr. 22114]; mit Umsatzsteuer rund 18 € bei 5.000 € und 39 € bei 50.000 € Kaufpreis (eigene Rechnung).
 
 ## Streitpunkte und Verwechslungen
 

@@ -13,7 +13,7 @@ uebernahme: woertlich-erlaubt
 verlaesslichkeit: hoch
 ---
 
-Amtliches Gesetzblatt (amtliches Werk nach § 5 UrhG). Gelesen wurde das vollständige Heft Nr. 9/2019 (64 Seiten) als PDF; ausgewertet nur Artikel 3 auf S. 340.
+Amtliches Gesetzblatt (amtliches Werk nach § 5 UrhG). Gelesen wurde das vollständige Heft Nr. 9/2019 (64 Seiten) als PDF; ausgewertet zunächst nur Artikel 3 auf S. 340. Am 23.12.2026 zusätzlich §§ 30 und 35 des Thüringer Naturschutzgesetzes (Artikel 1): Bedienstete der Großschutzgebiete dürfen Grundstücke außer Wohngebäuden betreten, müssen sich auf Verlangen ausweisen und bekannte Eigentümer vorher benachrichtigen; im Gebiet dürfen sie befestigte Wege befahren (§ 30). Bußgelder bis 50.000 €, zuständig sind die Naturschutzbehörden (§ 35).
 
 ## Wofür die Quelle taugt
 

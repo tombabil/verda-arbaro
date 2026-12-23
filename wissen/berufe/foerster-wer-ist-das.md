@@ -4,7 +4,7 @@ thema: berufe
 status: belegt
 stand: 2026-12-23
 geltung: Thüringen (Rechtsstellung); Deutschland (Ausbildung, Frauenanteile); Bayern und Sachsen als Vergleich
-quellen: [stgb-132a-2026, thuerwaldg-2023-lexaris, haefner-2011-forstberufe-lwf, forstwiausbv-1998, forstwimeistprv-2004, jobfluencer-2026-video-foerster-thueringer-wald, bauer-2011-berufsbild-foerster-baysf, bdf-2023-studieren-fuer-den-wald, tlt-2023-drs-7-7376-personal-thueringenforst, thueringenforst-2025-geschaeftsbericht-2024, thueringenforst-2023-ausschreibung-referendariat, gvg-152-2026, sachsenforst-2026-behoerden-im-wald, lforstag-th-2011-gvbl, bayvv-waldg-forstschutz, thuerbesg-2022-lexaris, dbb-2026-besoldung-thueringen, studis-online-2026-gehalt-foerster-forstwirt, staeding-2023-unser-wald-wird-weiblicher, vft-2018-forsttechniker-flyer, thuerwaldg-2026-amtlich]
+quellen: [stgb-132a-2026, thuerwaldg-2023-lexaris, haefner-2011-forstberufe-lwf, forstwiausbv-1998, forstwimeistprv-2004, jobfluencer-2026-video-foerster-thueringer-wald, bauer-2011-berufsbild-foerster-baysf, bdf-2023-studieren-fuer-den-wald, tlt-2023-drs-7-7376-personal-thueringenforst, thueringenforst-2025-geschaeftsbericht-2024, thueringenforst-2023-ausschreibung-referendariat, gvg-152-2026, sachsenforst-2026-behoerden-im-wald, lforstag-th-2011-gvbl, bayvv-waldg-forstschutz, thuerbesg-2022-lexaris, dbb-2026-besoldung-thueringen, studis-online-2026-gehalt-foerster-forstwirt, staeding-2023-unser-wald-wird-weiblicher, vft-2018-forsttechniker-flyer, thuerwaldg-2026-amtlich, tfm-2000-2010-haushaltsplaene-ep09-forst, akfb-2021-2024-stellen-revierleitung-th]
 ---
 
 # Förster, Revierleiter, Forstamtsleiter
@@ -53,7 +53,8 @@ Neben den Amtsträgern gibt es Forstschutzbeauftragte **kraft Bestätigung**: Wa
 
 ## Zahlen
 
-- **Vergütung Beamte:** Eingangsamt im gehobenen Dienst A 9 (nichttechnisch) oder A 10 (technisch), im höheren Dienst A 13. Im gehobenen forstlichen Dienst dürfen höchstens 40 % der Stellen in A 11 liegen [thuerbesg-2022-lexaris, §§ 20, 23]. Grundgehalt A 9 bis A 11: 3.367,21–5.252,38 € [dbb-2026-besoldung-thueringen].
+- **Vergütung Beamte:** Eingangsamt im gehobenen Dienst A 9 (nichttechnisch) oder A 10 (technisch), im höheren Dienst A 13. Im gehobenen forstlichen Dienst dürfen höchstens 40 % der Stellen in A 11 liegen [thuerbesg-2022-lexaris, §§ 20, 23]. Grundgehalt A 9 bis A 11: 3.367,21–5.252,38 € [dbb-2026-besoldung-thueringen]. Im Stellenplan der Thüringer Forstämter von 2010 lagen die Stellen des gehobenen Dienstes am häufigsten in A 10 (178) und A 11 (138) [tfm-2000-2010-haushaltsplaene-ep09-forst, Plan 2010, S. 231].
+- **Neue Revierleiter in Thüringen:** Die geprüften Ausschreibungen 2021–2024 bieten eine Tarifstelle bis E 11 TV-L an [akfb-2021-2024-stellen-revierleitung-th]; siehe `../betrieb/forstlaufbahn-und-forstverwaltung-thueringen.md`.
 - **Vergütung Angestellte:** Median der Berufsgruppe Förster 5.476 € brutto im Monat (2025, Vollzeit, Deutschland) [studis-online-2026-gehalt-foerster-forstwirt], Sekundärangabe.
 - **Revierförster bei ThüringenForst:** 267 am 31.12.2022, davon 32 Frauen (12,0 %, eigene Rechnung) [tlt-2023-drs-7-7376-personal-thueringenforst, Tab. 1].
 - **Frauenanteil Deutschland:** Forstberufe mit Studium rund 21 % (5.477 Beschäftigte), Bachelorstudierende 34 % [staeding-2023-unser-wald-wird-weiblicher].
@@ -83,7 +84,7 @@ Ableitung, soweit keine Quelle genannt ist:
 
 ## Offene Fragen
 
-- Besoldungsgruppe der Thüringer Revier- und Forstamtsleiter: Das Gesetz ordnet sie nicht zu; ein Stellenplan wurde nicht gefunden.
+- Heutige Verteilung der Thüringer Revierleiter auf Beamte und Tarifbeschäftigte sowie die Besoldungsgruppe der Forstamtsleiter: Das Gesetz ordnet die Funktionen nicht zu, der jüngste gelesene Stellenplan der Forstämter stammt von 2010.
 - Thüringer Prüfungsordnung für den gehobenen Forstdienst und die Verordnung über Ermittlungspersonen: Wortlaut nicht gelesen.
 - Dienstwaffen und Dienstkleidung in Thüringen: nicht belegt.
 - Wartezeiten auf einen Beratungstermin: keine Angabe gefunden.

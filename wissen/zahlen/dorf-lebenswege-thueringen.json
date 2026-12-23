@@ -1,7 +1,7 @@
 [
   {
     "id": "dlt-privatwald-ddr-stfb-1990",
-    "groesse": "Nichtvolkswald in Bewirtschaftung durch Staatliche Forstwirtschaftsbetriebe",
+    "groesse": "Von den LPG übernommener Wald in Bewirtschaftung durch Staatliche Forstwirtschaftsbetriebe",
     "wert": 743000,
     "einheit": "ha",
     "bezugsjahr": 1990,
@@ -9,7 +9,7 @@
     "quelle": "schurr-2006-kleinprivatwald",
     "fundstelle": "S. 3-180, Tab. 18",
     "status": "belegt",
-    "anmerkung": "86 % von 865.000 ha"
+    "anmerkung": "86 % von 865.000 ha Nichtvolkswald"
   },
   {
     "id": "dlt-privatwald-ddr-individuell-1990",
@@ -21,7 +21,7 @@
     "quelle": "schurr-2006-kleinprivatwald",
     "fundstelle": "S. 3-180, Tab. 18",
     "status": "belegt",
-    "anmerkung": "8 % von 865.000 ha"
+    "anmerkung": "8 % von 865.000 ha; laut Quelle vermutlich überwiegend Kreispachtverträge, deren Nutzung meist ebenfalls bei den StFB lag (Fußnote 517)"
   },
   {
     "id": "dlt-privatwald-th-1990",
@@ -172,5 +172,65 @@
     "fundstelle": "S. 334",
     "status": "belegt",
     "anmerkung": ""
+  },
+  {
+    "id": "dlt-postfilialen-neue-laender-1992",
+    "groesse": "Vertriebsfilialen der Post (Postämter und Poststellen), neue Länder",
+    "wert": 5000,
+    "einheit": "Filialen",
+    "bezugsjahr": 1992,
+    "geltung": "neue Länder",
+    "quelle": "dbp-postdienst-1992-geschaeftsbericht",
+    "fundstelle": "Jahresende 1992",
+    "status": "belegt",
+    "anmerkung": "Quelle: „gut 5.000“; andere Zählweise als die DDR-Statistik"
+  },
+  {
+    "id": "dlt-einzelunternehmen-haupterwerb-th-1992",
+    "groesse": "Landwirtschaftliche Einzelunternehmen im Haupterwerb",
+    "wert": 722,
+    "einheit": "Betriebe",
+    "bezugsjahr": 1992,
+    "geltung": "Thüringen",
+    "quelle": "tll-2009-entwicklung-landwirtschaft",
+    "fundstelle": "S. 7, Tab. 1.3",
+    "status": "belegt",
+    "anmerkung": "Stand August 1992; Wiedereinrichter nicht getrennt ausgewiesen"
+  },
+  {
+    "id": "dlt-schaeferei-einkommen-2005-06",
+    "groesse": "Einkommen spezialisierter Schäfereien je Arbeitskraft",
+    "wert": 22367,
+    "einheit": "€/AK",
+    "bezugsjahr": 2006,
+    "geltung": "ostdeutsche Länder, 41 von 76 Betrieben aus Thüringen",
+    "quelle": "slfl-2007-schafbetriebe-2005-06",
+    "fundstelle": "Tab. 7",
+    "status": "belegt",
+    "anmerkung": "Wirtschaftsjahr 2005/06; ordentliches Ergebnis plus Personalaufwand"
+  },
+  {
+    "id": "dlt-schaeferei-einkommen-th-2009-10",
+    "groesse": "Einkommen der Schäfereien je Arbeitskraft",
+    "wert": 22196,
+    "einheit": "€/AK",
+    "bezugsjahr": 2010,
+    "geltung": "Thüringen",
+    "quelle": "tll-2013-wirtschaftliche-lage-2011-12",
+    "fundstelle": "S. 18, Tab. 3.13",
+    "status": "belegt",
+    "anmerkung": "Wirtschaftsjahr 2009/10; 27 identische Betriebe"
+  },
+  {
+    "id": "dlt-jagdgenossenschaft-reinertrag-geschwenda-2025",
+    "groesse": "Reinertrag einer Jagdgenossenschaft je Hektar",
+    "wert": 5.19,
+    "einheit": "€/ha",
+    "bezugsjahr": 2025,
+    "geltung": "Geschwenda, Ilm-Kreis",
+    "quelle": "geratal-2026-beschluesse-jg-geschwenda",
+    "fundstelle": "Beschluss zum Reinertrag",
+    "status": "belegt",
+    "anmerkung": "Jagdjahr 2025; Einzelbeispiel, nicht der Pachtpreis"
   }
 ]
