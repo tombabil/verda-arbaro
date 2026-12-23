@@ -4,7 +4,7 @@ thema: wild-jagd
 status: umstritten
 stand: 2026-12-23
 geltung: Thüringen; Vergleich Hessen und Bayern
-quellen: [thueregvo-2014, tlt-2023-drs-7-7755-rotwild, tlt-2023-drs-7-7753-rotwild-verinselung, tlt-2023-drs-7-7754-rotwild-verinselung, thjgavo-2026, lra-sm-2021-thjgavo-lesefassung, gvbl-th-2026-nr6-entlastungsgesetz, reiner-2021-rotwild-hessen-genetik, tum-lwf-2026-rotwildgenetik-bayern, mueller-2007-zerschneidung-rotwild-thueringen, eckhardt-gaertner-2002-rotwild-thueringer-wald]
+quellen: [thueregvo-2014, tlt-2023-drs-7-7755-rotwild, tlt-2023-drs-7-7753-rotwild-verinselung, tlt-2023-drs-7-7754-rotwild-verinselung, thjgavo-2026, lra-sm-2021-thjgavo-lesefassung, gvbl-th-2026-nr6-entlastungsgesetz, reiner-2021-rotwild-hessen-genetik, tum-lwf-2026-rotwildgenetik-bayern, mueller-2007-zerschneidung-rotwild-thueringen, eckhardt-gaertner-2002-rotwild-thueringer-wald, tottewitz-1999-losungszaehlung-thueringen-landesweit]
 ---
 
 # Rotwild-Einstandsgebiete in Thüringen
@@ -65,7 +65,7 @@ Der Wald im großen Gebiet Thüringer Wald – Schiefergebirge ist zu rund 55 % 
 
 ## Streitpunkte
 
-- **Bestand im Thüringer Wald:** Die Rückrechnung aus der Strecke ergibt um 1998 rund 7 bis 8 Stück je 100 ha, die Losungszählung 1997/98 im Mittel aller Thüringer Rotwildgebiete 3,7. Welcher Weg richtig liegt, ist offen (Einzelheiten in `wildzuwachs-und-strecken.md`).
+- **Bestand im Thüringer Wald:** Die Rückrechnung aus der Strecke ergibt um 1998 rund 7 bis 8 Stück je 100 ha, mit dem Zuwachs der Verordnung knapp 6. Die Losungszählung 1997/98 kommt dort auf 3,9 bis 4,2 (eigene Rechnung aus [tottewitz-1999-losungszaehlung-thueringen-landesweit, S. 217, Tab. 3]). Ein so kleiner Bestand könnte die gemeldete Strecke rechnerisch nicht tragen; die Losungszählung lag wahrscheinlich zu niedrig (Einzelheiten in `wildzuwachs-und-strecken.md`).
 
 - **Verinselung:** Landesregierung (keine Hinweise, 500 Tiere genügen; schon 2007 hielt die Jagdverwaltung alle Gebiete für vernetzt) gegen Wildgenetik aus Nachbarländern (Ne 500–1.000 selten erreicht, rotwildfreie Zonen mindern Genfluss). Thüringer Messungen fehlen; Status deshalb „umstritten“.
 - **Abschuss außerhalb:** Befürworter sehen Schutz von Wald und Landwirtschaft vor Rotwild, Kritiker (laut Vorbemerkung der Anfrage „Wildbiologen“) eine Ursache genetischer Verarmung [tlt-2023-drs-7-7753-rotwild-verinselung, S. 1].

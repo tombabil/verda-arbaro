@@ -80,3 +80,4 @@ Ansitz ist die Grundlast der Jagd. Wer Verjüngungsflächen schützen will, muss
 - Ansitzaufwand in Thüringer Revieren (keine Erhebung gefunden).
 - Erledigt am 21.12.2026: Der Wortlaut des § 10 ThJGAVO ist gelesen (siehe oben). Die Schussentfernungen sind belegt: im Mittel 63–72 m auf Rehe, 52–57 m auf Sauen [martin-2017-bleifreie-munition-jagd, Results]. Belegt ist auch der Fehlschussanteil beim ersten Schuss, 4,5 % bei der Einzeljagd in Großbritannien [aebischer-2014-schussgenauigkeit-hirsche-uk]. Einzelheiten stehen in `../wild-jagd/jagdaufwand-und-erfolg.md`.
 - Offen bleiben der Aufwand je Stück nach Tageszeit, Wetter und Mond.
+- Messwerte zu Einrichtung (offen, geschlossen, Klettersitz), Tageszeit, Mond, Zeit bis zum ersten Anblick und Gründen für unterlassene Schüsse: auch am 23.12.2026 nicht gefunden.

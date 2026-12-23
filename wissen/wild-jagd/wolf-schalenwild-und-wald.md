@@ -2,7 +2,7 @@
 titel: Wolf, Schalenwild und Wald – Nahrung, Prädation, Verbiss
 thema: wild-jagd
 status: umstritten
-stand: 2026-12-21
+stand: 2026-12-23
 geltung: Mitteleuropa, Bezug Thüringen
 quellen: [blanco-sundseth-2023-wolf-eu, jedrzejewski-2002-rissraten-wolf, wagner-2012-wolf-nahrung, kuijper-2013-wolf-verbiss-landscape-of-fear, wolf-sachsen-nahrungsanalyse, kupferschmid-2016-wolf-waldverjuengung, kupferschmid-bollmann-2016-szf-wolf, kupferschmid-thormann-2026-wolf-verjuengung, tlt-2023-plpr-7-123-wildtierrisse, tlt-2025-drs-8-2194-muffelwild, bundestag-2026-drs-21-3546, bundestag-2021-drs-19-27420-muffelwild, kupferschmid-2018-wolf-calanda-verjuengung, kuijper-2010-bialowieza-verjuengung]
 ---
@@ -66,7 +66,7 @@ Kennzahlen stehen in `wissen/zahlen/wolf.json` unter `wo-oeko-…`.
 
 | Größe | Wert | Geltung | Fundstelle |
 |---|---|---|---|
-| Rissrate | 0,116 Huftiere je Wolf und Tag (42,3 je Jahr) | Białowieża | [blanco-sundseth-2023-wolf-eu, S. 43] |
+| Rissrate | 0,116 Huftiere je Wolf und Tag (× 365 = 42,3 je Jahr, eigene Rechnung) | Białowieża, Beute überwiegend Rothirsch | [jedrzejewski-2002-rissraten-wolf, Zusammenfassung, Tab. 1]; wiedergegeben in [blanco-sundseth-2023-wolf-eu, S. 43] |
 | Anteil Huftiere an der Nahrung | 94,7 % der Biomasse | Sachsen 2001–2016 | [wolf-sachsen-nahrungsanalyse] |
 | Reh | 42–50 % | Sachsen, Rudelvergleich | [wolf-sachsen-nahrungsanalyse] |
 | Wildschwein | 18–29 % | Sachsen, Rudelvergleich | [wolf-sachsen-nahrungsanalyse] |

@@ -2,9 +2,9 @@
 titel: Verbiss- und Schälgutachten in Thüringen – Verfahren, Ergebnisse 2007–2022, Abschaffung 2026
 thema: wild-jagd
 status: belegt
-stand: 2026-12-21
+stand: 2026-12-23
 geltung: Thüringen; Abschnitt Wolf und Luchs Mitteleuropa
-quellen: [boedeker-2021-verbiss-stichprobenumfang, stmelf-2024-anweisung-forstliches-gutachten, pefc-thueringen-2015-waldbericht, pefc-thueringen-2025-waldbericht, tlt-2023-drs-7-7753-rotwild-schaele, tlt-2023-drs-7-7754-rotwild-teil-ii, tlt-2018-drs-6-5682-thueringenforst, tlt-2024-drs-7-9504-damwild-altenburg, tlt-2011-drs-5-3172-verbissinventur-2010, tlt-2018-drs-6-5775-wildtiere-bejagung, tlt-2025-drs-8-2002-haushaltsbegleitgesetz, tlt-2025-plpr-8-27, gvbl-th-2026-nr1, thjg-2025, tlt-2023-drs-7-7668-rehwild, gdi-th-2021-schael-verbissgutachten-opendata, pefc-th-2022-ziel-handlungsprogramm, thueringenforst-2022-pm-verbiss-schaelinventur, thueringenforst-2025-mi-verbissgutachten-erfurt-willrode, tanna-2022-amtsblatt-02-verbiss-schaelinventur, uhlstaedt-kirchhasel-2025-amtsblatt-03-verbissinventur, thuenen-2026-bwi-ergebnisdatenbank, uni-goettingen-2026-schalenwildmonitoring-thueringer-wald, wojcicki-borowski-2023-wolf-verbiss-polen, schnyder-2016-luchs-verbiss-st-gallen, van-beeck-calkoen-2021-duftstoffe-rotwild-verbiss, di-nicola-2026-wolf-mensch-verbiss-bayerwald]
+quellen: [boedeker-2021-verbiss-stichprobenumfang, stmelf-2024-anweisung-forstliches-gutachten, pefc-thueringen-2015-waldbericht, pefc-thueringen-2025-waldbericht, tlt-2023-drs-7-7753-rotwild-schaele, tlt-2023-drs-7-7754-rotwild-teil-ii, tlt-2018-drs-6-5682-thueringenforst, tlt-2024-drs-7-9504-damwild-altenburg, tlt-2011-drs-5-3172-verbissinventur-2010, tlt-2018-drs-6-5775-wildtiere-bejagung, tlt-2025-drs-8-2002-haushaltsbegleitgesetz, tlt-2025-plpr-8-27, gvbl-th-2026-nr1, thjg-2025, tlt-2023-drs-7-7668-rehwild, gdi-th-2021-schael-verbissgutachten-opendata, pefc-th-2022-ziel-handlungsprogramm, thueringenforst-2022-pm-verbiss-schaelinventur, thueringenforst-2025-mi-verbissgutachten-erfurt-willrode, tanna-2022-amtsblatt-02-verbiss-schaelinventur, uhlstaedt-kirchhasel-2025-amtsblatt-03-verbissinventur, thuenen-2026-bwi-ergebnisdatenbank, uni-goettingen-2026-schalenwildmonitoring-thueringer-wald, wojcicki-borowski-2023-wolf-verbiss-polen, schnyder-2016-luchs-verbiss-st-gallen, van-beeck-calkoen-2021-duftstoffe-rotwild-verbiss, di-nicola-2026-wolf-mensch-verbiss-bayerwald, thuenen-2026-bwi-rohdaten-api]
 ---
 
 # Verbiss- und Schälgutachten in Thüringen
@@ -110,6 +110,8 @@ Quelle: [pefc-thueringen-2025-waldbericht, S. 81, Tab. 15], dort nach einer Prä
 | Eiche | 2 | 0,2 | 0,2 | 0,5 | 0,3 | 0 | 1,8 |
 | Edellaubholz | 2 | 7,2 | 7,0 | 14,1 | 4,5 | 2,5 | 2,4 |
 | sonstiges Hartlaubholz | 4,3 | 1,4 | 4,3 | 4,7 | 5,4 | 2,5 | 0,8 |
+
+Gegenprobe mit der Bundeswaldinventur (eigene Auswertung, landesweit, BHD 7–20 cm): frische Schäle an Fichte 2022 1,7 % (95-%-Bereich 0,5–3,2; elf Bäume), an Edellaub über drei Inventuren 0,06 % (0–0,25; ein Baum von 1.179) [thuenen-2026-bwi-rohdaten-api]. Bei Fichte widersprechen sich die Erhebungen nicht, bei Edellaub liegt das Gutachten weit höher. Es nimmt überwiegend Einstandsgebiete auf und auch dünnere Stämme; ob das den Abstand ganz erklärt, ist offen.
 
 Quellen: 2007–2013 [pefc-thueringen-2015-waldbericht, S. 116, Tab. 4.39]; 2016–2022 [tlt-2023-drs-7-7753-rotwild-schaele, S. 3]. Die Reihe 2007–2022 steht gleichlautend in [pefc-thueringen-2025-waldbericht, S. 81, Abb. 30].
 

@@ -2,9 +2,9 @@
 titel: Prädatorenbejagung und Niederwild – Wirkung auf Bodenbrüter, Feldhase und Rebhuhn, Zäune und Lebensraum im Vergleich, Bestandsgleichungen für das Spiel
 thema: wild-jagd
 status: umstritten
-stand: 2026-12-21
+stand: 2026-12-23
 geltung: Deutschland (Freilandstudien, Fachbehörden, Thüringer Auerhuhnprojekt); Frankreich, Niederlande, Großbritannien (Versuche zu Kompensation und Wirkung); Spielmodell für Thüringen
-quellen: [kaemmerle-2019-fuchsbejagung-kunstnester, lieury-2015-kompensation-fuchsbejagung, pepin-2025-fuchsmanagement-jura, gottschalk-beeke-2013-rebhuhnschutzprojekt-goettingen, langgemach-watzke-2013-grosstrappe-schutzprogramm, geertz-2024-gelegeschutzzaeune-kiebitz-uferschnepfe, laidlaw-2017-habitat-nestpraedation-watvoegel, litzbarski-2008-kiebitz-bruterfolg-havelland, litzbarski-2022-foerderverein-grosstrappenschutz, nlwkn-2024-baustein-v-praedationsmanagement, krueger-suedbeck-2004-wiesenvogelschutz-niedersachsen, bwlt-2025-drs-17-9923-wildtiermanagement, hopgood-dimbleby-2023-gwct-praedationsmanagement, wildtierschutz-2025-infodienst-praedationsmanagement, djv-2014-hintergrundpapier-rabenvoegel, lana-2018-mmb-waschbaer, heineanum-2021-horstbaum-manschetten-waschbaer, peter-2024-waschbaer-praedation-parasiten, michler-2016-waschbaer-populationsbiologie-mueritz, bos-2019-bisam-fang-wirkung, lehmann-2009-raubwildfang-roehrenfalle, djv-2018-wild-bericht-2016, djv-2021-wild-bericht-2019, tlt-2025-drs-8-550-feldhase-rebhuhn, thueringenforst-2016-geschaeftsbericht-2015, thueringenforst-2017-geschaeftsbericht-2016, oja-2015-fuetterung-bodennester]
+quellen: [kaemmerle-2019-fuchsbejagung-kunstnester, lieury-2015-kompensation-fuchsbejagung, pepin-2025-fuchsmanagement-jura, gottschalk-beeke-2013-rebhuhnschutzprojekt-goettingen, langgemach-watzke-2013-grosstrappe-schutzprogramm, geertz-2024-gelegeschutzzaeune-kiebitz-uferschnepfe, laidlaw-2017-habitat-nestpraedation-watvoegel, litzbarski-2008-kiebitz-bruterfolg-havelland, litzbarski-2022-foerderverein-grosstrappenschutz, nlwkn-2024-baustein-v-praedationsmanagement, krueger-suedbeck-2004-wiesenvogelschutz-niedersachsen, bwlt-2025-drs-17-9923-wildtiermanagement, hopgood-dimbleby-2023-gwct-praedationsmanagement, wildtierschutz-2025-infodienst-praedationsmanagement, djv-2014-hintergrundpapier-rabenvoegel, lana-2018-mmb-waschbaer, heineanum-2021-horstbaum-manschetten-waschbaer, peter-2024-waschbaer-praedation-parasiten, michler-2016-waschbaer-populationsbiologie-mueritz, bos-2019-bisam-fang-wirkung, lehmann-2009-raubwildfang-roehrenfalle, djv-2018-wild-bericht-2016, djv-2021-wild-bericht-2019, tlt-2025-drs-8-550-feldhase-rebhuhn, thueringenforst-2016-geschaeftsbericht-2015, thueringenforst-2017-geschaeftsbericht-2016, oja-2015-fuetterung-bodennester, stubbe-1970-dachs-hakel, fva-2026-auerhuhn-newsletter]
 ---
 
 # Prädatorenbejagung und Niederwild
@@ -61,6 +61,8 @@ Dieser Eintrag bündelt die Frage, ob und wann die Jagd auf Fuchs, Marder, Raben
 - Das Ministerium sieht die Prädatorenbejagung als „einen Baustein“ zum Schutz von Feldhase und Rebhuhn; entscheidend seien Lebensraum und Witterung. Das Projekt „Wilde Feldflur“ im Thüringer Becken verbindet beides; Ergebnisse lagen im Februar 2025 nicht vor [tlt-2025-drs-8-550-feldhase-rebhuhn, S. 4].
 - Strecken der Beutegreifer 2023/24: Fuchs 17.497, Waschbär 15.364, Dachs 2.686, Rabenkrähe 1.977, Elster 1.632, Steinmarder 953, Marderhund 419 [tlt-2025-drs-8-550-feldhase-rebhuhn, S. 3].
 - Baden-Württemberg erlaubt Hegegemeinschaften zum Schutz von Bodenbrütern und Feldhase revierübergreifende Fuchsjagden und lässt die Wirkung des Prädatorenmanagements beim Auerhuhn bis 2028 untersuchen [bwlt-2025-drs-17-9923-wildtiermanagement, S. 4, 7]. Eine vergleichbare Thüringer Regel wurde nicht gefunden.
+
+Die Erfolgskontrolle im Schwarzwald läuft seit Sommer 2025 mit genetischer Auswertung von Losung bis Anfang 2028; Ergebnisse lagen im Januar 2026 nicht vor [fva-2026-auerhuhn-newsletter, S. 6].
 
 ## Datenlage je Art (Stand 21.12.2026)
 
@@ -123,6 +125,8 @@ Alle Gleichungen gelten je 100 ha Jagdbezirksfläche (bei Bisam je km Gewässer)
 4. **Bisam** (je km Gewässer): nach drei Jahren ohne Fang 2,2–3,0 Tiere (**B**, Niederlande); unter Dauerfang fast 50-mal niedrigerer Fangindex, also rund 0,05 Tiere (**A**, aus dem Indexverhältnis); nach Fangende Faktor rund 1,45 je Jahr (**A**, aus der rund dreifachen Fangrate nach drei Jahren). Fangertrag unter Dauerfang 0,23–0,69 Tiere je km und Jahr (**B**).
 5. **Feldhase:** Herbst = Frühjahr · (1 + z); z = z0 + 0,1 · (Blüh- und Bracheanteil in %) − 0,005 · (Waldanteil in %) mit z0 aus der Thüringer Reihe (Mittel +0,15, Spanne −0,24 bis +0,37) (**B** für z0, **A** für die Koeffizienten). Frühjahr(t+1) = Herbst · 0,85 − Strecke (**A**, so gewählt, dass die Thüringer Reihe im Mittel stabil bleibt). Seuchen EBHS, Tularämie, Myxomatose als Ereignisse (**A**).
 6. **Rebhuhn** (Paare je 100 ha Offenland): P(t+1) = P(t) · λ; λ = 1,0 bei unter 1 % Blüh- und Bracheanteil am Acker, 1,2 bei 3–5 %, bis 2,1 bei 7 % (Zehnfaches in drei Jahren) (**B** Göttinger Werte, als Stufen **A**). Obergrenze rund 100 Paare je 100 ha geeigneter Struktur (**A**). Zuschlag koordinierte Prädatorenkontrolle: λ · 1,4 für drei Jahre (aus 2,6- bis 3,5-facher Dichte nach drei Jahren, nur sekundär, **A**), nur wenn die Fuchsgleichung tatsächlich unter 0,6 · K sinkt.
+
+**Dachs, Zuwachs (Ergänzung 23.12.2026).** Gemessen ist ein Bruttozuwachs von 30–40 % des Bestands bei vorhandener Dichte [stubbe-1970-dachs-hakel, S. 122]. Das r der Gleichung ist etwas anderes, nämlich der höchste Zuwachs bei sehr dünnem Bestand. Bei N nahe K drückt die Gleichung den Zuwachs auf wenige Prozent. Vorschlag: Zuwachs 0,35 · N und natürliche Sterblichkeit getrennt führen (Annahme).
 
 ### Wirkung auf Zeigerarten
 

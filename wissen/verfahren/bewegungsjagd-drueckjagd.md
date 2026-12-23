@@ -2,9 +2,9 @@
 titel: Bewegungsjagd – Drückjagd, Stöberjagd, Ansitzdrückjagd, revierübergreifend
 thema: verfahren
 status: schaetzung
-stand: 2026-12-22
+stand: 2026-12-23
 geltung: Deutschland (Messwerte aus Baden-Württemberg, Rheinland-Pfalz, Brandenburg, Nordrhein-Westfalen, Berlin, Bayern; Vergleichswerte Schweiz, Österreich, Frankreich, Tschechien/Schweden); Rechtsrahmen Thüringen
-quellen: [thjg-2025, thuerjzvo-2019, linderoth-2008-aufwand-schwarzwildjagd, sigmund-2018-schwarzwildbewirtschaftung-bw, hohmann-2018-jagdruhe-pfaelzerwald, spichale-engel-2010-ansitzdrueckjagd, heute-2022-rehwildprojekt-nrw, hupe-2020-bejagungsstrategien-berlin, goltz-2022-biowild-schlussbericht, voelk-2010-bewegungsjagd-oebf, thueringenforst-2026-allgemeines-jagd, nlphh-2026-wildtierregulierung, bylt-2020-drs-18-9322-saufang-nachtziel, bylt-2023-drs-18-29990-strecken-baysf, baysf-2023-grundsaetze-jagd, simon-2022-alttierbejagung, baumann-2003-bewegungsjagd-solothurn, martin-2017-bleifreie-munition-jagd, kelle-2013-6000-nachsuchen, keuling-stier-2009-raumnutzung-schwarzwild-mv, olejarz-2024-fluchtverhalten-wildschwein-jagd, chassagneux-2020-rotwild-drueckjagd-flucht, svlfg-2024-vsg-4-4-jagd, walch-2023-pirsch-hundeentschaedigung, tlt-2017-drs-6-4860-jagd-suedthueringen, lang-2010-bewegungsjagd-rehe-kastl, baysf-2025-schnaittenbach-hundefuehrer, adamkova-2025-wildschwein-angriffe-jagdhunde, chassagneux-2019-rotwild-bewegung-nach-drueckjagd, ljv-th-2019-thjg-lesefassung]
+quellen: [thjg-2025, thuerjzvo-2019, linderoth-2008-aufwand-schwarzwildjagd, sigmund-2018-schwarzwildbewirtschaftung-bw, hohmann-2018-jagdruhe-pfaelzerwald, spichale-engel-2010-ansitzdrueckjagd, heute-2022-rehwildprojekt-nrw, hupe-2020-bejagungsstrategien-berlin, goltz-2022-biowild-schlussbericht, voelk-2010-bewegungsjagd-oebf, thueringenforst-2026-allgemeines-jagd, nlphh-2026-wildtierregulierung, bylt-2020-drs-18-9322-saufang-nachtziel, bylt-2023-drs-18-29990-strecken-baysf, baysf-2023-grundsaetze-jagd, simon-2022-alttierbejagung, baumann-2003-bewegungsjagd-solothurn, martin-2017-bleifreie-munition-jagd, kelle-2013-6000-nachsuchen, keuling-stier-2009-raumnutzung-schwarzwild-mv, olejarz-2024-fluchtverhalten-wildschwein-jagd, chassagneux-2020-rotwild-drueckjagd-flucht, svlfg-2024-vsg-4-4-jagd, walch-2023-pirsch-hundeentschaedigung, tlt-2017-drs-6-4860-jagd-suedthueringen, lang-2010-bewegungsjagd-rehe-kastl, baysf-2025-schnaittenbach-hundefuehrer, adamkova-2025-wildschwein-angriffe-jagdhunde, chassagneux-2019-rotwild-bewegung-nach-drueckjagd, ljv-th-2019-thjg-lesefassung, colomer-2021-drueckjagd-schongebiet-wildschwein, svensson-2012-damwild-drueckjagd]
 ---
 
 # Bewegungsjagd (Drückjagd, Stöberjagd, Ansitzdrückjagd)
@@ -87,6 +87,9 @@ Weitere Jagden mit Fläche, Schützen, Hunden und Dichte, Entnahmeanteile je Jag
 - Rotwild-Alttiere flohen in 68 % der Fälle, im Median 1.452 m, und kehrten im Median nach 34 h zurück (jagdfrei 17 h); 38 % waren nach sechs Tagen noch nicht zurück [chassagneux-2020-rotwild-drueckjagd-flucht, Results].
 - In Mecklenburg veränderten Drückjagden die Streifgebietsgröße der Sauen nicht messbar [keuling-stier-2009-raumnutzung-schwarzwild-mv, Kap. 3.5.5].
 - Nachsuchen nach Drückjagd sind länger mit Hetze verbunden (Schwarzwild, Waidwundtreffer: Hetzanteil 32 % gegenüber 15 % nach Einzeljagd) [kelle-2013-6000-nachsuchen, S. 36].
+
+- **Zweite Jagd auf derselben Fläche.** In zwei katalanischen Schongebieten erschienen nach einer Drückjagd 45 Tage lang weniger Sauen vor den Kameras, gesichert in sechs von sieben Fällen; nach 60 Tagen galt das nur noch in einem von vier Fällen [colomer-2021-drueckjagd-schongebiet-wildschwein, S. 5–6]. Der übliche Mindestabstand von vier Wochen ist für Sauen damit eher knapp (Einordnung). Eine gemessene Strecke der zweiten Jagd fehlt.
+- **Damwild.** In einer kleinen schwedischen Arbeit verließen Damtiere in 10 von 25 Fällen das Jagdgebiet während des Treibens; am Folgetag standen 21 von 25 dort [svensson-2012-damwild-drueckjagd, S. 13].
 
 ## Streitpunkte
 
