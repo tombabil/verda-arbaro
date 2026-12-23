@@ -7,7 +7,7 @@ Module rechnen dann genau wie ohne sie. Wird ein Ordner entfernt, rechnet der ei
 
 | Zusatzmodul | Inhalt und Grundlage | Lizenz der Vorlage | Klasse | Schalter (Vorgabe aus) | Rückfall | Ausbau bricht Spielstände |
 |---|---|---|---|---|---|---|
-| `wirtschaft/zusatz/schaftform-tapes` | Schaftform, Rinde, Derbholz nach TapeS 0.14.1 (FVA Baden-Württemberg) | BSD-2-Clause | A | `schaftform` | eigene Potenzkurve (`wirtschaft/schaftform.js`), Formzahl des Kerns (`kern/modell.js`, `volumen`) | nein; Vorräte und Erlöse ändern sich beim Umschalten |
+| `wirtschaft/zusatz/schaftform-tapes` | Schaftform und Rinde nach TapeS 0.14.1 (FVA Baden-Württemberg) | BSD-2-Clause | A | `schaftform` | eigene Potenzkurve (`wirtschaft/schaftform.js`) | nein; Sorten und Erlöse ändern sich beim Umschalten, der Vorrat nicht |
 | `wirtschaft/zusatz/erntezeit-hepromo` | Ernte- und Rückezeiten nach HeProMo 2.6.2 (WSL) | Apache-2.0 | A | `erntezeit` | Leistungszahlen der Wissensbasis (`wirtschaft/erntezeit.js`) | nein; reine Auskunft |
 | `wirtschaft/zusatz/kalamitaet-woodvaluationde` | Kalamitätsfaktoren aus woodValuationDE | MIT | A | `kalamitaet` | kein Zuschlag auf die Erntekosten von Schadholz | nein |
 | `ereignisse/zusatz/tageswetter-dwd` | Tageswetter aus Tageswerten des Deutschen Wetterdienstes, verdichtete eigene Auswertung | CC BY 4.0 | A | Import von `zusatz/tageswetter-dwd/index.js`; zusätzlich je Jahr `witterungMitTageswetter()` für den Käfer und `witterungMitBrandwetter()` für die Zahl der Brände | kein Tageswetter; Käfer aus der Sommertemperatur, Brände aus dem Hitze-Trocken-Index | nein |
@@ -30,9 +30,9 @@ wirtschaft.aktiviereZusatzmodule({ zahlen, kern }, zusatz);      // einschalten
 wirtschaft.aktiviereZusatzmodule({ zahlen, kern });              // alles aus
 ```
 
-Das Schaftmodul wirkt an zwei Stellen: Es ersetzt das Volumen des Kerns (`kern.setzeVolumenmodell`) und die Schaftkurve
-der Sortierung. `aktiviereZusatzmodule` setzt beide zusammen; der Kern merkt sich das Volumenmodell für alle Läufe des
-Programms. Wer den Kern nicht übergibt, bekommt nur die andere Schaftkurve, verteilt auf das Volumen des Kerns.
+Das Schaftmodul ersetzt nur die Schaftkurve der Sortierung und verteilt das Volumen des Kerns auf den Stamm. Der Vorrat
+bleibt gleich (bis 23.12.2026 ersetzte das Modul auch das Volumen im Kern). Wird der Kern übergeben, stellt
+`aktiviereZusatzmodule` dort die eigene Volumenfunktion her, falls ein Vergleichslauf sie ersetzt hatte.
 
 ## Eigene Nachbauten veröffentlichter Gleichungen
 
@@ -40,6 +40,7 @@ Kein fremder Code, darum keine Zusatzmodule; Festwerte mit Quelle in den genannt
 
 | Teil | Grundlage | Festwerte |
 |---|---|---|
+| Derbholzvolumen (`kern/volumen.js`) | NW-FVA, TreeGrOSS-Modelleinstellungen Nordwestdeutschland, S. Sprauer und J. Nagel, 2019, CC BY 4.0 (Klasse A) | `kern/koeffizienten.json`, Block `volumen` |
 | Buchdrucker-Phänologie (`ereignisse/phaenologie.js`) | PHENIPS, Baier u. a. 2007 | `ereignisse/formeln.json` |
 | Feuerwetterindex (`ereignisse/brandwetter.js`) | Van Wagner und Pickett 1985 | `ereignisse/formeln.json`, Stufengrenzen `kalibrierung-wetter.json`, für das Bergland Kennzahlen `wbg-fwi-grenze-*-ost` |
 | Verdunstung, Wasserbilanz (`ereignisse/wasserbilanz.js`) | FAO-56, Allen u. a. 1998 | `ereignisse/formeln.json` |

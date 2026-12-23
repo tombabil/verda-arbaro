@@ -448,8 +448,8 @@
         },
         {
           "schluessel": "zuwachskorrektur_klima_kiefer",
-          "wert": 0.8,
-          "spanne": [0.8, 0.88],
+          "wert": 0.88,
+          "spanne": [0.8, 1.0],
           "einheit": "Faktor",
           "bezugsjahr": 2022,
           "kennzahl": "et-zuwachskorrektur-klima-th-ki",
@@ -457,12 +457,12 @@
           "status": "schaetzung",
           "guete": "C",
           "alternativen": ["zuwachskorrektur-klima-kiefer-st", "zuwachskorrektur-klima-kiefer-ni", "zuwachskorrektur-klima-kiefer-sh", "et-zuwachsverhaeltnis-bwi-th-ki", "et-zuwachsverhaeltnis-bwi-he-ki"],
-          "hinweis": "Faktor auf den laufenden Zuwachs der NW-FVA-Tafel. Eigene Herleitung (Status Schätzung), kein Thüringer Messwert: Wert und Spanne aus den NW-FVA-Klimafaktoren der Nachbarländer (Praxistest 2025) und dem Thüringer BWI-Verhältnis. Wert gleich dem Thüringer BWI-Verhältnis (0,80); Spanne bis zum Faktor für Schleswig-Holstein (0,88). Bisheriger Ersatzwert Sachsen-Anhalt (0,84) jetzt Alternative. Die BWI-Verhältnisse vergleichen zwei Inventurperioden (2002–2012 und 2012–2022), die NW-FVA-Faktoren den BWI-Zuwachs mit dem Tafelzuwachs; die Größen sind nicht gleichartig."
+          "hinweis": "Faktor auf den laufenden Zuwachs der NW-FVA-Tafel. Eigene Herleitung (Status Schätzung), kein Thüringer Messwert: Wert und Spanne aus den NW-FVA-Klimafaktoren der Nachbarländer (Praxistest 2025) und dem Thüringer BWI-Verhältnis. Seit 23.12.2026 0,88 (vorher 0,80): oberer Rand der NW-FVA-Faktoren, weil der gemessene Zuwachs Thüringer Kiefern 2012–2022 die Tafel erreicht; Spanne 0,80 bis 1,0. Sachsen-Anhalt (0,84) steht als Alternative. Die BWI-Verhältnisse vergleichen zwei Inventurperioden (2002–2012 und 2012–2022), die NW-FVA-Faktoren den BWI-Zuwachs mit dem Tafelzuwachs; die Größen sind nicht gleichartig."
         },
         {
           "schluessel": "zuwachskorrektur_klima_eiche",
           "wert": 1.0,
-          "spanne": [0.68, 1.0],
+          "spanne": [0.77, 1.0],
           "einheit": "Faktor",
           "bezugsjahr": 2022,
           "kennzahl": "et-zuwachskorrektur-klima-th-ei",
@@ -470,7 +470,7 @@
           "status": "schaetzung",
           "guete": "C",
           "alternativen": ["et-zuwachsverhaeltnis-bwi-th-ei", "et-zuwachsverhaeltnis-bwi-he-ei", "et-bonitaet-2100-verschlechterung-anteil-st-ei"],
-          "hinweis": "Faktor auf den laufenden Zuwachs der NW-FVA-Tafel. Eigene Herleitung (Status Schätzung), kein Thüringer Messwert: Wert und Spanne aus den NW-FVA-Klimafaktoren der Nachbarländer (Praxistest 2025) und dem Thüringer BWI-Verhältnis. Widerspruch offen: Die NW-FVA sieht für Eiche keinen Klimaabschlag (Faktor 1,0), Projektionen für Sachsen-Anhalt sehen die Eiche als Gewinner; die BWI misst in Thüringen aber den stärksten relativen Zuwachsrückgang aller Baumarten (Verhältnis 0,68), in Hessen 0,82. Deshalb Spanne 0,68–1,0; Wert 1,0 folgt der NW-FVA. Für Szenarien die Untergrenze mitrechnen. Die BWI-Verhältnisse vergleichen zwei Inventurperioden (2002–2012 und 2012–2022), die NW-FVA-Faktoren den BWI-Zuwachs mit dem Tafelzuwachs; die Größen sind nicht gleichartig."
+          "hinweis": "Faktor auf den laufenden Zuwachs der NW-FVA-Tafel. Eigene Herleitung (Status Schätzung), kein Thüringer Messwert: Wert und Spanne aus den NW-FVA-Klimafaktoren der Nachbarländer (Praxistest 2025) und dem Thüringer BWI-Verhältnis. Die NW-FVA sieht für Eiche keinen Klimaabschlag (Faktor 1,0), Projektionen für Sachsen-Anhalt sehen die Eiche als Gewinner; die BWI misst in Thüringen aber den stärksten relativen Zuwachsrückgang aller Baumarten (Verhältnis 0,68), in Hessen 0,82. Dieses Verhältnis vergleicht zwei Perioden und taugt nicht als Faktor auf die Tafel; der gemessene Volumenzuwachs 2012–2022 liegt beim 0,95-Fachen der Tafel (0,75–1,14). Deshalb Spanne 0,77–1,0 (bis 23.12.2026 0,68–1,0); Wert 1,0 folgt der NW-FVA. Für Szenarien die Untergrenze mitrechnen. Die BWI-Verhältnisse vergleichen zwei Inventurperioden (2002–2012 und 2012–2022), die NW-FVA-Faktoren den BWI-Zuwachs mit dem Tafelzuwachs; die Größen sind nicht gleichartig."
         },
         {
           "schluessel": "zuwachskorrektur_klima_douglasie",

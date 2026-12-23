@@ -11,7 +11,8 @@ Stand: erste Fassung (Koeffizienten Stand 4, am 20.12.2026 mit dem berichtigten 
 | `index.js` | öffentliche Schnittstelle |
 | `koeffizienten.json` | alle Koeffizienten; erzeugt von `werkzeuge/kalibrierung/kalibriere_kern.py` (CC BY-SA 4.0, siehe unten) |
 | `arten.js` | Artengruppen, Zuordnungen ohne eigenen Literaturwert, Zugriff auf Kennzahlen |
-| `modell.js` | Gleichungen: Konkurrenz, Zuwachs, Höhe, Sterben, Formzahl, Licht |
+| `modell.js` | Gleichungen: Konkurrenz, Zuwachs, Höhe, Sterben, Licht |
+| `volumen.js` | Derbholzformzahl je Baumart (Gleichungen der NW-FVA) |
 | `verjuengung.js` | Verjüngungsschicht unter der Derbholzschwelle |
 | `verjuengungsraster.js` | Verjüngung am Ort in Lücken und auf Freiflächen, freiwillig (seit 23.12.2026) |
 | `schritt.js` | Jahresschritt |
@@ -165,7 +166,7 @@ Optionale Eingänge für das Betriebsmodul (ohne sie rechnet der Kern wie bisher
 
 `kenngroessen(bestand)` liefert je ha: Stammzahl N, Grundfläche G, Vorrat V (Derbholz mit Rinde), Dg, Oberhöhe (mittlere Höhe der 100 stärksten Stämme je ha), Werte je Art, Durchmesserverteilung (5-cm-Klassen), Schichtung (Ober-, Mittel-, Unterschicht nach ≥ 2/3, 1/3–2/3, < 1/3 der Oberhöhe, übliche Dreiteilung der IUFRO-Baumklassen), Zuwachs des letzten Jahres, Totholz und Verjüngung.
 
-Volumen je Stamm: `V = f·g·H` mit der Derbholzformzahl `f = b0 + b1/BHD + b2/H + b3·BHD/H`, angepasst an V/(G·Hg) der NW-FVA-Ertragstafeln (`volumen.<tafel>`); BHD und H werden auf den Dg- und Hg-Bereich der Tafeln begrenzt. Die BWI-Rohdaten enthalten keine Einzelbaumvolumen; ein Nachbau von BDAT ist nicht vorgesehen. `setzeVolumenmodell(funktion)` ersetzt die Formel durch ein anderes Volumenmodell gleicher Signatur, `setzeVolumenmodell()` stellt sie wieder her (Zusatzmodul Schaftform, siehe `simulation/ZUSATZMODULE.md`); der Kern ist nur mit der eigenen Formel eingestellt.
+Volumen je Stamm: `V = f·g·H` mit den Derbholzformzahlen der NW-FVA (`volumen.js`, `koeffizienten.json → volumen`): eigene Nachbildung der veröffentlichten Gleichungen aus den TreeGrOSS-Modelleinstellungen Nordwestdeutschland (S. Sprauer, J. Nagel, 19.12.2019, CC BY 4.0). Gegen die Volumen der BWI 2022 in Thüringen liegt der Vorrat bei Fichte −2,0, Kiefer +0,2, Buche +3,9, Eiche +5,8 % (Prüfbericht Abschnitt 24). Bis 23.12.2026 (Stand 6) galt eine eigene, an die Ertragstafeln angepasste Formel; sie steht als `volumen.tafelformzahl` noch in den Koeffizienten, nur für die Tafelprüfungen. `setzeVolumenmodell(funktion)` ersetzt die Formel durch ein anderes Volumenmodell gleicher Signatur, `setzeVolumenmodell()` stellt sie wieder her; das ist für Vergleichsläufe gedacht. Das Zusatzmodul Schaftform nutzt den Anschluss nicht mehr, es verteilt das Volumen des Kerns.
 
 ## Erzeuger
 
@@ -181,7 +182,7 @@ Die Lage der Bäume wird beim Erzeugen aus `zufall` gezogen und bleibt dann fest
 | Sterbe-Zusatz (nicht aktiv), Ansamung Buchen-Dauerwald, Prüfung von Sterben und Einwuchs | eigene Auswertung der Einzelbauminventuren der Biodiversitäts-Exploratorien (Hainich-Dün; Alb und Schorfheide nur zur Prüfung), Datensätze in `koeffizienten.json → exploratorien.zitate` |
 | Zuwachs-, Höhen-, Sterbe- und Einwuchskoeffizienten | eigene Kalibrierung an den BWI-Rohdaten (2002, 2012, 2017, 2022), Thüringen; Douglasie und Tanne mit den Nachbarländern, soweit geladen; Skript `werkzeuge/kalibrierung/kalibriere_kern.py`, Fehlermaße und Stichproben in `koeffizienten.json` |
 | Bonität (H100) | Oberhöhenfächer, angepasst an die Oberhöhenreihen der NW-FVA-Ertragstafeln 2024 (`et-*-oberhoehe`, `standort.oberhoehenfaecher`) |
-| Formzahl | Anpassung an `et-*-vorrat`, `-grundflaeche`, `-mittelhoehe`, `-dg` |
+| Formzahl | NW-FVA, TreeGrOSS-Modelleinstellungen (CC BY 4.0), Bergel 1973, 1974, 1987, Birke Gerold; Vergleich mit `nhv-bwi-volumen-th-*` und `et-*` |
 | maximale Grundfläche | `vm-gmax-*` |
 | Höchstalter | `vm-hoechstalter-modell-*` |
 | Totholzabbau | `vm-totholz-k-*`, `vm-totholz-k-frueh-*` |
@@ -196,14 +197,14 @@ Jede Literaturzahl steht mit Wert, Spanne, Einheit und Quelle in `koeffizienten.
 
 ## Kalibrierung
 
-`werkzeuge/kalibrierung/kalibriere_kern.py DATENORDNER [--exploratorien ORDNER]` (Python-Standardbibliothek). Die Rohdaten liegen nicht im Repository; Bezug siehe `werkzeuge/kalibrierung/LIESMICH.md`. Zwei Läufe mit denselben Daten ergeben dieselbe Datei. Ohne `--exploratorien` entsteht Stand 1, mit dem Argument Stand 2, mit `--exploratorien ORDNER --stand3` Stand 3 (`werkzeuge/kalibrierung/stand3.py`), mit zusätzlich `--stand4` Stand 4 (`werkzeuge/kalibrierung/stand4.py`), mit zusätzlich `--stand6` Stand 6 (die Datei im Repository; weiche Restlicht-Untergrenze, `werkzeuge/kalibrierung/stand6.py`, Prüfbericht Abschnitt 20). Mit zusätzlich `--stand5` entsteht Stand 5 (Licht ohne Restlicht-Untergrenze, `werkzeuge/kalibrierung/stand5.py`); der Versuch ist verworfen (Prüfbericht Abschnitt 17), die Option dient nur dem Nachrechnen.
+`werkzeuge/kalibrierung/kalibriere_kern.py DATENORDNER [--exploratorien ORDNER]` (Python-Standardbibliothek). Die Rohdaten liegen nicht im Repository; Bezug siehe `werkzeuge/kalibrierung/LIESMICH.md`. Zwei Läufe mit denselben Daten ergeben dieselbe Datei. Ohne `--exploratorien` entsteht Stand 1, mit dem Argument Stand 2, mit `--exploratorien ORDNER --stand3` Stand 3 (`werkzeuge/kalibrierung/stand3.py`), mit zusätzlich `--stand4` Stand 4 (`werkzeuge/kalibrierung/stand4.py`), mit zusätzlich `--stand6` die Datei im Repository (Stand 6, seit 23.12.2026 mit der Volumenfunktion der NW-FVA als Stand 7; weiche Restlicht-Untergrenze, `werkzeuge/kalibrierung/stand6.py`, Prüfbericht Abschnitt 20). Mit zusätzlich `--stand5` entsteht Stand 5 (Licht ohne Restlicht-Untergrenze, `werkzeuge/kalibrierung/stand5.py`); der Versuch ist verworfen (Prüfbericht Abschnitt 17), die Option dient nur dem Nachrechnen.
 
 - **Bonität** (Stand 2): H100 je Höhenmessbaum aus Höhe und Alter über den Oberhöhenfächer; Mittel über alle Höhenmessbäume der Oberschicht (BHD ab 0,8 · größter gemessener BHD der Art) und alle Inventuren; danach Regressionskalibrierung `E[S|W] = μ + λ·(W − μ)` mit einem λ je Trakteck aus Varianzkomponenten (Unterschied zweier Messbäume, Wiederholungsmessung desselben Baums). Stand 1: nur der stärkste gemessene Baum, ohne Korrektur.
 - **Zuwachs**: Grundflächenzuwachs der wiederholt gemessenen Bäume (2002–2012 und 2012–2022), Konkurrenz aus der Winkelzählprobe (Zählfaktor 4). Schätzung als Quasi-Poisson-Pseudo-Maximum-Likelihood mit log-Verknüpfung auf der Originalskala. Das macht eine Rücktransformation unnötig; die log-lineare Kleinstquadrate-Schätzung mit Duan-Faktor ist zum Vergleich mitgeschrieben und war in der Kreuzvalidierung um 3–6 % verzerrt. Geschätzt mit dem BHD in Periodenmitte, geprüft durch Jahresschritte über die ganze Periode. Formwahl über 10-fache Kreuzvalidierung nach Trakten; Standardfehler robust nach Trakt-Clustern.
 - **Höhe**: linearisierte Petterson-Form, Formen H0 bis H3 und Exponent p ∈ {2; 2,5; 3} durch Kreuzvalidierung nach Trakten; Vergleich mit der Höhenfunktion von Sharma (2019).
 - **Sterben**: Bäume, die 2012 lebten und 2022 als abgestorben vermerkt sind (genutzte Bäume zensiert mit halber Periode), komplementäres log-log-Modell mit Expositionszeit. Der Faktor für die Grundsterblichkeit ist die Rate 2012–2017 geteilt durch die Rate 2012–2022 an den Bäumen der Kohlenstoffinventur 2017; so fallen die Trocken- und Käferjahre 2018–2022 heraus. Schadereignisse kommen später getrennt aus Risikoraten dazu; sie sind hier nicht doppelt enthalten.
 - **Einwuchs**: neue Probebäume mit zurückgerechnetem Start-BHD unter 7 cm, je Traktecke als Stämme/ha/a. Quasi-Poisson-Modelle für G, Licht und kleine Bäume; die Artenmischung (α, Hintergrund) über einen EM-Schätzer.
-- **Volumen**: siehe Kenngrößen.
+- **Volumen**: wird nicht geschätzt, sondern übernommen (siehe Kenngrößen). Zuwachs, Höhe, Sterben und Einwuchs sind an Durchmesser, Grundfläche und Höhe eingestellt und hängen nicht am Volumen.
 - **Exploratorien** (Stand 2, `werkzeuge/kalibrierung/exploratorien.py`): Einzelbäume der 1. und 2. Inventur verknüpft; auf Flächen ohne Nutzung in der Periode gilt ein verschwundener Baum als tot (geprüft gegen die Flächenwerte des natürlichen Abgangs). Sterbe-Zusatz über dem BWI-Grundmodell als additives Risiko mit dem BWI-Hazard als festem Summanden (keine Doppelzählung), Formwahl nach der Log-Likelihood außerhalb der Stichprobe (Flächengruppen). Einwuchs je Fläche als Quasi-Poisson-Modell nach G, Nutzung und kleinen Bäumen.
 
 ## Sukzessionsbestand (sukzession.js, Verzahnung 22.12.2026)
@@ -248,7 +249,7 @@ keine Kennzahl sie in Stückzahlen übersetzt. Im Prüflauf: 0 Bäume am Start, 
 6. Maximale Grundfläche: Tanne wie Fichte, Lärche wie Kiefer, ALH wie Buche, ALN wie Eiche; zwischen 20 und 30 m Oberhöhe linear, außerhalb festgehalten.
 7. Totholzabbau: Lärche wie Kiefer, Douglasie und Tanne wie Fichte, ALH wie Ahorn, ALN wie Birke (beide frühe Phase); Abbau exponentiell.
 8. Höchstalter: Tanne wie Buche (300 Jahre), ALH wie Esche, ALN wie Moorbirke.
-9. Ertragstafel-Zuordnung (Bonität, Formzahl, Zielstärke): Tanne wie Fichte, Lärche wie Kiefer, ALH wie Buche, ALN wie Kiefer.
+9. Ertragstafel-Zuordnung (Bonität, Zielstärke): Tanne wie Fichte, Lärche wie Kiefer, ALH wie Buche, ALN wie Kiefer. Volumenfunktion: Tanne wie Fichte, ALH wie Buche, ALN wie Birke (`sa-volumen-zuordnung`, `sa-volumen-hoehengrenze`).
 10. Zuwachs und Höhe: Arten ohne eigene Gleichung nutzen die Fichte.
 11. Hochdurchforstung: Standardstärke 0,2 der Grundfläche, angelehnt an die höchste Absenkung des Bestockungsgrads je Eingriff (`et-bestockungsgrad-absenkung-max-hf2`).
 12. Einwachsende Bäume haben 7,0 cm BHD.

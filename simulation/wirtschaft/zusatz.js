@@ -6,7 +6,7 @@
 // Ordner oder ist das Modul nicht eingeschaltet, rechnet der eigene Weg.
 //
 //   const zusatz = await ladeZusatzmodule();                         // was vorhanden ist
-//   aktiviereZusatzmodule({ zahlen, kern }, zusatz);                 // einschalten, Volumen im Kern gleich mit
+//   aktiviereZusatzmodule({ zahlen, kern }, zusatz);                 // einschalten; das Volumen bleibt das des Kerns
 //   aktiviereZusatzmodule({ zahlen, kern });                         // alles wieder aus
 
 /** Aufgabe → Datei des Zusatzmoduls. */
@@ -37,12 +37,13 @@ export async function ladeZusatzmodule(aufgaben = Object.keys(ZUSATZMODULE)) {
 }
 
 /**
- * Schaltet Zusatzmodule ein (oder ohne Angabe alle aus): im Zahlenzugriff und, für die Schaftform, auch das Volumen im
- * Simulationskern. Beides gehört zusammen, sonst gäbe es zwei verschiedene Volumen.
+ * Schaltet Zusatzmodule ein (oder ohne Angabe alle aus). Die Schaftform verteilt nur das Volumen des Kerns auf den Stamm
+ * (schaftFuer); es bleibt bei der Volumenfunktion des Kerns. Seit 23.12.2026: Bis dahin ersetzte das Modul auch das
+ * Volumen im Kern. Wird der Kern übergeben, stellt der Aufruf dort die eigene Volumenfunktion her.
  * @param {{ zahlen: object, kern?: { setzeVolumenmodell: Function } }} ziel
  * @param {object} [zusatz] Ergebnis von ladeZusatzmodule() oder ein Teil davon
  */
 export function aktiviereZusatzmodule({ zahlen, kern = null }, zusatz = {}) {
   zahlen.setzeZusatz(zusatz);
-  if (kern) kern.setzeVolumenmodell(zusatz.schaftform ? zusatz.schaftform.derbholzvolumen : null);
+  if (kern) kern.setzeVolumenmodell(null);
 }

@@ -124,6 +124,22 @@ test('Formzahl plausibel im Gültigkeitsbereich der Tafeln', () => {
   assert.equal(S.volumen('buche', 6.9, 8), 0); // unter der Derbholzschwelle
 });
 
+test('Volumen: nie negativ, wächst mit BHD und Höhe, auch bei dünnen und niedrigen Bäumen', () => {
+  for (const art of ARTEN) {
+    for (const h of [2, 5, 8, 12, 20, 30, 40]) {
+      let vorher = -1e-9;
+      for (let d = 7; d <= 100; d += 1) {
+        const v = S.volumen(art, d, h);
+        assert.ok(v >= 0 && v >= vorher, `${art} d=${d} h=${h}: ${v} nach ${vorher}`);
+        vorher = v;
+      }
+    }
+    for (const d of [10, 30, 60]) {
+      for (let h = 3; h <= 45; h += 1) assert.ok(S.volumen(art, d, h) >= S.volumen(art, d, h - 1), `${art} d=${d} h=${h}`);
+    }
+  }
+});
+
 test('Maximale Grundfläche und Zielstärke aus den Kennzahlen', () => {
   assert.equal(gmax('buche', 30), 42.7);
   assert.equal(gmax('buche', 20), 39.4);

@@ -46,12 +46,38 @@ export const TAFELN = [
 ];
 
 /**
+ * Verhältnis der Volumenfunktion des Kerns zum Vorrat der Tafel im Alter a: Bestand mit Stammzahl, Durchmessern und Höhen
+ * der Tafel, sein Vorrat je Grundfläche durch den der Tafel. Das Wachstum des Modells geht nicht ein.
+ */
+export function volumenverhaeltnis({ art, t, h, h100 }, a) {
+  const g = (x) => reihe(`et-${t}-${h}-${x}`).get(a);
+  const b = S.ausErtragstafel({
+    art, flaeche: 1, alter: a, jahr: a, N: g('stammzahl'), dg: g('dg'), dweise: g('dweise'),
+    oberhoehe: g('oberhoehe'), mittelhoehe: g('mittelhoehe'), standort: { bonitaet: h100, ansamung: 0 }, zufall: S.erzeugeZufall(1),
+  });
+  const k = S.kenngroessen(b);
+  return (k.V / k.G) / (g('vorrat') / g('grundflaeche'));
+}
+
+/**
+ * Stammvolumen im Maß der Ertragstafel (Anpassung an Vorrat, Grundfläche und Höhe der Tafeln, koeffizienten.json →
+ * volumen.tafelformzahl). Nur für die Auslese der Durchforstung: Die Tafel nennt das mittlere Volumen der entnommenen
+ * Stämme in ihrem Maß. So bleiben Grundfläche und Höhe des Laufs von der Volumenfunktion des Kerns unabhängig.
+ */
+function tafelvolumen(t, d, h) {
+  const { b, gueltigkeit: { dg_cm: [d0, d1], hg_m: [h0, h1] } } = S.KOEFFIZIENTEN.volumen.tafelformzahl[t];
+  const dd = Math.min(Math.max(d, d0), d1);
+  const hh = Math.min(Math.max(h, h0), h1);
+  return (b[0] + b[1] / dd + b[2] / hh + (b[3] * dd) / hh) * S.kreisflaeche(d) * h;
+}
+
+/**
  * Lauf eines gleichaltrigen Reinbestands mit tafelkonformer Durchforstung.
  * Start im ersten Tafelalter mit Dg ≥ 15 cm (Tafelwerte gelten für Derbholzstämme ab 7 cm; bei
  * kleinerem Dg schneidet die Kluppschwelle die Verteilung stark ab). Alle 5 Jahre wird auf die
  * Tafelstammzahl des verbleibenden Bestands durchforstet; entnommen wird die zusammenhängende
  * BHD-Gruppe, deren mittleres Stammvolumen dem der Tafelentnahme (aus-vorrat/aus-stammzahl) am
- * nächsten kommt. Die Modellmortalität zählt auf die Stammzahlabsenkung an. Kein Einwuchs
+ * nächsten kommt (Stammvolumen im Maß der Tafel, tafelvolumen). Die Modellmortalität zählt auf die Stammzahlabsenkung an. Kein Einwuchs
  * (die Tafeln enthalten keinen).
  */
 export function tafelLauf({ art, t, h, h100 }, { jahre = 100, flaeche = 1, startwert = 1, zuwachsniveau = '2002-2012' } = {}) {
@@ -85,7 +111,7 @@ export function tafelLauf({ art, t, h, h100 }, { jahre = 100, flaeche = 1, start
     if (weg > 0) {
       const vZiel = ausN.get(a) > 0 ? ausV.get(a) / ausN.get(a) : 0;
       const s = [...b.baeume].sort((x, y) => x.bhd - y.bhd || x.id - y.id);
-      const vol = s.map((x) => S.volumen(x.art, x.bhd, x.hoehe));
+      const vol = s.map((x) => tafelvolumen(t, x.bhd, x.hoehe));
       const pre = [0];
       for (const v of vol) pre.push(pre[pre.length - 1] + v);
       let best = 0;

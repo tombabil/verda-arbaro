@@ -1822,3 +1822,100 @@ Reine Zeit der Verjüngung am Ort je Spieljahr, Prüfbetrieb wie in 22.5, fünf 
 ### 23.5 Tests
 
 Kern 104 Prüfungen, 104 bestanden (neu 2 in `verjuengungsraster.test.js`; die Prüfung der Lücke von 0,1 ha enthält jetzt die Werte der Inventur).
+
+## 24. Stand 7: Volumenfunktion der NW-FVA (2026-12-23)
+
+### 24.1 Was sich ändert
+
+Das Derbholzvolumen kommt aus den Formzahlgleichungen der NW-FVA (TreeGrOSS-Modelleinstellungen Nordwestdeutschland, S. Sprauer und J. Nagel, 19.12.2019, CC BY 4.0), eigene Nachbildung in `volumen.js`. Bis Stand 6 galt eine an die Ertragstafeln angepasste Gleichung; ihre Kieferntafel stand auch für Lärche und übriges Laubholz kurzer Lebensdauer.
+
+- Nur das Volumen ändert sich. Zuwachs, Höhe, Sterben, Einwuchs und Verjüngung sind an Durchmesser, Grundfläche und Höhe eingestellt; die Koeffizienten sind Zahl für Zahl gleich. In `koeffizienten.json` weichen nur der Block `volumen`, die Prüfwerte (neu mit Volumen), die Namensnennung und das Datum ab.
+- Mittelbar wirkt das Volumen, wo in m³ gerechnet wird: Vorrat, Zuwachs, Totholz, Auswahl der Durchforstung nach Volumen, Hiebsmengen, Erlöse.
+- Zuordnung und untere Höhengrenze: `sa-volumen-zuordnung`, `sa-volumen-hoehengrenze`.
+- Spielstände bleiben lesbar, das Format ist gleich. Der Vorrat springt beim Laden, je nach Baumarten und Stärke.
+
+### 24.2 Gegen die Volumen der Bundeswaldinventur
+
+Eigene Auswertung der Probebäume in Thüringen 2022 mit ihren Höhen. Abweichung der Vorratssumme in Prozent, Stand 6 → Stand 7, nach BHD in cm (Klassen unter 20 Bäumen ausgelassen):
+
+| Art | Bäume | 7–20 | 20–30 | 30–40 | 40–50 | 50–60 | ab 60 | alle |
+|---|---|---|---|---|---|---|---|---|
+| Fichte | 6836 | −6,7 → −3,3 | −5,8 → −1,5 | −4,0 → −1,8 | −3,7 → −2,0 | −0,9 → −2,2 | +3,8 → −2,2 | −3,5 → −2,0 |
+| Kiefer | 2881 | −6,4 → +1,1 | −5,0 → −0,3 | +4,2 → −0,2 | +14,2 → +0,5 | +17,3 → +1,5 | +10,8 → +2,8 | +4,0 → +0,2 |
+| Buche | 3880 | +6,4 → +9,0 | +6,4 → +8,1 | +5,7 → +6,0 | +5,6 → +3,8 | +6,5 → +2,1 | +5,1 → −0,2 | +5,8 → +3,9 |
+| Eiche | 1298 | +4,6 → +7,2 | +7,0 → +9,8 | +6,1 → +7,8 | +2,4 → +6,3 | −0,9 → +4,8 | −6,6 → +1,2 | +1,5 → +5,8 |
+| Douglasie | 105 | – | −0,6 → +1,6 | −0,5 → +0,5 | – | – | – | −1,1 → +0,8 |
+| Lärche | 556 | −3,9 → +2,7 | −11,6 → −1,5 | −1,9 → −1,5 | +11,7 → −0,7 | +10,9 → +0,6 | +16,2 → +2,6 | +3,0 → −0,4 |
+| Tanne | 22 | – | – | – | – | – | – | −8,5 → −13,3 |
+| ALH | 1542 | +0,4 → +9,3 | +0,3 → +8,4 | +2,8 → +6,7 | +4,1 → +4,6 | +6,0 → +2,9 | +5,8 → +0,9 | +2,9 → +6,0 |
+| ALN | 869 | +11,2 → −2,0 | +7,8 → +1,2 | +13,6 → +2,3 | +30,6 → −1,9 | +34,4 → +1,0 | +22,3 → +5,3 | +14,9 → +0,6 |
+
+- Der große Fehler der Kiefer ab 40 cm (+11 bis +17 %) und des übrigen Laubholzes ab 40 cm (+22 bis +34 %) ist weg, ebenso die Unterschätzung schwacher und mittlerer Fichten.
+- Schlechter als vorher: Eiche insgesamt (+1,5 → +5,8 %), Edellaubholz unter 40 cm, Tanne (nur 22 Bäume). Bei der Eiche hob sich vorher ein Plus bei schwachen gegen ein Minus bei starken Bäumen auf.
+- Das BWI-Volumen ist selbst gerechnet (BDat 3.0 mit oberem Durchmesser), kein gemessener Prüfstein.
+- `bwi.test.js` prüft die Klassenmittel `nhv-bwi-volumen-th-*` mit der Höhenkurve des Kerns auf ± 20 %.
+
+### 24.3 Gegen die Ertragstafeln
+
+**Volumenfunktion allein.** Bestand mit Stammzahl, Durchmessern und Höhen der Tafel, sein Vorrat gegen den der Tafel (ab Dg 15 cm; neue Prüfung, Soll im Mittel ± 4 %, einzeln ± 9 %): Buche +0,9 % (−1,2 bis +7,9), Fichte +1,9 (−1,8 bis +3,7), Eiche +0,7 (−2,7 bis +4,6), Kiefer +1,4 (−4,4 bis +4,7), Douglasie +0,1 (−2,3 bis +2,2). Stand 6 lag bei der Kiefer im Mittel bei +6, bei der Buche bei +4 %.
+
+**Läufe der Ertragsklasse I.** Kleinste und größte Abweichung je Fünfjahreszeile in Prozent. Oberhöhe und Grundfläche sind gleich geblieben.
+
+| Art | V Stand 6 | V Stand 7 | Grenze alt → neu | iv Stand 6 | iv Stand 7 | Grenze alt → neu |
+|---|---|---|---|---|---|---|
+| Buche | −54,2 bis −2,3 | −57,1 bis −4,4 | [−55; 0] → [−59; 0] | −36,6 bis −20,2 | −39,1 bis −23,7 | [−38; −13] → [−41; −13] |
+| Fichte | −14,9 bis +6,1 | −10,3 bis +8,0 | [−20; 10] → [−15; 10] | −27,5 bis +27,7 | −18,5 bis +21,0 | [−32; 32] → [−22; 24] |
+| Eiche | −4,4 bis −1,2 | −4,3 bis +0,6 | [−15; 0] → [−15; 1] | −8,6 bis +0,2 | −9,1 bis −1,0 | [−16; 1] → [−16; 0] |
+| Kiefer | −27,8 bis −5,5 | −26,3 bis −9,9 | [−35; 0] → [−30; 0] | −34,2 bis −15,5 | −26,8 bis +8,9 | [−38; −8] → [−30; 11] |
+| Douglasie | −12,7 bis +28,5 | −11,3 bis +21,0 | [−19; 32] → [−15; 24] | −14,3 bis +33,9 | −15,6 bis +22,7 | [−20; 36] → [−20; 26] |
+
+- Ohne neue Grenzen wären vier Prüfungen gerissen: Buche V um 2,1 und iv um 1,1 Prozentpunkte, Eiche V um 0,6, Kiefer iv im höheren Alter um bis zu 17. Die Grenzen sind neu gefasst, nicht das Wachstum: Grundfläche und Höhe, an denen es hängt, stimmen wie zuvor. Bei Buche und Kiefer sind sie teils weiter, bei Fichte und Douglasie enger als vorher.
+- Buche: Das Modell bleibt um 2 bis 5 Punkte weiter unter der Tafel. Die alte Gleichung überschätzte das Buchenvolumen und verdeckte einen Teil des Rückstands in der Grundfläche.
+- Kiefer: Der laufende Zuwachs steigt gegen die Tafel mit dem Alter von −25 auf +9 %. Die alte Gleichung ließ das Volumen einer Kiefer mit der Höhe nicht wachsen (0,3 m mehr Höhe: −0,1 %, jetzt +1 %) und unterschlug damit den Höhenzuwachs.
+- Die Auslese der Durchforstung in diesen Läufen rechnet mit dem Volumenmaß der Tafel (`volumen.tafelformzahl`, die Anpassung aus Stand 6), weil die Tafel das Volumen der entnommenen Stämme in ihrem Maß nennt. Nur so bleiben Grundfläche und Höhe vergleichbar. Mit der neuen Funktion für die Auslese fiele die Buche auf −63 % beim Vorrat und der laufende Zuwachs auf −40 %.
+- V und iv stehen gegen die gedruckten Tafelwerte. Eine Umrechnung der Sollwerte mit dem Verhältnis Funktion zu Tafel wurde versucht und verworfen: Das Verhältnis springt bei der Buche im letzten Tafelabschnitt um 8 Punkte, und der daraus gebildete Zuwachs schwankt zwischen −66 und +118 %. Der Unterschied der Funktionen steht deshalb als eigene Prüfung oben.
+
+**Alle Ertragsklassen**, mittlere Abweichung über den Lauf in Prozent, Stand 6 → Stand 7:
+
+| Art | H100 (m) | V | iv |
+|---|---|---|---|
+| Buche | 24,5 | −15 → −15 | −17 → −20 |
+| Buche | 28,5 | −26 → −28 | −25 → −29 |
+| Buche | 32,5 | −33 → −36 | −30 → −34 |
+| Buche | 36,5 | −31 → −36 | −31 → −35 |
+| Buche | 40,5 | −29 → −35 | −30 → −35 |
+| Fichte | 27,0 | +13 → +20 | +15 → +22 |
+| Fichte | 31,0 | +4 → +9 | +8 → +13 |
+| Fichte | 35,0 | −6 → −2 | +1 → +5 |
+| Fichte | 39,0 | −12 → −8 | −3 → +1 |
+| Fichte | 43,0 | −18 → −14 | −13 → −8 |
+| Eiche | 21,0 | −18 → −11 | −15 → −9 |
+| Eiche | 24,0 | −7 → −3 | −8 → −5 |
+| Eiche | 27,0 | −3 → −3 | −2 → −4 |
+| Eiche | 30,0 | +4 → +1 | +6 → +1 |
+| Eiche | 33,0 | +17 → +11 | +16 → +8 |
+| Kiefer | 21,0 | +10 → −4 | −10 → −16 |
+| Kiefer | 25,0 | −8 → −15 | −19 → −19 |
+| Kiefer | 29,0 | −24 → −21 | −25 → −14 |
+| Kiefer | 33,0 | −30 → −21 | −14 → −2 |
+| Kiefer | 37,0 | −35 → −21 | −15 → −1 |
+| Douglasie | 35,0 | +14 → +14 | +19 → +13 |
+| Douglasie | 40,0 | +10 → +6 | +16 → +8 |
+| Douglasie | 45,0 | +11 → +6 | +17 → +10 |
+| Douglasie | 50,0 | −6 → −11 | +7 → +1 |
+
+### 24.4 Dauerwald
+
+Hainich: Zuwachs 7,97 → 7,49 m³/ha/a, jetzt in der Spanne 6,7–7,7; Vorrat 295 → 324 wird 293 → 315 m³/ha in 50 Jahren (+10 → +8 %). Nutzung 6,9 → 6,6 m³/ha/a.
+
+Keula: Start 293 → 297 m³/ha (Soll 296). Ohne Nutzung nach 45 Jahren 595 → 566 m³/ha (Soll 775) und 600 → 589 Bäume je ha (232), Einwuchs in den ersten fünf Jahren 13,6 → 12,6. Mit Plenternutzung nach 54 Jahren 358 → 346 m³/ha (377) und 412 → 409 Bäume je ha (262). Der Vorrat liegt also weiter unter den Messwerten als vorher.
+
+Die Stammzahlen von Keula ändern sich mit, weil der Test den Startbestand so rekonstruiert, dass er 296 m³/ha hat; mit anderem Volumen ist das eine andere Durchmesserverteilung.
+
+### 24.5 Wiederholbarkeit
+
+Der Kalibrierlauf mit dem alten Skript ergibt `koeffizienten.json` von Stand 6 Byte für Byte. Der Lauf mit dem neuen Skript (`--stand3 --stand4 --stand6 --datum 2026-12-23`) ergibt die Datei im Repository.
+
+### 24.6 Tests
+
+Kern 111 Prüfungen, 111 bestanden (neu: fünf zur Volumenfunktion gegen die Tafel, eine gegen die BWI-Klassenmittel, eine zu Vorzeichen und Monotonie; die Prüfwerte enthalten das Volumen).

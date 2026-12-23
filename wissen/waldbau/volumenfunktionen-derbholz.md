@@ -32,7 +32,7 @@ Wie viel Holz in einem Baum steckt, wird aus Durchmesser in Brusthöhe (BHD) und
 
 ### Freie Funktionen gegen BWI-Volumen, Thüringen 2022
 
-Eigene Rechnung mit 15.754 Probebäumen ab 10 cm BHD. Abweichung der Vorratssumme in Prozent. „Simulationskern“ ist die Formzahlgleichung des Projekts, die an die Tafeln angepasst ist [thuenen-2026-bwi-rohdaten-api].
+Eigene Rechnung mit 15.754 Probebäumen ab 10 cm BHD. Abweichung der Vorratssumme in Prozent. „Simulationskern“ ist die frühere Formzahlgleichung des Projekts, die an die Tafeln angepasst war (bis 23.12.2026) [thuenen-2026-bwi-rohdaten-api].
 
 | Baumart | Bäume | TreeGrOSS-Funktion | TapeS nur mit BHD und Höhe | Simulationskern |
 |---|---|---|---|---|
@@ -45,7 +45,7 @@ Eigene Rechnung mit 15.754 Probebäumen ab 10 cm BHD. Abweichung der Vorratssumm
 | Birke | 429 | +4,8 | +20,9 | +11,1 |
 | Erle | 73 | −0,4 | +8,6 | +6,2 |
 
-- Der Kern liegt bei starken Kiefern zu hoch: +8,0 % bei 30–50 cm und +16,2 % ab 50 cm. Bei der Lärche, die mit der Kieferngleichung rechnet, sind es +4,8 und +13,2 %, bei der Birke ebenso +17,6 und +47,2 % (nur 12 Bäume ab 50 cm).
+- Der frühere Kern lag bei starken Kiefern zu hoch: +8,0 % bei 30–50 cm und +16,2 % ab 50 cm. Bei der Lärche, die mit der Kieferngleichung rechnete, waren es +4,8 und +13,2 %, bei der Birke ebenso +17,6 und +47,2 % (nur 12 Bäume ab 50 cm).
 - TapeS liegt mit dem oberen Durchmesser der BWI viel näher am BWI-Volumen. In einer Stichprobe von 80 Bäumen je Art sinkt die Abweichung im Mittel bei Fichte von +4,7 auf +0,3 %, bei Buche von +5,2 auf −0,2 % und bei Birke von +21,0 auf +4,4 %. Der Unterschied kommt also vor allem aus der angenommenen Stammform, nicht aus der Schaftkurve.
 
 ### Dieselben Funktionen gegen die Ertragstafeln
@@ -73,7 +73,7 @@ Wer Vorräte aus zwei Quellen vergleicht, etwa Forsteinrichtung und Ertragstafel
 
 ## Bedeutung für die Simulation
 
-Für eine Neueinstellung des Kerns auf eine andere Volumenfunktion braucht es:
+Seit 23.12.2026 rechnet der Simulationskern mit den TreeGrOSS-Funktionen; übriges Laubholz langer Lebensdauer rechnet mit der Buche, kurzer Lebensdauer mit der Birke, die Tanne mit der Fichte. Für eine Umstellung auf eine andere Volumenfunktion braucht es:
 
 1. Tafelwerte `et-*` für Stammzahl, Grundfläche, mittleren Durchmesser, Mittelhöhe und Vorrat. Grundfläche, Durchmesser und Höhe bleiben von der Volumenfunktion unberührt; an ihnen sollte das Wachstum eingestellt werden.
 2. Für Vorrat und Volumenzuwachs einen neuen Sollwert: Tafelvorrat mal dem Verhältnis der neuen Funktion zur Tafelfunktion. Sonst gleicht das Wachstum einen reinen Umrechnungsunterschied aus.

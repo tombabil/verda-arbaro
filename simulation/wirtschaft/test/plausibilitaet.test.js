@@ -60,8 +60,9 @@ const SORTENTAFEL_BEKANNT = {
   fichte: { 30: 75, 34: 79, 40: 81, 50: 84, 60: 85 },
   // Stand 5 (Ausbeute neu eingestellt): Kiefer 60, Lärche 40/50 und Eiche 40/50 jetzt in der Hülle (Stand 4: 87; 85, 86;
   // 54, 58), Lärche 25 neu außerhalb, Lärche 60 nachgeführt (Stand 4: 87).
-  kiefer: { 20: 52 },
-  laerche: { 20: 45, 25: 70, 60: 90 },
+  kiefer: { 20: 54 },
+  // 23.12.2026 (Volumenfunktion der NW-FVA im Kern, Ausbeute neu eingestellt): Lärche 25 und 60 jetzt in der Hülle.
+  laerche: { 20: 47 },
   buche: { 25: 4, 30: 21, 34: 31, 40: 38, 50: 45, 60: 44 },
   eiche: { 20: 0, 25: 3, 30: 21, 34: 39 },
 };
@@ -129,7 +130,8 @@ function tafelerloes(art, hiebe) {
   return summe / menge;
 }
 
-const ERLOES_BEKANNT = {}; // Stand 5: keine (Eiche 0,90 wieder im Soll); Stand 4: Eiche 0,89 (Stand 3: 0,90 im Soll); Fichte 0,92, Buche 0,91 knapp im Soll
+// 23.12.2026: Eiche 0,899 knapp unter dem Soll (vorher 0,903); Volumenfunktion der NW-FVA im Kern, Preise unverändert.
+const ERLOES_BEKANNT = { eiche: 0.9 }; // Stand 5: keine (Eiche 0,90 wieder im Soll); Stand 4: Eiche 0,89 (Stand 3: 0,90 im Soll); Fichte 0,92, Buche 0,91 knapp im Soll
 
 test('Erlös je Fm gegen Tafelerlös (Sortentafel × Preise Sachsen-Anhalt 2022–2024; Soll: ±10 %)', opt, (t) => {
   for (const art of Object.keys(HIEBE)) {

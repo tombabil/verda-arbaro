@@ -215,5 +215,18 @@
   "begruendung": "Ein Loch im Bestand und ein schmaler Streifen zwischen Nachbarn bekommen ihr Licht vom wirklichen Rand; der Bestand für sich allein gerechnet stünde im vollen Licht. Ein 30 m hoher Kronenrand in 100 m Entfernung verdeckt noch 8 % der Himmelssicht seiner Richtung (1/(1 + 0,3²) = 0,92), der Fehler durch das Abschneiden bleibt darunter. Offenes Land wirft keinen Schatten, deshalb gilt auch der Kartenrand als offen; dort schon lichte Zellen gelten beim Anlegen als alt und lösen nichts aus. Der Stand vor dem Durchgang macht das Ergebnis unabhängig von der Reihenfolge der Bestände. Die geschlossenen Randzellen eines geräumten Lochs tragen keine eigenen Bäume; ihr Schirm ist der des Nachbarn, dessen Dichte vor der Öffnung dieselbe war.",
   "ersetzen_durch": "Belaubung und Hangneigung am Bestandesrand, sobald das Geländemodul angeschlossen ist.",
   "status": "spielannahme"
+ },
+ {
+  "id": "sa-volumen-zuordnung",
+  "regel": "Volumenfunktion je Artengruppe (koeffizienten.json, volumen.zuordnung): Tanne rechnet mit der Fichte, übriges Laubholz langer Lebensdauer (alh) mit der Buche, kurzer Lebensdauer (aln) mit der Birke; alle übrigen Arten mit der eigenen Gleichung.",
+  "begruendung": "Gegen die Volumen der BWI 2022 in Thüringen liegt für alh die Buchengleichung bei +6 %, die Eichengleichung bei +11 %; für aln die Birke bei +1 %, Erle bei +8 %, Pappel bei −6 %. Für die Tanne enthält die Quelle nur die Küstentanne (−26 %); die Fichte liegt bei −13 %, beides an nur 22 Bäumen.",
+  "ersetzen_durch": "Eigene Gleichung für Weißtanne und Edellaubholz, sobald eine frei lizenzierte vorliegt.",
+  "status": "spielannahme"
+ },
+ {
+  "id": "sa-volumen-hoehengrenze",
+  "regel": "Die Formzahl rechnet mit mindestens der kleinsten Mittelhöhe der Ertragstafel der Art (koeffizienten.json, volumen.hoehe_min_m, 6 bis 10 m) und ist nie negativ. Das Volumen selbst nimmt die wirkliche Höhe. Nach oben gibt es keine Grenze.",
+  "begruendung": "Die Gleichungen für Eiche und Douglasie werden bei Bäumen von 7 cm BHD und 5 m Höhe negativ; dort sind sie nicht gemeint. Die kleinste Mittelhöhe der Tafeln ist der unterste Bereich, für den ein Vergleich vorliegt. Das betroffene Volumen ist winzig.",
+  "status": "spielannahme"
  }
 ]

@@ -47,7 +47,7 @@ Das zweite wertet aus (nur Standardbibliothek, deterministisch; `--kreise ORDNER
 python3 kalibriere_kern.py DATENORDNER [--exploratorien ORDNER [--stand3 [--stand4 [--stand5]]]] [--aus DATEI] [--datum JJJJ-MM-TT]
 ```
 
-Ohne `--exploratorien` entsteht Stand 1 (byte-gleich mit dem früheren Stand). Mit dem Argument entsteht Stand 2, die Datei im Repository: Bonität aus mehreren Höhenmessbäumen mit Regressionskalibrierung, Sterbe- und Einwuchsauswertung der Biodiversitäts-Exploratorien, Diagnosen. `ORDNER` enthält die BExIS-Datensätze 31718, 21426, 31487, 22846, 23368 und 32375, entweder als heruntergeladene ZIP-Dateien oder entpackt (`BExIS_<Kennung>_*_data.csv` und `_metadata.txt`, auch in Unterordnern). Das Skript liest sie nur. Die Datensätze stehen unter CC BY 4.0; ihre Datenvereinbarung (Zitat der Datensätze, Dank) gilt auch für die abgeleiteten Werte. Bezug und Bedingungen: `quellen/schall-2025-exploratorien-waldinventuren.md`. Ein Lauf mit Stand 2 dauert etwa sechs Minuten.
+Ohne `--exploratorien` entsteht Stand 1. Seit 23.12.2026 trägt jeder Stand die Volumenfunktion der NW-FVA; gegenüber früheren Läufen ändern sich nur der Block `volumen`, die Prüfwerte und die Namensnennung. Mit dem Argument entsteht Stand 2, die Datei im Repository: Bonität aus mehreren Höhenmessbäumen mit Regressionskalibrierung, Sterbe- und Einwuchsauswertung der Biodiversitäts-Exploratorien, Diagnosen. `ORDNER` enthält die BExIS-Datensätze 31718, 21426, 31487, 22846, 23368 und 32375, entweder als heruntergeladene ZIP-Dateien oder entpackt (`BExIS_<Kennung>_*_data.csv` und `_metadata.txt`, auch in Unterordnern). Das Skript liest sie nur. Die Datensätze stehen unter CC BY 4.0; ihre Datenvereinbarung (Zitat der Datensätze, Dank) gilt auch für die abgeleiteten Werte. Bezug und Bedingungen: `quellen/schall-2025-exploratorien-waldinventuren.md`. Ein Lauf mit Stand 2 dauert etwa sechs Minuten.
 
 Mit `--exploratorien ORDNER --stand3` entsteht Stand 3, die Datei im Repository (`stand3.py`, setzt auf Stand 2 auf; Stand 1 und 2 bleiben unverändert erzeugbar): Verjüngungsschicht in wirklichen Pflanzen je ha (Restlicht-Untergrenze, Höhenzuwachsfaktor über 3 m, Ansamung für Buchen-Dauerwald und BWI, Selbstausdünnung), Lichtkoeffizienten je Art, Wachstumsminderung unterdrückter Bäume, stetiges Dichtesterben, Alterssterben dicker Buchen, Höhenzuwachskorrektur aus BWI-Höhenpaaren (nicht aktiv). Etwa sieben Minuten.
 
@@ -70,7 +70,7 @@ Was das Skript schätzt (Einzelheiten in `simulation/kern/README.md` und `simula
 3. Höhenkurven je Art (Petterson-Form) mit Vergleich zur Höhenfunktion von Sharma (2019).
 4. Grundsterblichkeit 2012–2022 (Absterben getrennt von Nutzung) mit dem Faktor, der die Kalamitätsjahre 2018–2022 über die Kohlenstoffinventur 2017 herausrechnet.
 5. Einwuchs je Traktecke und Jahr in Abhängigkeit von Grundfläche und Licht, Artenmischung des Einwuchses, Ansamung der Verjüngungsschicht.
-6. Derbholzformzahl aus den Ertragstafeln.
+6. Volumen: Die Derbholzformzahlen der NW-FVA (TreeGrOSS, veröffentlichte Gleichungen, CC BY 4.0) werden übernommen, nicht geschätzt; dazu untere Höhengrenze, Vergleich mit den Tafeln am Mittelstamm und die Tafelformzahl (nur für die Tafelprüfungen des Kerns).
 7. Nur Stand 2 (`exploratorien.py`): Verknüpfung der Einzelbäume über die Inventuren, Prüfung gegen die Flächenwerte, zusätzliches Konkurrenzsterben über dem BWI-Modell, Einwuchs je Fläche, Ansamung für buchendominierte Bestände, Vergleich BAL gegen Hegyi-Index; dazu im Hauptskript Varianzkomponenten der Bonität, Standortdiagnose (Instrument Wuchsbezirk, Alter, Neigung), BWI-Zuwachs gegen Tafel je Bonitäts- und Altersklasse und Höhenzuwachs der wiederholt gemessenen Bäume.
 
 Zwei Läufe mit denselben Daten ergeben eine byte-gleiche Datei. Ein Lauf dauert einige Minuten.
@@ -80,6 +80,14 @@ Grenzen zusätzlich zu den oben genannten:
 - Die Standardfehler des Skripts `kalibriere_kern.py` sind robust nach Trakten; die Hinweise oben zur Unabhängigkeit gelten nur für `bwi_zuwachs.py`.
 - Das Skript nutzt die Schicksalskennziffern 0/1 (lebend), 2/3/12 (genutzt) und 4/5 (abgestorben); die übrigen bleiben zu Recht außen vor. Nach der Schlüsseltabelle `lookup_tree_status` sind 6, 8, 10 und 1111 keine Abgänge (Bedeutung im Steckbrief `thuenen-2026-bwi-rohdaten-api`).
 - Die Datei steht unter CC BY-SA 4.0 (abgeleitet aus den BWI-Rohdaten) mit Nennung des Thünen-Instituts. Die Exploratorien-Teile (Stand 2) stehen für sich unter CC BY 4.0, mit Zitat der Datensätze und dem vorgegebenen Dank (`simulation/kern/README.md`).
+
+## bwi_tafelvergleich.py: gemessener Zuwachs gegen Ertragstafel
+
+```
+python3 bwi_tafelvergleich.py DATENORDNER
+```
+
+Volumen- und Grundflächenzuwachs überlebender Bäume in annähernd reinen, gleichaltrigen Traktecken (2002–2012, 2012–2022) gegen die Ertragstafeln der NW-FVA, für Thüringen und als Gegenprobe für die Nachbarländer 3, 6, 14 und 15. Braucht numpy, die Dateien von `lade_bwi_api.py` und `simulation/kern/koeffizienten.json` (Volumenfunktion, Höhenkurve). Fester Startwert, wiederholbar. Grundlage der Kennzahlen `et-tafelverhaeltnis-bwi-v-th-*`; Ergebnisse unter CC BY-SA 4.0 mit Nennung des Thünen-Instituts.
 
 ## bwi_schaeden.py: Schadursache nach Baumart, Höhe und Relief
 

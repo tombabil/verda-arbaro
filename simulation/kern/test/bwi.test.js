@@ -10,6 +10,7 @@
 
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
+import { readFileSync } from 'node:fs';
 import * as S from '../index.js';
 import { KOEFFIZIENTEN as K } from '../arten.js';
 
@@ -29,7 +30,29 @@ test('Kern und Kalibrierskript rechnen dieselben Gleichungen (Prüfwerte)', () =
       const p = S.sterbewahrscheinlichkeit({ art: f.art, bhd: f.bhd }, ctx);
       assert.ok(Math.abs(p / f.p_tod - 1) < 1e-4, `${f.art} p ${p} gegen ${f.p_tod}`);
     }
+    const v = S.volumen(f.art, f.bhd, f.volumen_hoehe);
+    assert.ok(Math.abs(v / f.volumen - 1) < 1e-4, `${f.art} V ${v} gegen ${f.volumen}`);
   }
+});
+
+test('Volumen je Stamm nach BHD-Klasse gegen die BWI 2022 (nhv-bwi-volumen-th-*, ± 20 %)', (ctx) => {
+  // Mittlere Stammvolumen der Probebäume. Ihre mittlere Höhe gehört nicht zur Kennzahl; hier steht die Höhenkurve bei
+  // mittlerer Bonität, daher die weite Grenze. Der genaue Vergleich mit den Höhen der Probebäume steht in PRUEFBERICHT.md, 24.2.
+  const datei = new URL('../../../wissen/zahlen/nachrecherche-holz-volumen.json', import.meta.url);
+  const soll = new Map(JSON.parse(readFileSync(datei, 'utf8')).map((e) => [e.id, e.wert]));
+  let n = 0;
+  for (const art of S.ARTEN) {
+    for (const [klasse, d] of [['20-30', 25.3], ['30-40', 35.2], ['40-50', 44.8], ['50-60', 54.6]]) {
+      const ziel = soll.get(`nhv-bwi-volumen-th-${art}-${klasse}`);
+      if (ziel == null) continue;
+      const v = S.volumen(art, d, S.hoehenkurve(art, d, { bonitaet: 28, G: 30, Dq: 30 }));
+      const a = 100 * (v / ziel - 1);
+      ctx.diagnostic(`${art} ${klasse}: ${v.toFixed(2)} gegen ${ziel} m³ (${a.toFixed(0)} %)`);
+      assert.ok(Math.abs(a) <= 20, `${art} ${klasse}: ${a.toFixed(1)} %`);
+      n++;
+    }
+  }
+  assert.ok(n >= 28);
 });
 
 test('Rückvorhersage Grundflächenzuwachs der Traktecken über die Perioden', () => {

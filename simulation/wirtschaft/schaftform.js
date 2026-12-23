@@ -86,8 +86,8 @@ export function passeSchaftform(bhd, hoehe, volumen) {
 /**
  * Schaftkurve eines Baums: mit eingeschaltetem Zusatzmodul Schaftform dessen Kurve, sonst die eigene Potenzkurve
  * (passeSchaftform). Beide haben dieselben Felder. Auch die Kurve des Zusatzmoduls wird auf das übergebene Volumen
- * skaliert, damit das Derbholz des Kerns erhalten bleibt (mit dem Volumen desselben Zusatzmoduls im Kern weicht der
- * Faktor nur wenig von 1 ab: Rechenregel mit 2-m-Abschnitten gegen genaues Integral).
+ * skaliert, damit das Derbholz des Kerns erhalten bleibt. Der Faktor ist das Verhältnis der Volumenfunktion des Kerns
+ * (NW-FVA) zu TapeS, bei Fichte, Kiefer, Buche und Eiche ab 20 cm BHD 0,88 bis 1,09 (PRUEFBERICHT.md).
  */
 export function schaftFuer(zahlen, art, bhd, hoehe, volumen) {
   const z = zahlen.zusatzmodul?.('schaftform');

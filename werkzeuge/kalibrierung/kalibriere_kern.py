@@ -28,8 +28,8 @@ Teilmodelle (Herleitung im Kopf der jeweiligen Funktion, Ergebnisse in der JSON-
      von der Grundfläche; Artenzusammensetzung als Mischung aus örtlichem Samenbaumanteil und
      Hintergrund (EM-Schätzung); Ansamungsrate der Verjüngungsschicht so, dass deren
      Gleichgewichtsfluss den BWI-Einwuchs trifft.
-  6. Volumen: Derbholzformzahl f(BHD, H) aus den NW-FVA-Ertragstafeln (Vorrat / (G·Hg));
-     die BWI-Rohdaten führen kein Einzelbaumvolumen.
+  6. Volumen: Derbholzformzahl f(BHD, H) der NW-FVA (TreeGrOSS-Modelleinstellungen 2019, CC BY 4.0), nicht
+     angepasst, sondern übernommen; Vergleich mit den Ertragstafeln und untere Höhengrenze aus den Tafeln.
   7. Prüfung: Kreuzvalidierung nach Trakten, Rückvorhersage zwischen den Perioden
      2002-2012 und 2012-2022.
 
@@ -1652,9 +1652,44 @@ def verjuengung_durchlass(p, art, licht, h7):
 # 6. Volumen
 # ---------------------------------------------------------------------------------------------
 
-def kalibriere_volumen(kz):
+# Derbholzfunktionen aus den TreeGrOSS-Modelleinstellungen der NW-FVA (Fassung 19.12.2019, CC BY 4.0,
+# quellen/nwfva-2019-treegross-modelleinstellungen.md), umgeschrieben auf die Formzahl f = Summe b_i·x_i; V = f·g·H.
+# Bis Stand 6 stand hier eine eigene Anpassung an V/(G·Hg) der Ertragstafeln.
+VOLUMEN_FUNKTIONEN = {
+    "buche": ("Buche, Bergel 1973", {"konstante": 0.4039, "h": 0.0017335, "1/h": 1.1267, "1/d3": -118.188, "d2": 0.0000042}),
+    "eiche": ("Eiche, Bergel 1974", {"konstante": 0.4786, "1/d": -1.011176, "1/h": 2.10428, "1/(d·h2)": -203.1997}),
+    "fichte": ("Fichte, Bergel 1987", {"konstante": 0.04016, "1/d2": -27.56211, "1/ln(d)": 1.36195, "h/d": 0.057654}),
+    "douglasie": ("Douglasie, Bergel 1987", {"konstante": 0.46155, "1/(h·d2)": -200.31914, "1/d": 0.8734, "ln(d)2": -0.0052,
+                                             "1/(h·d)": 7.3594}),
+    "kiefer": ("Kiefer, Bergel 1987", {"konstante": 0.40804, "1/(h·d2)": -318.3342, "1/(h·d)": 36.90522, "1/d2": -4.05292}),
+    "laerche": ("Europäische Lärche, Bergel 1974", {"konstante": 0.583, "1/h2": 4.52132, "1/(h·d)": -5.59827, "lg(d)": -0.2101,
+                                                    "lg(h)": 0.12363, "1/(d·h2)": 21.92938}),
+    # 0,88·(0,482·(h − 1) + 0,1145·h·(d − 12)/(1,8·d − 10))·g, durch g·h geteilt
+    "birke": ("Birke, Gerold", {"konstante": 0.42416, "1/h": -0.42416, "(d-12)/(1,8·d-10)": 0.10076}),
+}
+VOLUMEN_ZUORDNUNG = {"buche": "buche", "fichte": "fichte", "kiefer": "kiefer", "eiche": "eiche", "laerche": "laerche",
+                     "douglasie": "douglasie", "tanne": "fichte", "alh": "buche", "aln": "birke"}
+VOLUMEN_TERME = {
+    "konstante": lambda d, h: 1.0, "h": lambda d, h: h, "1/h": lambda d, h: 1 / h, "1/h2": lambda d, h: 1 / h ** 2,
+    "1/d": lambda d, h: 1 / d, "1/d2": lambda d, h: 1 / d ** 2, "1/d3": lambda d, h: 1 / d ** 3, "d2": lambda d, h: d * d,
+    "1/(h·d)": lambda d, h: 1 / (h * d), "1/(h·d2)": lambda d, h: 1 / (h * d * d), "1/(d·h2)": lambda d, h: 1 / (d * h * h),
+    "h/d": lambda d, h: h / d, "1/ln(d)": lambda d, h: 1 / math.log(d), "ln(d)2": lambda d, h: math.log(d) ** 2,
+    "lg(d)": lambda d, h: math.log10(d), "lg(h)": lambda d, h: math.log10(h),
+    "(d-12)/(1,8·d-10)": lambda d, h: (d - 12) / (1.8 * d - 10),
+}
+
+
+def formzahl(volumen, art, d, h):
+    """Derbholzformzahl wie im Kern (simulation/kern/volumen.js): Höhe nach unten begrenzt, nie negativ."""
+    h = max(h, volumen["hoehe_min_m"][art])
+    b = volumen["funktionen"][volumen["zuordnung"][art]]["b"]
+    return max(0.0, sum(w * VOLUMEN_TERME[t](d, h) for t, w in b.items()))
+
+
+def tafelformzahl(kz):
     """Derbholzformzahl f = V/(G·Hg) aus den NW-FVA-Ertragstafeln (verbleibender Bestand),
-    angepasst als f = b0 + b1/Dg + b2/Hg + b3·Dg/Hg (Dg cm, Hg m). Im Kern je Baum V = f(BHD,H)·g·H."""
+    angepasst als f = b0 + b1/Dg + b2/Hg + b3·Dg/Hg (Dg cm, Hg m). Bis Stand 6 die Volumenfunktion des Kerns; seit
+    Stand 7 nur noch Volumenmaß der Tafeln für die Auslese der Durchforstung in den Tafelprüfungen."""
     erg = {}
     for kuerzel in ("bu", "fi", "ki", "ei", "dgl"):
         X, y = [], []
@@ -1681,6 +1716,37 @@ def kalibriere_volumen(kz):
     return erg
 
 
+def volumen_treegross(kz):
+    """Übernommene Funktionen, untere Höhengrenze je Artengruppe (kleinste Mittelhöhe ihrer Ertragstafel) und Vergleich:
+    Volumen des Mittelstamms (Dg, Hg) mal Stammzahl gegen den Tafelvorrat, ab Dg 10 cm."""
+    hoehe_min, tafeln = {}, {}
+    for kuerzel in ("bu", "fi", "ki", "ei", "dgl"):
+        zeilen = []
+        for h100 in tafelbonitaeten(kz, kuerzel):
+            r = {g: dict(map(tuple, kz[tafelkennung(kuerzel, h100, g)]["reihe"]))
+                 for g in ("vorrat", "grundflaeche", "mittelhoehe", "dg")}
+            zeilen += [(r["dg"][a], r["mittelhoehe"][a], r["grundflaeche"][a], v) for a, v in sorted(r["vorrat"].items())
+                       if all(a in r[g] for g in r) and r["grundflaeche"][a] > 0]
+        hoehe_min[kuerzel] = min(z[1] for z in zeilen)
+        tafeln[kuerzel] = [z for z in zeilen if z[0] >= 10]
+    vol = {"form": "V = f·g·H (Derbholz mit Rinde, m³), g = π/4·(BHD/100)², f = Summe b_i·x_i mit d = BHD (cm), h = Höhe (m), "
+                   "h in f mindestens hoehe_min_m, f mindestens 0",
+           "funktionen": {n: {"herkunft": q, "b": b} for n, (q, b) in VOLUMEN_FUNKTIONEN.items()},
+           "zuordnung": VOLUMEN_ZUORDNUNG,
+           "zuordnung_begruendung": "Tanne ohne eigene Funktion der Quelle, wie Fichte. ALH wie Buche: an 1.461 Thüringer "
+                                    "Probebäumen der BWI 2022 +5,7 % gegen +10,7 % mit der Eichengleichung, die die Quelle für "
+                                    "Esche und Ahorn führt. ALN wie Birke: +0,4 % an 900 Bäumen (Spielannahme).",
+           "hoehe_min_m": {a: hoehe_min[TAFEL[a]] for a in ARTEN}}
+    vol["vergleich_ertragstafel_mittelstamm_prozent"] = {}
+    for kuerzel, art in (("bu", "buche"), ("fi", "fichte"), ("ki", "kiefer"), ("ei", "eiche"), ("dgl", "douglasie")):
+        abw = [100 * (g * h * formzahl(vol, art, d, h) / v - 1) for d, h, g, v in tafeln[kuerzel]]
+        vol["vergleich_ertragstafel_mittelstamm_prozent"][art] = {"n": len(abw), "mittel": sum(abw) / len(abw),
+                                                                  "min": min(abw), "max": max(abw)}
+    vol["tafelformzahl"] = {"zweck": "Volumenmaß der Ertragstafeln, nur für die Tafelprüfungen (Auslese der Durchforstung); "
+                                     "der Kern rechnet nicht damit", **tafelformzahl(kz)}
+    return vol
+
+
 # ---------------------------------------------------------------------------------------------
 # Hauptprogramm
 # ---------------------------------------------------------------------------------------------
@@ -1705,7 +1771,7 @@ LITERATUR_IDS = [
 ]
 
 
-def pruefwerte(zuwachs, hoehe, mort, si_mittel):
+def pruefwerte(zuwachs, hoehe, mort, si_mittel, volumen):
     """Vorhersagen für feste Beispielbäume, mit denen die Tests des Kerns prüfen, dass der Kern die
     Gleichungen genau so rechnet wie dieses Skript."""
     faelle = []
@@ -1735,6 +1801,9 @@ def pruefwerte(zuwachs, hoehe, mort, si_mittel):
                          "art_nadel": 1.0 if art not in ("alh", "aln", "eiche", "buche") else 0.0}
                     lam += math.exp(sum(zus["gamma"][n] * z[n] for n in zus["variablen"]))
                 fall["p_tod"] = 1 - math.exp(-lam)
+            hv = fall.get("hoehe") or 20.0
+            fall["volumen_hoehe"] = hv
+            fall["volumen"] = formzahl(volumen, art, d, hv) * math.pi / 4 * (d / 100) ** 2 * hv
             faelle.append(fall)
     return faelle
 
@@ -1872,7 +1941,7 @@ def main():
          "verjuengungsschicht_gleichgewicht": fluss(G, ansamung)[1],
          "bwi_modell_G": math.exp(bG[0] + bG[1] * G / 10)} for G in (5, 10, 15, 20, 25, 30, 35, 40)]
 
-    volumen = kalibriere_volumen(kz)
+    volumen = volumen_treegross(kz)
     print("Volumen fertig", file=sys.stderr)
 
     literatur = {}
@@ -1943,7 +2012,7 @@ def main():
         hoehenzuwachs = pruefe_hoehenzuwachs(ohne_ci, si, hoehe, si_mittel)
         print("Tafel- und Höhenvergleich fertig", file=sys.stderr)
 
-    pruef = pruefwerte(zuwachs, hoehe, mort, si_mittel)
+    pruef = pruefwerte(zuwachs, hoehe, mort, si_mittel, volumen)
 
     aus = {
         "_lizenz": "CC BY-SA 4.0. Abgeleitet aus den Rohdaten der Bundeswaldinventur (BWI 2002, 2012, 2022, "
@@ -1952,7 +2021,9 @@ def main():
                    "Weitergabe nur unter gleicher Lizenz mit Namensnennung.",
         "_namensnennung": "Datenquelle: Thünen-Institut, Bundeswaldinventur, Rohdaten über die Web-API "
                           "https://ci.thuenen.de/rest/v1/ (CC BY-SA 4.0, https://bwi.info/Download/de/); "
-                          "NW-FVA-Ertragstafeln 2024, Albert, Nagel, Schmidt, Nagel, Spellmann (CC BY 4.0).",
+                          "NW-FVA-Ertragstafeln 2024, Albert, Nagel, Schmidt, Nagel, Spellmann (CC BY 4.0). "
+                          "Volumenfunktionen: NW-FVA, TreeGrOSS-Modelleinstellungen 2019, Sprauer, Nagel "
+                          "(CC BY 4.0, https://nw-fva.de/TgRest/api.html), auf Formzahlen umgeschrieben.",
         "erzeugt": {"skript": "werkzeuge/kalibrierung/kalibriere_kern.py", "datum": arg.datum,
                     "laender": laender,
                     "datensaetze_probebaeume": {f"{l}_{i}": len(b) for (l, i), (_, b) in sorted(daten.items())},
@@ -2014,7 +2085,9 @@ def main():
         print("Stand 6 ...", file=sys.stderr)
         stand6.staerke_stand6(aus, sys.modules[__name__], stand3, kz, expl, ein_zeilen, einwuchs,
                               dict(sorted(anteil_mittel.items())))
-    text = json.dumps(rund(aus), ensure_ascii=False, indent=1) + "\n"
+    gerundet = rund(aus)
+    gerundet["volumen"]["funktionen"] = volumen["funktionen"]  # übernommene Werte ungerundet
+    text = json.dumps(gerundet, ensure_ascii=False, indent=1) + "\n"
     os.makedirs(os.path.dirname(arg.aus), exist_ok=True)
     with open(arg.aus, "w", encoding="utf-8") as f:
         f.write(text)
@@ -2060,7 +2133,9 @@ def staerke_stand2(aus, expl, vk, rk_info, m_baeume, diagnose, bwi_tafel, hoehen
     aus["mortalitaet"]["zusatz_exploratorien"].update(
         {"datenquelle": "Biodiversitäts-Exploratorien, Hainich-Dün, Datensätze 31718, 21426, 22846, 23368",
          "lizenz": EXPL_LIZENZ, "hinweis_lizenz": EXPL_HINWEIS})
-    aus["volumen"].update({"datenquelle": "NW-FVA-Ertragstafeln 2024 (Kennzahlen et-*)", "lizenz": "CC BY 4.0"})
+    aus["volumen"].update({"datenquelle": "NW-FVA, TreeGrOSS-Modelleinstellungen Nordwestdeutschland, S. Sprauer und J. Nagel, "
+                                          "Fassung 19.12.2019 (nwfva-2019-treegross-modelleinstellungen); Höhengrenze und "
+                                          "Vergleich: NW-FVA-Ertragstafeln 2024 (Kennzahlen et-*)", "lizenz": "CC BY 4.0"})
     aus["standort"]["bonitaet_herleitung"] = (
         "Stand 2: H100 (m) je Höhenmessbaum aus Höhe und Alter über den Oberhöhenfächer; Bonität W des Traktecks "
         "= Mittel über alle Höhenmessbäume der Oberschicht (BHD >= 0,8 · größter gemessener BHD der Art in der "
