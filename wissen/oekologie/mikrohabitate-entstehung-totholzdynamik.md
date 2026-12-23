@@ -4,7 +4,7 @@ thema: oekologie
 status: belegt
 stand: 2026-12-23
 geltung: Mitteleuropa und Frankreich (Mikrohabitate); Niedersachsen, Solling und Schweiz (Totholzdynamik); Bezug zum Simulationskern
-quellen: [paillet-2019-mikrohabitate-durchmesser-lebensstatus, grossmann-2018-mikrohabitate-bergmischwald-schwarzwald, spinu-2024-mikrohabitate-zeitliche-entwicklung, vuidot-2011-mikrohabitate-baummerkmale-bewirtschaftung, meyer-2009-managementmodul-totholz, hararuk-2020-totholzzersetzung-schweiz, mueller-using-bartsch-2009-totholzabbau-buche-solling, herrmann-2015-totholzabbau-buche-fichte-kiefer, kahl-2017-zersetzungsraten-13-baumarten, buetler-2020-taschenfuehrer-baummikrohabitate, kraus-2022-trems-datensatz]
+quellen: [paillet-2019-mikrohabitate-durchmesser-lebensstatus, grossmann-2018-mikrohabitate-bergmischwald-schwarzwald, spinu-2024-mikrohabitate-zeitliche-entwicklung, vuidot-2011-mikrohabitate-baummerkmale-bewirtschaftung, meyer-2009-managementmodul-totholz, hararuk-2020-totholzzersetzung-schweiz, mueller-using-bartsch-2009-totholzabbau-buche-solling, herrmann-2015-totholzabbau-buche-fichte-kiefer, kahl-2017-zersetzungsraten-13-baumarten, buetler-2020-taschenfuehrer-baummikrohabitate, kraus-2022-trems-datensatz, vandekerkhove-2009-totholzanreicherung-reservate, endres-foerster-2015-dauerbeobachtung-nwr-bayern, albrich-2021-rueckkehr-altwald-rothwald, guenther-hellmann-1995-buntspechthoehlen-harz, guenther-hellmann-2005-buntspechthoehlen-harz-20-jahre, spinu-2023-mikrohabitate-bialowieza-reservate]
 ---
 
 # Entstehung von Baummikrohabitaten und Dynamik stehenden und liegenden Totholzes
@@ -51,6 +51,23 @@ Spechthöhlen trugen 9,6 % der Eichen von 50–65 cm und 13,8 % ab 65 cm, also d
 
 **Nachlieferung.** In Buchen-Naturwäldern entstehen im Mittel 1,45 m³/ha Totholz je Jahr (0,30–3,36), davon zwei Drittel stehend; der Wert steigt mit der Dauer des Nutzungsverzichts [meyer-2009-managementmodul-totholz, Kap. 7.1.2, Tab. 23].
 
+**Netto-Anreicherung nach Nutzungsaufgabe (Ergänzung 23.12.2026).** In Buchen- und Eichenreservaten, die 10 bis 150 Jahre ungenutzt sind, wächst der Totholzvorrat im Median um 1,64 m³/ha und Jahr; drei Viertel der Flächen bleiben bei höchstens etwa 3, ein Viertel unter 1 [vandekerkhove-2009-totholzanreicherung-reservate, S. 5]. Das ist Vorrat geteilt durch Zeit, also die Größe nach Abbau. Unter 50 Jahren ohne Nutzung liegen 10 bis 75 m³/ha, urwaldähnliche Mengen erst nach etwa 60 bis 80 Jahren [vandekerkhove-2009-totholzanreicherung-reservate, S. 6]. Auf 40 bayerischen Flächen stieg der Vorrat zwischen zwei Aufnahmen von 50,3 auf 65,1 m³/ha [endres-foerster-2015-dauerbeobachtung-nwr-bayern, S. 34]. In den österreichischen Kalkalpen lag das liegende Totholz noch rund 220 Jahre nach dem letzten Kahlschlag unter dem Urwaldwert [albrich-2021-rueckkehr-altwald-rothwald, Abstract].
+
+**Bildung und Verlust von Spechthöhlen (Ergänzung 23.12.2026).** Einzige gefundene direkte Raten je Hektar: In über 200-jährigen, kaum genutzten Traubeneichenwäldern des Harzes kamen in zehn Jahren 26 Höhlen auf 13,3 ha und 5 auf 8,0 ha hinzu, das sind rund 0,2 und 0,06 je ha und Jahr (eigene Umrechnung) [guenther-hellmann-1995-buntspechthoehlen-harz, S. 32]. Nach zehn Jahren waren 91,8 % der Höhlen noch nutzbar [guenther-hellmann-1995-buntspechthoehlen-harz, S. 30], nach 19 Jahren 70 % noch vorhanden [guenther-hellmann-2005-buntspechthoehlen-harz-20-jahre, S. 105]; das entspricht einer Halbwertszeit von etwa 37 Jahren (eigene Rechnung).
+
+**Geschätzte Bildungsraten je Baum (eigene Schätzung, 23.12.2026).** Aus der Tabelle oben: Unterschied benachbarter Durchmesserklassen, geteilt durch die Zeit, die ein Baum bei 4 mm Durchmesserzuwachs je Jahr dafür braucht (Spanne: 5 und 3 mm). Der Anteil der Bäume mit mindestens einem Mikrohabitat nimmt danach je Jahr zu um
+
+| Art und Durchmesser | Prozentpunkte je Jahr (Spanne) |
+|---|---|
+| Buche, 35–50 zu 50–65 cm | 0,35 (0,26–0,43) |
+| Buche, 50–65 zu ab 65 cm | 0,51 (0,38–0,63) |
+| Eiche, 20 bis 65 cm | 0,77 (0,54–1,03) |
+| Fichte, 20 bis 65 cm | 0,28 (0,16–0,43) |
+
+Das sind Nettowerte nach Verlust, unter der Annahme, dass dicke Bäume heute zeigen, was dünne später sein werden. Für Spechthöhlen an Buchen ab etwa 50 cm ergibt sich mit Ersatz der Verluste eine Bildungsrate von rund 0,18 % der Bäume je Jahr (0,14–0,35); bei 40 solchen Bäumen je ha wären das etwa 0,07 Höhlen je ha und Jahr, also die Größenordnung der Harzer Untergrenze.
+
+**Wirkung des Nutzungsverzichts.** In je vier rund 100-jährigen Beständen in Białowieża unterschieden sich Zahl und Vielfalt der Mikrohabitate an lebenden Bäumen nach 52 Jahren ohne Nutzung nicht signifikant vom Wirtschaftswald; Birke und Aspe bildeten sie schneller als langlebige Arten [spinu-2023-mikrohabitate-bialowieza-reservate, Abstract]. Junge Bestände stillzulegen bringt also über Jahrzehnte wenig.
+
 ## Abgleich mit dem Simulationskern
 
 Der Kern führt Totholz als einen Vorrat je Baumart in m³/ha, der exponentiell mit k abnimmt (Buche 0,054 je Jahr nach Herrmann et al. 2015); stehendes und liegendes Totholz, Durchmesser und Zersetzungsgrad werden nicht unterschieden, Mikrohabitate gar nicht. Mit k = 0,054 sind 90 % nach rund 43 Jahren abgebaut (eigene Rechnung: ln 10 / 0,054). Das liegt im Bereich der Naturwalddaten (35–45 Jahre für liegendes Holz; 35 Jahre bei 7 °C einschließlich Umfallen). Es fehlen:
@@ -62,10 +79,11 @@ Der Kern führt Totholz als einen Vorrat je Baumart in m³/ha, der exponentiell 
 
 ## Zahlen
 
-Kennungen `as-mikrohabitate-…` und `as-totholz-…` in `wissen/zahlen/arten-strukturen.json`; Abbaukonstanten des Kerns unter `vm-totholz-k-…`.
+Kennungen `as-mikrohabitate-…` und `as-totholz-…` in `wissen/zahlen/arten-strukturen.json`; Raten `nr3-struktur-…` in `wissen/zahlen/nr3-struktur.json`; Abbaukonstanten des Kerns unter `vm-totholz-k-…`.
 
 ## Streitpunkte
 
+- Haltbarkeit von Spechthöhlen: rund 60 % der Laubbäume verloren sie binnen 12 Jahren [spinu-2024-mikrohabitate-zeitliche-entwicklung, Discussion], in alten Harzer Eichen waren nach 19 Jahren noch 70 % da [guenther-hellmann-2005-buntspechthoehlen-harz-20-jahre, S. 105]. Baumart, Alter, gezielte Einzelkontrolle und Beobachterfehler können den Unterschied erklären; für das Spiel die Spanne ansetzen.
 - Durchmessereffekt auf den Abbau: kein Effekt in Naturwäldern und im Solling, dagegen langsamerer Abbau dicker Stämme bei Herrmann et al. 2015.
 - Abbau stehenden Totholzes: messbar (Schweiz) gegenüber nicht messbar (Niedersachsen).
 - Mikrohabitatkataloge (26, 47, 64 Typen) sind nicht direkt vergleichbar.
@@ -80,6 +98,6 @@ Siehe Abgleich oben. Entstehungsraten je Mikrohabitattyp und Jahr wurden in frei
 
 ## Offene Fragen
 
-- Bildungsraten je Mikrohabitattyp, Durchmesser und Jahr liegen nur in nicht frei zugänglichen Arbeiten vor; die frei lesbaren Daten geben Zustände.
+- Gemessene Bildungsraten je Mikrohabitattyp, Durchmesser und Jahr liegen nur in nicht frei zugänglichen Arbeiten vor; die Raten oben sind für Spechthöhlen in Eichen gemessen, sonst geschätzt.
 - Mikrohabitate an starken stehenden toten Bäumen in Deutschland: der Datensatz enthält dafür zu wenige Bäume.
 - Standzeiten toter Buchen für Thüringen fehlen; die niedersächsischen Werte werden übertragen.

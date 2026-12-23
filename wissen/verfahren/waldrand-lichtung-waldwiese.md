@@ -4,7 +4,7 @@ thema: verfahren
 status: schaetzung
 stand: 2026-12-23
 geltung: Deutschland (Baden-Württemberg, Nordwestdeutschland, Sachsen, Bayern); Schweiz (Aargau, Bund) für Bauregeln und Beiträge; Thüringen für Recht und Förderung
-quellen: [ag-2020-waldrandregeln, bafu-2023-handbuch-programmvereinbarungen, schroeder-2016-dbu-30641-waldraender, wellhaeuser-schmidt-2025-nwfva-pi-1-waldraender, schlegel-2022-waldrand-tagfalter, widmer-2017-waldrandaufwertung-exposition, moggert-2020-waldraender-sachsenforst, beiersdorf-ullmann-2011-kostendatei-landschaftspflege, bohner-starlinger-2012-nutzungsaufgabe-gruenland, tlt-2024-drs-7-10508-kulap-biotopgruenland, kellerhoff-2026-gruenland-im-wald, lwf-2019-merkblatt-41-forstwege, thuerwaldg-2026-amtlich, thuernatg-2019, bnatschg-2026, tmuenf-2025-frl-forst, tmuen-2023-nalap-richtlinie]
+quellen: [ag-2020-waldrandregeln, bafu-2023-handbuch-programmvereinbarungen, schroeder-2016-dbu-30641-waldraender, wellhaeuser-schmidt-2025-nwfva-pi-1-waldraender, schlegel-2022-waldrand-tagfalter, widmer-2017-waldrandaufwertung-exposition, moggert-2020-waldraender-sachsenforst, beiersdorf-ullmann-2011-kostendatei-landschaftspflege, bohner-starlinger-2012-nutzungsaufgabe-gruenland, tlt-2024-drs-7-10508-kulap-biotopgruenland, kellerhoff-2026-gruenland-im-wald, lwf-2019-merkblatt-41-forstwege, thuerwaldg-2026-amtlich, thuernatg-2019, bnatschg-2026, tmuenf-2025-frl-forst, tmuen-2023-nalap-richtlinie, albrecht-2009-sturmschaden-versuchsflaechen]
 ---
 
 # Waldrand, Lichtung und Waldwiese
@@ -50,7 +50,7 @@ Eigene Rechnung: 100 m × 15 m = 15 Are ergeben im Aargau 250 + 15 × 70 = 1.300
 
 ## Streitpunkte
 
-- **Sturm.** Sachsenforst schreibt gestuften Rändern Sturmschutz zu [moggert-2020-waldraender-sachsenforst], die FVA hält diese Funktion für überschätzt [schroeder-2016-dbu-30641-waldraender]. Feldstudien mit Zahlen fehlen; Modelle zeigen erhöhte Windlast etwa 2–3 Baumhöhen hinter dem Rand (nur Abstracts gelesen, kein Steckbrief).
+- **Sturm.** Sachsenforst schreibt gestuften Rändern Sturmschutz zu [moggert-2020-waldraender-sachsenforst], die FVA hält diese Funktion für überschätzt [schroeder-2016-dbu-30641-waldraender]. Feldstudien zu gestuften Rändern mit Zahlen fehlen; auf Versuchsflächen in Baden-Württemberg erklärte der Abstand zum westlichen Waldrand die Sturmschäden nicht [albrecht-2009-sturmschaden-versuchsflaechen, S. 135]. Modelle zeigen erhöhte Windlast etwa 2–3 Baumhöhen hinter dem Rand (nur Abstracts gelesen, kein Steckbrief).
 - **Tiefe.** 25–40 m in älteren Empfehlungen gegen 10 m bzw. eine Kronenbreite [schroeder-2016-dbu-30641-waldraender].
 - **Mulchen.** Aargau verbietet es am Waldrand [ag-2020-waldrandregeln]; in der Kostendatei ist es die billigste Pflege.
 

@@ -2,9 +2,9 @@
 titel: Zeigerarten Fische und Krebse kleiner Bäche
 thema: arten
 status: belegt
-stand: 2026-12-21
+stand: 2026-12-23
 geltung: Thüringen (Rote Liste 2021); Bewertungsschemata Deutschland; Orientierungswerte Bundesrecht; Lebensweise Mitteleuropa (vor allem hessische Gutachten)
-quellen: [tlubn-2021-rote-listen-thueringen, bfn-blak-2017-bewertungsschemata-ffh-arten, ogewv-2026, broadmeadow-2011-ufergehoelz-wassertemperatur, hlnug-2005-artgutachten-groppe, hlnug-2020-artensteckbrief-groppe, hlnug-2006-artgutachten-steinkrebs, hlnug-2020-artensteckbrief-steinkrebs, tmuen-2024-lage-der-natur-thueringen, tlt-2022-drs-7-5850-durchgaengigkeit, tlt-2025-drs-8-1334-fischfauna, thuerfischg-2014, eu-2016-1141-unionsliste, ffh-richtlinie-2013, bartschv-2026]
+quellen: [tlubn-2021-rote-listen-thueringen, bfn-blak-2017-bewertungsschemata-ffh-arten, ogewv-2026, broadmeadow-2011-ufergehoelz-wassertemperatur, hlnug-2005-artgutachten-groppe, hlnug-2020-artensteckbrief-groppe, hlnug-2006-artgutachten-steinkrebs, hlnug-2020-artensteckbrief-steinkrebs, tmuen-2024-lage-der-natur-thueringen, tlt-2022-drs-7-5850-durchgaengigkeit, tlt-2025-drs-8-1334-fischfauna, thuerfischg-2014, eu-2016-1141-unionsliste, ffh-richtlinie-2013, bartschv-2026, waldmann-2019-flusskrebse-deutschland]
 ---
 
 # Zeigerarten Fische und Krebse kleiner Bäche
@@ -108,12 +108,13 @@ Stark gefährdet (2), mäßig häufig, kurzfristig starke Abnahme [tlubn-2021-ro
 
 ### Edelkrebs (*Astacus astacus*)
 
-Wärmeliebender als der Steinkrebs: Bei Jahresmitteltemperaturen über 10 °C löst er den Steinkrebs ab [hlnug-2006-artgutachten-steinkrebs, S. 18–19]. Wie der Steinkrebs durch die Krebspest bedroht. Verbreitung und Gefährdung in Thüringen: keine gelesene Quelle (offen). Schutzstatus: Anhang V der FFH-Richtlinie; besonders und streng geschützt [ffh-richtlinie-2013, Anhang V; bartschv-2026, Anlage 1].
+Wärmeliebender als der Steinkrebs: Bei Jahresmitteltemperaturen über 10 °C löst er den Steinkrebs ab [hlnug-2006-artgutachten-steinkrebs, S. 18–19]. Wie der Steinkrebs durch die Krebspest bedroht. In Thüringen ist er in 39 von 154 Rasterzellen (10 × 10 km) nachgewiesen, der Steinkrebs nur in 4 [waldmann-2019-flusskrebse-deutschland, Anhang 6, Tab. 12, 14]; Bestandsgrößen und Trend sind damit nicht belegt. Schutzstatus: Anhang V der FFH-Richtlinie; besonders und streng geschützt [ffh-richtlinie-2013, Anhang V; bartschv-2026, Anlage 1].
 
 ### Signalkrebs (*Pacifastacus leniusculus*) als Gegenspieler
 
 - Nordamerikanischer Krebs und Überträger der Krebspest; seit dem späten 19. Jahrhundert hat die Krebspest die heimischen Bestände dezimiert, heute verbreitet über nordamerikanische Arten wie Signal- und Kamberkrebs [hlnug-2006-artgutachten-steinkrebs, S. 19–20; tmuen-2024-lage-der-natur-thueringen, S. 94].
 - Meidet warmes Wasser und dringt in heißen Sommern in kühlere Oberläufe vor [hlnug-2020-artensteckbrief-steinkrebs, Abschn. 6]. Frisst auch Groppen [hlnug-2020-artensteckbrief-groppe, Abschn. 6].
+- Thüringen (Datenstand um 2018): Signalkrebs in 15, Kamberkrebs in 56, Roter Amerikanischer Sumpfkrebs in 2 und Marmorkrebs in 3 von 154 Rasterzellen [waldmann-2019-flusskrebse-deutschland, Anhang 6, Tab. 16–18, 20]. Der häufigste Überträger der Krebspest ist hier also der Kamberkrebs (eigene Folgerung aus der Rasterzahl).
 - Steht wie der Kamberkrebs auf der Unionsliste invasiver Arten [eu-2016-1141-unionsliste, Ergänzung 21.12.2026].
 - Ausbreitungsgeschwindigkeit in km je Jahr: aus gelesenen Quellen nicht belegt (offen; Literatur auf der Wunschliste).
 
@@ -176,12 +177,12 @@ Flächenart für alle: „Quellbach, Waldbach, kleiner Fluss (naturnah)“ und �
   - Verschwinden: Krebspest (Signalkrebs erreicht den Abschnitt) – sofort bis eine Saison (Spielannahme); Austrocknung in Trockenjahren (belegt 2018–2020); Feinsediment und Viehtritt.
   - Rückkehr: natürlich praktisch nicht (belegt); nur durch Wiederansiedlung.
 - **Signalkrebs:** in größeren, wärmeren Bächen und Teichen; wandert flussauf, solange kein Hindernis; in Hitzesommern weiter in Oberläufe (belegt qualitativ). Ausbreitungsgeschwindigkeit: Spielannahme bis etwa 1 km je Jahr (offen).
-- **Edelkrebs:** nur in Bächen und Teichen mit Jahresmittel über 10 °C und ohne Signalkrebs (belegt sekundär); in Thüringen Spielannahme „selten“.
+- **Edelkrebs:** nur in Bächen und Teichen mit Jahresmittel über 10 °C und ohne Signalkrebs (belegt sekundär); in Thüringen in rund einem Viertel der Rasterzellen nachgewiesen; für ein einzelnes Revier bleibt „selten“ eine Spielannahme.
 
 ## Offene Fragen
 
 - Thüringer Fischereiverordnung: Schonzeiten und Mindestmaße von Bachforelle, Äsche und Groppe (frei lesbarer Wortlaut nicht gefunden).
 - Laichzeiten von Bachforelle und Bachneunauge aus einer Primärquelle.
 - Wiederbesiedlungsgeschwindigkeit der Groppe und Ausbreitungsgeschwindigkeit des Signalkrebses in km je Jahr (Literatur auf der Wunschliste).
-- Verbreitung und Gefährdung von Edelkrebs und Signalkrebs in Thüringen; Krebskataster.
+- Bestandsgröße und Trend von Edelkrebs und Signalkrebs in Thüringen; Krebskataster.
 - WRRL-Fischmonitoring Thüringen: Zahl der Probestellen und Bewertung der Waldbäche (Werk „Die Fischfauna Thüringens“ steht bereits auf der Beschaffungsliste).

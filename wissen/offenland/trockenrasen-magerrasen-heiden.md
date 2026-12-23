@@ -2,9 +2,9 @@
 titel: Trocken- und Magerrasen, Heiden und trockenwarme Säume
 thema: offenland
 status: belegt
-stand: 2026-12-22
+stand: 2026-12-23
 geltung: Thüringen; Vergleichswerte aus Baden-Württemberg, Bayern, Sachsen, Brandenburg und Hessen gekennzeichnet
-quellen: [tlubn-2026-offenlandbiotopkartierung-datensatz, hiekel-2004-naturraeume-thueringens, tlubn-2021-rote-listen-thueringen, hlnug-2025-lrt-vergleich-he-de, bmu-2020-ffh-bericht-2019-lrt, lux-2014-ehz-ffh-thueringen, lfulg-2009-kbs-offenland-lrt-sachsen, ec-life-2015-steppenrasen-thueringen, roscher-heinrich-2001-halbtrockenrasen-orlasenke, schmidt-heinken-2002-werratal-kalkfelshaenge, heinrich-2016-leutratal-dauerflaeche, schreiber-1980-brachflaechen-landschaftspflege, schreiber-2009-weinbergsbrachen-offenhaltung, poschlod-1991-diasporenbank-kalkmagerrasen, appelfelder-2012-heidenutzung-proesa, beiersdorf-ullmann-2011-kostendatei-landschaftspflege, haefner-2017-standardkosten-entbuschung-sachsen, hampicke-2007-kulturlandschaft-knappe-kassen, ktbl-2025-landschaftspflege-schafe, barath-2013-mufflon-dolomitrasen, ffh-richtlinie-2025, koehler-2020-ziegenbeweidung-orchideen]
+quellen: [tlubn-2026-offenlandbiotopkartierung-datensatz, hiekel-2004-naturraeume-thueringens, tlubn-2021-rote-listen-thueringen, hlnug-2025-lrt-vergleich-he-de, bmu-2020-ffh-bericht-2019-lrt, lux-2014-ehz-ffh-thueringen, lfulg-2009-kbs-offenland-lrt-sachsen, ec-life-2015-steppenrasen-thueringen, roscher-heinrich-2001-halbtrockenrasen-orlasenke, schmidt-heinken-2002-werratal-kalkfelshaenge, heinrich-2016-leutratal-dauerflaeche, schreiber-1980-brachflaechen-landschaftspflege, schreiber-2009-weinbergsbrachen-offenhaltung, poschlod-1991-diasporenbank-kalkmagerrasen, appelfelder-2012-heidenutzung-proesa, beiersdorf-ullmann-2011-kostendatei-landschaftspflege, haefner-2017-standardkosten-entbuschung-sachsen, hampicke-2007-kulturlandschaft-knappe-kassen, ktbl-2025-landschaftspflege-schafe, barath-2013-mufflon-dolomitrasen, ffh-richtlinie-2025, koehler-2020-ziegenbeweidung-orchideen, mueller-schaltegger-2004-heidepflege-kosten, vnp-2026-heidepflege-website]
 ---
 
 # Trocken- und Magerrasen, Heiden und trockenwarme Säume
@@ -81,7 +81,7 @@ Wacholdergebüsche in beweideten Halbtrockenrasen (Kalk) oder Zwergstrauchheiden
 - **Standort:** nährstoffarme, saure Sande und Silikatverwitterung, in Thüringen vor allem auf Buntsandstein und im Schiefergebirge; größere Flächen nur noch auf (ehemaligen) Truppenübungsplätzen [hiekel-2004-naturraeume-thueringens, S. 23].
 - **Kennarten:** Besenheide und Behaarter Ginster; Fauna Heidelerche (V), Ockerbindiger Samtfalter (2), Kleiner Heidegrashüpfer (3), Gefleckte Keulenschrecke (3), Nachtschwalbe (Ziegenmelker, 1) [lfulg-2009-kbs-offenland-lrt-sachsen, S. 11; tlubn-2021-rote-listen-thueringen, Gesamttabelle].
 - **Fläche:** 551 ha; 77 % der Fläche nennen Heidekraut, 28 % Kiefer, 15 % Verbuschung [tlubn-2026-offenlandbiotopkartierung-datensatz, eigene Auswertung, Code 5610]. Calluna-Heiden und Felsbandheiden Kategorie 2, Bergheiden Kategorie 3 [tlubn-2021-rote-listen-thueringen, Gesamttabelle, Biotoptypen]. Deutschland kontinental: 27.961 ha (2019: 32.519 ha), durchweg U2 [hlnug-2025-lrt-vergleich-he-de].
-- **Sukzession und Pflege (Vergleich Brandenburg):** Auf einer Heide eines ehemaligen Truppenübungsplatzes wuchsen spontane Vorwälder aus Kiefer, Birke, Aspe und Traubeneiche, im Mittel 25 Jahre alt, Bestockungsgrad 0,5–1,1, Holzanfall 24 Fm/ha [appelfelder-2012-heidenutzung-proesa, S. 47]. Heidschnuckenbeweidung (1,36 Mutterschafe/ha) verjüngte die Heide (54 % statt 42 % grüne Triebe nach 4 Jahren); überalterte, verholzte Heide wird nicht mehr gefressen und muss gemäht werden [ebd., S. 12, 79]. Plaggen und Brennen sind klassische Verjüngungsverfahren; Brennen braucht eine Zulassung (siehe `pflege-foerderung-recht-offenland.md`). Kosten des Plaggens für Thüringen: offen.
+- **Sukzession und Pflege (Vergleich Brandenburg):** Auf einer Heide eines ehemaligen Truppenübungsplatzes wuchsen spontane Vorwälder aus Kiefer, Birke, Aspe und Traubeneiche, im Mittel 25 Jahre alt, Bestockungsgrad 0,5–1,1, Holzanfall 24 Fm/ha [appelfelder-2012-heidenutzung-proesa, S. 47]. Heidschnuckenbeweidung (1,36 Mutterschafe/ha) verjüngte die Heide (54 % statt 42 % grüne Triebe nach 4 Jahren); überalterte, verholzte Heide wird nicht mehr gefressen und muss gemäht werden [ebd., S. 12, 79]. Plaggen und Brennen sind klassische Verjüngungsverfahren; Brennen braucht eine Zulassung (siehe `pflege-foerderung-recht-offenland.md`). Kosten: siehe Aktionstabelle; Thüringer Werte fehlen.
 
 ### Bodensaure Magerrasen und Silikatfelskuppen (OBK 4212; FFH 8230)
 
@@ -155,7 +155,7 @@ Alle Kennzahlen: `olm-…` in `../zahlen/offenland-magerrasen.json`. Fördersät
 
 | Aktion | Wirkung | Kosten | Beleg |
 |---|---|---|---|
-| Schafhutung (Wanderschäfer) | hält 1 und bremst 2→3; frisst Wacholder nicht | Spieler zahlt den Fehlbetrag 400–500 €/(ha·a) oder bekommt Förderung | [hampicke-2007-kulturlandschaft-knappe-kassen] |
+| Schafhutung (Wanderschäfer) | hält 1 und bremst 2→3; frisst Wacholder nicht | Spieler zahlt den Fehlbetrag 400–500 €/(ha·a) (ohne vollen Lohn; mit Angestellten und neuem Stall rund 1.900, siehe `../oekonomie/weidetierhaltung-wirtschaftlichkeit.md`) oder bekommt Förderung | [hampicke-2007-kulturlandschaft-knappe-kassen] |
 | Koppelschafe | wie Hutung, bei kleinen Flächen teurer | Fehlbetrag 850–950 €/ha | [ktbl-2025-landschaftspflege-schafe] |
 | Ziegen (in Schafherde oder Koppel) | drängt 3 zurück (Gehölzanteil im Futter 40–60 %) | Zaun, Betreuung; nur bis 20 % Restverbuschung sinnvoll; Ziegen fressen auch giftige Arten wie Küchenschelle und Diptam bevorzugt, Frühjahrsweide trifft Orchideenblüten | [beiersdorf-ullmann-2011-kostendatei-landschaftspflege, Anhang 4; koehler-2020-ziegenbeweidung-orchideen, S. 215] |
 | Mahd/Mulchen 1–2× jährlich | hält 1; zweimal jährlich erschöpft Stockausschlag binnen weniger Jahre | Mahdkosten in `../verfahren/waldrand-lichtung-waldwiese.md` | [schreiber-2009-weinbergsbrachen-offenhaltung, S. 26–27] |
@@ -163,8 +163,10 @@ Alle Kennzahlen: `olm-…` in `../zahlen/offenland-magerrasen.json`. Fördersät
 | Entbuschen Jungwuchs (Freischneider) | 3 → 2 bei Deckung bis etwa 40 % | 595–801 €/ha | [beiersdorf-ullmann-2011-kostendatei-landschaftspflege, Kap. 6.1.2] |
 | Roden geschlossenes Gebüsch | 4 → 2, danach Nachpflege nötig | 20.000–31.000 €/ha (2010); 3.600–43.500 €/ha (Sachsen 2017) | ebd. Kap. 6.1.4; [haefner-2017-standardkosten-entbuschung-sachsen] |
 | Nur auf den Stock setzen alle 2–4 Jahre | Fehlschlag: Aufwand steigt bis 300–600 AKh/ha | – | [schreiber-2009-weinbergsbrachen-offenhaltung, S. 25] |
-| Kontrolliertes Brennen (Winter, jährlich) | hält 1 über Jahrzehnte, Schlehe dringt nach etwa 20 Jahren ein | Zulassung nötig; Kosten offen | ebd., S. 27 |
-| Heide: Mahd/Plaggen | verjüngt überalterte Heide | offen | [appelfelder-2012-heidenutzung-proesa, S. 12] |
+| Kontrolliertes Brennen (Winter, jährlich) | hält 1 über Jahrzehnte, Schlehe dringt nach etwa 20 Jahren ein | Zulassung nötig; 225–355 €/ha (um 2003), heute rund 440 €/ha (Lüneburger Heide) | ebd., S. 27; [mueller-schaltegger-2004-heidepflege-kosten, Tab. 2, S. 187]; [vnp-2026-heidepflege-website] |
+| Heide: Mahd | verjüngt überalterte Heide | 400 €/ha (um 2003), heute rund 1.100 €/ha ohne Abfuhr | [appelfelder-2012-heidenutzung-proesa, S. 12]; [mueller-schaltegger-2004-heidepflege-kosten, Tab. 2]; [vnp-2026-heidepflege-website] |
+| Heide: Schoppern (Rohhumus abfräsen) | entfernt rund 1.046 kg Stickstoff je ha | 1.700 €/ha (um 2003), heute 8.700–9.700 €/ha mit Abfuhr | ebd. |
+| Heide: Plaggen | entfernt rund 1.685 kg Stickstoff je ha, setzt auf Rohboden zurück | 3.100 €/ha (um 2003), heute 9.600–20.000 €/ha mit Abfuhr | ebd. |
 
 Pflegeunterbrechung: Ein Jahr Pause verschiebt den Zustand um ein Jahr Richtung 2; nach Rückkehr der Pflege dauert die Erholung der Artenzahl länger als der Verfall (Annahme; Samenbank nimmt im Gebüsch ab [poschlod-1991-diasporenbank-kalkmagerrasen, S. 899]). Naturschutzwert pro Zelle: hoch in 1, mittel in 2 und frühem 3 (Saumarten, Reptilien, Neuntöter), niedrig ab 4. Muffelwild-Dichte auf offenen Kalkhängen gibt einen kleinen Malus auf den Rasenwert [barath-2013-mufflon-dolomitrasen].
 
@@ -173,5 +175,5 @@ Pflegeunterbrechung: Ein Jahr Pause verschiebt den Zustand um ein Jahr Richtung 
 - Thüringer Fläche und Erhaltungszustand je FFH-LRT (6210, 6240, 5130, 6230, 4030) aus dem Landesbericht; nur über die nicht frei lesbaren Kapitel von [lux-2014-ehz-ffh-thueringen] oder Landesdaten.
 - Abschlussergebnisse des LIFE-Projekts Steppenrasen (Fläche entbuscht, Kosten je ha, Erfolg).
 - Belegte Sukzessionszeiträume für Thüringer Borstgrasrasen, Heiden auf Buntsandstein und Säume.
-- Kosten von Plaggen und kontrolliertem Brennen je ha.
+- Thüringer Kosten von Plaggen, Schoppern und Brennen (belegt sind nur Werte aus Niedersachsen); warum Plaggen und Schoppern dort heute das Drei- bis Sechsfache von 2003 kosten, etwa ob die Abfuhr damals mitgerechnet war.
 - Langzeitergebnisse der Offenhaltungsversuche Baden-Württemberg (Buch 2009) und der Kalkmagerrasen-Teilauswertung nach 25 Jahren (Wunschliste).

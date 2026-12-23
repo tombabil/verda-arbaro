@@ -4,7 +4,7 @@ thema: verfahren
 status: schaetzung
 stand: 2026-12-23
 geltung: Deutschland (Sachsen, Bayern, Rheinland-Pfalz, Baden-Württemberg); Schweiz (Maße, Preise); Thüringen für Förderung
-quellen: [krueger-2024-amphibien-privatwald-sachsen, idelberger-hopf-2014-life-soonwald-stillgewaesser, ag-pioniergewaesser-merkblatt-4410, franz-2021-gelbbauchunke-lwf, pellet-2014-temporaere-gewaesser-karch, schrell-2023-gelbbauchunke-wirtschaftswald, bilan-2024-lwf-merkblatt-49-amphibien, ullrich-kleingewaesser-im-wald-sachsenforst, bergonzoli-2016-amphibien-muecken, kellner-jedicke-2025-wasserrueckhalt-forst-rheingau, tmuen-2023-frl-enl, stmuv-2022-lnpr, tmuenf-2025-frl-forst, lfu-bayern-2025-hygieneprotokoll, karch-2011-praxismerkblatt-gelbbauchunke, tmuen-2023-nalap-richtlinie]
+quellen: [krueger-2024-amphibien-privatwald-sachsen, idelberger-hopf-2014-life-soonwald-stillgewaesser, ag-pioniergewaesser-merkblatt-4410, franz-2021-gelbbauchunke-lwf, pellet-2014-temporaere-gewaesser-karch, schrell-2023-gelbbauchunke-wirtschaftswald, bilan-2024-lwf-merkblatt-49-amphibien, ullrich-kleingewaesser-im-wald-sachsenforst, bergonzoli-2016-amphibien-muecken, kellner-jedicke-2025-wasserrueckhalt-forst-rheingau, tmuen-2023-frl-enl, stmuv-2022-lnpr, tmuenf-2025-frl-forst, lfu-bayern-2025-hygieneprotokoll, karch-2011-praxismerkblatt-gelbbauchunke, tmuen-2023-nalap-richtlinie, naturstiftung-david-2020-steckbriefe-waldbach, beiersdorf-ullmann-2011-kostendatei-landschaftspflege]
 ---
 
 # Tümpel und Kleingewässer im Wald
@@ -39,6 +39,8 @@ Kleine, besonnte und fischfreie Gewässer sind Laichplätze für Molche, Frösch
 | Baggertümpel / effektiv bei 50 % Ausfall | 240 € / 480 € | [schrell-2023-gelbbauchunke-wirtschaftswald, Folie 40] |
 | angelegte Fahrspuren / Anteil mit Wasser | 200–300 € / knapp 60 % | ebenda |
 | Himmelsteich etwa 100 m³ | 1.000–1.500 € | [kellner-jedicke-2025-wasserrueckhalt-forst-rheingau, S. 36/41] |
+| Teich im Nebenschluss 50–100 m² / 300 m² (Thüringen) | rund 2.000 € / 25.000 € | [naturstiftung-david-2020-steckbriefe-waldbach, Steckbrief 12; Eigenangabe] |
+| Aushub Kleingewässer 300 m³, 0,8 m tief (Bayern 2010) | 2,27–3,24 €/m³; 50 m³ +130 % | [beiersdorf-ullmann-2011-kostendatei-landschaftspflege, S. 382–384] |
 | Mindestgröße Tümpel (LIFE Soonwald) | 20 m² | [idelberger-hopf-2014-life-soonwald-stillgewaesser] |
 | Gelbbauchunke: Wasserführung neuer Tümpel | ≥ 8 bzw. 6–8 bzw. ≥ 7–8 Wochen | [karch-2011-praxismerkblatt-gelbbauchunke, S. 9; ag-pioniergewaesser-merkblatt-4410; schrell-2023-gelbbauchunke-wirtschaftswald] |
 | Gelbbauchunke: Larvenentwicklung | 6–11 Wochen, zum Teil nur 4–6 | [karch-2011-praxismerkblatt-gelbbauchunke, S. 5; franz-2021-gelbbauchunke-lwf, S. 2] |

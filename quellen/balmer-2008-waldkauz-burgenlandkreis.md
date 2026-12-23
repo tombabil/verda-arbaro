@@ -24,6 +24,7 @@ Langzeitbeleg, dass Waldkäuze in einem buchendominierten Gebiet an der Grenze z
 - Alle beringten Bruten 1991–2006 fanden in Nistkästen statt; 70 Kästen waren mindestens einmal besetzt (S. 35, 41).
 - Defekte Kästen werden ausgetauscht; Kontrolle der Brutkästen meist zwei- bis dreimal je Saison (S. 36–37).
 - Gelegegröße je Jahr im Mittel 2,0–4,7 Eier, abnehmend um 0,5 Eier je Paar zwischen 1997 und 2006 (S. 35, 37).
+- Herbstbalz: Die Partner halten sich im Herbst oft gemeinsam in der künftigen Bruthöhle auf; Nistkästen spielen dabei eine wichtige Rolle. Altvögel wurden von September bis Januar gefangen. Rufzeiten oder Rufzahlen nennt die Arbeit nicht.
 
 ## Grenzen
 

@@ -2,9 +2,9 @@
 titel: Pilze außerhalb des Totholzes – Mykorrhiza je Baumart, Artenzahlen, Stickstoff, Fruchtungszeit
 thema: arten
 status: belegt
-stand: 2026-12-20
+stand: 2026-12-23
 geltung: Thüringen (Nationalpark Hainich, Rhön); Bayern, Schweiz, Europa
-quellen: [gminder-2021-pilze-nationalpark-hainich, blaschke-2022-pilze-buche, blaschke-helfer-2007-pilze-kiefer, helfer-2000-pilze-birke, peter-treindl-2022-mykorrhizapilze, kutscheidt-martens-2023-pilzwurzeln, van-der-linde-2018-ektomykorrhiza, reif-2014-waldkalkung-naturschutz, bnatschg-2026]
+quellen: [gminder-2021-pilze-nationalpark-hainich, blaschke-2022-pilze-buche, blaschke-helfer-2007-pilze-kiefer, helfer-2000-pilze-birke, peter-treindl-2022-mykorrhizapilze, kutscheidt-martens-2023-pilzwurzeln, van-der-linde-2018-ektomykorrhiza, reif-2014-waldkalkung-naturschutz, bnatschg-2026, halbwachs-2008-pilzphaenologie-kiefernforst, halbwachs-2018-fruchtungszeit-agaricomycetes]
 ---
 
 # Pilze außerhalb des Totholzes
@@ -44,6 +44,24 @@ Die meisten Waldbäume leben in Symbiose mit Mykorrhizapilzen. Buche, Eiche, Hai
 
 ### Fruchtungszeit
 
+- **Gipfelwochen in einem hessischen Kiefernforst** (wöchentliche Zählung 2000–2003, Mittel der Kalenderwoche mit den meisten Fruchtkörpern) [halbwachs-2008-pilzphaenologie-kiefernforst, Tab. 3, S. 231]; die Monatsangabe ist eigene Umrechnung:
+
+| Art | Kalenderwoche (± Standardabweichung) | entspricht |
+|---|---|---|
+| Perlpilz (*Amanita rubescens*) | 34,7 ± 5 | Ende August |
+| Fuchsiger Rötelritterling (*Lepista flaccida*) | 35 ± 4,4 | Ende August/Anfang September |
+| Rötlicher Lacktrichterling (*Laccaria laccata*) | 37 ± 4,4 | Mitte September |
+| Kirschroter Speitäubling (*Russula emetica*) | 40,3 ± 1,2 | Anfang Oktober |
+| Rotfuß-Röhrling (*Xerocomus chrysenteron*) | 40 ± 0 | Anfang Oktober |
+| Maronen-Röhrling (*Xerocomus badius*) | 39–41 ± 1,7 | Ende September bis Mitte Oktober |
+| Parasol (*Macrolepiota procera*) | 40,3 ± 2,5 | Anfang Oktober |
+| Violetter Lacktrichterling (*Laccaria amethystina*) | 40,7 ± 2,1 | Anfang Oktober |
+| Violetter Rötelritterling (*Lepista nuda*) | 41,3 ± 1,5 | Mitte Oktober |
+| Ocker-Täubling (*Russula ochroleuca*) | 41,7 ± 1,5 | Mitte Oktober |
+| Frost-Schneckling (*Hygrophorus hypothejus*) | 42,7 ± 1,5 | Mitte bis Ende Oktober |
+
+- Die meisten Arten erschienen 2001 und 2002 in der 40. Kalenderwoche, bei den Bodenpilzen im Dürrejahr 2003 erst in der 44.–46.; auslösend war etwa die gleichmäßige Herbstfeuchte des Bodens [ebd., S. 224–225].
+- **Nach Gattung (Nordeuropa, über 2.600 Arten):** Schwerpunkt fast überall im Herbst. Täublinge (*Russula*) und Risspilze (*Inocybe*) früher, Schleierlinge (*Cortinarius*) später; Helmlinge (*Mycena*) bis in den Winter, holzbewohnende Arten bis zum Winterende [halbwachs-2018-fruchtungszeit-agaricomycetes, Abb. 1, Tab. 2].
 - Für Thüringen wurden keine Fruchtungsmonate je Art ausgewertet. Mehrere europäische Langzeitreihen fanden eine breitere und später endende Fruchtungszeit. Diese Arbeiten (Kauserud et al. 2008 und 2012, Gange et al. 2007) sind nur über die Recherche-Zusammenfassung bekannt und haben keinen Steckbrief.
 
 ## Zahlen
@@ -63,9 +81,9 @@ Kennzahlen in `../zahlen/lebewelt.json` (Kennungen `lw-pilze-…`).
 
 - **Belegt:** Mykorrhizatyp je Baumart (Tabelle). Hutpilze erscheinen nur unter Ektomykorrhiza-Bäumen. Unter Ahorn, Esche und Kirsche gibt es keine Mykorrhiza-Hutpilze, nur Streu- und Holzzersetzer.
 - **Belegt:** Artenzahlen Hainich 1.632 (445 Mykorrhiza). Im bodensauren Buchenwald sind es weniger als im Kalkbuchenwald (Rhön 479 gegenüber 921).
-- **Spielannahme:** Hauptfruchtungszeit der Mykorrhizapilze August bis Oktober, nach Regen und bei Bodentemperaturen über etwa 10 °C. Dafür wurde keine Thüringer Quelle gelesen. Nach Mastjahren und in Trockenjahren gibt es weniger Fruchtkörper (Annahme).
+- **Belegt (Hessen, übertragen):** Gipfel der meisten Waldpilze Ende September bis Mitte Oktober, einzelne Arten ab Ende August; in Dürrejahren bis zu fünf Wochen später. **Spielannahme:** Beginn im August nach Regen, Bodentemperatur über etwa 10 °C; dafür wurde keine Thüringer Quelle gelesen. Nach Mastjahren und in Trockenjahren gibt es weniger Fruchtkörper (Annahme).
 
 ## Offene Fragen
 
-- Thüringer Pilz-Checkliste und Rote Liste (gesperrte Landesseite), Fruchtungsmonate je Gattung.
+- Thüringer Pilz-Checkliste und Rote Liste (gesperrte Landesseite), Fruchtungsmonate in Thüringen und in Buchen- und Fichtenwäldern (gelesen sind ein hessischer Kiefernforst und eine nordeuropäische Auswertung).
 - Belegte Partnerpilze von Eiche, Hainbuche und Douglasie.

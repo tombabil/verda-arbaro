@@ -4,7 +4,7 @@ thema: oekologie
 status: belegt
 stand: 2026-12-23
 geltung: Mitteleuropäische Buchen- und Bergmischwälder; einzelne Werte aus den Biodiversitäts-Exploratorien einschließlich Hainich-Dün
-quellen: [moning-mueller-2010-schluesselwerte-bergmischwald, moning-2009-bestandesalter-buche, gossner-2013-buchenwald-xylobionte-kaefer-merkmale, doerfler-2020-totholzanreicherung-ebrach, doerfler-weisser-2019-mehr-totholz-artenvielfalt, haeler-2021-totholz-menge-isolation-sihlwald, komonen-mueller-2018-ausbreitung-totholzorganismen, gossner-2016-totholzanreicherung-baumarten-kaefer, friess-2019-zunderschwamm-arthropoden, ainsworth-2004-indikatorpilze-buchenwald, schmidt-meyer-langer-2012-holzpilze-naturnaehezeiger, boch-2013-flechten-bewirtschaftung-exploratorien, mueller-boch-2019-moose-bewirtschaftung, kraus-krumm-2013-integrative-ansaetze, roth-2019-totholzanreicherung-ebrach]
+quellen: [moning-mueller-2010-schluesselwerte-bergmischwald, moning-2009-bestandesalter-buche, gossner-2013-buchenwald-xylobionte-kaefer-merkmale, doerfler-2020-totholzanreicherung-ebrach, doerfler-weisser-2019-mehr-totholz-artenvielfalt, haeler-2021-totholz-menge-isolation-sihlwald, komonen-mueller-2018-ausbreitung-totholzorganismen, gossner-2016-totholzanreicherung-baumarten-kaefer, friess-2019-zunderschwamm-arthropoden, ainsworth-2004-indikatorpilze-buchenwald, schmidt-meyer-langer-2012-holzpilze-naturnaehezeiger, boch-2013-flechten-bewirtschaftung-exploratorien, mueller-boch-2019-moose-bewirtschaftung, kraus-krumm-2013-integrative-ansaetze, roth-2019-totholzanreicherung-ebrach, koehler-j-2022-totholzkaefer-bienwald, paillet-2013-naturwaldreservate-frankreich, vandekerkhove-2011-altwaldstrukturen-flandern, hohlfeld-2001-bechtaler-wald-voegel, nagy-2016-kaefer-eichenaufforstung, albrich-2021-rueckkehr-altwald-rothwald, anger-foerschler-2020-brutvoegel-nordschwarzwald, blaschke-2004-pilzflora-naturwaldreservate, dyson-2024-zunderschwamm-totholz-licht]
 ---
 
 # Schwellen für Totholz, Bestandesalter und Ausbreitung nach Artengruppen
@@ -31,6 +31,23 @@ Gemessene Totholzschwellen für anspruchsvolle Totholzkäfer liegen meist zwisch
 
 **Wie schnell die Arten zurückkommen (Ergänzung 23.12.2026).** Im selben Forstbetrieb stieg das Totholz im Wirtschaftswald in zehn Jahren von 18,9 auf 49,1 m³/ha [roth-2019-totholzanreicherung-ebrach, Abschn. 2.1]. Vorher war die Vielfalt der typischen und häufigen Totholzkäfer in den früher intensiv genutzten Beständen geringer als in den Naturwaldreservaten, nach zehn Jahren gleich; dasselbe gilt für die Artenzahl der Altholz-Spezialisten unter den Käfern, die anspruchsvollsten Arten blieben dort aber sehr selten [ebd., Abschn. 3.1–3.2, Tab. 1]. Die Artenzahl der Pilze glich sich an, ihre Zusammensetzung blieb verschieden [ebd., Abschn. 3.5]. Reservate lagen in der Nähe; ohne solche Lieferbiotope ist langsamere Rückkehr zu erwarten (eigene Folgerung).
 
+**Rückkehrzeiten im Überblick (Ergänzung 23.12.2026).**
+
+| Gruppe | Beobachtung | Zeit | Beleg |
+|---|---|---|---|
+| Totholzkäfer, Reservat | Artenzahl hochgerechnet +16 und +26 % (Totholz und Klima nicht getrennt) | 22 Jahre | [koehler-j-2022-totholzkaefer-bienwald, Folie 17] |
+| Holzpilze, Reservat | 12,3 gegenüber 8,6 Arten je Probefläche | im Mittel 46 Jahre ungenutzt | [paillet-2013-naturwaldreservate-frankreich, S. 559, Tab. 3] |
+| anspruchsvolle Totholzpilze, Landschaft | von unter 1 auf über 7 % der Rasterfelder | rund zwei bis drei Jahrzehnte | [vandekerkhove-2011-altwaldstrukturen-flandern, S. 915] |
+| Höhlenbrüter, Reservat | Brutvögel insgesamt +32 bis +37 %, signifikant nur Höhlenbrüter | 24–29 Jahre | [hohlfeld-2001-bechtaler-wald-voegel, S. 66] |
+| Spechte und Kleiber, Landschaft | Verdrei- bis Vervierfachung | rund 40 Jahre | [vandekerkhove-2011-altwaldstrukturen-flandern, S. 919] |
+| Fledermäuse, Reservat | kein gesicherter Unterschied (5,7 gegenüber 4,8 Arten) | im Mittel 46 Jahre | [paillet-2013-naturwaldreservate-frankreich, S. 559, Tab. 3] |
+| Laufkäfer des Waldes nach Kahlschlag und Eichenpflanzung | 2, 7, 8 Waldarten nach 5, 15, 45 Jahren; Altbestand 5 | mit Kronenschluss, etwa 15 Jahre | [nagy-2016-kaefer-eichenaufforstung, S. 197] |
+| Waldstruktur im Bergwald | 7 von 9 Merkmalen im Urwaldbereich | rund 220 Jahre | [albrich-2021-rueckkehr-altwald-rothwald, Abstract] |
+
+Nicht überall wirkt der Schutz: In zwei Fichtengebieten des Nordschwarzwalds verdoppelte sich die Brutvogeldichte in 21 Jahren mit und ohne strengen Schutz, die Höhlenbrüter blieben gleich [anger-foerschler-2020-brutvoegel-nordschwarzwald, S. 277]. Arten folgen dem Substrat mit Verzug: Ein Käfer, der im Zunderschwamm lebt, kam in Flandern erst lange nach dem Pilz zurück [vandekerkhove-2011-altwaldstrukturen-flandern, S. 922]. Für Flechten und Moose fand sich keine belastbare Rückkehrzeit.
+
+**Zunderschwamm und Durchmesser.** In bayerischen Naturwaldreservaten saß der Pilz an Holz von 5 bis über 80 cm Durchmesser, am häufigsten bei 26–30 cm [blaschke-2004-pilzflora-naturwaldreservate, S. 8, Abb. 1]. Das ist die Verteilung der Funde; ohne das Angebot an Holz je Klasse ergibt sich keine Befallswahrscheinlichkeit. In einem Versuch in Buchenbeständen trugen 33,3 % von 1.186 Totholzobjekten Fruchtkörper, am meisten Deckung hatten Hochstümpfe unter geschlossenem Kronendach [dyson-2024-zunderschwamm-totholz-licht, S. 3–4].
+
 ## Zahlen
 
 Kennungen `as-xylobionte-…`, `as-urwaldrelikt-…`, `as-rl-holzkaefer-…`, `as-totholzmoose-…`, `as-korridor-…`, `as-hoehlenbrueter-…`, `as-holzpilze-…`, `as-voegel-mollusken-flechten-…`, `as-ebrach-…`, `as-eremit-…`, `as-zunderschwamm-…`, `as-indikatorpilze-…`, `as-flechten-hainich-…` in `wissen/zahlen/arten-strukturen.json`.
@@ -54,4 +71,5 @@ Totholzmenge über etwa 20–30 m³/ha, starkes Totholz um 50 cm und sehr alte B
 ## Offene Fragen
 
 - Schwellen für Kalkbuchenwälder Thüringens selbst sind nicht veröffentlicht.
-- Häufigkeit des Zunderschwamms nach Baumdurchmesser wurde in frei zugänglichen Quellen nicht gefunden.
+- Anteil der vom Zunderschwamm befallenen Buchen je Durchmesserklasse (nur die Verteilung der Funde ist belegt).
+- Rückkehrzeiten von Flechten und Moosen; Wirkung des Umbaus von Nadel- zu Laubwald auf Artengruppen als Zeitreihe; Fledermäuse nach Totholzanreicherung.

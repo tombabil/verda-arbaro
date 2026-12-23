@@ -1,0 +1,509 @@
+[
+  {
+    "id": "nr3-struktur-hainich-brutpaare-schwarzspecht",
+    "groesse": "Brutpaare Schwarzspecht im Nationalpark Hainich",
+    "spanne": [
+      8,
+      9
+    ],
+    "einheit": "Brutpaare",
+    "bezugsjahr": 2009,
+    "geltung": "ganzer Nationalpark einschließlich Offenland",
+    "quelle": "balmer-blank-2009-spechte-hainich",
+    "fundstelle": "S. 57, Tab. 1",
+    "status": "belegt",
+    "anmerkung": "Artenbericht 2009; Erfassungsmethode nicht beschrieben."
+  },
+  {
+    "id": "nr3-struktur-hainich-brutpaare-gruenspecht",
+    "groesse": "Brutpaare Grünspecht im Nationalpark Hainich",
+    "spanne": [
+      12,
+      16
+    ],
+    "einheit": "Brutpaare",
+    "bezugsjahr": 2009,
+    "geltung": "ganzer Nationalpark einschließlich Offenland",
+    "quelle": "balmer-blank-2009-spechte-hainich",
+    "fundstelle": "S. 57, Tab. 1",
+    "status": "belegt",
+    "anmerkung": "Artenbericht 2009; Erfassungsmethode nicht beschrieben."
+  },
+  {
+    "id": "nr3-struktur-hainich-brutpaare-grauspecht",
+    "groesse": "Brutpaare Grauspecht im Nationalpark Hainich",
+    "spanne": [
+      16,
+      18
+    ],
+    "einheit": "Brutpaare",
+    "bezugsjahr": 2009,
+    "geltung": "ganzer Nationalpark einschließlich Offenland",
+    "quelle": "balmer-blank-2009-spechte-hainich",
+    "fundstelle": "S. 57, Tab. 1",
+    "status": "belegt",
+    "anmerkung": "Artenbericht 2009; Erfassungsmethode nicht beschrieben."
+  },
+  {
+    "id": "nr3-struktur-hainich-brutpaare-buntspecht",
+    "groesse": "Brutpaare Buntspecht im Nationalpark Hainich",
+    "wert": 200,
+    "einheit": "Brutpaare",
+    "bezugsjahr": 2009,
+    "geltung": "ganzer Nationalpark einschließlich Offenland",
+    "quelle": "balmer-blank-2009-spechte-hainich",
+    "fundstelle": "S. 57, Tab. 1",
+    "status": "belegt",
+    "anmerkung": "Artenbericht 2009; Erfassungsmethode nicht beschrieben."
+  },
+  {
+    "id": "nr3-struktur-hainich-brutpaare-mittelspecht",
+    "groesse": "Brutpaare Mittelspecht im Nationalpark Hainich",
+    "spanne": [
+      60,
+      70
+    ],
+    "einheit": "Brutpaare",
+    "bezugsjahr": 2009,
+    "geltung": "ganzer Nationalpark einschließlich Offenland",
+    "quelle": "balmer-blank-2009-spechte-hainich",
+    "fundstelle": "S. 57, Tab. 1",
+    "status": "belegt",
+    "anmerkung": "Artenbericht 2009; Erfassungsmethode nicht beschrieben."
+  },
+  {
+    "id": "nr3-struktur-hainich-brutpaare-kleinspecht",
+    "groesse": "Brutpaare Kleinspecht im Nationalpark Hainich",
+    "spanne": [
+      3,
+      10
+    ],
+    "einheit": "Brutpaare",
+    "bezugsjahr": 2009,
+    "geltung": "ganzer Nationalpark einschließlich Offenland",
+    "quelle": "balmer-blank-2009-spechte-hainich",
+    "fundstelle": "S. 57, Tab. 1",
+    "status": "belegt",
+    "anmerkung": "Artenbericht 2009; Erfassungsmethode nicht beschrieben."
+  },
+  {
+    "id": "nr3-struktur-hainich-brutpaare-wendehals",
+    "groesse": "Brutpaare Wendehals im Nationalpark Hainich",
+    "spanne": [
+      20,
+      30
+    ],
+    "einheit": "Brutpaare",
+    "bezugsjahr": 2009,
+    "geltung": "ganzer Nationalpark einschließlich Offenland",
+    "quelle": "balmer-blank-2009-spechte-hainich",
+    "fundstelle": "S. 57, Tab. 1",
+    "status": "belegt",
+    "anmerkung": "Artenbericht 2009; Erfassungsmethode nicht beschrieben."
+  },
+  {
+    "id": "nr3-struktur-schwarzspecht-neue-hoehlen-thueringen",
+    "groesse": "Neue Schwarzspechthöhlen je Revier und Jahr",
+    "wert": 0.18,
+    "spanne": [
+      0.17,
+      0.2
+    ],
+    "einheit": "Höhlen je Revier und Jahr",
+    "geltung": "Thüringen, 320 km², 24 Jahre ab 1976",
+    "quelle": "meyer-meyer-2001-schwarzspechthoehlen-thueringen",
+    "fundstelle": "S. 123",
+    "status": "belegt",
+    "anmerkung": "Quelle: eine neue Höhle nur jedes fünfte bis sechste Jahr (Schätzung der Autoren); Umrechnung in den Kehrwert eigene Rechnung."
+  },
+  {
+    "id": "nr3-struktur-schwarzspecht-anteil-bruten-neue-hoehle",
+    "groesse": "Anteil der Schwarzspechtbruten in neuen Höhlen",
+    "wert": 27,
+    "einheit": "%",
+    "geltung": "Thüringen, 130 neue Höhlen bei 476 Bruten",
+    "quelle": "meyer-meyer-2001-schwarzspechthoehlen-thueringen",
+    "fundstelle": "S. 123",
+    "status": "belegt",
+    "anmerkung": "Anteil eigene Rechnung; Quelle: „jede vierte Brut“."
+  },
+  {
+    "id": "nr3-struktur-schwarzspecht-neue-hoehlen-paar-alb",
+    "groesse": "Neue Schwarzspechthöhlen je Paar und Jahr",
+    "wert": 0.2,
+    "einheit": "Höhlen je Paar und Jahr",
+    "geltung": "Schwäbische Alb, 1978–1989",
+    "quelle": "lang-rost-1990-schwarzspecht-hoehlenoekologie",
+    "fundstelle": "S. 178, 184",
+    "status": "belegt"
+  },
+  {
+    "id": "nr3-struktur-schwarzspecht-neue-hoehlen-zentrum-alb",
+    "groesse": "Neue Schwarzspechthöhlen je Höhlenzentrum und Jahr",
+    "wert": 0.1,
+    "einheit": "Höhlen je Zentrum und Jahr",
+    "geltung": "Schwäbische Alb, 1978–1989",
+    "quelle": "lang-rost-1990-schwarzspecht-hoehlenoekologie",
+    "fundstelle": "S. 182",
+    "status": "belegt"
+  },
+  {
+    "id": "nr3-struktur-schwarzspecht-hoehlenbuchen-verlust",
+    "groesse": "Verlust von Höhlenbuchen des Schwarzspechts im gesamten Zeitraum",
+    "wert": 5.6,
+    "einheit": "%",
+    "geltung": "Thüringen, 24 Jahre; 1 % Sturm, 4,6 % Einschlag",
+    "quelle": "meyer-meyer-2001-schwarzspechthoehlen-thueringen",
+    "fundstelle": "S. 126",
+    "status": "belegt",
+    "anmerkung": "Summe eigene Rechnung; entspricht grob 0,2 % je Jahr. Gilt für den Baum, nicht für die Brauchbarkeit der Höhle; viele Höhlen kamen erst im Lauf der Zeit hinzu, die Jahresrate ist deshalb eher eine Untergrenze."
+  },
+  {
+    "id": "nr3-struktur-buntspechthoehlen-zugang-alteiche",
+    "groesse": "Zugang nutzbarer Buntspechthöhlen je Hektar und Jahr",
+    "wert": 0.2,
+    "spanne": [
+      0.06,
+      0.2
+    ],
+    "einheit": "Höhlen je ha und Jahr",
+    "geltung": "Harz, über 200-jährige Traubeneichen, kaum genutzt; zwei Flächen",
+    "quelle": "guenther-hellmann-1995-buntspechthoehlen-harz",
+    "fundstelle": "S. 32",
+    "status": "belegt",
+    "anmerkung": "Eigene Umrechnung: 26 Höhlen auf 13,3 ha (Wert) und 5 auf 8,0 ha (Untergrenze) in zehn Jahren. Mindestwert, Höhlen in totem Holz fehlen weitgehend."
+  },
+  {
+    "id": "nr3-struktur-buntspechthoehlen-dichte-alteiche",
+    "groesse": "Dichte nutzbarer Buntspechthöhlen",
+    "wert": 7.4,
+    "spanne": [
+      2.8,
+      7.4
+    ],
+    "einheit": "Höhlen je ha",
+    "bezugsjahr": 1995,
+    "geltung": "Harz, über 200-jährige Traubeneichen, kaum genutzt; zwei Flächen",
+    "quelle": "guenther-hellmann-1995-buntspechthoehlen-harz",
+    "fundstelle": "S. 34, Tab. 2",
+    "status": "belegt"
+  },
+  {
+    "id": "nr3-struktur-buntspechthoehlen-verbleib-10-jahre",
+    "groesse": "Nach zehn Jahren noch nutzbare Buntspechthöhlen",
+    "wert": 91.8,
+    "einheit": "%",
+    "geltung": "Harz, lebende Eichen, n = 98",
+    "quelle": "guenther-hellmann-1995-buntspechthoehlen-harz",
+    "fundstelle": "S. 30",
+    "status": "belegt",
+    "anmerkung": "Entspricht einem Verlust von rund 0,8 % je Jahr (eigene Rechnung)."
+  },
+  {
+    "id": "nr3-struktur-buntspechthoehlen-verbleib-19-jahre",
+    "groesse": "Nach 19 Jahren noch vorhandene Buntspechthöhlen",
+    "wert": 70,
+    "einheit": "%",
+    "geltung": "Harz, lebende Eichen, n = 96",
+    "quelle": "guenther-hellmann-2005-buntspechthoehlen-harz-20-jahre",
+    "fundstelle": "S. 105",
+    "status": "belegt",
+    "anmerkung": "Entspricht rund 1,9 % Verlust je Jahr und einer Halbwertszeit von etwa 37 Jahren (eigene Rechnung, konstante Rate)."
+  },
+  {
+    "id": "nr3-struktur-totholz-anreicherung-netto-median",
+    "groesse": "Netto-Anreicherung von Totholz nach Nutzungsaufgabe, Median",
+    "wert": 1.64,
+    "spanne": [
+      0.1,
+      19
+    ],
+    "einheit": "m³/ha·a",
+    "geltung": "Buchen- und Eichenreservate Nordwest- und Mitteleuropas, 10–150 Jahre ungenutzt",
+    "quelle": "vandekerkhove-2009-totholzanreicherung-reservate",
+    "fundstelle": "S. 5",
+    "status": "belegt",
+    "anmerkung": "Spanne: unter 0,1 bis 19. Vorrat durch Zeit, also nach Abbau; nicht mit der Nachlieferung verwechseln."
+  },
+  {
+    "id": "nr3-struktur-totholz-anreicherung-oberes-quartil-mitteleuropa",
+    "groesse": "Netto-Anreicherung von Totholz, oberes Quartil Buche",
+    "wert": 2.87,
+    "einheit": "m³/ha·a",
+    "geltung": "Mitteleuropa, Buchenreservate",
+    "quelle": "vandekerkhove-2009-totholzanreicherung-reservate",
+    "fundstelle": "S. 5",
+    "status": "belegt"
+  },
+  {
+    "id": "nr3-struktur-totholz-reservate-median",
+    "groesse": "Totholzvorrat in Reservaten, Median",
+    "wert": 53,
+    "spanne": [
+      6,
+      500
+    ],
+    "einheit": "m³/ha",
+    "geltung": "Buchen- und Eichenreservate, 10–150 Jahre ungenutzt",
+    "quelle": "vandekerkhove-2009-totholzanreicherung-reservate",
+    "fundstelle": "S. 1",
+    "status": "belegt"
+  },
+  {
+    "id": "nr3-struktur-totholz-reservate-unter-50-jahre",
+    "groesse": "Totholzvorrat in Reservaten unter 50 Jahren ohne Nutzung",
+    "spanne": [
+      10,
+      75
+    ],
+    "einheit": "m³/ha",
+    "geltung": "Nordwest- und Mitteleuropa",
+    "quelle": "vandekerkhove-2009-totholzanreicherung-reservate",
+    "fundstelle": "S. 6",
+    "status": "belegt"
+  },
+  {
+    "id": "nr3-struktur-totholz-zeit-bis-urwaldmenge",
+    "groesse": "Zeit ohne Nutzung bis zu urwaldähnlichen Totholzmengen",
+    "spanne": [
+      60,
+      80
+    ],
+    "einheit": "Jahre",
+    "geltung": "Buchen- und Eichenreservate",
+    "quelle": "vandekerkhove-2009-totholzanreicherung-reservate",
+    "fundstelle": "S. 6",
+    "status": "belegt"
+  },
+  {
+    "id": "nr3-struktur-totholz-nwr-bayern-erstaufnahme",
+    "groesse": "Mittlerer Totholzvorrat, erste Aufnahme",
+    "wert": 50.3,
+    "einheit": "m³/ha",
+    "geltung": "40 Repräsentationsflächen, Naturwaldreservate Bayern",
+    "quelle": "endres-foerster-2015-dauerbeobachtung-nwr-bayern",
+    "fundstelle": "S. 34",
+    "status": "belegt"
+  },
+  {
+    "id": "nr3-struktur-totholz-nwr-bayern-zweitaufnahme",
+    "groesse": "Mittlerer Totholzvorrat, zweite Aufnahme",
+    "wert": 65.1,
+    "einheit": "m³/ha",
+    "geltung": "40 Repräsentationsflächen, Naturwaldreservate Bayern",
+    "quelle": "endres-foerster-2015-dauerbeobachtung-nwr-bayern",
+    "fundstelle": "S. 34",
+    "status": "belegt",
+    "anmerkung": "Abstand der Aufnahmen nicht angegeben."
+  },
+  {
+    "id": "nr3-struktur-totholzkaefer-zunahme-stuttpferch",
+    "groesse": "Zunahme der hochgerechneten Totholzkäfer-Artenzahl in 22 Jahren",
+    "wert": 25.8,
+    "einheit": "%",
+    "geltung": "NWR Stuttpferch, Bienwald, 1996/97 bis 2018/19",
+    "quelle": "koehler-j-2022-totholzkaefer-bienwald",
+    "fundstelle": "Folie 17",
+    "status": "belegt",
+    "anmerkung": "Vortragsfolie; Klima und Totholz nicht getrennt."
+  },
+  {
+    "id": "nr3-struktur-totholzkaefer-zunahme-moerderhaeufel",
+    "groesse": "Zunahme der hochgerechneten Totholzkäfer-Artenzahl in 22 Jahren",
+    "wert": 15.7,
+    "einheit": "%",
+    "geltung": "NWR Mörderhäufel, Bienwald, 1996/97 bis 2018/19",
+    "quelle": "koehler-j-2022-totholzkaefer-bienwald",
+    "fundstelle": "Folie 17",
+    "status": "belegt",
+    "anmerkung": "Vortragsfolie; Klima und Totholz nicht getrennt."
+  },
+  {
+    "id": "nr3-struktur-hoehlenbrueter-bannwald-mehr-reviere",
+    "groesse": "Höhere Brutvogeldichte im Bannwald gegenüber Wirtschaftswald",
+    "spanne": [
+      32,
+      37
+    ],
+    "einheit": "%",
+    "geltung": "Bechtaler Wald, 24 und 29 Jahre nach Nutzungsaufgabe",
+    "quelle": "hohlfeld-2001-bechtaler-wald-voegel",
+    "fundstelle": "S. 66",
+    "status": "belegt",
+    "anmerkung": "Alle Brutvögel; signifikant nur bei Höhlenbrütern."
+  },
+  {
+    "id": "nr3-struktur-pilzarten-reservat",
+    "groesse": "Holzpilzarten je Probefläche, Reservat",
+    "wert": 12.3,
+    "einheit": "Arten",
+    "geltung": "Frankreich, im Mittel 46 Jahre ungenutzt",
+    "quelle": "paillet-2013-naturwaldreservate-frankreich",
+    "fundstelle": "S. 559, Tab. 3",
+    "status": "belegt",
+    "anmerkung": "Wirtschaftswald 8,6; signifikant."
+  },
+  {
+    "id": "nr3-struktur-fledermausarten-reservat",
+    "groesse": "Fledermausarten je Probefläche, Reservat",
+    "wert": 5.7,
+    "einheit": "Arten",
+    "geltung": "Frankreich, im Mittel 46 Jahre ungenutzt",
+    "quelle": "paillet-2013-naturwaldreservate-frankreich",
+    "fundstelle": "S. 559, Tab. 3",
+    "status": "belegt",
+    "anmerkung": "Wirtschaftswald 4,8; nicht signifikant."
+  },
+  {
+    "id": "nr3-struktur-waldkraeuter-ausbreitung-aufforstung",
+    "groesse": "Mittlere Ausbreitungsrate je Waldkrautart, am weitesten entferntes Exemplar",
+    "spanne": [
+      0.37,
+      8.2
+    ],
+    "einheit": "m/a",
+    "geltung": "Südschweden, 15–18-jährige Pflanzungen auf Acker neben altem Wald",
+    "quelle": "roop-2009-krautschicht-aufforstung",
+    "fundstelle": "S. 4",
+    "status": "belegt"
+  },
+  {
+    "id": "nr3-struktur-bingelkraut-ausbreitung",
+    "groesse": "Ausbreitungsrate Wald-Bingelkraut",
+    "wert": 1.25,
+    "spanne": [
+      0.31,
+      1.25
+    ],
+    "einheit": "m/a",
+    "geltung": "Südschweden, junge Pflanzung, am weitesten entferntes Exemplar",
+    "quelle": "roop-2009-krautschicht-aufforstung",
+    "fundstelle": "S. 19, Tab. 10",
+    "status": "belegt",
+    "anmerkung": "Untergrenze: Lage der größten Deckung."
+  },
+  {
+    "id": "nr3-struktur-laufkaefer-waldarten-15-jahre",
+    "groesse": "Waldarten unter den Laufkäfern 15 Jahre nach Kahlschlag und Eichenpflanzung",
+    "wert": 7,
+    "einheit": "Arten",
+    "geltung": "Ungarn, Sandsteppen-Eichenwald; 5 Jahre: 2, 45 Jahre: 8, Altbestand 130 Jahre: 5",
+    "quelle": "nagy-2016-kaefer-eichenaufforstung",
+    "fundstelle": "S. 197",
+    "status": "belegt"
+  },
+  {
+    "id": "nr3-struktur-zunderschwamm-besiedelte-objekte",
+    "groesse": "Anteil der Totholzobjekte mit Fruchtkörpern des Zunderschwamms",
+    "wert": 33.3,
+    "einheit": "%",
+    "geltung": "Buchenbestände, Versuch mit Stämmen, Stöcken und Hochstümpfen, n = 1.186",
+    "quelle": "dyson-2024-zunderschwamm-totholz-licht",
+    "fundstelle": "S. 3",
+    "status": "belegt"
+  },
+  {
+    "id": "nr3-struktur-zunderschwamm-durchmesser",
+    "groesse": "Durchmesser des vom Zunderschwamm besiedelten Holzes",
+    "spanne": [
+      5,
+      80
+    ],
+    "einheit": "cm",
+    "geltung": "bayerische Naturwaldreservate",
+    "quelle": "blaschke-2004-pilzflora-naturwaldreservate",
+    "fundstelle": "S. 8, Abb. 1; Text zu Abb. 9",
+    "status": "belegt",
+    "anmerkung": "Häufigste Fundklasse 26–30 cm (Diagramm); Anteil der Funde, keine Befallswahrscheinlichkeit."
+  },
+  {
+    "id": "nr3-struktur-trem-netto-buche-35-65",
+    "groesse": "Nettozunahme des Anteils der Buchen mit mindestens einem Mikrohabitat, Übergang 35–50 zu 50–65 cm",
+    "wert": 0.35,
+    "spanne": [
+      0.26,
+      0.43
+    ],
+    "einheit": "%-Punkte je Jahr",
+    "geltung": "lebende Bäume, deutsche Übungsflächen",
+    "quelle": "kraus-2022-trems-datensatz",
+    "fundstelle": "eigene Rechnung aus der Auswertung des deutschen Teils",
+    "status": "schaetzung",
+    "anmerkung": "Eigene Schätzung: Unterschied der Anteile benachbarter BHD-Klassen (Kennzahlen as-mikrohabitate-*), geteilt durch die Zeit zwischen den Klassenmitten bei 4 mm Durchmesserzuwachs je Jahr; Spanne für 3 und 5 mm. Raum-für-Zeit-Annahme, Zuwachs gesetzt, Auswahl durch Nutzung nicht getrennt; Nettozunahme nach Verlust."
+  },
+  {
+    "id": "nr3-struktur-trem-netto-buche-ab-65",
+    "groesse": "Nettozunahme des Anteils der Buchen mit mindestens einem Mikrohabitat, Übergang 50–65 zu ab 65 cm",
+    "wert": 0.51,
+    "spanne": [
+      0.38,
+      0.63
+    ],
+    "einheit": "%-Punkte je Jahr",
+    "geltung": "lebende Bäume, deutsche Übungsflächen",
+    "quelle": "kraus-2022-trems-datensatz",
+    "fundstelle": "eigene Rechnung aus der Auswertung des deutschen Teils",
+    "status": "schaetzung",
+    "anmerkung": "Eigene Schätzung: Unterschied der Anteile benachbarter BHD-Klassen (Kennzahlen as-mikrohabitate-*), geteilt durch die Zeit zwischen den Klassenmitten bei 4 mm Durchmesserzuwachs je Jahr; Spanne für 3 und 5 mm. Raum-für-Zeit-Annahme, Zuwachs gesetzt, Auswahl durch Nutzung nicht getrennt; Nettozunahme nach Verlust."
+  },
+  {
+    "id": "nr3-struktur-trem-netto-eiche-20-65",
+    "groesse": "Nettozunahme des Anteils der Eichen mit mindestens einem Mikrohabitat, 20 bis 65 cm",
+    "wert": 0.77,
+    "spanne": [
+      0.54,
+      1.03
+    ],
+    "einheit": "%-Punkte je Jahr",
+    "geltung": "lebende Bäume, deutsche Übungsflächen",
+    "quelle": "kraus-2022-trems-datensatz",
+    "fundstelle": "eigene Rechnung aus der Auswertung des deutschen Teils",
+    "status": "schaetzung",
+    "anmerkung": "Eigene Schätzung: Unterschied der Anteile benachbarter BHD-Klassen (Kennzahlen as-mikrohabitate-*), geteilt durch die Zeit zwischen den Klassenmitten bei 4 mm Durchmesserzuwachs je Jahr; Spanne für 3 und 5 mm. Raum-für-Zeit-Annahme, Zuwachs gesetzt, Auswahl durch Nutzung nicht getrennt; Nettozunahme nach Verlust."
+  },
+  {
+    "id": "nr3-struktur-trem-netto-fichte-20-65",
+    "groesse": "Nettozunahme des Anteils der Fichten mit mindestens einem Mikrohabitat, 20 bis 65 cm",
+    "wert": 0.28,
+    "spanne": [
+      0.16,
+      0.43
+    ],
+    "einheit": "%-Punkte je Jahr",
+    "geltung": "lebende Bäume, deutsche Übungsflächen",
+    "quelle": "kraus-2022-trems-datensatz",
+    "fundstelle": "eigene Rechnung aus der Auswertung des deutschen Teils",
+    "status": "schaetzung",
+    "anmerkung": "Eigene Schätzung: Unterschied der Anteile benachbarter BHD-Klassen (Kennzahlen as-mikrohabitate-*), geteilt durch die Zeit zwischen den Klassenmitten bei 4 mm Durchmesserzuwachs je Jahr; Spanne für 3 und 5 mm. Raum-für-Zeit-Annahme, Zuwachs gesetzt, Auswahl durch Nutzung nicht getrennt; Nettozunahme nach Verlust."
+  },
+  {
+    "id": "nr3-struktur-trem-netto-mulmhoehle-buche-ab-65",
+    "groesse": "Nettozunahme des Anteils der Buchen mit Mulmhöhle, Übergang 50–65 zu ab 65 cm",
+    "wert": 0.14,
+    "spanne": [
+      0.11,
+      0.18
+    ],
+    "einheit": "%-Punkte je Jahr",
+    "geltung": "lebende Bäume, deutsche Übungsflächen",
+    "quelle": "kraus-2022-trems-datensatz",
+    "fundstelle": "eigene Rechnung aus der Auswertung des deutschen Teils",
+    "status": "schaetzung",
+    "anmerkung": "Eigene Schätzung: Unterschied der Anteile benachbarter BHD-Klassen (Kennzahlen as-mikrohabitate-*), geteilt durch die Zeit zwischen den Klassenmitten bei 4 mm Durchmesserzuwachs je Jahr; Spanne für 3 und 5 mm. Raum-für-Zeit-Annahme, Zuwachs gesetzt, Auswahl durch Nutzung nicht getrennt; Nettozunahme nach Verlust."
+  },
+  {
+    "id": "nr3-struktur-trem-brutto-spechthoehle-buche",
+    "groesse": "Bildungsrate von Spechthöhlen an lebenden Buchen ab etwa 50 cm",
+    "wert": 0.18,
+    "spanne": [
+      0.14,
+      0.35
+    ],
+    "einheit": "% der Bäume je Jahr",
+    "geltung": "lebende Buchen, Übergang 50–65 zu ab 65 cm",
+    "quelle": "kraus-2022-trems-datensatz",
+    "fundstelle": "eigene Rechnung aus der Auswertung des deutschen Teils",
+    "status": "schaetzung",
+    "anmerkung": "Eigene Schätzung: Unterschied der Anteile benachbarter BHD-Klassen (Kennzahlen as-mikrohabitate-*), geteilt durch die Zeit zwischen den Klassenmitten bei 4 mm Durchmesserzuwachs je Jahr; Spanne für 3 und 5 mm. Raum-für-Zeit-Annahme, Zuwachs gesetzt, Auswahl durch Nutzung nicht getrennt. Zuzüglich Ersatz der Verluste: 2 % je Jahr (Wert), 1 % und 7,6 % (Spanne), nach den Harzer Höhlen und spinu-2024."
+  }
+]

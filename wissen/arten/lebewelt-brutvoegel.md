@@ -2,16 +2,16 @@
 titel: Brutvögel der Wälder – Gemeinschaften, Siedlungsdichten, Wirkung der Bewirtschaftung, Jahreslauf und Brutzeit-Regeln
 thema: arten
 status: belegt
-stand: 2026-12-20
+stand: 2026-12-23
 geltung: Thüringen (Pöllwitzer Wald, Thüringer Wald, Hainich-Dün, Artenliste); Mitteldeutschland (Harz, Göttinger Wald); Deutschland (Trends, Indikator, Recht)
-quellen: [corsmann-1989-buchenwald-brutvoegel, hellmann-1998-brockenurwald-voegel, oelke-1981-fichtenwald-westharz-voegel, leikauf-2019-poellwitzer-wald-brutvoegel, mey-1997-thueringer-wald-offenlandvoegel, utschick-2004-leitarten-waldvoegel, jung-2024-vogeldiversitaet-exploratorien, schall-2018-bewirtschaftung-biodiversitaet-buche, schall-2020-multidiversitaet-landschaft, kamp-2021-brutvogeltrends-deutschland, graser-2023-stoerung-harz-voegel, tiebel-2017-strukturelemente-voegel, rost-grimm-2004-artenliste-voegel-thueringen, pfeifer-2023-rezension-brutvogelatlas-thueringen, dda-2025-erfassungstermine-brutvoegel, destatis-2026-indikator-artenvielfalt, bnatschg-2026, thuerwaldg-2026, thueringenforst-2016-mi-holzernte-naturschutz, pefc-2020-d-1002-1-standards, fsc-2024-umsetzungshilfe-standard-3-1]
+quellen: [corsmann-1989-buchenwald-brutvoegel, hellmann-1998-brockenurwald-voegel, oelke-1981-fichtenwald-westharz-voegel, leikauf-2019-poellwitzer-wald-brutvoegel, mey-1997-thueringer-wald-offenlandvoegel, utschick-2004-leitarten-waldvoegel, jung-2024-vogeldiversitaet-exploratorien, schall-2018-bewirtschaftung-biodiversitaet-buche, schall-2020-multidiversitaet-landschaft, kamp-2021-brutvogeltrends-deutschland, graser-2023-stoerung-harz-voegel, tiebel-2017-strukturelemente-voegel, rost-grimm-2004-artenliste-voegel-thueringen, pfeifer-2023-rezension-brutvogelatlas-thueringen, dda-2025-erfassungstermine-brutvoegel, destatis-2026-indikator-artenvielfalt, bnatschg-2026, thuerwaldg-2026, thueringenforst-2016-mi-holzernte-naturschutz, pefc-2020-d-1002-1-standards, fsc-2024-umsetzungshilfe-standard-3-1, bauer-hohlfeld-2005-taubergrund-voegel, hohlfeld-2001-bechtaler-wald-voegel, ansorge-koeck-1981-auwald-bitterfeld-voegel, balmer-blank-2009-spechte-hainich, balmer-2008-waldkauz-burgenlandkreis]
 ---
 
 # Brutvögel der Wälder
 
 ## Kurzfassung
 
-Mitteleuropäische Wirtschaftswälder tragen etwa 20–45 Brutpaare je 10 ha; Buchen- und Fichtenwälder unterscheiden sich in der Dichte kaum, Buchenwälder sind artenreicher [oelke-1981-fichtenwald-westharz-voegel, Zusammenfassung]. In fast allen Waldtypen dominiert der Buchfink (*Fringilla coelebs*); im Fichtenwald folgen Wintergoldhähnchen (*Regulus regulus*), Rotkehlchen (*Erithacus rubecula*) und Tannenmeise (*Periparus ater*), im Kalkbuchenwald Kohlmeise (*Parus major*) und Baumpieper (*Anthus trivialis*). Junge Stangenhölzer sind am artenärmsten, reife und strukturreiche Bestände am reichsten [jung-2024-vogeldiversitaet-exploratorien, Results]. Lichtungen, Windwurf- und Käferflächen bringen Offenland- und Pionierarten (Baumpieper, Heidelerche, Goldammer, Fitis); unberäumte Flächen sind artenreicher als beräumte [graser-2023-stoerung-harz-voegel]. Bundesweit nahmen Waldvögel 2006–2018 um 13,2 % zu [kamp-2021-brutvogeltrends-deutschland, Tab. 1]. Eine allgemeine gesetzliche Brutzeitsperre für die Holzernte im Wald gibt es nicht; Auflagen bestehen örtlich in Vogelschutzgebieten. Spechte, Raufuß- und Sperlingskauz, Hohltaube und Schwarzstorch siehe die eigenen Einträge.
+Mitteleuropäische Wirtschaftswälder tragen etwa 20–45 Brutpaare je 10 ha; Buchen- und Fichtenwälder unterscheiden sich in der Dichte kaum, Buchenwälder sind artenreicher [oelke-1981-fichtenwald-westharz-voegel, Zusammenfassung]. Eichen-Hainbuchen- und Hartholzauenwälder liegen mit rund 55–145 Revieren je 10 ha deutlich höher, gemessen allerdings auf kleinen Flächen außerhalb Thüringens [bauer-hohlfeld-2005-taubergrund-voegel]; [hohlfeld-2001-bechtaler-wald-voegel]; [ansorge-koeck-1981-auwald-bitterfeld-voegel]. In fast allen Waldtypen dominiert der Buchfink (*Fringilla coelebs*); im Fichtenwald folgen Wintergoldhähnchen (*Regulus regulus*), Rotkehlchen (*Erithacus rubecula*) und Tannenmeise (*Periparus ater*), im Kalkbuchenwald Kohlmeise (*Parus major*) und Baumpieper (*Anthus trivialis*). Junge Stangenhölzer sind am artenärmsten, reife und strukturreiche Bestände am reichsten [jung-2024-vogeldiversitaet-exploratorien, Results]. Lichtungen, Windwurf- und Käferflächen bringen Offenland- und Pionierarten (Baumpieper, Heidelerche, Goldammer, Fitis); unberäumte Flächen sind artenreicher als beräumte [graser-2023-stoerung-harz-voegel]. Bundesweit nahmen Waldvögel 2006–2018 um 13,2 % zu [kamp-2021-brutvogeltrends-deutschland, Tab. 1]. Eine allgemeine gesetzliche Brutzeitsperre für die Holzernte im Wald gibt es nicht; Auflagen bestehen örtlich in Vogelschutzgebieten. Spechte, Raufuß- und Sperlingskauz, Hohltaube und Schwarzstorch siehe die eigenen Einträge.
 
 ## Grundlagen
 
@@ -24,12 +24,18 @@ Mitteleuropäische Wirtschaftswälder tragen etwa 20–45 Brutpaare je 10 ha; Bu
 | Fichtenwälder Westharz (650 ha, 1972) | – | 25–45 | Buchfink 11,7; Wintergoldhähnchen 4,6; Rotkehlchen 2,9; Tannenmeise 2,2 | [oelke-1981-fichtenwald-westharz-voegel, Zusammenfassung, Tab. 15] |
 | montaner Fichten-Naturwald (Brocken, 75 ha, 1994–96) | 34 | 20,4 | Buchfink 4,1; Rotkehlchen 2,1; Tannenmeise 1,9; Zaunkönig 1,5 | [hellmann-1998-brockenurwald-voegel, Tab. 9] |
 | Kiefern-Fichten-Mischwald Ostthüringen (1.893 ha, 2018; nur wertgebende Arten) | 34 | – | Reviere gesamt: Baumpieper 29; Misteldrossel 27; Goldammer 19; Waldlaubsänger 14 | [leikauf-2019-poellwitzer-wald-brutvoegel, Tab. 1] |
+| Eichen-Hainbuchenwald, Taubergrund: Lindach (1999, etwa 100-jährig) | – | Bannwald 84,8; Wirtschaftswald 80,2 (Reviere) | Buchfink, Rotkehlchen, Kohlmeise | [bauer-hohlfeld-2005-taubergrund-voegel, Tab. 7 und 8] |
+| Eichen-Hainbuchenwald, Taubergrund: Stammberg (2000, 200-jährige Eichen) | – | Bannwald 58,8; Wirtschaftswald 56,4 (Reviere) | Kohlmeise, Buchfink, Rotkehlchen | [bauer-hohlfeld-2005-taubergrund-voegel, Tab. 11 und 12] |
+| Stieleichen-Hainbuchenwald, Oberrhein (Bechtaler Wald, 1994 und 1999) | – | Bannwald 105,2 und 143,6; Wirtschaftswald 65,3 und 98,1 (Reviere) | Bannwald 1999: Star 31,5; Buchfink 16,4; Mönchsgrasmücke 13,9; Zaunkönig 9,9; Rotkehlchen 9,1 | [hohlfeld-2001-bechtaler-wald-voegel, Tab. 3 und 4] |
+| Hartholzaue an der Mulde bei Bitterfeld (14 ha, 1976 und 1979; nur Singvögel, mit Nistkästen) | – | 84,3 und 108,6 | 1979: Star 14,3; Trauerschnäpper 12,9; Buchfink 12,1; Feldsperling 12,1; Zilpzalp 7,9 | [ansorge-koeck-1981-auwald-bitterfeld-voegel, Tab. 1] |
 | Kahlschlag, Kultur, Schonung (Westharz) | signifikant weniger | signifikant weniger | Offenlandarten: Wiesenpieper, Feldlerche, Bachstelze | [oelke-1981-fichtenwald-westharz-voegel, S. 228] |
 
 - **Leitarten nach Flade (1994)**, nur als Teilwiedergabe gelesen: für Eichen-Hainbuchen- und Buchenwälder u. a. Kleiber (*Sitta europaea*), Sumpfmeise (*Poecile palustris*), Gartenbaumläufer (*Certhia brachydactyla*), Waldlaubsänger (*Phylloscopus sibilatrix*), Trauerschnäpper (*Ficedula hypoleuca*), Hohltaube, Mittelspecht; im bodensauren Buchenwald auch Zwergschnäpper (*Ficedula parva*) und Raufußkauz; in Aue und Eichen-Hainbuchenwald der Pirol (*Oriolus oriolus*) [utschick-2004-leitarten-waldvoegel, Tab. 1, S. 33]. Der Kernbeißer (*Coccothraustes coccothraustes*) wird dem Eichen-Hainbuchenwald zugeordnet, Waldschnepfe (*Scolopax rusticola*) und Berglaubsänger dem Moorwald [ebd., Fußzeile]. Flades Leitarten für Nadelforste und Kahlschläge waren nicht frei zugänglich.
 - **Fichtensamen-Abhängige** (Fichtenkreuzschnabel *Loxia curvirostra*, Erlenzeisig *Spinus spinus*) lassen die Gesamtdichte im Fichtenwald von Jahr zu Jahr um bis etwa 50 % schwanken [hellmann-1998-brockenurwald-voegel, S. 103].
 - **Kleine Altholzinseln** tragen im Nadelwald überproportional viele Höhlen- und Altholzarten: ein etwa 4 ha großer Buchen-Altbestand im Pöllwitzer Wald beherbergte 4 von 10 Hohltaubenpaaren [leikauf-2019-poellwitzer-wald-brutvoegel, S. 162].
-- Für den Hainich wurden keine frei zugänglichen Siedlungsdichten je Art gefunden.
+- **Eichen- und Auwald gegen Buche und Fichte:** Die hohen Werte kommen vor allem von Höhlenbrütern (Star, Meisen, Kleiber) und Gebüschbrütern. Kleine Flächen mit viel Rand, Nistkästen und warme Lage heben sie zusätzlich. Für Thüringer Eichen-Hainbuchenwälder passt nach Klima und Boden eher der Taubergrund (55–85) als der Oberrhein (eigene Einschätzung).
+- **Mittelspecht:** in diesen Flächen nur 0–2,4 Reviere je 10 ha [hohlfeld-2001-bechtaler-wald-voegel, Tab. 3]; [bauer-hohlfeld-2005-taubergrund-voegel].
+- **Hainich:** Belegt sind nur Bestandszahlen der Spechte für den ganzen Nationalpark, etwa 200 Paare Buntspecht, 60–70 Mittelspecht, 16–18 Grauspecht und 8–9 Schwarzspecht [balmer-blank-2009-spechte-hainich, Tab. 1]. Siedlungsdichten je Waldtyp und aller übrigen Arten fehlen.
 
 ### Wirkung der Bewirtschaftung
 
@@ -73,6 +79,7 @@ Kennzahlen in `../zahlen/lebewelt.json` (Kennungen `lw-voegel-…`).
 
 ## Streitpunkte
 
+- **Spanne der Gesamtdichte:** Die Regel „20–45 Brutpaare je 10 ha“ stammt aus Buchen- und Fichtenwäldern des Harzes [oelke-1981-fichtenwald-westharz-voegel]. In Eichen-Hainbuchen- und Auwald wurde das Doppelte bis Dreifache gefunden. Ein Teil davon ist Methode (Fläche unter 25 ha, Reviere statt Brutpaare).
 - **Dichte im Fichtenwald:** 25–45 Paare je 10 ha im Westharz [oelke-1981-fichtenwald-westharz-voegel] gegenüber 20,4 im Brocken-Naturwald [hellmann-1998-brockenurwald-voegel]; die Brocken-Autoren erklären das mit dem Hochlagenklima.
 - **Betriebsformen:** Ein Altersklassen-Mosaik erhält über viele Artengruppen die höchste regionale Vielfalt [schall-2018-bewirtschaftung-biodiversitaet-buche]; eine Erwiderung von 2021 wurde nicht gelesen. Für Vögel allein ist der Befund weniger eindeutig, weil sie von ungenutzten Anteilen profitieren [schall-2020-multidiversitaet-landschaft].
 - **Indikatorwerte:** Die Werte vor und nach der Überarbeitung 2019–2022 sind nicht vergleichbar; das BfN nennt laut Suchergebnissen 83–84 % für 2023/2024 (nicht am Original geprüft).
@@ -84,14 +91,15 @@ Kennzahlen in `../zahlen/lebewelt.json` (Kennungen `lw-voegel-…`).
 
 ## Bedeutung für die Simulation
 
-- **Belegt:** Gesamtdichte 20–45 Paare je 10 ha in Altbeständen; Kahlschlag und Dickung deutlich weniger; Buchfink überall häufigste Art.
+- **Belegt:** Gesamtdichte 20–45 Paare je 10 ha in Buchen- und Fichten-Altbeständen; Kahlschlag und Dickung deutlich weniger; Buchfink fast überall unter den häufigsten Arten, im Eichen- und Auwald aber Star oder Kohlmeise gleichauf oder davor.
+- **Schätzung:** Eichen-Hainbuchenwald in Thüringen 55–85 Reviere je 10 ha (Werte des Taubergrunds übertragen), Hartholzaue 80–110 (eine Fläche bei Bitterfeld, nur Singvögel). Plenterwald ohne Beleg: wie der Buchenwald ansetzen.
 - **Belegt:** Nach einer Störung steigt der Baumpieper nach 5–6 Jahren auf sein Maximum, Fitis und Heckenbraunelle nach 10–15 Jahren; unberäumt mehr Arten als beräumt.
 - **Belegt (Zeitfenster):** Gesangskulisse Januar–Februar nur Standvögel (Waldkauz, Kleiber, Meisen), ab Ende März Zilpzalp und Mönchsgrasmücke, ab Ende April Kuckuck, Waldlaubsänger, Pirol; ab Juli Verstummen; im Herbst Durchzug von Buchfinken.
 - **Akustik:** Morgenchor-Beginn je Art relativ zum Sonnenaufgang, Abendgesang, Eulen- und Schnepfenbalz sowie Erkennungsweiten sind seit 20.12.2026 im Eintrag `klanglandschaft-wald.md` belegt (Kennzahlen `kl-vogel-…` in `../zahlen/klanglandschaft.json`).
-- **Spielannahme:** Herbstgesang des Rotkehlchens und Herbstbalz des Waldkauzes in Thüringen ohne gelesene Quelle; Verspätung der Ankunft im Thüringer Wald um etwa eine Woche je 200 m Höhe (abgeleitet aus Brocken- und DWD-Pflanzenwerten, nicht belegt).
+- **Spielannahme:** Herbstgesang des Rotkehlchens in Thüringen ohne eigene Messung (Zeitleisten aus Nordrhein-Westfalen); Herbstbalz des Waldkauzes belegt für den benachbarten Burgenlandkreis, ohne Rufzeiten [balmer-2008-waldkauz-burgenlandkreis]; Verspätung der Ankunft im Thüringer Wald um etwa eine Woche je 200 m Höhe (abgeleitet aus Brocken- und DWD-Pflanzenwerten, nicht belegt).
 
 ## Offene Fragen
 
-- Siedlungsdichten für Hainich, Thüringer Wald und Kiefernforste; Flade-Leitarten für Nadelforste und Kahlschläge.
+- Siedlungsdichten für Hainich (außer Spechtbeständen), Thüringer Wald, Kiefernforste und Plenterwald sowie für Thüringer Eichen- und Auwälder; Flade-Leitarten für Nadelforste und Kahlschläge.
 - Thüringer Rote Liste der Brutvögel 2021 im Original (gesperrte Seite) und der Brutvogelatlas.
 - Liste der 10 Arten des Teilindikators Wälder; Schutzgebietsverordnungen mit Holzernte-Sperrzeiten in Thüringen.

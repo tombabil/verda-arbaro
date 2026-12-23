@@ -4,7 +4,7 @@ thema: offenland
 status: belegt
 stand: 2026-12-23
 geltung: Thüringen; Bundesrecht und EU-Recht, soweit es dort gilt
-quellen: [bnatschg-2026, thuernatg-2019, tlt-2018-drs-6-6500-thuernatg, thuerwaldg-2026-amtlich, gapkondg-2026, gapkondv-2026, eugh-2024-c-47-23-maehwiesen, dvs-2023-massnahmensteckbriefe-agrarumwelt, tlt-2023-drs-7-7997-kulap-ganzjahresweide, tlt-2023-drs-7-8933-schafhaltung, tlt-2024-drs-7-10508-kulap-biotopgruenland, tlt-2024-drs-7-10507-natura2000-stationen, add-rlp-2026-merkblatt-oer4, add-rlp-2026-merkblatt-oer5, tmuen-2023-frl-enl, tmuen-2024-lage-der-natur-thueringen, tmuenf-2025-frl-forst, trostorff-2025-pepl-ngp-thueringer-wald, tmuen-2023-nalap-richtlinie]
+quellen: [bnatschg-2026, thuernatg-2019, tlt-2018-drs-6-6500-thuernatg, thuerwaldg-2026-amtlich, gapkondg-2026, gapkondv-2026, eugh-2024-c-47-23-maehwiesen, dvs-2023-massnahmensteckbriefe-agrarumwelt, tlt-2023-drs-7-7997-kulap-ganzjahresweide, tlt-2023-drs-7-8933-schafhaltung, tlt-2024-drs-7-10508-kulap-biotopgruenland, tlt-2024-drs-7-10507-natura2000-stationen, add-rlp-2026-merkblatt-oer4, add-rlp-2026-merkblatt-oer5, tmuen-2023-frl-enl, tmuen-2024-lage-der-natur-thueringen, tmuenf-2025-frl-forst, trostorff-2025-pepl-ngp-thueringer-wald, tmuen-2023-nalap-richtlinie, tmuen-2022-kulap-naturschutzmassnahmen]
 ---
 
 # Offenland: Recht und Förderung
@@ -15,7 +15,7 @@ Dieser Eintrag beschreibt, was Gesetze und Förderrichtlinien regeln. Er ist kei
 
 Für Offenland in und am Wald gelten drei Rechtskreise nebeneinander. **Waldrecht:** Waldwiesen, Wildäsungsflächen, Blößen, Waldwege und Leitungstrassen bis 10 m Breite sind in Thüringen Wald [thuerwaldg-2026-amtlich, § 2 Abs. 2]; wer daraus Acker oder Weide außerhalb des Waldes machen will, braucht eine Umwandlungsgenehmigung, wer Offenland aufforstet, eine Erstaufforstungsgenehmigung, und aufgelassenes Land gilt in der Regel nach spätestens fünf Jahren Gehölzaufwuchs als Wald (Einzelheiten im Eintrag `../recht/laender/thueringen-umwandlung-erstaufforstung.md`). **Naturschutzrecht:** Trockenrasen, Borstgrasrasen, Heiden, Block- und Schutthalden, offene Felsen, Höhlen, magere Flachland- und Berg-Mähwiesen der FFH-Typen, Streuobstwiesen, Steinriegel und Trockenmauern sind bundesweit gesetzlich geschützte Biotope [bnatschg-2026, § 30 Abs. 2]; Thüringen ergänzt Bergwiesen, trockenwarme Staudenfluren, offene Felsbildungen, aufgelassene Gruben und Steinbrüche, Lesesteinwälle, Hohlwege und Erdfälle [tlt-2018-drs-6-6500-thuernatg, § 15 Abs. 1; thuernatg-2019, § 15]. Zerstören oder erheblich beeinträchtigen ist verboten – **nicht** verboten ist es, sie verbuschen zu lassen: Eine Pflegepflicht des Eigentümers entsteht bei Nutzungsaufgabe nicht [thuernatg-2019, § 15 Abs. 4]. **Agrarrecht:** Wer GAP-Zahlungen bezieht, darf Dauergrünland nur mit Genehmigung umbrechen, in FFH- und Vogelschutzgebieten gar nicht, und Hecken, Feldgehölze, Raine und Lesesteinwälle nicht beseitigen [gapkondg-2026, §§ 5, 12; gapkondv-2026, § 19].
 
-Geld für die Pflege kommt in Thüringen vor allem aus dem **KULAP 2022**: Mahd von Biotopgrünland 325–550 €/ha und Jahr je nach Hangneigung und Auflagen, Beweidung 300–475 €, Hüteschafhaltung 400–625 €, Ganzjahresweide 350–400 €, Streuobstschnitt 20 € je Baum (nur sekundär belegt) [dvs-2023-massnahmensteckbriefe-agrarumwelt, S. 28–29]. Dazu kommen bundesweite Öko-Regelungen (2026 etwa 100 €/ha für extensives Grünland, etwa 210 €/ha für Kennarten-Grünland) [add-rlp-2026-merkblatt-oer4; add-rlp-2026-merkblatt-oer5] und für investive Biotopmaßnahmen die ENL-Richtlinie (80–100 %, ab 25.000 € Vorhabenvolumen) [tmuen-2023-frl-enl]. Diese Zahlungen erhalten nur Landwirte mit förderfähiger landwirtschaftlicher Fläche; Offenland, das rechtlich Wald ist, fällt in der Regel heraus (siehe Streitpunkte).
+Geld für die Pflege kommt in Thüringen vor allem aus dem **KULAP 2022**: Mahd von Biotopgrünland 325–550 €/ha und Jahr je nach Hangneigung und Auflagen, Beweidung 300–475 €, Hüteschafhaltung 400–625 €, Ganzjahresweide 350–400 €, Streuobstschnitt 20 € je Baum [tmuen-2022-kulap-naturschutzmassnahmen, S. 40–56; dvs-2023-massnahmensteckbriefe-agrarumwelt, S. 28–29]. Dazu kommen bundesweite Öko-Regelungen (2026 etwa 100 €/ha für extensives Grünland, etwa 210 €/ha für Kennarten-Grünland) [add-rlp-2026-merkblatt-oer4; add-rlp-2026-merkblatt-oer5] und für investive Biotopmaßnahmen die ENL-Richtlinie (80–100 %, ab 25.000 € Vorhabenvolumen) [tmuen-2023-frl-enl]. Diese Zahlungen erhalten nur Landwirte mit förderfähiger landwirtschaftlicher Fläche; Offenland, das rechtlich Wald ist, fällt in der Regel heraus (siehe Streitpunkte).
 
 ## Grundlagen
 
@@ -49,7 +49,7 @@ Der Gerichtshof hat festgestellt, dass Deutschland die Verschlechterung der Mäh
 
 ### Förderung der Offenlandpflege in Thüringen
 
-**KULAP 2022** (Förderperiode bis 2027, fünfjährige Verpflichtungen; Prämien € je ha und Jahr, nur sekundär nach der Zusammenstellung der Bundesvernetzungsstelle) [dvs-2023-massnahmensteckbriefe-agrarumwelt, S. 28–29]:
+**KULAP 2022** (Förderperiode bis 2027, fünfjährige Verpflichtungen; Prämien € je ha und Jahr nach dem Umweltministerium, Stand Juni 2022, übereinstimmend mit der Bundesvernetzungsstelle; Erschwerniszuschlag nur nach dieser) [tmuen-2022-kulap-naturschutzmassnahmen, S. 40, 43, 46, 56; dvs-2023-massnahmensteckbriefe-agrarumwelt, S. 28–29]:
 
 | Maßnahme auf Biotopgrünland | < 15 % Hang | 15–25 % | ≥ 25 % | mit Managementauflagen |
 |---|---|---|---|---|
@@ -60,6 +60,12 @@ Der Gerichtshof hat festgestellt, dass Deutschland die Verschlechterung der Mäh
 | Erschwerniszuschlag (BE) | 50 | | | |
 
 Weitere Sätze: artenreiches Grünland mit 6 bzw. 8 Kennarten 60 bzw. 120 €/ha; Streuobstpflegeschnitt 20 € je Baum; Ackerrandstreifen 525–672 €/ha, mehrjährige Blühstreifen mit gebietseigenem Saatgut 745 €/ha, Rotmilanschutz 200 €/ha, dauerhafte Umwandlung von Acker in Grünland 2.297 €/ha; Ökolandbau Grünland 320 €/ha (Einführung) bzw. 219 €/ha (Beibehaltung) [ebd.].
+
+**Auflagen** nach dem Umweltministerium (Stand Juni 2022) [tmuen-2022-kulap-naturschutzmassnahmen, S. 41–56]:
+- Weide und Hüteschafhaltung: Erstnutzung durch die Tiere bis 30. August; vom 1. April bis 30. Juni keine Mahd oder Nachpflege; Zufüttern vom 1. Mai bis 15. Oktober nur mit Genehmigung; keine intensive Portionsweide.
+- Hüteschafhaltung: 0,5 GVE Schafe oder Ziegen je Hektar Verpflichtungsfläche im Betrieb; Pferchen auf der Fläche nur mit Genehmigung.
+- Ganzjahresbeweidung: Rinder oder Pferde, 0,1–0,8 GVE/ha, Beweidungskonzept mit Bestätigung der unteren Naturschutzbehörde; über 400 m genügt die Zeit vom 1. Mai bis 15. Oktober; keine vorbeugende Parasitenbehandlung.
+- Streuobst: mindestens 30 lebende Bäume je Hektar, gefördert werden höchstens 80 je Hektar.
 
 Belegt aus Landtagsantworten: Die neue Maßnahme Ganzjahresbeweidung (Rinder oder Pferde, mindestens 5 ha) war im April 2023 für 927 ha mit 357.997 € je Jahr bewilligt, rechnerisch rund 386 €/ha [tlt-2023-drs-7-7997-kulap-ganzjahresweide, S. 2]. KULAP-Weidemaßnahmen fordern eine Mindestbeweidungsintensität und begrenzen Besatz, Zufütterung, Düngung und vorbeugende Parasitenmittel [ebd., S. 3]. Das von schafhaltenden Betrieben gepflegte KULAP-Biotopgrünland sank von 21.088 ha (2020) auf 18.833 ha (2022), die Zahl dieser Betriebe von 297 auf 274; 2020 hielten geschätzt 100 Haupterwerbsbetriebe 83.000 und 440 Nebenerwerbsbetriebe 34.000 Schafe [tlt-2023-drs-7-8933-schafhaltung, S. 1–3]. 2023 waren für die Biotopgrünland-Maßnahmen keine Neuanträge möglich [tlt-2024-drs-7-10508-kulap-biotopgruenland].
 
@@ -101,7 +107,7 @@ Kennzahlen: `olr-…` in `../zahlen/offenland.json`.
 - **Förderlücke Waldoffenland.** KULAP und Öko-Regelungen zahlen nur für landwirtschaftliche Flächen. Waldwiesen und Wildäsungsflächen sind in Thüringen Wald [thuerwaldg-2026-amtlich, § 2 Abs. 2] und damit nach üblicher Lesart keine förderfähige landwirtschaftliche Fläche; ob eine Thüringer Waldwiese im Einzelfall als Dauergrünland beantragt werden kann, ist hier nicht belegt (offen). Der Waldbesitzer im Spiel hat dann für die Pflege nur Waldförderung, ENL oder Eigenmittel.
 - **Kein Pflegezwang, aber Verschlechterungsverbot in FFH-Gebieten.** Nach Landesrecht muss der Eigentümer geschützte Biotope nicht pflegen [thuernatg-2019, § 15 Abs. 4]; das EuGH-Urteil verlangt vom Staat, die Verschlechterung der Mähwiesen in FFH-Gebieten zu verhindern [eugh-2024-c-47-23-maehwiesen, Tenor]. Wie das zusammengeht (Förderung, Ersatzvornahme, Auflagen), ist rechtlich offen.
 - **Rückgang der Hüteschafhaltung.** Die geförderte Schafpflegefläche schrumpfte 2020–2022 um rund 11 % [tlt-2023-drs-7-8933-schafhaltung, S. 3]; die Sätze von KULAP 2022 liegen über den Maschinenkosten der Mahd (siehe `../verfahren/waldrand-lichtung-waldwiese.md`), decken aber nach Angaben der gelesenen Quellen nicht nachweislich die Kosten eines Hütebetriebs (keine Kostenzahlen gelesen).
-- **Belegqualität der KULAP-Sätze.** Die Richtlinie KULAP 2022 selbst war nicht lesbar (Captcha-Sperre der Landesseiten, Bot-Sperre der Förderdatenbank). Die Sätze stammen aus einem nicht autorisierten Arbeitsdokument der Bundesvernetzungsstelle; die Landtagsangabe zur Ganzjahresweide (≈ 386 €/ha als Mischsatz) passt dazu.
+- **Belegqualität der KULAP-Sätze.** Die Richtlinie KULAP 2022 selbst war nicht lesbar (Captcha-Sperre der Landesseiten, Bot-Sperre der Förderdatenbank). Die Grünlandsätze stehen in Vortragsfolien des zuständigen Ministeriums vom Juni 2022 [tmuen-2022-kulap-naturschutzmassnahmen] und gleichlautend in einem Arbeitsdokument der Bundesvernetzungsstelle von 2023; die Landtagsangabe zur Ganzjahresweide (≈ 386 €/ha als Mischsatz aus 350 und 400 €) passt dazu. Offen bleiben Änderungen nach 2023.
 
 ## Bedeutung für Waldbesitzer
 

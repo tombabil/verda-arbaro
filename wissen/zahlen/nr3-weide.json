@@ -1,0 +1,507 @@
+[
+  {
+    "id": "nr3-weide-schaeferei-vollkosten-ha",
+    "groesse": "Vollkosten einer kleinen Schäferei mit angestellten Schäfern und Stallneubau",
+    "wert": 2503,
+    "einheit": "EUR/ha·a",
+    "bezugsjahr": 2020,
+    "geltung": "Schwäbische Alb, Modellbetrieb 70 ha",
+    "quelle": "biosphaerengebiet-alb-2021-modell-schaeferei",
+    "fundstelle": "Tab. 6, S. 4",
+    "status": "belegt",
+    "anmerkung": "eigene Rechnung: 175.198 € Kosten / 70 ha"
+  },
+  {
+    "id": "nr3-weide-schaeferei-ergebnis-ohne-zahlungen",
+    "groesse": "Ergebnis dieser Schäferei ohne öffentliche Zahlungen",
+    "wert": -1924,
+    "einheit": "EUR/ha·a",
+    "bezugsjahr": 2020,
+    "geltung": "Schwäbische Alb, Modellbetrieb 70 ha",
+    "quelle": "biosphaerengebiet-alb-2021-modell-schaeferei",
+    "fundstelle": "Tab. 6, S. 4",
+    "status": "belegt",
+    "anmerkung": "eigene Rechnung: (40.500 − 175.198) / 70"
+  },
+  {
+    "id": "nr3-weide-schaeferei-arbeit-mutterschaf",
+    "groesse": "Arbeitszeit je Mutterschaf",
+    "wert": 8,
+    "einheit": "AKh/a",
+    "bezugsjahr": 2020,
+    "geltung": "Schwäbische Alb, Modellbetrieb 70 ha",
+    "quelle": "biosphaerengebiet-alb-2021-modell-schaeferei",
+    "fundstelle": "Tab. 5, S. 4",
+    "status": "belegt"
+  },
+  {
+    "id": "nr3-weide-schaeferei-stallplatz",
+    "groesse": "Stallneubau je Mutterschafplatz",
+    "spanne": [
+      820,
+      1000
+    ],
+    "einheit": "EUR",
+    "bezugsjahr": 2021,
+    "geltung": "Schwäbische Alb, Modellbetrieb 70 ha",
+    "quelle": "biosphaerengebiet-alb-2021-modell-schaeferei",
+    "fundstelle": "S. 2–3",
+    "status": "belegt"
+  },
+  {
+    "id": "nr3-weide-schaf-bb-kosten-mutterschaf",
+    "groesse": "Gesamtkosten je Mutterschaf ohne Lohn des Betriebsleiters",
+    "wert": 297.88,
+    "einheit": "EUR/a",
+    "bezugsjahr": 2019,
+    "geltung": "Brandenburg, 11 Haupterwerbsschäfereien",
+    "quelle": "jurkschat-2023-schafhaltung-brandenburg",
+    "fundstelle": "Tab. 3, S. 10",
+    "status": "belegt",
+    "anmerkung": "Wirtschaftsjahr 2018/19; 2014/15: 231,56 €"
+  },
+  {
+    "id": "nr3-weide-schaf-bb-tiererloes",
+    "groesse": "Einnahmen aus Tieren je Mutterschaf",
+    "wert": 104.17,
+    "einheit": "EUR/a",
+    "bezugsjahr": 2019,
+    "geltung": "Brandenburg, 11 Haupterwerbsschäfereien",
+    "quelle": "jurkschat-2023-schafhaltung-brandenburg",
+    "fundstelle": "Tab. 2, S. 8",
+    "status": "belegt"
+  },
+  {
+    "id": "nr3-weide-schaf-bb-oeffentlich",
+    "groesse": "Öffentliche Zahlungen je Mutterschaf",
+    "wert": 247.86,
+    "einheit": "EUR/a",
+    "bezugsjahr": 2019,
+    "geltung": "Brandenburg, 11 Haupterwerbsschäfereien",
+    "quelle": "jurkschat-2023-schafhaltung-brandenburg",
+    "fundstelle": "Tab. 2, S. 8",
+    "status": "belegt",
+    "anmerkung": "61 % der Einnahmen von 405,24 € (eigene Rechnung)"
+  },
+  {
+    "id": "nr3-weide-schaf-bb-defizit-ha",
+    "groesse": "Fehlbetrag Tiererlös gegen Kosten je ha, ohne Lohn des Betriebsleiters",
+    "spanne": [
+      -470,
+      -420
+    ],
+    "einheit": "EUR/ha·a",
+    "bezugsjahr": 2019,
+    "geltung": "Brandenburg, 11 Haupterwerbsschäfereien",
+    "quelle": "jurkschat-2023-schafhaltung-brandenburg",
+    "fundstelle": "Tab. 2–3, Abb. 1",
+    "status": "schaetzung",
+    "anmerkung": "eigene Rechnung: −193,71 € je Mutterschaf × 2,18 (627/287) bis 2,41 Muttern/ha"
+  },
+  {
+    "id": "nr3-weide-schaf-bb-stundenlohn",
+    "groesse": "Entlohnung der Arbeitsstunde einschließlich Zahlungen",
+    "wert": 18.78,
+    "einheit": "EUR/AKh",
+    "bezugsjahr": 2019,
+    "geltung": "Brandenburg, 11 Haupterwerbsschäfereien",
+    "quelle": "jurkschat-2023-schafhaltung-brandenburg",
+    "fundstelle": "Tab. 1, S. 5",
+    "status": "belegt"
+  },
+  {
+    "id": "nr3-weide-koppelweide-lel-db",
+    "groesse": "Koppelweide mit zwei Weidegängen: Ergebnis nach Arbeitskosten ohne Zuwendung",
+    "wert": -434,
+    "einheit": "EUR/ha·a",
+    "bezugsjahr": 2025,
+    "geltung": "Baden-Württemberg",
+    "quelle": "strobl-2025-landschaftspflege-kosten",
+    "fundstelle": "Folie 12",
+    "status": "belegt",
+    "anmerkung": "ohne Fixkosten; Arbeit 471 €/ha"
+  },
+  {
+    "id": "nr3-weide-rinderweide-variabel-ha",
+    "groesse": "Variable Weidekosten mit Mutterkühen",
+    "wert": 587,
+    "spanne": [
+      439,
+      744
+    ],
+    "einheit": "EUR/ha·a",
+    "bezugsjahr": 2020,
+    "geltung": "Sachsen, fünf Betriebe",
+    "quelle": "jedicke-weidt-2022-rinderbeweidung-sachsen",
+    "fundstelle": "Tab. 7, S. 32",
+    "status": "belegt",
+    "anmerkung": "ohne Stall, Pacht, Winterfutter, Festkosten; Ausreißer 1.300 und 4.717 €/ha"
+  },
+  {
+    "id": "nr3-weide-rinderweide-variabel-kuh",
+    "groesse": "Variable Weidekosten je Mutterkuh",
+    "wert": 359,
+    "spanne": [
+      274,
+      465
+    ],
+    "einheit": "EUR/a",
+    "bezugsjahr": 2020,
+    "geltung": "Sachsen, fünf Betriebe",
+    "quelle": "jedicke-weidt-2022-rinderbeweidung-sachsen",
+    "fundstelle": "Tab. 6, S. 31",
+    "status": "belegt"
+  },
+  {
+    "id": "nr3-weide-wassertransport-kuh",
+    "groesse": "Wassertransport je Mutterkuh und Weideperiode",
+    "wert": 58,
+    "einheit": "EUR",
+    "bezugsjahr": 2020,
+    "geltung": "Sachsen, ein Betrieb (91 Kühe, 152 Tage)",
+    "quelle": "jedicke-weidt-2022-rinderbeweidung-sachsen",
+    "fundstelle": "S. 75",
+    "status": "belegt"
+  },
+  {
+    "id": "nr3-weide-plaggen-2004",
+    "groesse": "Plaggen, Nettokosten je Arbeitsgang",
+    "wert": 3100,
+    "spanne": [
+      2800,
+      3500
+    ],
+    "einheit": "EUR/ha",
+    "bezugsjahr": 2003,
+    "geltung": "Lüneburger Heide",
+    "quelle": "mueller-schaltegger-2004-heidepflege-kosten",
+    "fundstelle": "Tab. 2, S. 187",
+    "status": "belegt"
+  },
+  {
+    "id": "nr3-weide-plaggen-heute",
+    "groesse": "Plaggen mit Abfuhr",
+    "spanne": [
+      9600,
+      20000
+    ],
+    "einheit": "EUR/ha",
+    "bezugsjahr": 2026,
+    "geltung": "Lüneburger Heide",
+    "quelle": "vnp-2026-heidepflege-website",
+    "fundstelle": "Abschnitt Plaggen",
+    "status": "belegt",
+    "anmerkung": "Angabe des Trägers ohne Bezugsjahr"
+  },
+  {
+    "id": "nr3-weide-schoppern-2004",
+    "groesse": "Schoppern, Nettokosten",
+    "wert": 1700,
+    "spanne": [
+      1500,
+      2000
+    ],
+    "einheit": "EUR/ha",
+    "bezugsjahr": 2003,
+    "geltung": "Lüneburger Heide",
+    "quelle": "mueller-schaltegger-2004-heidepflege-kosten",
+    "fundstelle": "Tab. 2, S. 187",
+    "status": "belegt"
+  },
+  {
+    "id": "nr3-weide-schoppern-heute",
+    "groesse": "Schoppern mit Abfuhr",
+    "spanne": [
+      8700,
+      9700
+    ],
+    "einheit": "EUR/ha",
+    "bezugsjahr": 2026,
+    "geltung": "Lüneburger Heide",
+    "quelle": "vnp-2026-heidepflege-website",
+    "fundstelle": "Abschnitt Schoppern",
+    "status": "belegt",
+    "anmerkung": "ohne Bezugsjahr"
+  },
+  {
+    "id": "nr3-weide-brennen-2004",
+    "groesse": "Kontrolliertes Brennen, Nettokosten",
+    "wert": 355,
+    "spanne": [
+      225,
+      380
+    ],
+    "einheit": "EUR/ha",
+    "bezugsjahr": 2003,
+    "geltung": "Lüneburger Heide; unterer Wert Diepholzer Moorniederung",
+    "quelle": "mueller-schaltegger-2004-heidepflege-kosten",
+    "fundstelle": "Tab. 2, S. 187",
+    "status": "belegt"
+  },
+  {
+    "id": "nr3-weide-brennen-heute",
+    "groesse": "Heidebrand",
+    "wert": 440,
+    "einheit": "EUR/ha",
+    "bezugsjahr": 2026,
+    "geltung": "Lüneburger Heide",
+    "quelle": "vnp-2026-heidepflege-website",
+    "fundstelle": "Abschnitt Heidebrand",
+    "status": "belegt",
+    "anmerkung": "Mittel der letzten Jahre laut Träger"
+  },
+  {
+    "id": "nr3-weide-heidemahd-heute",
+    "groesse": "Heidemahd ohne Abfuhr",
+    "wert": 1100,
+    "einheit": "EUR/ha",
+    "bezugsjahr": 2026,
+    "geltung": "Lüneburger Heide",
+    "quelle": "vnp-2026-heidepflege-website",
+    "fundstelle": "Abschnitt Mahd",
+    "status": "belegt"
+  },
+  {
+    "id": "nr3-weide-entmoosen-heute",
+    "groesse": "Entmoosen",
+    "wert": 1900,
+    "einheit": "EUR/ha",
+    "bezugsjahr": 2026,
+    "geltung": "Lüneburger Heide",
+    "quelle": "vnp-2026-heidepflege-website",
+    "fundstelle": "Abschnitt Entmoosen",
+    "status": "belegt"
+  },
+  {
+    "id": "nr3-weide-agz-satz",
+    "groesse": "Ausgleichszulage in benachteiligten Gebieten",
+    "spanne": [
+      30,
+      195
+    ],
+    "einheit": "EUR/ha·a",
+    "bezugsjahr": 2026,
+    "geltung": "Thüringen",
+    "quelle": "foerderdatenbank-2026-ausgleichszulage-thueringen",
+    "fundstelle": "Programmbeschreibung",
+    "status": "belegt",
+    "anmerkung": "nach Ertragsmesszahl und Hauptfutterflächenanteil"
+  },
+  {
+    "id": "nr3-weide-agz-stufe2",
+    "groesse": "Ausgleichszulage, Anteil des Satzes für ha 301–600",
+    "wert": 94,
+    "einheit": "%",
+    "bezugsjahr": 2026,
+    "geltung": "Thüringen",
+    "quelle": "foerderdatenbank-2026-ausgleichszulage-thueringen",
+    "fundstelle": "Programmbeschreibung",
+    "status": "belegt",
+    "anmerkung": "spezifische Gebiete: ha 31–60"
+  },
+  {
+    "id": "nr3-weide-agz-stufe3",
+    "groesse": "Ausgleichszulage, Anteil des Satzes über 600 ha",
+    "wert": 88,
+    "einheit": "%",
+    "bezugsjahr": 2026,
+    "geltung": "Thüringen",
+    "quelle": "foerderdatenbank-2026-ausgleichszulage-thueringen",
+    "fundstelle": "Programmbeschreibung",
+    "status": "belegt",
+    "anmerkung": "spezifische Gebiete: über 60 ha"
+  },
+  {
+    "id": "nr3-weide-waldweide-uhlstaedt-projekt",
+    "groesse": "Projektförderung der Waldweide Uhlstädter Heide 2017–2023",
+    "wert": 958643,
+    "einheit": "EUR",
+    "bezugsjahr": 2023,
+    "geltung": "Thüringen, Uhlstädter Heide",
+    "quelle": "ricken-2023-waldweide-projekte",
+    "fundstelle": "S. 50",
+    "status": "belegt",
+    "anmerkung": "persönliche Mitteilung des Trägers; ohne Tierhaltungskosten"
+  },
+  {
+    "id": "nr3-weide-waldweide-uhlstaedt-ha",
+    "groesse": "Projektkosten der Waldweide je ha und Jahr",
+    "wert": 270,
+    "einheit": "EUR/ha·a",
+    "bezugsjahr": 2023,
+    "geltung": "Thüringen, Uhlstädter Heide",
+    "quelle": "ricken-2023-waldweide-projekte",
+    "fundstelle": "S. 50, 52",
+    "status": "schaetzung",
+    "anmerkung": "eigene Rechnung: 958.643 € / 600 ha / rund 6 Jahre; mit Zaunbau, Personal, Entgelt"
+  },
+  {
+    "id": "nr3-weide-waldweide-uhlstaedt-zaun",
+    "groesse": "Zaunbau Waldweide je laufendem Meter",
+    "wert": 21,
+    "einheit": "EUR/m",
+    "bezugsjahr": 2018,
+    "geltung": "Thüringen, Uhlstädter Heide",
+    "quelle": "ricken-2023-waldweide-projekte",
+    "fundstelle": "S. 50, 53",
+    "status": "schaetzung",
+    "anmerkung": "eigene Rechnung: knapp 300.000 € / rund 14 km, mit Viehgittern und Toren"
+  },
+  {
+    "id": "nr3-weide-waldweide-uhlstaedt-besatz",
+    "groesse": "Besatz der Waldweide",
+    "wert": 0.03,
+    "einheit": "GVE/ha",
+    "bezugsjahr": 2023,
+    "geltung": "Thüringen, Uhlstädter Heide",
+    "quelle": "ricken-2023-waldweide-projekte",
+    "fundstelle": "S. 51",
+    "status": "belegt",
+    "anmerkung": "14 Taurusrinder auf rund 600 ha, Zufütterung im Winter"
+  },
+  {
+    "id": "nr3-weide-robustpferd-verkauf",
+    "groesse": "Verkaufserlös je Robustpferd",
+    "spanne": [
+      800,
+      1500
+    ],
+    "einheit": "EUR",
+    "bezugsjahr": 2024,
+    "geltung": "Norddeutschland",
+    "quelle": "haehnert-2024-beweidungsprojekte-norddeutschland",
+    "fundstelle": "S. 69",
+    "status": "belegt",
+    "anmerkung": "1.500 € nur in seltenen Fällen; Haltung insgesamt Minusgeschäft"
+  },
+  {
+    "id": "nr3-weide-pferd-schlachtpreis",
+    "groesse": "Schlachtpreis Pferd",
+    "spanne": [
+      1.0,
+      1.7
+    ],
+    "einheit": "EUR/kg Schlachtgewicht",
+    "bezugsjahr": 2024,
+    "geltung": "Deutschland",
+    "quelle": "haehnert-2024-beweidungsprojekte-norddeutschland",
+    "fundstelle": "S. 51",
+    "status": "belegt",
+    "anmerkung": "mündliche Auskünfte von Schlachtbetrieben"
+  },
+  {
+    "id": "nr3-weide-weideprojekt-ha-je-person",
+    "groesse": "Fläche je beschäftigter Person in einem großen Weideprojekt",
+    "wert": 57,
+    "einheit": "ha",
+    "bezugsjahr": 2024,
+    "geltung": "Schleswig-Holstein (Bunde Wischen)",
+    "quelle": "haehnert-2024-beweidungsprojekte-norddeutschland",
+    "fundstelle": "S. 67",
+    "status": "belegt",
+    "anmerkung": "eigene Rechnung: 1.700 ha / 30 Beschäftigte, einschließlich Vermarktung"
+  },
+  {
+    "id": "nr3-weide-raster-edelkrebs",
+    "groesse": "Belegte 10-km-Rasterzellen: Edelkrebs",
+    "wert": 39,
+    "einheit": "von 154 Zellen",
+    "bezugsjahr": 2018,
+    "geltung": "Thüringen",
+    "quelle": "waldmann-2019-flusskrebse-deutschland",
+    "fundstelle": "Anhang 6, Tab. 12",
+    "status": "belegt"
+  },
+  {
+    "id": "nr3-weide-raster-steinkrebs",
+    "groesse": "Belegte 10-km-Rasterzellen: Steinkrebs",
+    "wert": 4,
+    "einheit": "von 154 Zellen",
+    "bezugsjahr": 2018,
+    "geltung": "Thüringen",
+    "quelle": "waldmann-2019-flusskrebse-deutschland",
+    "fundstelle": "Anhang 6, Tab. 14",
+    "status": "belegt"
+  },
+  {
+    "id": "nr3-weide-raster-signalkrebs",
+    "groesse": "Belegte 10-km-Rasterzellen: Signalkrebs",
+    "wert": 15,
+    "einheit": "von 154 Zellen",
+    "bezugsjahr": 2018,
+    "geltung": "Thüringen",
+    "quelle": "waldmann-2019-flusskrebse-deutschland",
+    "fundstelle": "Anhang 6, Tab. 16",
+    "status": "belegt"
+  },
+  {
+    "id": "nr3-weide-raster-kamberkrebs",
+    "groesse": "Belegte 10-km-Rasterzellen: Kamberkrebs",
+    "wert": 56,
+    "einheit": "von 154 Zellen",
+    "bezugsjahr": 2018,
+    "geltung": "Thüringen",
+    "quelle": "waldmann-2019-flusskrebse-deutschland",
+    "fundstelle": "Anhang 6, Tab. 17",
+    "status": "belegt"
+  },
+  {
+    "id": "nr3-weide-raster-sumpfkrebs",
+    "groesse": "Belegte 10-km-Rasterzellen: Sumpfkrebs",
+    "wert": 2,
+    "einheit": "von 154 Zellen",
+    "bezugsjahr": 2018,
+    "geltung": "Thüringen",
+    "quelle": "waldmann-2019-flusskrebse-deutschland",
+    "fundstelle": "Anhang 6, Tab. 18",
+    "status": "belegt"
+  },
+  {
+    "id": "nr3-weide-raster-marmorkrebs",
+    "groesse": "Belegte 10-km-Rasterzellen: Marmorkrebs",
+    "wert": 3,
+    "einheit": "von 154 Zellen",
+    "bezugsjahr": 2018,
+    "geltung": "Thüringen",
+    "quelle": "waldmann-2019-flusskrebse-deutschland",
+    "fundstelle": "Anhang 6, Tab. 20",
+    "status": "belegt"
+  },
+  {
+    "id": "nr3-weide-grasfrosch-zaun-2013",
+    "groesse": "Anwandernde Grasfrösche am Schutzzaun, bestes Jahr",
+    "wert": 5644,
+    "einheit": "Tiere/a",
+    "bezugsjahr": 2013,
+    "geltung": "Thüringen, Erlebachteich bei Wölfis",
+    "quelle": "reuter-2018-amphibien-erlebachwiesen",
+    "fundstelle": "Tab. 1, S. 69",
+    "status": "belegt"
+  },
+  {
+    "id": "nr3-weide-grasfrosch-zaun-2017",
+    "groesse": "Anwandernde Grasfrösche am Schutzzaun, schwächstes Jahr",
+    "wert": 533,
+    "einheit": "Tiere/a",
+    "bezugsjahr": 2017,
+    "geltung": "Thüringen, Erlebachteich bei Wölfis",
+    "quelle": "reuter-2018-amphibien-erlebachwiesen",
+    "fundstelle": "Tab. 1, S. 69",
+    "status": "belegt"
+  },
+  {
+    "id": "nr3-weide-weidetuempel-laichballen",
+    "groesse": "Grasfrosch-Laichballen in rund 40 neuen Weidetümpeln",
+    "spanne": [
+      88,
+      574
+    ],
+    "einheit": "Laichballen/a",
+    "bezugsjahr": 2018,
+    "geltung": "Thüringen, Wieseboden bei Crawinkel",
+    "quelle": "reuter-2018-amphibien-erlebachwiesen",
+    "fundstelle": "Tab. 2, S. 71",
+    "status": "belegt",
+    "anmerkung": "2008–2018; Höchstwert 2013, Tiefstwert 2017"
+  }
+]

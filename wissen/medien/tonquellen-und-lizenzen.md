@@ -2,9 +2,9 @@
 titel: Tonquellen und Lizenzen – frei nutzbare Tierstimmen und Waldgeräusche für das Spiel
 thema: medien
 status: schaetzung
-stand: 2026-12-20
+stand: 2026-12-23
 geltung: Deutschland (Recht); Quellen weltweit, Stichprobe Europa und Deutschland
-quellen: [cc-2013-by-4-0-legalcode, cc-2013-by-sa-4-0-legalcode, cc-2009-cc0-1-0-legalcode, cc-2013-by-nd-4-0-legalcode, cc-2026-faq, cc-2026-compatible-licenses, vellinga-planque-2015-xeno-canto, gbif-2026-xeno-canto-datensaetze, xenocanto-api-2026-pypi, gbif-2026-animal-sound-archive, mfn-2026-tierstimmenarchiv, gbif-2026-inaturalist-research-grade, inaturalist-2026-lizenzen, gbif-2026-observation-org, wikimedia-commons-2026-licensing, freesound-2026-faq, macaulay-2025-using-media, europeana-2026-terms-of-use, urhg-2026, bgh-2008-i-zr-112-06-metall-auf-metall, bgh-2020-i-zr-115-16-metall-auf-metall-iv, eugh-2019-c-476-17-pelham, eugh-2004-c-203-02-british-horseracing, birdnet-team-2026-birdnet-analyzer]
+quellen: [cc-2013-by-4-0-legalcode, cc-2013-by-sa-4-0-legalcode, cc-2009-cc0-1-0-legalcode, cc-2013-by-nd-4-0-legalcode, cc-2026-faq, cc-2026-compatible-licenses, vellinga-planque-2015-xeno-canto, gbif-2026-xeno-canto-datensaetze, xenocanto-api-2026-pypi, gbif-2026-animal-sound-archive, mfn-2026-tierstimmenarchiv, gbif-2026-inaturalist-research-grade, inaturalist-2026-lizenzen, gbif-2026-observation-org, wikimedia-commons-2026-licensing, freesound-2026-faq, macaulay-2025-using-media, europeana-2026-terms-of-use, urhg-2026, bgh-2008-i-zr-112-06-metall-auf-metall, bgh-2020-i-zr-115-16-metall-auf-metall-iv, eugh-2019-c-476-17-pelham, eugh-2004-c-203-02-british-horseracing, birdnet-team-2026-birdnet-analyzer, cc-2007-by-sa-3-0-legalcode]
 ---
 
 # Tonquellen und Lizenzen
@@ -29,7 +29,7 @@ Der Code steht unter AGPL-3.0, die Wissensbasis unter CC BY-SA 4.0. Mit beiden v
 
 - **CC0:** Verzicht auf alle Urheber- und verwandten Schutzrechte einschließlich Datenbankrechten, weltweit und für jeden Zweck; wo der Verzicht nicht wirkt, eine bedingungslose Ersatzlizenz [cc-2009-cc0-1-0-legalcode, Abschnitte 1–3]. Namensnennung ist nicht Pflicht, als Herkunftsnachweis aber sinnvoll.
 - **CC BY 4.0:** Namensnennung, Änderungsvermerk und Lizenzhinweis; Bearbeitungen dürfen unter eigener Lizenz stehen, solange diese die Einhaltung von CC BY nicht verhindert [cc-2013-by-4-0-legalcode, Abschnitt 3(a)].
-- **CC BY-SA 4.0:** wie CC BY, zusätzlich Share-Alike für geteilte Bearbeitungen [cc-2013-by-sa-4-0-legalcode, Abschnitt 3(b)]. Ältere Versionen (BY-SA 3.0, häufig auf Commons) sind ebenfalls nutzbar; ob eine Bearbeitung von 3.0-Material unter 4.0 gestellt werden darf, wurde hier nicht am 3.0-Lizenztext geprüft (offen).
+- **CC BY-SA 4.0:** wie CC BY, zusätzlich Share-Alike für geteilte Bearbeitungen [cc-2013-by-sa-4-0-legalcode, Abschnitt 3(b)]. Ältere Versionen (BY-SA 3.0, häufig auf Commons) sind ebenfalls nutzbar; Bearbeitungen von 3.0-Material dürfen unter eine spätere Version mit denselben Merkmalen gestellt werden, also unter BY-SA 4.0 [cc-2007-by-sa-3-0-legalcode, Abschnitt 4(b)]. Unveränderte Kopien bleiben unter 3.0. Gelesen ist die nicht portierte Fassung; für die deutsche Portierung ist der Wortlaut noch zu prüfen.
 
 Ausgeschlossen sind NC (keine kommerzielle Nutzung; das verträgt sich nach eigener Einschätzung nicht mit einem frei weiterverbreitbaren AGPL-Spiel und einer BY-SA-Wissensbasis, die kommerzielle Nutzung erlauben) und ND (keine geteilten Bearbeitungen; schon ein Schnitt kann eine Bearbeitung sein) [cc-2013-by-nd-4-0-legalcode, Abschnitt 1; cc-2026-faq, „When is my use considered an adaptation?“]. Ausgeschlossen ist laut Auftrag auch GPL-lizenziertes Fremdmaterial; Commons lässt GPL für Medien zu, rät aber selbst davon ab [wikimedia-commons-2026-licensing].
 
@@ -195,5 +195,5 @@ Gering. Eigene Tonaufnahmen im eigenen Wald (etwa Brunft, Vogelmorgen) sind als 
 - Offizielle Lizenzanteile von xeno-canto; Lizenzen der xeno-canto-Säugetieraufnahmen (über GBIF ohne Tondateien).
 - Lizenzbedingungen BBC Sound Effects (Original nicht abrufbar), British Library Sounds (nicht erreichbar), BirdCLEF/Kaggle, Observation.org, NABU und Deutsche Wildtier Stiftung.
 - Ist die Wiedergabe im Spiel „Synchronisierung mit Bewegtbild“ im Sinne der CC-Lizenzen? Reicht ein Nachweis über eine verlinkte Seite im Spiel?
-- Darf Material unter BY-SA 3.0 in Bearbeitungen unter BY-SA 4.0 überführt werden (Lizenztext 3.0 nicht gelesen)?
+- Gilt die Überführung von BY-SA 3.0 nach 4.0 bei der deutschen Portierung (3.0 DE) mit gleichem Wortlaut? Reicht ein Schnitt, damit eine Bearbeitung vorliegt?
 - Regen im Wald und weitere Atmosphären bei Commons und Freesound nachprüfen; freie Harvester-Aufnahme suchen.

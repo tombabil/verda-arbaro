@@ -46,3 +46,14 @@ Zusätzlich gelesen (Preisstand 2010, netto, je Anbietergruppe Maschinenring/Lan
 - Einbringen von Totholz oder Wurzelstöcken (13.2.2, S. 436–438): 18,50–28,54 € je Stück (Los 10 Stück, 5 km Transport).
 - Steinhaufen anlegen (13.2.3, S. 439–441): Lohn und Maschine 23,98 / 30,90 / 26,67 €/t; Material Schotter rund 16 €/t, Bruchsteine rund 35 €/t, Findlinge bis 500 €/t.
 - Trockenmauern, Nistkästen und Amphibienzäune enthält die Kostendatei nicht.
+
+## Ergänzt 23.12.2026 (Wasserrückhalt)
+
+Zusätzlich gelesen: Verfahren 10.2.3–10.2.5, 10.3.1, 10.4.1 und 10.4.2 (S. 367–387). Teilkosten, Preisstand 2010, netto, ohne An- und Abfahrt der Maschinen, ohne Gemeinkosten, Wagnis und Gewinn; Spanne über die Anbietergruppen.
+
+- Kleine Gräben mit bindigem Material verfüllen (10.2.3, S. 367–369): 3,67–5,45 €/m³ bei 50 m³; Faktor 1,30 bei 30 m³, 1,60 bei 20, 2,65 bei 10, 4,65 bei 5 m³.
+- Einfacher Bohlenstau, Graben 1,5 m breit und 0,7 m tief, Handarbeit 160 min (10.2.4, S. 370–372): 220,00–236,40 € je Stück bei 10 Stück, davon 172 € Material; Graben 2,0 × 1,0 m +90 %.
+- Stau aus zwei Reihen Fichtenpfählen, Graben 2,0 × 1,0 m (10.2.5, S. 373–375): 410,79–647,50 € je Stück plus 680 € Material; eigene Rechnung 1.091–1.328 €.
+- Entlandung eines Stillgewässers ohne Gehölzsaum (10.3.1, S. 376–378): 7,38–8,89 €/m³ bei 500 m³, 0,5 m Abtrag und 0,5 km Transport; 200 m³ +14 %; Transport 4 km Faktor 3,2.
+- Kleingewässer anlegen, 0,8 m tief, 300 m³ (10.4.1, S. 382–384): 2,27–3,24 €/m³; 100 m³ +45 %, 50 m³ +130 %.
+- Flachmulden, 0,3 m tief, 100 m³ (10.4.2, S. 385–387): 4,02–5,72 €/m³; Faktor 1,35 bei 50 m³, 2,10 bei 20, 2,60 bei 10 m³.

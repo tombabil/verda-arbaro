@@ -4,7 +4,7 @@ thema: oekologie
 status: belegt
 stand: 2026-12-23
 geltung: Deutschland, Thüringen; Vergleichswerte Bayern und Ukraine
-quellen: [ffk-gotha-2024-bwi4-thueringen, bauhus-2024-einordnung-bwi-2022, bmel-2021-aufnahmeanweisung-bwi2022, pefc-thueringen-2025-waldbericht, pefc-thueringen-2015-waldbericht, blaschke-2022-nwr-platte-uholka, schall-2018-bewirtschaftung-biodiversitaet-buche, hmluv-2025-naturschutzleitlinie-staatswald]
+quellen: [ffk-gotha-2024-bwi4-thueringen, bauhus-2024-einordnung-bwi-2022, bmel-2021-aufnahmeanweisung-bwi2022, pefc-thueringen-2025-waldbericht, pefc-thueringen-2015-waldbericht, blaschke-2022-nwr-platte-uholka, schall-2018-bewirtschaftung-biodiversitaet-buche, hmluv-2025-naturschutzleitlinie-staatswald, vandekerkhove-2009-totholzanreicherung-reservate]
 ---
 
 # Totholz – Mengen im Wirtschaftswald, in Thüringen und im Naturwald
@@ -48,6 +48,8 @@ Bei stehendem Totholz wird zusätzlich vermerkt, ob große Rindentaschen (über 
 **Hessischer Staatswald (Verwaltungsangabe).** BWI 2 12,3, BWI 3 25,5, BWI 4 39,4 m³/ha, davon stehend 13,1 m³/ha [hmluv-2025-naturschutzleitlinie-staatswald, S. 53]. Die Bezugsfläche wird im Text nicht ausdrücklich genannt; die Leitlinie datiert die Inventuren mit 2003, 2013 und 2023 statt mit den Stichjahren 2002, 2012 und 2022.
 
 **Bewirtschaftete und ungenutzte Buchenwälder im Hainich-Dün** (je 1-ha-Fläche, Biodiversitäts-Exploratorien): Altersklassenwald 27,8 m³/ha, Plenterwald 17,7 m³/ha, seit 20–70 Jahren ungenutzter Wald 21,6 m³/ha [schall-2018-bewirtschaftung-biodiversitaet-buche, Materials and Methods]. Die ungenutzten Flächen sind demnach noch weit von Urwaldwerten entfernt.
+
+**Reservate in Nordwest- und Mitteleuropa.** Buchen- und Eichenreservate mit 10 bis 150 Jahren ohne Nutzung: 6 bis fast 500, Median 53 m³/ha [vandekerkhove-2009-totholzanreicherung-reservate, S. 1]. Anreicherungsraten siehe `mikrohabitate-entstehung-totholzdynamik.md`.
 
 **Alte Naturwälder.**
 - Naturwaldreservat Platte (Niederbayern, Eichen-Buchenwald, seit über 40 Jahren ungenutzt): 1992 im Mittel 25 m³/ha, 2021 im Mittel 111 m³/ha, je Probekreis 47–265 m³/ha (ab 10 cm Mittendurchmesser) [blaschke-2022-nwr-platte-uholka, S. 22]. Die Vergleichstabelle desselben Beitrags nennt für den Nordteil des Reservats 110 m³/ha (46–264) [blaschke-2022-nwr-platte-uholka, S. 23, Abb. 5].

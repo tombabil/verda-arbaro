@@ -28,3 +28,8 @@ Thüringer Waldbach-Renaturierung mit Kosten und Feuersalamander-Monitoring (Ger
 ## Grenzen
 
 Kein Kontrollgebiet; Zuwachs nicht sicher den Maßnahmen zuzuordnen.
+
+## Ergänzt 23.12.2026 (Bezugsgröße der Totholzkosten)
+
+- Die 406 € gelten je Uferkilometer, nicht je Bachkilometer: Holz auf 68.052 m Uferlänge, bearbeitet 96.258 m, Plan 90.683 m zu 550 € (Tab. 3, S. 25; Text S. 28). Werden beide Ufer eines Bachs gezählt, entspricht das rund 812 € je Bachkilometer (eigene Rechnung; die Zählweise ist im Bericht nicht ausdrücklich erklärt).
+- Das Holz stellte die Landesforstanstalt kostenlos (S. 28); Stücke im Abstand von etwa 20 m, Einbau mit Rückepferd (S. 25).

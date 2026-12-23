@@ -2,9 +2,9 @@
 titel: Amphibien und Reptilien als Zeigerarten der Nichtwald-Flächen in Thüringen
 thema: arten
 status: schaetzung
-stand: 2026-12-22
+stand: 2026-12-23
 geltung: Thüringen (Gefährdung, Verbreitung, Monitoring); Deutschland (Bewertungsschwellen des FFH-Monitorings); Schweiz, Hessen und Österreich (Maße, Distanzen, Besiedlung)
-quellen: [tlubn-2021-rote-listen-thueringen, bfn-blak-2017-bewertungsschemata-ffh-arten, tmuen-2024-lage-der-natur-thueringen, moor-2022-teichbau-amphibien-aargau, karch-2011-praxismerkblatt-gelbbauchunke, karch-2010-praxismerkblatt-kreuzkroete, karch-2010-praxismerkblatt-laubfrosch, hessen-forst-2006-artensteckbrief-kammmolch, hlnug-2020-artensteckbrief-gelbbauchunke, hlnug-2020-artensteckbrief-kreuzkroete, bobbe-2020-artensteckbrief-wechselkroete, tlug-2009-artensteckbrief-laubfrosch, dieterich-schrell-2022-gelbbauchunke-wirtschaftswald, blanke-2020-zauneidechse-reptil-des-jahres, cabela-teufl-2003-reptilien-donauinsel, alfermann-podloucky-2013-schlingnatter-reptil-des-jahres, podloucky-joger-2024-kreuzotter-reptil-des-jahres, mueller-kroehling-2005-reptilien-wald, franz-2021-gelbbauchunke-lwf]
+quellen: [tlubn-2021-rote-listen-thueringen, bfn-blak-2017-bewertungsschemata-ffh-arten, tmuen-2024-lage-der-natur-thueringen, moor-2022-teichbau-amphibien-aargau, karch-2011-praxismerkblatt-gelbbauchunke, karch-2010-praxismerkblatt-kreuzkroete, karch-2010-praxismerkblatt-laubfrosch, hessen-forst-2006-artensteckbrief-kammmolch, hlnug-2020-artensteckbrief-gelbbauchunke, hlnug-2020-artensteckbrief-kreuzkroete, bobbe-2020-artensteckbrief-wechselkroete, tlug-2009-artensteckbrief-laubfrosch, dieterich-schrell-2022-gelbbauchunke-wirtschaftswald, blanke-2020-zauneidechse-reptil-des-jahres, cabela-teufl-2003-reptilien-donauinsel, alfermann-podloucky-2013-schlingnatter-reptil-des-jahres, podloucky-joger-2024-kreuzotter-reptil-des-jahres, mueller-kroehling-2005-reptilien-wald, franz-2021-gelbbauchunke-lwf, reuter-2018-amphibien-erlebachwiesen]
 ---
 
 # Amphibien und Reptilien als Zeigerarten der Nichtwald-Flächen
@@ -128,6 +128,8 @@ FFH-Schwellen B: 3–4 Kleingewässer oder ein Gewässer von 100 m² bis unter 1
 | Größe | Wert | Beleg |
 |---|---|---|
 | Thüringer Lurche in Roter Liste | 13 von 19 Arten (68,4 %) | [tlubn-2021-rote-listen-thueringen, Lurche S. 81] |
+| Grasfrosch am Schutzzaun, Erlebachteich bei Wölfis | 533–5.644 Tiere je Jahr, 2009–2018 | [reuter-2018-amphibien-erlebachwiesen, Tab. 1, S. 69] |
+| Grasfrosch-Laichballen in rund 40 neuen Weidetümpeln | 88–574 je Jahr, 2008–2018 | [reuter-2018-amphibien-erlebachwiesen, Tab. 2, S. 71] |
 | Thüringer Kriechtiere in Roter Liste | 5 von 6 (83,3 %) | [ebd., Kriechtiere S. 74] |
 | Landesmonitoring Lurche und Kriechtiere | 2016–2018, 10 × 10-km-Raster | [ebd., Lurche S. 81; Kriechtiere S. 74] |
 | Kammmolch B: Einzelgewässer | 100 m² bis < 1 ha | [bfn-blak-2017-bewertungsschemata-ffh-arten, S. 297] |
@@ -209,6 +211,6 @@ Belegt sind die Schwellenwerte (meist Stufe B „gut“ des FFH-Schemas) und die
 
 - Thüringer Monitoringzahlen 2016–2018 (Rasterfelder je Art, Trend) und Thüringer Erhaltungszustände im FFH-Bericht 2019 und 2025: Die Seiten des Bundesamts für Naturschutz und der Europäischen Umweltagentur waren am 21.12.2026 nicht erreichbar; der Atlas der Thüringer Amphibien und Reptilien (Naturschutzreport 31) steht bereits auf der Beschaffungsliste.
 - Thüringer Arbeiten zur Gelbbauchunke (Rückgang, Hainich), zum Kammmolch in FFH-Gebieten, zur Kreuzotter im Thüringer Wald, zur Glattnatter und zur Wechselkröte (Wunschliteratur).
-- Gemessene Jahre bis zur Erstbesiedlung neuer Tümpel je Art (Zeitreihen nach Neuanlage); in Estland belegt laut Literatur, nicht gelesen.
+- Gemessene Jahre bis zur Erstbesiedlung neuer Tümpel je Art (Zeitreihen nach Neuanlage). Ein Thüringer Einzelfall gibt nur einen Rahmen: In rund 40 seit 2006 angelegten Weidetümpeln bei Crawinkel laichte der Grasfrosch 2008 schon mit 242 Ballen, die Erdkröte bis 2018 nur einmal [reuter-2018-amphibien-erlebachwiesen, S. 69, 71]; in Estland belegt laut Literatur, nicht gelesen.
 - Verlustraten von Reptilien bei Mahd und Mulchen in Prozent je Durchgang.
 - Ob Wildkameras Amphibien und Reptilien zuverlässig erfassen.
