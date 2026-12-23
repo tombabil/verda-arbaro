@@ -2,9 +2,9 @@
 titel: Wildzuwachs, Abschussgliederung und Jagdstrecken in Thüringen
 thema: wild-jagd
 status: belegt
-stand: 2026-12-21
+stand: 2026-12-23
 geltung: Thüringen
-quellen: [thjgavo-2026, tlt-2023-drs-7-7755-rotwild, tlt-2023-drs-7-8489-rehwildstrecke, tlt-2017-drs-6-4860-jagd-suedthueringen, djv-2026-jahresstrecken-laender, andersen-1953-reh-kaloe-totalabschuss, gaillard-2000-fitness-populationsdynamik-grossherbivoren]
+quellen: [thjgavo-2026, tlt-2023-drs-7-7755-rotwild, tlt-2023-drs-7-8489-rehwildstrecke, tlt-2017-drs-6-4860-jagd-suedthueringen, djv-2026-jahresstrecken-laender, andersen-1953-reh-kaloe-totalabschuss, gaillard-2000-fitness-populationsdynamik-grossherbivoren, bobek-2021-drueckjagd-dichte-wildschwein-polen, ebert-2012-wildschwein-kot-dna-pfaelzerwald, enetwild-2026-schwarzwild-dichtemodell, enetwild-2026-wiederkaeuer-dichtemodell, flajsman-2017-reh-koerpermasse-fruchtbarkeit, melis-2013-rehsterblichkeit-luchs-fuchs-jagd, vetter-2020-wildschwein-klima-populationsmodell, carpentier-2026-reh-luchs-matrixmodell]
 ---
 
 # Wildzuwachs, Abschussgliederung und Jagdstrecken in Thüringen
@@ -76,6 +76,22 @@ Die Summen der Anlage 1 beruhen auf 2.856 von 2.902 Tabellenzeilen; Zeilen mit V
 | 2024/25 | 34.934 | 41.063 | 6.382 | 2.156 | 1.918 |
 
 Widersprüche: Beim Rotwild stimmen DJV und Landtag 2015/16–2021/22 überein, 2014/15 nicht (5.293 gegen 5.544). Beim Rehwild liegt der DJV-Wert 2022/23 (42.108) nahe der Landtagssumme **ohne** Landesjagdbezirke (41.549) und weit unter der Gesamtsumme (~52.900). Ob der DJV den Landeswald nicht mitzählt oder die Landtagszahlen anders abgegrenzt sind, ist ungeklärt; die Differenz wird nicht geglättet. Die DJV-Reihe ist deshalb für Trends, nicht für absolute Rehwildzahlen zu verwenden. Kennungen `wi-strecke-th-djv-*` in `wissen/zahlen/wild-jagd.json`.
+
+**Schwarzwilddichte, aus der Strecke zurückgerechnet (Ergänzung 23.12.2026, Schätzung).** Im Mittel der elf Jagdjahre 2014/15–2024/25 lag die Strecke bei 33.822 Stück, das sind 2,14 je 100 ha Jagdfläche (schwächstes Jahr 1,64, stärkstes 2,90). 2013/14 waren es 1,49. Was das für den Bestand heißt, hängt am Zuwachs:
+
+| Weg | Frühjahrsdichte (Stück/100 ha) | Grundlage |
+|---|---|---|
+| Zuwachs 200 % (Literaturwert, gute Jahre) | 1,2 | `wi-zuwachs-schwarzwild-gesamtbestand` |
+| gemessener Nettozuwachs 115 % | 2,1 | Nordostpolen 2012/13 [bobek-2021-drueckjagd-dichte-wildschwein-polen, S. 936–937] |
+| Strecke etwa die Hälfte des Winterbestands | 4,3 | Pfälzerwald: Strecke 2,4 je km² bei 4,5–5,0 Sauen je km² [ebert-2012-wildschwein-kot-dna-pfaelzerwald, S. 144–148] |
+
+Ein Bestandsmodell für Mitteleuropa kommt ohne Jagd auf einen Wachstumsfaktor von 0,83 in schlechten und 1,44 in guten Jahren [vetter-2020-wildschwein-klima-populationsmodell, Ergebnisse]. Darin steckt die natürliche Sterblichkeit des ganzen Jahres; der Zuwachs bis zur Jagdzeit ist höher.
+
+Zum Vergleich: Vier deutsche Gebiete mit Kamerafallen kamen auf 2,3–3,4 Sauen je km² [enetwild-2026-schwarzwild-dichtemodell, Tabelle der EOW-Dichten]. Das europäische Modellraster ergibt für Thüringen 4,35, geht aber von der höchsten Jahresstrecke aus und ist nach Angabe der Verfasser in Deutschland uneinheitlich [ebd.]. Eine Thüringer Zählung wurde nicht gefunden, ebenso keine Strecke für 2025/26. Die beiden oberen Zeilen der Tafel rechnen mit einer Dämpfung des Zuwachses um 11 % wie das Wildmodul.
+
+**Raster für Reh und Rotwild** [enetwild-2026-wiederkaeuer-dichtemodell]: Reh im Landesmittel 5,6 Stück je 100 ha, Rotwild 0,9. Die Verfasser haben für das Reh keine tragfähige Eichung; die Zahl passt zur Rückrechnung aus der Strecke (6,3), bestätigt sie aber nicht. Kennungen `wd-raster-th-*`.
+
+**Rehwild in Altersklassen.** In Slowenien waren 94 % der Schmalrehe und 99 % der jüngeren bis mittelalten Geißen fruchtbar, mit 1,58 und 1,93 Gelbkörpern [flajsman-2017-reh-koerpermasse-fruchtbarkeit, Ergebnisse]. In Südostnorwegen starben je Jahr 26 % der Kitze durch den Fuchs und 13 % durch den Luchs; Kitze überlebten zu 27 %, Jährlinge zu 38 %, Erwachsene zu 51 % [melis-2013-rehsterblichkeit-luchs-fuchs-jagd, Tab. 2]. Mit solchen Verlusten ließe sich die Thüringer Strecke bei der zurückgerechneten Dichte nicht halten. Ein Rehmodell mit Luchs, Fuchs und Jagd nach diesen Raten zeigt, wie empfindlich ein Bestand auf einen gleichbleibenden Abschussanteil reagiert [carpentier-2026-reh-luchs-matrixmodell, Ergebnisse]. Entweder sind die Verluste hier geringer oder es stehen mehr Rehe im Land. Beides ist offen.
 
 ## Streitpunkte
 

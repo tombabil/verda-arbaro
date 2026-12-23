@@ -1,0 +1,23 @@
+{
+  "titel": "Annahmen des Zusatzmoduls Rehbestand in Altersklassen",
+  "annahmen": [
+    { "id": "za-reh-eichung-kitze", "groesse": "Kitzüberleben von der Geburt bis zur Jagdzeit im Satz Thüringen", "wert": "gerechnet", "einheit": "Anteil", "status": "spielannahme",
+      "begruendung": "Einzige Eichgröße des Satzes. Sie wird so gerechnet, dass der Bestand bei Referenzdichte und Thüringer Abschussgliederung genau die Strecke des Wildmoduls trägt. Der hohe Wert folgt aus der Verordnungslogik (Zuwachs 120 % der weiblichen Stücke) und ist keine Messung.",
+      "ersetzen_durch": "Kitzüberleben besenderter Rehe im deutschen Mittelgebirge" },
+    { "id": "za-reh-halbjahr", "groesse": "Anteil der übrigen Sterblichkeit, der vor der Jagd liegt", "wert": 0.5, "einheit": "Anteil", "status": "spielannahme",
+      "begruendung": "Nur im Satz Norwegen. Die Quelle nennt Jahresraten; die Verteilung auf Sommer und Winter ist nicht übernommen.",
+      "ersetzen_durch": "Monatliche Sterberaten" },
+    { "id": "za-reh-luchs-halbsaettigung", "groesse": "Rehdichte, bei der ein Luchs halb so viel reißt wie bei Überfluss", "wert": 0.5, "einheit": "Stück/km²", "status": "spielannahme",
+      "begruendung": "carpentier-2026-reh-luchs-matrixmodell (S. 9–10): Der Riss je Luchs bleibt über weite Dichtebereiche fast gleich und fällt erst bei sehr wenig Rehen. Den Zahlenwert nennt der gelesene Text nicht. Bei Thüringer Dichte wirkt er kaum (unter 10 %).",
+      "ersetzen_durch": "Zahlenwert aus der Primärquelle der Funktion" },
+    { "id": "za-reh-luchs-kitzgewicht", "groesse": "Gewicht der Kitze in der Luchsbeute gegenüber älteren Rehen", "wert": 0.25, "einheit": "Faktor", "status": "spielannahme",
+      "begruendung": "carpentier-2026-reh-luchs-matrixmodell (S. 5): Bei Kitzen wird ein Viertel der Jahresrate angesetzt, weil der Luchs vor allem ältere Kitze nimmt. Das ist eine Setzung der Verfasser.",
+      "ersetzen_durch": "Altersverteilung der Risse im Böhmerwald oder Harz" },
+    { "id": "za-reh-winter-streng", "groesse": "Zusätzlicher Verlust der Kitze in einem strengen Winter", "wert": 0.227, "einheit": "Anteil", "status": "spielannahme",
+      "begruendung": "Gesetzt auf den norwegischen Jahreswert der Kitzverluste durch übrige Ursachen (wd-reh-sterben-kitz-uebrige-gesamt). Normale und milde Winter: kein Zuschlag. Für Thüringen gibt es keine Messung.",
+      "ersetzen_durch": "Kitzverluste nach Winterstrenge im Mittelgebirge" },
+    { "id": "za-reh-abschussteilung", "groesse": "Aufteilung einer Abschusszahl für weibliche und männliche Rehe auf die Klassen", "wert": "Schmalreh : Geiß = 15 : 20 (Verordnung); Jährling : Bock nach Bestand", "einheit": "–", "status": "spielannahme",
+      "begruendung": "Die Verordnung nennt für Böcke nur eine Klasse. Fehlen Stücke in einer Klasse, wird aus der anderen desselben Geschlechts ergänzt.",
+      "ersetzen_durch": "Streckengliederung nach Alter" }
+  ]
+}

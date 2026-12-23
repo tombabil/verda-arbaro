@@ -2,9 +2,9 @@
 titel: Pirsch – Einzeljagd in Bewegung
 thema: verfahren
 status: offen
-stand: 2026-12-22
+stand: 2026-12-23
 geltung: Deutschland; Rechtsrahmen Thüringen
-quellen: [sigmund-2018-schwarzwildbewirtschaftung-bw, martin-2017-bleifreie-munition-jagd, thjg-2025, svlfg-2024-vsg-4-4-jagd, tlt-2017-drs-6-4860-jagd-suedthueringen, heute-2022-rehwildprojekt-nrw, deutz-pless-2006-oebf-stoeberjagd-wildbret, baur-2021-wetter-rehwildstrecke-bayern, gordigiani-2021-mondlicht-wildschwein]
+quellen: [sigmund-2018-schwarzwildbewirtschaftung-bw, martin-2017-bleifreie-munition-jagd, thjg-2025, svlfg-2024-vsg-4-4-jagd, tlt-2017-drs-6-4860-jagd-suedthueringen, heute-2022-rehwildprojekt-nrw, deutz-pless-2006-oebf-stoeberjagd-wildbret, baur-2021-wetter-rehwildstrecke-bayern, gordigiani-2021-mondlicht-wildschwein, deboer-2004-fluchtdistanz-reh-damwild]
 ---
 
 # Pirsch
@@ -46,7 +46,8 @@ Pirsch braucht erfahrene Jäger und ruhige Reviere. Für die Verjüngungsbejagun
 ## Bedeutung für die Simulation
 
 - Als eigene Jagdart nur mit Spielannahmen abbildbar: höhere Störung je Stunde als Ansitz, geringere Strecke je Stunde als Kirrungsansitz (Annahme).
-- Wetterfaktoren für die Erfolgswahrscheinlichkeit aus den Ansitzwerten übernehmen (Temperatur, Regen, Wind; Kennzahlen in `wissen/zahlen/wetter-wild-jagd.json`), als Annahme gekennzeichnet; Windrichtung nur als Spielregel.
+- Wetterfaktoren für die Erfolgswahrscheinlichkeit aus den Ansitzwerten übernehmen (Temperatur, Regen, Wind; Kennzahlen in `wissen/zahlen/wetter-wild-jagd.json`), als Annahme gekennzeichnet; Wirkung der Windrichtung auf den Erfolg nur als Spielregel.
+- Ob das Wild den Jäger bemerkt: Fluchtdistanz mit dem Wind rund 1,5-mal so groß wie bei Windstille, gegen den Wind wenig kleiner (Reh und Damwild) [deboer-2004-fluchtdistanz-reh-damwild, Zusammenfassung].
 
 ## Offene Fragen
 

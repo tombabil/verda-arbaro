@@ -2,9 +2,9 @@
 titel: Dosis und Wirkung – Wilddichte, Verbissprozent, Höhenverlust und Sterblichkeit der Verjüngung
 thema: wild-jagd
 status: umstritten
-stand: 2026-12-21
+stand: 2026-12-23
 geltung: Mitteleuropa (Schweiz, Deutschland), mit Vergleichen aus Nordwesteuropa
-quellen: [kupferschmid-2020-ungulatendichte-verbisswahrscheinlichkeit, boedeker-2023-verbiss-abschuss-weisergatter, kolly-kupferschmid-2014-tanne-mehrfachverbiss, kupferschmid-heiri-2019-tanne-fichte-erholung, frank-2019-buche-verbisssimulation, kupferschmid-2018-tanne-verbissintensitaet, vandenberghe-2008-verbisssimulation-weidewald, bernes-2018-ungulaten-herbivorie-review, ramirez-2019-ungulaten-langzeit-veluwe, barrere-2024-eiche-verbiss-simulation, ammer-2010-wald-wild-konflikt, elkateb-2009-wild-weide-bergmischwald, schwegmann-2023-rehverbiss-schwarzwald, bmluk-2026-wildschadensbericht-2025, kupferschmid-2020-verbisseinfluss-beurteilen, bafu-2010-wald-wild-grundlagen, ramirez-2018-ungulaten-review, gill-morgan-2010-wilddichte-naturverjuengung, putman-2011-schwellendichten-hirsche, hothorn-mueller-2010-jagd-verbissminderung, reimoser-1996-huftiere-waldbausystem, pfeffer-2021-verbiss-praediktoren, clasen-2015-ueberleben-verbiss-mischbaumarten, kupferschmid-2008-esche-ahorn-winterverbiss, kupferschmid-2014-abies-alba-mortalitaet, ammer-1996-bergmischwald-verjuengung, kuijper-2010-bialowieza-verjuengung, gill-1992-wildschaeden-review-deer, gill-1992-wildschaeden-review-baeume, kupferschmid-2019-gipfeltriebverbiss-einfluss, kupferschmid-2013-tanne-naturverjuengung-lichtgradient]
+quellen: [kupferschmid-2020-ungulatendichte-verbisswahrscheinlichkeit, boedeker-2023-verbiss-abschuss-weisergatter, kolly-kupferschmid-2014-tanne-mehrfachverbiss, kupferschmid-heiri-2019-tanne-fichte-erholung, frank-2019-buche-verbisssimulation, kupferschmid-2018-tanne-verbissintensitaet, vandenberghe-2008-verbisssimulation-weidewald, bernes-2018-ungulaten-herbivorie-review, ramirez-2019-ungulaten-langzeit-veluwe, barrere-2024-eiche-verbiss-simulation, ammer-2010-wald-wild-konflikt, elkateb-2009-wild-weide-bergmischwald, schwegmann-2023-rehverbiss-schwarzwald, bmluk-2026-wildschadensbericht-2025, kupferschmid-2020-verbisseinfluss-beurteilen, bafu-2010-wald-wild-grundlagen, ramirez-2018-ungulaten-review, gill-morgan-2010-wilddichte-naturverjuengung, putman-2011-schwellendichten-hirsche, hothorn-mueller-2010-jagd-verbissminderung, reimoser-1996-huftiere-waldbausystem, pfeffer-2021-verbiss-praediktoren, clasen-2015-ueberleben-verbiss-mischbaumarten, kupferschmid-2008-esche-ahorn-winterverbiss, kupferschmid-2014-abies-alba-mortalitaet, ammer-1996-bergmischwald-verjuengung, kuijper-2010-bialowieza-verjuengung, gill-1992-wildschaeden-review-deer, gill-1992-wildschaeden-review-baeume, kupferschmid-2019-gipfeltriebverbiss-einfluss, kupferschmid-2013-tanne-naturverjuengung-lichtgradient, bernard-2023-verbissdaten-bergwald]
 ---
 
 # Dosis und Wirkung: von der Wilddichte zum Ausfall der Verjüngung
@@ -86,6 +86,17 @@ Die Übersicht von Ramirez et al. beschreibt einen s-förmigen Abfall ohne güns
 | Tanne, Naturverjüngung unter 2 m, Bestand bis Sturmlücke, Rehverbiss | etwa die Hälfte bildet im 1. Jahr nur eine Endknospe (Verlust ≈ 1 Jahreszuwachs), die andere Hälfte direkt einen neuen Trieb; sichere Verzögerung um 1–3 Jahre 4,4 % (Bestand 5,1, Lücke 1,3 %), 21,3 % nicht bestimmbar; direkter Neutrieb erst ab etwa 20–50 cm Höhe | [kupferschmid-2013-tanne-naturverjuengung-lichtgradient, S. 400–401] |
 
 Sekundär referiert sind eine Wuchsverzögerung von etwa einem Jahr durch Leittriebverbiss bei Sitkafichte, 30–55 % geringere Sprosshöhe verbissener Pflanzen und halb so hohe Eichen und Buchen ohne Zaun nach mehreren Jahren [ammer-2010-wald-wild-konflikt, Tab. 2, S. 60–62].
+
+**Felddaten aus Bergwäldern (Ergänzung 23.12.2026, eigene Auswertung, Schätzung)** [bernard-2023-verbissdaten-bergwald, data_seedlings.csv]. Verglichen ist der letzte Jahrestrieb verbissener und unverbissener Jungpflanzen gleicher Höhe im selben Gebiet:
+
+| Baumart | Trieb verbissen zu unverbissen (95-%-Bereich) | ab 10 cm Höhe |
+|---|---|---|
+| Buche | 0,53 (0,39–0,76) | 0,51 (0,39–0,75) |
+| Bergahorn | 0,71 (0,58–0,81) | 0,74 (0,57–0,87) |
+| Weißtanne | 0,49 (0,35–0,64) | 0,85 (0,58–1,07) |
+| Fichte | 1,04 (0,82–1,29) | 1,10 (0,88–1,37) |
+
+Bei der Fichte ist kein Verlust erkennbar, bei Buche fehlt rund die Hälfte des Triebs, beim Bergahorn gut ein Viertel. Der Tannenwert hängt an den ganz kleinen Pflanzen. Es ist eine Beobachtung, kein Versuch: Das abgebissene Stück und die Folgejahre fehlen, und Wild wählt eher wüchsige Pflanzen. Kennungen `wd-verbiss-triebverhaeltnis-*`.
 
 ### Glied 3: wiederholter Verbiss → Sterblichkeit
 

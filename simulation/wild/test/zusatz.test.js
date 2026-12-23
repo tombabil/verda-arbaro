@@ -1,0 +1,202 @@
+// SPDX-License-Identifier: AGPL-3.0-only
+// Copyright (C) 2026 Tom Bombadil
+//
+// Zusatzmodule unter zusatz/ und Stand der Schwarzwildzahlen (PRUEFBERICHT 17). Fehlt ein Ordner, entfallen seine
+// Prüfungen; das Wildmodul selbst darf dann nicht brechen (Test Rückfall).
+
+import { test } from 'node:test';
+import assert from 'node:assert/strict';
+import { createHash } from 'node:crypto';
+import fs from 'node:fs';
+import * as W from '../index.js';
+
+const P = W.PARAMETER;
+const kz = (id) => W.eintrag(id);
+const nah = (x, y, e = 1e-9) => assert.ok(Math.abs(x - y) <= e, `${x} gegen ${y}`);
+const ordner = new URL('../zusatz/', import.meta.url);
+const lade = async (name) => (fs.existsSync(new URL(`${name}/index.js`, ordner)) ? import(new URL(`${name}/index.js`, ordner)) : null);
+const [R, S, D] = await Promise.all(['rehbestand', 'wahrnehmung', 'wilddichte-enetwild'].map(lade));
+
+function lauf(Q, e = {}) {
+  const aus = [];
+  for (const [f, rot] of [[60, null], [400, 'thueringer-wald'], [1500, 'harz']]) {
+    const r = W.erzeugeRevier({ flaeche_ha: f, rotwildgebiet: rot }, Q);
+    for (let i = 0; i < 12; i++) {
+      aus.push(W.jahr(r, { abschuss: { reh: 0.02 * f, rot: 0.01 * f, schwarz: 0.01 * f }, praedation: { luchs: i % 2 ? 'mittel' : 'keine' }, ...e }, null, Q));
+    }
+    aus.push(r);
+  }
+  return createHash('sha256').update(JSON.stringify(aus)).digest('hex');
+}
+
+test('Schwarzwildstand 2013 rechnet bitgleich wie vor dem 23.12.2026', () => {
+  assert.equal(lauf(W.erzeugeParameter({}, { schwarzwildStand: '2013' })), '03c08299cb8081602ba13708f3d22922be6cb171d4871df02bba9962d3ce3d56');
+  assert.throws(() => W.erzeugeParameter({}, { schwarzwildStand: '1990' }));
+});
+
+test('Schwarzwild: Dichte in der begründeten Spanne, andere Arten unverändert', () => {
+  const alt = W.erzeugeParameter({}, { schwarzwildStand: '2013' });
+  const [u, o] = kz('sa-schwarz-stand').spanne;
+  const d = P.arten.schwarz.referenzdichte;
+  assert.ok(d > u && d < o, `${d}`);
+  nah(d, 2.09, 0.005);
+  nah(alt.arten.schwarz.referenzdichte, 0.838125);
+  for (const a of ['reh', 'rot', 'dam', 'muffel']) assert.deepEqual(P.arten[a], alt.arten[a]);
+  // unabhängig: vier deutsche Gebiete mit Kamerafallen, Raster als oberer Rahmen
+  const eow = kz('wd-schwarz-dichte-eow-deutschland').spanne;
+  assert.ok(d > 0.6 * eow[0] && d < eow[1]);
+  assert.ok(d < kz('wd-raster-th-schwarz').wert);
+  // Wachstum ohne Jagd liegt über dem Modellwert guter Jahre: Der Zuwachs zählt nur bis zur Jagdzeit
+  assert.ok(1 + kz('wd-schwarz-nettozuwachs-polen').wert / 100 > kz('wd-schwarz-wachstum-vetter').spanne[1]);
+});
+
+test('Streckenrückrechnung nennt die Zuwachszahl des gewählten Schwarzwildstands', () => {
+  const e = { art: 'schwarz', strecken: [200, 220], flaeche_ha: 10000 };
+  const hat = (r, id) => r.kennungen.some((k) => k.id === id);
+  assert.ok(hat(W.zaehlStreckenrueckrechnung(e), 'wd-schwarz-nettozuwachs-polen'));
+  assert.ok(hat(W.zaehlStreckenrueckrechnung(e, W.erzeugeParameter({}, { schwarzwildStand: '2013' })), 'wi-zuwachs-schwarzwild-gesamtbestand'));
+});
+
+test('Rückfall: Das Wildmodul bindet kein Zusatzmodul fest ein', () => {
+  const quelle = new URL('../', import.meta.url);
+  for (const f of fs.readdirSync(quelle).filter((x) => x.endsWith('.js'))) {
+    assert.ok(!/(from|import\()\s*['"][^'"]*zusatz\//.test(fs.readFileSync(new URL(f, quelle), 'utf8')), f);
+  }
+});
+
+test('Annahmen der Zusatzmodule sind vollständig beschrieben', () => {
+  for (const n of fs.existsSync(ordner) ? fs.readdirSync(ordner) : []) {
+    const f = new URL(`${n}/annahmen.json`, ordner);
+    if (!fs.existsSync(f)) continue;
+    for (const a of JSON.parse(fs.readFileSync(f, 'utf8')).annahmen) {
+      for (const k of ['id', 'groesse', 'einheit', 'begruendung', 'ersetzen_durch']) assert.ok(a[k], `${a.id} ${k}`);
+      assert.equal(a.status, 'spielannahme');
+      assert.notEqual(a.wert, undefined);
+    }
+  }
+});
+
+const mit = (m) => ({ skip: m ? false : 'Zusatzmodul nicht vorhanden' });
+const summe = (o) => Object.values(o).reduce((s, x) => s + x, 0);
+const mittlererAbschuss = (E) => {
+  const m = E.aufbau.jaehrling + E.aufbau.bock;
+  const H = E.abschuss;
+  return { kitz: 0.3 * H, schmalreh: 0.15 * H, geiss: 0.2 * H, jaehrling: 0.35 * H * E.aufbau.jaehrling / m, bock: 0.35 * H * E.aufbau.bock / m };
+};
+
+test('Rehbestand: Eichung trägt Strecke und Dichte des Wildmoduls', mit(R), () => {
+  const E = R.eichung();
+  nah(summe(E.aufbau), P.arten.reh.referenzdichte);
+  assert.ok(E.kitzueberleben > 0 && E.kitzueberleben < 1);
+  let k = E.aufbau;
+  for (let i = 0; i < 30; i++) k = R.rehbestand(k, mittlererAbschuss(E)).klassen;
+  for (const c of R.KLASSEN) nah(k[c], E.aufbau[c], 1e-6);
+  // Strecke (Abschuss und Fallwild) = Streckendichte des Moduls
+  const j = R.rehbestand(k, mittlererAbschuss(E));
+  nah(summe(j.erlegt) + j.verluste.uebrige, P.arten.reh.streckendichte, 1e-6);
+});
+
+test('Rehbestand: Stückbilanz geht auf, in beiden Sätzen', mit(R), () => {
+  const k = { schmalreh: 1, geissErst: 0.8, geiss: 1.5, jaehrling: 0.9, bock: 1.2 };
+  for (const satz of ['thueringen', 'norwegen']) {
+    const r = R.rehbestand(k, { kitz: 0.4, geiss: 0.3, bock: 5 }, 1, 'streng', { satz });
+    nah(summe(k) + r.kitze.gesetzt, r.bestand + summe(r.erlegt) + summe(r.verluste));
+    assert.ok(r.nichtErfuellt.bock > 0 && r.hinweise.length > 0);
+    assert.ok(Object.values(r.klassen).every((x) => x >= 0));
+  }
+});
+
+test('Rehbestand: Einzelrisiken ergeben zusammen das gemessene Überleben (Melis u. a. 2013)', mit(R), () => {
+  for (const [k, soll] of [['geiss', 0.54], ['bock', 0.455], ['schmalreh', 0.305], ['jaehrling', 0.448], ['kitz-w', 0.266], ['kitz-m', 0.248]]) {
+    nah(Object.values(R.NORWEGEN[k]).reduce((p, x) => p * (1 - x), 1), soll, 0.002);
+  }
+});
+
+test('Rehbestand: Abschuss wirkt je Klasse, Luchs und strenger Winter mindern', mit(R), () => {
+  const E = R.eichung();
+  const nach5 = (a, l = 0, w = 'normal') => { let k = E.aufbau; let r; for (let i = 0; i < 5; i++) { r = R.rehbestand(k, a, l, w); k = r.klassen; } return r.bestand; };
+  assert.ok(nach5({ geiss: 1 }) < nach5({ schmalreh: 1 }));
+  assert.ok(nach5({ schmalreh: 1 }) < nach5({ bock: 1 }));
+  assert.ok(nach5({}, 1) < nach5({}));
+  assert.ok(nach5({}, 0, 'streng') < nach5({}));
+  // Luchs bei Thüringer Dichte: Rate in der Größenordnung des Wildmoduls (7–10 % bei 0,8 Luchsen/100 km²)
+  const rate = R.rehbestand(E.aufbau, mittlererAbschuss(E), 100 / P.praedation.luchs.flaecheJeTierKm2).verluste.luchs / E.N;
+  assert.ok(rate > 0.05 && rate < 0.11, `${rate}`);
+  assert.ok(R.risseJeLuchs(0.5) < 0.6 * R.risseJeLuchs(6));
+  assert.throws(() => R.rehbestand({ hirsch: 1 }));
+  assert.throws(() => R.rehbestand(E.aufbau, { kitz: -1 }));
+});
+
+test('Rehbestand gekoppelt: gleicher Bestand bei landesüblicher Jagd, Klassen im Revier, andere Arten bitgleich', mit(R), () => {
+  const a = W.erzeugeRevier({ flaeche_ha: 300, rotwildgebiet: 'harz' });
+  const b = W.erzeugeRevier({ flaeche_ha: 300, rotwildgebiet: 'harz' });
+  for (let i = 0; i < 20; i++) { W.wildJahr(a, {}); W.wildJahr(b, { rehbestand: R.REHKLASSEN }); }
+  nah(W.dichten(a).reh, W.dichten(b).reh, 1e-6);
+  nah(summe(b.rehklassen), W.dichten(b).reh);
+  assert.equal(a.rehklassen, undefined);
+  for (const x of ['rot', 'schwarz']) assert.deepEqual(a.wild[x], b.wild[x]);
+  // Schalter aus und wieder an: Klassen folgen dem Bestand
+  W.wildJahr(b, { abschuss: { reh: 0 } });
+  W.wildJahr(b, { rehbestand: R.REHKLASSEN, abschuss: { reh: { kitz: 3, geiss: 2, bock: 2 } } });
+  nah(summe(b.rehklassen), W.dichten(b).reh);
+});
+
+const lage = (d, j = {}) => [{ x: 0, y: d }, { x: 0, y: 0, ...j }];
+const wind = (aus) => ({ wind: { aus, ms: 3 } });
+
+test('Wahrnehmung: mittlere Bemerkdistanz trifft die gemessenen Fluchtdistanzen nach Wind', mit(S), () => {
+  // Mittel der Verteilung = Integral der Wahrscheinlichkeit über die Entfernung (Trapez, 1 m bis 20 km)
+  const mittel = (art, u) => {
+    let s = 1;
+    let v = S.wahrnehmung(art, ...lage(1), u).bemerkt;
+    for (let d = 1; d < 20000; d += d < 500 ? 0.5 : 10) {
+      const h = d < 500 ? 0.5 : 10;
+      const n = S.wahrnehmung(art, ...lage(d + h), u).bemerkt;
+      s += h * (v + n) / 2;
+      v = n;
+    }
+    return s;
+  };
+  nah(mittel('reh', {}), 44.2, 0.3);
+  nah(mittel('reh', wind(180)), 64.7, 0.4);
+  nah(mittel('reh', wind(0)), 41.7, 0.3);
+  nah(mittel('rot', {}), 57, 0.4);
+});
+
+test('Wahrnehmung: Entfernung, Deckung, Licht, Lärm, Bewegung und Wind wirken in die erwartete Richtung', mit(S), () => {
+  const b = (art, d, j, u) => S.wahrnehmung(art, ...lage(d, j), u).bemerkt;
+  for (const art of ['reh', 'rot', 'dam', 'muffel', 'schwarz']) {
+    assert.ok(b(art, 30) > b(art, 60) && b(art, 60) > b(art, 200));
+    assert.ok(b(art, 60, {}, wind(180)) > b(art, 60) && b(art, 60) > b(art, 60, {}, wind(0)));
+    assert.ok(b(art, 60, { bewegung: 'still' }) < b(art, 60, { bewegung: 'pirschend' }));
+    assert.ok(b(art, 60, {}, { deckung: 1 }) < b(art, 60, {}, { deckung: 0 }));
+    assert.ok(b(art, 60, {}, { licht: 0 }) < b(art, 60) && b(art, 60, {}, { laerm: 1 }) < b(art, 60));
+  }
+  // Wind aus Süd weht nach Norden, zum Tier hin; Drehen der ganzen Lage ändert nichts
+  assert.ok(S.wahrnehmung('reh', ...lage(60), wind(180)).windZumTier > 0.99);
+  nah(S.wahrnehmung('reh', { x: 60, y: 0 }, { x: 0, y: 0 }, wind(270)).bemerkt, b('reh', 60, {}, wind(180)), 1e-12);
+  assert.equal(S.wahrnehmung('reh', ...lage(60, { bewegung: 'still' }), wind(180)).leitsinn, 'wittern');
+  assert.ok(S.wahrnehmung('reh', ...lage(0), {}).bemerkt <= 1);
+  nah(S.zuwachs(0.2, 0.6), 0.5);
+  assert.equal(S.zuwachs(0.6, 0.2), 0);
+  assert.throws(() => S.wahrnehmung('elch', ...lage(10)));
+  assert.throws(() => S.wahrnehmung('reh', ...lage(10), { deckung: 2 }));
+});
+
+test('Wilddichte je Region: Verhältnis zum Landesmittel, Niveau bleibt die Referenzdichte', mit(D), () => {
+  assert.ok(Object.keys(D.REGIONEN).length > 25);
+  const u = D.umlandDichten('landschaft-thueringer-wald');
+  assert.deepEqual(Object.keys(u), ['reh']);
+  assert.ok(u.reh > 0.8 * P.arten.reh.referenzdichte && u.reh < P.arten.reh.referenzdichte);
+  for (const r of Object.keys(D.REGIONEN)) {
+    for (const a of ['reh', 'rot', 'schwarz']) {
+      const w = D.wilddichteUmland(r, a);
+      assert.ok(w.unten <= w.mittel && w.mittel <= w.oben, `${r} ${a}`);
+    }
+  }
+  const rev = W.erzeugeRevier({ flaeche_ha: 100, umland: u });
+  nah(W.dichten(rev).reh, u.reh);
+  nah(W.dichten(rev).schwarz, P.arten.schwarz.referenzdichte);
+  assert.throws(() => D.umlandDichten('atlantis'));
+  assert.throws(() => D.umlandDichten('landschaft-rhoen', { arten: ['rot'] }));
+});

@@ -32,6 +32,8 @@ import GO from '../../wissen/zahlen/gesellschaftsjagd-organisation.json' with { 
 import TN from '../../wissen/zahlen/treibjagd-niederwild.json' with { type: 'json' };
 // Nachrecherche 23.12.2026: Strecke von Bewegungsjagden (bjs-) für die Gesellschaftsjagd in jagdarten
 import BJS from '../../wissen/zahlen/bewegungsjagd-strecke.json' with { type: 'json' };
+// Wilddichten 23.12.2026: neuer Stand Schwarzwild (wd-); auch von den Zusatzmodulen in zusatz/ gelesen
+import WD from '../../wissen/zahlen/wilddichten.json' with { type: 'json' };
 import SA from './annahmen.json' with { type: 'json' };
 
 const SATZ = new Map();
@@ -39,7 +41,7 @@ for (const block of Object.values(T.bloecke)) {
   for (const p of block.parameter || []) if (p.kennzahl && !SATZ.has(p.kennzahl)) SATZ.set(p.kennzahl, p);
 }
 const KENNZAHLEN = new Map();
-for (const liste of [WJ, PEFC, VM, WT, WI, RN, WO, JA, TW, BS, WK, BES, WA, VB, LW, RE, KL, GO, TN, BJS]) for (const z of liste) KENNZAHLEN.set(z.id, z);
+for (const liste of [WJ, PEFC, VM, WT, WI, RN, WO, JA, TW, BS, WK, BES, WA, VB, LW, RE, KL, GO, TN, BJS, WD]) for (const z of liste) KENNZAHLEN.set(z.id, z);
 const ANNAHMEN = new Map(SA.annahmen.map((a) => [a.id, a]));
 
 /** Datensatz zu einer Kennung (Parametersatz vor Kennzahl vor Spielannahme). */
@@ -97,10 +99,23 @@ export const ROTWILDGEBIETE = {
 };
 
 /**
+ * Stände der Schwarzwildzahlen (sa-schwarz-stand, Stand 23.12.2026). '2024': mittlere Strecke 2014/15–2024/25 und
+ * gemessener Nettozuwachs; '2013': die Zahlen vor dem 23.12.2026, für ältere Spielstände.
+ */
+export const SCHWARZWILDSTAENDE = {
+  2024: { strecke: 'wd-schwarz-streckendichte-th-2014-2024', zuwachs: 'wd-schwarz-nettozuwachs-polen' },
+  2013: { strecke: 'wi-streckendichte-schwarzwild-th-2013', zuwachs: 'wi-zuwachs-schwarzwild-gesamtbestand' },
+};
+
+/**
  * Baut den Parametersatz des Moduls. `ueberschreibungen` ersetzt einzelne Felder (flach je Block),
  * z. B. { verbiss: { verduennungExponent: 0 } } – für Spielregler und Tests.
+ * `optionen.schwarzwildStand`: '2024' (Standard) oder '2013' (SCHWARZWILDSTAENDE).
  */
-export function erzeugeParameter(ueberschreibungen = {}) {
+export function erzeugeParameter(ueberschreibungen = {}, optionen = {}) {
+  const schwarzStand = SCHWARZWILDSTAENDE[optionen.schwarzwildStand ?? '2024'];
+  if (!schwarzStand) throw new Error(`Wildmodul: unbekannter Schwarzwildstand ${optionen.schwarzwildStand}`);
+  BENUTZT.add('sa-schwarz-stand');
   const jagdflaeche = z('wi-jagdflaeche-th-summe-drs-7-8489');
   const flaecheRotwildgebiete = Object.values(ROTWILDGEBIETE).reduce((s, id) => s + z(id), 0);
   const wj = z('sa-geschlechterverhaeltnis-zuwachs');
@@ -194,13 +209,14 @@ export function erzeugeParameter(ueberschreibungen = {}) {
     },
     schwarz: {
       // Zuwachs bezogen auf den Gesamtbestand → je weibliches Stück
-      zuwachsrate: pz('wi-zuwachs-schwarzwild-gesamtbestand') / wj,
+      zuwachsrate: pz(schwarzStand.zuwachs) / wj,
+      kennungen: schwarzStand,
       gliederung: {
         jung: pz('sa-abschussgliederung-schwarz-jung'),
         weiblich: (1 - pz('sa-abschussgliederung-schwarz-jung')) / 2,
         maennlich: (1 - pz('sa-abschussgliederung-schwarz-jung')) / 2,
       },
-      streckendichte: z('wi-streckendichte-schwarzwild-th-2013'),
+      streckendichte: z(schwarzStand.strecke),
       sterblichkeit: pz('sa-sterblichkeit-sonstige-schwarz'),
       fallwildAnteil: pz('wi-fallwild-anteil-strecke-schwarz-ni'),
       // Kernel 95 % (Mecklenburg, Primärmessung); früher 700 ha aus einem Literaturzitat (wi-streifgebiet-wildschwein)

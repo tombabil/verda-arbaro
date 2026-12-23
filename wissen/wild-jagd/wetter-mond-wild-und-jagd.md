@@ -2,9 +2,9 @@
 titel: Wetter und Mond – Wirkung auf Aktivität von Schalenwild, Jagderfolg und Wildunfälle
 thema: wild-jagd
 status: umstritten
-stand: 2026-12-21
+stand: 2026-12-23
 geltung: Mitteleuropa (Bayern, Baden-Württemberg, Tschechien, Niederlande, Österreich, Slowenien, Italien, Südfrankreich, Serbien), Westnorwegen; Übertragung nach Thüringen nicht geprüft
-quellen: [baur-2021-wetter-rehwildstrecke-bayern, johann-2020-aktivitaet-wildschwein, gueldenpfennig-2025-hitze-wildschwein-aktivitaet, mortlock-2024-schlaf-wildschwein-wetter, gordigiani-2021-mondlicht-wildschwein, vajas-2020-diss-jagderfolg-wildschwein, rivrud-2014-wetter-mond-rotwildstrecke, steiner-2021-rehwildunfaelle-mondphase, cerri-2022-mond-bewoelkung-rehwildunfaelle, jevremovic-2026-wildunfaelle-wetterextreme, de-lange-2026-damwild-tagesaktivitaet, piening-2014-kirrjagd-ljv-bayern, sachsenhauser-2014-kirrjagd-bauernverband, hofmeester-2019-erfassung-kamerafallen, bocci-2013-rothirsch-roehren]
+quellen: [baur-2021-wetter-rehwildstrecke-bayern, johann-2020-aktivitaet-wildschwein, gueldenpfennig-2025-hitze-wildschwein-aktivitaet, mortlock-2024-schlaf-wildschwein-wetter, gordigiani-2021-mondlicht-wildschwein, vajas-2020-diss-jagderfolg-wildschwein, rivrud-2014-wetter-mond-rotwildstrecke, steiner-2021-rehwildunfaelle-mondphase, cerri-2022-mond-bewoelkung-rehwildunfaelle, jevremovic-2026-wildunfaelle-wetterextreme, de-lange-2026-damwild-tagesaktivitaet, piening-2014-kirrjagd-ljv-bayern, sachsenhauser-2014-kirrjagd-bauernverband, hofmeester-2019-erfassung-kamerafallen, bocci-2013-rothirsch-roehren, deboer-2004-fluchtdistanz-reh-damwild]
 ---
 
 # Wetter und Mond: Wild und Jagd
@@ -34,7 +34,7 @@ Kennzeichnung: Studienwerte mit Fundstelle; **Jägerwissen** = Praxisaussage ohn
 ### Wind
 
 - **Reh, Ansitz:** im Sommer je m/s 0,90 (Betriebe 0,77–0,95); im Winter uneinheitlich (0,95 bis 1,18); Bewegungsjagd im Winter 1,12 je m/s [baur-2021-wetter-rehwildstrecke-bayern, Abschn. 3.1, 3.3].
-- **Jägerwissen:** gegen den Wind ansitzen und pirschen, weil der Wind die Witterung des Jägers trägt (`verfahren/pirsch.md`). Gemessen ist nur die Wirkung der mittleren Windgeschwindigkeit, nicht der Windrichtung.
+- **Jägerwissen:** gegen den Wind ansitzen und pirschen, weil der Wind die Witterung des Jägers trägt (`verfahren/pirsch.md`). Für den Jagderfolg ist nur die Wirkung der mittleren Windgeschwindigkeit gemessen, nicht die der Windrichtung. Für die Flucht gibt es einen Messwert: Geht ein Mensch mit dem Wind, fliehen Reh und Damwild bei rund 65 m, gegen den Wind bei 42 m [deboer-2004-fluchtdistanz-reh-damwild, Zusammenfassung].
 
 ### Schnee und Frost
 
