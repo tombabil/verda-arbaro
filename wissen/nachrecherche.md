@@ -207,9 +207,10 @@ Zuwachs und Ertragstafeln:
 
 Förderung:
 
-- KWM PLUS: Neufassung (angekündigt für Ende 2026 oder Anfang 2027). Die Fassung 2024 wird nicht umgesetzt.
+- KWM PLUS: nicht anbietbar; die Fassung 2024 wird nicht umgesetzt, eine Neufassung ist für Ende 2026 oder Anfang 2027 angekündigt.
+- NALAP: Richtlinie am 31.05.2026 ausgelaufen, Nachfolge nicht gefunden; der Haushalt 2027 führt 0,9 Mio. €.
 - Waldumweltmaßnahmen: Fassung 2025 mit Mindestdurchmesser und Satz der Habitatbäume.
-- Landesprogramm Extremwetter: Mittel 2026; Hinweisschreiben vom 05.02.2026; Sätze ab 1.10.2026; Nachfolge für FRL A 2.4.
+- Landesprogramm Extremwetter: gilt bis Ende 2027, Ansatz je 4,0 Mio. € für 2026 und 2027. Offen: wie viel davon noch frei ist; Hinweisschreiben vom 05.02.2026; Sätze ab 1.10.2026; Nachfolge für FRL A 2.4.
 - **Anfrage Bewilligungsstelle:** Gelten 10,40/5,60 €/fm nur für das Pferd?
 
 Weitere Einnahmen:
@@ -1036,6 +1037,7 @@ Verjüngung in Lücken und Betriebsmodul: Erledigt sind die Höhe auf Freifläch
 - Grundsteuer: Käfer-Kahlflächen bleiben Forstfläche (geklärt). Offen sind nur dauerhafte Lichtungen.
 - Förderung: Nachfolge der NALAP-Richtlinie, Neufassung von KWM PLUS, Verlängerung der bodenschonenden Holzernte über 2026 hinaus, neue Gebühren der Beförsterung ab 2027.
 - Im Modul umgesetzt und damit erledigt: Beitragsformel über 100 ha, Alterswertfaktoren 2019, Bewertungsfaktoren für Nichtwald, Jahresstunden je Arbeitskraft. Noch nicht umgesetzt: Übergabe von Nutzungssatz und Offenflächen aus dem Betriebsmodul.
+- Umgesetzt (24.12.2026): Preis für schwaches Nadelholz (`sa-harvester-schwachholz`, Ersatz 28 €/Fm, Spanne 19–40, zwischen Vergaben anderer Länder und einem Thüringer Messfall), Wegeneubau im Privatwald 45 €/lfm, Übergabe von Offenflächen und Nutzungssatz aus dem Betriebsmodul. Offen bleiben Thüringer Unternehmerpreise für kleine Hiebe im Privatwald, abgerechnete Wegebaukosten, der übliche Hiebsatz Thüringer Privatwaldbetriebe über 100 ha und die Beitragsformel für Grünland und Acker.
 
 ## Nach der Neueichung von Käfer und Brandzahl (24.12.2026), offen
 
