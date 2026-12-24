@@ -2,342 +2,342 @@
  "_hinweis": "Erzeugt von werkzeug/kalibriere.mjs --tageswetter; nicht von Hand ändern. Käferparameter für Witterungsjahre mit generationenJeStufe; κ festgehalten, rg begrenzt (Spielannahme kaefer-tageswetter-eichung).",
  "_lizenz": "CC BY-SA 4.0",
  "kaefer": {
-  "H0": 62.2079,
+  "H0": 62.3039,
   "r0": 0,
-  "rS": 1.02522,
-  "rg": 10.8811,
+  "rS": 1.01277,
+  "rg": 10.9111,
   "delta": 0,
-  "lambda": 0.5375,
-  "m": 1,
-  "omega": 0.4575,
-  "rD": 46.5745,
-  "kappa": 0.7871,
+  "lambda": 0.5383,
+  "m": 0.9999,
+  "omega": 0.489,
+  "rD": 46.5614,
+  "kappa": 0.8024,
   "rho": 0.1,
   "einschlag": {
    "verzug": 0.33,
    "faktor": 0.9287
   },
   "ueberleben_2017_2025": {
-   "modell": 0.4174,
+   "modell": 0.4157,
    "wze_band": {
     "unten": 0.35,
-    "oben": 0.3989,
-    "nutzungsanteil": 0.0993,
-    "nutzungsanteilMax": 0.1226
+    "oben": 0.3988,
+    "nutzungsanteil": 0.0992,
+    "nutzungsanteilMax": 0.1224
    }
   },
-  "fehler": 13.3348,
+  "fehler": 13.2458,
   "vergleich": {
    "2000": {
-    "befall": 0.0215,
+    "befall": 0.0214,
     "stufen": {
      "planar_kollin": 0.0008,
-     "submontan": 0.0134,
+     "submontan": 0.0133,
      "montan": 0.0073
     },
-    "vorrat": 61.042
+    "vorrat": 61.139
    },
    "2001": {
     "befall": 0.0188,
     "stufen": {
      "planar_kollin": 0.0006,
      "submontan": 0.0111,
-     "montan": 0.0071
+     "montan": 0.007
     },
-    "vorrat": 60.843
+    "vorrat": 60.939
    },
    "2002": {
-    "befall": 0.0245,
+    "befall": 0.0242,
     "befall_beobachtet": 0.0068,
     "stufen": {
      "planar_kollin": 0.0009,
-     "submontan": 0.0153,
-     "montan": 0.0084
+     "submontan": 0.015,
+     "montan": 0.0083
     },
-    "vorrat": 60.638
+    "vorrat": 60.735
    },
    "2003": {
-    "befall": 0.2933,
+    "befall": 0.2803,
     "befall_beobachtet_spanne": [
      0.33,
      0.4734
     ],
     "stufen": {
-     "planar_kollin": 0.0085,
-     "submontan": 0.2067,
-     "montan": 0.0781
+     "planar_kollin": 0.0083,
+     "submontan": 0.1982,
+     "montan": 0.0738
     },
-    "vorrat": 60.164
+    "vorrat": 60.274
    },
    "2004": {
-    "befall": 0.4258,
+    "befall": 0.4244,
     "befall_beobachtet": 0.3,
     "stufen": {
-     "planar_kollin": 0.0131,
-     "submontan": 0.2963,
-     "montan": 0.1164
+     "planar_kollin": 0.0128,
+     "submontan": 0.2951,
+     "montan": 0.1165
     },
-    "vorrat": 59.558
+    "vorrat": 59.669
    },
    "2005": {
-    "befall": 0.2186,
+    "befall": 0.215,
     "befall_beobachtet": 0.119,
     "stufen": {
-     "planar_kollin": 0.0112,
-     "submontan": 0.1541,
-     "montan": 0.0533
+     "planar_kollin": 0.0109,
+     "submontan": 0.1518,
+     "montan": 0.0523
     },
-    "vorrat": 59.158
+    "vorrat": 59.273
    },
    "2006": {
-    "befall": 0.1113,
+    "befall": 0.1074,
     "befall_grafik": 0.223,
-    "einschlag": 0.1363,
+    "einschlag": 0.1327,
     "einschlag_beobachtet": 0.1953,
     "stufen": {
-     "planar_kollin": 0.006,
-     "submontan": 0.0763,
-     "montan": 0.029
+     "planar_kollin": 0.0058,
+     "submontan": 0.0735,
+     "montan": 0.0281
     },
-    "vorrat": 58.867
+    "vorrat": 58.985
    },
    "2007": {
-    "befall": 0.1667,
+    "befall": 0.1659,
     "befall_grafik": 0.141,
-    "einschlag": 0.1378,
+    "einschlag": 0.1361,
     "einschlag_beobachtet": 0.1559,
     "stufen": {
-     "planar_kollin": 0.0078,
-     "submontan": 0.1139,
-     "montan": 0.045
+     "planar_kollin": 0.0077,
+     "submontan": 0.1133,
+     "montan": 0.0449
     },
-    "vorrat": 55.864
+    "vorrat": 55.984
    },
    "2008": {
-    "befall": 0.7759,
+    "befall": 0.769,
     "befall_grafik": 0.374,
-    "einschlag": 0.5339,
+    "einschlag": 0.5293,
     "einschlag_beobachtet": 0.3705,
     "stufen": {
-     "planar_kollin": 0.0346,
-     "submontan": 0.5335,
-     "montan": 0.2079
+     "planar_kollin": 0.0344,
+     "submontan": 0.5291,
+     "montan": 0.2055
     },
-    "vorrat": 54.908
+    "vorrat": 55.034
    },
    "2009": {
-    "befall": 0.3835,
+    "befall": 0.3781,
     "befall_grafik": 0.18,
-    "einschlag": 0.4764,
+    "einschlag": 0.4709,
     "einschlag_beobachtet": 0.179,
     "stufen": {
-     "planar_kollin": 0.0213,
-     "submontan": 0.2991,
-     "montan": 0.0632
+     "planar_kollin": 0.021,
+     "submontan": 0.2946,
+     "montan": 0.0624
     },
-    "vorrat": 54.344
+    "vorrat": 54.475
    },
    "2010": {
-    "befall": 0.1069,
+    "befall": 0.1055,
     "befall_grafik": 0.032,
-    "einschlag": 0.1841,
+    "einschlag": 0.1815,
     "einschlag_beobachtet": 0.0397,
     "stufen": {
-     "planar_kollin": 0.0064,
-     "submontan": 0.0816,
-     "montan": 0.0189
+     "planar_kollin": 0.0063,
+     "submontan": 0.0806,
+     "montan": 0.0186
     },
-    "vorrat": 54.056
+    "vorrat": 54.189
    },
    "2011": {
-    "befall": 0.0266,
+    "befall": 0.0261,
     "befall_grafik": 0.015,
-    "einschlag": 0.0493,
+    "einschlag": 0.0486,
     "einschlag_beobachtet": 0.0243,
     "stufen": {
      "planar_kollin": 0.0012,
-     "submontan": 0.0176,
+     "submontan": 0.0172,
      "montan": 0.0078
     },
-    "vorrat": 53.849
+    "vorrat": 53.983
    },
    "2012": {
     "befall": 0.0138,
     "befall_grafik": 0.032,
-    "einschlag": 0.0167,
+    "einschlag": 0.0166,
     "einschlag_beobachtet": 0.0451,
     "stufen": {
      "planar_kollin": 0.0004,
-     "submontan": 0.0078,
+     "submontan": 0.0077,
      "montan": 0.0056
     },
-    "vorrat": 53.655
+    "vorrat": 53.788
    },
    "2013": {
-    "befall": 0.0578,
+    "befall": 0.0574,
     "befall_grafik": 0.102,
-    "einschlag": 0.0402,
+    "einschlag": 0.0399,
     "einschlag_beobachtet": 0.1145,
     "stufen": {
      "planar_kollin": 0.0022,
-     "submontan": 0.0382,
-     "montan": 0.0174
+     "submontan": 0.038,
+     "montan": 0.0172
     },
-    "vorrat": 53.416
+    "vorrat": 53.55
    },
    "2014": {
-    "befall": 0.052,
+    "befall": 0.0514,
     "befall_grafik": 0.097,
-    "einschlag": 0.0501,
+    "einschlag": 0.0495,
     "einschlag_beobachtet": 0.1116,
     "stufen": {
      "planar_kollin": 0.0019,
-     "submontan": 0.0333,
-     "montan": 0.0167
+     "submontan": 0.0329,
+     "montan": 0.0165
     },
-    "vorrat": 53.184
+    "vorrat": 53.318
    },
    "2015": {
-    "befall": 0.0918,
+    "befall": 0.0903,
     "befall_grafik": 0.063,
-    "einschlag": 0.073,
+    "einschlag": 0.0719,
     "einschlag_beobachtet": 0.0759,
     "stufen": {
      "planar_kollin": 0.0032,
-     "submontan": 0.0591,
-     "montan": 0.0295
+     "submontan": 0.0582,
+     "montan": 0.0289
     },
-    "vorrat": 52.911
+    "vorrat": 53.047
    },
    "2016": {
-    "befall": 0.0987,
+    "befall": 0.0969,
     "befall_grafik": 0.08,
-    "einschlag": 0.0895,
+    "einschlag": 0.088,
     "einschlag_beobachtet": 0.0786,
     "stufen": {
      "planar_kollin": 0.0035,
-     "submontan": 0.0644,
-     "montan": 0.0307
+     "submontan": 0.0632,
+     "montan": 0.0302
     },
-    "vorrat": 52.632
+    "vorrat": 52.77
    },
    "2017": {
-    "befall": 0.062,
+    "befall": 0.0612,
     "befall_grafik": 0.119,
-    "einschlag": 0.0688,
+    "einschlag": 0.0678,
     "einschlag_beobachtet": 0.1245,
     "stufen": {
-     "planar_kollin": 0.0023,
-     "submontan": 0.0412,
-     "montan": 0.0186
+     "planar_kollin": 0.0022,
+     "submontan": 0.0407,
+     "montan": 0.0183
     },
-    "vorrat": 52.389
+    "vorrat": 52.528
    },
    "2018": {
-    "befall": 0.8941,
+    "befall": 0.8487,
     "befall_beobachtet": 0.7958,
-    "einschlag": 0.5754,
+    "einschlag": 0.5468,
     "einschlag_beobachtet": 0.6132,
     "stufen": {
-     "planar_kollin": 0.0321,
-     "submontan": 0.6204,
-     "montan": 0.2416
+     "planar_kollin": 0.0306,
+     "submontan": 0.5891,
+     "montan": 0.229
     },
-    "vorrat": 50.496
+    "vorrat": 50.68
    },
    "2019": {
-    "befall": 3.9228,
+    "befall": 3.8697,
     "befall_beobachtet": 2.3001,
-    "einschlag": 2.7149,
+    "einschlag": 2.668,
     "einschlag_beobachtet": 1.4304,
     "stufen": {
-     "planar_kollin": 0.1291,
-     "submontan": 2.5479,
-     "montan": 1.2458
+     "planar_kollin": 0.1284,
+     "submontan": 2.5301,
+     "montan": 1.2112
     },
-    "vorrat": 46.393
+    "vorrat": 46.63
    },
    "2020": {
-    "befall": 5.6592,
+    "befall": 5.6443,
     "befall_beobachtet": 3.6066,
-    "einschlag": 4.7236,
+    "einschlag": 4.698,
     "einschlag_beobachtet": 2.8272,
     "stufen": {
-     "planar_kollin": 0.1942,
-     "submontan": 3.737,
-     "montan": 1.728
+     "planar_kollin": 0.1943,
+     "submontan": 3.7407,
+     "montan": 1.7093
     },
-    "vorrat": 40.553
+    "vorrat": 40.805
    },
    "2021": {
-    "befall": 4.4696,
+    "befall": 4.5559,
     "befall_beobachtet": 3.51,
-    "einschlag": 4.5155,
+    "einschlag": 4.5647,
     "einschlag_beobachtet": 3.2417,
     "stufen": {
-     "planar_kollin": 0.1638,
-     "submontan": 2.9534,
-     "montan": 1.3524
+     "planar_kollin": 0.1678,
+     "submontan": 3.0299,
+     "montan": 1.3583
     },
-    "vorrat": 35.902
+    "vorrat": 36.068
    },
    "2022": {
-    "befall": 5.4223,
+    "befall": 5.4086,
     "befall_beobachtet": 3.85,
-    "einschlag": 4.7437,
+    "einschlag": 4.7617,
     "einschlag_beobachtet": 3.174,
     "stufen": {
-     "planar_kollin": 0.0976,
-     "submontan": 2.5392,
-     "montan": 2.7855
+     "planar_kollin": 0.1008,
+     "submontan": 2.5649,
+     "montan": 2.7429
     },
-    "vorrat": 29.901
+    "vorrat": 30.081
    },
    "2023": {
-    "befall": 4.7041,
+    "befall": 4.811,
     "befall_beobachtet": 5.9,
-    "einschlag": 4.5888,
+    "einschlag": 4.6511,
     "einschlag_beobachtet": 5.2795,
     "stufen": {
-     "planar_kollin": 0.0521,
-     "submontan": 1.561,
-     "montan": 3.091
+     "planar_kollin": 0.0528,
+     "submontan": 1.6062,
+     "montan": 3.152
     },
-    "vorrat": 25.017
+    "vorrat": 25.089
    },
    "2024": {
-    "befall": 2.147,
+    "befall": 2.217,
     "befall_beobachtet": 3.4,
-    "einschlag": 2.7776,
+    "einschlag": 2.8539,
     "einschlag_beobachtet": 4.2407,
     "stufen": {
-     "planar_kollin": 0.0206,
-     "submontan": 0.4731,
-     "montan": 1.6533
+     "planar_kollin": 0.021,
+     "submontan": 0.4895,
+     "montan": 1.7064
     },
-    "vorrat": 22.689
+    "vorrat": 22.692
    },
    "2025": {
-    "befall": 0.6457,
+    "befall": 0.6812,
     "befall_hochgerechnet": 0.5341,
-    "einschlag": 1.0598,
+    "einschlag": 1.1033,
     "einschlag_beobachtet": 1.1969,
     "stufen": {
-     "planar_kollin": 0.0072,
-     "submontan": 0.1287,
-     "montan": 0.5098
+     "planar_kollin": 0.0074,
+     "submontan": 0.1326,
+     "montan": 0.5411
     },
-    "vorrat": 21.868
+    "vorrat": 21.836
    },
    "2026": {
-    "befall": 0.2871,
+    "befall": 0.2934,
     "befall_hochgerechnet": 0.0584,
     "stufen": {
-     "planar_kollin": 0.0034,
-     "submontan": 0.0809,
-     "montan": 0.2027
+     "planar_kollin": 0.0035,
+     "submontan": 0.0812,
+     "montan": 0.2087
     },
-    "vorrat": 21.412
+    "vorrat": 21.373
    }
   }
  }

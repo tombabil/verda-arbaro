@@ -446,14 +446,14 @@
  {
   "id": "rs-bwi-sturm-fichte-anteil-6l",
   "groesse": "Anteil der Fichten-Traktecken mit überwiegend durch Sturm bedingter Nutzung",
-  "wert": 9.4,
+  "wert": 9.5,
   "einheit": "%",
   "bezugsjahr": "2012-2022",
   "geltung": "Thüringen, Sachsen, Sachsen-Anhalt, Niedersachsen, Hessen, Bayern; Traktecken ab 50 % Fichte",
   "quelle": "thuenen-2026-bwi-rohdaten-api",
   "fundstelle": "eigene Auswertung der BWI-Rohdaten 2012 und 2022 (werkzeuge/kalibrierung/bwi_schaeden.py)",
   "status": "belegt",
-  "anmerkung": "617 von 6.527 Ecken, Standardfehler 0,4. Überwiegende Schadursache je Bestand laut Inventur; ungewisse Ursachen ausgeschlossen; Fehler nach Trakten geschätzt. Beobachtungsdaten, kein Beweis der Ursache."
+  "anmerkung": "618 von 6.527 Ecken, Standardfehler 0,4. Überwiegende Schadursache je Bestand laut Inventur; ungewisse Ursachen ausgeschlossen; Fehler nach Trakten geschätzt. Beobachtungsdaten, kein Beweis der Ursache. 24.12.2026 neu gerechnet, frisch abgestorbene Bäume 2022 als tot gezählt (vorher 9,4)."
  },
  {
   "id": "rs-bwi-insekten-fichte-anteil-th",
@@ -482,10 +482,10 @@
  {
   "id": "rs-bwi-sturm-fichte-hoehe-or",
   "groesse": "Sturmschaden Fichte: Chancenverhältnis je 10 m größerer Bestandeshöhe",
-  "wert": 1.44,
+  "wert": 1.45,
   "spanne": [
-   1.25,
-   1.66
+   1.26,
+   1.67
   ],
   "einheit": "Chancenverhältnis",
   "bezugsjahr": "2012-2022",
@@ -493,7 +493,7 @@
   "quelle": "thuenen-2026-bwi-rohdaten-api",
   "fundstelle": "eigene Auswertung der BWI-Rohdaten 2012 und 2022 (werkzeuge/kalibrierung/bwi_schaeden.py)",
   "status": "belegt",
-  "anmerkung": "Spanne = 95-%-Bereich; nur Thüringen 1,73 (1,17–2,56). Modell mit Land, Höhe, Laubanteil, Grundfläche, Geländeform, Neigung, Exposition; erklärte Devianz nur 3,7 %. Überwiegende Schadursache je Bestand laut Inventur; ungewisse Ursachen ausgeschlossen; Fehler nach Trakten geschätzt. Beobachtungsdaten, kein Beweis der Ursache."
+  "anmerkung": "Spanne = 95-%-Bereich; nur Thüringen 1,73 (1,17–2,56). Modell mit Land, Höhe, Laubanteil, Grundfläche, Geländeform, Neigung, Exposition; erklärte Devianz nur 3,8 %. Überwiegende Schadursache je Bestand laut Inventur; ungewisse Ursachen ausgeschlossen; Fehler nach Trakten geschätzt. Beobachtungsdaten, kein Beweis der Ursache. 24.12.2026 neu gerechnet, frisch abgestorbene Bäume 2022 als tot gezählt (vorher 1,44; 1,25–1,66)."
  },
  {
   "id": "rs-bwi-sturm-fichte-anteil-unter-20m",
@@ -516,7 +516,7 @@
   "groesse": "Sturmschaden Fichte: Chancenverhältnis bei mindestens 10 % Laubholzanteil",
   "wert": 1.07,
   "spanne": [
-   0.87,
+   0.88,
    1.3
   ],
   "einheit": "Chancenverhältnis",
@@ -525,7 +525,7 @@
   "quelle": "thuenen-2026-bwi-rohdaten-api",
   "fundstelle": "eigene Auswertung der BWI-Rohdaten 2012 und 2022 (werkzeuge/kalibrierung/bwi_schaeden.py)",
   "status": "belegt",
-  "anmerkung": "Kein nachweisbarer Effekt; Spanne = 95-%-Bereich. Nur Thüringen 1,99 (1,14–3,46) bei 70 Schadecken. Nur Ecken ab 50 % Fichte. Überwiegende Schadursache je Bestand laut Inventur; ungewisse Ursachen ausgeschlossen; Fehler nach Trakten geschätzt. Beobachtungsdaten, kein Beweis der Ursache."
+  "anmerkung": "Kein nachweisbarer Effekt; Spanne = 95-%-Bereich. Nur Thüringen 1,99 (1,14–3,46) bei 70 Schadecken. Nur Ecken ab 50 % Fichte. Überwiegende Schadursache je Bestand laut Inventur; ungewisse Ursachen ausgeschlossen; Fehler nach Trakten geschätzt. Beobachtungsdaten, kein Beweis der Ursache. 24.12.2026 neu gerechnet, frisch abgestorbene Bäume 2022 als tot gezählt (vorher 1,07; 0,87–1,3)."
  },
  {
   "id": "rs-bwi-sturm-fichte-west-or",
@@ -562,14 +562,14 @@
  {
   "id": "rs-bwi-sturm-fichte-auflichtung",
   "groesse": "Sturmschaden Fichte ab 20 m Höhe: Verhältnis der Schadquote nach Entnahme von bis zu 40 % der Probebäume (2002–2012) zu Beständen ohne Entnahme",
-  "wert": 1.35,
+  "wert": 1.41,
   "einheit": "Faktor",
   "bezugsjahr": "2012-2022",
   "geltung": "Thüringen, Sachsen, Sachsen-Anhalt, Niedersachsen, Hessen, Bayern; Traktecken ab 50 % Fichte",
   "quelle": "thuenen-2026-bwi-rohdaten-api",
   "fundstelle": "eigene Auswertung der BWI-Rohdaten 2012 und 2022 (werkzeuge/kalibrierung/bwi_schaeden.py)",
   "status": "schaetzung",
-  "anmerkung": "Quoten 9,0 % ohne, 12,4 % bei bis 20 %, 12,2 % bei 20–40 %, 9,9 % bei über 40 % Entnahme; ungeglättet und ohne Kontrolle weiterer Größen; Jahr des Eingriffs unbekannt. Überwiegende Schadursache je Bestand laut Inventur; ungewisse Ursachen ausgeschlossen; Fehler nach Trakten geschätzt. Beobachtungsdaten, kein Beweis der Ursache."
+  "anmerkung": "Quoten 8,8 % ohne, 12,6 % bei bis 20 %, 12,3 % bei 20–40 % (zusammen 12,5 %), 9,9 % bei über 40 % Entnahme; ungeglättet und ohne Kontrolle weiterer Größen; Jahr des Eingriffs unbekannt. Überwiegende Schadursache je Bestand laut Inventur; ungewisse Ursachen ausgeschlossen; Fehler nach Trakten geschätzt. Beobachtungsdaten, kein Beweis der Ursache. 24.12.2026 neu gerechnet, frisch abgestorbene Bäume 2022 als tot gezählt (vorher 1,35)."
  },
  {
   "id": "rs-bwi-sturm-buche-gegen-fichte-or",
@@ -592,7 +592,7 @@
   "groesse": "Sturmschaden: Chancenverhältnis Eiche gegen Fichte bei gleicher Bestandeshöhe",
   "wert": 0.41,
   "spanne": [
-   0.33,
+   0.32,
    0.52
   ],
   "einheit": "Chancenverhältnis",
@@ -601,7 +601,7 @@
   "quelle": "thuenen-2026-bwi-rohdaten-api",
   "fundstelle": "eigene Auswertung der BWI-Rohdaten 2012 und 2022 (werkzeuge/kalibrierung/bwi_schaeden.py)",
   "status": "belegt",
-  "anmerkung": "Ohne Sachsen-Anhalt 0,40 (0,30–0,54). Überwiegende Schadursache je Bestand laut Inventur; ungewisse Ursachen ausgeschlossen; Fehler nach Trakten geschätzt. Beobachtungsdaten, kein Beweis der Ursache."
+  "anmerkung": "Ohne Sachsen-Anhalt 0,40 (0,30–0,53). Überwiegende Schadursache je Bestand laut Inventur; ungewisse Ursachen ausgeschlossen; Fehler nach Trakten geschätzt. Beobachtungsdaten, kein Beweis der Ursache. 24.12.2026 neu gerechnet, frisch abgestorbene Bäume 2022 als tot gezählt (vorher 0,41; 0,33–0,52)."
  },
  {
   "id": "rs-bwi-sturm-kiefer-gegen-fichte-or",
@@ -702,22 +702,22 @@
  {
   "id": "rs-bwi-insekten-fichte-verlust-bhd-7-15",
   "groesse": "Verlust an Fichten von 7 bis 15 cm Brusthöhendurchmesser auf Traktecken mit Insekten- oder Dürreschaden",
-  "wert": 61,
+  "wert": 64,
   "einheit": "%",
   "bezugsjahr": "2012-2022",
   "geltung": "Thüringen, Sachsen, Sachsen-Anhalt, Niedersachsen, Hessen, Bayern; Traktecken ab 50 % Fichte",
   "quelle": "thuenen-2026-bwi-rohdaten-api",
   "fundstelle": "eigene Auswertung der BWI-Rohdaten 2012 und 2022 (werkzeuge/kalibrierung/bwi_schaeden.py)",
   "status": "belegt",
-  "anmerkung": "Zum Vergleich 71 % bei 30–40 cm und 73 % ab 50 cm; ohne Schaden 18–26 %. Nur Thüringen 74 %. Enthält das Mitnehmen dünner Bäume bei der Räumung, ist also kein Befallsnachweis. Überwiegende Schadursache je Bestand laut Inventur; ungewisse Ursachen ausgeschlossen; Fehler nach Trakten geschätzt. Beobachtungsdaten, kein Beweis der Ursache."
+  "anmerkung": "Zum Vergleich 74 % bei 30–40 cm und 76 % ab 50 cm; ohne Schaden 18–27 %. Nur Thüringen 80 %. Enthält das Mitnehmen dünner Bäume bei der Räumung, ist also kein Befallsnachweis. Überwiegende Schadursache je Bestand laut Inventur; ungewisse Ursachen ausgeschlossen; Fehler nach Trakten geschätzt. Beobachtungsdaten, kein Beweis der Ursache. 24.12.2026 neu gerechnet, frisch abgestorbene Bäume 2022 als tot gezählt (vorher 61)."
  },
  {
   "id": "rs-bwi-buche-tot-neigung-or",
   "groesse": "Abgestorbene Buchen: Chancenverhältnis je 10 Grad größerer Hangneigung",
-  "wert": 1.31,
+  "wert": 1.33,
   "spanne": [
-   1.14,
-   1.5
+   1.17,
+   1.52
   ],
   "einheit": "Chancenverhältnis",
   "bezugsjahr": "2012-2022",
@@ -725,15 +725,15 @@
   "quelle": "thuenen-2026-bwi-rohdaten-api",
   "fundstelle": "eigene Auswertung der BWI-Rohdaten 2012 und 2022 (werkzeuge/kalibrierung/bwi_schaeden.py)",
   "status": "belegt",
-  "anmerkung": "Einzelbäume; tot heißt abgestorben, nicht genutzt. Überwiegende Schadursache je Bestand laut Inventur."
+  "anmerkung": "761 tote Bäume; nur Thüringen 1,21 (0,89–1,64), nicht gesichert. Einzelbäume; tot heißt abgestorben, nicht genutzt. Überwiegende Schadursache je Bestand laut Inventur. 24.12.2026 neu gerechnet, frisch abgestorbene Bäume 2022 als tot gezählt (vorher 1,31; 1,14–1,5)."
  },
  {
   "id": "rs-bwi-buche-tot-sued-or",
   "groesse": "Abgestorbene Buchen: Chancenverhältnis Südexposition gegen ebene Lage",
   "wert": 0.86,
   "spanne": [
-   0.6,
-   1.25
+   0.61,
+   1.22
   ],
   "einheit": "Chancenverhältnis",
   "bezugsjahr": "2012-2022",
@@ -741,15 +741,15 @@
   "quelle": "thuenen-2026-bwi-rohdaten-api",
   "fundstelle": "eigene Auswertung der BWI-Rohdaten 2012 und 2022 (werkzeuge/kalibrierung/bwi_schaeden.py)",
   "status": "belegt",
-  "anmerkung": "Kein nachweisbarer Effekt; ebenso West 1,00 (0,69–1,43) und Kamm 0,88 (0,50–1,56). Entnommene absterbende Buchen fehlen."
+  "anmerkung": "Kein nachweisbarer Effekt; ebenso West 0,94 (0,66–1,32) und Kamm 0,87 (0,52–1,46). Entnommene absterbende Buchen fehlen. 24.12.2026 neu gerechnet, frisch abgestorbene Bäume 2022 als tot gezählt (vorher 0,86; 0,6–1,25)."
  },
  {
   "id": "rs-bwi-buche-tot-bhd-45-or",
   "groesse": "Abgestorbene Buchen: Chancenverhältnis ab 45 cm Brusthöhendurchmesser gegen mittlere Durchmesser (25 bis 45 cm)",
-  "wert": 1.6,
+  "wert": 1.57,
   "spanne": [
-   1.28,
-   2.0
+   1.27,
+   1.94
   ],
   "einheit": "Chancenverhältnis",
   "bezugsjahr": "2012-2022",
@@ -757,7 +757,7 @@
   "quelle": "thuenen-2026-bwi-rohdaten-api",
   "fundstelle": "eigene Auswertung der BWI-Rohdaten 2012 und 2022 (werkzeuge/kalibrierung/bwi_schaeden.py)",
   "status": "belegt",
-  "anmerkung": "Unter 15 cm 4,6 (3,5–5,9), 15–25 cm 1,67."
+  "anmerkung": "Unter 15 cm 4,0 (3,1–5,1), 15–25 cm 1,55. 24.12.2026 neu gerechnet, frisch abgestorbene Bäume 2022 als tot gezählt (vorher 1,6; 1,28–2,0)."
  },
  {
   "id": "rs-bwi-fichte-ab-25cm-hoehenstufen-th",
@@ -788,8 +788,8 @@
   "groesse": "Sturmschaden Fichte: Exponent der Höhenfunktion 0,5 bis 20 m, linear auf 1 bei 30 m (1 = genaue Übereinstimmung)",
   "wert": 1.1,
   "spanne": [
-   0.69,
-   1.5
+   0.7,
+   1.51
   ],
   "einheit": "Exponent",
   "bezugsjahr": "2012-2022",
@@ -797,15 +797,15 @@
   "quelle": "thuenen-2026-bwi-rohdaten-api",
   "fundstelle": "eigene Auswertung der BWI-Rohdaten (werkzeuge/kalibrierung/bwi_modellannahmen.py)",
   "status": "belegt",
-  "anmerkung": "Ohne Sachsen-Anhalt 1,03 (0,62–1,44), nur Thüringen 1,29 (0,22–2,36). Passt etwas besser als ein gleichmäßiger Anstieg je Meter (Log-Likelihood −1.976,6 gegen −1.979,9). Fehler nach Trakten geschätzt. Beobachtungsdaten, kein Beweis der Ursache."
+  "anmerkung": "Ohne Sachsen-Anhalt 1,04 (0,63–1,45), nur Thüringen 1,29 (0,22–2,36). Passt etwas besser als ein gleichmäßiger Anstieg je Meter (Log-Likelihood −1.976,6 gegen −1.979,9, Rechnung vom 23.12.2026). Fehler nach Trakten geschätzt. Beobachtungsdaten, kein Beweis der Ursache. 24.12.2026 neu gerechnet, frisch abgestorbene Bäume 2022 als tot gezählt (vorher 1,1; 0,69–1,5)."
  },
  {
   "id": "rs-bwi-sturm-fichte-entnahme-or",
   "groesse": "Sturmschaden Fichte ab 20 m Höhe: Chancenverhältnis nach Entnahme von Probebäumen 2002–2012 gegen keine Entnahme",
-  "wert": 1.37,
+  "wert": 1.41,
   "spanne": [
-   1.09,
-   1.72
+   1.12,
+   1.77
   ],
   "einheit": "Chancenverhältnis",
   "bezugsjahr": "2012-2022",
@@ -813,15 +813,15 @@
   "quelle": "thuenen-2026-bwi-rohdaten-api",
   "fundstelle": "eigene Auswertung der BWI-Rohdaten (werkzeuge/kalibrierung/bwi_modellannahmen.py)",
   "status": "belegt",
-  "anmerkung": "Mit Land, Höhe, Grundfläche und Laubanteil im Modell; 4.536 Ecken, 493 Schäden. Bis 40 % Entnahme 1,41 (1,12–1,77), darüber 1,24 (0,90–1,70); nur Thüringen 1,37 (0,64–2,90). Jahr des Eingriffs unbekannt. Fehler nach Trakten geschätzt. Beobachtungsdaten, kein Beweis der Ursache."
+  "anmerkung": "Mit Land, Höhe, Grundfläche und Laubanteil im Modell; 4.536 Ecken, 494 Schäden. Bis 40 % Entnahme 1,45 (1,15–1,83), darüber 1,25 (0,91–1,72); nur Thüringen 1,37 (0,64–2,90). Jahr des Eingriffs unbekannt. Fehler nach Trakten geschätzt. Beobachtungsdaten, kein Beweis der Ursache. 24.12.2026 neu gerechnet, frisch abgestorbene Bäume 2022 als tot gezählt (vorher 1,37; 1,09–1,72)."
  },
  {
   "id": "rs-bwi-sturm-fichte-entnahme-ab-20-or",
   "groesse": "Sturmschaden Fichte ab 20 m Höhe: Chancenverhältnis nach Entnahme von mindestens 20 % der Probebäume 2002–2012 gegen geringere oder keine Entnahme",
-  "wert": 1.14,
+  "wert": 1.15,
   "spanne": [
-   0.92,
-   1.41
+   0.93,
+   1.42
   ],
   "einheit": "Chancenverhältnis",
   "bezugsjahr": "2012-2022",
@@ -829,15 +829,15 @@
   "quelle": "thuenen-2026-bwi-rohdaten-api",
   "fundstelle": "eigene Auswertung der BWI-Rohdaten (werkzeuge/kalibrierung/bwi_modellannahmen.py)",
   "status": "belegt",
-  "anmerkung": "Kein nachweisbarer Effekt an dieser Grenze; Rohquoten 11,2 gegen 10,6 %. Nur Thüringen 1,22 (0,61–2,42). Fehler nach Trakten geschätzt. Beobachtungsdaten, kein Beweis der Ursache."
+  "anmerkung": "Kein nachweisbarer Effekt an dieser Grenze; Rohquoten 11,2 gegen 10,6 %. Nur Thüringen 1,22 (0,61–2,42). Fehler nach Trakten geschätzt. Beobachtungsdaten, kein Beweis der Ursache. 24.12.2026 neu gerechnet, frisch abgestorbene Bäume 2022 als tot gezählt (vorher 1,14; 0,92–1,41)."
  },
  {
   "id": "rs-bwi-buche-tot-entnahme-or",
   "groesse": "Abgestorbene Buchen: Chancenverhältnis nach Entnahme von Probebäumen 2002–2012 gegen keine Entnahme",
-  "wert": 0.71,
+  "wert": 0.77,
   "spanne": [
-   0.56,
-   0.89
+   0.62,
+   0.95
   ],
   "einheit": "Chancenverhältnis",
   "bezugsjahr": "2012-2022",
@@ -845,19 +845,19 @@
   "quelle": "thuenen-2026-bwi-rohdaten-api",
   "fundstelle": "eigene Auswertung der BWI-Rohdaten (werkzeuge/kalibrierung/bwi_modellannahmen.py)",
   "status": "belegt",
-  "anmerkung": "Nur Thüringen 0,42 (0,25–0,72). Kann auch heißen, dass schwache Bäume schon entnommen waren oder in genutzten Beständen weiter geräumt wurde. Fehler nach Trakten geschätzt. Beobachtungsdaten, kein Beweis der Ursache."
+  "anmerkung": "Nur Thüringen 0,46 (0,28–0,78). Kann auch heißen, dass schwache Bäume schon entnommen waren oder in genutzten Beständen weiter geräumt wurde. Fehler nach Trakten geschätzt. Beobachtungsdaten, kein Beweis der Ursache. 24.12.2026 neu gerechnet, frisch abgestorbene Bäume 2022 als tot gezählt (vorher 0,71; 0,56–0,89)."
  },
  {
   "id": "rs-bwi-buche-neigung-bezug-th",
-  "groesse": "Hangneigung, bei der der Neigungsfaktor 1,31 je 10 Grad im Mittel der Thüringer Buchen 1 ergibt",
-  "wert": 14.4,
+  "groesse": "Hangneigung, bei der der Neigungsfaktor 1,33 je 10 Grad im Mittel der Thüringer Buchen 1 ergibt",
+  "wert": 14.5,
   "einheit": "Grad",
   "bezugsjahr": "2012-2022",
   "geltung": "Thüringen; Probebäume der Buche",
   "quelle": "thuenen-2026-bwi-rohdaten-api",
   "fundstelle": "eigene Auswertung der BWI-Rohdaten (werkzeuge/kalibrierung/bwi_modellannahmen.py)",
   "status": "belegt",
-  "anmerkung": "Mittlere Neigung 13,0 Grad, Median 11; 3.675 Bäume."
+  "anmerkung": "Mittlere Neigung 13,0 Grad, Median 11; 3.675 Bäume. 24.12.2026 neu gerechnet, frisch abgestorbene Bäume 2022 als tot gezählt (vorher 14,4)."
  },
  {
   "id": "rs-bwi-buche-neigung-p99-th",

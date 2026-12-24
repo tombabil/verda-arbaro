@@ -70,7 +70,7 @@ Das sind Nettowerte nach Verlust, unter der Annahme, dass dicke Bäume heute zei
 
 ## Abgleich mit dem Simulationskern
 
-Der Kern führt Totholz als einen Vorrat je Baumart in m³/ha, der exponentiell mit k abnimmt (Buche 0,054 je Jahr nach Herrmann et al. 2015); stehendes und liegendes Totholz, Durchmesser und Zersetzungsgrad werden nicht unterschieden, Mikrohabitate gar nicht. Mit k = 0,054 sind 90 % nach rund 43 Jahren abgebaut (eigene Rechnung: ln 10 / 0,054). Das liegt im Bereich der Naturwalddaten (35–45 Jahre für liegendes Holz; 35 Jahre bei 7 °C einschließlich Umfallen). Es fehlen:
+Der Kern führt Totholz als einen Vorrat je Baumart in m³/ha, der exponentiell mit k abnimmt (Buche 0,054 je Jahr nach Herrmann et al. 2015); stehendes und liegendes Totholz, Durchmesser und Zersetzungsgrad werden nicht unterschieden, Mikrohabitate gar nicht. Mit k = 0,054 sind 90 % nach rund 43 Jahren abgebaut (eigene Rechnung: ln 10 / 0,054). Das liegt im Bereich der Naturwalddaten (35–45 Jahre für liegendes Holz; 35 Jahre bei 7 °C einschließlich Umfallen). Der Zugang folgt aus dem Sterben und steigt mit Alter und Dichte: Im ungenutzten Buchenbestand (Startalter 120) liegen nach 30 Jahren 36, nach 50 Jahren 117 m³/ha, das sind 1,2 und 2,3 m³/ha je Jahr ohne Nutzung (eigene Rechnung 24.12.2026). Es fehlen:
 
 - eine Trennung stehend/liegend mit Standzeit (90 % der stehenden Buchen nach etwa 26 Jahren gefallen),
 - eine Durchmesserklasse (mindestens unter/über 50 cm), weil Artengruppen an starkem Totholz hängen,

@@ -109,6 +109,25 @@ test('7 Strukturverlust ohne Nutzung nach 20–50 Jahren (Maß: Einwuchs unter 2
   bekannteAbweichung(kleinst, [0, 0.25], [0.25, 0.5], 'kleinstes Einwuchsverhältnis');
 });
 
+test('Totholz im ungenutzten Buchenwald: Netto-Anreicherung über 50 Jahre bis zum oberen Quartil der Reservate [unabhängig]', () => {
+  // Der Zugang folgt aus dem Sterben und steigt mit dem Alter; ein fester Zugang ist nirgends gesetzt (Prüfbericht 23).
+  const r = (q) => new Map(wert(`et-bu-h325-${q}`).reihe).get(120);
+  let summe = 0;
+  const jahre = 50;
+  for (const startwert of [501, 502, 503]) {
+    const zufall = S.erzeugeZufall(startwert);
+    const b = S.ausErtragstafel({
+      art: 'buche', flaeche: 1, alter: 120, N: r('stammzahl'), dg: r('dg'), dweise: r('dg') * 1.12,
+      standort: { hoehenstufe: 'submontan', bonitaet: { buche: 32.5 }, nutzung: 'ungenutzt' }, zufall,
+    });
+    for (let j = 1; j <= jahre; j++) S.schritt(b, j, zufall);
+    summe += S.kenngroessen(b).totholz / 3;
+  }
+  innen(summe / jahre, wert('nr3-struktur-totholz-anreicherung-netto-median').spanne[0],
+    wert('nr3-struktur-totholz-anreicherung-oberes-quartil-mitteleuropa').wert, 'Netto-Anreicherung m³/ha/a');
+  innen(summe, ...wert('totholz-urwald-uholka').spanne, 'Vorrat m³/ha');
+});
+
 test('8 Hintergrundsterblichkeit ungenutzt (Soll 1,0–2,0 %/a; bekannte Abweichung: 0,4–1,0 %/a) [unabhängig]', () => {
   // Stand 1 lag mit 1,35 %/a nur deshalb im Sollbereich, weil die Dichteobergrenze in den Jahren
   // 41–45 schlagartig etwa 230 Bäume je ha entnahm (Schwelleneffekt, PRUEFBERICHT.md Stand 2).

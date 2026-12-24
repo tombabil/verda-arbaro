@@ -321,7 +321,7 @@ Nachtrag vom 20.12.2026 aus dem Faktencheck der Praxisstimmen.
 
 **Entscheidung:** Der Rechenwert 1,0 bleibt. 0,68 taugt nicht als Faktor auf die Tafel. Die Auswertung betrifft nur überlebende Bäume, daher Status `schaetzung`.
 
-**Nachtrag 23.12.2026 (Volumen statt Grundfläche):** Mit der Volumenfunktion der NW-FVA gerechnet liegt der Zuwachs der Thüringer Eichen 2012–2022 beim 0,95-Fachen der Tafel (0,75–1,14; 38 Traktecken), niedriger als bei der Grundfläche. Der Rechenwert 1,0 liegt im Bereich und bleibt; die Untergrenze der Spanne steigt von 0,68 auf 0,77, nicht auf 0,85, wie es die Grundfläche allein nahelegt. Für die Kiefer ergibt das Volumen 1,11 (0,98–1,18), für die Buche 0,70 (0,59–0,76), für die Fichte 0,84 (0,78–0,88). Der Faktor der Kiefer steigt deshalb von 0,80 auf 0,88 (Spanne 0,80–1,0); Buche und Fichte sind gestützt.
+**Nachtrag 23.12.2026 (Volumen statt Grundfläche; am 24.12.2026 ohne die 2022 frisch abgestorbenen Bäume neu gerechnet: Eiche 0,99 (0,81–1,18), Fichte 0,85 (0,80–0,90), Buche und Kiefer im Mittel unverändert, kein Rechenwert ändert sich):** Mit der Volumenfunktion der NW-FVA gerechnet liegt der Zuwachs der Thüringer Eichen 2012–2022 beim 0,95-Fachen der Tafel (0,75–1,14; 38 Traktecken), niedriger als bei der Grundfläche. Der Rechenwert 1,0 liegt im Bereich und bleibt; die Untergrenze der Spanne steigt von 0,68 auf 0,77, nicht auf 0,85, wie es die Grundfläche allein nahelegt. Für die Kiefer ergibt das Volumen 1,11 (0,98–1,18), für die Buche 0,70 (0,59–0,76), für die Fichte 0,84 (0,78–0,88). Der Faktor der Kiefer steigt deshalb von 0,80 auf 0,88 (Spanne 0,80–1,0); Buche und Fichte sind gestützt.
 
 **Geänderte Dateien:**
 - Eintrag: `waldbau/wachstumsmodelle-ertragstafeln.md`.

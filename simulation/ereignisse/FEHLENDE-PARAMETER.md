@@ -45,7 +45,7 @@ Verweis im Code und löscht die Annahme.
 | Verteilung des Befallsrisikos zwischen Beständen (Form, räumliche Korrelation, Beständigkeit über die Jahre) | Klumpung, Anteil verschonter und ganz gefallener Bestände | Gammaverteilung, Form an Befallsreihe und WZE kalibriert, fest über die Zeit (`kaefer-klumpung`); belegt sind nur Kahlflächen 2018–2023 und die Bündelung 2026 auf fünf Forstämter |
 | Befall getrennt nach Buchdrucker und Kupferstecher für 2020–2026 und die ruhigen Jahre | einheitliche Zielreihe; der Kupferstecher ist nicht abgebildet | 20.12.2026: Kalibrierziel 2018–2024 „Borkenkäfer an Fichte gesamt“ (`em-borkenkaefer-fichte-schadholz-reihe-th` 2018–2020, `em-buchdrucker-befall-2021…2024-th`), ohne Abschlag; ruhige Jahre, 2025 und 2026 Buchdrucker allein. Getrennt belegt sind nur 2018 und 2019 (Kupferstecher 11 % und 8 % des Gesamtbefalls) |
 | Kahlflächen nach Ursache und Baumart (Anteil Fichte an den 110.963 ha) | Prüfung der Klumpung | nur qualitativ verwendet |
-| Fichtenvorrat und -fläche 2017 (vor der Kalamität) | Bezug für Überleben und BWI-Vergleich | BWI-3-Hektarvorrat × BWI-4-Fläche (`em-fichtenvorrat-th-2022`) |
+| Fichtenvorrat und -fläche 2017 (vor der Kalamität) | Bezug für Überleben und BWI-Vergleich | BWI-3-Hektarvorrat × BWI-4-Fläche; Vorrat 2022 belegt (`em-fichtenvorrat-th-2022`, 64,9 Mio. m³) |
 | Zuwachs des überlebenden befallsfähigen Vorrats in der Region | Höhe des befallsfähigen Vorrats 2017 | nicht abgebildet; der Regionalvorrat sinkt 1995–2017 um 18 % (Kyrill, Befall 2003–2008) |
 
 ## Dürre und Hitze

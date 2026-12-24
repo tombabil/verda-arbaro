@@ -226,8 +226,8 @@ fälschlich 140,3 abgezogen, das ist eine Summe von Tageshöchstwerten; ohne Win
      (`rn-wind-je-ha-*`; seit 20.12.2026 mit der berichtigten Fichtenfläche, vorher 0,97 und 0,13). Die Zuordnung steht in `sturm-artgruppen`.
    - V_G ist der Vorrat: Fichte 384 (`wt-fichte-vorrat-bwi3`), sonst 325 m³/ha (`vorrat-bwi4-th`, `vorrat-bezug-nicht-fichte`).
    - f_H steigt linear von 0,5 bei 20 m auf 1 bei 30 m (`rn-sturm-oberhoehe-*`, `sturm-hoehenfaktor-*`).
-   - f_Standort: vernässt ×1,5; aufgelichtet oder Rand ×1,35 (bis Stand 7: 1,5; Bundeswaldinventur 1,37, Bereich
-     1,09–1,72, `rs-bwi-sturm-fichte-entnahme-or`).
+   - f_Standort: vernässt ×1,5; aufgelichtet oder Rand ×1,35 (bis Stand 7: 1,5; Bundeswaldinventur 1,41, Bereich
+     1,12–1,77, `rs-bwi-sturm-fichte-entnahme-or`).
    - f_Laub: 1 (`sturm-faktor-laubholzbeimischung`). Bis Stand 7 galt ×0,75 für Nadelbäume in Beständen mit mindestens
      10 % Laubholz; die Bundeswaldinventur zeigt keinen Schutz (1,07; 0,87–1,30).
    - Die Exposition wirkt im Sturm nicht; auch die Inventur zeigt am Westhang keinen Effekt.
@@ -302,7 +302,7 @@ H_k  ← H_k − V_k − L_k + Wiederaufbau (nach 30 Jahren, k = 11,5/384 je Jah
   Teile); a_k = 1 − exp(−e)·Σ w·[(κ + Lam)/(κ + Lam + X_k)]^κ, jeder Teil erhält Lam + X_k. Belege: Wellenabstand
   8–16 Jahre (`em-kaefer-wellen-abstand-mitteleuropa`), nur gut ein Drittel der Nester wächst weiter
   (`em-buchdrucker-nest-weiterwachsen-anteil-npbw`); ρ selbst ist nicht gemessen.
-- e: endemischer Befall = Befall 2002 ÷ Fichtenvorrat in Efm o. R. (0,0068 ÷ (64,8 × 0,8) = 1,31·10⁻⁴; bis 20.12.2026
+- e: endemischer Befall = Befall 2002 ÷ Fichtenvorrat in Efm o. R. (0,0068 ÷ (64,9 × 0,8) = 1,31·10⁻⁴; bis 20.12.2026
   mit 71,7 Mio. m³: 1,19·10⁻⁴; Stand 2 teilte Fm durch Vfm m. R., wie die Kennzahl
   `em-buchdrucker-befall-endemisch-anteil-th` = 1,05·10⁻⁴).
 - φ = 0,02 / 0,40 / 0,58 (`kaefer-fichtenanteil-hoehenstufe`, seit Stand 8 aus der Bundeswaldinventur; vorher 0,2 / 0,4 / 0,4
@@ -331,10 +331,11 @@ H_k  ← H_k − V_k − L_k + Wiederaufbau (nach 30 Jahren, k = 11,5/384 je Jah
   - Stand 3: WZE-Band. Käfer und Sturm allein lassen 2017 → 2025 zwischen 35 % und 40 % des befallsfähigen
     Vorrats stehen (35 % WZE-Überleben, korrigiert um die reguläre Nutzung `em-fichte-regulaere-nutzung-2018-2025-th`;
     `kaefer-wze-band`, Gewicht 100).
-- Werte in `kalibrierung.json` (Stand 8, Fichtenanteile der Höhenstufen 0,02/0,40/0,58, mit ρ = 0,1): H0 ≈ 54 Mio. Efm
-  (Fichtenvorrat 2022: 51,8), r0 ≈ 0,14, rS ≈ 0,75, rg ≈ 4,8, λ ≈ 0,72, m = 1, ω ≈ 0,31, rD ≈ 41, κ ≈ 0,79; Überleben
+- Werte in `kalibrierung.json` (Stand 9, Fichtenanteile der Höhenstufen 0,02/0,40/0,58, mit ρ = 0,1): H0 ≈ 54 Mio. Efm
+  (Fichtenvorrat 2022: 51,9), r0 ≈ 0,15, rS ≈ 0,75, rg ≈ 4,8, λ ≈ 0,71, m = 1, ω ≈ 0,32, rD ≈ 41, κ ≈ 0,80; Überleben
   2017 → 2025 0,347; Fehler 10,34 (Stand 7: 10,18). Das kleinere κ heißt: Die Bestände unterscheiden sich stärker.
-  Vorher-nachher in PRUEFBERICHT.md, Abschnitt 14.4.
+  Vorher-nachher in PRUEFBERICHT.md, Abschnitte 14.4 und 15.4. Das rg der Eichung (4,8) liegt im Bereich der
+  Freilandwerte an stehenden Fichten (0,4 bis 5,7 Töchter je Mutter).
   m = 1 heißt: Die Käfer mischen sich zwischen den Stufen vollständig. Die Stufen unterscheiden sich durch
   Generationenzahl und Vorrat.
 - `info.kaefer` behält die Landessummen (dichteVorjahr, L, S, a, dichte, befallMioM3, H) und `stufen[k]` mit a,
@@ -386,10 +387,10 @@ D_t = max(0, HTI_{t−1} − θ) + μ·D_{t−1}            Wirkung im Folgejahr
 p_Baum = q·D_t / 325 · w_Art · f_SWB · f_Lage
 ```
 
-- Stand 8, f_Lage nur Buche (`lagefaktorBuche`): Hangneigung, `f = 1,31^((Neigung − 14,4°) / 10°)`, über 37° nicht
+- Stand 8, f_Lage nur Buche (`lagefaktorBuche`): Hangneigung, `f = 1,33^((Neigung − 14,5°) / 10°)`, über 37° nicht
   weiter steigend (`duerre-neigung-buche`). `kontext.hangneigung` steht in % wie `gelaende.hangneigung` aus
   `bestandWerte` des Geländemoduls; ohne Angabe gilt 1. Im Mittel der Thüringer Buchen ist der Faktor 1, die Eichung
-  bleibt gültig. Beleg: Bundeswaldinventur, sechs Länder, 1,31 (1,14–1,50); in Thüringen allein nicht gesichert.
+  bleibt gültig. Beleg: Bundeswaldinventur, sechs Länder, 1,33 (1,17–1,52); in Thüringen allein nicht gesichert.
 - Exposition, Kuppe, Rand und Auflichtung ändern die Dürrerate nicht mehr (`duerre-faktor-exposition-buche` 1, vorher
   zusammen höchstens 1,5). Der Rechenweg samt Halbierung in Extremjahren bleibt, damit sich die Spanne prüfen lässt.
 - θ, μ und q sind kalibriert auf das Trockenheits-Schadholz Buche/sLh 2020–2025
@@ -507,9 +508,9 @@ Seit Stand 6 gibt es einen Tageswetter-Generator (nächster Abschnitt). Die Schn
 
 1. **Schwellen als Daten**: `AUSLOESESCHWELLEN` / `ausloeseschwellen()` mit Kennung, Wert, Spanne, Einheit und
    Status für Waldbrand (WBI-Stufe 4 Feuerverbot, 5 Waldsperrung, Saison, Tage ≥ 4 in Gera je Periode), Nassschnee
-   (−3 bis +0,6 °C, 40/60 mm in fünf Tagen, Wind, Raureif, Schneelast), Sturm (Böen ab 25 m/s Einzelwurf, ab 29 m/s
-   Flächenschaden; Zuordnung Schätzung), Spätfrost nach Austrieb (Buche −4,8, Esche −3,2 °C, übrige Laubbäume
-   −3,2 °C; Nadelbäume offen) und Dürre (nFK 50/30 %, SMI-Klassen).
+   (−3 bis +1,0 °C, 40/60 mm in fünf Tagen, Wind, Raureif, Schneelast), Sturm (Böen ab 25 m/s Einzelwurf, ab 29 m/s
+   Flächenschaden; Zuordnung Schätzung), Spätfrost nach Austrieb (Buche −1,65 °C Luft in 2 m; Esche und übrige
+   Laubbäume −3,2 °C Bodenminimum; Nadelbäume offen) und Dürre (nFK 50/30 %, SMI-Klassen).
 2. **Auswertung**: `ereignisseAusTageswerten(tage, { austrieb })` liefert je Jahr Böenklasse, größte
    Nassschneesumme in fünf Tagen mit Klasse, Spätfrostschaden je Art, Tage mit Feuerverbot/Waldsperrung und
    Trockenstresstage. Die Buchdrucker-Phänologie rechnet aus denselben Tageswerten (`witterung.tage`).
@@ -555,9 +556,9 @@ w = witterungMitBrandwetter(w, strom);                                      // W
 | Buchdrucker | Sommertemperatur | nur mit `witterungMitTageswetter` die Generationen je Höhenstufe |
 
 **Käfer mit Tageswetter:** `generationenJeStufe` wählt den eigenen Käfersatz `kalibrierung-tageswetter.json`. Seit
-Stand 8 trifft er die Eichjahre deutlich schlechter als der Weg über die Sommertemperatur (Fehler 13,33 gegen 10,34),
+Stand 8 trifft er die Eichjahre deutlich schlechter als der Weg über die Sommertemperatur (Fehler 13,25 gegen 10,34),
 und sein Vorteil bei zurückgehaltenen Jahren ist fast weg (Blöcke 20,4 gegen 21,7). Die Rinde ist so warm wie die Luft,
-κ ist fest wie im bisherigen Satz (0,79), die Vermehrung je Generation auf den Laborwert 12 begrenzt. Vorgabe bleibt aus
+κ ist fest wie im bisherigen Satz (0,80), die Vermehrung je Generation auf den Laborwert 12 begrenzt (im Freiland weniger, bekannte Abweichung, PRUEFBERICHT.md, Abschnitt 15.3). Vorgabe bleibt aus
 (PRUEFBERICHT.md, Abschnitte 13.1 und 14.4). Prüfung außerhalb der Eichjahre: `werkzeug/pruefe_kaefer_tageswetter.mjs`.
 
 **Brandwetter:** FWI nach Van Wagner und Pickett (1985), Saison Tag 60 bis 304, null bei Schneedecke. Eingang sind

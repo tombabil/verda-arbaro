@@ -171,7 +171,7 @@ Wirkung ist spürbar, aber nicht größer als der Faktor selbst.
 | `sa-bonitaet-neigung-obergrenze` | 30° | keine Fortschreibung ins Steile |
 | `sa-bonitaet-deckel` | 0,80–1,15 | innerhalb der gesicherten Thüringer Schätzungen |
 | `sa-bonitaet-boden-getrennt` | Relief halb, Deckel 0,90–1,10 | sonst zählt der Boden doppelt |
-| `sa-sturm-hauptwindrichtung` | 247,5° (WSW) | für Thüringen nicht belegt; Lothar 255°, Winterstürme W/NW/SW |
+| `sa-sturm-hauptwindrichtung` | 247,5° (WSW) | Kyrill 254°, Friederike 257° (Thüringer Stationen); Lothar 255° (Abschnitt 13) |
 | `sa-sturm-luv-fenster` | ±15° | Aufbau des Luv-Topex wie im Lothar-Modell |
 | `sa-sturm-topex-steigung` | 0,05 je Grad | eigene runde Wahl; Kappung bei rund 14° Unterschied |
 | `sa-sturm-kappung` | 0,5–2 | Gelände erklärt Sturmschäden nur zum kleineren Teil |
@@ -187,7 +187,7 @@ Wirkung ist spürbar, aber nicht größer als der Faktor selbst.
 - Die Schwellen der Weiss-Klassen (±0,5 / ±1 SD) stehen nur in der Anmerkung von `sr-tpi-ebene-max-neigung`; eine
   eigene Kennzahl wäre sauberer (bis dahin `sa-tpi-schwellen`).
 - Für den Spätfrost steht nur 5,4 K (2011) als Wert; der zweite Messwert 4,3 K (2012) fehlt als Spanne.
-- Hauptwindrichtung Thüringer Stürme, Schwellen für Kaltluftlagen, Stärken der Käfer- und Dürredisposition,
+- Schwellen für Kaltluftlagen, Stärken der Käfer- und Dürredisposition,
   Kanalisierung in Tälern: keine Kennzahlen, weil keine Belege (siehe Wissenseinträge, offene Fragen).
 
 ## 8. Nicht geprüft
@@ -268,7 +268,7 @@ Talachsen-Korrektur der Quelle (von Auge beurteilt) fehlt. `kaltluftlage` und `s
 - *Unterhang-Zuschlag höchstens 1,09:* erledigt (Abschnitt 9); der Code liest die Grenze aus der Kennzahl.
 - *Traubeneiche, Tanne, Fichte (Konkavität):* neue Relief-Kennzahlen liegen in Oberhöhen und anderen Bezügen vor;
   zusätzlich zum Thüringer Glied würden sie die Lage doppelt zählen. Nicht in `bonitaetFaktor` übernommen.
-- Weiter offen: zweiter Spätfrostwert 4,3 K, Schwellen nach Weiss nur in der Anmerkung, Hauptwindrichtung,
+- Weiter offen: zweiter Spätfrostwert 4,3 K, Schwellen nach Weiss nur in der Anmerkung,
   Ost-/Westwert der Wärmebelastung (+9 %).
 
 **Neue Spielannahmen** (Begründungen in `annahmen.json`):
@@ -323,3 +323,14 @@ MEZ; die Vergleichszeiten sind auf Minuten gerundet (`test/himmel.test.js`).
 
 Nicht gegen amtliche Werte geprüft: nautische Dämmerung (gleiche Rechnung mit 12° statt 6°), andere Orte, Azimut außer
 am Mittag. `strahlung.js` rechnet Tagesbögen für die Einstrahlung weiter eigenständig; unverändert.
+
+## 13. Hangneigung an das Ereignismodul (2026-12-24)
+
+- `bestandWerte` gibt zusätzlich `kontext.hangneigung` weiter: die mittlere Neigung der Waldzellen in Prozent.
+  Das Ereignismodul stuft damit das Dürrerisiko der Buche ab (Verhältnis 1,33 je 10° Neigung um den Bezug 14,5°,
+  `rs-bwi-buche-tot-neigung-or`). Bisher kam kein Wert an, alle Buchen lagen also auf dem Landesmittel.
+- `kontext.kuppe` und `kontext.exposition` werden weiter geliefert, das Ereignismodul wertet sie für die Dürre nicht
+  mehr aus.
+- Belege der Hauptwindrichtung um die gemessenen Böenrichtungen ergänzt (254° und 257°); der Rechenwert 247,5° bleibt.
+- Neue Prüfung in `test/gesamt.test.js`: Zusammenspiel mit `ereignisse/duerre.js`. 68 Prüfungen, 68 bestanden
+  (vorher 67).

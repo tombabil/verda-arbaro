@@ -48,7 +48,9 @@ from collections import defaultdict
 HIER = os.path.dirname(os.path.abspath(__file__))
 REPO = os.path.normpath(os.path.join(HIER, "..", ".."))
 sys.path.insert(0, HIER)
-from bwi_zuwachs import gruppe as bwi_gruppe  # noqa: E402
+from bwi_zuwachs import gruppe as bwi_gruppe, stand as bwi_stand  # noqa: E402
+
+FRISCHTOTE = True  # frisch abgestorbene Bäume (damage_dead) zählen als tot; --ohne-frischtote rechnet wie bis 24.12.2026
 
 KALIBRIERDATUM = "2026-12-19"
 ZF = 4.0  # Zählfaktor der Winkelzählprobe (m²/ha je Probebaum), Aufnahmeanweisung BWI 2022, 2.5.1
@@ -353,7 +355,7 @@ def lade_inventur(ordner, land, inv):
                 continue
             e = (land, p["cluster_name"], p["plot_name"])
             baeume[e + (b["tree_number"],)] = {
-                "ecke": e, "art": NAME[bwi_gruppe(b["tree_species"])], "status": b["tree_status"],
+                "ecke": e, "art": NAME[bwi_gruppe(b["tree_species"])], "status": bwi_stand(b) if FRISCHTOTE else b["tree_status"],
                 "d": (zahl(b["dbh"]) or 0) / 10.0, "dh": b["dbh_height"], "h": (zahl(b["tree_height"]) or 0) / 10.0,
                 "alter": zahl(b["tree_age"]), "schicht": b["stand_layer"]}
     return ecken, baeume
@@ -1362,8 +1364,8 @@ def kalibriere_mortalitaet(obs, daten, laender):
     """Jährliche Sterberate lambda = exp(x b); P(tot in e Jahren) = 1 - exp(-lambda·e).
 
     Datengrundlage 2012-2022 (nur dort sind Nutzung und Absterben getrennt). Überlebende: e = t,
-    tot (Kennziffer 4, 5): e = t, genutzt (2, 3, 12): zensiert mit e = t/2 (Zeitpunkt unbekannt),
-    sonstige und ohne Kennung: ausgeschlossen. Gemeinsame Steigungen, Achsenabschnitt je Art."""
+    tot (Kennziffer 4, 5; dazu frisch abgestorbene nach damage_dead): e = t, genutzt (2, 3, 12):
+    zensiert mit e = t/2 (Zeitpunkt unbekannt), sonstige und ohne Kennung: ausgeschlossen. Gemeinsame Steigungen, Achsenabschnitt je Art."""
     z = [o for o in obs if o["periode"] == "bwi2012" and o["fall"] in ("ueberlebt", "abgestorben", "genutzt")
          and (o["land"] == "16" or o["art"] in MIT_NACHBARN)]
     arten = [a for a in ARTEN if any(o["art"] == a for o in z)]
@@ -1833,7 +1835,12 @@ def main():
                     help="nur mit --stand4, nicht mit --stand5: erzeugt Stand 6 (weiche Restlicht-Untergrenze: über der "
                          "Untergrenze sinkt das Licht der Verjüngungsschicht mit der Grundfläche weiter; Abnahme c2 "
                          "gemeinsam mit Ansamung und Höhenzuwachsfaktor über 3 m kalibriert; werkzeuge/kalibrierung/stand6.py)")
+    ap.add_argument("--ohne-frischtote", action="store_true",
+                    help="frisch abgestorbene Bäume (damage_dead) wie bis 24.12.2026 als lebend zählen; erzeugt die gültige "
+                         "koeffizienten.json des Kerns (Prüfbericht des Kerns, Abschnitt 25)")
     arg = ap.parse_args()
+    global FRISCHTOTE
+    FRISCHTOTE = not arg.ohne_frischtote
     stand2 = arg.exploratorien is not None
     if arg.stand6 and (not arg.stand4 or arg.stand5):
         print("--stand6 braucht --stand4 und schließt --stand5 aus", file=sys.stderr)

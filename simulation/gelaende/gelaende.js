@@ -179,11 +179,13 @@ export function bestandWerte(g, f, zellen) {
     flaeche_ha: idx.length * g.raster.zelle_m ** 2 / 10000,
     hoeheUeberNN: mittel(g.raster.werte),
     hangAnteile, anteilKuppe, anteilSonnhang,
-    // Kontext des Ereignismoduls (Ja/Nein-Merkmale, Mehrheitsregel sa-bestand-mehrheit)
+    // Kontext des Ereignismoduls (Ja/Nein-Merkmale, Mehrheitsregel sa-bestand-mehrheit; hangneigung in %, seit dessen
+    // Stand 8 der Lagefaktor der Buche bei Dürre)
     kontext: {
       kuppe: anteilKuppe >= mehrheit,
       exposition: anteilSonnhang >= mehrheit ? 'sued' : undefined,
       hoeheUeberNN: mittel(g.raster.werte),
+      hangneigung: neigungProzent,
     },
     // Faktoren, für die die übrigen Module noch keinen Eingang haben (siehe README)
     bonitaetFaktor: bonitaet,

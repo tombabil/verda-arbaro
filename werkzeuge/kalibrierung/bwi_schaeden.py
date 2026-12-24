@@ -13,6 +13,7 @@ und natürlicher Höhenstufe lässt sich daraus rechnen:
 3. Verlust und Absterben der Probebäume 2012–2022 je Baumart und Lage,
 4. Verteilung von Holzboden und Fichte auf die Höhenstufen, Vorrat je Artengruppe.
 
+Frisch abgestorbene Bäume (Merkmal damage_dead) zählen als tot (bwi_zuwachs.stand).
 Die Ursache gilt für den Bestand, nicht für den einzelnen Baum; je Ecke gibt es nur die
 überwiegende Ursache. Ecken mit ungewisser Ursache (4, 5) bleiben außen vor.
 
@@ -26,7 +27,7 @@ from collections import defaultdict
 
 import numpy as np
 
-from bwi_zuwachs import LEBEND, gruppe, lade, zahl
+from bwi_zuwachs import LEBEND, gruppe, lade, stand, zahl
 
 LAENDER = {"16": "Thüringen", "14": "Sachsen", "15": "Sachsen-Anhalt", "3": "Niedersachsen",
            "6": "Hessen", "9": "Bayern"}
@@ -42,11 +43,11 @@ def ecken_laden(ordner):
         je = defaultdict(list)
         for (trakt, ecke, nr), b in b12.items():
             d = zahl(b["dbh"])
-            if b["tree_status"] in LEBEND and d and d >= 70 and b["tree_species"]:
+            if stand(b) in LEBEND and d and d >= 70 and b["tree_species"]:
                 nach = b22.get((trakt, ecke, nr))
                 je[(trakt, ecke)].append((gruppe(b["tree_species"]), d / 10,
                                           (zahl(b["tree_height"]) or 0) / 10,
-                                          nach["tree_status"] if nach else None))
+                                          stand(nach) if nach else None))
         for k, baeume in je.items():
             p = p22.get(k)
             if p is None or p["harvest_reason"] == "":
@@ -212,7 +213,7 @@ def aufgelichtet(ordner, zeilen):
             if d and d >= 70:
                 nach = b12.get(k)
                 je[(land + "-" + k[0], k[1])][0] += 1
-                je[(land + "-" + k[0], k[1])][1] += not (nach and nach["tree_status"] in LEBEND)
+                je[(land + "-" + k[0], k[1])][1] += not (nach and stand(nach) in LEBEND)
         weg.update({k: v[1] / v[0] for k, v in je.items() if v[0] >= 4})
     for z in zeilen:
         z["weg0212"] = weg.get((z["trakt"], z["ecke"]))

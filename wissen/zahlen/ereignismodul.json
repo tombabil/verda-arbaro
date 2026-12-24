@@ -671,15 +671,15 @@
  },
  {
   "id": "em-fichtenvorrat-th-2022",
-  "groesse": "Vorrat der Holzartengruppe Fichte in Thüringen (Größenordnung)",
-  "wert": 64.8,
+  "groesse": "Vorrat der Holzartengruppe Fichte (mit Tanne und Douglasie) in Thüringen",
+  "wert": 64.9,
   "einheit": "Mio. m³",
   "bezugsjahr": 2022,
-  "geltung": "Thüringen",
-  "quelle": "arenhoevel-2017-fichte-thueringen",
-  "fundstelle": "S. 82 (384 Vfm/ha); Fläche 168.774 ha aus rn-flaeche-fichtengruppe-2022-th",
-  "status": "schaetzung",
-  "anmerkung": "eigene Rechnung 168.774 ha × 384 Vfm/ha; der Hektarvorrat stammt aus der Zeit vor der Kalamität und überschätzt den Vorrat 2022 vermutlich; Vfm mit Rinde. geprüft am 20.12.2026: Fläche der Fichtengruppe berichtigt auf 168.774 ha (ohne SLN, das Laubholz ist); 168.774 ha × 384 Vfm/ha = 64,8 Mio. m³."
+  "geltung": "Thüringen, begehbarer Holzboden, Vfm mit Rinde",
+  "quelle": "thuenen-2026-bwi-ergebnisdatenbank",
+  "fundstelle": "Tab. 3.03, Zeile Thüringen (Fichte 121, Tanne 0, Douglasie 2 m³/ha); Holzboden 527.420 ha",
+  "status": "belegt",
+  "anmerkung": "eigene Rechnung 123 m³/ha × 527.420 ha = 64,9 Mio. m³; Fichte allein 121 m³/ha, 63,8 Mio. m³. Die Hektarwerte sind auf ganze m³ gerundet, das entspricht ± 0,3 Mio. m³ je Art. Bis 24.12.2026 stand hier eine Schätzung von 64,8 Mio. m³ (168.774 ha × 384 Vfm/ha aus der Zeit vor der Kalamität)."
  },
  {
   "id": "em-buchdrucker-befall-endemisch-anteil-th",
@@ -691,7 +691,7 @@
   "quelle": "thueringenforst-2026-waldschutzinfo-buchdrucker",
   "fundstelle": "S. 4 (6.800 Fm im Borkenkäferjahr 2002)",
   "status": "schaetzung",
-  "anmerkung": "eigene Rechnung 6.800 Fm ÷ (168.774 ha × 384 Vfm/ha); Nenner wie em-fichtenvorrat-th-2022. geprüft am 20.12.2026: Nenner berichtigt (168.774 ha × 384 Vfm/ha = 64,8 Mio. m³); 6.800 Fm beziehen sich auf das Borkenkäferjahr 2002."
+  "anmerkung": "eigene Rechnung 6.800 Fm ÷ 64,9 Mio. m³ (em-fichtenvorrat-th-2022, Bundeswaldinventur 2022); am 24.12.2026 Nenner von 64,8 auf 64,9 Mio. m³ berichtigt, der Wert bleibt gerundet gleich; 6.800 Fm beziehen sich auf das Borkenkäferjahr 2002."
  },
  {
   "id": "em-nadelholzanteil-holzboden-th",
@@ -1574,7 +1574,7 @@
   "quelle": "destatis-2026-genesis-41261-holzeinschlag",
   "fundstelle": "GENESIS-Online, Tabellen 41261-0010 und 41261-0012; eigene Rechnung aus hs-gesamteinschlag-fichte-th-reihe minus hs-schadholz-gesamt-fichte-th-reihe",
   "status": "schaetzung",
-  "anmerkung": "eigene Rechnung; Jahreswerte 931,6 / 647,9 / 511,8 / 731,7 / 590,1 / 437,3 / 471,2 / 826,9 gegenüber 1.181 im Mittel der ruhigen Jahre 2006 und 2009–2017. Bezogen auf den Fichtenvorrat in Efm o. R. (em-fichtenvorrat-th-2022 × wm-efm-vfm-verhaeltnis = 57,4 Mio.) rund 9 % in acht Jahren, mit dem Erfassungsgrad 81 % (hs-amtliche-statistik-erfassungsgrad-de) höchstens rund 11 %. Datenquelle: Statistisches Bundesamt (Destatis), GENESIS-Online, Abruf 2026-12-19; Datenlizenz by-2-0 (www.govdata.de/dl-de/by-2-0); eigene Berechnung. geprüft am 20.12.2026: Wert bestätigt; mit dem berichtigten Fichtenvorrat (64,8 Mio. m³, rund 51,8 Mio. Efm o. R.) entspricht die reguläre Nutzung rund 10 % in acht Jahren, mit Erfassungsgrad 81 % höchstens rund 12 %."
+  "anmerkung": "eigene Rechnung; Jahreswerte 931,6 / 647,9 / 511,8 / 731,7 / 590,1 / 437,3 / 471,2 / 826,9 gegenüber 1.181 im Mittel der ruhigen Jahre 2006 und 2009–2017. Bezogen auf den Fichtenvorrat in Efm o. R. (em-fichtenvorrat-th-2022 × wm-efm-vfm-verhaeltnis = 57,4 Mio.) rund 9 % in acht Jahren, mit dem Erfassungsgrad 81 % (hs-amtliche-statistik-erfassungsgrad-de) höchstens rund 11 %. Datenquelle: Statistisches Bundesamt (Destatis), GENESIS-Online, Abruf 2026-12-19; Datenlizenz by-2-0 (www.govdata.de/dl-de/by-2-0); eigene Berechnung. geprüft am 20.12.2026: Wert bestätigt; mit dem berichtigten Fichtenvorrat (seit 24.12.2026 64,9 Mio. m³, rund 51,9 Mio. Efm o. R.) entspricht die reguläre Nutzung rund 10 % in acht Jahren, mit Erfassungsgrad 81 % höchstens rund 12 %."
  },
  {
   "id": "em-buchdrucker-neubefall-anteil-100m-npbw",

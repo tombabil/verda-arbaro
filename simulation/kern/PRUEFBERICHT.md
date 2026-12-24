@@ -1919,3 +1919,58 @@ Der Kalibrierlauf mit dem alten Skript ergibt `koeffizienten.json` von Stand 6 B
 ### 24.6 Tests
 
 Kern 111 Prüfungen, 111 bestanden (neu: fünf zur Volumenfunktion gegen die Tafel, eine gegen die BWI-Klassenmittel, eine zu Vorzeichen und Monotonie; die Prüfwerte enthalten das Volumen).
+
+## 25. Frisch abgestorbene Probebäume, Totholz (2026-12-24)
+
+### 25.1 Koeffizienten bleiben
+
+Die Bundeswaldinventur führt Bäume, die in den letzten zwölf Monaten gestorben sind, weiter mit der Kennziffer eines lebenden Baums; nur das Merkmal `damage_dead` weist sie aus (Thüringen 2022: 277). Das Kalibrierskript zählte sie bis 24.12.2026 als lebend und zählt sie jetzt als tot. Ein Lauf mit berichtigter Zählung ergibt:
+
+| Größe | gültig | berichtigte Zählung |
+|---|---|---|
+| Tote im Sterbemodell | 942 | 1.187 |
+| davon Fichte Thüringen | 395 | 575 |
+| Buche / Kiefer / Eiche Thüringen | 104 / 145 / 45 | 115 / 156 / 55 |
+| `faktor_grundsterblichkeit` | 0,536 | 0,440 |
+| Dichtesterben λ_max / q | 0,0252 / 31,0 | 0,0254 / 26,5 |
+| Zuwachs und Höhe, 27 Prüfbäume | | höchstens 1,7 % und 0,9 % Unterschied |
+
+Der Kern übernimmt das nicht:
+
+- Fast drei Viertel der zusätzlichen Toten sind Thüringer Fichten, vermutlich überwiegend aus der Käferwelle. Käfer rechnet das Ereignismodul; im Grundsterben zählten sie doppelt.
+- Mit den neuen Koeffizienten scheitern drei Prüfungen: U-Kurve im ungenutzten Buchenwald (10-cm-Buchen 0,61 % je Jahr, Soll 1,2 %, erlaubt ab 0,8), Ertragstafel Buche (Grundfläche im Alter 145) und Fichte (Vorrat im Alter 105: 11,3 % über der Tafel, erlaubt 10 %).
+- Die Sterblichkeit des Kerns liegt nicht klar außerhalb der Inventur (25.2).
+
+`koeffizienten.json` ist deshalb unverändert. Das Skript erzeugt sie mit dem Schalter `--ohne-frischtote`.
+
+### 25.2 Sterblichkeit gegen die Inventur
+
+Kern auf die 17.990 Thüringer Probebäume der fünf Gruppen von 2012 angewandt, Anteil an der Grundfläche in Prozent je Jahr; Dürre aus dem Ereignismodul mit der Witterung 2013–2022. Ohne Dichtesterben, Sturm und Käfer.
+
+| Art | Kern | Dürre | Summe | Inventur (`bwi-sterberate-*-2012-2022-th`) |
+|---|---|---|---|---|
+| Buche | 0,17 | 0,22 | 0,39 | 0,35 (0,28–0,43) |
+| Eiche | 0,21 | 0,16 | 0,38 | 0,48 (0,34–0,65) |
+| Bergahorn und andere (ALH) | 0,30 | 0,47 | 0,77 | 0,69 (0,47–0,95) |
+| Kiefer | 0,30 | 0,10 | 0,40 | 0,59 (0,46–0,73) |
+| Fichte | 0,32 | – | 0,32 | 0,90 (0,73–1,09), einschließlich stehen gebliebener Käferbäume |
+
+Buche, Eiche und ALH liegen im Vertrauensbereich. Die Kiefer liegt etwas darunter; Sturm und Dichtesterben kommen noch hinzu, ihr Anteil ist nicht beziffert. Bei der Fichte lässt sich der Käferanteil in der Inventur nicht abtrennen. Die berichtigte Zählung hülfe der Kiefer nicht (0,36). Die Inventurwerte sind Untergrenzen, weil vor der Räumung abgestorbene Bäume als entnommen zählen.
+
+### 25.3 Totholz im ungenutzten Buchenwald
+
+Reine Buche nach Ertragstafel (H100 32,5 m), ungenutzt, sechs Läufe je Startalter:
+
+| Startalter | nach Jahren | Zugang m³/ha/a (Mittel bis 20 Jahre) | Totholz m³/ha | Vorrat ÷ Zeit |
+|---|---|---|---|---|
+| 80 | 30 | 1,8 | 30 | 0,99 |
+| 120 | 10 | 2,1 | 16 | 1,60 |
+| 120 | 30 | 2,4 | 36 | 1,20 |
+| 120 | 50 | 7,6 | 117 | 2,33 |
+| 160 | 30 | 4,9 | 76 | 2,52 |
+
+Gemessen: Vorrat ÷ Zeit im Median 1,64, oberes Quartil 2,87 (`nr3-struktur-totholz-anreicherung-*`). Der Kern bleibt also nicht bei 27 m³/ha stehen; dieser Wert ergibt sich nur bei festem Zugang von 1,45 m³/ha/a und k = 0,054. Der Zugang folgt im Kern aus dem Sterben und steigt mit Alter und Dichte schon jetzt. Nach mehr als 50 Jahren erreicht der Vorrat 180 bis 250 m³/ha und liegt damit über dem Buchenurwald Uholka (110); bekannte Schwäche des Dichte- und Alterssterbens.
+
+Stehend und liegend sind weiter nicht getrennt. Mit zwei Dritteln stehendem Zugang und 26 Jahren bis zum Umfallen von 90 % (`as-totholz-buche-stehend-standzeit-90`) stiege der Vorrat nach 30 Jahren von 36 auf 46, nach 100 Jahren von 184 auf 250 m³/ha: kurzfristig näher an der Messung, langfristig weiter weg. Ob stehendes Buchenholz Volumen verliert, ist zudem umstritten (Schweiz messbar, Niedersachsen nicht).
+
+Neue Prüfung in `test/dauerwald.test.js`: Vorrat ÷ Zeit nach 50 Jahren höchstens das obere Quartil der Reservate.

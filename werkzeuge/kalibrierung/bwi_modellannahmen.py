@@ -23,7 +23,7 @@ from collections import defaultdict
 import numpy as np
 
 import bwi_schaeden as S
-from bwi_zuwachs import LEBEND, gruppe, lade, zahl
+from bwi_zuwachs import LEBEND, gruppe, lade, stand, zahl
 
 TOT = {"4", "5"}
 LEBEND_TOT = {"1"} | TOT
@@ -58,8 +58,8 @@ def buchen(ordner):
         je = defaultdict(list)
         for k, x in baum12.items():
             d = zahl(x["dbh"])
-            if x["tree_status"] in LEBEND and d and d >= 70 and x["tree_species"] and k in baum22:
-                je[k[:2]].append((gruppe(x["tree_species"]), d / 10, baum22[k]["tree_status"]))
+            if stand(x) in LEBEND and d and d >= 70 and x["tree_species"] and k in baum22:
+                je[k[:2]].append((gruppe(x["tree_species"]), d / 10, stand(baum22[k])))
         plot22 = lade(ordner, land, "bwi2022")[0]
         for k, baeume in je.items():
             p = plot22.get(k)
