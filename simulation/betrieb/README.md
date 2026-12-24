@@ -31,7 +31,7 @@ Ohne Abhängigkeiten außer diesen Modulen, als ES-Modul in Node und im Browser 
 
 `erzeugeBetrieb(def, zufall)` liefert:
 
-- Stammdaten: `flaeche`, `stammdaten.wuchsgebiet` (Grundsteuer), Fixkostenangaben des Wirtschaftsmoduls (`betreuung`, `fbg`, `wbv`, `versicherung`, `zertifizierung`, `wegeunterhalt`), `startjahr`, `jahr` (zuletzt gerechnetes Jahr).
+- Stammdaten: `flaeche`, `stammdaten.wuchsgebiet` (Grundsteuer), Fixkostenangaben des Wirtschaftsmoduls (`betreuung`, `fbg`, `wbv`, `versicherung`, `zertifizierung`, `wegeunterhalt`), `nutzungssatz` (Hiebsatz in Fm je ha und Jahr aus Nutzungssatz oder Forsteinrichtung; wirkt über 100 ha auf den Beitrag zur Berufsgenossenschaft, ohne Angabe 5), `startjahr`, `jahr` (zuletzt gerechnetes Jahr).
 - `grad`: Schwierigkeitsgrad des Ereignismoduls (`lehrjahre`, `realistisch`, `klimakrise`); er bestimmt Witterung und Kalamitäten.
 - `bestaende[]`: je Bestand `id`, Kern-`bestand` (mit `standort`: Höhenstufe, Bonität, Zuwachsniveau, Ansamung), `kontext` für das Ereignismodul (z. B. `randlage`; `kaeferDisposition` gibt die Befallsdisposition des Bestands vor, sonst zieht das Ereignismodul sie einmal, Prüfbericht 13.3), Schutz (Zaun mit Baujahr und Wartung, Einzelschutz je Art), Ereigniszustand des Bestands (Käfer-Vorjahr, Disposition, liegendes Sturmholz des Vorjahrs), letzter Eingriff (Jahr, entnommener Grundflächenanteil).
 - `revier`: Wildrevier (Jagdrechtsform Eigenjagd ab 75 ha zusammenhängend, sonst Jagdgenossenschaft; Rotwildgebiet), mit Wilddichten.
@@ -224,7 +224,7 @@ Betriebseinstellungen (`erzeugeBetrieb`):
 | `landschaft` | `misch` oder `waldgebiet`: Reh-Streifgebiet im Wildmodul |
 | `spaetfrost` | `{ schadanteilLaub, schadanteilNadel, klassen? }`: Ausfall der Verjüngung im Spätfrost-Extremjahr (`sa-spaetfrost-verjuengung`) |
 | `foerderung` | `{ programm?, laufendeVerpflichtung?, besitzflaeche?, bedingungen? }`: ergänzt jede Förderangabe des Plans (das Programm nur für Maßnahmen, die es dort gibt) |
-| `offenflaechen` | `[{ id, art, flaeche, standort, hoehenstufe?, brachejahre?, gehoelz?, kernStandort? }]`: Flächen des Geländemoduls |
+| `offenflaechen` | `[{ id, art, flaeche, standort, hoehenstufe?, brachejahre?, gehoelz?, kernStandort? }]`: Flächen des Geländemoduls; gehen nach Flächenart in die Grundsteuer (`sa-grundsteuer-offenflaechen`), außer `fixkosten.nichtwald` ist angegeben |
 | `optionen.kalenderpruefung` | Standard `true`: Plan gegen den Arbeitskalender prüfen (nur Meldungen) |
 | `optionen.verjuengungsraster` | Standard aus; `true`: Verjüngung am Ort in Lücken und auf Freiflächen (nächster Abschnitt) |
 | `optionen.schwarzwildStand` | `2024` (Standard) oder `2013`: Zahlen des Schwarzwilds im Wildmodul (`sa-schwarz-stand`) |
@@ -266,11 +266,11 @@ const v = verjuengungAmOrt(betrieb, 'abt-01');
 - **Raster:** entsteht beim Anlegen des Betriebs, bei neuen Beständen und bei älteren Zuständen zu Beginn des nächsten Betriebsjahres. Lichtungen, die es dann schon gibt, gelten als alt und lösen keine Verjüngungswelle aus (`sa-raster-betrieb`).
 - **Hiebe und Schäden:** Was bis zum Frühjahr abgeht, öffnet seine Zellen in `fruehjahr()`, vor der Pflanzung; Sommerschäden öffnen sie in `wachstum()`. Ob das Holz liegen bleibt, macht keinen Unterschied. Mit Schalter hängt das Ergebnis deshalb davon ab, ob das Frühjahr vor oder nach den Sommerschäden gerechnet wird.
 - **Pflanzung und Saat** kommen in die offenen Zellen und sterben mit deren Licht.
-- **Wild:** In offenen Flecken ist der Verbiss höher als unter dem Schirm (Wildmodul, `ort: 'oeffnung'`); Fegen, Äsungsangebot und Zaun gelten für den ganzen Bestand (`sa-raster-verbiss`). Das Verbissgutachten mittelt nach Pflanzenzahl. Im laufenden Jahr steht der zweite Wert in `lauf.bestaende[].verbissOeffnung`, sobald der Bestand offene Flecken hat.
+- **Wild:** In offenen Flecken gilt der Verbiss der Öffnung (Wildmodul, `ort: 'oeffnung'`), höher als unter dem Schirm bei Buche, Tanne, Eiche und Edellaub; Fegen, Äsungsangebot und Zaun gelten für den ganzen Bestand (`sa-raster-verbiss`). Das Verbissgutachten mittelt nach Pflanzenzahl. Im laufenden Jahr steht der zweite Wert in `lauf.bestaende[].verbissOeffnung`, sobald der Bestand offene Flecken hat.
 - **Lage der Bäume:** Das Raster braucht Lagen in der quadratisch gedachten Fläche (0 bis √Fläche) oder in Kartenkoordinaten mit Umriss (`setzeUmriss` des Kerns, `sa-raster-umriss`). Sonst meldet die Abfrage `lageBekannt: false`, und der Bestand rechnet im Flächenmittel. Bestände mit derselben `karte` im Umriss beschatten einander; der Betrieb gibt dem Kern dafür in Frühjahr und Wachstum die Bäume aller Bestände mit.
 - **Lochhieb:** Regel `lochhieb` mit `optionen: { x, y, r }` räumt einen Kreis, ohne den Bestand zu teilen.
 - **Teilflächen:** Nach `teilflaechen` führen beide Teile das Raster weiter. Ein geräumter Femel- oder Lochhieb ist ein eigener Bestand, bekommt aber das Licht einer Lücke, weil ihn der Restbestand beschattet.
-- **Samenbäume:** `standort.samenbaumAbstand` und `standort.adlerfarnDeckung` gibt der Betrieb unverändert an den Kern. Er leitet sie nicht selbst ab, weil er keine Lage der Bestände zueinander kennt und die Gruppe `aln` Birke und Eberesche nicht trennt. Ohne Angabe gelten Samenbäume als nah.
+- **Samenbäume:** `standort.samenbaumAbstand`, `standort.adlerfarnDeckung` und `standort.brombeerDeckung` gibt der Betrieb unverändert an den Kern. Er leitet sie nicht selbst ab, weil er ohne Umriss keine Lage der Bestände zueinander kennt und die Gruppe `aln` Birke und Eberesche nicht trennt. Ohne Angabe gelten Samenbäume als nah. Mit `samenbaumAbstand: { birke: 'umgebung' }` misst der Kern den Abstand selbst aus der Karte.
 
 ## Kennzahlen je Ziel
 

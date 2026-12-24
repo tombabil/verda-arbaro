@@ -113,9 +113,29 @@ test('Dachs und Waschbär: Bestandsgleichungen, Insel und Gewässer', () => {
   nah(fang.fangAnteil, 0.4);
 });
 
-test('[Befund] Dachs: Annahmen r = 0,3 und K = 1,2 tragen die Thüringer Strecke nicht', () => {
-  const e = N.niederwildJahr(feld()).arten.dachs;
-  assert.ok(e.nachhaltigHoechstensJe100ha < eintrag('wa-dachs-strecke-je-100ha-th-2024-25').wert);
+test('Dachs: gemessener Zuwachs, Startbestand hält die Thüringer Jagdstrecke, stärkere Jagd nicht', () => {
+  const [lo, hi] = eintrag('nr3-dachs-zuwachs-hakel').spanne;
+  nah(P.dachs.zuwachs.wert, (lo + hi) / 200);
+  const strecke = P.dachs.jagdstreckeThueringen.wert;
+  nah(strecke, 0.1318, 0.0001); // 2.625 Stück × 0,72 auf 1.434.169 ha
+  const lauf = (dachs, jahre) => {
+    const r = feld();
+    let e;
+    for (let i = 0; i < jahre; i++) e = N.niederwildJahr(r, { entnahme: { dachs } }).arten.dachs;
+    return e;
+  };
+  const e = lauf(4 * strecke, 30);
+  nah(e.dichteNachher, P.dachs.start.wert, 1e-6);
+  nah(e.geburten - e.sonstigeVerluste, e.zuwachs);
+  assert.ok(e.nachhaltigHoechstensJe100ha > strecke);
+  // Geburten beim Startbestand in der Thüringer Schätzung (0,25–0,34 je 100 ha)
+  const [a, b] = eintrag('nr3-dachs-zuwachs-je-100ha-th-schaetzung').spanne;
+  assert.ok(e.geburten >= a && e.geburten <= b);
+  // ohne Jagd gegen den Bestand ohne Jagd, am oberen Rand der Dichten auf dem Kontinent (1,52 je 100 ha)
+  nah(lauf(0, 100).dichteNachher, P.dachs.kapazitaet.wert, 1e-3);
+  nah(P.dachs.kapazitaet.wert, 1.52, 0.01);
+  // Grenze des Modells: Die Reserve ist klein, 0,16 je 100 ha und Jahr senken den Bestand
+  assert.ok(lauf(4 * 0.16, 10).dichteNachher < 0.75 * P.dachs.start.wert);
 });
 
 test('Rebhuhn: λ nach Blüh- und Bracheanteil, Obergrenze, Strecke in Paaren', () => {

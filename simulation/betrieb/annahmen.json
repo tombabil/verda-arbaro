@@ -92,8 +92,8 @@
   },
   {
     "id": "sa-schaele-erloes",
-    "regel": "Ein geschälter Baum (Merkmal geschaelt) wird bei Ernte mit dem Preisfaktor 1 − Wertverlust geschälter Bestände (Wildmodul, wi-schaele-wertverlust) verkauft.",
-    "begruendung": "Das Wirtschaftsmodul kennt keine Schäle; der Wertverlust ist als Bestandeswert belegt und wird hier je geschältem Baum angesetzt.",
+    "regel": "Ein geschälter Baum (Merkmal geschaelt) wird bei Ernte mit dem Preisfaktor 1 − Wertverlust je geschältem Baum (Wildmodul, nr3-sc-wertverlust-fichte-je-geschaeltem-baum, 15 %) verkauft.",
+    "begruendung": "Das Wirtschaftsmodul kennt keine Schäle. Der Wertverlust gilt seit dem 24.12.2026 je geschältem Baum (Fichte, 11–24 %); bis dahin stand hier ein Bestandeswert von 25 %, der auf jeden geschälten Baum angewandt zu hoch war.",
     "status": "spielannahme"
   },
   {
@@ -279,9 +279,34 @@
   },
   {
     "id": "sa-raster-verbiss",
-    "regel": "In offenen Flecken gilt die höhere Verbissrate der Öffnung (Wildmodul, ort: 'oeffnung'), auf der übrigen Fläche die des Bestands. Fegen, Äsungsangebot und Zaun gelten für den ganzen Bestand. Das Verbissgutachten mittelt beide Raten nach Pflanzenzahl.",
-    "begruendung": "Auf geräumten Käferflächen in reinen Rehwildgebieten war der Leittriebverbiss 1,4- bis 1,7-mal so hoch wie im Bestand daneben (Schwegmann u. a. 2026). In der Höhe zählt der Wildeinfluss der Sturmflächen nicht doppelt, weil der Höhenzuwachs mit Verbiss geeicht ist (Kern, sa-raster-hoehenzuwachs). Bei der Stückzahl bleibt eine kleine Doppelzählung: Der Verbiss senkt sie im Modell in zehn Jahren um 4 bis 8 %, weniger als der Standardfehler der Sturmflächen (17 %). Das Angebot kommt weiter aus dem Flächenmittel; wegen des kleinen Exponenten ändert das die Rate nur um wenige Prozent.",
+    "regel": "In offenen Flecken gilt die Verbissrate der Öffnung (Wildmodul, ort: 'oeffnung'), auf der übrigen Fläche die des Bestands. Fegen, Äsungsangebot und Zaun gelten für den ganzen Bestand. Das Verbissgutachten mittelt beide Raten nach Pflanzenzahl.",
+    "begruendung": "Die Bundeswaldinventur zeigt keinen allgemeinen Aufschlag in Öffnungen, nur bei einzelnen Arten (Wildmodul, sa-verbiss-oeffnung); für die übrigen sind beide Raten gleich. In der Höhe zählt der Wildeinfluss der Sturmflächen nicht doppelt, weil der Höhenzuwachs mit Verbiss geeicht ist (Kern, sa-raster-hoehenzuwachs). Bei der Stückzahl bleibt eine kleine Doppelzählung: Der Verbiss senkt sie im Modell in zehn Jahren um 4 bis 8 %, weniger als der Standardfehler der Sturmflächen (17 %). Das Angebot kommt weiter aus dem Flächenmittel; wegen des kleinen Exponenten ändert das die Rate nur um wenige Prozent.",
     "ersetzen_durch": "Verbiss nach Lage (Rand, Freifläche, Deckung) aus Aufnahmen in Lücken und auf Schadflächen.",
+    "status": "spielannahme"
+  },
+  {
+    "id": "sa-grundsteuer-offenflaechen",
+    "wert": {
+      "gruppen": {
+        "gruenland": "gruenland",
+        "magerrasen": "geringstland",
+        "gehoelz-saum-brache": "geringstland",
+        "acker-weg-trasse": "acker",
+        "fels-abbau": "unland",
+        "quelle-fliessgewaesser": "wasser",
+        "stillgewaesser": "wasser",
+        "feucht-moor": "geringstland"
+      },
+      "arten": {
+        "F5": "gruenland",
+        "F6": "gruenland",
+        "F7": "gruenland",
+        "F8": "gruenland",
+        "F9": "gruenland"
+      }
+    },
+    "regel": "Offenflächen des Betriebs gehen mit dieser Bewertungsart in die Grundsteuer (Wirtschaftsmodul, nichtwald). Flächenarten, die rechtlich Wald sind (Waldwiese, Waldrand, Wildacker, Waldweg, Trasse), zählen als Forstfläche und zahlen wie der Wald. Eine eigene Angabe fixkosten.nichtwald ersetzt die Ableitung ganz. In den Beitrag zur Berufsgenossenschaft gehen Offenflächen nicht ein.",
+    "begruendung": "Nach dem Erlass der Finanzbehörden gehören Waldwege und Wildwiesen zur Forstfläche; unkultivierte Moore und Heiden, verbuschte Hutungen, Hecken und Gehölzinseln sind Geringstland, Fels ist Unland (finanzbehoerden-2025-aebewgrst-luf, A 237.3 und A 237.22; bewg-2026, Anlage 31). Annahme ist die Zuordnung der Flächenarten, denn im Einzelfall entscheidet das Kataster: Magerrasen in Nutzung kann Grünland sein, eine Nasswiese nach Aufgabe Geringstland. Die Beträge sind klein (0 bis rund 15 € je ha und Jahr). Beiträge für Grünland und Acker rechnet die Satzung nach anderen Formeln, die nicht vorliegen.",
     "status": "spielannahme"
   },
   {

@@ -116,14 +116,33 @@ export function wildParameter(betrieb) {
 }
 
 /**
+ * Offenflächen für die Grundsteuer (Wirtschaftsmodul, nichtwald): je Flächenart des Geländemoduls eine Bewertungsart
+ * nach sa-grundsteuer-offenflaechen, gleiche Arten zusammengefasst. Teile des Waldes (Waldwiese, Waldweg) gelten als Forstfläche.
+ * @returns {{ art: string, flaeche: number }[]}
+ */
+export function nichtwaldflaechen(offenflaechen = []) {
+  const regel = annahme('sa-grundsteuer-offenflaechen');
+  const summe = {};
+  for (const o of offenflaechen) {
+    const f = G.FLAECHENARTEN[o.zustand.art];
+    const art = f.rechtsstatus === 'wald' ? 'forst' : regel.arten[o.zustand.art] ?? regel.gruppen[f.gruppe];
+    if (!art) throw new Error(`Betrieb: keine Grundsteuerart für die Flächenart ${o.zustand.art}`);
+    summe[art] = (summe[art] ?? 0) + o.flaeche;
+  }
+  return Object.entries(summe).map(([art, flaeche]) => ({ art, flaeche }));
+}
+
+/**
  * Erzeugt einen Betrieb aus Stammdaten.
  * @param {object} def { name, startjahr, grad, kasse, wuchsgebiet, zusammenhaengend_ha?, rotwildgebiet?, wild?,
- *   fixkosten?: { betreuung, fbg, wbv, versicherung, zertifizierung, wegeunterhalt, hebesatz },
+ *   fixkosten?: { betreuung, fbg, wbv, versicherung, zertifizierung, wegeunterhalt, hebesatz, nichtwald? },
+ *   nutzungssatz?: Hiebsatz in Fm je ha und Jahr für den Beitrag zur Berufsgenossenschaft (wirkt über 100 ha; ohne Angabe 5),
  *   bestaende: [{ id, name?, flaeche, standort, kontext?, start }] }
  * @param {() => number} zufall
  */
 export function erzeugeBetrieb(def, zufall) {
   if (typeof zufall !== 'function') throw new Error('erzeugeBetrieb braucht eine Zufallsfunktion');
+  if (def.nutzungssatz != null && !(def.nutzungssatz >= 0)) throw new Error(`Betrieb: ungültiger Nutzungssatz „${def.nutzungssatz}“ (Fm je ha und Jahr)`);
   const start = def.startjahr;
   const bestaende = def.bestaende.map((d) => {
     const bestand = startbestand({ ...d, jahr: start - 1 }, zufall);
@@ -162,7 +181,7 @@ export function erzeugeBetrieb(def, zufall) {
     jahr: vorjahr,
     grad: def.grad ?? 'realistisch',
     flaeche,
-    stammdaten: { wuchsgebiet: def.wuchsgebiet, ...(def.fixkosten || {}) },
+    stammdaten: { wuchsgebiet: def.wuchsgebiet, ...(def.fixkosten || {}), ...(def.nutzungssatz != null ? { nutzungssatz: def.nutzungssatz } : {}) },
     kasse: def.kasse ?? 0,
     bestaende,
     revier,

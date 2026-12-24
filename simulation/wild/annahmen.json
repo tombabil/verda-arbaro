@@ -89,7 +89,7 @@
       "wert": "misch (Standard): 69 ha (rn-reh-streifgebiet-kde95); waldgebiet: 351 ha (wi-streifgebiet-reh-sommer); beide Kernel 95 %",
       "einheit": "ha",
       "status": "spielannahme",
-      "begruendung": "Rehstreifgebiete schwanken je nach Dichte, Lebensraum, Zeitfenster und Methode um mehr als den Faktor 10 (raumnutzung-und-bewegung, Streitpunkte). 351 ha gelten für einen Nationalpark mit geringer Dichte und Luchs im Sommer, 69 ha (Sommer 53, Winter 81 ha) für eine Agrarlandschaft mit Waldanteil. Thüringer Privatwald liegt meist in gemischter Landschaft; deshalb ist 69 ha der Standard. Der frühere Wert 351 ha (Spanne 137–432, die das Kerngebiet als Untergrenze mischte) machte den Austausch zu stark. Gemessene Thüringer Rehtelemetrie fehlt.",
+      "begruendung": "Rehstreifgebiete schwanken je nach Dichte, Lebensraum, Zeitfenster und Methode um mehr als den Faktor 10 (raumnutzung-und-bewegung, Streitpunkte). 351 ha gelten für einen Nationalpark mit geringer Dichte und Luchs im Sommer, 69 ha (Sommer 53, Winter 81 ha) für eine Agrarlandschaft mit Waldanteil. Thüringer Privatwald liegt meist in gemischter Landschaft; deshalb ist 69 ha der Standard. Der frühere Standard von 351 ha machte den Austausch zu stark. Gemessene Thüringer Rehtelemetrie fehlt.",
       "ersetzen_durch": "Rehtelemetrie aus Thüringer Wald- und Mischlandschaften"
     },
     {
@@ -339,10 +339,10 @@
     {
       "id": "sa-schaele-folge-alle-arten",
       "groesse": "Fäuleanteil und Wertverlust für alle geschälten Baumarten",
-      "wert": "wie Fichte (wi-schaele-faeule-anteil-fichte, wi-schaele-wertverlust)",
+      "wert": "wie Fichte (wi-schaele-faeule-anteil-fichte, nr3-sc-wertverlust-fichte-je-geschaeltem-baum)",
       "einheit": "%",
       "status": "spielannahme",
-      "begruendung": "Belegt nur für Fichte; Laubholz reagiert anders, Werte fehlen.",
+      "begruendung": "Belegt nur für Fichte; Laubholz reagiert anders, Werte fehlen. Der Wertverlust ist seit dem 24.12.2026 15 % je geschältem Baum (11–24), hergeleitet aus zwei Untersuchungen; bis dahin 25 % (wi-schaele-wertverlust), ein Zitat aus zweiter Hand über ganze Bestände. Zuwachsverlust und Bruch an der Schälstelle sind darin nicht enthalten.",
       "ersetzen_durch": "Fäule nach Schäle bei Buche und Edellaubholz"
     },
     {
@@ -584,22 +584,13 @@
       "ersetzen_durch": "Eigene Kennzahl zum Fuchsanteil und Messungen an echten Gelegen im Offenland"
     },
     {
-      "id": "sa-nw-dachs-zuwachs",
-      "groesse": "Höchste jährliche Zuwachsrate r des Dachses",
-      "wert": 0.3,
-      "einheit": "Anteil je Jahr",
+      "id": "sa-nw-dachs-gleichgewicht",
+      "groesse": "Sonstige Verluste und Bestand ohne Jagd beim Dachs",
+      "wert": "N' = N + b·N − s·N·(N/N0) − Strecke; b = Mitte von nr3-dachs-zuwachs-hakel (0,35); N0 = Startbestand 0,84 je 100 ha; s = b − Jagdstrecke ÷ N0 = 0,19; Bestand ohne Jagd N0·b/s = 1,52 je 100 ha",
+      "einheit": "-",
       "status": "spielannahme",
-      "begruendung": "Vorschlag im Eintrag praedatorenbejagung-wirkung, Gleichung 2 (A, offen). Würfe 2–5 sind belegt, Überlebensraten nicht (nachrecherche 21.12.2026). Mit K = 1,2 trägt r = 0,3 höchstens 0,09 Dachse je 100 ha und Jahr nachhaltig, weniger als die Thüringer Strecke (wa-dachs-strecke-je-100ha-th-2024-25); siehe Prüfbericht.",
-      "ersetzen_durch": "Überlebens- und Fortpflanzungsraten mitteleuropäischer Dachse"
-    },
-    {
-      "id": "sa-nw-dachs-kapazitaet",
-      "groesse": "Tragfähigkeit K des Dachses",
-      "wert": 1.2,
-      "einheit": "Dachse je 100 ha",
-      "status": "spielannahme",
-      "begruendung": "Vorschlag im Eintrag praedatorenbejagung-wirkung, Gleichung 2 (A); das dort genannte kontinentale Mittel von 0,63 Dachsen je 100 ha liegt nicht als Kennzahl vor. Muss über dem Startwert (2 × 0,42 Gehecke) liegen.",
-      "ersetzen_durch": "Gemessene Dachsdichten in Thüringer Mittelgebirgsrevieren"
+      "begruendung": "Gemessen ist nur der Bruttozuwachs (30–40 % des Bestands, Hakel). Verluste älterer Dachse und des Straßenverkehrs sind nicht gemessen. Das Modell leitet sie ab: Die Geheckdichte war 2013 und 2019 gleich (wa-dachs-gehecke-th-2019), der Bestand also etwa stabil. Dann müssen die sonstigen Verluste den Zuwachs bis auf die Jagdstrecke aufzehren (2024/25: 0,18 Dachse je 100 ha Jagdbezirksfläche mit Fallwild, 0,13 ohne). Dass die Verluste mit der Dichte steigen, ist gesetzt; ohne diese Bremse gäbe es keinen Bestand ohne Jagd. Er liegt mit 1,52 am oberen Rand der Dichten auf dem Kontinent (0,16–1,52 je 100 ha). Nachhaltig sind höchstens 0,133 je 100 ha und Jahr, kaum mehr als die Thüringer Jagdstrecke. In stärkeren Jagdjahren (bis 0,15) sinkt der Bestand im Modell; Zuwanderung rechnet es nicht. Ersetzt sa-nw-dachs-zuwachs (0,3) und sa-nw-dachs-kapazitaet (1,2), mit denen nur 0,09 nachhaltig waren.",
+      "ersetzen_durch": "Überlebensraten und gemessene Dichten von Dachsen in Mitteldeutschland"
     },
     {
       "id": "sa-nw-dachs-altdachse-je-geheck",
@@ -1545,8 +1536,8 @@
     {
       "id": "sa-altstand-2013",
       "groesse": "Eingefrorene Zahlen des Wildmoduls vor dem 23.12.2026, nur für ältere Spielstände",
-      "wert": { "jagdflaeche": 1578141, "rehstrecke": 3.35, "schwarzstrecke": 1.49, "schwarzzuwachs": 200 },
-      "einheit": "ha; Stück/100 ha und Jahr; Stück/100 ha und Jahr; % des Frühjahrsbestands",
+      "wert": { "jagdflaeche": 1578141, "rehstrecke": 3.35, "schwarzstrecke": 1.49, "schwarzzuwachs": 200, "wertverlustSchaele": 0.25 },
+      "einheit": "ha; Stück/100 ha und Jahr; Stück/100 ha und Jahr; % des Frühjahrsbestands; Anteil",
       "status": "spielannahme",
       "begruendung": "Kein Wissensstand, sondern Bestandsschutz: Ein Spielstand soll weiter rechnen wie beim Anlegen. Die Zahlen sind überholt; Rehstrecke und Jagdfläche zählten den Landeswald doppelt. Sie dürfen nicht nachgeführt werden (Prüfsumme in zusatz.test.js). Ergibt Reh 6,28 und Schwarzwild 0,84 Stück/100 ha.",
       "ersetzen_durch": "Entfällt, sobald keine so alten Spielstände mehr geladen werden"
@@ -1554,8 +1545,8 @@
     {
       "id": "sa-altstand-2024-alt",
       "groesse": "Eingefrorene Zahlen des Wildmoduls vom 23.12.2026 vor der Berichtigung der Jagdfläche, nur für ältere Spielstände",
-      "wert": { "jagdflaeche": 1578141, "rehstrecke": 3.35, "schwarzstrecke": 2.14, "schwarzzuwachs": 115.2 },
-      "einheit": "ha; Stück/100 ha und Jahr; Stück/100 ha und Jahr; % des Frühjahrsbestands",
+      "wert": { "jagdflaeche": 1578141, "rehstrecke": 3.35, "schwarzstrecke": 2.14, "schwarzzuwachs": 115.2, "wertverlustSchaele": 0.25 },
+      "einheit": "ha; Stück/100 ha und Jahr; Stück/100 ha und Jahr; % des Frühjahrsbestands; Anteil",
       "status": "spielannahme",
       "begruendung": "Wie sa-altstand-2013, für Spielstände mit dem neuen Schwarzwildstand und der noch falschen Jagdfläche. Ergibt Reh 6,28 und Schwarzwild 2,09 Stück/100 ha.",
       "ersetzen_durch": "Entfällt, sobald keine so alten Spielstände mehr geladen werden"

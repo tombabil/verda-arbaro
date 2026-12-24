@@ -128,7 +128,9 @@ test('Erntekosten außerhalb der Leistungstafel: Schwachholz motormanuell statt 
     assert.ok(r.satz <= mm + 1e-9);
     alt = r.satz;
   }
-  assert.equal(W.harvesterkosten(z, 0.08).verfahren, 'motormanuell-schwachholz');
+  // 24.12.2026: Unternehmerpreis nach sa-harvester-schwachholz; motormanuell erst, wenn auch der teurer ist (unter rund 0,025 Vfm)
+  assert.equal(W.harvesterkosten(z, 0.08).verfahren, 'harvester-marktpreis');
+  assert.equal(W.harvesterkosten(z, 0.02).verfahren, 'motormanuell-schwachholz');
   assert.ok(W.harvesterkosten(z, 0.08).ausserhalb);
   const r2 = W.harvesterkosten(z, 2);
   assert.equal(r2.verfahren, 'kombiniert-starkholz');

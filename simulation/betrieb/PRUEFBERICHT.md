@@ -991,3 +991,18 @@ Der Betrieb reicht jetzt weiter, was die übrigen Module seit dem 23.12.2026 anb
 **Mit Angaben.** Die Erntezeit ändert keine Buchung. Der Zuschlag trifft nur Schadholz. Das Tageswetter ändert die Käfergenerationen; Sommertemperatur, Niederschlag und alle übrigen Ziehungen bleiben gleich, und die Vorschau der Region stimmt mit dem Jahr überein. Mit allen Schaltern laufen die Szenarien ohne Fehler; ihre Ergebnisse sind nicht neu gegen Vergleichswerte geprüft.
 
 `node --test simulation/betrieb/test/`: 75 Prüfungen, 75 bestanden (neu `test/zusatz.test.js`, 6).
+
+## 25. Offenflächen und Nutzungssatz im Jahresabschluss (24.12.2026)
+
+Der Betrieb übergibt dem Wirtschaftsmodul jetzt seine Offenflächen für die Grundsteuer. Jede Flächenart hat eine Bewertungsart (`sa-grundsteuer-offenflaechen`); Waldwiese, Waldrand und Waldweg zahlen wie der Wald. Der Hiebsatz (`nutzungssatz`) wirkt über 100 ha auf den Beitrag zur Berufsgenossenschaft. Er bleibt eine Angabe: Die Satzung meint den steuerlichen Nutzungssatz oder den Hiebsatz der Forsteinrichtung, nicht den tatsächlichen Einschlag. Ohne Angabe gelten 5 Fm je ha.
+
+| 30 Jahre auf 100 ha mit Offenflächen | vorher | nachher |
+|---|---|---|
+| Fixkosten, Summe | 103.890 € | 104.205 € |
+| Holzernte, Summe (Startwert 2027 / 5) | 89.490 / 77.377 € | 89.085 / 77.020 € |
+| Kasse am Ende (Startwert 2027 / 5) | 42.134 / 36.179 € | 42.224 / 36.221 € |
+| Vorrat am Ende (Startwert 2027 / 5) | 40.156 / 40.825 m³ | unverändert |
+
+Rund 10 € mehr Grundsteuer im Jahr; die billigere Ernte im schwachen Holz gleicht das aus. Holzerlös und Wildbestand ändern sich nicht. Der niedrigere Wertverlust durch Schäle wirkt nur in Betrieben mit Rotwild.
+
+`node --test simulation/betrieb/test/*.test.js`: 78 Prüfungen, 78 bestanden (neu `eigentumslasten.test.js`, 3).

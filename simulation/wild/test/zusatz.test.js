@@ -38,7 +38,9 @@ test('Ältere Stände rechnen bitgleich wie die Fassung, mit der die Spielständ
 
 test('Vorgabe bitgleich: Die Zuwachsfassung ändert ohne Schalter nichts', () => {
   // Prüfsumme der Fassung vor dem Einbau der Zuwachsfassungen (PRUEFBERICHT 21); ändert sich nur mit den Kennzahlen der Vorgabe
-  assert.equal(lauf(P), '36f02bfbb64acba68b0f991406901b08c4901d4e82775ef3b678857f114abfe8');
+  // 24.12.2026: Wertverlust je geschältem Baum 0,15 statt 0,25; mit dem alten Wert gilt die alte Prüfsumme weiter
+  assert.equal(lauf(W.erzeugeParameter({ schaele: { wertverlustAnteil: 0.25 } })), '36f02bfbb64acba68b0f991406901b08c4901d4e82775ef3b678857f114abfe8');
+  assert.equal(lauf(P), '6143bd2d0e736ee78953f33c5b7da2da5b5aecd655480fa3ac553420d1fc0b03');
   assert.deepEqual(W.erzeugeParameter({}, { zuwachsfassung: 'verordnung' }), P);
 });
 

@@ -27,7 +27,7 @@ import { zahl, annahme } from './daten.js';
 import { betriebsgroessen, vorratswert, zielKennzahlen } from './kennzahlen.js';
 import { pruefePlan, tageDerPhase } from './kalender.js';
 import {
-  ableiten, aesungsindexAusOffenland, pflegeKostenkennung, wz, fuehreEingriffAusVoll, schadholzPreisfaktor,
+  ableiten, aesungsindexAusOffenland, nichtwaldflaechen, pflegeKostenkennung, wz, fuehreEingriffAusVoll, schadholzPreisfaktor,
   WINTERURSACHEN, regionsmeldungen, mitRaster, legeRasterAn, baumumgebung, rehklassenFuer, wildParameter,
 } from './betrieb.js';
 
@@ -852,7 +852,7 @@ export function abschluss(betrieb, lauf) {
 
   // --- Jahresende: Abschluss, Kennzahlen ---------------------------------------------
   const kasseAnfang = betrieb.kasse;
-  const ab = WI.jahresabschluss(wz(), { ...betrieb.stammdaten, flaeche: betrieb.flaeche, kasse: kasseAnfang }, {
+  const ab = WI.jahresabschluss(wz(), { nichtwald: nichtwaldflaechen(betrieb.offenflaechen), ...betrieb.stammdaten, flaeche: betrieb.flaeche, kasse: kasseAnfang }, {
     jahr: J, hiebe: hiebeListe, massnahmen, sonstigeEinnahmen, foerderantraege: (plan.foerderantraege || []).map((f) => mitFoerdervorgaben(betrieb, f)),
   });
   betrieb.kasse = ab.kasse.ende;

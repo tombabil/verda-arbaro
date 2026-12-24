@@ -66,9 +66,10 @@ test('Harvester-Preisanpassung: Untergrenze Marktbeleg aus Kennzahlen, Obergrenz
   nah(r.satz, tafel * pa.faktor, 1e-9);
   nah(r.spanne[0], tafel * pa.spanne[0], 1e-9);
   assert.ok(r.spanne[1] >= tafel * pa.spanne[1], 'oben seit 23.12.2026 mindestens die Maschinenzeiten der Erhebungen (stand11)');
-  nah(W.harvesterkosten(z, 0.13).spanne[1], z.wert('wm-hf-gesamtkosten-sv-0-13') * 1.2 * pa.spanne[1], 1e-9, 'schwaches Holz: Index');
+  // 24.12.2026: schwaches Holz mit der Spanne des Unternehmerpreises (stand12), nie über der Tafel mit dem Index
+  assert.ok(W.harvesterkosten(z, 0.13).spanne[1] < z.wert('wm-hf-gesamtkosten-sv-0-13') * 1.2 * pa.spanne[1]);
   // Schwachholzdeckel und Starkholzverfahren mit den Spannen ihrer Kostenindizes
-  assert.deepEqual(W.harvesterkosten(z, 0.05).spanne, W.fvaSatzSpanne(z, 'erntekosten-fva-motormanuell-schwachholz'));
+  assert.deepEqual(W.harvesterkosten(z, 0.02).spanne, W.fvaSatzSpanne(z, 'erntekosten-fva-motormanuell-schwachholz'));
   assert.equal(W.harvesterkosten(z, 2).spanne[0], W.fvaSatzSpanne(z, 'erntekosten-fva-koenigsbronner-harvester')[0]);
 });
 

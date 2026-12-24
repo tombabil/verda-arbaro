@@ -9330,7 +9330,20 @@
           "status": "belegt",
           "guete": "B",
           "alternativen": ["th-wege-neu-ausbau-2022-eurolfm", "th-wegeneubau-spanne", "ve-weg-neubau-praxis"],
-          "hinweis": "Untere Orientierung. Widerspruch 30 gegen 80 €/lfm bekannt (Nachrecherche 2.1)."
+          "hinweis": "Untergrenze: Mittel des Staatswalds 2013, kein Preis für Privatwald. Für Waldbesitzer gilt wegeneubau_kosten_privatwald_th. Widerspruch 30 gegen 80 €/lfm bekannt (Nachrecherche 2.1)."
+        },
+        {
+          "schluessel": "wegeneubau_kosten_privatwald_th",
+          "wert": 45,
+          "spanne": [35, 55],
+          "einheit": "€/lfm",
+          "bezugsjahr": 2026,
+          "kennzahl": "th-wegeneubau-lkw-weg-kalkulation",
+          "quelle": "thueringenforst-2026-waldbesitzerportal-wegebau",
+          "status": "schaetzung",
+          "guete": "C",
+          "alternativen": ["th-wegeneubau-staatswald-2013", "th-wegeneubau-maschinenweg-kalkulation"],
+          "hinweis": "LKW-Weg; grober Kalkulationsanhalt der Landesforstanstalt für Waldbesitzer, Seite undatiert, Umsatzsteuer und Breite nicht genannt. Wert 45 ist die Mitte der Spanne 35–55 €/lfm."
         },
         {
           "schluessel": "wegeinstandsetzung_kosten",
@@ -10276,8 +10289,8 @@
           "quelle": "thjgavo-2026",
           "status": "belegt",
           "guete": "B",
-          "alternativen": [],
-          "hinweis": ""
+          "alternativen": ["wd-rot-zuwachs-nutzbar-th", "nr3-rot-zuwachs-weiblich-sept"],
+          "hinweis": "Planungssatz der Jagdverordnung, kein Messwert. Gemessen sind rund 60 %; die Zuwachsfassung gemessen des Wildmoduls rechnet damit."
         },
         {
           "schluessel": "abschuss_rehwild_kitze_anteil",
@@ -10410,6 +10423,19 @@
           "guete": "C",
           "alternativen": ["bvei-wildbret-rot-eibenstock"],
           "hinweis": "Sachsen."
+        },
+        {
+          "schluessel": "jagdgenossenschaft_reinertrag_th",
+          "wert": 3.7,
+          "spanne": [1.04, 7.78],
+          "einheit": "EUR/(ha·a)",
+          "bezugsjahr": "2023-2026",
+          "kennzahl": "n3-jagd-reinertrag-th",
+          "quelle": "jg-thueringen-2023-2026-reinertraege",
+          "status": "belegt",
+          "guete": "B",
+          "alternativen": ["dlt-jagdgenossenschaft-reinertrag-geschwenda-2025"],
+          "hinweis": "Was ein Grundeigentümer im Jahr je ha aus dem gemeinschaftlichen Jagdbezirk bekommt, wenn die Genossenschaft auszahlt: Reinertrag nach Abzug der Ausgaben, nicht der Pachtpreis. Median aus zehn Einzelwerten von sechs Genossenschaften 2023–2026; keine Zufallsauswahl."
         },
         {
           "schluessel": "jagdpacht_mindestgebot_gera_th",
@@ -11485,30 +11511,6 @@
           "guete": "B",
           "alternativen": [],
           "hinweis": "Am Original geprüft (2026-12-19): Zahl gefunden."
-        },
-        {
-          "schluessel": "kwm_plus_modul_a_bis_500ha",
-          "wert": 240,
-          "einheit": "€/ha·a",
-          "bezugsjahr": 2024,
-          "kennzahl": "bvei-kwmplus-modul-a-bis500",
-          "quelle": "bmuv-2024-rl-kwm-plus",
-          "status": "belegt",
-          "guete": "B",
-          "alternativen": [],
-          "hinweis": ""
-        },
-        {
-          "schluessel": "kwm_plus_bindung",
-          "wert": 10,
-          "einheit": "Jahre",
-          "bezugsjahr": 2024,
-          "kennzahl": "bvei-kwmplus-bindung-modul-a",
-          "quelle": "bmuv-2024-rl-kwm-plus",
-          "status": "belegt",
-          "guete": "B",
-          "alternativen": [],
-          "hinweis": ""
         },
         {
           "schluessel": "waldumwelt_hiebsruhe_th",

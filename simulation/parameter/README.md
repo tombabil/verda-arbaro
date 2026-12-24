@@ -139,7 +139,7 @@ Echte Widersprüche wurden nicht aufgelöst, sondern in `wissen/nachrecherche.md
 - Klimastation Mühlhausen: `wt-klima-muehlhausen-*` gegenüber `geo-klima-muehlhausen-goermar-*`.
 - Holzpreisstatistik Sachsen-Anhalt: Spaltenkopf Eiche „2021 bis 2023“.
 
-Bereits bekannte Widersprüche, die den Satz berühren (Nachrecherche 2.1 bis 2.3): Wegeneubau 30 gegenüber 80 €/lfm (`th-wegeneubau-staatswald-2013`, `ve-weg-neubau-praxis`); Kyrill 2,5 gegenüber 3 Mio. fm (`sturm-2007-kyrill-schadholz-th`, `pefc15-kyrill-schadholz`); Z-Baum-Zahlen, Eingriffsstärke, Buchen-Gleichgewichtsvorrat, Pflanzverbände und Wiederbewaldungsfrist zwischen DO 2015, GE 2004 und Forsteinrichtung 2012.
+Bereits bekannte Widersprüche, die den Satz berühren (Nachrecherche 2.1 bis 2.3): Wegeneubau 30 gegenüber 80 €/lfm (`th-wegeneubau-staatswald-2013`, `ve-weg-neubau-praxis`; der Satz führt 30 als Untergrenze und 45 für Waldbesitzer, `th-wegeneubau-lkw-weg-kalkulation`); Kyrill 2,5 gegenüber 3 Mio. fm (`sturm-2007-kyrill-schadholz-th`, `pefc15-kyrill-schadholz`); Z-Baum-Zahlen, Eingriffsstärke, Buchen-Gleichgewichtsvorrat, Pflanzverbände und Wiederbewaldungsfrist zwischen DO 2015, GE 2004 und Forsteinrichtung 2012.
 
 Dubletten (gleiche Größe, gleicher Wert, verschiedene Kennungen). Der Satz verweist jeweils auf die erstgenannte Kennzahl. Seit 2026-12-19 trägt die nachrangige Kennzahl das Feld `verweis` (Form `datei.json#kennung`) und in der Anmerkung den Satz „Dublette von …; maßgeblich ist …“. Gelöscht wurde keine. Eine Ausnahme: Bei der Fichten-Naturverjüngung verweist die Kennzahl der DO Waldbau auf die andere, der Satz nimmt aber weiter die am DO-Text geprüfte Kennzahl (siehe Nachrecherche 2.1).
 

@@ -185,6 +185,7 @@ export function harvesterPreisanpassung(zahlen) {
  * Geltungsbereich der Tafel 0,13–1,2 Fm (sa-harvester-geltungsbereich):
  *   - Schwachholz: Tafel (unter 0,13 Fm log-log fortgesetzt), höchstens der Satz für motormanuelles Schwachholz;
  *     das gilt auch innerhalb der Tafel, wo der Harvester teurer wäre (Verfahrenswahl nach Kosten);
+ *   - schwaches Holz bis rund 0,43 Fm: höchstens der Unternehmerpreis nach sa-harvester-schwachholz (marktpreisSchwachholz);
  *   - über 1,2 Fm: kombiniertes Starkholzverfahren (Königsbronner Verfahren) statt Randwert; derselbe Satz ist im
  *     Bereich der Tafel die Untergrenze, weil deren Leistung im Starkholz zu hoch ist (sa-harvester-untergrenze).
  * Beide Ersatzsätze sind FVA-Werte auf dem Kostenstand 2023 (fvaSatz). `spanne`: dieselbe Rechnung mit den
@@ -192,6 +193,7 @@ export function harvesterPreisanpassung(zahlen) {
  * Maschinenzeiten der Erhebungen × Sätze (maschinenzeit).
  */
 export function harvesterkosten(zahlen, stueckmasse) {
+  const markt = marktpreisSchwachholz(zahlen, stueckmasse);
   zahlen.eintrag('sa-stueckmasse-vfm');
   zahlen.eintrag('sa-harvester-geltungsbereich');
   zahlen.eintrag('sa-harvester-untergrenze');
@@ -221,7 +223,23 @@ export function harvesterkosten(zahlen, stueckmasse) {
     return { satz: harv, verfahren: stueckmasse < lo ? 'harvester-fortgesetzt' : 'harvester' };
   };
   const mitte = rechne(1);
-  return { ...mitte, ausserhalb, preisanpassung: faktor, spanne: [rechne(0).satz, rechne(2).satz], kostenstand: KOSTENSTAND };
+  const spanne = [rechne(0).satz, rechne(2).satz];
+  const rest = { ausserhalb, preisanpassung: faktor, kostenstand: KOSTENSTAND };
+  if (markt.satz >= mitte.satz) return { ...mitte, ...rest, spanne };
+  return { satz: markt.satz, verfahren: 'harvester-marktpreis', ...rest, spanne: markt.spanne.map((s, i) => Math.min(s, spanne[i])) };
+}
+
+/**
+ * Unternehmerpreis für Harvester und Forwarder in schwachem Holz (sa-harvester-schwachholz), €/Fm mit Rücken: ab der
+ * Stückmasse einer Fichte von 20 cm BHD ein fester Satz, darunter steigend wie die niedersächsischen Ansätze zwischen
+ * 10 und 20 cm (log-log über der Stückmasse).
+ */
+export function marktpreisSchwachholz(zahlen, stueckmasse) {
+  const a = zahlen.eintrag('sa-harvester-schwachholz').wert;
+  const verhaeltnis = zahlen.wert('nh-erntekosten-nds-fichte-bhd-10') / zahlen.wert('nh-erntekosten-nds-fichte-bhd-20');
+  const hoch = Math.log(verhaeltnis) / Math.log(a.stueckmasse_bhd_20 / a.stueckmasse_bhd_10);
+  const form = Math.max(1, (a.stueckmasse_bhd_20 / stueckmasse) ** hoch);
+  return { satz: a.satz * form, spanne: a.spanne.map((s) => s * form) };
 }
 
 /**
@@ -568,7 +586,12 @@ export function massnahmenkosten(zahlen, m) {
     case 'wegeinstandsetzung':
       return r(m.laenge * zahlen.wert('th-wege-instandsetzung-2021'), 'wege', ['th-wege-instandsetzung-2021'], { laenge: m.laenge });
     case 'wegeneubau':
-      return r(m.laenge * zahlen.wert('th-wegeneubau-staatswald-2013'), 'wege', ['th-wegeneubau-staatswald-2013'], { laenge: m.laenge });
+      // Kalkulationsanhalt der Landesforstanstalt für Waldbesitzer (45, 35–55 €/lfm); der Staatswaldsatz 2013 (30 €/lfm,
+      // th-wegeneubau-staatswald-2013) ist nur noch Untergrenze der Spanne.
+      return {
+        ...r(m.laenge * zahlen.wert('th-wegeneubau-lkw-weg-kalkulation'), 'wege', ['th-wegeneubau-lkw-weg-kalkulation', 'th-wegeneubau-staatswald-2013'], { laenge: m.laenge }),
+        spanne: [m.laenge * zahlen.wert('th-wegeneubau-staatswald-2013'), m.laenge * zahlen.spanne('th-wegeneubau-lkw-weg-kalkulation')[1]],
+      };
     default:
       throw new Error(`Wirtschaftsmodul: unbekannte Maßnahme „${m.art}“.`);
   }
@@ -628,13 +651,19 @@ export function weglaenge(zahlen, betrieb) {
 
 // ---------------------------------------------------------------- jährliche Fixkosten
 
-/** Flächenarten außerhalb des Waldes, für die grundsteuer() einen Bewertungsfaktor kennt (sa-grundsteuer-nichtwald). */
-export const NICHTWALD = ['gruenland', 'acker', 'geringstland', 'unland', 'wasser'];
+/**
+ * Flächenarten außerhalb der bestockten Waldfläche, für die grundsteuer() einen Bewertungsfaktor kennt
+ * (sa-grundsteuer-nichtwald). 'forst': unbestockte Forstfläche (Waldweg, Waldwiese, Wildacker), bewertet wie der Wald.
+ */
+export const NICHTWALD = ['forst', 'gruenland', 'acker', 'geringstland', 'unland', 'wasser'];
 
-/** Bewertungsfaktor der Grundsteuer A in €/ha für eine Fläche außerhalb des Waldes; zahl: Grünland- oder Ackerzahl. */
-export function bewertungsfaktorNichtwald(zahlen, art, zahl = null) {
+/** Bewertungsfaktor der Grundsteuer A in €/ha für eine Fläche aus NICHTWALD; zahl: Grünland- oder Ackerzahl; wuchsgebiet nur für 'forst'. */
+export function bewertungsfaktorNichtwald(zahlen, art, zahl = null, wuchsgebiet = null) {
   const a = zahlen.eintrag('sa-grundsteuer-nichtwald').wert;
   switch (art) {
+    case 'forst':
+      if (wuchsgebiet == null) throw new Error('Wirtschaftsmodul: Forstfläche braucht das Wuchsgebiet für den Bewertungsfaktor.');
+      return zahlen.wert(`rn-kosten-grundsteuer-bewertungsfaktor-wg${wuchsgebiet}`);
     case 'gruenland':
     case 'acker': {
       const n = zahl ?? a.gruenlandzahl;
@@ -660,7 +689,7 @@ export function grundsteuer(zahlen, { flaeche, wuchsgebiet, hebesatz = null, kle
   const hs =
     hebesatz ??
     zahlen.wert(kleineGemeinde ? 'rn-kosten-grundsteuer-a-hebesatz-th-2025-gemeinden-unter-1000' : 'rn-kosten-grundsteuer-a-hebesatz-th-2025');
-  const wert = nichtwald.reduce((s, n) => s + n.flaeche * bewertungsfaktorNichtwald(zahlen, n.art, n.zahl), flaeche * bf);
+  const wert = nichtwald.reduce((s, n) => s + n.flaeche * bewertungsfaktorNichtwald(zahlen, n.art, n.zahl, wuchsgebiet), flaeche * bf);
   return wert * kap * messzahl * (hs / 100);
 }
 

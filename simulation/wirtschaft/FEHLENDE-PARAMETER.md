@@ -97,12 +97,13 @@ Niederwild-Treibjagd für den Veranstalter, tatsächliche Kirrfuttermenge in Th�
 | Kosten Seilkran, Gebirgsharvester, Pferd nach Stückmasse | feste Sätze | – |
 | Durchmessergrenze Schwachholz motormanuell | 20 cm | `sa-motormanuell-schwachholz-bhd` |
 | Unternehmerstundensätze Thüringen | bayerischer Eigenlohn | `sa-lohnsatz-eigenlohn` |
-| Wegedichte Kleinprivatwald Thüringen | Sachsen | `sa-wegedichte-ersatz` |
+| Wegedichte Kleinprivatwald Thüringen (belegt nur Privatwald gesamt, 14 lfm/ha mit nicht dauerhaft nötigen Wegen, `th-wegedichte-privat`) | Sachsen, 8 lfm/ha | `sa-wegedichte-ersatz` |
+| Unternehmerpreise schwaches Nadelholz nach Stückmasse, kleine Hiebe im Privatwald | 28 €/Fm (19–40) zwischen Vergaben anderer Länder und dem Thüringer Messfall | `sa-harvester-schwachholz` |
 | Nutzungssatz (Hiebsatz) je Betrieb für den SVLFG-Beitrag über 100 ha; die Formel ist seit 23.12.2026 belegt (`nhb-svlfg-*`) | 5 Fm/ha, Spanne 4–7,2; Eingabe `nutzungssatz` | `sa-svlfg-ber-ueber-100ha` |
 | SVLFG-Formel und Grundbeitragsfaktor als Kennzahl-Felder (belegt, nur als Text) | Zahlenträger | `sa-svlfg-ber-formel`, `sa-svlfg-grundbeitrag` |
 | Bundesmittel-Kappung (20.000 €) und -Ausschluss (über 50.000 €) | nicht gerechnet (Steckbrief `svlfg-2026-beitrag-lbg-2025`, keine Kennzahl; erst weit über 1.600 ha erreichbar) | – |
 | SVLFG für vertraglich stillgelegten Wald (0,1000 BER/ha, `alltag-svlfg-ber-stillgelegt`) | nicht gerechnet; wie er mit der degressiven Formel zusammenwirkt, ist nicht belegt | – |
-| Grünland- und Ackerzahlen der Offenflächen; Zuordnung von Blößen und Lichtungen im Kataster (Bewertungsfaktoren seit 23.12.2026 belegt, `nhb-grst-*`) | nur auf Angabe (`nichtwald`), Zahl 40 | `sa-grundsteuer-nichtwald` |
+| Grünland- und Ackerzahlen der Offenflächen; Zuordnung von Blößen und Lichtungen im Kataster (Bewertungsfaktoren seit 23.12.2026 belegt, `nhb-grst-*`) | nur auf Angabe (`nichtwald`), Zahl 40; der Betrieb ordnet seine Offenflächen selbst zu (`sa-grundsteuer-offenflaechen` dort) | `sa-grundsteuer-nichtwald` |
 | Personalbedarf unter 200 ha (Jahresstunden je Kraft seit 23.12.2026 belegt) | nicht gerechnet | `sa-personal-tbn-klassen` |
 | Beitrag Thüringer Forstbetriebsgemeinschaften | FBG Vogtland | `sa-fbg-beitrag-ersatz` |
 | Holzverkaufsprovision (Standardsatz) | muss von außen kommen | – |

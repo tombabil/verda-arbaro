@@ -48,12 +48,27 @@ function baueNiederwildParameter() {
     vergleichTragfaehigkeitFrankreich: kw('wa-fuchs-tragfaehigkeit-frankreich'),
     streckeThueringen: kw('wa-fuchs-strecke-je-100ha-th-2024-25'),
   };
-  // Dachs (Gleichung 2)
+  // Dachs (Gleichung 2, seit 24.12.2026 mit gemessenem Zuwachs; Herleitung sa-nw-dachs-gleichgewicht):
+  //   N' = N + b·N − s·N·(N/N0) − Strecke. b: Geburten (Hakel). s: sonstige Verluste (Alttiere, Verkehr) beim Bestand N0,
+  //   so gewählt, dass die Thüringer Jagdstrecke ohne Fallwild den Bestand N0 hält.
   const geheckeDachs = kw('wa-dachs-gehecke-th-2019');
   const jeGeheck = kw('sa-nw-dachs-altdachse-je-geheck');
+  const zuwachsDachs = kw('nr3-dachs-zuwachs-hakel');
+  const b = zuwachsDachs.wert / 100;
+  const n0 = geheckeDachs.wert * jeGeheck.wert;
+  const fallwildDachs = kw('wa-fallwild-dachs-anteil-bund');
+  const gleichgewicht = kw('sa-nw-dachs-gleichgewicht');
+  const jagdstrecke = kennwert('wa-dachs-strecke-th-2024-25') * (1 - fallwildDachs.wert) * 100 / kennwert('wa-jagdbezirksflaeche-th');
+  const s = b - jagdstrecke / n0;
+  const abgeleitet = (groesse, wert, einheit) => Object.freeze({ kennung: gleichgewicht.kennung, groesse, wert, spanne: null, einheit, status: 'spielannahme' });
   const dachs = {
-    zuwachs: kw('sa-nw-dachs-zuwachs'),
-    kapazitaet: kw('sa-nw-dachs-kapazitaet'),
+    zuwachs: Object.freeze({ ...zuwachsDachs, wert: b, spanne: Object.freeze(zuwachsDachs.spanne.map((x) => x / 100)), einheit: 'Anteil je Jahr' }),
+    sonstigeVerluste: abgeleitet('Sonstige Verluste (Alttiere, Fall- und Unfallwild) beim Startbestand', s, 'Anteil je Jahr'),
+    kapazitaet: abgeleitet('Bestand ohne Jagd (Geburten = sonstige Verluste)', n0 * b / s, 'Dachse je 100 ha'),
+    jagdstreckeThueringen: Object.freeze({
+      kennung: 'wa-dachs-strecke-th-2024-25 × (1 − wa-fallwild-dachs-anteil-bund) ÷ wa-jagdbezirksflaeche-th',
+      groesse: 'Jagdstrecke Dachs ohne Fallwild', wert: jagdstrecke, spanne: null, einheit: 'Dachse je 100 ha Jagdbezirksfläche', status: 'schaetzung',
+    }),
     start: Object.freeze({
       kennung: `${geheckeDachs.kennung} × ${jeGeheck.kennung}`,
       groesse: 'Startdichte Altdachse (Geheckdichte × Altdachse je Geheck)',
@@ -64,7 +79,7 @@ function baueNiederwildParameter() {
     }),
     gehecke: geheckeDachs,
     jeGeheck,
-    fallwildAnteil: kw('wa-fallwild-dachs-anteil-bund'),
+    fallwildAnteil: fallwildDachs,
     streckeThueringen: kw('wa-dachs-strecke-je-100ha-th-2024-25'),
   };
   // Waschbär (Gleichung 3); Müritz-Dichte in Tieren je km² = je 100 ha
@@ -326,9 +341,11 @@ function fuchsSchritt(N, e, flaeche, kopplung, seuche) {
 }
 
 function dachsSchritt(N, e, flaeche, seuche) {
-  const r = P.dachs.zuwachs.wert;
+  const b = P.dachs.zuwachs.wert;
   const K = P.dachs.kapazitaet.wert;
-  const zu = r * N * (1 - N / K);
+  const geburten = b * N;
+  const sonstige = geburten * N / K; // = s · N · (N/N0)
+  const zu = geburten - sonstige;
   const E = e.summe * 100 / flaeche;
   const real = Math.min(E, Math.max(0, N + zu));
   const nachher = Math.max(0, (N + zu - real) * (1 - seuche));
@@ -337,15 +354,17 @@ function dachsSchritt(N, e, flaeche, seuche) {
     dichteVorher: N,
     dichteNachher: nachher,
     einheit: 'Dachse je 100 ha (Frühjahr)',
-    zuwachs: zu,
+    zuwachs: zu, // netto: Geburten − sonstige Verluste
+    geburten,
+    sonstigeVerluste: sonstige,
     strecke: streckeAngabe(e, flaeche, {
       erfuellt: E > 0 ? real / E : 1,
       // Hochrechnung der Gesamtstrecke mit Fall- und Unfallwild nach dem Bundesanteil (nur Angabe)
       mitFallwildStueck: { wert: (real * flaeche / 100) / (1 - f), status: 'schaetzung', kennung: P.dachs.fallwildAnteil.kennung },
     }),
-    nachhaltigHoechstensJe100ha: r * K / 4,
+    nachhaltigHoechstensJe100ha: b * K / 4,
     seuche,
-    grundlage: [P.dachs.zuwachs, P.dachs.kapazitaet, P.dachs.start, P.dachs.fallwildAnteil],
+    grundlage: [P.dachs.zuwachs, P.dachs.sonstigeVerluste, P.dachs.kapazitaet, P.dachs.start, P.dachs.fallwildAnteil],
   };
 }
 

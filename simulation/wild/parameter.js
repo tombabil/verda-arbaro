@@ -427,7 +427,7 @@ export function erzeugeParameter(ueberschreibungen = {}, optionen = {}) {
       faeuleAnteil: (BENUTZT.add('sa-schaele-folge-alle-arten'), pz('wi-schaele-faeule-anteil-fichte')),
       faeuleFortschrittCmJahr: z('wi-schaele-faeule-fortschritt-fichte'),
       faeuleVolumenanteil: pz('wi-schaele-faeule-volumenanteil-fichte'),
-      wertverlustAnteil: pz('wi-schaele-wertverlust'),
+      wertverlustAnteil: pz('nr3-sc-wertverlust-fichte-je-geschaeltem-baum'),
     },
     fegen: {
       rate: pz('sa-fegen-rate-referenz'),
@@ -450,7 +450,10 @@ export function erzeugeParameter(ueberschreibungen = {}, optionen = {}) {
     },
   };
   // Ältere Stände behalten auch die Verbisszahlen, mit denen sie angelegt sind (sa-altstand-verbiss)
-  if (schwarzStand.fest) Object.assign(P.verbiss, structuredClone(eintrag('sa-altstand-verbiss').wert));
+  if (schwarzStand.fest) {
+    Object.assign(P.verbiss, structuredClone(eintrag('sa-altstand-verbiss').wert));
+    P.schaele.wertverlustAnteil = eintrag(schwarzStand.fest).wert.wertverlustSchaele;
+  }
   for (const [block, werte] of Object.entries(ueberschreibungen)) {
     if (!P[block]) throw new Error(`Wildmodul: unbekannter Parameterblock ${block}`);
     Object.assign(P[block], werte);

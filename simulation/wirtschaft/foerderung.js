@@ -73,6 +73,11 @@ function programmstand(zahlen) {
   return zahlen.eintrag('sa-foerderung-programmstand-2026').wert;
 }
 
+/** Programme, die es gibt oder gab, die aber derzeit niemand beantragen kann: { schluessel: Grund } (KWM PLUS, NALAP). */
+export function nichtAnbietbar(zahlen) {
+  return { ...programmstand(zahlen).nicht_anbietbar };
+}
+
 /**
  * Prüft die allgemeinen Förderbedingungen der Richtlinie (Abschnitt Waldbau).
  * @param {object} k { anteile?: { art: Prozent }, flaeche?, kahlschlagOhneSchadereignis?, nachbesserungNachVerbiss?, einzelschutzKunststoff? }
@@ -126,6 +131,13 @@ export function pruefeBedingungen(zahlen, schluessel, k = {}) {
  * @returns {{ betrag, regel, kennungen, antragsstelle, antragspflicht: true, rechtsanspruch: false, frist, abgelehnt: string[], hinweise: string[] }}
  */
 export function foerderbetrag(zahlen, m) {
+  const gesperrt = nichtAnbietbar(zahlen)[m.programm ?? m.massnahme];
+  if (gesperrt) {
+    return {
+      massnahme: m.massnahme, gruppe: null, betrag: 0, moeglich: 0, kennungen: ['sa-foerderung-programmstand-2026'], antragsstelle: null,
+      antragspflicht: true, rechtsanspruch: false, frist: null, abgelehnt: [gesperrt], hinweise: [],
+    };
+  }
   const r = regel(m.massnahme, m.programm ?? 'frl');
   const kennungen = [r.kennung];
   const hinweise = [];

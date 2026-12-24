@@ -5150,7 +5150,17 @@
       "th-wegeneubau-spanne",
       "ve-weg-neubau-praxis"
      ],
-     "hinweis": "Untere Orientierung. Widerspruch 30 gegen 80 €/lfm bekannt (Nachrecherche 2.1)."
+     "hinweis": "Untergrenze: Mittel des Staatswalds 2013, kein Preis für Privatwald. Für Waldbesitzer gilt wegeneubau_kosten_privatwald_th. Widerspruch 30 gegen 80 €/lfm bekannt (Nachrecherche 2.1)."
+    },
+    {
+     "schluessel": "wegeneubau_kosten_privatwald_th",
+     "kennzahl": "th-wegeneubau-lkw-weg-kalkulation",
+     "guete": "C",
+     "alternativen": [
+      "th-wegeneubau-staatswald-2013",
+      "th-wegeneubau-maschinenweg-kalkulation"
+     ],
+     "hinweis": "LKW-Weg; grober Kalkulationsanhalt der Landesforstanstalt für Waldbesitzer, Seite undatiert, Umsatzsteuer und Breite nicht genannt. Wert 45 ist die Mitte der Spanne 35–55 €/lfm."
     },
     {
      "schluessel": "wegeinstandsetzung_kosten",
@@ -5756,8 +5766,11 @@
      "schluessel": "zuwachsrate_rotwild",
      "kennzahl": "jagd-zuwachsrate-rot-th",
      "guete": "B",
-     "alternativen": [],
-     "hinweis": ""
+     "alternativen": [
+      "wd-rot-zuwachs-nutzbar-th",
+      "nr3-rot-zuwachs-weiblich-sept"
+     ],
+     "hinweis": "Planungssatz der Jagdverordnung, kein Messwert. Gemessen sind rund 60 %; die Zuwachsfassung gemessen des Wildmoduls rechnet damit."
     },
     {
      "schluessel": "abschuss_rehwild_kitze_anteil",
@@ -5845,6 +5858,15 @@
       "bvei-wildbret-rot-eibenstock"
      ],
      "hinweis": "Sachsen."
+    },
+    {
+     "schluessel": "jagdgenossenschaft_reinertrag_th",
+     "kennzahl": "n3-jagd-reinertrag-th",
+     "guete": "B",
+     "alternativen": [
+      "dlt-jagdgenossenschaft-reinertrag-geschwenda-2025"
+     ],
+     "hinweis": "Was ein Grundeigentümer im Jahr je ha aus dem gemeinschaftlichen Jagdbezirk bekommt, wenn die Genossenschaft auszahlt: Reinertrag nach Abzug der Ausgaben, nicht der Pachtpreis. Median aus zehn Einzelwerten von sechs Genossenschaften 2023–2026; keine Zufallsauswahl."
     },
     {
      "schluessel": "jagdpacht_mindestgebot_gera_th",
@@ -6545,20 +6567,6 @@
      "guete": "B",
      "alternativen": [],
      "hinweis": "Am Original geprüft (2026-12-19): Zahl gefunden."
-    },
-    {
-     "schluessel": "kwm_plus_modul_a_bis_500ha",
-     "kennzahl": "bvei-kwmplus-modul-a-bis500",
-     "guete": "B",
-     "alternativen": [],
-     "hinweis": ""
-    },
-    {
-     "schluessel": "kwm_plus_bindung",
-     "kennzahl": "bvei-kwmplus-bindung-modul-a",
-     "guete": "B",
-     "alternativen": [],
-     "hinweis": ""
     },
     {
      "schluessel": "waldumwelt_hiebsruhe_th",

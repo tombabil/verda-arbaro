@@ -8,7 +8,7 @@ import { erzeugeZufall } from '../kern/index.js';
 import { erzeugeBetrieb, jahr } from './betrieb.js';
 import { betriebsgroessen } from './kennzahlen.js';
 
-export { erzeugeBetrieb, jahr, fuehreEingriffAus, fuehreEingriffAusVoll, schadholzPreisfaktor, REGELN, WINTERURSACHEN, wz, ableiten, aesungsindexAusOffenland, pflegeKostenkennung, regionsmeldungen, verjuengungAmOrt, schalteVerjuengungsraster, meldeRehbestandAn } from './betrieb.js';
+export { erzeugeBetrieb, jahr, fuehreEingriffAus, fuehreEingriffAusVoll, schadholzPreisfaktor, REGELN, WINTERURSACHEN, wz, ableiten, aesungsindexAusOffenland, nichtwaldflaechen, pflegeKostenkennung, regionsmeldungen, verjuengungAmOrt, schalteVerjuengungsraster, meldeRehbestandAn } from './betrieb.js';
 export {
   beginneJahr, hiebe, eingriff, winterwurf, sommerwurf, schaeden, aufarbeitung, fruehjahr, wachstum, abschluss, beendeJahr,
   vorschauRegion, ereignistermine, schadensphase, SCHADENSURSACHEN, URSACHENNAMEN,

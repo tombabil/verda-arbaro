@@ -184,8 +184,12 @@
  {
   "id": "sa-wegedichte-ersatz",
   "regel": "Ist die Weglänge eines Betriebs nicht angegeben, gilt die Wegedichte im sächsischen Privatwald (ve-weg-dichte-privatwald-sachsen).",
-  "begruendung": "Thüringer Wegedichte im Kleinprivatwald fehlt.",
-  "status": "spielannahme"
+  "begruendung": "Für den Thüringer Privatwald gibt es eine Zahl: 14 lfm/ha Wirtschaftswege der Klassen A und B (th-wegedichte-privat). Sie ist ein Bestand über alle Besitzgrößen und enthält Wege, die langfristig nicht nötig sind. Der sächsische Wert (8 lfm/ha) bleibt die Vorgabe, weil an der Weglänge nur der laufende Unterhalt hängt und ein kleiner Betrieb vor allem an Wegen anderer liegt. Mit dem Thüringer Wert stiege die Unterhaltungslast um drei Viertel. Wer die eigene Weglänge kennt, gibt sie an.",
+  "status": "spielannahme",
+  "belege": [
+   "ve-weg-dichte-privatwald-sachsen",
+   "th-wegedichte-privat"
+  ]
  },
  {
   "id": "sa-svlfg-ber-ueber-5ha",
@@ -353,7 +357,7 @@
  {
   "id": "sa-harvester-preisanpassung",
   "regel": "Die Harvester-/Forwarderkosten der Leistungstafel (Preisstand 2011, mit 20 % Unternehmergewinn) werden mit einem Faktor auf den Kostenstand 2023 gebracht. Untergrenze (Marktbeleg): Mitte der Verhältnisse des heutigen Dienstleistungssatzes eines Harvesters (wm-hf-dienstleistungssatz-harvester-2023) zum Satz 2011 (Maschinenkosten ve-hf-maschinenkosten-harvester + Lohnkosten des Harvesters wm-hf-lohnkosten-je-mas-2011), einmal mit, einmal ohne Unternehmergewinn (rund 1,00 und 1,20, Mitte 1,10; bis Stand 5 war das der Faktor selbst). Obergrenze: Kostenindex 2011 → 2023 bei gleicher Maschinenleistung, 1,32 (Feld wert.obergrenze_index_2011_2023). Gerechnet wird mit der Mitte beider Grenzen (rund 1,21). Derselbe Faktor gilt für den Forwarder.",
-  "begruendung": "Stand 6 (20.12.2026), nach dem Eintrag wissen/oekonomie/holzerntekosten-heute.md (Abschnitte Kurzfassung, Streitpunkte, Bedeutung für die Simulation): Für Harvester und Forwarder widersprechen sich die Belege. Ein Kostenindex mit konstanter Leistung (Lohn TV-Forst, Erzeugerpreise Maschinenbau, Kraftstoff) ergibt 2011 → 2023 rund 1,32; beobachtete Preise stiegen weniger: Der österreichische Verbandssatz 2023 (244 €/h) entspricht fast genau dem bayerischen Satz 2011 mit Gewinn, die Erntekosten des Thüringer Staatswalds 2014–2024 stiegen nur um 2 %, die österreichischer Großbetriebe um 19 %. Der Eintrag erklärt das mit gestiegener Maschinenleistung (nicht belegt) und empfiehlt den Faktor 1,10–1,32, Mitte 1,20 (Index als Obergrenze, Marktbelege als Untergrenze). Das Modul übernimmt diese Herleitung: Die Untergrenze rechnet es wie bisher aus den Kennzahlen (1,102), die Obergrenze 1,32 steht nur im Eintragstext (keine Kennzahl in wissen/zahlen/; der Index für die übrigen Verfahren liegt als hk-kostenindex-holzernte-* vor, für Harvester und Forwarder 2011 → 2023 nicht). Die Mitte (1,211) weicht von der gerundeten Angabe des Eintrags (1,20) um 0,9 % ab. Bis Stand 5 rechnete das Modul nur mit dem Marktbeleg (1,102); österreichischer Satz für Thüringen bleibt eine Übertragung. Ersetzen durch eine Kennzahl für den Index 2011 → 2023 der vollmechanisierten Ernte oder durch heutige deutsche Unternehmerpreise nach Stückmasse.",
+  "begruendung": "Stand 6 (20.12.2026), nach dem Eintrag wissen/oekonomie/holzerntekosten-heute.md (Abschnitte Kurzfassung, Streitpunkte, Bedeutung für die Simulation): Für Harvester und Forwarder widersprechen sich die Belege. Ein Kostenindex mit konstanter Leistung (Lohn TV-Forst, Erzeugerpreise Maschinenbau, Kraftstoff) ergibt 2011 → 2023 rund 1,32; beobachtete Preise stiegen weniger: Der österreichische Verbandssatz 2023 (244 €/h) entspricht fast genau dem bayerischen Satz 2011 mit Gewinn, die Erntekosten des Thüringer Staatswalds 2014–2024 stiegen nur um 2 %, die österreichischer Großbetriebe um 19 %. Der Eintrag erklärt das mit gestiegener Maschinenleistung (nicht belegt) und empfiehlt den Faktor 1,10–1,32, Mitte 1,20 (Index als Obergrenze, Marktbelege als Untergrenze). Das Modul übernimmt diese Herleitung: Die Untergrenze rechnet es wie bisher aus den Kennzahlen (1,102), die Obergrenze 1,32 steht nur im Eintragstext (keine Kennzahl in wissen/zahlen/; der Index für die übrigen Verfahren liegt als hk-kostenindex-holzernte-* vor, für Harvester und Forwarder 2011 → 2023 nicht). Die Mitte (1,211) weicht von der gerundeten Angabe des Eintrags (1,20) um 0,9 % ab. Bis Stand 5 rechnete das Modul nur mit dem Marktbeleg (1,102); österreichischer Satz für Thüringen bleibt eine Übertragung. Ersetzen durch eine Kennzahl für den Index 2011 → 2023 der vollmechanisierten Ernte oder durch heutige deutsche Unternehmerpreise nach Stückmasse. Für schwaches Holz liegen heutige Unternehmerpreise inzwischen vor; dort begrenzt sa-harvester-schwachholz die Tafel.",
   "status": "spielannahme",
   "belege": [
    "wm-hf-dienstleistungssatz-harvester-2023",
@@ -421,7 +425,7 @@
  {
   "id": "sa-harvester-untergrenze",
   "regel": "Harvesterkosten je Fm sinken im Bereich der Leistungstafel nicht unter den Satz, der darüber für das kombinierte Starkholzverfahren gilt (erntekosten-fva-koenigsbronner-harvester auf Kostenstand 2023, 20,4 €/Fm). Spanne: unten die Tafel ohne diese Grenze, oben Maschinenzeiten nach sa-maschinenleistung × Systemkosten 2011 × Unternehmergewinn × Preisanpassung.",
-  "begruendung": "Die Tafel fällt bis 1,2 Vfm auf 13 €/Fm, weil ihre Leistungen im Starkholz zu hoch sind (sa-maschinenleistung). Die Ansätze der Niedersächsischen Landesforsten von 2026 fallen ab 20 cm BHD kaum noch: Fichte 19,9 €/Fm bei 30 cm, 21,8 bei 40 und 23,1 bei 50 cm, einschließlich Rücken (nh-erntekosten-nds-fichte-*). Die Grenze trifft diese Werte auf 12 %, bei 30 cm auf 3 %, und beseitigt den Sprung an der Tafelgrenze. Zeiten × Sätze allein ergäben rund 30 €/Fm; das übernimmt das Modul nicht, weil Maschinensätze von 2011 und Zeiten um 2000 mit heutigen Kosten nicht zusammenpassen. Schwaches Holz bleibt bei der Tafel, obwohl Niedersachsen bei 20 cm nur 23,1 €/Fm ansetzt: Der einzige Thüringer Messfall (Jungdurchforstung, 0,23 Efm je Baum) kam schon ohne Rücken und Gewinn auf 29 €/Efm.",
+  "begruendung": "Die Tafel fällt bis 1,2 Vfm auf 13 €/Fm, weil ihre Leistungen im Starkholz zu hoch sind (sa-maschinenleistung). Die Ansätze der Niedersächsischen Landesforsten von 2026 fallen ab 20 cm BHD kaum noch: Fichte 19,9 €/Fm bei 30 cm, 21,8 bei 40 und 23,1 bei 50 cm, einschließlich Rücken (nh-erntekosten-nds-fichte-*). Die Grenze trifft diese Werte auf 12 %, bei 30 cm auf 3 %, und beseitigt den Sprung an der Tafelgrenze. Zeiten × Sätze allein ergäben rund 30 €/Fm; das übernimmt das Modul nicht, weil Maschinensätze von 2011 und Zeiten um 2000 mit heutigen Kosten nicht zusammenpassen. Für schwaches Holz gilt seit dem 24.12.2026 sa-harvester-schwachholz statt der Tafel.",
   "status": "spielannahme",
   "ersetzen_durch": "Unternehmerpreise nach Stückmasse aus Thüringen.",
   "kennungen": [
@@ -431,6 +435,30 @@
    "nh-erntekosten-nds-fichte-bhd-40",
    "nh-erntekosten-nds-fichte-bhd-50",
    "sa-maschinenleistung"
+  ]
+ },
+ {
+  "id": "sa-harvester-schwachholz",
+  "wert": {
+   "satz": 28,
+   "spanne": [
+    19,
+    40
+   ],
+   "stueckmasse_bhd_10": 0.03,
+   "stueckmasse_bhd_20": 0.24
+  },
+  "einheit": "€/Fm (satz, spanne); Vfm (stueckmasse)",
+  "regel": "Harvester mit Forwarder kosten in schwachem Holz höchstens den Unternehmerpreis: 28 €/Fm (19–40) ab 0,24 Vfm je Baum. Darunter steigt der Satz mit der Stückmasse wie die niedersächsischen Ansätze zwischen 10 und 20 cm BHD (nh-erntekosten-nds-fichte-bhd-10 ÷ -bhd-20, log-log): rund 35 €/Fm bei 17 cm, knapp 80 bei 10 cm, nie über dem motormanuellen Schwachholzsatz. Ab rund 0,43 Vfm ist die Leistungstafel billiger und gilt wieder.",
+  "begruendung": "Die Tafel ergab bei 20 cm 43 €/Fm. Vergaben für Harvester und Forwarder in Jungdurchforstung und Pflege liegen 2024–2026 bei 18,7 bis 22,2 €/fm (n3-unternehmerpreis-schwachholz-hf), Niedersachsen setzt bei 20 cm 23,1 €/Fm an, Schwachholz auf weichem Boden kostet 34 bis 40 (n3-unternehmerpreis-schwachholz-weichboden). Die Vergaben sind große Lose aus dem Staatswald anderer Länder und nennen keinen BHD. Der einzige Thüringer Messfall (0,23 Efm je Baum) kam ohne Rücken und Gewinn schon auf 29 €/Efm. Deshalb rechnet das Modul nicht mit 20, sondern mit 28, rund 40 % darüber. Ein Zuschlag für kleine Hiebe im Privatwald ist nicht belegt; die 28 ist eine Setzung zwischen beiden Gruppen. Unter 20 cm wäre ein fester Satz zu niedrig, weil die Vergaben kein so schwaches Holz ausweisen. Die Stückmassen sind die einer Fichte von 10 und 20 cm BHD im Waldwachstumsmodul.",
+  "status": "spielannahme",
+  "ersetzen_durch": "Unternehmerpreise nach Stückmasse aus dem Thüringer Privatwald.",
+  "kennungen": [
+   "n3-unternehmerpreis-schwachholz-hf",
+   "n3-unternehmerpreis-schwachholz-weichboden",
+   "n3-unternehmerpreis-hf-spanne",
+   "nh-erntekosten-nds-fichte-bhd-10",
+   "nh-erntekosten-nds-fichte-bhd-20"
   ]
  },
  {
@@ -612,7 +640,7 @@
  },
  {
   "id": "sa-foerderung-programmstand-2026",
-  "regel": "Programmstand der Förderung, soweit die Wissensbasis ihn nur im Text belegt: Waldumweltmaßnahmen nehmen ab wum_keine_erstantraege_ab keine Erstanträge an (laufende Verpflichtungen werden weiter ausgezahlt; Auszahlungsantrag mit dem Sammelantrag, Auszahlung im Dezember). Landesprogramm Extremwetter: nur Wiederbewaldung nach Kalamität, Waldbesitz bis lp_besitz_max_ha, gültig bis Ende lp_gueltig_bis, Fichte höchstens lp_fichte_max_prozent, Einzelschutz ab 1,80 m lp_einzelschutz_ab_180_eur je Stück, keine Antragsfristen, keine Doppelförderung mit der Richtlinie 2025. Richtlinie 2025: Antragsstichtage für A, D und E in den Jahren frl_stichtage_aufgehoben_jahre aufgehoben.",
+  "regel": "Programmstand der Förderung, soweit die Wissensbasis ihn nur im Text belegt: Waldumweltmaßnahmen nehmen ab wum_keine_erstantraege_ab keine Erstanträge an (laufende Verpflichtungen werden weiter ausgezahlt; Auszahlungsantrag mit dem Sammelantrag, Auszahlung im Dezember). Landesprogramm Extremwetter: nur Wiederbewaldung nach Kalamität, Waldbesitz bis lp_besitz_max_ha, gültig bis Ende lp_gueltig_bis, Fichte höchstens lp_fichte_max_prozent, Einzelschutz ab 1,80 m lp_einzelschutz_ab_180_eur je Stück, keine Antragsfristen, keine Doppelförderung mit der Richtlinie 2025. Richtlinie 2025: Antragsstichtage für A, D und E in den Jahren frl_stichtage_aufgehoben_jahre aufgehoben. Nicht anbietbar (nicht_anbietbar): KWM PLUS und NALAP; foerderbetrag() lehnt sie mit dem hinterlegten Grund ab.",
   "wert": {
    "wum_keine_erstantraege_ab": 2026,
    "lp_besitz_max_ha": 20,
@@ -626,9 +654,13 @@
     "A",
     "D",
     "E"
-   ]
+   ],
+   "nicht_anbietbar": {
+    "kwm_plus": "Bundesprogramm KWM PLUS: Antragstellung bisher nicht möglich",
+    "nalap": "Thüringer Richtlinie Natur- und Landschaftspflege (NALAP): am 31.05.2026 ausgelaufen, keine Nachfolge bekannt"
+   }
   },
-  "begruendung": "Stand 7 (22.12.2026). Werte aus den Einträgen oekonomie/foerderung-thueringen-und-bund.md (Landesprogramm Nr. 3.3, Nr. 11, Anlage 1; Offene Fragen: keine WUM-Erstanträge seit 2026) und betrieb/jahreslauf-arbeiten-und-fristen.md (Fristen der Verwaltung), Quellen tmil-2024-landesprogramm-extremwetter, thueringenforst-2026-forstfoerderung, tmil-2024-richtlinie-waldumweltmassnahmen. Für diese Größen gibt es keine Kennzahl; die Fördersätze des Landesprogramms stehen als Kennzahlen foerderung-th-lp-* bereit, nur der Satz für Einzelschutz ab 1,80 m fehlt dort. Ob das Landesprogramm 2025–2026 noch Mittel hatte, ist nicht belegt; das Spiel entscheidet über die Bewilligung. Die Aussage „seit 2026 keine Erstanträge für Waldumweltmaßnahmen“ stützt sich auf eine Quelle (Förderseite der Landesforstanstalt, Stand 2026) und ist in der Wissensbasis noch nicht gegengeprüft; mit wum_keine_erstantraege_ab = null gilt wieder die Richtlinie ohne diese Sperre.",
+  "begruendung": "Stand 7 (22.12.2026). Werte aus den Einträgen oekonomie/foerderung-thueringen-und-bund.md (Landesprogramm Nr. 3.3, Nr. 11, Anlage 1; Offene Fragen: keine WUM-Erstanträge seit 2026) und betrieb/jahreslauf-arbeiten-und-fristen.md (Fristen der Verwaltung), Quellen tmil-2024-landesprogramm-extremwetter, thueringenforst-2026-forstfoerderung, tmil-2024-richtlinie-waldumweltmassnahmen. Für diese Größen gibt es keine Kennzahl; die Fördersätze des Landesprogramms stehen als Kennzahlen foerderung-th-lp-* bereit, nur der Satz für Einzelschutz ab 1,80 m fehlt dort. Der Landeshaushalt setzt für das Landesprogramm 2026 und 2027 je 4,0 Mio. € an (n3b-foe-ansatz-landesprogramm-extremwetter-2027); ob ein Antrag davon noch etwas bekommt, ist nicht belegt; das Spiel entscheidet über die Bewilligung. Die Aussage „seit 2026 keine Erstanträge für Waldumweltmaßnahmen“ stützt sich auf eine Quelle (Förderseite der Landesforstanstalt, Stand 2026) und ist in der Wissensbasis noch nicht gegengeprüft; mit wum_keine_erstantraege_ab = null gilt wieder die Richtlinie ohne diese Sperre. Stand 24.12.2026: Die Richtlinie KWM PLUS von 2024 wird nicht umgesetzt, eine Neufassung ist angekündigt (fnr-2026-kwm-plus-hinweis). Die NALAP-Richtlinie galt bis 31.05.2026 (tmuen-2023-nalap-richtlinie, Nr. 8); der Haushalt führt den Titel weiter (n3b-foe-ansatz-nalap-2027), eine neue Richtlinie ist nicht gefunden.",
   "status": "spielannahme",
   "belege": [
    "foerderung-th-lp-pflanzung",
@@ -636,7 +668,10 @@
    "foerderung-th-lp-bagatellgrenze",
    "bvei-wum-th-bindung",
    "kal-frist-foerderung-frl-forst-1",
-   "kal-frist-foerderung-wum-auszahlungsantrag"
+   "kal-frist-foerderung-wum-auszahlungsantrag",
+   "bvei-kwmplus-modul-a-bis500",
+   "n3b-foe-ansatz-nalap-2027",
+   "n3b-foe-ansatz-landesprogramm-extremwetter-2027"
   ]
  },
  {
@@ -841,7 +876,7 @@
    "emz_je_ha_und_zahl": 100,
    "gruenlandzahl": 40
   },
-  "regel": "Grundsteuer A für Flächen, die kein Wald sind (Eingabe nichtwald: [{ art, flaeche, zahl? }]): Bewertungsfaktor × Kapitalisierungsfaktor × Messzahl × Hebesatz wie beim Wald. Faktor je ha: gruenland und acker = nhb-grst-landw-grundbetrag + nhb-grst-landw-je-emz × 100 × Grünland- oder Ackerzahl; geringstland, unland, wasser nach nhb-grst-*. Ohne Angabe der Zahl Grünlandzahl 40.",
+  "regel": "Grundsteuer A für Flächen, die kein Wald sind (Eingabe nichtwald: [{ art, flaeche, zahl? }]): Bewertungsfaktor × Kapitalisierungsfaktor × Messzahl × Hebesatz wie beim Wald. Faktor je ha: gruenland und acker = nhb-grst-landw-grundbetrag + nhb-grst-landw-je-emz × 100 × Grünland- oder Ackerzahl; geringstland, unland, wasser nach nhb-grst-*; forst (unbestockte Forstfläche wie Waldweg oder Waldwiese) wie der Wald im Wuchsgebiet. Ohne Angabe der Zahl Grünlandzahl 40.",
   "begruendung": "Die Faktoren sind belegt (Bewertungsgesetz, Anlagen 27 und 31). Annahme ist nur die Vorgabe 40, dieselbe Zahl wie im Rechenbeispiel der Wissensbasis (nhb-grst-gruenland-je-ha-gz40, 14,64 €/ha); die Ertragsmesszahl ist Zahl × Fläche in Ar, also 100 je ha und Punkt. Welcher Nutzung eine Lichtung oder Blöße zugeordnet wird, entscheidet das Kataster; das Modul rechnet nur, was angegeben ist.",
   "status": "spielannahme",
   "kennungen": [

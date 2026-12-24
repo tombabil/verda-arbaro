@@ -498,7 +498,7 @@
     "groesse": "Streifgebiet Reh im Sommer (KDE 95 %), Mittel",
     "wert": 351,
     "spanne": [
-      137,
+      351,
       432
     ],
     "einheit": "ha",
@@ -507,7 +507,7 @@
     "quelle": "heurich-2010-reh-nlp-bayerischer-wald",
     "fundstelle": "S. 18",
     "status": "schaetzung",
-    "anmerkung": "Spanne: Kerngebiet 137 ha bis Mittel der Geißen 432 ha; die drei Mittelwerte der Quelle passen rechnerisch nicht zusammen. Bei geringer Dichte; in dichteren Beständen vermutlich kleiner (nicht belegt)."
+    "anmerkung": "Berichtigt am 24.12.2026: Spanne vom Gesamtmittel bis zum Mittel der Geißen (Böcke 399 ha). Vorher begann sie bei 137 ha; das ist das mittlere Kerngebiet, kein Streifgebiet. Die drei Mittelwerte der Quelle passen rechnerisch nicht zusammen. Bei geringer Dichte; in dichteren Beständen vermutlich kleiner (nicht belegt)."
   },
   {
     "id": "wi-streifgebiet-rothirsch-jahr",

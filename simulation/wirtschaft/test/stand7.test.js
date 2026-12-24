@@ -85,7 +85,7 @@ function mitStockverkauf(anteil, nurDurchforstung = false) {
   return { ...p, jahr: { ...p.jahr, hiebe } };
 }
 
-test('Betriebsebene mit Stockverkauf (45,1 % wie TBN gemischt): Reinertrag I kaum verändert, bleibt unter 50–130 €/ha (bekannte Abweichung)', opt, (t) => {
+test('Betriebsebene mit Stockverkauf (45,1 % wie TBN gemischt): Reinertrag I höchstens 8 €/ha niedriger, bleibt unter 50–130 €/ha (bekannte Abweichung)', opt, (t) => {
   const anteil = z.wert('wm-tbn-pw-gemischt-stockverkauf-2024') / 100;
   const ohne = auswertung(z, pruefbetrieb());
   const m = auswertung(z, mitStockverkauf(anteil));
@@ -101,10 +101,13 @@ test('Betriebsebene mit Stockverkauf (45,1 % wie TBN gemischt): Reinertrag I kau
   );
   // 23.12.2026: starkes Laubholz selbst zu ernten ist billiger geworden (sa-motormanuell-zeitkosten); der Stockverkauf
   // liegt jetzt 2 €/ha unter der eigenen Aufarbeitung (vorher 0,4 darüber). Grenze deshalb −3 statt −1.
-  assert.ok(m.reinertrag >= ohne.reinertrag - 3, 'Stockverkauf verschlechtert den Reinertrag des Prüfbetriebs nicht nennenswert');
+  // 24.12.2026: Eigene Ernte ist im schwachen Holz um 10,8 €/ha billiger (sa-harvester-schwachholz). Der verkaufte Anteil
+  // (45,1 %) hat davon nichts, der Abstand wächst um 4,9 €/ha; Grenze deshalb −8 statt −3.
+  assert.ok(m.reinertrag >= ohne.reinertrag - 8, 'Stockverkauf verschlechtert den Reinertrag des Prüfbetriebs nicht nennenswert');
   assert.ok(Math.abs(m.verkauf - ohne.verkauf) < 1e-6 * ohne.verkauf, 'gleiche Menge');
   // Stand 10: Band um +10,5 €/ha verschoben (SVLFG nach Satzungsformel, −10,51 €/ha Fixkosten bei 250 ha); bis Stand 9 [12, 20].
-  bekannteAbweichung(m.reinertrag, [50, 130], [22, 31], 'Reinertrag I Prüfbetrieb mit Stockverkauf gegen Spanne der Wissensbasis');
+  // 24.12.2026: Band um 0,549 × 10,8 = +5,9 €/ha verschoben (billigere Ernte des selbst aufgearbeiteten Anteils); bis dahin [22, 31].
+  bekannteAbweichung(m.reinertrag, [50, 130], [28, 37], 'Reinertrag I Prüfbetrieb mit Stockverkauf gegen Spanne der Wissensbasis');
   assert.ok(Math.abs(m.reinertrag - tbn1) <= 0.1 * ertrag, `Reinertrag ${m.reinertrag.toFixed(0)} gegen TBN ${tbn1} ± ${(0.1 * ertrag).toFixed(0)}`);
 });
 

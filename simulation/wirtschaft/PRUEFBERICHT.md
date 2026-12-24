@@ -1,5 +1,47 @@
 # Prüfbericht Wirtschaftsmodul
 
+## Schwaches Nadelholz, Wegeneubau, Förderstand (24.12.2026)
+
+**Harvester im schwachen Holz.** Bis rund 0,43 Vfm je Baum gilt jetzt höchstens der Unternehmerpreis (`sa-harvester-schwachholz`).
+
+| Fichte, BHD | alt €/Fm (Spanne) | neu €/Fm (Spanne) | Niedersachsen 2026 |
+|---|---|---|---|
+| 10 cm | 83,6 (79,8–88,6) | 78,9 (53,6–88,6) | 61,6 |
+| 14 cm | 83,6 (79,8–88,6) | 46,2 (31,3–65,9) | – |
+| 17 cm | 61,0 (55,5–66,5) | 34,9 (23,7–49,9) | – |
+| 20 cm | 43,5 (39,6–48,7) | 28,0 (19,0–40,0) | 23,1 |
+| 25 cm | 27,8 (25,3–35,6) | unverändert | – |
+| ab 30 cm | 20,4 | unverändert | 19,9 |
+
+| Reinertrag I, €/ha | alt | neu | Testbetriebsnetz |
+|---|---|---|---|
+| Prüfbetrieb 250 ha | 28 | 39 | 55 |
+| 200–500 ha | 220 | 245 | 266 |
+| 500–1.000 ha | 82 | 98 | 51 |
+| ab 1.000 ha | 67 | 83 | 74 |
+
+- Die beiden kleineren Vergleiche rücken näher an das Testbetriebsnetz, der Betrieb von 500 bis 1.000 ha rückt weiter weg.
+- Beim Erlös nach Erntekosten verbessert sich Kiefer (32,89 → 38,07 €/Fm, Soll 35,40 ± 6,1), Fichte wechselt die Seite (47,15 → 50,16, Soll 49,20 ± 6,9).
+- 28 €/Fm ist gesetzt: über den Vergaben anderer Länder (18,7–22,2), unter dem Weichbodenpreis (34–40). Der Thüringer Messfall
+  mit 29 €/Efm ohne Rücken und Gewinn spricht für mehr, nicht für weniger.
+- Oberhalb von rund 0,43 Vfm springt die untere Grenze der Spanne von 19 auf 26 €/Fm, weil dort wieder die Tafel gilt.
+
+**Geänderte Prüfgrenzen.** Alle drei folgen aus den um 10,8 €/ha niedrigeren Erntekosten des Prüfbetriebs (135 → 124 €/ha) und sind nach dem Lauf gesetzt:
+
+| Prüfung | alt | neu | Grund |
+|---|---|---|---|
+| Reinertrag I Prüfbetrieb, bekannte Abweichung | 17–34 | 28–45 | um 10,8 verschoben, gleich breit |
+| Reinertrag I mit Stockverkauf, bekannte Abweichung | 22–31 | 28–37 | um 5,9 verschoben (selbst geernteter Anteil 54,9 %) |
+| Stockverkauf gegen eigene Aufarbeitung | höchstens 3 €/ha schlechter | höchstens 8 | gemessen 6,0; der Käufer im Stockverkauf bekommt weiter 40 % Abschlag, die eigene Ernte ist billiger |
+
+Zwei weitere Prüfungen fragen das Verfahren „motormanuell-schwachholz“ jetzt bei 0,02 statt 0,08 und 0,05 Vfm ab, weil erst dort der Handsatz billiger ist.
+
+**Wegeneubau.** 30 → 45 €/lfm (Spanne 30–55). 45 ist die Mitte des Kalkulationsanhalts der Landesforstanstalt für Waldbesitzer; der alte Wert war ein Mittel des Staatswalds von 2013 und bleibt Untergrenze.
+
+**Förderung.** KWM PLUS und NALAP lehnt `foerderbetrag()` ab. Der Programmstand des Landesprogramms (bis Ende 2027) war schon richtig; neu ist der Haushaltsansatz von 4,0 Mio. € je Jahr.
+
+`node --test simulation/wirtschaft/test/*.test.js`: 110 Prüfungen, 110 bestanden (neu `stand12.test.js`, 4).
+
 ## Volumenfunktion der NW-FVA im Kern (23.12.2026)
 
 Der Kern rechnet das Derbholz jetzt mit den Gleichungen der NW-FVA (`../kern/PRUEFBERICHT.md`, Abschnitt 24). Die eigene

@@ -362,7 +362,7 @@ Befunde:
 | Fuchs: Einzelrevier 100 ha | Wirkung nahe null (Schwarzwald) | 20 % der Entnahme wirksam, Rest ausgeglichen | Test, Spielannahme |
 | Fuchs: Untergrenze | nie unter 0,25–0,32 K | 0,28 K wird gehalten | Test |
 | Fuchs: Entnahme zum Halten der Dichte | Frankreich: rund 25 % des Frühjahrsbestands (nur Jul–Jan) | Logistik bei N = 1,8, K = 2,5: 0,28 je 100 ha = 16 % | **Abweichung**: Das Modell gleicht weniger aus als in Frankreich |
-| Dachs: nachhaltige Strecke | Thüringer Strecke 0,16 je 100 ha Landesfläche | höchstens r·K/4 = 0,09 | **Befund**: r = 0,3 und K = 1,2 aus dem Eintrag tragen die Strecke nicht; eine Revierstrecke über 0,09 je 100 ha löscht den Dachs aus |
+| Dachs: nachhaltige Strecke | Thüringer Strecke 0,16 je 100 ha Landesfläche | höchstens r·K/4 = 0,09 | **Befund**: r = 0,3 und K = 1,2 aus dem Eintrag tragen die Strecke nicht; behoben am 24.12.2026 (Abschnitt 22) |
 | Waschbär: Zuwachs unter K | 20 %/Jahr (Müritz) | 1,200 | Test |
 | Waschbär: flächige Jagd | „kaum“ (Spielannahme der Einträge) | 300 ha: 8 % der Entnahme wirksam | Spielannahme; mit dem Streifgebiet etablierter Rüden (583 ha) stirbt der Bestand bei Thüringer Streckenniveau aus |
 | Nestverlust bei a = 1 | Formel des Eintrags | gleich | Test |
@@ -779,3 +779,21 @@ Vorgabe bleibt die Verordnungsfassung. Sie trifft Rotwild und Ziegelroda besser,
 Neu: Prüfsumme der Vorgabe (Stand vor dem Einbau), Stückbilanz und gleiche Strecke je Stufe, belegte Bereiche, Regler und falsche Eingaben, Streckenrückrechnung, Kitzüberleben. Die Streckenrückrechnung teilt in der zweiten Fassung durch den nutzbaren Zuwachs, sonst käme beim Schwarzwild weniger als die Hälfte des Bestands heraus.
 
 `node --test simulation/wild/test/*.test.js`: 133 Prüfungen, 133 bestanden (neu 6).
+
+## 22. Schälschaden, Dachs, Reh-Streifgebiet (24.12.2026)
+
+| Größe | alt | neu | Grundlage |
+|---|---|---|---|
+| Wertverlust je geschältem Baum | 25 % | 15 % (11–24) | `nr3-sc-wertverlust-fichte-je-geschaeltem-baum`: eigene Rechnung aus zwei Untersuchungen an Fichte. Die 25 % waren ein Zitat aus zweiter Hand über ganze Bestände |
+| Dachs, Geburten | 30 % (Annahme) | 35 % (30–40) | `nr3-dachs-zuwachs-hakel`, gemessen |
+| Dachs, Bestand ohne Jagd | 1,2 je 100 ha | 1,52 je 100 ha | abgeleitet, `sa-nw-dachs-gleichgewicht` |
+| Dachs, nachhaltig höchstens | 0,09 je 100 ha und Jahr | 0,133 | Folge |
+| Reh-Streifgebiet im Waldgebiet, Spanne | 137–432 ha | 351–432 ha | 137 ha ist das Kerngebiet; die Rechnung nutzt nur den Mittelwert 351 ha |
+
+**Dachs.** Die Thüringer Jagdstrecke ohne Fallwild (2.625 Stück × 0,72 auf 1.434.169 ha = 0,132 je 100 ha) hält den Startbestand von 0,84 jetzt genau. Das ist gesetzt, keine Bestätigung. Unabhängig ist nur der Vergleich mit den Dichten auf dem Kontinent (0,16–1,52 je 100 ha): Der Bestand ohne Jagd liegt am oberen Rand. Die Reserve ist klein. Eine Strecke von 0,16 je 100 ha senkt den Bestand in zehn Jahren um mehr als ein Viertel, dauerhaft löscht sie ihn aus; Zuwanderung aus der Umgebung fehlt im Modell.
+
+**Rotwild.** Die Vorgabe bleibt bei 75 % der Weibchen. Das ist der Satz der Jagdverordnung, kein Messwert und kein Fehler. Gemessene Werte liegen bei 60 % (`wd-rot-zuwachs-nutzbar-th`, `nr3-rot-zuwachs-weiblich-sept`); die Zuwachsfassung `'gemessen'` rechnet damit.
+
+**Prüfsummen.** Die Vorgabe hat eine neue Prüfsumme, weil die Schälangabe im Ergebnis steht. Mit dem alten Wertverlust ergibt sich die alte; Bestand, Strecke und Verbiss sind also unverändert. Die älteren Stände `'2013'` und `'2024-alt'` behalten 25 % und rechnen bitgleich.
+
+`node --test simulation/wild/test/*.test.js`: 133 Prüfungen, 133 bestanden.

@@ -149,7 +149,7 @@ Industrieholz Fichte ×0,48, Buche B ×0,84). Wer den Schadholz-Preisfaktor des 
 
 | Verfahren | Satz (Spanne) | Kennung |
 |---|---|---|
-| harvester | Kosten(Stückvolumen) × 1,2 × Preisanpassung (1,21; 1,10–1,32), log-log zwischen 0,13 und 1,2 Fm und darunter fortgesetzt; höchstens motormanuelles Schwachholz (83,60 €/Fm); mindestens und über 1,2 Fm immer kombiniertes Verfahren (20,44 €/Fm); Spanne oben: Maschinenzeiten der Erhebungen × Sätze (rund 30 €/Fm im Starkholz) | `wm-hf-gesamtkosten-sv-*`, `ve-hf-unternehmerzuschlag`, `sa-harvester-preisanpassung`, `sa-harvester-geltungsbereich`, `sa-harvester-untergrenze`, `sa-maschinenleistung`, `hk-kostenindex-holzernte-motormanuell-2004-2023`, `hk-kostenindex-holzernte-koenigsbronner-2007-2023` |
+| harvester | Kosten(Stückvolumen) × 1,2 × Preisanpassung (1,21; 1,10–1,32), log-log zwischen 0,13 und 1,2 Fm; schwaches Holz höchstens der Unternehmerpreis: 28 €/Fm (19–40) von 0,24 bis rund 0,43 Vfm, darunter steigend (35 €/Fm bei 17 cm, knapp 80 bei 10 cm), nie über motormanuellem Schwachholz (83,60 €/Fm); mindestens und über 1,2 Fm immer kombiniertes Verfahren (20,44 €/Fm); Spanne oben: Maschinenzeiten der Erhebungen × Sätze (rund 30 €/Fm im Starkholz) | `wm-hf-gesamtkosten-sv-*`, `ve-hf-unternehmerzuschlag`, `sa-harvester-preisanpassung`, `sa-harvester-geltungsbereich`, `sa-harvester-schwachholz`, `sa-harvester-untergrenze`, `sa-maschinenleistung`, `hk-kostenindex-holzernte-motormanuell-2004-2023`, `hk-kostenindex-holzernte-koenigsbronner-2007-2023` |
 | motormanuell | 31,92 €/Fm Nadel, 30,40 €/Fm Laub, unter BHD 20 cm 83,60 €/Fm (FVA 21 / 20 / 55 €/Fm, Kostenstand 2004, × 1,52; Spanne × 1,45–1,61); ab BHD 20 cm höchstens Arbeitszeit × 39 €/h + Rücken: Laubholz ab rund 1,4 Vfm (BHD 37 cm) 23,57 €/Fm, Nadelholz 31,0 €/Fm; am Hang gilt der Hangsatz | `erntekosten-fva-motormanuell-*`, `sa-motormanuell-zeitkosten`, `nh-motormanuell-h-je-efm-*`, `hk-kostenindex-holzernte-motormanuell-2004-2023`, `sa-motormanuell-schwachholz-bhd` |
 | seilkran | 45,87 €/Efm (43,7–52,0) | `pk-erntekosten-th-seilkran-gebirgsharvester-2023-mittel` (Thüringen 2023) |
 | gebirgsharvester | Mitte von 20,95–30,12 €/Efm (Kostenstand 2025) | `pk-erntekosten-th-gebirgsharvester-2025` |
@@ -193,7 +193,7 @@ die Umrechnung auf 2023 gibt es im Modul nicht.
 |---|---|---|---|
 | Holzpreise (Erlöse) | Mittel 2022–2024 (Preisjahr-Kennung 2024) | nicht umgerechnet; Mitte des Zeitraums 2023 | `holzpreis-st-*-2022-2024`, `wm-holzverkauf-st-*` |
 | Marktzustand (nur auf Verlangen) | Index ÷ Mittel 2022–2024 | relativ, kein Kostenstand | `holzpreisindex-*`, `pk-holzpreisindex-*` |
-| Harvester/Forwarder | 2011 | auf 2023 (Preisanpassung 1,21) | `wm-hf-gesamtkosten-sv-*`, `sa-harvester-preisanpassung` |
+| Harvester/Forwarder | 2011; schwaches Holz 2024–2026 | auf 2023 (Preisanpassung 1,21); schwaches Holz nicht umgerechnet | `wm-hf-gesamtkosten-sv-*`, `sa-harvester-preisanpassung`, `sa-harvester-schwachholz` |
 | motormanuell, Schwachholz, Königsbronner, Hangzuschläge | 2004 / 2007 / 2008 / 2012 / 2016 | auf 2023 (Kostenindex je Verfahren) | `erntekosten-fva-*`, `ve-fva-kosten-hangvollernter`, `hk-kostenindex-holzernte-*` |
 | Seilkran | 2023 | 2023 | `pk-erntekosten-th-seilkran-gebirgsharvester-2023-mittel` |
 | Gebirgsharvester | 2025 | **2025, offen**: kein Index 2023 → 2025 als Kennzahl (Anmerkung der Mittelblock-Kennzahl: rund +4 %) | `pk-erntekosten-th-gebirgsharvester-2025` |
@@ -207,7 +207,7 @@ die Umrechnung auf 2023 gibt es im Modul nicht.
 | Hordengatter | 2021 (Schätzung) | nicht umgerechnet | `vb-sm-hordengatter-*`, `sa-hordengatter-kosten` |
 | Stockpreis | 2024 (TBN) | Verhältnis zum Erlös bei eigener Aufarbeitung (dessen Preisstand) | `nl-tbn-pw-stockpreis-verhaeltnis-2024`, `nl-tbn-pw-erloes-selbstwerber-2024`, `sa-stockverkauf` |
 | Kulturpflege; Jungbestandspflege | 2025; Zeitbedarf 2015 × Eigenlohn 2024 | nicht umgerechnet | `pk-kulturpflege-th-unternehmer-2025`, `ve-jp-zeitbedarf`, `kpw-by-eigenlohn-satz` |
-| Wege: Unterhalt, Instandsetzung, Neubau | 2022, 2021, 2013 | nicht umgerechnet | `ve-weg-pflege-regelmaessig`, `th-wege-instandsetzung-2021`, `th-wegeneubau-staatswald-2013` |
+| Wege: Unterhalt, Instandsetzung, Neubau | 2022, 2021, undatiert (Abruf 2026) | nicht umgerechnet | `ve-weg-pflege-regelmaessig`, `th-wege-instandsetzung-2021`, `th-wegeneubau-lkw-weg-kalkulation` |
 | Fixkosten: Grundsteuer, SVLFG | 2025 (Rechtsstand) | Satz des Jahres | `rn-kosten-grundsteuer-*`, `alltag-svlfg-*` |
 | Fixkosten: Betreuung, FBG, Verband | 2014, 2006, 2023 | nicht umgerechnet | `alltag-befoersterung-*`, `rn-kosten-fbg-*`, `rn-kosten-wbv-th-*` |
 | Fixkosten: Versicherung, Zertifizierung | 2024 / 2027, 2026 | Satz des Jahres | `rn-kosten-haftpflicht-*`, `rn-kosten-waldbrand-*`, `rn-kosten-vsdw-*`, `rn-kosten-pefc-*`, `rn-kosten-fsc-gruppe` |
@@ -231,7 +231,7 @@ die Umrechnung auf 2023 gibt es im Modul nicht.
 | kulturpflege | ha × Mitte 762–940 € | `pk-kulturpflege-th-unternehmer-2025` |
 | jungbestandspflege | ha × 27 h × 16 €/h | `ve-jp-zeitbedarf`, `kpw-by-eigenlohn-satz`, `sa-lohnsatz-eigenlohn` |
 | wegeunterhalt | lfm × Mitte 0,5–1,0 € | `ve-weg-pflege-regelmaessig`; Länge sonst `ve-weg-dichte-privatwald-sachsen` (`sa-wegedichte-ersatz`) |
-| wegeinstandsetzung / wegeneubau | lfm × 13 € / m × 30 € | `th-wege-instandsetzung-2021`, `th-wegeneubau-staatswald-2013` |
+| wegeinstandsetzung / wegeneubau | lfm × 13 € / lfm × 45 € (Kalkulationsanhalt für Waldbesitzer, LKW-Weg; Spanne 30–55 €, unten der Staatswaldsatz 2013; bis 23.12.2026 30 €) | `th-wege-instandsetzung-2021`, `th-wegeneubau-lkw-weg-kalkulation`, `th-wegeneubau-staatswald-2013` |
 
 **Fixkosten** (`fixkosten`, jährlich):
 
@@ -253,9 +253,10 @@ die Umrechnung auf 2023 gibt es im Modul nicht.
 - Versicherung Haftpflicht 0,89 €/ha, Waldbrand 0,75 €/ha, Sturm 5,77 €/ha + 25 € (`rn-kosten-haftpflicht-…`,
   `rn-kosten-waldbrand-…`, `rn-kosten-vsdw-*`); Zertifizierung PEFC 10 € + 0,18 €/ha oder FSC 1 €/ha.
 - Wegeunterhalt (wie oben), wenn `wegeunterhalt: true`.
-- Grundsteuer außerhalb des Waldes: `nichtwald: [{ art, flaeche, zahl? }]` zusätzlich zu `flaeche` (`art`: gruenland,
+- Grundsteuer außerhalb des Waldes: `nichtwald: [{ art, flaeche, zahl? }]` zusätzlich zu `flaeche` (`art`: forst, gruenland,
   acker, geringstland, unland, wasser; `zahl` = Grünland- oder Ackerzahl, ohne Angabe 40; `sa-grundsteuer-nichtwald`,
-  `nhb-grst-*`). Grünland mit Zahl 40 kostet 14,64 €/ha. Ohne `nichtwald` rechnet das Modul nur den Wald.
+  `nhb-grst-*`). Grünland mit Zahl 40 kostet 14,64 €/ha. `forst` ist unbestockte Forstfläche (Waldweg, Waldwiese)
+  und zahlt wie der Wald. Ohne `nichtwald` rechnet das Modul nur den Wald; der Betrieb übergibt seine Offenflächen.
 
 **Personalkosten großer Betriebe** (`personalkosten(zahlen, flaeche)`, Stand 10, nur Auskunft, ab 200 ha): Klasse
 unter 500 / 500 bis unter 1.000 / ab 1.000 ha (`sa-personal-tbn-klassen`); Lohnstunden = Akh/ha × ha (`bt-akh-pw-*`,
@@ -285,6 +286,8 @@ Einzelschutz ab 1,80 m 6,00 €. Waldumweltmaßnahmen (`waldumwelt_hiebsruhe`, `
 Jahresbeträge `bvei-wum-th-*`) nehmen ab 2026 keine Erstanträge an; mit `laufendeVerpflichtung: true` wird weiter
 ausgezahlt. Werte ohne Kennzahl in `sa-foerderung-programmstand-2026`. `foerderfristen(zahlen, jahr)` liefert die
 Antrags- und Nachweisfristen (`kal-frist-*`) als Auskunft; 2026 sind die Stichtage der Bereiche A, D und E aufgehoben.
+KWM PLUS und NALAP sind nicht anbietbar: `nichtAnbietbar(zahlen)` nennt sie mit Grund, `foerderbetrag()` lehnt sie ab.
+Das KWM ohne Zusatz bleibt.
 
 **Stockverkauf** (Stand 7). `hiebAuswerten(zahlen, { …, absatz: 'stockverkauf', stockpreis? })`: Der Käufer fällt,
 arbeitet auf und rückt; der Betrieb hat keine Erntekosten. Erlös = verkaufte Menge (dieselbe Sortierung wie bei eigener
@@ -435,7 +438,7 @@ außerhalb des Waldes (23.12.2026).
 - Erntekosten: Rückeentfernung eben belegt, am Hang nach dem Eintrag mit eigenen Geländeklassen; Sortimentszahl und
   Bestandesdichte gehen nicht ein; Schwachholz motormanuell mit festem Satz.
 - Förderung: höchstmöglicher Betrag; Antragsfristen werden nur als Auskunft geliefert (`foerderfristen`), nicht geprüft;
-  Bewilligung, Budget (ob das Landesprogramm noch Mittel hat, ist nicht belegt), Auszahlungszeitpunkt und Rückforderung bei
+  Bewilligung, Budget (Landesprogramm: Haushaltsansatz 4,0 Mio. € je Jahr 2026 und 2027; was davon frei ist, ist nicht belegt), Auszahlungszeitpunkt und Rückforderung bei
   Bindungsverstoß sind Sache des Spiels. KWM und Waldumwelt sind nur mit Satz und Laufzeit abgebildet. Die Sperre für
   Erstanträge der Waldumweltmaßnahmen ab 2026 stützt sich auf eine Quelle und ist in der Wissensbasis nicht gegengeprüft.
 - Stockverkauf: ein bundesweiter Mittelpreis für alle Sortimente (TBN 2024, 15 Betriebe); Thüringer Stockpreise und

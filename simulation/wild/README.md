@@ -53,7 +53,7 @@ Messwerte (Verbiss- und Schälprozente, Gewichte, Strecken, Streifgebiete) werde
 | Schutzhöhe Reh 1,2 m, Rot/Dam 1,6 m | `wi-schutzhoehe-*` | LWF-Merkblatt 40 |
 | Neue Schälschäden Fichte 5,2, Buche 1,6, Edellaub 14,1 %; Toleranz | `pefc15-schaele-*`, `wi-schaele-*` | Thüringer Schälinventur 2013 |
 | Schälbereich 4–20 cm BHD | `wi-schaele-bhd-bereich-fichte` | Rotwildkonzeption Nordschwarzwald |
-| Fäule 68 %, 17,4 cm/a, 42 % Volumen; Wertverlust 20–30 % | `wi-schaele-faeule-*`, `wi-schaele-wertverlust` | Tschechien (Fichte) |
+| Fäule 68 %, 17,4 cm/a, 42 % Volumen; Wertverlust 15 % je geschältem Baum (11–24; bis 23.12.2026 25 %) | `wi-schaele-faeule-*`, `nr3-sc-wertverlust-fichte-je-geschaeltem-baum` | Tschechien, Belgien (Fichte; eigene Rechnung) |
 | Fegebereich 0,2–1,5 m, gefährdete Arten | `wi-fegen-*` | WSL |
 | Eigenjagd 75 ha, Plan 3 Jahre ±30 %, 1 : 4 außerhalb | `jagd-eigenjagd-mindestgroesse-th`, `jagd-abschussplan-*`, `wi-abschuss-verhaeltnis-*` | ThJG, ThJGAVO |
 | Ziel Mischbaumarten < 25 % | `wi-verbiss-ziel-mischbaumarten-th-2025` | PEFC-Bericht 2015 |
@@ -209,7 +209,8 @@ Eigenes Teilmodul mit eigenem Revierzustand (`erzeugeNiederwildRevier`, `niederw
 | Frühjahrsentnahme (Feb–Jun) voll ausgeglichen | `wa-fuchs-entnahme-erhalt-frankreich` | Frankreich, belegt (Anmerkung) |
 | Untergrenze 0,28 (0,25–0,32) · K | `sa-nw-fuchs-untergrenze` | Messwert Lieury ohne eigene Kennzahl |
 | Revierkopplung, volle Wirkung ab 500 ha | `sa-nw-fuchs-kopplung-vollflaeche` | Spielannahme (1,6-km-Umkreis, NLWKN) |
-| Dachs r = 0,3, K = 1,2 | `sa-nw-dachs-zuwachs`, `sa-nw-dachs-kapazitaet` | Spielannahmen |
+| Dachs Geburten 35 % des Bestands (30–40) | `nr3-dachs-zuwachs-hakel` | Hakel, belegt |
+| Dachs sonstige Verluste 19 % beim Startbestand, Bestand ohne Jagd 1,52 | `sa-nw-dachs-gleichgewicht` | abgeleitet: Thüringer Jagdstrecke (0,13 je 100 ha ohne Fallwild) hält den Startbestand |
 | Dachs Start 0,84 | `wa-dachs-gehecke-th-2019` × `sa-nw-dachs-altdachse-je-geheck` | Schätzung |
 | Dachs Fall- und Unfallwild 28 % | `wa-fallwild-dachs-anteil-bund` | Bund, nur Hochrechnung der Strecke |
 | Waschbär Zuwachs 20 %/Jahr, K 3,8–5,7 | `wa-waschbaer-zuwachs-unbejagt-mueritz`, `wa-waschbaer-dichte-mueritz` | Müritz, belegt |
@@ -229,7 +230,7 @@ Eigenes Teilmodul mit eigenem Revierzustand (`erzeugeNiederwildRevier`, `niederw
 Gleichungen:
 
 - (N1) Fuchs: `N' = max(N + r·N·(1 − N/K) − k·E_JulJan, min(N + r·N·(1 − N/K), u·K))`, danach `× (1 − Seuche)`; `k = min(1, koordiniert_ha / 500)`; Entnahme Februar–Juni wirkt nicht. `kompensiert = E − wirksame Entnahme`.
-- (N2) Dachs: `N' = max(0, N + r·N·(1 − N/K) − E)`.
+- (N2) Dachs: `N' = max(0, N + b·N − s·N·(N/N0) − E)`; b Geburten, s sonstige Verluste beim Startbestand N0 (Alttiere, Straßenverkehr), E Abschuss und Fang. Gleichwertig mit `b·N·(1 − N/K)`, K = N0·b/s = 1,52. Nachhaltig höchstens b·K/4 = 0,133 je 100 ha und Jahr, kaum über der Thüringer Jagdstrecke; Zuwanderung fehlt.
 - (N3) Waschbär: `N' = max(0, N + 0,2·N·(1 − N/K) − k_W·E)`, `K = K_Müritz·(0,5 + 0,5·Gewässer)`, `k_W = 1` an einer Insel, sonst `min(1, Fläche/3 824 ha)`.
 - (N4) Feldhase: `Herbst = F·(1 + z)`, `z = z0 + 0,1·Blüh% − 0,005·Wald%`; `F' = min(29,2; Herbst·0,85 − Strecke)`. Mit Zufall ist z0 der Wert eines zufällig gezogenen Jahres 2020–2024.
 - (N5) Rebhuhn: `P' = min(P·λ·Z, max(P, 100·Blüh%/100)) − Strecke/2`, λ linear zwischen (1 %; 1,0), (3 %; 1,2), (5 %; 1,2), (7 %; 2,1). `Z = 1 + a·(1,4 − 1)` nur, wenn der Fuchs im Frühjahr unter 0,6·K liegt, höchstens drei Jahre in Folge.
