@@ -1091,3 +1091,13 @@ Nachtrag nach der Eichung des Ereignismoduls (24.12.2026):
 - **Offen:** Fichtenvorrat je Höhenstufe nach der Kalamität (heute Stand 2012).
 - **Offen:** Schäden von Kyrill und Friederike nach Relief in Thüringen.
 - **Offen:** Das Ende der Käferwelle bleibt nicht vorhersagbar (bis 2022 geeicht: 2025 4,25-fach, 2026 31-fach zu hoch).
+
+## Nach der zweiten Eichung von Wald und Ereignissen (24.12.2026), offen
+
+Erledigt: frisch abgestorbene Bäume (`damage_dead`) in den Auswertewerkzeugen, Nassschnee-Obergrenze +1,0 °C, Spätfrostschwelle der Buche in 2 m Höhe, Fichtenvorrat 2022, Weitergabe der Hangneigung. Offen:
+
+- Vermehrung des Buchdruckers je Generation im Freiland als neu befallene Bäume je befallenem Baum; Töchter je Mutter sind nicht dieselbe Größe.
+- Käferanteil unter den stehen gebliebenen toten Fichten der Bundeswaldinventur; ohne ihn lässt sich das Grundsterben der Fichte nicht prüfen.
+- Sterben und Totholzzugang in Buchenbeständen, die mehr als 50 Jahre ungenutzt sind; das Modell liefert dort 8 bis 14 m³/ha und Jahr.
+- Volumenverlust stehenden Buchentotholzes (Schweiz messbar, Niedersachsen nicht).
+- Austrieb der Buche nach Höhenlage für die Frosthäufigkeit am Kamm.
