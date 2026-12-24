@@ -5471,23 +5471,23 @@
   {
     "id": "et-tafelverhaeltnis-bwi-g-th-ei",
     "groesse": "Verhältnis des gemessenen Grundflächenzuwachses 2012–2022 zum Tafelwert (NW-FVA 2024, nach Bestockungsgrad korrigiert), Thüringen, Eiche",
-    "wert": 1.1,
+    "wert": 1.13,
     "spanne": [
-      0.94,
-      1.26
+      0.97,
+      1.31
     ],
     "einheit": "Faktor",
     "bezugsjahr": 2022,
     "geltung": "Thüringen, annähernd reine und gleichaltrige Traktecken",
     "quelle": "thuenen-2026-bwi-rohdaten-api",
-    "fundstelle": "Baumdaten der Inventuren 2012 und 2022, 38 Traktecken (eigene Auswertung gegen albert-2024-ertragstafeln-nwfva)",
+    "fundstelle": "Baumdaten der Inventuren 2012 und 2022, 37 Traktecken (eigene Auswertung gegen albert-2024-ertragstafeln-nwfva)",
     "status": "schaetzung",
-    "anmerkung": "Eigene Auswertung; Spanne = 90 %-Bootstrap über Trakte und zwei Deutungen der gemessenen Höhe (Ober- oder Mittelhöhe). Grundfläche statt Volumen. Gegenprobe mit den NW-FVA-Faktoren (Praxistest 2025, Tab. 2): Fichte in Niedersachsen und Sachsen-Anhalt fast gleich (0,92 gegen 0,89; 0,80 gegen 0,80), Kiefer 0,07–0,11 höher, Buche 0,17–0,26 höher. Das Verfahren überschätzt also vermutlich Buche und Kiefer."
+    "anmerkung": "Eigene Auswertung; Spanne = 90 %-Bootstrap über Trakte und zwei Deutungen der gemessenen Höhe (Ober- oder Mittelhöhe). Grundfläche statt Volumen. Gegenprobe mit den NW-FVA-Faktoren (Praxistest 2025, Tab. 2): Fichte in Niedersachsen und Sachsen-Anhalt fast gleich (0,94 gegen 0,89; 0,85 gegen 0,80), Kiefer 0,07–0,11 höher, Buche 0,20–0,27 höher. Das Verfahren überschätzt also vermutlich Buche und Kiefer. 24.12.2026 neu gerechnet: 2022 frisch abgestorbene Bäume zählten vorher als lebend (vorher 1,1; 0,94–1,26)."
   },
   {
     "id": "et-tafelverhaeltnis-bwi-g-th-bu",
     "groesse": "Verhältnis des gemessenen Grundflächenzuwachses 2012–2022 zum Tafelwert (NW-FVA 2024, nach Bestockungsgrad korrigiert), Thüringen, Buche",
-    "wert": 0.8,
+    "wert": 0.81,
     "spanne": [
       0.75,
       0.86
@@ -5498,31 +5498,31 @@
     "quelle": "thuenen-2026-bwi-rohdaten-api",
     "fundstelle": "Baumdaten der Inventuren 2012 und 2022, 175 Traktecken (eigene Auswertung gegen albert-2024-ertragstafeln-nwfva)",
     "status": "schaetzung",
-    "anmerkung": "Eigene Auswertung; Spanne = 90 %-Bootstrap über Trakte und zwei Deutungen der gemessenen Höhe (Ober- oder Mittelhöhe). Grundfläche statt Volumen. Gegenprobe mit den NW-FVA-Faktoren (Praxistest 2025, Tab. 2): Fichte in Niedersachsen und Sachsen-Anhalt fast gleich (0,92 gegen 0,89; 0,80 gegen 0,80), Kiefer 0,07–0,11 höher, Buche 0,17–0,26 höher. Das Verfahren überschätzt also vermutlich Buche und Kiefer."
+    "anmerkung": "Eigene Auswertung; Spanne = 90 %-Bootstrap über Trakte und zwei Deutungen der gemessenen Höhe (Ober- oder Mittelhöhe). Grundfläche statt Volumen. Gegenprobe mit den NW-FVA-Faktoren (Praxistest 2025, Tab. 2): Fichte in Niedersachsen und Sachsen-Anhalt fast gleich (0,94 gegen 0,89; 0,85 gegen 0,80), Kiefer 0,07–0,11 höher, Buche 0,20–0,27 höher. Das Verfahren überschätzt also vermutlich Buche und Kiefer. 24.12.2026 neu gerechnet: 2022 frisch abgestorbene Bäume zählten vorher als lebend (vorher 0,8; 0,75–0,86)."
   },
   {
     "id": "et-tafelverhaeltnis-bwi-g-th-fi",
     "groesse": "Verhältnis des gemessenen Grundflächenzuwachses 2012–2022 zum Tafelwert (NW-FVA 2024, nach Bestockungsgrad korrigiert), Thüringen, Fichte",
-    "wert": 0.83,
+    "wert": 0.84,
     "spanne": [
       0.79,
-      0.88
+      0.89
     ],
     "einheit": "Faktor",
     "bezugsjahr": 2022,
     "geltung": "Thüringen, annähernd reine und gleichaltrige Traktecken",
     "quelle": "thuenen-2026-bwi-rohdaten-api",
-    "fundstelle": "Baumdaten der Inventuren 2012 und 2022, 216 Traktecken (eigene Auswertung gegen albert-2024-ertragstafeln-nwfva)",
+    "fundstelle": "Baumdaten der Inventuren 2012 und 2022, 207 Traktecken (eigene Auswertung gegen albert-2024-ertragstafeln-nwfva)",
     "status": "schaetzung",
-    "anmerkung": "Eigene Auswertung; Spanne = 90 %-Bootstrap über Trakte und zwei Deutungen der gemessenen Höhe (Ober- oder Mittelhöhe). Grundfläche statt Volumen. Gegenprobe mit den NW-FVA-Faktoren (Praxistest 2025, Tab. 2): Fichte in Niedersachsen und Sachsen-Anhalt fast gleich (0,92 gegen 0,89; 0,80 gegen 0,80), Kiefer 0,07–0,11 höher, Buche 0,17–0,26 höher. Das Verfahren überschätzt also vermutlich Buche und Kiefer."
+    "anmerkung": "Eigene Auswertung; Spanne = 90 %-Bootstrap über Trakte und zwei Deutungen der gemessenen Höhe (Ober- oder Mittelhöhe). Grundfläche statt Volumen. Gegenprobe mit den NW-FVA-Faktoren (Praxistest 2025, Tab. 2): Fichte in Niedersachsen und Sachsen-Anhalt fast gleich (0,94 gegen 0,89; 0,85 gegen 0,80), Kiefer 0,07–0,11 höher, Buche 0,20–0,27 höher. Das Verfahren überschätzt also vermutlich Buche und Kiefer. 24.12.2026 neu gerechnet: 2022 frisch abgestorbene Bäume zählten vorher als lebend (vorher 0,83; 0,79–0,88)."
   },
   {
     "id": "et-tafelverhaeltnis-bwi-g-th-ki",
     "groesse": "Verhältnis des gemessenen Grundflächenzuwachses 2012–2022 zum Tafelwert (NW-FVA 2024, nach Bestockungsgrad korrigiert), Thüringen, Kiefer",
     "wert": 1.0,
     "spanne": [
-      0.93,
-      1.09
+      0.94,
+      1.1
     ],
     "einheit": "Faktor",
     "bezugsjahr": 2022,
@@ -5530,59 +5530,59 @@
     "quelle": "thuenen-2026-bwi-rohdaten-api",
     "fundstelle": "Baumdaten der Inventuren 2012 und 2022, 127 Traktecken (eigene Auswertung gegen albert-2024-ertragstafeln-nwfva)",
     "status": "schaetzung",
-    "anmerkung": "Eigene Auswertung; Spanne = 90 %-Bootstrap über Trakte und zwei Deutungen der gemessenen Höhe (Ober- oder Mittelhöhe). Grundfläche statt Volumen. Gegenprobe mit den NW-FVA-Faktoren (Praxistest 2025, Tab. 2): Fichte in Niedersachsen und Sachsen-Anhalt fast gleich (0,92 gegen 0,89; 0,80 gegen 0,80), Kiefer 0,07–0,11 höher, Buche 0,17–0,26 höher. Das Verfahren überschätzt also vermutlich Buche und Kiefer."
+    "anmerkung": "Eigene Auswertung; Spanne = 90 %-Bootstrap über Trakte und zwei Deutungen der gemessenen Höhe (Ober- oder Mittelhöhe). Grundfläche statt Volumen. Gegenprobe mit den NW-FVA-Faktoren (Praxistest 2025, Tab. 2): Fichte in Niedersachsen und Sachsen-Anhalt fast gleich (0,94 gegen 0,89; 0,85 gegen 0,80), Kiefer 0,07–0,11 höher, Buche 0,20–0,27 höher. Das Verfahren überschätzt also vermutlich Buche und Kiefer. 24.12.2026 neu gerechnet: 2022 frisch abgestorbene Bäume zählten vorher als lebend (vorher 1,0; 0,93–1,09)."
   },
   {
     "id": "et-tafelverhaeltnis-bwi-v-th-ei",
     "groesse": "Verhältnis des gemessenen Volumenzuwachses (Derbholz) 2012–2022 zum Tafelwert (NW-FVA 2024, nach Bestockungsgrad korrigiert), Thüringen, Eiche",
-    "wert": 0.95,
-    "spanne": [0.75, 1.14],
+    "wert": 0.99,
+    "spanne": [0.81, 1.18],
     "einheit": "Faktor",
     "bezugsjahr": 2022,
     "geltung": "Thüringen, annähernd reine und gleichaltrige Traktecken",
     "quelle": "thuenen-2026-bwi-rohdaten-api",
-    "fundstelle": "Baumdaten der Inventuren 2012 und 2022, 38 Traktecken (eigene Auswertung gegen albert-2024-ertragstafeln-nwfva, werkzeuge/kalibrierung/bwi_tafelvergleich.py)",
+    "fundstelle": "Baumdaten der Inventuren 2012 und 2022, 37 Traktecken (eigene Auswertung gegen albert-2024-ertragstafeln-nwfva, werkzeuge/kalibrierung/bwi_tafelvergleich.py)",
     "status": "schaetzung",
-    "anmerkung": "Eigene Auswertung mit der Volumenfunktion der NW-FVA (TreeGrOSS); Tafelwert mit dem Verhältnis Funktion zu Tafel umgerechnet. Mit der Tafelformzahl 0,87 (als Mittelhöhe gedeutet 0,84). Höhen ungemessener Bäume über die Höhenkurve des Simulationskerns. Spanne = 90 %-Bootstrap über Trakte und zwei Deutungen der gemessenen Höhe (Wert: als Oberhöhe). Gegenprobe Volumen gegen die NW-FVA-Faktoren (Praxistest 2025, Tab. 2): Fichte Niedersachsen 0,87 gegen 0,89, Sachsen-Anhalt 0,91 gegen 0,80; Kiefer 0,93 gegen 0,80 und 1,02 gegen 0,84; Buche 0,98 gegen 0,77 und 0,83 gegen 0,65; Eiche 1,18 und 1,17 gegen 1,0. Das Verfahren liegt also meist höher als die NW-FVA."
+    "anmerkung": "Eigene Auswertung mit der Volumenfunktion der NW-FVA (TreeGrOSS); Tafelwert mit dem Verhältnis Funktion zu Tafel umgerechnet. Mit der Tafelformzahl 0,91 (als Mittelhöhe gedeutet 0,88). Höhen ungemessener Bäume über die Höhenkurve des Simulationskerns. Spanne = 90 %-Bootstrap über Trakte und zwei Deutungen der gemessenen Höhe (Wert: als Oberhöhe). Gegenprobe Volumen gegen die NW-FVA-Faktoren (Praxistest 2025, Tab. 2): Fichte Niedersachsen 0,88 gegen 0,89, Sachsen-Anhalt 0,96 gegen 0,80; Kiefer 0,93 gegen 0,80 und 1,02 gegen 0,84; Buche 0,99 gegen 0,77 und 0,83 gegen 0,65; Eiche 1,18 und 1,17 gegen 1,0. Das Verfahren liegt also meist höher als die NW-FVA. 24.12.2026 neu gerechnet: 2022 frisch abgestorbene Bäume zählten vorher als lebend (vorher 0,95; 0,75–1,14)."
   },
   {
     "id": "et-tafelverhaeltnis-bwi-v-th-bu",
     "groesse": "Verhältnis des gemessenen Volumenzuwachses (Derbholz) 2012–2022 zum Tafelwert (NW-FVA 2024, nach Bestockungsgrad korrigiert), Thüringen, Buche",
     "wert": 0.7,
-    "spanne": [0.59, 0.76],
+    "spanne": [0.6, 0.77],
     "einheit": "Faktor",
     "bezugsjahr": 2022,
     "geltung": "Thüringen, annähernd reine und gleichaltrige Traktecken",
     "quelle": "thuenen-2026-bwi-rohdaten-api",
     "fundstelle": "Baumdaten der Inventuren 2012 und 2022, 175 Traktecken (eigene Auswertung gegen albert-2024-ertragstafeln-nwfva, werkzeuge/kalibrierung/bwi_tafelvergleich.py)",
     "status": "schaetzung",
-    "anmerkung": "Eigene Auswertung mit der Volumenfunktion der NW-FVA (TreeGrOSS); Tafelwert mit dem Verhältnis Funktion zu Tafel umgerechnet. Mit der Tafelformzahl 0,69 (0,65). Höhen ungemessener Bäume über die Höhenkurve des Simulationskerns. Spanne = 90 %-Bootstrap über Trakte und zwei Deutungen der gemessenen Höhe (Wert: als Oberhöhe). Gegenprobe Volumen gegen die NW-FVA-Faktoren (Praxistest 2025, Tab. 2): Fichte Niedersachsen 0,87 gegen 0,89, Sachsen-Anhalt 0,91 gegen 0,80; Kiefer 0,93 gegen 0,80 und 1,02 gegen 0,84; Buche 0,98 gegen 0,77 und 0,83 gegen 0,65; Eiche 1,18 und 1,17 gegen 1,0. Das Verfahren liegt also meist höher als die NW-FVA."
+    "anmerkung": "Eigene Auswertung mit der Volumenfunktion der NW-FVA (TreeGrOSS); Tafelwert mit dem Verhältnis Funktion zu Tafel umgerechnet. Mit der Tafelformzahl 0,69 (0,65). Höhen ungemessener Bäume über die Höhenkurve des Simulationskerns. Spanne = 90 %-Bootstrap über Trakte und zwei Deutungen der gemessenen Höhe (Wert: als Oberhöhe). Gegenprobe Volumen gegen die NW-FVA-Faktoren (Praxistest 2025, Tab. 2): Fichte Niedersachsen 0,88 gegen 0,89, Sachsen-Anhalt 0,96 gegen 0,80; Kiefer 0,93 gegen 0,80 und 1,02 gegen 0,84; Buche 0,99 gegen 0,77 und 0,83 gegen 0,65; Eiche 1,18 und 1,17 gegen 1,0. Das Verfahren liegt also meist höher als die NW-FVA. 24.12.2026 neu gerechnet: 2022 frisch abgestorbene Bäume zählten vorher als lebend (vorher 0,7; 0,59–0,76)."
   },
   {
     "id": "et-tafelverhaeltnis-bwi-v-th-fi",
     "groesse": "Verhältnis des gemessenen Volumenzuwachses (Derbholz) 2012–2022 zum Tafelwert (NW-FVA 2024, nach Bestockungsgrad korrigiert), Thüringen, Fichte",
-    "wert": 0.84,
-    "spanne": [0.78, 0.88],
+    "wert": 0.85,
+    "spanne": [0.8, 0.9],
     "einheit": "Faktor",
     "bezugsjahr": 2022,
     "geltung": "Thüringen, annähernd reine und gleichaltrige Traktecken",
     "quelle": "thuenen-2026-bwi-rohdaten-api",
-    "fundstelle": "Baumdaten der Inventuren 2012 und 2022, 216 Traktecken (eigene Auswertung gegen albert-2024-ertragstafeln-nwfva, werkzeuge/kalibrierung/bwi_tafelvergleich.py)",
+    "fundstelle": "Baumdaten der Inventuren 2012 und 2022, 207 Traktecken (eigene Auswertung gegen albert-2024-ertragstafeln-nwfva, werkzeuge/kalibrierung/bwi_tafelvergleich.py)",
     "status": "schaetzung",
-    "anmerkung": "Eigene Auswertung mit der Volumenfunktion der NW-FVA (TreeGrOSS); Tafelwert mit dem Verhältnis Funktion zu Tafel umgerechnet. Mit der Tafelformzahl 0,85 (0,83). Höhen ungemessener Bäume über die Höhenkurve des Simulationskerns. Spanne = 90 %-Bootstrap über Trakte und zwei Deutungen der gemessenen Höhe (Wert: als Oberhöhe). Gegenprobe Volumen gegen die NW-FVA-Faktoren (Praxistest 2025, Tab. 2): Fichte Niedersachsen 0,87 gegen 0,89, Sachsen-Anhalt 0,91 gegen 0,80; Kiefer 0,93 gegen 0,80 und 1,02 gegen 0,84; Buche 0,98 gegen 0,77 und 0,83 gegen 0,65; Eiche 1,18 und 1,17 gegen 1,0. Das Verfahren liegt also meist höher als die NW-FVA."
+    "anmerkung": "Eigene Auswertung mit der Volumenfunktion der NW-FVA (TreeGrOSS); Tafelwert mit dem Verhältnis Funktion zu Tafel umgerechnet. Mit der Tafelformzahl 0,87 (0,85). Höhen ungemessener Bäume über die Höhenkurve des Simulationskerns. Spanne = 90 %-Bootstrap über Trakte und zwei Deutungen der gemessenen Höhe (Wert: als Oberhöhe). Gegenprobe Volumen gegen die NW-FVA-Faktoren (Praxistest 2025, Tab. 2): Fichte Niedersachsen 0,88 gegen 0,89, Sachsen-Anhalt 0,96 gegen 0,80; Kiefer 0,93 gegen 0,80 und 1,02 gegen 0,84; Buche 0,99 gegen 0,77 und 0,83 gegen 0,65; Eiche 1,18 und 1,17 gegen 1,0. Das Verfahren liegt also meist höher als die NW-FVA. 24.12.2026 neu gerechnet: 2022 frisch abgestorbene Bäume zählten vorher als lebend (vorher 0,84; 0,78–0,88)."
   },
   {
     "id": "et-tafelverhaeltnis-bwi-v-th-ki",
     "groesse": "Verhältnis des gemessenen Volumenzuwachses (Derbholz) 2012–2022 zum Tafelwert (NW-FVA 2024, nach Bestockungsgrad korrigiert), Thüringen, Kiefer",
     "wert": 1.11,
-    "spanne": [0.98, 1.18],
+    "spanne": [0.98, 1.19],
     "einheit": "Faktor",
     "bezugsjahr": 2022,
     "geltung": "Thüringen, annähernd reine und gleichaltrige Traktecken",
     "quelle": "thuenen-2026-bwi-rohdaten-api",
     "fundstelle": "Baumdaten der Inventuren 2012 und 2022, 127 Traktecken (eigene Auswertung gegen albert-2024-ertragstafeln-nwfva, werkzeuge/kalibrierung/bwi_tafelvergleich.py)",
     "status": "schaetzung",
-    "anmerkung": "Eigene Auswertung mit der Volumenfunktion der NW-FVA (TreeGrOSS); Tafelwert mit dem Verhältnis Funktion zu Tafel umgerechnet. Mit der Tafelformzahl 1,03 (1,00). Höhen ungemessener Bäume über die Höhenkurve des Simulationskerns. Spanne = 90 %-Bootstrap über Trakte und zwei Deutungen der gemessenen Höhe (Wert: als Oberhöhe). Gegenprobe Volumen gegen die NW-FVA-Faktoren (Praxistest 2025, Tab. 2): Fichte Niedersachsen 0,87 gegen 0,89, Sachsen-Anhalt 0,91 gegen 0,80; Kiefer 0,93 gegen 0,80 und 1,02 gegen 0,84; Buche 0,98 gegen 0,77 und 0,83 gegen 0,65; Eiche 1,18 und 1,17 gegen 1,0. Das Verfahren liegt also meist höher als die NW-FVA."
+    "anmerkung": "Eigene Auswertung mit der Volumenfunktion der NW-FVA (TreeGrOSS); Tafelwert mit dem Verhältnis Funktion zu Tafel umgerechnet. Mit der Tafelformzahl 1,03 (1,00). Höhen ungemessener Bäume über die Höhenkurve des Simulationskerns. Spanne = 90 %-Bootstrap über Trakte und zwei Deutungen der gemessenen Höhe (Wert: als Oberhöhe). Gegenprobe Volumen gegen die NW-FVA-Faktoren (Praxistest 2025, Tab. 2): Fichte Niedersachsen 0,88 gegen 0,89, Sachsen-Anhalt 0,96 gegen 0,80; Kiefer 0,93 gegen 0,80 und 1,02 gegen 0,84; Buche 0,99 gegen 0,77 und 0,83 gegen 0,65; Eiche 1,18 und 1,17 gegen 1,0. Das Verfahren liegt also meist höher als die NW-FVA. 24.12.2026 neu gerechnet: 2022 frisch abgestorbene Bäume zählten vorher als lebend (vorher 1,11; 0,98–1,18)."
   },
   {
     "id": "et-zuwachsverhaeltnis-bwi-he-alle",

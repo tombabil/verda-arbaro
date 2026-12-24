@@ -105,22 +105,24 @@ Die Inventur 2022 nennt je Bestand die überwiegende Ursache der Nutzung seit 20
 
 | Größe | Sechs Länder | Nur Thüringen |
 |---|---|---|
-| Fichte, Sturm: Anteil der Ecken | 9,4 % | 7,1 % |
-| Fichte, Sturm: je 10 m Höhe | 1,44 (1,25–1,66) | 1,73 (1,17–2,56) |
+| Fichte, Sturm: Anteil der Ecken | 9,5 % | 7,1 % |
+| Fichte, Sturm: je 10 m Höhe | 1,45 (1,26–1,67) | 1,73 (1,17–2,56) |
 | Fichte, Sturm: Westhang gegen eben, Nord, Süd | 0,89 (0,74–1,08) | 1,15 (0,72–1,86) |
 | Fichte, Sturm: je 10° Neigung | 0,88 (0,76–1,02) | 0,39 (0,23–0,66) |
-| Fichte, Sturm: ab 10 % Laubholz | 1,07 (0,87–1,30) | 1,99 (1,14–3,46) |
+| Fichte, Sturm: ab 10 % Laubholz | 1,07 (0,88–1,30) | 1,99 (1,14–3,46) |
 | Fichte, Insekten/Dürre: Anteil der Ecken | 25,2 % | 22,0 % |
 | Fichte, Insekten/Dürre: Südhang gegen eben, Ost, West | 1,21 (0,98–1,51) | 1,90 (1,20–2,99) |
 | Fichte, Insekten/Dürre: Hang gegen eben | 1,55 (1,21–1,98) | 0,65 (0,32–1,32) |
 | Fichte, Insekten/Dürre: Kamm oder Plateau gegen eben | 1,47 (1,06–2,05) | 0,64 (0,29–1,39) |
 | Fichte, Insekten/Dürre: montan gegen submontan | 0,70 (0,58–0,84) | 1,06 (0,72–1,56) |
-| Buche, abgestorben: je 10° Neigung | 1,31 (1,14–1,50) | 1,14 (0,82–1,58) |
-| Buche, abgestorben: Südhang gegen eben | 0,86 (0,60–1,25) | 0,63 (0,24–1,67) |
+| Buche, abgestorben: je 10° Neigung | 1,33 (1,17–1,52) | 1,21 (0,89–1,64) |
+| Buche, abgestorben: Südhang gegen eben | 0,86 (0,61–1,22) | 0,73 (0,30–1,79) |
 
-- **Sturm.** Tragend ist die Höhe; unter 15 m waren 4,3 %, ab 30 m 11,3 % der Fichtenecken betroffen. Exposition, Kammlage und Laubholzbeimischung zeigen in den sechs Ländern keinen nachweisbaren Effekt. Das Modell erklärt nur 3,7 % der Devianz. Bei gleicher Höhe war die Chance bei Buche (0,46) und Eiche (0,41) etwa halb so groß wie bei Fichte; bei Kiefer hängt das Ergebnis an Sachsen-Anhalt (mit 1,16, ohne 0,72).
+Stand 24.12.2026: neu gerechnet, weil 277 frisch abgestorbene Probebäume (Thüringen 2022) vorher als lebend galten. Bei der Buche stieg die Zahl der toten Bäume in den sechs Ländern von 655 auf 761; die Aussagen bleiben.
+
+- **Sturm.** Tragend ist die Höhe; unter 15 m waren 4,3 %, ab 30 m 11,3 % der Fichtenecken betroffen. Exposition, Kammlage und Laubholzbeimischung zeigen in den sechs Ländern keinen nachweisbaren Effekt. Das Modell erklärt nur 3,8 % der Devianz. Bei gleicher Höhe war die Chance bei Buche (0,46) und Eiche (0,41) etwa halb so groß wie bei Fichte; bei Kiefer hängt das Ergebnis an Sachsen-Anhalt (mit 1,16, ohne 0,72).
 - **Insekten und Dürre an Fichte.** Am deutlichsten ist der Südhang in Thüringen. Der höhere Befall an Hängen und auf Kämmen und der geringere in montanen Lagen gelten nur für die sechs Länder zusammen; in Thüringen allein zeigen sie sich nicht.
-- **Buche.** Das Absterben stieg mit der Neigung und bei Bäumen ab 45 cm Durchmesser (1,60), nicht aber an Südhängen oder Kämmen. Vor dem Absterben entnommene Buchen sind nicht erfasst.
+- **Buche.** Das Absterben stieg mit der Neigung und bei Bäumen ab 45 cm Durchmesser (1,57), nicht aber an Südhängen oder Kämmen. Vor dem Absterben entnommene Buchen sind nicht erfasst.
 - **Grenzen.** Eine Ursache je Bestand, kein Schadensjahr, keine Windrichtung; ungewisse Ursachen ausgeschlossen. Viele Merkmale wurden zugleich geprüft, einzelne Thüringer Werte können Zufall sein (nur 70 Sturmecken). Sachsen-Anhalt vergibt die Ursachen viel häufiger; ohne dieses Land bleiben die Fichtenergebnisse nahezu gleich.
 
 Nachrechnung mit denselben Daten (`werkzeuge/kalibrierung/bwi_modellannahmen.py`):
@@ -206,7 +208,7 @@ Kennzahlen: `wissen/zahlen/relief-stoerungen.json` (Kennungen `rs-*`). Hangneigu
 
 ## Bedeutung für die Simulation
 
-**Umgesetzt am 23.12.2026 (Ereignismodul, Stand 8):** Laubholzbeimischung ohne Wirkung auf den Sturm (vorher ×0,75), Auflichtung und Rand ×1,35 (vorher 1,5), Dürre der Buche nach Hangneigung (1,31 je 10°, 1 bei 14,4°) statt nach Exposition und Kuppe, Fichtenvorrat der Höhenstufen 2/40/58 % (vorher 20/40/40). Die Höhenabhängigkeit des Sturms bleibt. Die Vorschläge unten sind älter, abweichende Stellen sind gekennzeichnet.
+**Umgesetzt am 23.12.2026 (Ereignismodul, Stand 8):** Laubholzbeimischung ohne Wirkung auf den Sturm (vorher ×0,75), Auflichtung und Rand ×1,35 (vorher 1,5), Dürre der Buche nach Hangneigung (seit 24.12.2026 1,33 je 10°, 1 bei 14,5°; vorher 1,31 und 14,4°) statt nach Exposition und Kuppe, Fichtenvorrat der Höhenstufen 2/40/58 % (vorher 20/40/40). Die Höhenabhängigkeit des Sturms bleibt. Die Vorschläge unten sind älter, abweichende Stellen sind gekennzeichnet.
 
 Das Ereignismodul kennt `kontext.vernaesst`, `randlage`, `hangneigung`, `hoeheUeberNN`, ferner `exposition` und `kuppe` (seit Stand 8 ohne Wirkung), und die Faktoren `sturm-faktor-vernaesst` (1,5, Spielannahme) und `sturm-faktor-auflichtung` (1,35). Aus dem 1-m-Geländemodell lassen sich diese Kontextgrößen je Bestand ableiten. Vorschlag (eigene Ausarbeitung; was belegt ist, steht dabei):
 

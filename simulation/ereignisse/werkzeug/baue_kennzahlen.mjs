@@ -115,7 +115,7 @@ export const BENOETIGT = {
     'schneebruch-1980-niederschlag-gera-2-tage', 'schneebruch-1981-niederschlag-schmuecke-15-tage',
     'tw-dwd-warn-schwere-sturmboeen', 'tw-dwd-warn-orkanartige-boeen', 'tw-dwd-warn-orkanboeen', 'tw-boee-steiler-schadanstieg-lothar',
     'tw-sturm-relativrisiko-fichte-buche-30ms',
-    'tw-spaetfrost-lt50-buche-austrieb', 'tw-spaetfrost-lt50-esche-blattaustritt', 'tw-spaetfrost-lt50-knospenaufbruch-spaetaustreiber',
+    'tw-spaetfrost-lt50-buche-austrieb', 'spaetfrost-buche-schwelle-lufttemperatur-2m', 'tw-spaetfrost-lt50-esche-blattaustritt', 'tw-spaetfrost-lt50-knospenaufbruch-spaetaustreiber',
     'tw-spaetfrost-lt50-blattaustritt-laubbaum',
     'tw-ufz-nfk-beginnender-trockenstress', 'tw-ufz-nfk-trockenstress', 'tw-smi-schwere-duerre', 'tw-smi-extreme-duerre',
   ],

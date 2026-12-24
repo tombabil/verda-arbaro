@@ -1552,8 +1552,8 @@
     "quelle": "thuenen-2026-bwi-rohdaten-api",
     "fundstelle": "eigene Auswertung der Verjüngungsaufnahme (Tabellen regeneration, subplots_relative_position, plot), werkzeuge/kalibrierung/bwi_verjuengung.py",
     "status": "belegt",
-    "anmerkung": "G 0-0.01 m²/ha: 5458 (148 Ecken); G 0.01-12 m²/ha: 5680 (226 Ecken); G 12-20 m²/ha: 7967 (341 Ecken); G 20-28 m²/ha: 9697 (452 Ecken); G 28-36 m²/ha: 9114 (530 Ecken); G ab 36 m²/ha: 8017 (876 Ecken). Offene und lichte Flächen (unter 12 m²/ha) haben rund ein Drittel weniger als geschlossene.",
-    "spanne": [5458.0, 9697.0]
+    "anmerkung": "G 0-0.01 m²/ha: 5349 (151 Ecken); G 0.01-12 m²/ha: 5862 (243 Ecken); G 12-20 m²/ha: 7958 (344 Ecken); G 20-28 m²/ha: 9727 (456 Ecken); G 28-36 m²/ha: 9292 (523 Ecken); G ab 36 m²/ha: 7920 (856 Ecken). Offene und lichte Flächen (unter 12 m²/ha) haben rund ein Drittel weniger als geschlossene. 24.12.2026 neu gerechnet: 2022 frisch abgestorbene Bäume zählen nicht mehr zur Grundfläche; Änderung je Klasse höchstens 3 %.",
+    "spanne": [5349.0, 9727.0]
   },
   {
     "id": "wi-bwi2022-aesungspflanzen-th-nach-bestandestyp",
@@ -1565,8 +1565,8 @@
     "quelle": "thuenen-2026-bwi-rohdaten-api",
     "fundstelle": "eigene Auswertung der Verjüngungsaufnahme (Tabellen regeneration, subplots_relative_position, plot), werkzeuge/kalibrierung/bwi_verjuengung.py",
     "status": "belegt",
-    "anmerkung": "alh: 15639 (204); aln: 7092 (125); buche: 12284 (554); eiche: 9417 (163); fichte: 5878 (855); kiefer: 4825 (345); laerche: 3634 (67); misch: 8539 (100); ohne_oberstand: 5458 (148)",
-    "spanne": [3634.0, 15639.0]
+    "anmerkung": "alh: 15557 (204); aln: 7149 (124); buche: 12156 (561); eiche: 9367 (166); fichte: 5806 (837); kiefer: 4927 (350); laerche: 4738 (66); misch: 8558 (102); ohne_oberstand: 5349 (151). 24.12.2026 neu gerechnet: 2022 frisch abgestorbene Bäume zählen nicht mehr zur Grundfläche; Änderung höchstens gut 2 %, Lärche 3634 → 4738 (nur 66 Ecken).",
+    "spanne": [4738.0, 15557.0]
   },
   {
     "id": "wi-bwi2022-verbiss-elastizitaet-pflanzenzahl",

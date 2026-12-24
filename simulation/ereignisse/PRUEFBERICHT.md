@@ -1700,3 +1700,74 @@ Umgestellt, mit Grund:
 
 Prüfsumme ohne Schalter (Verfahren wie in Abschnitt 12): vorher `dfafa45e…38af`, jetzt `16280873…e3f8`; ohne den Ordner
 `zusatz/` derselbe Wert.
+
+## 15. Stand 9 (2026-12-24): Nassschnee, Spätfrost der Buche, Fichtenvorrat, frisch abgestorbene Bäume
+
+### 15.1 Übersicht
+
+| Größe | alt | neu | Beleg |
+|---|---|---|---|
+| Nassschnee, höchstes Tagesmittel | +0,6 °C | +1,0 °C | eigene Rechnung an Tageswerten; April 1980 in Bad Lobenstein |
+| Spätfrost Buche | −4,8 °C am Boden (Blatttemperatur) | −1,65 °C Tagesminimum in 2 m | `spaetfrost-buche-schwelle-lufttemperatur-2m` |
+| Fichtenvorrat Thüringen 2022 | 64,8 Mio. m³ (Schätzung) | 64,9 Mio. m³ (Fichtengruppe; Fichte allein 63,8) | `em-fichtenvorrat-th-2022` |
+| Dürre der Buche, je 10° Neigung | 1,31 (Bezug 14,4°) | 1,33 (Bezug 14,5°) | `rs-bwi-buche-tot-neigung-or`, `rs-bwi-buche-neigung-bezug-th` |
+
+Die Werte aus der Bundeswaldinventur sind neu gerechnet: Bäume, die in den letzten zwölf Monaten gestorben sind (`damage_dead`), zählen jetzt als tot. Der Sturmfaktor nach Auflichtung bleibt 1,35 (Chancenverhältnis jetzt 1,41).
+
+### 15.2 Häufigkeit an den Stationen
+
+Mit `ereignisseAusTageswerten` gerechnet, 1991–2020, Schadjahre je zehn Jahre, alt → neu:
+
+| Station | Nassschnee ab 40 mm | ab 60 mm | Frost an Buche (1. Mai ± 5 Tage) |
+|---|---|---|---|
+| Artern | 0 → 0 | 0 → 0 | 0 → 0 |
+| Erfurt-Weimar | 0 → 0 | 0 → 0 | 0,3 → 0,3 |
+| Meiningen | 0 → 0,3 | 0 → 0 | 0,3 → 0,7 |
+| Bad Lobenstein | 0 → 0,3 | 0 → 0 | 0,7 → 1,7 |
+| Schleiz | 0 → 0 | 0 → 0 | 0,4 → 0,4 |
+| Kleiner Inselsberg | 5,7 → 7,0 | 1,3 → 1,7 | 0,3 → 1,0 |
+| Neuhaus am Rennweg | 6,0 → 6,3 | 2,3 → 3,0 | 1,0 → 1,7 |
+| Schmücke | 7,9 → 8,6 | 3,4 → 3,8 | 0 → 1,7 |
+
+Der Schneebruch vom April 1980 in Bad Lobenstein (59 mm in zwei Tagen) wird jetzt erkannt, vorher blieben 22 mm. Der Austrieb am 1. Mai gilt für alle Höhen; in den Kammlagen treibt die Buche später aus, dort sind die Frostwerte also eher zu hoch. Die Schwelle −1,65 °C streut um 0,85 °C.
+
+Ohne Tageswetter (Vorgabe) wirken beide Schwellen nicht, dann gelten die Jahreswahrscheinlichkeiten.
+
+### 15.3 Vermehrungsdeckel der Käfer (nur Tageswetter): bekannte Abweichung
+
+Der Deckel von 12 Weibchen je Weibchen stammt aus dem Labor. Im Freiland kamen an stehenden Fichten 0,4 bis 5,7 vor, an geworfenen 9,4 bis 9,6.
+
+| Deckel | Eichfehler | Summe der Fehler zurückgehaltener Blöcke | geeicht bis 2019 | bis 2021 | bis 2022 |
+|---|---|---|---|---|---|
+| 12 (gültig) | 13,25 | 20,64 | 154,3 | 6,19 | 7,59 |
+| 9,6 | 13,30 | 20,11 | 153,7 | 6,19 | 7,59 |
+| 5,7 | 14,96 | 21,99 | 8,05 | 8,07 | 8,81 |
+
+Die Regel war: nur übernehmen, wenn die Güte nicht schlechter wird. Bei 5,7 wird sie deutlich schlechter, bei 9,6 minimal. Der Deckel bleibt deshalb bei 12. Nur mit 5,7 gelingt eine Vorhersage aus den Jahren bis 2019. Töchter je Mutter und neu befallene Bäume je befallenem Baum sind zudem nicht dieselbe Größe. Der Hauptsatz über die Sommertemperatur braucht keinen Deckel: Er landet bei 4,8, also im Bereich der Freilandwerte.
+
+### 15.4 Käfer neu geeicht
+
+| Größe | alt | neu |
+|---|---|---|
+| Fehler | 10,3430 | 10,3432 |
+| H0 (Mio. Efm) | 53,75 | 53,57 |
+| r0 / rS / rg | 0,140 / 0,749 / 4,77 | 0,145 / 0,750 / 4,77 |
+| λ / ω / rD / κ | 0,7151 / 0,313 / 41,4 / 0,787 | 0,7145 / 0,315 / 40,8 / 0,802 |
+| Überleben 2017 → 2025 | 0,3473 | 0,3469 |
+| Fehler mit Tageswetter | 13,33 | 13,25 |
+
+Dürre und Brandwetter sind unverändert. Zurückgehaltene Jahre (Vorhersage ÷ Beobachtung):
+
+| Geeicht an | verglichen | alt | neu |
+|---|---|---|---|
+| 2010–2026 | 2003–2009, Mittel | 1,93 | 1,87 |
+| 2000–2022 | 2023 / 2024 / 2025 / 2026 | 1,02 / 1,41 / 4,25 / 31,4 | 1,02 / 1,42 / 4,28 / 31,6 |
+| ohne 2018–2022 | 2018 / 2019 / 2020 / 2021 / 2022 | 0,89 / 1,68 / 1,85 / 1,49 / 1,76 | 0,87 / 1,64 / 1,84 / 1,51 / 1,76 |
+
+Praktisch gleich; die Schwächen bei 2025 und 2026 bleiben.
+
+### 15.5 Prüfungen
+
+- `stand5.test.js`: Erwartung der Buchenschwelle −4,8 → −1,65 °C, weil sich die Kennzahl geändert hat; Obergrenze des Nassschnees neu geprüft.
+- Neu: `stand9.test.js` (zwei Prüfungen: Lobenstein April 1980, Messgröße des Buchenfrosts).
+- 245 Prüfungen, 245 bestanden. Keine Prüfgrenze gelockert.

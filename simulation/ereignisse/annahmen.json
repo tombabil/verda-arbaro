@@ -99,7 +99,7 @@
    "wert": 0.5,
    "einheit": "relativer Faktor",
    "bereich": "sturm",
-   "begruendung": "Die Gefährdung nimmt ab 20 m Oberhöhe deutlich zu und ist ab 30 m gleichbleibend hoch (rn-sturm-oberhoehe-zunahme, rn-sturm-oberhoehe-plateau). Annahme: unter 20 m Baumhöhe halbe Gefährdung, linear bis 30 m auf volle Gefährdung. Stand 8, geprüft an der Bundeswaldinventur 2012–2022 (Fichte, sechs Länder, 617 Schadecken): Die Schadenschance folgt dieser Funktion mit dem Exponenten 1,10 (0,69–1,50), 1 wäre genaue Übereinstimmung (rs-bwi-sturm-fichte-hoehenfunktion-exponent). Sie passt etwas besser als ein gleichmäßiger Anstieg von 1,44 je 10 m (rs-bwi-sturm-fichte-hoehe-or); Schadquoten 4,3 % unter 15 m, 7,3 bis 20 m, 7,8 bis 25 m, 9,8 bis 30 m, 11,3 ab 30 m. Unverändert. Die logistischen Koeffizienten von Albrecht (2009) werden aus Lizenzgründen nicht genutzt."
+   "begruendung": "Die Gefährdung nimmt ab 20 m Oberhöhe deutlich zu und ist ab 30 m gleichbleibend hoch (rn-sturm-oberhoehe-zunahme, rn-sturm-oberhoehe-plateau). Annahme: unter 20 m Baumhöhe halbe Gefährdung, linear bis 30 m auf volle Gefährdung. Stand 8, geprüft an der Bundeswaldinventur 2012–2022 (Fichte, sechs Länder, 618 Schadecken): Die Schadenschance folgt dieser Funktion mit dem Exponenten 1,10 (0,70–1,51), 1 wäre genaue Übereinstimmung (rs-bwi-sturm-fichte-hoehenfunktion-exponent). Sie passt etwas besser als ein gleichmäßiger Anstieg von 1,45 je 10 m (rs-bwi-sturm-fichte-hoehe-or); Schadquoten 4,3 % unter 15 m, 7,3 bis 20 m, 7,8 bis 25 m, 9,8 bis 30 m, 11,3 ab 30 m. Unverändert. Die logistischen Koeffizienten von Albrecht (2009) werden aus Lizenzgründen nicht genutzt."
   },
   "sturm-hoehenfaktor-landesmittel": {
    "wert": 0.75,
@@ -117,7 +117,7 @@
    "wert": 1.35,
    "einheit": "Faktor",
    "bereich": "sturm",
-   "begruendung": "Frisch aufgelichtete Bestände und Bestandesränder. Bis Stand 7 galt 1,5 ohne Beleg. Bundeswaldinventur, Fichte ab 20 m Höhe, sechs Länder: Nach Entnahme von bis zu 40 % der Probebäume 2002–2012 waren 2012–2022 1,35-mal so viele Traktecken vom Sturm geschädigt wie ohne Entnahme (rs-bwi-sturm-fichte-auflichtung); mit Höhe, Grundfläche, Laubholz und Land im Modell beträgt das Chancenverhältnis für jede Entnahme gegen keine 1,37 (1,09–1,72) (rs-bwi-sturm-fichte-entnahme-or). Schwächen: Das Jahr des Eingriffs ist unbekannt, nach mehr als 40 % Entnahme ist kein Zuschlag gesichert, und an der Grenze des Moduls (ab 20 % gegen darunter) beträgt das Chancenverhältnis nur 1,14 (0,92–1,41) (rs-bwi-sturm-fichte-entnahme-ab-20-or). Thüringen allein: 1,37 (0,64–2,90). Vertretbar sind also Werte zwischen 1 und 1,7. Für Ränder gilt derselbe Faktor als Annahme weiter; die Inventur sagt dazu nichts, belegt ist nur die Richtung für Westränder."
+   "begruendung": "Frisch aufgelichtete Bestände und Bestandesränder. Bis Stand 7 galt 1,5 ohne Beleg. Bundeswaldinventur, Fichte ab 20 m Höhe, sechs Länder: Nach Entnahme von bis zu 40 % der Probebäume 2002–2012 waren 2012–2022 1,41-mal so viele Traktecken vom Sturm geschädigt wie ohne Entnahme (rs-bwi-sturm-fichte-auflichtung); mit Höhe, Grundfläche, Laubholz und Land im Modell beträgt das Chancenverhältnis für jede Entnahme gegen keine 1,41 (1,12–1,77) (rs-bwi-sturm-fichte-entnahme-or), als Risikoverhältnis rund 1,36. Der Rechenwert stammt aus der ersten Rechnung (1,35 und 1,37) und bleibt, weil er weiter im Bereich liegt. Schwächen: Das Jahr des Eingriffs ist unbekannt, nach mehr als 40 % Entnahme ist kein Zuschlag gesichert, und an der Grenze des Moduls (ab 20 % gegen darunter) beträgt das Chancenverhältnis nur 1,15 (0,93–1,42) (rs-bwi-sturm-fichte-entnahme-ab-20-or). Thüringen allein: 1,37 (0,64–2,90). Vertretbar sind also Werte zwischen 1 und 1,7. Für Ränder gilt derselbe Faktor als Annahme weiter; die Inventur sagt dazu nichts, belegt ist nur die Richtung für Westränder."
   },
   "sturm-auflichtung-grenzen": {
    "wert": {
@@ -132,7 +132,7 @@
    "wert": 1,
    "einheit": "Faktor",
    "bereich": "sturm",
-   "begruendung": "Kein Effekt. Bis Stand 7 galt 0,75 (Nadelbäume in Beständen ab 10 % Laubholz ein Viertel weniger gefährdet), gestützt nur auf die Aussage, 10–20 % Laubholz stabilisierten deutlich (rn-sturm-laubholzbeimischung-stabil, ohne Zahl). In der Bundeswaldinventur 2012–2022 ist in Fichtenbeständen (ab 50 % Fichte) kein Schutz nachweisbar: Chancenverhältnis 1,07 (0,87–1,30) für sechs Länder (rs-bwi-sturm-fichte-laubanteil-or); 0,75 liegt außerhalb dieses Bereichs. In Thüringen allein 1,99 (1,14–3,46) bei 70 Schadecken, also eher mehr Schaden; darauf wird kein Zuschlag gestützt. Der Wert 1 heißt nicht, dass Mischung in jedem Bestand wirkungslos ist: geprüft sind nur überwiegende Fichtenbestände, Beobachtungsdaten. Für Prüfungen der Spanne lässt sich der Wert hier ändern."
+   "begruendung": "Kein Effekt. Bis Stand 7 galt 0,75 (Nadelbäume in Beständen ab 10 % Laubholz ein Viertel weniger gefährdet), gestützt nur auf die Aussage, 10–20 % Laubholz stabilisierten deutlich (rn-sturm-laubholzbeimischung-stabil, ohne Zahl). In der Bundeswaldinventur 2012–2022 ist in Fichtenbeständen (ab 50 % Fichte) kein Schutz nachweisbar: Chancenverhältnis 1,07 (0,88–1,30) für sechs Länder (rs-bwi-sturm-fichte-laubanteil-or); 0,75 liegt außerhalb dieses Bereichs. In Thüringen allein 1,99 (1,14–3,46) bei 70 Schadecken, also eher mehr Schaden; darauf wird kein Zuschlag gestützt. Der Wert 1 heißt nicht, dass Mischung in jedem Bestand wirkungslos ist: geprüft sind nur überwiegende Fichtenbestände, Beobachtungsdaten. Für Prüfungen der Spanne lässt sich der Wert hier ändern."
   },
   "sturm-grossereignis-faelle": {
    "wert": {
@@ -236,7 +236,7 @@
    "wert": 1,
    "einheit": "Faktor",
    "bereich": "duerre",
-   "begruendung": "Kein Effekt. Bis Stand 7 galt 1,5 als Obergrenze für Hangposition und Einstrahlung zusammen (je Merkmal ×1,22), gestützt auf die Aussage, Südhänge, Kuppen, Ränder und aufgelichtete Buchenbestände seien besonders gefährdet (nwfva-2019-waldschutzinfo-buche, S. 1, 5; ohne Zahl). In der Bundeswaldinventur 2012–2022 ist das für abgestorbene Buchen nicht nachweisbar: Südhang gegen eben 0,86 (0,60–1,25), West 1,00 (0,69–1,43), Kamm 0,88 (0,50–1,56) (rs-bwi-buche-tot-sued-or); nach Entnahmen 2002–2012 starben sogar weniger Buchen, 0,71 (0,56–0,89) (rs-bwi-buche-tot-entnahme-or). Für Ränder gibt es keine Zahl. Grenze: Entnommene absterbende Buchen fehlen in den Daten. Die Hangneigung ist an die Stelle getreten (duerre-neigung-buche). Der Rechenweg bleibt erhalten, damit sich die Spanne prüfen lässt."
+   "begruendung": "Kein Effekt. Bis Stand 7 galt 1,5 als Obergrenze für Hangposition und Einstrahlung zusammen (je Merkmal ×1,22), gestützt auf die Aussage, Südhänge, Kuppen, Ränder und aufgelichtete Buchenbestände seien besonders gefährdet (nwfva-2019-waldschutzinfo-buche, S. 1, 5; ohne Zahl). In der Bundeswaldinventur 2012–2022 ist das für abgestorbene Buchen nicht nachweisbar: Südhang gegen eben 0,86 (0,61–1,22), West 0,94 (0,66–1,32), Kamm 0,87 (0,52–1,46) (rs-bwi-buche-tot-sued-or); nach Entnahmen 2002–2012 starben sogar weniger Buchen, 0,77 (0,62–0,95) (rs-bwi-buche-tot-entnahme-or). Für Ränder gibt es keine Zahl. Grenze: Entnommene absterbende Buchen fehlen in den Daten. Die Hangneigung ist an die Stelle getreten (duerre-neigung-buche). Der Rechenweg bleibt erhalten, damit sich die Spanne prüfen lässt."
   },
   "duerre-neigung-buche": {
    "wert": {
@@ -246,7 +246,7 @@
    },
    "einheit": "Kennungen",
    "bereich": "duerre",
-   "begruendung": "Dürre-Absterben der Buche × 1,31^((Neigung − Bezug) ÷ 10°). Beleg: Abgestorbene Buchen 2012–2022, sechs Länder, 1,31 (1,14–1,50) je 10 Grad Neigung, 655 tote Probebäume. Der Befund hält ohne Sachsen-Anhalt (1,34; 1,15–1,55), bei Bäumen ab 25 cm (1,27; 1,09–1,48) und auf Ecken, an denen zwischen den Aufnahmen gar nicht entnommen wurde (1,27; 1,09–1,49); er entsteht also nicht nur dadurch, dass am Steilhang weniger Totholz geräumt wird. Schwächen: In Thüringen allein 1,14 (0,82–1,58), nicht gesichert; bis 25 Grad Neigung 1,17 (0,91–1,51), der Anstieg kommt vor allem von Steilhängen; ob er dürrebedingt ist, lässt sich nicht trennen, weil die Inventur 2012 abgestorbene Bäume nicht gesondert führt. Das Chancenverhältnis wird bei rund 3 % Absterben als Faktor gelesen. Der Bezug 14,4 Grad ist so gewählt, dass der Faktor im Mittel der Thüringer Buchen 1 ergibt; die Eichung der Dürre bleibt damit gültig. Oberhalb von 37 Grad (99 % der Thüringer Buchen) steigt der Faktor nicht weiter. Ohne Angabe der Neigung (kontext.hangneigung) gilt 1."
+   "begruendung": "Dürre-Absterben der Buche × 1,33^((Neigung − Bezug) ÷ 10°). Beleg: Abgestorbene Buchen 2012–2022, sechs Länder, 1,33 (1,17–1,52) je 10 Grad Neigung, 761 tote Probebäume (bis 24.12.2026 1,31 mit 655 Bäumen; frisch abgestorbene galten als lebend). Der Befund hält ohne Sachsen-Anhalt (1,36; 1,18–1,57), bei Bäumen ab 25 cm (1,28; 1,11–1,49) und auf Ecken, an denen zwischen den Aufnahmen gar nicht entnommen wurde (1,27; 1,10–1,48); er entsteht also nicht nur dadurch, dass am Steilhang weniger Totholz geräumt wird. Schwächen: In Thüringen allein 1,21 (0,89–1,64), nicht gesichert; bis 25 Grad Neigung 1,20 (0,94–1,53), der Anstieg kommt vor allem von Steilhängen; ob er dürrebedingt ist, lässt sich nicht trennen, weil die Inventur 2012 abgestorbene Bäume nicht gesondert führt. Das Chancenverhältnis wird bei rund 3 % Absterben als Faktor gelesen. Der Bezug 14,5 Grad ist so gewählt, dass der Faktor im Mittel der Thüringer Buchen 1 ergibt; die Eichung der Dürre bleibt damit gültig. Oberhalb von 37 Grad (99 % der Thüringer Buchen) steigt der Faktor nicht weiter. Ohne Angabe der Neigung (kontext.hangneigung) gilt 1."
   },
   "duerre-swb-artzuordnung": {
    "wert": {
@@ -618,7 +618,8 @@
   "spaetfrost-schwelle-art": {
    "wert": {
     "buche": {
-     "kennung": "tw-spaetfrost-lt50-buche-austrieb"
+     "kennung": "spaetfrost-buche-schwelle-lufttemperatur-2m",
+     "messgroesse": "luft"
     },
     "alh": {
      "kennung": "tw-spaetfrost-lt50-esche-blattaustritt"
@@ -639,7 +640,13 @@
    },
    "einheit": "Kennung",
    "bereich": "weitere",
-   "begruendung": "Spätfrostschwellen nach Austrieb: Buche −4,8 °C, Esche −3,2 °C (für ALH, deren gefährdetste Art), übrige Laubbäume die empfindliche Obergrenze der Spanne −8,5 bis −3,2 °C. Für Nadelbäume nennt die Wissensbasis keine Frosthärte nach Austrieb (offen), deshalb keine Schwelle."
+   "begruendung": "Spätfrostschwellen nach Austrieb: Buche −1,65 °C Tagesminimum in 2 m Höhe (an Jahrringen kalibriert, ± 0,85 °C; spaetfrost-buche-schwelle-lufttemperatur-2m), verglichen mit der Lufttemperatur und nicht mit dem Bodenminimum. Bis Stand 8 galt der Laborwert −4,8 °C (tw-spaetfrost-lt50-buche-austrieb); er gilt für die Blatttemperatur und ist mit Stationswerten nicht vergleichbar. Für die übrigen Arten gibt es nur Laborwerte; sie werden weiter mit dem Bodenminimum verglichen (Ersatz für die Blatttemperatur), ohne Bodenwert mit der Luft, was Schäden unterschätzt. Esche −3,2 °C (für ALH, deren gefährdetste Art), übrige Laubbäume die empfindliche Obergrenze der Spanne −8,5 bis −3,2 °C. Für Nadelbäume nennt die Wissensbasis keine Frosthärte nach Austrieb (offen), deshalb keine Schwelle."
+  },
+  "nassschnee-obergrenze": {
+   "wert": 1.0,
+   "einheit": "°C Tagesmittel",
+   "bereich": "weitere",
+   "begruendung": "Höchstes Tagesmittel, bei dem Niederschlag als Nassschnee zählt. Bis Stand 8 galt die Obergrenze der Übersicht für Nordeuropa, +0,6 °C (tw-schnee-akkumulation-temperatur); sie verfehlt den Thüringer Schneebruch vom April 1980: In Bad Lobenstein fielen am 23. und 24. April 59 mm bei Tagesmitteln von 0,5 und 0,7 °C, gezählt wurden nur 22 mm. Mit +1,0 °C werden 59 mm gezählt. Notwendig sind nach diesem einen Fall mindestens 0,7 °C, +1,0 ist gerundet. Nebenwirkung an acht Stationen 1991–2020: in Kammlagen 9,7 bis 11,7 statt 7,7 bis 10,3 Lagen ab 40 mm je zehn Jahre, bis 501 m höchstens 0,3 statt 0 (tageswetter-thueringen.md). Die Untergrenze −3 °C bleibt."
   },
   "nassschnee-summenfenster": {
    "wert": 5,
@@ -820,7 +827,7 @@
    },
    "einheit": "Kalibrierwert, Kennung",
    "bereich": "wetter",
-   "begruendung": "Schranken gegen Überanpassung. Klumpung κ wie im bisherigen Käfersatz: Frei geeicht läuft sie an die Suchgrenze (rund 1000, also keine Klumpung), was der beobachteten Bündelung des Befalls widerspricht und die Vorhersage zurückgehaltener Jahre kaum verbessert. Vermehrung je Generation höchstens wie im Labor ohne Gegenspieler und Abwehr des Baums (12 je Weibchen); ohne diese Grenze läuft sie auf 25, und eine Vorhersage aus den Jahren bis 2019 scheitert. Die zweite Schranke wurde nach Sicht der ersten Ergebnisse ergänzt. Die Eichung liegt an ihr an (Prüfbericht, Abschnitt 13.1)."
+   "begruendung": "Schranken gegen Überanpassung. Klumpung κ wie im bisherigen Käfersatz: Frei geeicht läuft sie an die Suchgrenze (rund 1000, also keine Klumpung), was der beobachteten Bündelung des Befalls widerspricht und die Vorhersage zurückgehaltener Jahre kaum verbessert. Vermehrung je Generation höchstens wie im Labor ohne Gegenspieler und Abwehr des Baums (12 je Weibchen); ohne diese Grenze läuft sie auf 25, und eine Vorhersage aus den Jahren bis 2019 scheitert. Die zweite Schranke wurde nach Sicht der ersten Ergebnisse ergänzt. Die Eichung liegt an ihr an (Prüfbericht, Abschnitt 13.1). Bekannte Abweichung (24.12.2026): Im Freiland kamen an stehenden Fichten nur 0,4 bis 5,7 Töchter je Mutter vor, an geworfenen 9,4 bis 9,6. Mit einem Deckel von 9,6 ist die Eichung fast gleich gut (Fehler 13,30 statt 13,25), mit 5,7 schlechter (14,96), auch außerhalb der Eichjahre im Mittel der Blöcke; nur die Vorhersage aus den Jahren bis 2019 gelingt erst mit 5,7. Töchter je Mutter sind zudem nicht dasselbe wie neu befallene Bäume je befallenem Baum. Der Laborwert bleibt (Prüfbericht, Abschnitt 15.3)."
   }
  }
 }

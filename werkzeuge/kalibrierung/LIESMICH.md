@@ -27,6 +27,7 @@ Beide Skripte brauchen nur die Python-Standardbibliothek (ab Python 3.8).
 ## Grenzen
 
 - Probebäume werden über Trakt, Trakteck und Baumnummer verknüpft. Für 2002–2012 enthält die API keine Schicksalskennziffer für ausgefallene Bäume; Nutzung und Absterben lassen sich dort nicht trennen (Feld `abgang_ohne_kennung`).
+- Bäume, die zwischen zwei Aufnahmen gestorben sind und noch stehen, behalten die Kennziffer 0 oder 1 und tragen nur `damage_dead` (Thüringen 2022: 277 Bäume, 2002: 22, 2012 und 2017 keine). `stand()` in `bwi_zuwachs.py` zählt sie als abgestorben; alle Skripte hier benutzen diese Funktion oder prüfen das Feld selbst. Bis 24.12.2026 galten sie in `bwi_zuwachs.py`, `bwi_schaeden.py`, `bwi_modellannahmen.py`, `bwi_tafelvergleich.py`, `bwi_verjuengung.py` und `kalibriere_kern.py` als lebend. `kalibriere_kern.py --ohne-frischtote` rechnet weiter so und erzeugt die gültigen Koeffizienten des Kerns (Prüfbericht des Kerns, Abschnitt 25).
 - Konkurrenz (BAL, G) wird aus der Winkelzählprobe am Trakteck gerechnet. Waldränder werden nicht gespiegelt, Bäume außerhalb des Bestandes fehlen.
 - Die Regression schätzt Standardfehler so, als wären alle Bäume unabhängig. Bäume am selben Trakteck sind es nicht; die wahren Unsicherheiten sind größer.
 
@@ -44,7 +45,7 @@ Das zweite wertet aus (nur Standardbibliothek, deterministisch; `--kreise ORDNER
 ## Koeffizienten des Simulationskerns
 
 ```
-python3 kalibriere_kern.py DATENORDNER [--exploratorien ORDNER [--stand3 [--stand4 [--stand5]]]] [--aus DATEI] [--datum JJJJ-MM-TT]
+python3 kalibriere_kern.py DATENORDNER [--exploratorien ORDNER [--stand3 [--stand4 [--stand5 | --stand6]]]] [--ohne-frischtote] [--aus DATEI] [--datum JJJJ-MM-TT]
 ```
 
 Ohne `--exploratorien` entsteht Stand 1. Seit 23.12.2026 trägt jeder Stand die Volumenfunktion der NW-FVA; gegenüber früheren Läufen ändern sich nur der Block `volumen`, die Prüfwerte und die Namensnennung. Mit dem Argument entsteht Stand 2, die Datei im Repository: Bonität aus mehreren Höhenmessbäumen mit Regressionskalibrierung, Sterbe- und Einwuchsauswertung der Biodiversitäts-Exploratorien, Diagnosen. `ORDNER` enthält die BExIS-Datensätze 31718, 21426, 31487, 22846, 23368 und 32375, entweder als heruntergeladene ZIP-Dateien oder entpackt (`BExIS_<Kennung>_*_data.csv` und `_metadata.txt`, auch in Unterordnern). Das Skript liest sie nur. Die Datensätze stehen unter CC BY 4.0; ihre Datenvereinbarung (Zitat der Datensätze, Dank) gilt auch für die abgeleiteten Werte. Bezug und Bedingungen: `quellen/schall-2025-exploratorien-waldinventuren.md`. Ein Lauf mit Stand 2 dauert etwa sechs Minuten.
@@ -78,7 +79,7 @@ Zwei Läufe mit denselben Daten ergeben eine byte-gleiche Datei. Ein Lauf dauert
 Grenzen zusätzlich zu den oben genannten:
 
 - Die Standardfehler des Skripts `kalibriere_kern.py` sind robust nach Trakten; die Hinweise oben zur Unabhängigkeit gelten nur für `bwi_zuwachs.py`.
-- Das Skript nutzt die Schicksalskennziffern 0/1 (lebend), 2/3/12 (genutzt) und 4/5 (abgestorben); die übrigen bleiben zu Recht außen vor. Nach der Schlüsseltabelle `lookup_tree_status` sind 6, 8, 10 und 1111 keine Abgänge (Bedeutung im Steckbrief `thuenen-2026-bwi-rohdaten-api`).
+- Das Skript nutzt die Schicksalskennziffern 0/1 (lebend), 2/3/12 (genutzt) und 4/5 (abgestorben, dazu frisch abgestorbene mit `damage_dead`); die übrigen bleiben zu Recht außen vor. Nach der Schlüsseltabelle `lookup_tree_status` sind 6, 8, 10 und 1111 keine Abgänge (Bedeutung im Steckbrief `thuenen-2026-bwi-rohdaten-api`).
 - Die Datei steht unter CC BY-SA 4.0 (abgeleitet aus den BWI-Rohdaten) mit Nennung des Thünen-Instituts. Die Exploratorien-Teile (Stand 2) stehen für sich unter CC BY 4.0, mit Zitat der Datensätze und dem vorgegebenen Dank (`simulation/kern/README.md`).
 
 ## bwi_tafelvergleich.py: gemessener Zuwachs gegen Ertragstafel

@@ -26,6 +26,7 @@ export function ausloeseschwellen() {
     },
     nassschnee: {
       temperaturBereich: k('tw-schnee-akkumulation-temperatur'),
+      obergrenze: { annahme: 'nassschnee-obergrenze', wert: annahme('nassschnee-obergrenze') },
       summe5TageMaessig: k('tw-schnee-niederschlag-maessig'),
       summe5TageSchwer: k('tw-schnee-niederschlag-schwer'),
       windAbwurf: k('tw-schnee-wind-abwurf'),
@@ -44,7 +45,8 @@ export function ausloeseschwellen() {
       zuordnung: 'Schätzung: Warnklassen des DWD als Schadschwellen nach dem Vorschlag der Wissensbasis',
     },
     spaetfrost: {
-      buche: k('tw-spaetfrost-lt50-buche-austrieb'),
+      buche: k('spaetfrost-buche-schwelle-lufttemperatur-2m'),
+      bucheBlatt: k('tw-spaetfrost-lt50-buche-austrieb'),
       esche: k('tw-spaetfrost-lt50-esche-blattaustritt'),
       spaetaustreiber: k('tw-spaetfrost-lt50-knospenaufbruch-spaetaustreiber'),
       laubbaum: k('tw-spaetfrost-lt50-blattaustritt-laubbaum'),
@@ -63,11 +65,21 @@ export function ausloeseschwellen() {
 /** Schwellen als einmal gebaute Konstante (für Anzeige). */
 export const AUSLOESESCHWELLEN = ausloeseschwellen();
 
-/** Spätfrostschwelle (LT50, °C) einer Art; null, wenn die Wissensbasis keine hat (Nadelbäume). */
+/** Temperaturbereich (°C Tagesmittel), in dem Niederschlag als Nassschnee zählt: Untergrenze belegt, Obergrenze Annahme. */
+export function nassschneeBereich() {
+  return [spanne('tw-schnee-akkumulation-temperatur')[0], annahme('nassschnee-obergrenze')];
+}
+
+/** Spätfrostschwelle (°C) einer Art; null, wenn die Wissensbasis keine hat (Nadelbäume). Messhöhe: spaetfrostMessgroesse. */
 export function spaetfrostSchwelle(art) {
   const z = annahme('spaetfrost-schwelle-art')[art];
   if (z == null) return null;
   return z.grenze === 'oben' ? spanne(z.kennung)[1] : wert(z.kennung);
+}
+
+/** 'luft' = Tagesminimum in 2 m (an Lufttemperatur geeichte Schwelle), 'boden' = Bodenminimum, ersatzweise Luft. */
+export function spaetfrostMessgroesse(art) {
+  return annahme('spaetfrost-schwelle-art')[art]?.messgroesse ?? 'boden';
 }
 
 /**
@@ -79,7 +91,7 @@ export function spaetfrostSchwelle(art) {
 export function ereignisseAusTageswerten(tage, o = {}) {
   if (!Array.isArray(tage)) throw new Error('ereignisseAusTageswerten braucht Tageswerte');
   const t = [...tage].sort((a, b) => a.tag - b.tag);
-  const [tS0, tS1] = spanne('tw-schnee-akkumulation-temperatur');
+  const [tS0, tS1] = nassschneeBereich();
 
   // Sturm: höchste Tagesböe und Klasse
   let maxBoe = null;
@@ -108,16 +120,17 @@ export function ereignisseAusTageswerten(tage, o = {}) {
   if (maxSchnee >= wert('tw-schnee-niederschlag-schwer')) schneeKlasse = 'schwer';
   else if (maxSchnee >= wert('tw-schnee-niederschlag-maessig')) schneeKlasse = 'maessig';
 
-  // Spätfrost: Bodenminimum (sonst Luftminimum) im Fenster um den Austrieb unter der Artschwelle
+  // Spätfrost: Minimum im Fenster um den Austrieb unter der Artschwelle; Messgröße je Art (2 m oder Boden, sonst 2 m)
   const fT = annahme('spaetfrost-austriebsfenster');
   const spaet = {};
   for (const [art, austrieb] of Object.entries(o.austrieb ?? {})) {
     const s = spaetfrostSchwelle(art);
     if (s == null || austrieb == null) { spaet[art] = null; continue; }
     let min = null;
+    const luft = spaetfrostMessgroesse(art) === 'luft';
     for (const d of t) {
       if (Math.abs(d.tag - austrieb) > fT) continue;
-      const m = d.tminBoden ?? d.tmin;
+      const m = luft ? d.tmin : d.tminBoden ?? d.tmin;
       if (m != null && (min == null || m < min)) min = m;
     }
     spaet[art] = { minimum: min, schwelle: s, schaden: min != null && min < s };

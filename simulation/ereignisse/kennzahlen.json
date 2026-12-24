@@ -1219,13 +1219,13 @@
    "fundstelle": "GENESIS-Online, Tabellen 41261-0010 und 41261-0012; eigene Rechnung aus hs-gesamteinschlag-fichte-th-reihe minus hs-schadholz-gesamt-fichte-th-reihe"
   },
   "em-fichtenvorrat-th-2022": {
-   "wert": 64.8,
+   "wert": 64.9,
    "spanne": null,
    "einheit": "Mio. m³",
-   "quelle": "arenhoevel-2017-fichte-thueringen",
-   "status": "schaetzung",
+   "quelle": "thuenen-2026-bwi-ergebnisdatenbank",
+   "status": "belegt",
    "herkunft": "wissen/zahlen/ereignismodul.json#em-fichtenvorrat-th-2022",
-   "fundstelle": "S. 82 (384 Vfm/ha); Fläche 168.774 ha aus rn-flaeche-fichtengruppe-2022-th"
+   "fundstelle": "Tab. 3.03, Zeile Thüringen (Fichte 121, Tanne 0, Douglasie 2 m³/ha); Holzboden 527.420 ha"
   },
   "em-forstaemter-anzahl-th": {
    "wert": 24,
@@ -5213,7 +5213,7 @@
    "guete": "C"
   },
   "rs-bwi-buche-neigung-bezug-th": {
-   "wert": 14.4,
+   "wert": 14.5,
    "spanne": null,
    "einheit": "Grad",
    "quelle": "thuenen-2026-bwi-rohdaten-api",
@@ -5231,10 +5231,10 @@
    "fundstelle": "eigene Auswertung der BWI-Rohdaten (werkzeuge/kalibrierung/bwi_modellannahmen.py)"
   },
   "rs-bwi-buche-tot-neigung-or": {
-   "wert": 1.31,
+   "wert": 1.33,
    "spanne": [
-    1.14,
-    1.5
+    1.17,
+    1.52
    ],
    "einheit": "Chancenverhältnis",
    "quelle": "thuenen-2026-bwi-rohdaten-api",
@@ -5245,8 +5245,8 @@
   "rs-bwi-buche-tot-sued-or": {
    "wert": 0.86,
    "spanne": [
-    0.6,
-    1.25
+    0.61,
+    1.22
    ],
    "einheit": "Chancenverhältnis",
    "quelle": "thuenen-2026-bwi-rohdaten-api",
@@ -5264,7 +5264,7 @@
    "fundstelle": "eigene Auswertung der BWI-Rohdaten 2012 und 2022 (werkzeuge/kalibrierung/bwi_schaeden.py)"
   },
   "rs-bwi-sturm-fichte-auflichtung": {
-   "wert": 1.35,
+   "wert": 1.41,
    "spanne": null,
    "einheit": "Faktor",
    "quelle": "thuenen-2026-bwi-rohdaten-api",
@@ -5273,10 +5273,10 @@
    "fundstelle": "eigene Auswertung der BWI-Rohdaten 2012 und 2022 (werkzeuge/kalibrierung/bwi_schaeden.py)"
   },
   "rs-bwi-sturm-fichte-entnahme-or": {
-   "wert": 1.37,
+   "wert": 1.41,
    "spanne": [
-    1.09,
-    1.72
+    1.12,
+    1.77
    ],
    "einheit": "Chancenverhältnis",
    "quelle": "thuenen-2026-bwi-rohdaten-api",
@@ -5287,8 +5287,8 @@
   "rs-bwi-sturm-fichte-hoehenfunktion-exponent": {
    "wert": 1.1,
    "spanne": [
-    0.69,
-    1.5
+    0.7,
+    1.51
    ],
    "einheit": "Exponent",
    "quelle": "thuenen-2026-bwi-rohdaten-api",
@@ -5299,7 +5299,7 @@
   "rs-bwi-sturm-fichte-laubanteil-or": {
    "wert": 1.07,
    "spanne": [
-    0.87,
+    0.88,
     1.3
    ],
    "einheit": "Chancenverhältnis",
@@ -5544,6 +5544,18 @@
    "status": "belegt",
    "herkunft": "wissen/zahlen/schadfaktoren-klimaprojektionen.json#spaetfrost-anteil-laubholz-2020-sn",
    "fundstelle": "S. 1"
+  },
+  "spaetfrost-buche-schwelle-lufttemperatur-2m": {
+   "wert": -1.65,
+   "spanne": [
+    -2.5,
+    -0.8
+   ],
+   "einheit": "°C",
+   "quelle": "meyer-2023-spaetfrost-modell-buche",
+   "status": "belegt",
+   "herkunft": "wissen/zahlen/tageswetter-schwellen.json#spaetfrost-buche-schwelle-lufttemperatur-2m",
+   "fundstelle": "S. 7, Tab. 1"
   },
   "spaetfrost-schadflaeche-2020-sn": {
    "wert": 7500,

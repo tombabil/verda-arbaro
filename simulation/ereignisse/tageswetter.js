@@ -21,6 +21,7 @@ import { annahme, wert, spanne } from './kennzahlen.js';
 import { BEZUG } from './klima.js';
 import { himmelsstrahlung, globalstrahlung } from './wasserbilanz.js';
 import { schneedecke } from './schnee.js';
+import { nassschneeBereich } from './ausloeser.js';
 
 let DATEN = null;
 
@@ -268,7 +269,7 @@ function ereignistage(tage, e) {
   hebe(e.mittelsturm, p.mittelsturm_boee);
 
   // Nassschnee: Summe über fünf Tage im Akkumulationsbereich, wie in ausloeser.js
-  const [t0, t1] = spanne('tw-schnee-akkumulation-temperatur');
+  const [t0, t1] = nassschneeBereich();
   const schwelle = wert('tw-schnee-niederschlag-schwer');
   const zaehlt = (d) => d.niederschlag > 0 && d.tmittel >= t0 && d.tmittel <= t1;
   const summe = (i) => { let s = 0; for (let j = i; j < Math.min(tage.length, i + p.schnee_tage); j++) if (zaehlt(tage[j])) s += tage[j].niederschlag; return s; };

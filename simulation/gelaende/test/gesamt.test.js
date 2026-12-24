@@ -7,6 +7,7 @@ import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import * as G from '../index.js';
 import { nah, plateau, zelleBei } from './hilfen.js';
+import { duerreBestand, duerreRate, neigungsfaktorBuche } from '../../ereignisse/duerre.js';
 
 // Hochfläche mit Böschung, auf 1 m angelegt und im Ablauf auf 5 m vergröbert
 const fein = plateau(300, 0.4, 50, 1000, 1000, 1);
@@ -68,6 +69,30 @@ test('Werte je Bestand: Mehrheitsregel, Mittel, Gelände für das Wirtschaftsmod
   for (const p of zellen) maske[p] = 1;
   nah(G.bestandWerte(g, f, maske).sturmFaktor, b.sturmFaktor, 1e-12);
   assert.throws(() => G.bestandWerte(g, f, []));
+});
+
+test('Hangneigung im Kontext: Dürre der Buche im Ereignismodul folgt der Neigung des Bestands', () => {
+  const bestand = (bed) => {
+    const zellen = [];
+    for (let p = 0; p < g.neigung.length; p++) if (bed(p)) zellen.push(p);
+    return G.bestandWerte(g, f, zellen);
+  };
+  const steil = bestand((p) => g.neigung[p] > 15);
+  const flach = bestand((p) => g.neigung[p] < 1);
+  assert.equal(steil.kontext.hangneigung, steil.gelaende.hangneigung);
+  // der Kontext geht unverändert an das Ereignismodul: % hinein, Grad erst dort
+  const erwartet = neigungsfaktorBuche(steil.kontext.hangneigung) / neigungsfaktorBuche(flach.kontext.hangneigung);
+  assert.ok(erwartet > 1.5, `steiler Hang gegen Ebene ${erwartet}`);
+  nah(duerreRate('buche', 0.3, steil.kontext) / duerreRate('buche', 0.3, flach.kontext), erwartet, 1e-9);
+  assert.equal(duerreRate('eiche', 0.3, steil.kontext), duerreRate('eiche', 0.3, flach.kontext));
+  // ganzer Weg über die Abgangsliste: derselbe Bestand, derselbe Zufall, mehr tote Buchen am Steilhang
+  const tote = (kontext) => {
+    const baeume = Array.from({ length: 50 }, (_, i) => ({ id: i + 1, art: 'buche', bhd: 40, hoehe: 28, alter: 120, n: 5 }));
+    const rest = new Map(baeume.map((b) => [b.id, b.n]));
+    const { abgaenge } = duerreBestand({ baeume, rest, flaeche: 1, D: 0.3, kontext: { ...kontext, nutzung: 'bewirtschaftet' }, zufall: () => 0.5, vol: () => 1 });
+    return abgaenge.reduce((s, a) => s + a.n, 0);
+  };
+  nah(tote(steil.kontext) / tote(flach.kontext), erwartet, 1e-6);
 });
 
 test('Schalter Hochfläche: ebene Zellen der Hochfläche erhalten einen gedämpften Abschlag', () => {

@@ -367,7 +367,8 @@ test('Auslöseschwellen: Daten mit Kennung und Status, Schätzungen gekennzeichn
   assert.equal(AUSLOESESCHWELLEN.waldbrand.feuerverbotAbStufe.wert, 4);
   assert.equal(AUSLOESESCHWELLEN.nassschnee.summe5TageSchwer.wert, 60);
   assert.equal(AUSLOESESCHWELLEN.nassschnee.schneelastSchadenNadelholz.status, 'schaetzung');
-  assert.equal(AUSLOESESCHWELLEN.spaetfrost.buche.wert, -4.8);
+  assert.equal(AUSLOESESCHWELLEN.spaetfrost.buche.wert, -1.65);
+  assert.equal(AUSLOESESCHWELLEN.nassschnee.obergrenze.wert, 1);
   assert.ok(AUSLOESESCHWELLEN.sturm.einzelwurfAbBoee.spanne[0] < AUSLOESESCHWELLEN.sturm.flaechenschadenAbBoee.spanne[0]);
 });
 

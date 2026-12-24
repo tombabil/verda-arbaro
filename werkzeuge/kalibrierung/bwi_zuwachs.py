@@ -41,6 +41,7 @@ ZF = 4.0  # Zählfaktor der Winkelzählprobe, m²/ha je Probebaum
 LEBEND = {"0", "1"}  # neuer bzw. wiederholt aufgenommener Probebaum
 GENUTZT = {"2", "3", "12"}
 ABGESTORBEN = {"4", "5"}
+FRISCH_TOT = "5"  # so zählt stand() Bäume, die laut damage_dead in den letzten zwölf Monaten abgestorben sind
 SONSTIG = {"9", "11"}  # nicht auffindbar; ausgeschieden außerhalb der Stichprobe
 KLASSEN = [(70, 200), (200, 300), (300, 400), (400, 500), (500, 600), (600, 2000)]  # BHD in mm
 PERIODEN = [("bwi2002", "bwi2012"), ("bwi2012", "bwi2022")]
@@ -74,6 +75,13 @@ def zahl(text):
         return None
 
 
+def stand(b):
+    """Kennziffer des Probebaums; ein frisch abgestorbener (Merkmal damage_dead, weniger als 12 Monate tot) behält in
+    den Rohdaten die Kennziffer eines lebenden Baums (0, 1) und zählt hier als abgestorben."""
+    s = b["tree_status"]
+    return FRISCH_TOT if s in LEBEND and b.get("damage_dead") == "True" else s
+
+
 def lade(ordner, land, inv):
     punkte = {}
     with open(os.path.join(ordner, f"plot_{land}_{inv}.csv"), encoding="utf-8") as f:
@@ -96,7 +104,7 @@ def lebende_wzp(baeume):
     je_ecke = defaultdict(list)
     for b in baeume.values():
         d = zahl(b["dbh"])
-        if b["tree_status"] in LEBEND and d and d >= 70:
+        if stand(b) in LEBEND and d and d >= 70:
             je_ecke[b["_ecke"]].append(d)
     return je_ecke
 
@@ -188,7 +196,7 @@ def main():
         ecken_beide = set()
         for key, ba in baeume_a.items():
             d_a = zahl(ba["dbh"])
-            if ba["tree_status"] not in LEBEND or not d_a or d_a < 70:
+            if stand(ba) not in LEBEND or not d_a or d_a < 70:
                 continue
             if ba["_ecke"] not in ecken_mit_b:
                 continue  # Trakteck in der Folgeinventur ohne Probebäume (z. B. Kahlfläche, nicht aufgenommen)
@@ -196,7 +204,7 @@ def main():
             art = gruppe(ba["tree_species"])
             n_ha = ZF / g_m2(d_a)
             bb = baeume_b.get(key)
-            st = bb["tree_status"] if bb else None
+            st = stand(bb) if bb else None
             if bb is None:
                 fall = "abgang_ohne_kennung"
             elif st == "1":
@@ -242,7 +250,7 @@ def main():
         # Einwuchs: neue Probebäume (Kennziffer 0) an Ecken, die in beiden Inventuren Probebäume hatten
         for bb in baeume_b.values():
             d_b = zahl(bb["dbh"])
-            if bb["tree_status"] == "0" and bb["_ecke"] in ecken_beide and d_b and d_b >= 70:
+            if stand(bb) == "0" and bb["_ecke"] in ecken_beide and d_b and d_b >= 70:
                 art = gruppe(bb["tree_species"])
                 t = jahre(ecken_a[bb["_ecke"]], ecken_b[bb["_ecke"]]) if bb["_ecke"] in ecken_a else 10.0
                 schl = "unter10cm" if d_b < 100 else "ab10cm"
@@ -289,7 +297,7 @@ def main():
         for art in ("Buche", "Fichte", "Kiefer", "Eiche"):
             r1, r2 = [], []
             for k, b in b7.items():
-                if k not in b3 or k not in b4 or b["tree_status"] != "1" or b4[k]["tree_status"] != "1":
+                if k not in b3 or k not in b4 or stand(b) != "1" or stand(b4[k]) != "1":
                     continue
                 if gruppe(b3[k]["tree_species"]) != art:
                     continue

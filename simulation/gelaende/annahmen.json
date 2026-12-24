@@ -266,8 +266,10 @@
     "id": "sa-sturm-hauptwindrichtung",
     "wert": 247.5,
     "einheit": "Grad (Azimut, woher der Wind kommt)",
-    "begruendung": "West-Südwest. Für Thüringer Stürme (Kyrill, Friederike) ist keine Hauptwindrichtung belegt; für Lothar in Baden-Württemberg ergab sich etwa 255° (rs-sturm-lothar-hauptwindrichtung-bw), die Winterstürme kommen nach Albrecht aus W, NW und SW (rs-sturm-topex-gewicht-west). WSW ist die nächste Himmelsrichtung im 22,5°-Raster.",
+    "begruendung": "West-Südwest. In den stärksten Stunden kam der Wind in Thüringen bei Kyrill im Mittel aus 254° (acht Stationen, 227–274°, rs-sturm-kyrill-windrichtung-th) und bei Friederike aus 257° (neun Stationen, 231–266°, rs-sturm-friederike-windrichtung-th), jeweils ± 4–5° Standardfehler; Lothar in Baden-Württemberg etwa 255° (rs-sturm-lothar-hauptwindrichtung-bw). WSW ist die nächste Himmelsrichtung im 22,5°-Raster; der Abstand von 7 bis 10° liegt innerhalb des Luv-Fensters (sa-sturm-luv-fenster).",
     "belege": [
+      "rs-sturm-kyrill-windrichtung-th",
+      "rs-sturm-friederike-windrichtung-th",
       "rs-sturm-lothar-hauptwindrichtung-bw",
       "rs-sturm-topex-gewicht-west"
     ],
@@ -341,7 +343,7 @@
       "deckel": 1.5
     },
     "einheit": "Zuschlag auf den Faktor 1; Anteil; Faktor",
-    "begruendung": "Faktor = min(Deckel, 1 + a_Besonnung · s + a_Kuppe · k) mit k = 1 auf Rücken, 0,5 am Oberhang. Belegt sind nur die Richtungen (Buchdrucker: besonnte Süd-/Südwestränder, Einstrahlung erklärt Befall; Dürre: Kuppen, Grate, Süd- und Westhänge). Stärken fehlen in allen frei lesbaren Quellen. Zusammen höchstens 1,5, damit großräumig die Witterung bestimmend bleibt (Wissenseintrag Relief und Störungen, Vorschlag Dürre); das entspricht dem bisherigen Faktor duerre-faktor-exposition-buche des Ereignismoduls. Beim Käfer zählt die Kuppe weniger als die Besonnung, weil für ihn die Einstrahlung belegt ist, die Hangposition nur in einem Prädispositionssystem.",
+    "begruendung": "Faktor = min(Deckel, 1 + a_Besonnung · s + a_Kuppe · k) mit k = 1 auf Rücken, 0,5 am Oberhang. Belegt sind nur die Richtungen (Buchdrucker: besonnte Süd-/Südwestränder, Einstrahlung erklärt Befall; Dürre: Kuppen, Grate, Süd- und Westhänge). Stärken fehlen in allen frei lesbaren Quellen. Zusammen höchstens 1,5, damit großräumig die Witterung bestimmend bleibt (Wissenseintrag Relief und Störungen, Vorschlag Dürre); das entsprach dem früheren Faktor duerre-faktor-exposition-buche des Ereignismoduls; seit 24.12.2026 rechnet dieses die Dürre der Buche aus der Hangneigung (kontext.hangneigung), der Dürrefaktor hier geht dort nicht ein. Beim Käfer zählt die Kuppe weniger als die Besonnung, weil für ihn die Einstrahlung belegt ist, die Hangposition nur in einem Prädispositionssystem.",
     "status": "spielannahme"
   },
   {

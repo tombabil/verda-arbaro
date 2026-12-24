@@ -25,6 +25,7 @@ import sys
 
 import numpy as np
 
+from bwi_zuwachs import stand
 from kalibriere_kern import formzahl
 
 HIER = os.path.dirname(os.path.abspath(__file__))
@@ -92,7 +93,7 @@ def inv(l, j):
     if (l, j) not in C:
         C[l, j] = lade(l, j)
     return C[l, j]
-steht = lambda t: t['tree_status'] in ('0', '1') and t['stand_layer'] in ('1', '2', '3') and ((f(t['dbh']) or 0) >= 70)
+steht = lambda t: stand(t) in ('0', '1') and t['stand_layer'] in ('1', '2', '3') and ((f(t['dbh']) or 0) >= 70)
 
 
 def hoehenfaktor(E, codes, art, G, dq):
@@ -127,7 +128,7 @@ def ernte(l, a, b, name, hg, form='treegross', hmin=1):
         rs = []
         for k, t2 in T2.items():
             t1 = T1.get(k)
-            if not t1 or t2['tree_status'] != '1' or t1['tree_status'] not in ('0', '1') or (t1['tree_species'] != t2['tree_species']) or (t1['tree_species'] not in codes) or (t1['stand_layer'] != '1'):
+            if not t1 or stand(t2) != '1' or stand(t1) not in ('0', '1') or (t1['tree_species'] != t2['tree_species']) or (t1['tree_species'] not in codes) or (t1['stand_layer'] != '1'):
                 continue
             d1, d2, al = (f(t1['dbh']), f(t2['dbh']), f(t1['tree_age']))
             if not d1 or not d2 or (not al) or (d1 < 70) or (t1['dbh_height'] not in ('', '130')) or (t2['dbh_height'] not in ('', '130')):

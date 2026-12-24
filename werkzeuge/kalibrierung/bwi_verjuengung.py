@@ -35,7 +35,7 @@ import os
 import sys
 from collections import defaultdict
 
-from bwi_zuwachs import gruppe as bwi_gruppe
+from bwi_zuwachs import gruppe as bwi_gruppe, stand as bwi_stand
 
 ARTEN = ["buche", "fichte", "kiefer", "eiche", "laerche", "douglasie", "tanne", "alh", "aln"]
 NAME = {"Buche": "buche", "Fichte": "fichte", "Kiefer": "kiefer", "Eiche": "eiche", "Lärche": "laerche",
@@ -77,7 +77,7 @@ def lade(plotordner, vordner, land, inv, kreise=None):
     pt = os.path.join(plotordner, f"tree_{land}_{inv}.csv")
     with open(pt, encoding="utf-8") as f:
         for b in csv.DictReader(f):
-            if b["plot_id"] in punkte and b["tree_status"] in ("0", "1") and b["tree_species"]:
+            if b["plot_id"] in punkte and bwi_stand(b) in ("0", "1") and b["tree_species"]:
                 try:
                     d = float(b["dbh"]) / 10.0
                 except ValueError:
