@@ -10,13 +10,14 @@ Hauptadresse ist [codeberg.org/tombabil/verda-arbaro](https://codeberg.org/tomba
 
 ## Stand
 
-Das Projekt steht am Anfang. Zuerst entsteht die Wissensbasis, danach die Simulation. Der Fahrplan steht in [docs/FAHRPLAN.md](docs/FAHRPLAN.md), die Änderungen in [CHANGELOG.md](CHANGELOG.md).
+Die Wissensbasis und sechs Simulationsmodule (Wachstum, Ereignisse, Wirtschaft, Betrieb, Wild, Gelände) liegen vor und werden laufend erweitert und geeicht. Die letzte vergebene Version ist 0.1.0; alles Spätere steht im Änderungsprotokoll unter „Unveröffentlicht“. Der Fahrplan steht in [docs/FAHRPLAN.md](docs/FAHRPLAN.md), die Änderungen in [CHANGELOG.md](CHANGELOG.md).
 
 ## Aufbau
 
 - `wissen/` – die Wissensbasis: ein Eintrag pro Thema, jede Aussage mit Quelle. Regeln in [wissen/README.md](wissen/README.md).
 - `quellen/` – ein Steckbrief pro Quelle mit Herkunft, Lizenz und Verlässlichkeit.
 - `wissen/zahlen/` – alle Kennzahlen mit Quelle und Fundstelle. Sie speisen später die Simulation.
+- `simulation/` – die Simulationsmodule mit Tests und Prüfberichten, dazu der gemeinsame Parametersatz. Tests je Modul: `node --test simulation/<modul>/test/`.
 - `werkzeuge/` – Prüfwerkzeuge. `python3 werkzeuge/pruefe_wissen.py` prüft Form, Quellenbezug und Lizenzen.
 - `docs/` – Fahrplan und Projektdokumente.
 
