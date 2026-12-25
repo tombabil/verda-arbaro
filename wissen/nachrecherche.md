@@ -560,10 +560,6 @@ Erledigt (geprüft 23.12.2026): Die Abgleichzeilen der Praxisstimmen verweisen a
 - Kennzahlen am Kalibrierstand: nicht einzeln nachgeprüft.
 - Getrennte Befallszahlen für Buchdrucker und Kupferstecher in Thüringen ab 2020 (2018 und 2019 liegen vor).
 
-Nachtrag vom 24.12.2026 (ersetzt die entsprechenden Punkte oben):
-
-- Kennzahlen am Kalibrierstand: nicht einzeln nachgeprüft.
-
 ## Nach der Prüfung des Thüringer Jagd- und Stiftungsrechts (20.12.2026)
 
 - § 56 Abs. 1 Nr. 3 ThJG: Ein Bußgeld ist wegen des falschen Verweises zweifelhaft (Lesart); eine Entscheidung fehlt.
@@ -588,11 +584,7 @@ Nachtrag vom 24.12.2026 (ersetzt die entsprechenden Punkte oben):
 ## Nach der Umstellung des Wirtschaftsmoduls und dem Lichtversuch im Kern (20.12.2026)
 
 - Wirtschaft: Index der vollmechanisierten Ernte 2011–2023; Mehrkosten je 100 m am Hang mit Neigungsklassen; Kostenindex 2023–2025 für den Gebirgsharvester.
-- Kern: Die Lichtfunktion ohne Untergrenze ist verworfen und durch die weiche Untergrenze ersetzt. Offen bleiben die Lichtverteilung im Bestand statt des Mittelwerts und die Antwort der Verjüngung unter 5 % Licht.
-
-Nachtrag vom 24.12.2026 (ersetzt die entsprechenden Punkte oben):
-
-- Kern: Offen bleiben die Lichtverteilung im Bestand statt des Mittelwerts und die Antwort der Verjüngung unter 5 % Licht. Beides wurde erneut gesucht und nicht gefunden.
+- Kern: Die Lichtfunktion ohne Untergrenze ist verworfen und durch die weiche Untergrenze ersetzt. Offen bleiben die Lichtverteilung im Bestand statt des Mittelwerts und die Antwort der Verjüngung unter 5 % Licht; beides wurde am 24.12.2026 erneut gesucht und nicht gefunden.
 
 ## Nach der dritten Runde der Praxisstimmen (21.12.2026)
 
@@ -799,10 +791,7 @@ Sieben Einträge (Gesamtübersicht je Flächenart; Amphibien und Reptilien; Libe
 ## Nach der Verzahnung der Module (22.12.2026)
 
 - Reinertrag des Prüfbetriebs: Abstand zu den Referenzwerten, siehe spätere Abschnitte zum Wirtschaftsmodul (nicht bearbeitet).
-- Offen: Spätfrost-Schadanteile je Bestand; Zeile für Saat im Arbeitskalender; Seilkran und Pferd als Rechensatz; Äsungsindex aus dem Offenlandanteil.
-
-Nachtrag vom 24.12.2026 (ersetzt die entsprechenden Punkte oben):
-
+- Offen: Zeile für Saat im Arbeitskalender; Seilkran und Pferd als Rechensatz; Äsungsindex aus dem Offenlandanteil.
 - Spätfrost: Schwere im getroffenen Bestand ist für die Buche belegt; offen bleibt, welcher Teil der Bestände getroffen wird. Stationswerte in 2 m mit −1,65 °C vergleichen, nicht mit dem Laborwert −4,8 °C.
 
 ## Nach der Recherche zu Jagdarten (22.12.2026)
@@ -937,7 +926,7 @@ Wetter und Käfer:
 
 - Die Wärmesummen für Schwärmen (60,5) und Befall (140,3 Gradtage) des Buchdruckers zählen Tageshöchstwerte, nicht Tagesmittel [baier-2007-phenips]; mit Tagesmitteln kam der Befall in Thüringen 23–31 Tage zu spät.
 - Erledigt: Brände je Stufe des Waldbrandgefahrenindex (`wbg-brandrate-*`); Ostthüringer Kreise mit eigener Gefährdungsregion (aus Daten erschlossen).
-- Die Käfergenerationen aus dem Tageswetter rechnen mit zu viel Sonne. Mit Rindentemperatur gleich Lufttemperatur treffen sie die Befallsreihe besser als der Weg über die Sommertemperatur (Fehler 7,0 gegen 10,2; an einer kurzen Reihe mit vielen Varianten verglichen). Umstellung und Neueichung stehen aus.
+- Die Käfergenerationen aus dem Tageswetter rechnen mit zu viel Sonne; siehe Abschnitt „Nach der Neueichung von Käfer und Brandzahl“.
 - Offen: gemessener Flächenanteil besonnter Fichten je Höhenstufe; amtliche Karte der Regionen des Waldbrandgefahrenindex; Grund der Zeitdrift in Artern; Brandfläche je Gefahrenstufe; amtliche Zeit für das Büchsenlicht.
 
 Holz:
@@ -961,36 +950,18 @@ Verjüngung und Verbiss:
 - Verbiss in Lücken: Zaunpaare nur mit Rehwild über zehn Jahre auf Freiflächen, mit Höhe und Zahl je Baumart, weiter nicht gefunden. Die Bundeswaldinventur zeigt keinen allgemeinen Aufschlag auf offenen Punkten (0,88 und 1,09); der Aufschlag im Modell ist zu prüfen. Moser u. a. 2008 weiter nur als Vorfassung gelesen.
 - Höhenverlust beim Bergahorn: Der Widerspruch ist durch leittrieblose Pflanzen, abgebissenes Stück und Folgejahre erklärbar (Schätzung 0,8 bis 1 Jahr). Offen bleibt eine Messreihe an denselben Pflanzen, auch für die Tanne.
 - Buche: Höhe ohne zu mit Zaun belegt 0,76 und 0,84, im Modell 0,94.
-- Verjüngungsdichte in Lücken: Thüringer Werte aus der Bundeswaldinventur liegen vor. Offen bleiben Lückengröße, Jahr der Öffnung und Mastjahr.
-- Brombeere: Wirkung je Deckung nur für Traubeneiche belegt. Reitgras und Trockenjahre: keine Zahlen zur Ansamung.
+- Verjüngungsdichte in Lücken: Thüringer Werte aus der Bundeswaldinventur liegen vor. Zur Streuung teilweise geklärt: In Thüringen trugen 2022 49 % der offenen Inventurpunkte keine Pflanze ab 50 cm (2012: 19 %); der Median liegt weit unter dem Mittel (796 gegen 5.451 je ha). Offen bleiben Lückengröße, Jahr der Öffnung und Mastjahr.
+- Brombeere: Wirkung je Deckung nur für Traubeneiche belegt; am 24.12.2026 nichts Neues gefunden.
+- Reitgras: Wirkung einer dichten Decke belegt (siehe „Verjüngung in Lücken“). Trockenjahre: gepflanzte Eichen von 2019 überlebten zu 10–85 %; ein Vergleich mit feuchten Jahren und Werte aus Thüringen fehlen.
 - Dichten von 20 bis 50 cm aus der Bundeswaldinventur neu rechnen (Kreisradius 1 m ab vier Pflanzen); das Kalibrierwerkzeug rechnet diese Klasse bisher immer mit 2 m.
 
 Tageswetter im Spielablauf (23.12.2026), offen:
 
-- Bohrmehl und Regen: Ab welcher Regenmenge ist Bohrmehl am Stammfuß nicht mehr zu finden, und wie lange dauert es, bis neues liegt?
+- Bohrmehl und Regen (ab welcher Regenmenge ist Bohrmehl am Stammfuß nicht mehr zu finden, wie lange dauert es, bis neues liegt?) und Dauer der Käferstadien (Bohrmehl, Spechtabschläge, Nadelfall) nach Temperatur: keine Messung gefunden. Belegt ist nur die Erfahrungsregel, nach Regen einen Tag zu warten.
 - Büchsenlicht: Helligkeit oder Sonnenstand, bis zu dem sicheres Ansprechen möglich ist, mit Mondphase und Schneelage.
-- Dauer der Käferstadien (Bohrmehl, Spechtabschläge, Nadelfall) in Abhängigkeit von der Temperatur.
 - Arbeitszeit für Fällen und Aufarbeiten unter 15 cm Brusthöhendurchmesser.
 
 Nachtrag zu älteren Abschnitten (23.12.2026): Erledigt sind die Umrechnung von Brandtagen in Brände und die Zahl der Offenlandarten. Teilweise geklärt: Zuwachsausgleich der Randbäume neben Rückegassen (Ausland belegt: 58 % bei Fichte; offen bleiben Thüringen und die Erholungszeiten); Mast beim Nadelholz (Fichte und Kiefer belegt; offen bleiben Tanne, Lärche, Douglasie und Samenmengen); Ausschlag alter Stöcke (offen bleibt die Alterskurve je Baumart). Für das Lichtmodell liegt ein frei lizenzierter Blattflächen-Datensatz vor (Forrester 2017), der nur von Hand zu laden ist.
-
-Nachtrag vom 24.12.2026 (ersetzt die entsprechenden Punkte oben):
-
-Wetter und Käfer:
-
-- Die Wärmesummen für Schwärmen (60,5) und Befall (140,3 Gradtage) des Buchdruckers zählen Tageshöchstwerte, nicht Tagesmittel [baier-2007-phenips].
-- Die Käfergenerationen aus dem Tageswetter rechnen mit zu viel Sonne; siehe Abschnitt „Nach der Neueichung von Käfer und Brandzahl“.
-- Offen: gemessener Flächenanteil besonnter Fichten je Höhenstufe; amtliche Karte der Regionen des Waldbrandgefahrenindex; Grund der Zeitdrift in Artern; Brandfläche je Gefahrenstufe; amtliche Zeit für das Büchsenlicht.
-
-Verjüngung und Verbiss:
-
-- Teilweise geklärt, Streuung: In Thüringen trugen 2022 49 % der offenen Inventurpunkte keine Pflanze ab 50 cm (2012: 19 %); der Median liegt weit unter dem Mittel (796 gegen 5.451 je ha). Offen bleiben Lückengröße, Jahr der Öffnung und Mastjahr.
-- Brombeere: Wirkung je Deckung nur für Traubeneiche belegt, nichts Neues gefunden.
-- Reitgras: Wirkung einer dichten Decke belegt (siehe „Verjüngung in Lücken“). Trockenjahre: gepflanzte Eichen von 2019 überlebten zu 10–85 %; ein Vergleich mit feuchten Jahren und Werte aus Thüringen fehlen.
-
-Tageswetter im Spielablauf:
-
-- Bohrmehl und Regen sowie Dauer der Käferstadien nach Temperatur: keine Messung gefunden. Belegt ist nur die Erfahrungsregel, nach Regen einen Tag zu warten.
 
 ## Stand älterer Abschnitte nach der Nachrecherche Holz, Verjüngung und Betrieb (23.12.2026)
 
@@ -1053,15 +1024,10 @@ Verjüngung in Lücken und Betriebsmodul: Erledigt sind die Höhe auf Freifläch
 - Zaunversuche gegen Leittriebverbiss: teilweise geklärt. An den Versuchsorten der fünf Länder war der Verbiss viel höher als im Thüringer Mittel (Edellaub 59,6 gegen 27,1 %). Mit diesem Verbiss trifft das Modell das Edellaub über 1,3 m (0,22 gegen gemessen 0,26), nicht aber die Pflanzen ab 0,5 m. Buche und sonstiges Laub gehen im Versuch stärker zurück als gerechnet. Gesucht: Einzelflächen mit Verbiss je Jahr und Stückzahl je Höhenklasse.
 - Eiche nach Höhe: Über 50 cm ist die Eiche stärker verbissen als darunter (Thüringen 55,5 gegen 17,9 %, dort nur 146 Pflanzen; in allen fünf Nachbarländern dieselbe Richtung). Das Modell kennt nur einen Wert. Zu prüfen: Referenz je Höhenklasse für alle Arten.
 - Tanne und Lärche in Öffnungen: Faktoren gesetzt; die Inventur hat zu wenige Pflanzen.
-- Leere Lücken: 15 bis 49 % der Thüringer Punkte nach Öffnung tragen keine Pflanze ab 20 cm. Gesucht: Streuung zwischen Lücken nach Größe und Alter.
+- Leere Lücken: 15 bis 49 % der Thüringer Punkte nach Öffnung tragen keine Pflanze ab 20 cm. Die Streuung zwischen Inventurpunkten ist gerechnet (`vlf-bwi-*-median`, `-leer`; Variationskoeffizient 2,2 in sechs Ländern). Das Modell sollte Lücken stark streuen lassen, statt den Mittelwert zu setzen. Offen: Streuung nach Größe und Alter der Lücke.
 - Brombeere: Wirkung auf Buche übertragen, nicht gemessen; Deckung nach Standort und Licht fehlt.
 - Erledigt: Kreisradius der Klasse 20–50 cm, Aufschlag in Öffnungen, Birkenabstand aus Umrissen.
 - Betriebsmodul: Beschreibung des Verbisses in Öffnungen und der Samenbäume in README und Annahmen nachführen.
-
-Nachtrag vom 24.12.2026 (ersetzt die entsprechenden Punkte oben):
-
-- Leere Lücken: Die Streuung zwischen Inventurpunkten ist gerechnet (`vlf-bwi-*-median`, `-leer`; Variationskoeffizient 2,2 in sechs Ländern). Das Modell sollte Lücken stark streuen lassen, statt den Mittelwert zu setzen. Offen: Streuung nach Größe und Alter der Lücke.
-- Brombeere: Wirkung auf Buche übertragen, nicht gemessen; Deckung nach Standort und Licht fehlt.
 
 ## Zuwachs, Sterblichkeit und Zaunwirkung beim Wild (24.12.2026), offen
 
@@ -1073,17 +1039,8 @@ Nachtrag vom 24.12.2026 (ersetzt die entsprechenden Punkte oben):
 
 ## Nach der Auswertung von Schäden nach Relief (24.12.2026), offen
 
-- Hauptwindrichtung der Stürme Kyrill und Friederike in Thüringen (Stundenwerte des Wetterdienstes von Hand ablegen).
-- Modulannahmen, die die Inventur nicht stützt und die neu einzustellen sind: Schutzwirkung der Laubholzbeimischung gegen Sturm, Aufschlag nach Auflichtung, Exposition bei der Dürre an Buche (stattdessen Neigung prüfen), Fichtenanteil je Höhenstufe für den Käfer.
+- Fichtenanteil je Höhenstufe für den Käfer: Die Vorratsverteilung ist gerechnet; dazu die Sterberate der Fichte je Höhenstufe (planar bis kollin 4,1, submontan 0,98, montan 0,76 % je Jahr, 2012–2022).
 - Zusatzdateien zu Schelhaas u. a. 2018 von Hand laden.
-
-Nachtrag vom 24.12.2026 (ersetzt die entsprechenden Punkte oben):
-
-- Fichtenanteil je Höhenstufe für den Käfer: Die Vorratsverteilung ist gerechnet; neu dazu die Sterberate der Fichte je Höhenstufe (planar bis kollin 4,1, submontan 0,98, montan 0,76 % je Jahr, 2012–2022).
-- Zusatzdateien zu Schelhaas u. a. 2018 von Hand laden.
-
-Nachtrag nach der Eichung des Ereignismoduls (24.12.2026):
-
 - **Erledigt:** Hauptwindrichtung von Kyrill und Friederike in Thüringen (254° und 257°, `dwd-2026-stundenwind-thueringen`); Eichung der Sturm- und Dürrefaktoren (Laubholzbeimischung 1, Auflichtung 1,35, Buche nach Hangneigung).
 - **Offen:** Sturmschaden an Bestandesrändern gegen das Innere, als Zahl (heute ×1,35 ohne eigenen Beleg).
 - **Offen:** Sturmgefährdung nach Durchforstung mit bekanntem Jahr und bekannter Stärke des Eingriffs.
