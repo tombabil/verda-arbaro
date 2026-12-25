@@ -10,7 +10,7 @@ Hauptadresse ist [codeberg.org/tombabil/verda-arbaro](https://codeberg.org/tomba
 
 ## Stand
 
-Die Wissensbasis und sechs Simulationsmodule (Wachstum, Ereignisse, Wirtschaft, Betrieb, Wild, Gelände) liegen vor und werden laufend erweitert und geeicht. Die letzte vergebene Version ist 0.1.0; alles Spätere steht im Änderungsprotokoll unter „Unveröffentlicht“. Der Fahrplan steht in [docs/FAHRPLAN.md](docs/FAHRPLAN.md), die Änderungen in [CHANGELOG.md](CHANGELOG.md).
+Die Wissensbasis und sechs Simulationsmodule (Wachstum, Ereignisse, Wirtschaft, Betrieb, Wild, Gelände) liegen vor und werden laufend erweitert und geeicht. Die letzte vergebene Version ist 0.2.0 vom 25.12.2026 (zwei Eichrunden, Volumen nach TreeGrOSS); alles Spätere steht im Änderungsprotokoll unter „Unveröffentlicht“. Der Fahrplan steht in [docs/FAHRPLAN.md](docs/FAHRPLAN.md), die Änderungen in [CHANGELOG.md](CHANGELOG.md).
 
 ## Aufbau
 

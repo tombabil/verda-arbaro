@@ -4,6 +4,10 @@ Das Format folgt [Keep a Changelog](https://keepachangelog.com/de/1.1.0/), die V
 
 ## [Unveröffentlicht]
 
+## [0.2.0] – 2026-12-25
+
+Sechs Simulationsmodule, drei Recherche-Runden und zwei Eichrunden nach der ersten Fassung. Das Holzvolumen wird anders gerechnet als in 0.1.0; Ergebnisse und laufende Spielstände sind mit früheren Ständen nicht vergleichbar.
+
 ### Hinzugefügt
 
 - Betrieb: Ohne Eigenjagd bucht der Betrieb den belegten Reinertrag Thüringer Jagdgenossenschaften (3,70 statt 10 €/ha und Jahr); die 10 € waren das Mindestgebot einer Verpachtung, nicht der Anteil des Eigentümers.
