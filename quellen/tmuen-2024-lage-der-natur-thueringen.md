@@ -66,4 +66,4 @@ Am Volltext gelesen (Druckseiten): Das Landesprogramm Gewässerschutz 2022–202
 
 ## Ergänzung Stiftung Naturschutz Thüringen (23.12.2026)
 
-34 Mitarbeitende (Stand August 2023); betreut und verwaltet rund 6.300 ha Stiftungs- und Landesflächen, etwa zwei Drittel am Grünen Band; Einnahmen aus Stiftungsvermögen, Zuwendungen, Ersatzzahlungen, Pacht und Holz (S. 124). Auf 72 ha im Südharz wurde die forstliche Nutzung aufgegeben; seit 2020 kommen 318 ha Wildnisentwicklungsgebiet im Schiefergebirge hinzu, dort zunächst Waldumbau (S. 125).
+34 Mitarbeiter (Stand August 2023); betreut und verwaltet rund 6.300 ha Stiftungs- und Landesflächen, etwa zwei Drittel am Grünen Band; Einnahmen aus Stiftungsvermögen, Zuwendungen, Ersatzzahlungen, Pacht und Holz (S. 124). Auf 72 ha im Südharz wurde die forstliche Nutzung aufgegeben; seit 2020 kommen 318 ha Wildnisentwicklungsgebiet im Schiefergebirge hinzu, dort zunächst Waldumbau (S. 125).

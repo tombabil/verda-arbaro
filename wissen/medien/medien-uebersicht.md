@@ -231,7 +231,7 @@ Einen YouTube-Kanal des Thüringer Waldbesitzerverbands habe ich nicht gefunden.
 
 ### Forst erklärt
 
-- **Betreiber und Hintergrund:** Göttinger Forststudierende bzw. -absolventen (Wissenschaftskommunikation). Sie erhielten 2022 den Smart Hero Award [forst-erklaert-2026-youtube; uni-goettingen-2024-pm-forst-erklaert].
+- **Betreiber und Hintergrund:** Göttinger Forststudenten bzw. -absolventen (Wissenschaftskommunikation). Sie erhielten 2022 den Smart Hero Award [forst-erklaert-2026-youtube; uni-goettingen-2024-pm-forst-erklaert].
 - **Adresse:** https://www.youtube.com/@Forsterklaert
 - **Reichweite:** 28.500 Abonnenten, 364 Videos [forst-erklaert-2026-youtube].
 - **Schwerpunkte:** Grundlagen der Forstwirtschaft, Forsttechnik, Naturschutz im Wald, Jagd, Klimawandel.
@@ -619,7 +619,7 @@ Die Behauptungen aus den Einträgen `praxisstimmen-*.md` sind in vier Runden geg
 ## Streitpunkte
 
 **Peter Wohlleben und die Fachwissenschaft (umstritten).**
-- Robinson, Ammer, Polle und weitere Forschende aus Pflanzenphysiologie, Waldökologie und Waldbau haben Aussagen aus „Das geheime Leben der Bäume“ und aus Suzanne Simards „Finding the Mother Tree“ an der Fachliteratur geprüft (Trends in Plant Science 29(1), 2024; Seitenangaben hier nach der frei zugänglichen Autorenfassung, nicht nach dem Zeitschriftendruck). Die Pressemitteilung spricht von 32 Forschenden, federführend aus Göttingen, Heidelberg und Umeå [uni-goettingen-2023-pm-pflanzen-vermenschlichen]; die Autorenfassung nennt 35 Autoren [robinson-2024-mother-trees, S. 1–2]. Die Befunde im Einzelnen:
+- Robinson, Ammer, Polle und weitere Forscher aus Pflanzenphysiologie, Waldökologie und Waldbau haben Aussagen aus „Das geheime Leben der Bäume“ und aus Suzanne Simards „Finding the Mother Tree“ an der Fachliteratur geprüft (Trends in Plant Science 29(1), 2024; Seitenangaben hier nach der frei zugänglichen Autorenfassung, nicht nach dem Zeitschriftendruck). Die Pressemitteilung spricht von 32 Forschern, federführend aus Göttingen, Heidelberg und Umeå [uni-goettingen-2023-pm-pflanzen-vermenschlichen]; die Autorenfassung nennt 35 Autoren [robinson-2024-mother-trees, S. 1–2]. Die Befunde im Einzelnen:
   - *Vermenschlichung:* Wohlleben schreibe Bäumen Schmerz, Glück, Fürsorge und Gruppenstrategien zu, also Merkmale bewusster Lebewesen, die Pflanzen nach dem Forschungsstand nicht sind [robinson-2024-mother-trees, S. 3, Z. 99–103].
   - *Konkurrenz statt gegenseitiger Hilfe:* Die These, ein Wald wolle keine schwächeren Bäume derselben Art verlieren, widerspreche der seit langem beschriebenen Selbstausdünnung gleichaltriger Bestände durch Konkurrenz innerhalb der Art [robinson-2024-mother-trees, S. 3, Z. 103–107, und Box 1].
   - *Mutterbäume:* Altbäume hemmen Sämlinge in ihrer Nähe durch Wurzelkonkurrenz („Tellereffekt“); Grabenversuche, die Altbaumwurzeln abtrennen, fördern die Buchenverjüngung. Das passe nicht zur Mutterbaum-These [robinson-2024-mother-trees, S. 5, Z. 145–166].

@@ -19,7 +19,7 @@ Hochschulkanal, überwiegend Studiengangs- und Imagefilme, Lehrmodule (z. B. Dat
 
 ## Angaben zum Kanal (Abruf 18.12.2026)
 
-- Kanalbeschreibung: rund 2.200 Studierende, 61 Professuren, nachhaltige Entwicklung als Leitbild.
+- Kanalbeschreibung: rund 2.200 Studenten, 61 Professuren, nachhaltige Entwicklung als Leitbild.
 - 1.490 Abonnenten, 246 Videos (Kanalkopf).
 
 ## Grenzen

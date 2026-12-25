@@ -15,7 +15,7 @@ verlaesslichkeit: mittel
 
 ## Wofür die Quelle taugt
 
-Drei Folgen, in denen zwei wissenschaftliche Mitarbeitende ihre Forschung zu Sturmschäden vorstellen (Drohnen, Satelliten, Modelle). Die Projektseite im Feed verweist auf das Thünen-Vorhaben WINMOL. Taugt als Einstieg in die Fernerkundung von Sturmschäden.
+Drei Folgen, in denen zwei wissenschaftliche Mitarbeiter ihre Forschung zu Sturmschäden vorstellen (Drohnen, Satelliten, Modelle). Die Projektseite im Feed verweist auf das Thünen-Vorhaben WINMOL. Taugt als Einstieg in die Fernerkundung von Sturmschäden.
 
 ## Kernaussagen (eigene Worte)
 

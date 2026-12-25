@@ -32,7 +32,7 @@ Es sprechen Lisa Marie Stahl (FVA-Wildtierinstitut) und Melanie Burger, die sich
 - Dichte Flächen eher im Winter bejagen; Ansitzeinrichtungen nicht dauerhaft am selben Ort lassen, weil die Verjüngung die Sicht schnell nimmt (3:29–4:09).
 - Pirsch ist im ebenen Auwald wegen fehlenden Kugelfangs kaum möglich; allgemein empfehlen die Sprecherinnen, die Aktivitätsspitzen (Frühjahr, Blattzeit, Frühherbst) und Morgenansitze zu nutzen (4:09–4:47).
 - Nicht berechenbar werden: Plätze wechseln, manche lange ruhen lassen; dazu Drückjagden und Sammelansitze – erst die Kombination aller Methoden bringe Erfolg (4:47–5:24).
-- Gute Kommunikation zwischen Jagenden, Waldbesitzenden und Forstleuten, damit die Jäger die Problemstellen kennen (6:05–6:44).
+- Gute Kommunikation zwischen Jägern, Waldbesitzern und Forstleuten, damit die Jäger die Problemstellen kennen (6:05–6:44).
 
 ## Grenzen
 

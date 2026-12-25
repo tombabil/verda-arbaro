@@ -15,7 +15,7 @@ verlaesslichkeit: mittel
 
 ## Wofür die Quelle taugt
 
-Gegenposition zu Karst et al. 2023 und Robinson et al. 2023/24 aus Sicht der kritisierten Forschenden. Meinungsbeitrag (Opinion), Open Access unter CC BY (Vermerk „COPYRIGHT“ auf S. 1). Verlässlichkeit als „mittel“ eingestuft, weil es sich um eine Erwiderung Betroffener handelt, nicht um eine neue Untersuchung.
+Gegenposition zu Karst et al. 2023 und Robinson et al. 2023/24 aus Sicht der kritisierten Forscher. Meinungsbeitrag (Opinion), Open Access unter CC BY (Vermerk „COPYRIGHT“ auf S. 1). Verlässlichkeit als „mittel“ eingestuft, weil es sich um eine Erwiderung Betroffener handelt, nicht um eine neue Untersuchung.
 
 ## Kernaussagen (eigene Worte)
 

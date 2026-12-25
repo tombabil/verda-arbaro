@@ -19,7 +19,7 @@ Zeigt, dass ThüringenForst mit „rund 11.000 km“ das Waldwegenetz des ganzen
 
 ## Kernaussagen (eigene Worte)
 
-- Das Thüringer Waldwegenetz umfasst 11.300 km. Waldbesitzende und Forstleute können dort nicht alle Schäden kurzfristig beheben.
+- Das Thüringer Waldwegenetz umfasst 11.300 km. Waldbesitzer und Forstleute können dort nicht alle Schäden kurzfristig beheben.
 
 ## Grenzen
 

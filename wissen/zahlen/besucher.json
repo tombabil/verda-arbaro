@@ -963,7 +963,7 @@
     "quelle": "sachsenforst-lsb-2020-krv-sportveranstaltungen",
     "fundstelle": "Anlage 7 Nr. 1",
     "status": "belegt",
-    "anmerkung": "zzgl. USt.; LSB-Vereine unter 200 Teilnehmenden frei"
+    "anmerkung": "zzgl. USt.; LSB-Vereine unter 200 Teilnehmern frei"
   },
   {
     "id": "bes-veranstaltung-entgelt-anteil-sachsen",
@@ -994,7 +994,7 @@
   },
   {
     "id": "bes-ol-grosslaeufe-je-gebiet",
-    "groesse": "Höchstzahl großer Orientierungsläufe (> 100 Teilnehmende) im selben Gebiet",
+    "groesse": "Höchstzahl großer Orientierungsläufe (> 100 Teilnehmer) im selben Gebiet",
     "wert": 1,
     "einheit": "je Kalenderjahr",
     "bezugsjahr": 2026,

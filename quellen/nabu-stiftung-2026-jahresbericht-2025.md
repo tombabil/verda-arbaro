@@ -22,7 +22,7 @@ Personal und laufender Unterhalt einer großen Verbandsstiftung.
 ## Kernaussagen (eigene Worte)
 
 - 27.242 ha am 31.12.2025, Zuwachs 1.842 ha (PDF-S. 14).
-- 41 Mitarbeitende mit zusammen 29,1 Vollzeitstellen; Personalaufwand 1.980.678 € (S. 30–31).
+- 41 Mitarbeiter mit zusammen 29,1 Vollzeitstellen; Personalaufwand 1.980.678 € (S. 30–31).
 - Laufender Flächenunterhalt (Verkehrssicherung, Grundsteuer, Verbands- und Versicherungsbeiträge) 0,55 Mio. €, Naturschutzarbeiten 1,34 Mio. € (S. 30–31).
 - Pacht 913.706 €, Kompensationsmaßnahmen und Ökopunkte 985.129 €, Spenden 6,88 Mio. €, Zuschüsse 14,64 Mio. € (Sonderjahr) (S. 30–31).
 - Verkehrssicherung verursacht steigende Kosten, auch auf neu gekauften Wildnisflächen (PDF-S. 4).

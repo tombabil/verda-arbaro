@@ -1,7 +1,7 @@
 ---
 id: lfu-lwf-2022-handbuch-lrt-bayern
 titel: Handbuch der Lebensraumtypen nach Anhang I der Fauna-Flora-Habitat-Richtlinie in Bayern (Stand 04/2022)
-autoren: Albert Lang (i. A. des LfU), Helge Walentowski (LWF), mit zahlreichen Mitarbeitenden
+autoren: Albert Lang (i. A. des LfU), Helge Walentowski (LWF), mit zahlreichen Mitarbeitern
 jahr: 2022
 art: amtlich
 herausgeber: Bayerisches Landesamt für Umwelt (LfU), Augsburg, und Bayerische Landesanstalt für Wald und Forstwirtschaft (LWF), Freising; Zitiervorschlag im Heft mit Jahr 2021

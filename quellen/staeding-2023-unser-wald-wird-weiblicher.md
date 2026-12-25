@@ -22,7 +22,7 @@ Frauenanteile in Forstberufen nach Berufsgruppen.
 - Forstwirtinnen und Meisterinnen: 209 von 4.619 Beschäftigten, 4,5 %.
 - Forstberufe mit Studium: rund 21 % Frauen bei 5.477 Beschäftigten; gehobener Dienst Sachsenforst 26 %, Brandenburg und Bundesforst 28 %, NRW 23 %, Bayerische Staatsforsten 13 %, Saarland 7,5 %.
 - Alle Forstberufe zusammen: 13,7 % Frauen bei rund 10.000 Beschäftigten; Verwaltungsangestellte 50,9 %.
-- Bachelorstudierende: 1.522 von 4.440 Frauen (34 %); Master: 324 von 892 (36 %).
+- Bachelorstudenten: 1.522 von 4.440 Frauen (34 %); Master: 324 von 892 (36 %).
 - Professuren: 20 von 150 mit Frauen besetzt (13 %).
 
 ## Grenzen

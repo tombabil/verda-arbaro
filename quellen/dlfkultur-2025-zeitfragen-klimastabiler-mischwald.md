@@ -21,7 +21,7 @@ verlaesslichkeit: mittel
 
 ## Sprecher und Interessenlage
 
-- Feature von Günter Wessel für Deutschlandfunk Kultur (Sprecherinnen und Sprecher, Regie und Redaktion im Abspann genannt), durchsetzt mit Gedichtzitaten zum romantischen Waldbild.
+- Feature von Günter Wessel für Deutschlandfunk Kultur (Sprecher, Regie und Redaktion im Abspann genannt), durchsetzt mit Gedichtzitaten zum romantischen Waldbild.
 - Fachstimmen: Andreas Bitter, Präsident der Arbeitsgemeinschaft Deutscher Waldbesitzerverbände (AGDW) und Professor für Forsteinrichtung an der TU Dresden; Peter Spathelf, Professor für angewandten Waldbau an der Hochschule für nachhaltige Entwicklung Eberswalde; Sven Selbert, Biologe und Waldreferent beim NABU-Bundesverband; Susanne Winter, habilitierte Forstwissenschaftlerin, früher beim WWF, Vorsitzende des Ökodorf-Vereins in Brodowin (Brandenburg); Thomas Weber, Stadtforstdirektor von Fürstenwalde/Spree (4.700 ha Stadtwald).
 - Interessenlage: Bitter spricht als Lobbyvertreter der Waldbesitzer (Honorierung, Bewirtschaftungsfreiheit), Selbert für einen Naturschutzverband (neues Bundeswaldgesetz, Kahlschlagverbot), Winter aus naturschutznaher Forstwissenschaft, Weber für einen kommunalen Forstbetrieb. Das Feature stellt die Lager nebeneinander, gibt aber den Naturschutzstimmen das letzte Wort; Thüringen kommt nur am Rand vor (Buchensterben).
 - Lager: öffentlich-rechtlicher Journalismus; in der Folge Waldbesitzerverband, Hochschulforschung, Naturschutzverband und Kommunalwald (Brandenburg).

@@ -269,7 +269,7 @@
  },
  {
   "id": "flt-schwarzburg-studierende-2004",
-  "groesse": "Studierende in Schwarzburg im Wintersemester 2004/05",
+  "groesse": "Studenten in Schwarzburg im Wintersemester 2004/05",
   "wert": 99,
   "einheit": "Personen",
   "bezugsjahr": 2004,
@@ -281,7 +281,7 @@
  },
  {
   "id": "flt-schwarzburg-frauen-2004",
-  "groesse": "Frauenanteil der Studierenden in Schwarzburg",
+  "groesse": "Frauenanteil der Studenten in Schwarzburg",
   "wert": 30.3,
   "einheit": "%",
   "bezugsjahr": 2004,

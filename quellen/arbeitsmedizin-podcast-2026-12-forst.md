@@ -1,7 +1,7 @@
 ---
 id: arbeitsmedizin-podcast-2026-12-forst
 titel: Der Arbeitsmedizin-Podcast „Branchen-Check Forst: Forstwirt, Försterin oder Forstdienstleiterin? Ep. 12“
-autoren: Der Arbeitsmedizin-Podcast; Sprecher: Sascha Höge, Milena Rubinsonov, Katharina Rudolf (Arbeitsmedizinerinnen und Arbeitsmediziner) – Schreibweise der Namen Erkennung unsicher
+autoren: Der Arbeitsmedizin-Podcast; Sprecher: Sascha Höge, Milena Rubinsonov, Katharina Rudolf (Arbeitsmediziner) – Schreibweise der Namen Erkennung unsicher
 jahr: 2026
 art: praxis
 herausgeber: Der Arbeitsmedizin-Podcast
@@ -21,7 +21,7 @@ verlaesslichkeit: niedrig
 
 ## Sprecher und Interessenlage
 
-Drei Arbeitsmedizinerinnen und Arbeitsmediziner, nach eigener Aussage auch Notärzte (0:01:14; 19:15): Moderator Sascha Höge, Milena Rubinsonov (wegen Verbindungsproblemen kaum zu hören, 0:00:42) und als Fachstimme Katharina Rudolf, die seit etwa zwei Jahren einen großen, über die Unfallkasse versicherten öffentlichen Forstbetrieb betriebsärztlich betreut (8:40; 35:27). Schreibweise der Namen Erkennung unsicher.
+Drei Arbeitsmediziner, nach eigener Aussage auch Notärzte (0:01:14; 19:15): Moderator Sascha Höge, Milena Rubinsonov (wegen Verbindungsproblemen kaum zu hören, 0:00:42) und als Fachstimme Katharina Rudolf, die seit etwa zwei Jahren einen großen, über die Unfallkasse versicherten öffentlichen Forstbetrieb betriebsärztlich betreut (8:40; 35:27). Schreibweise der Namen Erkennung unsicher.
 
 Interessenlage: Fachpodcast für Betriebsärzte mit Verweis auf ein eigenes Lehrbuch und die Homepage des Moderators (1:14; 40:29). Kein Verbands- oder Unternehmensinteresse an der Holzernte erkennbar; die Sicht ist die der betreuenden Ärztin, nicht die der Beschäftigten selbst. Lager: Arbeitsmedizin bzw. Arbeitsschutz (Fachberatung). Tonqualität laut Ansage schlecht.
 

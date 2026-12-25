@@ -1,7 +1,7 @@
 ---
 id: spitzen-van-der-sluijs-2016-bsal
 titel: Expanding Distribution of Lethal Amphibian Fungus Batrachochytrium salamandrivorans in Europe
-autoren: Annemarieke Spitzen-van der Sluijs, An Martel, Johan Asselberghs u. a. (26 Autorinnen und Autoren), Stefan Lötters
+autoren: Annemarieke Spitzen-van der Sluijs, An Martel, Johan Asselberghs u. a. (26 Autoren), Stefan Lötters
 jahr: 2016
 art: fachartikel
 herausgeber: Centers for Disease Control and Prevention (CDC); Emerging Infectious Diseases 22 (7): 1286–1288; DOI 10.3201/eid2207.160109

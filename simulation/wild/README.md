@@ -241,7 +241,7 @@ Gleichungen:
 
 ## Pirsch, Gesellschaftsjagd und Niederwild-Treibjagd (jagdarten.js)
 
-Stand 22.12.2026, Strecke der Gesellschaftsjagd nachgeführt am 23.12.2026. Alle Zahlen über Kennungen; Texte für Spielende in der Du-Form. Keine Euro-Beträge: Standgeld, Hundegeld, Drückjagdböcke und Kirrfutter rechnet das Wirtschaftsmodul (KOPPLUNG.md).
+Stand 22.12.2026, Strecke der Gesellschaftsjagd nachgeführt am 23.12.2026. Alle Zahlen über Kennungen; Texte für Spieler in der Du-Form. Keine Euro-Beträge: Standgeld, Hundegeld, Drückjagdböcke und Kirrfutter rechnet das Wirtschaftsmodul (KOPPLUNG.md).
 
 **Pirsch** (`pirschErfolg(e, o)`). Gleiche Kette wie der Ansitz (`aktEinzeljagdErfolg`, gemeinsamer Rechenkern; `aktAnsitzErfolg` rechnet unverändert). Statt des Ortsfaktors wirkt der Anblickfaktor a_P, nach dem Anblick der Erlegungsfaktor e_P:
 
@@ -259,7 +259,7 @@ P(Erlegung) = (1 − e^(−μ·s)) · min(1, q · R_T · e_P)
 
 Die Stunden je Stück auf der Pirsch sind nicht belegt; das Ergebnis ist deshalb ganz eine Übertragung.
 
-**Gesellschaftsjagd: Recht** (`gesellschaftsjagdPruefen(e)`). Prüft, ob mehr als vier Jagdausübende teilnehmen (`go-gesellschaftsjagd-min-teilnehmer`), und dann je Teilnehmer den höchstens ein Jahr alten Schießnachweis bei Jagden mit bewegtem Wild (`go-schiessnachweis-max-alter`, ThJG § 29 Abs. 2), den Ausschluss von Jugendjagdscheininhabern (`go-jugendjagdschein-alter`), die Mindestdeckung der Jagdhaftpflicht (`go-haftpflicht-*`), brauchbare Hunde (ThJG § 39 Abs. 1), Anzeige und Zahl beim Überjagen (`go-ueberjagen-anzeige-vorlauf`, `go-ueberjagen-max-jagden-jahr`), den Jagdleiter (VSG 4.4) und das Verbot der Treibjagd auf Schalenwild außer Schwarzwild (ThJG § 29 Abs. 3 Nr. 2; gilt auch unter fünf Jägern). Jeder Grund hat `regel`, `text` (Du-Form), `beleg`, `ordnungswidrigkeit` und bei Ordnungswidrigkeit `bussgeldMax` (`go-bussgeld-max-thjg`).
+**Gesellschaftsjagd: Recht** (`gesellschaftsjagdPruefen(e)`). Prüft, ob mehr als vier Jäger teilnehmen (`go-gesellschaftsjagd-min-teilnehmer`), und dann je Teilnehmer den höchstens ein Jahr alten Schießnachweis bei Jagden mit bewegtem Wild (`go-schiessnachweis-max-alter`, ThJG § 29 Abs. 2), den Ausschluss von Jugendjagdscheininhabern (`go-jugendjagdschein-alter`), die Mindestdeckung der Jagdhaftpflicht (`go-haftpflicht-*`), brauchbare Hunde (ThJG § 39 Abs. 1), Anzeige und Zahl beim Überjagen (`go-ueberjagen-anzeige-vorlauf`, `go-ueberjagen-max-jagden-jahr`), den Jagdleiter (VSG 4.4) und das Verbot der Treibjagd auf Schalenwild außer Schwarzwild (ThJG § 29 Abs. 3 Nr. 2; gilt auch unter fünf Jägern). Jeder Grund hat `regel`, `text` (Du-Form), `beleg`, `ordnungswidrigkeit` und bei Ordnungswidrigkeit `bussgeldMax` (`go-bussgeld-max-thjg`).
 
 **Gesellschaftsjagd: Strecke** (`gesellschaftsjagdStrecke(e, zufall)`), je Art (Stand 23.12.2026, Nachrecherche „Strecke von Bewegungsjagden“):
 

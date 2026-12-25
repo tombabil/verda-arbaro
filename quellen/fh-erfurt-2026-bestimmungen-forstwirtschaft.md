@@ -22,7 +22,7 @@ Zugang, Dauer und Vorpraktikum des forstlichen Studiums in Thüringen. Gelesen: 
 - § 4: mindestens achtwöchiges, zusammenhängendes Vorpraktikum im Forstbetrieb, abgeschlossen vor Studienbeginn.
 - § 5: sieben Semester, Beginn nur im Wintersemester, kein Teilzeitstudium.
 - § 5 Abs. 1 bis 3 und 5: Abschluss Bachelor of Science; siebtes Semester mit Betriebspraktikum (mindestens 13 Wochen) und Bachelorarbeit.
-- § 8: gilt für Studierende ab Wintersemester 2026/27.
+- § 8: gilt für Studenten ab Wintersemester 2026/27.
 - Anlage 3 § 3: Der Betrieb muss Forstwirte ausbilden dürfen. § 7: Eine abgeschlossene Forstwirtlehre zählt als Vorpraktikum; ein freiwilliges ökologisches Jahr in der Regel nicht, außer es wurde in einem Forstbetrieb mit den verlangten Inhalten geleistet.
 
 ## Grenzen

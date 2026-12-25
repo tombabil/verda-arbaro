@@ -30,7 +30,7 @@ verlaesslichkeit: mittel
 
 - Grundlage ist eine repräsentative Online-Befragung in Bayern 2025 (Stichprobengröße und Institut in der Folge genannt), angelehnt an das Schweizer Waldmonitoring und gemeinsam mit der FVA Baden-Württemberg weiterentwickelt; Vorläufer 2020; Wiederholung etwa alle fünf Jahren geplant (4:11–5:49; 24:58–25:28).
 - Rund drei Viertel interessierten sich für den Wald, aber deutlich weniger fühlten sich gut informiert, beim Thema Forstwirtschaft besonders wenige (Prozentwerte in der Folge genannt); Hauptinformationsquelle seien eigene Beobachtungen im Wald (7:24–8:28).
-- Försterinnen und Förster würden mit großem Abstand als diejenigen genannt, die sich gut um den Wald kümmern; Waldbesitzende und Waldarbeitende deutlich seltener (Prozentwerte in der Folge genannt) (9:00–9:32; 15:19).
+- Förster würden mit großem Abstand als diejenigen genannt, die sich gut um den Wald kümmern; Waldbesitzer und Waldarbeiter deutlich seltener (Prozentwerte in der Folge genannt) (9:00–9:32; 15:19).
 - Viele könnten nicht einschätzen, ob zu viel oder zu wenig Holz geerntet werde; es brauche verständliche Information über Zuwachs und Nutzung (9:32–11:08).
 - Regulierende Leistungen (Kühlung, Schadstofffilter, Sauerstoff) würden fast von allen als wichtig bewertet, danach kulturelle Leistungen; versorgende Leistungen wie Holz und Wildfleisch würden geschätzt, aber etwas niedriger (11:39–12:41).
 - Nur eine Minderheit bewerte den Waldzustand als gut, eine Mehrheit sehe eine Verschlechterung in den letzten zehn Jahren (Prozentwerte in der Folge genannt); das Bild sei auch durch Medienbegriffe wie „Waldsterben“ geprägt; zugleich bewerte die große Mehrheit ihren letzten Waldbesuch positiv (12:41–14:16).

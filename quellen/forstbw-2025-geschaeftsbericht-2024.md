@@ -22,7 +22,7 @@ Reviergröße, Forstwirte und offene Stellen im Staatswald Baden-Württemberg (V
 ## Kernaussagen (eigene Worte)
 
 - 21 Forstbezirke mit je 10 Forstrevieren; Staatswald 322.807 ha (30.06.2024).
-- 1.905 Mitarbeitende, 761 Forstwirtinnen und Forstwirte, 245 Auszubildende; rund 115 von 867 Forstwirtstellen unbesetzt.
+- 1.905 Mitarbeiter, 761 Forstwirte, 245 Auszubildende; rund 115 von 867 Forstwirtstellen unbesetzt.
 - Bis 2035 scheiden voraussichtlich rund 42 % des Personals aus Altersgründen aus.
 - 110 meldepflichtige Unfälle je 1.000 Beschäftigte in der Waldarbeit.
 

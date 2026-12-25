@@ -20,7 +20,7 @@ Kosten von Behirtung und Herdenschutz auf Schafalmen.
 
 ## Kernaussagen (eigene Worte)
 
-- S. 7 und 71: Herdenschutzkosten (gelenkte Weideführung, ständige Behirtung, eingezäunte Nachtpferche) im Mittel aller Projektjahre und Almen 1.132 € je GVE bzw. 136 € je Schaf; zwei angestellte Hirtinnen oder Hirten je Alm trotz sinkender Auftriebszahlen trieben die Kosten.
+- S. 7 und 71: Herdenschutzkosten (gelenkte Weideführung, ständige Behirtung, eingezäunte Nachtpferche) im Mittel aller Projektjahre und Almen 1.132 € je GVE bzw. 136 € je Schaf; zwei angestellte Hirten je Alm trotz sinkender Auftriebszahlen trieben die Kosten.
 - S. 7: Größter Posten sind die Löhne; die Behirtungsprämie deckt sie „in keinster Weise“. Schon der bisherige freie Weidegang war bei Vollkostenrechnung defizitär.
 - S. 64–65, 71: Bei angepasster Auslastung müssten jährlich rund 663 € je GVE bzw. 80 € je Schaf zusätzlich zu den bestehenden Erlösen bereitgestellt werden; Gesamtkosten 1.023 € je GVE bei Erlösen von 256 € je GVE.
 - S. 71: In der Schweiz und in Italien fließt mehr öffentliches Geld in die Schafalpung.

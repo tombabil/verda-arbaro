@@ -22,7 +22,7 @@ Personal, Einnahmen und Ausgaben einer Stiftung, die ihre Flächen überwiegend 
 ## Kernaussagen (eigene Worte)
 
 - 14.354 ha in vier Gebieten: 7.143, 3.389, 3.154 und 668 ha (S. 8).
-- 15 Mitarbeitende, davon 9 in der Geschäftsstelle und 6 in zwei Gebieten (S. 34).
+- 15 Mitarbeiter, davon 9 in der Geschäftsstelle und 6 in zwei Gebieten (S. 34).
 - Ertrag 1.532.255 €, Aufwand 1.793.767 €, darunter Personal 922.811 €; Finanzergebnis +217.597 € (S. 36).
 - Erträge: Pachten 39,1 %, Fördermittel 16,5 %, Auflösung von Sonderposten für Spenden 12,9 %, Finanzanlagen 12,4 %, Zweckbetriebe 7,9 %, Spenden 4,0 % (S. 37).
 - Grundstockvermögen 3,07 Mio. €, Ergebnisrücklage 5,26 Mio. €, freie Rücklagen 2,21 Mio. € (S. 35).

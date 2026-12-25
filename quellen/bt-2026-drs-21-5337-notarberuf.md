@@ -15,7 +15,7 @@ verlaesslichkeit: hoch
 
 ## Wofür die Quelle taugt
 
-Zeitreihe der hauptberuflichen Notare und Notarinnen je Land seit 2000.
+Zeitreihe der hauptberuflichen Notare je Land seit 2000.
 
 ## Kernaussagen (eigene Worte)
 

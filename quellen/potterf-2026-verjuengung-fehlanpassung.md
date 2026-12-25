@@ -1,7 +1,7 @@
 ---
 id: potterf-2026-verjuengung-fehlanpassung
 titel: Tree Regeneration After Unprecedented Forest Disturbances in Central Europe Is Robust but Maladapted to Future Climate Change
-autoren: Mária Potterf, Christian Schattenberg, Kirsten Krüger u. a., Rupert Seidl (insgesamt 33 Autorinnen und Autoren; Gruppe Ökosystemdynamik der TU München)
+autoren: Mária Potterf, Christian Schattenberg, Kirsten Krüger u. a., Rupert Seidl (insgesamt 33 Autoren; Gruppe Ökosystemdynamik der TU München)
 jahr: 2026
 art: fachartikel
 herausgeber: Global Change Biology 32 (2), e70734 (Wiley), DOI 10.1111/gcb.70734

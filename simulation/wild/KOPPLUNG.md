@@ -70,7 +70,7 @@ Mit `ort: 'oeffnung'` gilt die Verbissrate einer Lücke oder Freifläche (`sa-ve
 
 ## Jagdarten für die Spielsteuerung (Stand 22.12.2026)
 
-Alle Funktionen sind über `index.js` erreichbar, rein (ohne Seiteneffekte auf Reviere) und deterministisch; Zufall nur über das Argument `zufall` (Werte in [0, 1)). Texte für Spielende stehen in `text` bzw. `hinweise` in der Du-Form. Das Wildmodul ruft die Spielsteuerung nicht auf.
+Alle Funktionen sind über `index.js` erreichbar, rein (ohne Seiteneffekte auf Reviere) und deterministisch; Zufall nur über das Argument `zufall` (Werte in [0, 1)). Texte für Spieler stehen in `text` bzw. `hinweise` in der Du-Form. Das Wildmodul ruft die Spielsteuerung nicht auf.
 
 ### Pirsch
 

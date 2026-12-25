@@ -21,7 +21,7 @@ Aktueller Geldwert der wohnortnahen Walderholung in Deutschland auf Basis einer 
 
 ## Kernaussagen (eigene Worte)
 
-- Befragung September 2023, 4.625 Teilnehmende; abgefragt wurde die höchste Zahlungsbereitschaft für eine gedachte Jahreskarte für den Wald am Wohnort (Kap. 2.3.1).
+- Befragung September 2023, 4.625 Teilnehmer; abgefragt wurde die höchste Zahlungsbereitschaft für eine gedachte Jahreskarte für den Wald am Wohnort (Kap. 2.3.1).
 - Mittlere Zahlungsbereitschaft 2023: 48,64 € je Person und Jahr bei Waldbesuchern, 25,61 € bei Nichtbesuchern (Tab. 3). 2011 waren es 32,27 bzw. 11,50 €, inflationsbereinigt auf 2022 39,51 bzw. 14,08 € (Kap. 2.3.2).
 - 89,1 % der Befragten besuchten mindestens einmal im Jahr den wohnortnahen Wald; je Kreis geschätzt 86,7–94,4 % (Kap. 2.3.3). Die Besuchswahrscheinlichkeit sinkt mit dem Alter und der Entfernung zum Wald und steigt mit Waldanteil und Einkommen (Tab. 4).
 - Distanzfunktion der Besuche: doppelt exponentiell, n = 94,236·e^(−0,451x) + 39,088·e^(−0,057x) + 1,549 mit x in km (Tab. 5, Abb. 9); berücksichtigt werden Wälder bis 50 km um jede Gemeinde (Kap. 2.3.6).

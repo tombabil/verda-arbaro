@@ -1,7 +1,7 @@
 ---
 id: zohner-2020-spaetfrostrisiko-europa
 titel: Late-spring frost risk between 1959 and 2017 decreased in North America but increased in Europe and Asia
-autoren: Constantin M. Zohner, Lidong Mo, Susanne S. Renner, Jens-Christian Svenning, Yann Vitasse u. a. (insgesamt 49 Autorinnen und Autoren, Letztautor Thomas W. Crowther)
+autoren: Constantin M. Zohner, Lidong Mo, Susanne S. Renner, Jens-Christian Svenning, Yann Vitasse u. a. (insgesamt 49 Autoren, Letztautor Thomas W. Crowther)
 jahr: 2020
 art: fachartikel
 herausgeber: Proceedings of the National Academy of Sciences 117(22), 12192–12200; doi:10.1073/pnas.1920816117

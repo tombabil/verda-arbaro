@@ -33,10 +33,10 @@ Stiftungswald reicht von einigen hundert bis über 25.000 ha. Betriebe um 1.600 
 | Stiftung | Fläche | Personal | Quelle |
 |---|---|---|---|
 | Naturstiftung David, Erfurt | 420 ha | Betreuung durch den Bundesforst | [naturstiftung-david-2025-jahresbericht-2024, PDF-S. 47] |
-| Stiftung Naturschutz Thüringen | rund 6.300 ha betreut, teils Landesflächen | 34 Mitarbeitende, auch für Förderung und Grünes Band | [tmuen-2024-lage-der-natur-thueringen, S. 124] |
-| Stiftung Naturlandschaften Brandenburg | 14.354 ha in vier Gebieten (668 bis 7.143 ha) | 15 Mitarbeitende | [snlb-2025-jahresbericht-2024, S. 8, 34] |
+| Stiftung Naturschutz Thüringen | rund 6.300 ha betreut, teils Landesflächen | 34 Mitarbeiter, auch für Förderung und Grünes Band | [tmuen-2024-lage-der-natur-thueringen, S. 124] |
+| Stiftung Naturlandschaften Brandenburg | 14.354 ha in vier Gebieten (668 bis 7.143 ha) | 15 Mitarbeiter | [snlb-2025-jahresbericht-2024, S. 8, 34] |
 | NABU-Stiftung | 27.242 ha | 29,1 Vollzeitstellen | [nabu-stiftung-2026-jahresbericht-2025, PDF-S. 14; S. 30–31] |
-| DBU Naturerbe | rund 70.000 ha | 25 Mitarbeitende, dazu Dienstleister | [dbu-naturerbe-2025-jahresbericht-2024, S. 32] |
+| DBU Naturerbe | rund 70.000 ha | 25 Mitarbeiter, dazu Dienstleister | [dbu-naturerbe-2025-jahresbericht-2024, S. 32] |
 
 **Eigene Leute oder Dienstleister.** Beides kommt vor. Haina arbeitet mit eigenem Personal und löste Ende 2002 den Beförsterungsvertrag mit dem Land für eine seiner Revierförstereien auf [lwv-hessen-2025-haina-jahresabschluss-2024, PDF-S. 35]. DBU Naturerbe gibt für bezogene Leistungen 12,0 Mio. € aus, für eigenes Personal 1,8 Mio. € [dbu-naturerbe-2025-jahresbericht-2024, S. 35].
 

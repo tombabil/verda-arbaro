@@ -1,7 +1,7 @@
 ---
 id: boeckem-2025-arbeitspferde-landschaftspflege
 titel: Arbeitspferde in der Landschaftspflege – Projektkurzbericht (Modul Praxisprojekt, 6. Semester)
-autoren: Tristan Böckem, Medina Dyczka, Nicole Eß, Maria Helmrich, Jan Keller, Julia Kussmaul u. a. (18 Studierende); Betreuung Dirk Winter
+autoren: Tristan Böckem, Medina Dyczka, Nicole Eß, Maria Helmrich, Jan Keller, Julia Kussmaul u. a. (18 Studenten); Betreuung Dirk Winter
 jahr: 2025
 art: bericht
 herausgeber: Hochschule für Wirtschaft und Umwelt Nürtingen-Geislingen, Fakultät Agrarwirtschaft, Volkswirtschaft und Management; veröffentlicht vom Biosphärengebiet Schwäbische Alb

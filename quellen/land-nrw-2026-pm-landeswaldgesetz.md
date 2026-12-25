@@ -26,12 +26,12 @@ Hinweis, dass das nordrhein-westfälische Landesforstgesetz durch ein „Landesw
 - Das Verweilen an einfachen Einrichtungen wie Bänken oder Infotafeln soll dem Betreten auf eigene Gefahr gleichgestellt werden; keine erhöhte Verkehrssicherungspflicht für waldtypische Gefahren dort.
 - Radfahren bleibt auf Straßen und festen Wegen erlaubt; Pedelecs bis 25 km/h sind zugelassen, Speed-Pedelecs, E-Scooter, Segways und Motorräder nicht; das Errichten von Bauwerken, Aufschüttungen und Rampen zum Fahren soll künftig von der Forstbehörde mit Bußgeld geahndet werden können (Prüfvermerk 19.12.2026: so in der Mitteilung).
 - Eine eigene Regelung zum Schutz des Waldbodens; verschlankte Anzeige- und Genehmigungsverfahren beim Landesbetrieb Wald und Holz; digitale Antragswege.
-- Laut Mitteilung gibt es in NRW rund 150.000 Waldbesitzende, denen etwa zwei Drittel des Waldes gehören.
+- Laut Mitteilung gibt es in NRW rund 150.000 Waldbesitzer, denen etwa zwei Drittel des Waldes gehören.
 - 18.05.2026: Kabinettsentwurf, Verbändeanhörung eingeleitet; künftig zeitweise Betretungsbeschränkungen zum Waldbrandschutz oder nach Sturmschäden durch die Forstbehörde.
 
 ## Grenzen
 
-Prüfvermerk 19.12.2026 (unabhängige Prüfung Block recht-laender-west): Beide Mitteilungen unter den genannten Adressen geöffnet; Datum, Inhalt der Kernaussagen (Frist 2 → 4 Jahre, Pedelecs bis 25 km/h, Bänke/Infotafeln, Bodenschutzregel, rund 150.000 Waldbesitzende mit rund zwei Dritteln des Waldes, Betretungsbeschränkungen bei Waldbrandgefahr und Sturmholz laut Mitteilung vom 18.05.2026) bestätigt. Eine Lizenzangabe steht an der Seite nicht; „unbekannt“ bleibt.
+Prüfvermerk 19.12.2026 (unabhängige Prüfung Block recht-laender-west): Beide Mitteilungen unter den genannten Adressen geöffnet; Datum, Inhalt der Kernaussagen (Frist 2 → 4 Jahre, Pedelecs bis 25 km/h, Bänke/Infotafeln, Bodenschutzregel, rund 150.000 Waldbesitzer mit rund zwei Dritteln des Waldes, Betretungsbeschränkungen bei Waldbrandgefahr und Sturmholz laut Mitteilung vom 18.05.2026) bestätigt. Eine Lizenzangabe steht an der Seite nicht; „unbekannt“ bleibt.
 
 
 Keine Paragrafen, kein Datum der Verkündung oder des Inkrafttretens genannt. Wortlaut des beschlossenen Gesetzes wurde nicht gelesen (Landtagsdrucksache nicht gefunden). Bis zur Verkündung gilt das LFoG (`lfog-nrw-2026-amtlich`).

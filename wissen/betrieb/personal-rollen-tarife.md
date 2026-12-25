@@ -34,7 +34,7 @@ Ein Forstbetrieb hat drei Ebenen: **Betriebsleitung** (Planung, Holzverkauf, Fin
 
 **Ausbildung in Thüringen.**
 - Forstwirt (duale Ausbildung): 24 Plätze bei 130 (2023) und 139 (2024) Interessenten; 61 Auszubildende in Ausbildung [tlt-2024-drs-8-234-forstliche-ausbildung]. Das Forstliche Bildungszentrum der Landesforstanstalt liegt in Gehren [thueringenforst-2026-kurse-bildung].
-- Gehobener Dienst: Studium (u. a. FH Erfurt, 359 Studierende im WS 2023/24, 98 Absolventen 2023) und einjähriger Anwärterdienst mit 20 Stellen bei 78–90 Interessenten [tlt-2024-drs-8-234-forstliche-ausbildung; tlt-2023-drs-7-7376-personal-thueringenforst, S. 3].
+- Gehobener Dienst: Studium (u. a. FH Erfurt, 359 Studenten im WS 2023/24, 98 Absolventen 2023) und einjähriger Anwärterdienst mit 20 Stellen bei 78–90 Interessenten [tlt-2024-drs-8-234-forstliche-ausbildung; tlt-2023-drs-7-7376-personal-thueringenforst, S. 3].
 - Höherer Dienst: 5 Referendarstellen; Revierjäger: 2 Plätze; Forstwirtschaftsmeister: seit 2023 Kapazität 12 [tlt-2023-drs-7-7376-personal-thueringenforst, Tab. 7].
 - Ergänzung 21.12.2026 zu den Revierjägern:
   - Auszubildende: 2025 waren es bundesweit 51, davon 3 in Thüringen [bibb-2026-dazubi-revierjaeger, S. 1].

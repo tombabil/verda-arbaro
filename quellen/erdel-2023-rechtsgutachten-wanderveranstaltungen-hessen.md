@@ -21,8 +21,8 @@ Gibt die Veranstaltungspauschalen von HessenForst nach dessen Geschäftsanweisun
 
 ## Kernaussagen (eigene Worte)
 
-- Nach der zitierten Geschäftsanweisung sind Veranstaltungen gemeinnütziger Gruppen ohne Kfz zustimmungsfrei und kostenlos; ab etwa 50 Teilnehmenden soll das Forstamt informiert werden (S. 1–2, sekundär).
-- Mit Kfz-Einsatz: Pauschale 60 € brutto (50,42 € netto), forstamtsübergreifend 100 € brutto; größere Veranstaltungen (Orientierung über 200 Teilnehmende, Sperrungen, Posten): 250 € brutto (S. 2, sekundär).
+- Nach der zitierten Geschäftsanweisung sind Veranstaltungen gemeinnütziger Gruppen ohne Kfz zustimmungsfrei und kostenlos; ab etwa 50 Teilnehmern soll das Forstamt informiert werden (S. 1–2, sekundär).
+- Mit Kfz-Einsatz: Pauschale 60 € brutto (50,42 € netto), forstamtsübergreifend 100 € brutto; größere Veranstaltungen (Orientierung über 200 Teilnehmer, Sperrungen, Posten): 250 € brutto (S. 2, sekundär).
 - Kosten werden laut Gutachten seit 01.11.2008 erhoben; 1991 hatte der zuständige Minister angeordnet, solche Veranstaltungen im Staatswald unentgeltlich zu gestatten (S. 2–3).
 
 ## Grenzen

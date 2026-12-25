@@ -1331,7 +1331,7 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
 - **Serfling, C.; Serfling, C. (2017):** Untersuchungen zur Bestandssituation der Kreuzotter Vipera berus im Thüringer Wald und seinen Randbereichen im Jahr 2015. *Landschaftspflege und Naturschutz in Thüringen* 54(1): 3–9.
   Hindernis: Zugang ungeklärt (freie Fassung nicht geprüft). Wofür: Aktuelle Thüringer Bestandsdaten der Kreuzotter und Lebensraumansprüche im Mittelgebirge.
   Nachweis: teilweise bestätigt – Literaturverzeichnis in: Rote Listen Thüringen 2021 (Naturschutzreport 30), Kapitel Kriechtiere.
-  Anmerkung: Vornamen der beiden Autorinnen bzw. Autoren nicht sicher ermittelt.
+  Anmerkung: Vornamen der beiden Autoren nicht sicher ermittelt.
   Suche: `Serfling Serfling 2017 Kreuzotter Thüringer Wald Bestandssituation 2015` · Kennung: `serfling-2017-kreuzotter-thueringer-wald`
 - **Serfling, Christianna; Nöllert, Andreas (Hrsg.) (2011):** Amphibien in Thüringen. Berichte über ausgewählte Arten und Themen. Thüringer Landesanstalt für Umwelt und Geologie (TLUG). *Landschaftspflege und Naturschutz in Thüringen* 48(4 (Sonderheft)): 166–221.
   DNB <https://d-nb.info/102084700X>

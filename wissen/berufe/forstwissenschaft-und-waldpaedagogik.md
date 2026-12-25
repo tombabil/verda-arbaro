@@ -33,7 +33,7 @@ Forstwissenschaftler untersuchen, was Förster anwenden: Wachstum, Boden, Schäd
 
 ## Zahlen
 
-- **Waldpädagogik in Thüringen 2023:** 1.327 Angebote mit 37.603 Teilnehmenden, rund 28 je Angebot (eigene Rechnung); drei Jugendwaldheime mit 3.409 Übernachtungsgästen [pefc-thueringen-2025-waldbericht, S. 102].
+- **Waldpädagogik in Thüringen 2023:** 1.327 Angebote mit 37.603 Teilnehmern, rund 28 je Angebot (eigene Rechnung); drei Jugendwaldheime mit 3.409 Übernachtungsgästen [pefc-thueringen-2025-waldbericht, S. 102].
 - **Kosten des Zertifikats:** 22 × 80 € Kurs plus 150 € Prüfung, zusammen 1.910 € (eigene Rechnung, mit Seminarverpflegung, ohne Unterkunft) [lzw-lsa-2026-zertifikat-waldpaedagogik]. Anmeldeschluss für den Lehrgang ab September 2026 war der 30.04.2026.
 - **Honorar:** 300 € einschließlich Mehrwertsteuer je Schultermin von drei Zeitstunden bei einem Verband [sdw-2026-ausschreibung-honorarkraefte-waldpaedagogik].
 - **Versuchsanstalt für vier Länder:** 223 Beschäftigte, 42 % Frauen (Oktober 2024) [nw-fva-2024-gleichstellungsplan, S. 4–5].

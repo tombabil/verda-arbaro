@@ -21,7 +21,7 @@ Selbstdarstellung der Regiejagd der BaySF.
 
 ## Kernaussagen (eigene Worte)
 
-- An Bewegungsjagden und Sammelansitzen der BaySF beteiligen sich jährlich rund 8.500 Jägerinnen und Jäger (Faltblatt, Abschnitt Gemeinschaftsjagden).
+- An Bewegungsjagden und Sammelansitzen der BaySF beteiligen sich jährlich rund 8.500 Jäger (Faltblatt, Abschnitt Gemeinschaftsjagden).
 
 ## Grenzen
 

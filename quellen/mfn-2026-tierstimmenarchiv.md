@@ -21,7 +21,7 @@ Umfang des Archivs und die im Katalog vorkommenden Nutzungsbedingungen je Aufnah
 
 ## Kernaussagen (eigene Worte)
 
-- Das Archiv hat über 120.000 Tonaufnahmen, darunter rund 1.800 Vogel- und 580 Säugetierarten; der Online-Katalog enthält über 40.000 Tondokumente. Die Bestände stehen Forschenden weltweit zur Verfügung.
+- Das Archiv hat über 120.000 Tonaufnahmen, darunter rund 1.800 Vogel- und 580 Säugetierarten; der Online-Katalog enthält über 40.000 Tondokumente. Die Bestände stehen Forschern weltweit zur Verfügung.
 - Eine allgemeine Lizenz oder Regel zur kommerziellen Nutzung nennt die Sammlungsseite nicht.
 - Die Suchmaske filtert nach „Terms of use“ mit den Werten CC BY, CC BY-SA, CC BY-NC-SA und „Unknown“; die Lizenz steht je Aufnahme. Eine Abfrage mit dem Filter CC BY-SA zeigte unter anderem eine Schwarzspecht-Aufnahme vom 16.06.2025.
 - Gezählte Ergebnismengen je Lizenz zeigt der Katalog ohne Anmeldung nicht an.

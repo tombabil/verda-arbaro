@@ -1,7 +1,7 @@
 ---
 id: schmidt-2011-waldartenliste-gefaesspflanzen
 titel: Waldartenliste der Farn- und Blütenpflanzen Deutschlands (2. Fassung), in Waldartenlisten der Farn- und Blütenpflanzen, Moose und Flechten Deutschlands
-autoren: Marcus Schmidt, Jörg Ewald, Wolf-Ulrich Kriebitzsch, Thilo Heinken, Wolfgang Schmidt u. a. (über 40 Mitarbeitende)
+autoren: Marcus Schmidt, Jörg Ewald, Wolf-Ulrich Kriebitzsch, Thilo Heinken, Wolfgang Schmidt u. a. (über 40 Mitarbeiter)
 jahr: 2011
 art: bericht
 herausgeber: Bundesamt für Naturschutz, BfN-Skripten 299, S. 53–74 (Einzelbeitrag als PDF der Nordwestdeutschen Forstlichen Versuchsanstalt)

@@ -28,7 +28,7 @@ verlaesslichkeit: mittel
 ## Kernaussagen (eigene Worte, Zeitmarken nach Verschriftung)
 
 - Der „Aktionsplan Wald 2030ff“ von 2019 bündle rund 500 Mio. € aus verschiedenen Quellen über zehn Jahre; es handle sich nicht um ein fest im Haushalt gebundenes Budget, wie viel bereits abgeflossen sei, wurde nicht beantwortet (in der Folge genannt) (0:44–1:50; 18:36–19:37).
-- Besitzstruktur nach ihren Angaben: etwa 40 % Privat-, 40 % Staats-, 16 % Körperschaftswald; rund 180.000 Waldbesitzende, im Privatwald überwiegend kleine Flächen (in der Folge genannt) (1:50–2:59).
+- Besitzstruktur nach ihren Angaben: etwa 40 % Privat-, 40 % Staats-, 16 % Körperschaftswald; rund 180.000 Waldbesitzer, im Privatwald überwiegend kleine Flächen (in der Folge genannt) (1:50–2:59).
 - Seit 2018 rund 120.000 ha Schadfläche von etwa 550.000 ha Wald (gut ein Fünftel), knapp 28 Mio. Festmeter Schadholz; „Schadfläche“ umfasse Kahlflächen und stark verlichtete Bestände, eine Kahlflächenbilanz gebe es nicht (in der Folge genannt) (2:59–4:05; 12:43–14:22).
 - Beratung durch das Kompetenzzentrum von ThüringenForst und ein Sonderprogramm mit zusätzlichem Personal; 2023 über 33.000 Beratungen (in der Folge genannt) (5:19–6:24).
 - Forstliche Förderung 2024 über 17 Mio. €; standort- und herkunftsgerechte Pflanzen für Wiederbewaldung würden mit 100 % bezuschusst; Förderrichtlinien seien entbürokratisiert worden (in der Folge genannt) (6:24–7:59).

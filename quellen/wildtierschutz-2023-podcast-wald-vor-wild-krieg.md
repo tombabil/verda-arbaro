@@ -27,7 +27,7 @@ Interessenlage: Tierschutzverein mit laufender Kampagne. Lager: Tierschutz; „W
 
 ## Kernaussagen (eigene Worte, Zeitmarken nach Verschriftung)
 
-- „Wald vor Wild“ sei eine Ideologie; Bayern sei Vorreiter einer von ökologischen Jägern und Teilen der Grünen geförderten Jagdstrategie. Der Text gibt angebliche abfällige Äußerungen von Lehrenden einer bayerischen Forsthochschule über Rehe wieder (Quelle nicht genannt) (0:00–1:24).
+- „Wald vor Wild“ sei eine Ideologie; Bayern sei Vorreiter einer von ökologischen Jägern und Teilen der Grünen geförderten Jagdstrategie. Der Text gibt angebliche abfällige Äußerungen von Dozenten einer bayerischen Forsthochschule über Rehe wieder (Quelle nicht genannt) (0:00–1:24).
 - In Bayern, Sachsen und anderen Ländern verfolge man die Linie seit Jahrzehnten ohne greifbare Ergebnisse; Einwirkungen der Pflanzenfresser würden einseitig als Schäden gedeutet (0:42–1:24).
 - „Wald vor Wild“ stelle Vegetation und Holznutzung über das Staatsziel Tierschutz; es gebe ein Vollzugsdefizit beim Tierschutz (1:24–2:03).
 - Bei den Jagdgesetznovellen in Brandenburg, Rheinland-Pfalz und Mecklenburg-Vorpommern dominierten Waldbesitzer (vorneweg die Landesforsten) und Landwirtschaft; Mecklenburg-Vorpommern habe das Nachtjagdverbot für Rehwild zunächst aufheben wollen (2:03–3:16).

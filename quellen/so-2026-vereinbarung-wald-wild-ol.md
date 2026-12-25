@@ -21,9 +21,9 @@ Konkretes Regelwerk, wie Waldeigentümer, Jäger und Orientierungsläufer große
 
 ## Kernaussagen (eigene Worte)
 
-- Läufe mit 100 bis 250 Teilnehmenden sind meldepflichtig, über 250 bewilligungspflichtig; Termine und Gebiete werden in einer jährlichen Koordinationssitzung abgesprochen (Abschn. C 1).
+- Läufe mit 100 bis 250 Teilnehmern sind meldepflichtig, über 250 bewilligungspflichtig; Termine und Gebiete werden in einer jährlichen Koordinationssitzung abgesprochen (Abschn. C 1).
 - Keine melde- oder bewilligungspflichtigen Läufe vom 16. April bis 15. Juni; keine solchen Nachtläufe vom 1. April bis 30. Juni; von März bis Juli Waldränder bei der Bahnlegung möglichst meiden (C 3.3–3.5).
-- Im selben Laufgebiet höchstens ein großer Lauf (über 100 Teilnehmende) je Kalenderjahr und höchstens zwei in drei Jahren (C 3.8–3.9).
+- Im selben Laufgebiet höchstens ein großer Lauf (über 100 Teilnehmer) je Kalenderjahr und höchstens zwei in drei Jahren (C 3.8–3.9).
 - Veranstalter müssen sich mit den örtlichen Jagdvereinen abstimmen, Markierungen und Abfall binnen zwei Tagen entfernen und Vorkommnisse mit Wildtieren melden (C 3.6, 3.11, 3.12).
 - Naturschutzgebiete, Waldreservate und Wildruhezonen sind möglichst zu meiden und auf den Wettkampfkarten zu kennzeichnen (C 2.2). Vereinstrainings und reine Waldweg-Veranstaltungen sind von den Einschränkungen ausgenommen (C 3.7, 3.13).
 - Entgelte für Eigentümer sieht die Vereinbarung nicht vor; der Orientierungslauf gilt im Rahmen des freien Zutritts nach Art. 699 ZGB als gestattet (Abschn. C).

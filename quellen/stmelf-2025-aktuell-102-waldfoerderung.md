@@ -23,7 +23,7 @@ Eckdaten der WALDFÖPR 2025 und Größenordnung der bayerischen Waldförderung.
 
 - Wiederaufforstung 3,80 €/Pflanze; Herkünfte und Baumarten aus wärmeren und trockeneren Regionen Europas werden über Praxisanbauversuche verstärkt gefördert, 6 bis 9 €/Pflanze (S. 1).
 - Naturverjüngung sichern und pflegen 1.300 €/ha; Saat 1.000–7.000 €/ha; Jungbestandspflege 650–1.000 €/ha; Borkenkäferbekämpfung 10 €/fm, im Schutzwald 30 €/fm (S. 1).
-- Rund 114.000 ha Nadelwald seit 2008 umgebaut; rund 395 Mio. € seit 2020 über das bisherige Waldförderprogramm an Waldbesitzende; jährlich rund 100.000 Beratungs- und rund 25.000 Förderfälle (S. 2).
+- Rund 114.000 ha Nadelwald seit 2008 umgebaut; rund 395 Mio. € seit 2020 über das bisherige Waldförderprogramm an Waldbesitzer; jährlich rund 100.000 Beratungs- und rund 25.000 Förderfälle (S. 2).
 - Waldumbauoffensive 2030: +200 Mio. € und +200 Stellen bis 2030; GAK-Sondermittel des Bundes 2020–2023 über 100 Mio. € für Bayern (S. 2).
 
 ## Grenzen

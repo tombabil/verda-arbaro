@@ -26,7 +26,7 @@ Die Flächenangaben widersprechen sich (70.000 ha gegenüber 63.058 ha). Ein Tei
 
 **Ergebnisse.** Ein Vergleich von 64 Gebieten mit zufällig gewählten Flächen der Umgebung ergab rund 22 % mehr Farn- und Blütenpflanzenarten und 32 % mehr Rote-Liste-Arten; die größte Vielfalt fand sich im Offenland, nicht im Wald [dbu-naturerbe-2026-pm-jahresbericht-2025, S. 1].
 
-**Personal und Finanzen 2024.** 25 Mitarbeitende für rund 70.000 ha [dbu-naturerbe-2025-jahresbericht-2024, S. 32]. Von 16,3 Mio. € Aufwand entfielen 12,0 Mio. € auf bezogene Leistungen und 1,8 Mio. € auf Personal; die Mutterstiftung schoss 3,9 Mio. € zu [dbu-naturerbe-2025-jahresbericht-2024, S. 35]. Entwicklungspläne lagen für rund 45.000 ha vor [dbu-naturerbe-2025-jahresbericht-2024, S. 13]. Vergleich mit anderen Stiftungen: `wissen/betrieb/stiftungswald-groesse-personal-finanzen.md`.
+**Personal und Finanzen 2024.** 25 Mitarbeiter für rund 70.000 ha [dbu-naturerbe-2025-jahresbericht-2024, S. 32]. Von 16,3 Mio. € Aufwand entfielen 12,0 Mio. € auf bezogene Leistungen und 1,8 Mio. € auf Personal; die Mutterstiftung schoss 3,9 Mio. € zu [dbu-naturerbe-2025-jahresbericht-2024, S. 35]. Entwicklungspläne lagen für rund 45.000 ha vor [dbu-naturerbe-2025-jahresbericht-2024, S. 13]. Vergleich mit anderen Stiftungen: `wissen/betrieb/stiftungswald-groesse-personal-finanzen.md`.
 
 ## Zahlen
 

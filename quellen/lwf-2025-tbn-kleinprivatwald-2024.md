@@ -19,7 +19,7 @@ Das ist die einzige frei zugängliche, regelmäßig erhobene Betriebsstatistik f
 
 ## Kernaussagen (eigene Worte)
 
-- Die LWF befragt seit 2012 jedes Jahr freiwillig teilnehmende Waldbesitzende mit bis zu 50 ha. 2024 nahmen 68 Betriebe mit zusammen 572 ha teil; die mittlere Fläche betrug 8,4 ha (S. 8–9).
+- Die LWF befragt seit 2012 jedes Jahr freiwillig teilnehmende Waldbesitzer mit bis zu 50 ha. 2024 nahmen 68 Betriebe mit zusammen 572 ha teil; die mittlere Fläche betrug 8,4 ha (S. 8–9).
 - Die Besitzenden arbeiteten 2024 im Mittel 35,5 Stunden je Hektar im eigenen Wald. Der Einschlag lag bei rund 15 fm/ha, davon 46 % Schadholz (S. 9).
 - Die Eigenarbeit wird mit 16 €/h bewertet; für Diesel wurden 1,80 €/l angesetzt (S. 10).
 - Abb. 5 (S. 10) zeigt die Betriebsergebnisse in €/ha für 2022, 2023 und 2024, einmal mit und einmal ohne kalkulierten Eigenlohn:

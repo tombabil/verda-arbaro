@@ -19,7 +19,7 @@ Preisabschläge und Mehrkosten der Holzernte bei Sturm, Feuer und Insekten aus e
 
 ## Kernaussagen (eigene Worte)
 
-- Onlinebefragung im Herbst 2015, 142 Teilnehmende, überwiegend in leitender Stellung; je Person nur Angaben zu Laub- oder Nadelholz (Abschnitt 2).
+- Onlinebefragung im Herbst 2015, 142 Teilnehmer, überwiegend in leitender Stellung; je Person nur Angaben zu Laub- oder Nadelholz (Abschnitt 2).
 - Mittlere Änderungen bei Nadelholz (Tab. 2): Preis nach Feuer −44,1 %, nach Sturm −15,2 %, nach Insektenbefall −22,4 %; Erntekosten nach Feuer +17,3 % (kleine Fläche) und +8,6 % (große Fläche), nach Sturm +20,9 % und +9,5 %.
 - Laubholz nach Sturm: Preis −21,3 %, Erntekosten +23,7 % (kleine Fläche) und +11,9 % (große Fläche). Große Fläche heißt mindestens eine betroffene Abteilung.
 - Die Preisänderungen meinen nur den Qualitätsverlust; der Holzmarkt ist als unverändert unterstellt.

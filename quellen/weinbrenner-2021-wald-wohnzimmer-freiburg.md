@@ -21,7 +21,7 @@ Vor-Ort-Befragung im Freiburger Stadtwald während des ersten Lockdowns: wie sta
 
 ## Kernaussagen (eigene Worte)
 
-- Befragung 07.04.–29.05.2020 unter Waldbesuchern, 837 Teilnehmende, 714 vollständig (Methoden).
+- Befragung 07.04.–29.05.2020 unter Waldbesuchern, 837 Teilnehmer, 714 vollständig (Methoden).
 - Die Befragten gingen vor dem Lockdown im Mittel 2,7-mal pro Woche in den Wald, währenddessen 4,2-mal (Ergebnisse, Abschnitt zur Bedeutung der Stadtwälder).
 - 61,8 % kamen häufiger, 62,4 % blieben länger; nur 2,3 % kamen seltener, 4,6 % kürzer.
 - 5 % erlebten beim letzten Besuch eine unangenehme Situation; Vergleichswerte 9 % in einer landesweiten Befragung und 7 % bei Koep u. a. 2019. 33,1 % mieden Wege, auf denen 1,5 m Abstand nicht möglich war.

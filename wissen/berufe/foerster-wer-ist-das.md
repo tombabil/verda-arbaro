@@ -57,8 +57,8 @@ Neben den Amtsträgern gibt es Forstschutzbeauftragte **kraft Bestätigung**: Wa
 - **Neue Revierleiter in Thüringen:** Die geprüften Ausschreibungen 2021–2024 bieten eine Tarifstelle bis E 11 TV-L an [akfb-2021-2024-stellen-revierleitung-th]; siehe `../betrieb/forstlaufbahn-und-forstverwaltung-thueringen.md`.
 - **Vergütung Angestellte:** Median der Berufsgruppe Förster 5.476 € brutto im Monat (2025, Vollzeit, Deutschland) [studis-online-2026-gehalt-foerster-forstwirt], Sekundärangabe.
 - **Revierförster bei ThüringenForst:** 267 am 31.12.2022, davon 32 Frauen (12,0 %, eigene Rechnung) [tlt-2023-drs-7-7376-personal-thueringenforst, Tab. 1].
-- **Frauenanteil Deutschland:** Forstberufe mit Studium rund 21 % (5.477 Beschäftigte), Bachelorstudierende 34 % [staeding-2023-unser-wald-wird-weiblicher].
-- **Studierende:** 5.000–6.000 im Bachelor [bdf-2023-studieren-fuer-den-wald].
+- **Frauenanteil Deutschland:** Forstberufe mit Studium rund 21 % (5.477 Beschäftigte), Bachelorstudenten 34 % [staeding-2023-unser-wald-wird-weiblicher].
+- **Studenten:** 5.000–6.000 im Bachelor [bdf-2023-studieren-fuer-den-wald].
 
 ## Streitpunkte und Verwechslungen
 
@@ -79,7 +79,7 @@ Ableitung, soweit keine Quelle genannt ist:
 ## Bedeutung für die Simulation
 
 - Figur mit zwei Hüten: Der Revierförster berät freundlich und muss doch einen Verstoß verfolgen. Das Spiel sollte zeigen, welchen Hut er gerade trägt.
-- Realistische Besetzung: etwa jede achte Revierleitung in Thüringen ist eine Frau, unter Studierenden jede dritte.
+- Realistische Besetzung: etwa jede achte Revierleitung in Thüringen ist eine Frau, unter Studenten jede dritte.
 - Lernszene: Mann in grüner Jacke mit Forst-Schild; der Spieler fragt nach dem Dienstausweis.
 
 ## Offene Fragen

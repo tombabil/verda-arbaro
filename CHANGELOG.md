@@ -4,6 +4,8 @@ Das Format folgt [Keep a Changelog](https://keepachangelog.com/de/1.1.0/), die V
 
 ## [Unveröffentlicht]
 
+- Sprache vereinheitlicht: Gender-Formen in eigenen Texten der Wissensbasis, der Steckbriefe und der Modulbeschreibungen durch die üblichen Formen ersetzt (Waldbesitzer, Studenten, Mitarbeiter, Teilnehmer, Forscher, Jäger); Originaltitel, Eigennamen und Zitate unverändert. Regel in `wissen/README.md` aufgenommen.
+
 ## [0.2.0] – 2026-12-25
 
 Sechs Simulationsmodule, drei Recherche-Runden und zwei Eichrunden nach der ersten Fassung. Das Holzvolumen wird anders gerechnet als in 0.1.0; Ergebnisse und laufende Spielstände sind mit früheren Ständen nicht vergleichbar.

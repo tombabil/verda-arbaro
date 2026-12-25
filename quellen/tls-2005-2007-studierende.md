@@ -20,9 +20,9 @@ Jahrgangsstärke und Frauenanteil der forstlichen Verwaltungsfachhochschule in i
 ## Kernaussagen (eigene Worte)
 
 - Die Hochschule ist unter „Verwaltungsfachhochschulen“ eingeordnet.
-- Ausgabe 2005, S. 8: im Wintersemester 2004/05 99 Studierende, davon 30 Frauen; 31 im ersten Fachsemester bzw. Hochschulsemester (10 Frauen).
+- Ausgabe 2005, S. 8: im Wintersemester 2004/05 99 Studenten, davon 30 Frauen; 31 im ersten Fachsemester bzw. Hochschulsemester (10 Frauen).
 - Ausgabe 2005, S. 24: im Prüfungsjahr 2004 28 bestandene Abschlüsse, davon 6 Frauen.
-- Ausgabe 2007, S. 8: im Wintersemester 2006/07 62 Studierende, davon 19 Frauen, keine Neuzugänge mehr. S. 24: im Prüfungsjahr 2006 30 Abschlüsse, davon 9 Frauen.
+- Ausgabe 2007, S. 8: im Wintersemester 2006/07 62 Studenten, davon 19 Frauen, keine Neuzugänge mehr. S. 24: im Prüfungsjahr 2006 30 Abschlüsse, davon 9 Frauen.
 
 ## Grenzen
 

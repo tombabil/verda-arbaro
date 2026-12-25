@@ -218,7 +218,7 @@ Der Gast spricht als Vorsitzender der Arbeitsgemeinschaft Naturgemäße Waldwirt
 5. **Zaun oder Jagd?**
    - *Jagd:* Weinauge hält angepasste Wildbestände in zwei bis drei Jahren für erreichbar, durch eine einzige störungsarme Jagd im Jahr [dauerwald-kanal-2026-video-waldfuehrung-weinauge, 12:09, 20:33].
    - *Zaun:* Für 1,5 ha ohne eigenes Jagdrecht hält Bode nur den Zaun für realistisch [dauerwald-kanal-2025-video-erste-schritte, 21:28].
-   - *Dialog:* Die FVA setzt auf Dialog mit den Jagenden und Schwerpunktbejagung, warnt aber, dass das bei insgesamt zu hohem Bestand nicht reicht [fva-bw-2026-video-podcast-waldbegang, 14:21–14:57].
+   - *Dialog:* Die FVA setzt auf Dialog mit den Jägern und Schwerpunktbejagung, warnt aber, dass das bei insgesamt zu hohem Bestand nicht reicht [fva-bw-2026-video-podcast-waldbegang, 14:21–14:57].
    - Ein Widerspruch ist das nur zum Teil: Die Lösungen hängen von Fläche und Jagdrecht ab.
 6. **Wie weit dürfen Gassen auseinanderliegen?**
    - *Sehr weit:* 120 m und eine Obergrenze von 8 % befahrener Fläche bei Bode, mindestens 60 m bei Weinauge [dauerwald-kanal-2022-video-echter-dauerwald, 10:59; dauerwald-kanal-2026-video-aufbauende-waldwirtschaft, 1:23:36; dauerwald-kanal-2026-video-waldfuehrung-weinauge, 20:01].

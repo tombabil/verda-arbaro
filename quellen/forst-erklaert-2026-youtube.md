@@ -1,7 +1,7 @@
 ---
 id: forst-erklaert-2026-youtube
 titel: YouTube-Kanal „Forst erklärt“ (@Forsterklaert)
-autoren: Forst erklärt (Göttinger Forststudierende bzw. Absolventen)
+autoren: Forst erklärt (Göttinger Forststudenten bzw. Absolventen)
 jahr: 2026
 art: video
 herausgeber: YouTube

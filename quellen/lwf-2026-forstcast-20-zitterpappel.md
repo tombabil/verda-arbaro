@@ -22,7 +22,7 @@ verlaesslichkeit: mittel
 ## Sprecher und Interessenlage
 
 - Hildegard Vogel, Försterin an der LWF, moderiert.
-- Johann (Hans) Geiger, Waldbautrainer für Nordbayern an der LWF, Abteilung Waldbau; bildet Försterinnen und Förster der bayerischen Forstverwaltung fort.
+- Johann (Hans) Geiger, Waldbautrainer für Nordbayern an der LWF, Abteilung Waldbau; bildet Förster der bayerischen Forstverwaltung fort.
 - Anlass: Wahl der Zitterpappel (Aspe) zum Baum des Jahres 2026. Hinweis auf eine Online-Tagung der LWF am 23. Juli und ein zugehöriges Heft „LWF-Wissen“; die Folge erschien demnach vor diesem Termin (genaues Datum nicht genannt).
 - Interessenlage: Landesanstalt mit Fortbildungs- und Beratungsauftrag; wirbt für eigene Tagung und Veröffentlichung. Alle Aussagen beziehen sich auf Bayern.
 - Lager: staatliche Forschung und Beratung (Bayern).

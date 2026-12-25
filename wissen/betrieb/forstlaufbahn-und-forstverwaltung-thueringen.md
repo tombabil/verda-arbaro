@@ -91,7 +91,7 @@ Ende 2011 hatte die Landesforstverwaltung noch 1.599 Beschäftigte, davon 481 im
 | Größe | Wert | Quelle |
 |---|---|---|
 | Neue Thüringer Anwärter in Schwarzburg je Jahr, 1997–2005 | 15–20 | [tfm-2000-2010-haushaltsplaene-ep09-forst, Kapitel 09 23] |
-| Studierende in Schwarzburg, Winter 2004/05 | 99, davon 30 Frauen | [tls-2005-2007-studierende, Ausgabe 2005, S. 8] |
+| Studenten in Schwarzburg, Winter 2004/05 | 99, davon 30 Frauen | [tls-2005-2007-studierende, Ausgabe 2005, S. 8] |
 | Abschlüsse 2004 / 2006 | 28 (6 Frauen) / 30 (9 Frauen) | [tls-2005-2007-studierende, jeweils S. 24] |
 | Frauen unter den Forstbeamten Thüringens 2002 | 17 % | [hehn-2009-forstverwaltung-maennerdomaene, S. 90] |
 | Frauen im gehobenen Dienst 2015 | 18,3 % | [Bericht 2015, PDF-S. 42] |

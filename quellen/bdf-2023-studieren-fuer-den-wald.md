@@ -15,12 +15,12 @@ verlaesslichkeit: mittel
 
 ## Wofür die Quelle taugt
 
-Hochschulstandorte, Zahl der Studierenden, Abgrenzung Bachelor und Meister.
+Hochschulstandorte, Zahl der Studenten, Abgrenzung Bachelor und Meister.
 
 ## Kernaussagen (eigene Worte)
 
 - Forstliche Studiengänge an vier Universitäten (Dresden, Göttingen, München, Freiburg) und fünf Hochschulen (Eberswalde, Erfurt, Göttingen, Weihenstephan, Rottenburg).
-- Zwischen 5.000 und 6.000 Bachelorstudierende, gut ein Drittel Frauen; 17 Masterstudiengänge mit gut 1.700 Studierenden.
+- Zwischen 5.000 und 6.000 Bachelorstudenten, gut ein Drittel Frauen; 17 Masterstudiengänge mit gut 1.700 Studenten.
 - Der Bachelor ist die Grundlage für die Försterlaufbahn. Forstwirtschaftsmeister dürfen sich seit 2014 „Bachelor Professional“ nennen, können aber nicht automatisch Försteraufgaben übernehmen.
 
 ## Grenzen

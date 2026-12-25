@@ -296,7 +296,7 @@ Aufarbeitung) × Stockpreis × Preisfaktor, wenn ein Stockpreis von außen kommt
 Privatwald 2024 40,7 €/m³ Selbstwerberholz gegen 68,3 €/m³ aufgearbeitet, Spanne 0,49–0,68; Schätzung aus belegten
 Werten). Bis dahin einheitlich 47,90 €/m³ (`wm-tbn-pw-gemischt-erloes-selbstwerber-2024`). Marktzustand wird nicht
 angewandt, Kostenbeitrag nur mit `provisionProzent`. Das Ergebnis enthält `stockverkauf.vergleichAufgearbeitet`
-(Erlös, Erntekosten und erntekostenfreien Erlös bei eigener Aufarbeitung) und Hinweise für Spielende: Selbstwerber sind
+(Erlös, Erntekosten und erntekostenfreien Erlös bei eigener Aufarbeitung) und Hinweise für Spieler: Selbstwerber sind
 nicht gesetzlich unfallversichert, Haftung nach Mustererklärung der SVLFG (`svlfg-2026-merkblatt-selbstwerber`),
 Stockpreise unveröffentlicht (Faktencheck FC-K06), Pflichten nach der EU-Entwaldungsverordnung (FC-H16). Im
 Jahresabschluss wird der Erlös unter Holz/`stockverkauf` gebucht, ohne Holzernte. `stockpreisAuskunft(zahlen)` nennt

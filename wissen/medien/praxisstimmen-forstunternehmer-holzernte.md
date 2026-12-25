@@ -509,7 +509,7 @@ Dieser Eintrag gibt **Praxismeinungen** aus Podcast-Folgen und Videos wieder, ke
 - Geschädigte Buchen und Käferholz nicht selbst motormanuell fällen. Hier sind Maschine, Seilwinde oder ein Profi angebracht (`verfahren/holzernte-harvester-forwarder.md`).
 - Bodenschutz lässt sich vertraglich steuern, nämlich über Gassenabstand, Befahrung nur bei Trockenheit oder Frost und Pferd oder Seilwinde im Mittelblock. Ob sich dauerhaft befahrene Gassen je erholen, ist umstritten. Die Größenordnung „Jahrzehnte“ ist aber belegt (`boden/bodenleben-verdichtung-kahlschlag.md`). Zugespitzte Zahlen aus Podcasts helfen bei der Entscheidung nicht.
 - Pferderücker gibt es nur wenige, und Aufträge laufen über den Förster. Wer Pferde will, muss früh planen und mit Mehrkosten rechnen (`verfahren/rueckepferd.md`).
-- Beratung für Erben ohne Fachwissen vermitteln nach der Staatsforsten-Stimme Försterinnen und Förster, Waldbesitzervereinigungen und Forstbetriebsgemeinschaften [land-schafft-bayern-2025-forstwirt, 17:39–18:41].
+- Beratung für Erben ohne Fachwissen vermitteln nach der Staatsforsten-Stimme Förster, Waldbesitzervereinigungen und Forstbetriebsgemeinschaften [land-schafft-bayern-2025-forstwirt, 17:39–18:41].
 
 **Ergänzung Runde 4:**
 - Sturmholz, Hänger und geschädigte Buchen gehören in die Hand von Profis oder Maschinen; selbst die Lehrvideos des Staatsbetriebs empfehlen, zuerst die Maschine zu prüfen. Fälltechnik-Videos zeigen, worauf es ankommt, ersetzen aber keinen Lehrgang (`alltag/arbeitssicherheit-eigenleistung.md`).

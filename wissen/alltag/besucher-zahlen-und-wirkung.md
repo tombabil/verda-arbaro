@@ -114,7 +114,7 @@ Quelle: [ble-2011-2025-waldbrandstatistik-reihe, Übersicht 2 B und 2 D der Jahr
 
 ### Konflikte zwischen Nutzern
 
-- Baden-Württemberg 2017: Am Befragungstag fühlten sich 7 % durch irgendetwas gestört, durch die jeweils andere Gruppe (Rad bzw. Fuß) 2,6–2,7 %, in der Rückschau 10,9–11,2 %; ab etwa 25 Begegnungen je Besuch wird es den meisten zu voll; 56,8 % haben schon eine gefährliche Situation mit Radfahrenden erlebt [koep-2019-begegnungen-im-wald, Abb. 4–5].
+- Baden-Württemberg 2017: Am Befragungstag fühlten sich 7 % durch irgendetwas gestört, durch die jeweils andere Gruppe (Rad bzw. Fuß) 2,6–2,7 %, in der Rückschau 10,9–11,2 %; ab etwa 25 Begegnungen je Besuch wird es den meisten zu voll; 56,8 % haben schon eine gefährliche Situation mit Radfahrern erlebt [koep-2019-begegnungen-im-wald, Abb. 4–5].
 - Schwarzwald 2011, bewusst konfliktträchtige schmale Wege: 27 % der Wanderer fühlten sich durch Mountainbiker, 21 % der Biker durch Wanderer zumindest etwas gestört (Standorte 11–45 %); auf für Räder gesperrten schmalen Wegen waren ein Viertel bis knapp die Hälfte der Nutzer Radfahrer [schraml-2014-walderholung-bike-schwarzwald, S. 11, 16–17, 20].
 - Schweiz 2020: 46,3 % fühlten sich durch andere Leute oder Aktivitäten teilweise oder ganz gestört (2010: 26,1 %); Abfall und Hunde sind häufige Nennungen [bafu-2022-wamos3-wald-sicht-bevoelkerung, Abb. 21–22, S. 35–37].
 - Ein Gericht wertete 25 km/h bei der Annäherung eines Mountainbikers von hinten an Fußgänger auf einer ausgewiesenen MTB-Forststraße als zu schnell; der Radfahrer trug seinen Schaden allein [olg-lsa-2026-2-u-39-25-mountainbike, Leitsätze 1–3].

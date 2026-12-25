@@ -1,7 +1,7 @@
 ---
 id: pearce-2023-light-woodland
 titel: Substantial light woodland and open vegetation characterized the temperate forest biome before Homo sapiens
-autoren: Elena A. Pearce, Florence Mazier, Signe Normand, Ralph Fyfe u. a. (insgesamt über 30 Autorinnen und Autoren)
+autoren: Elena A. Pearce, Florence Mazier, Signe Normand, Ralph Fyfe u. a. (insgesamt über 30 Autoren)
 jahr: 2023
 art: fachartikel
 herausgeber: Science Advances 9 (45), eadi9135, doi:10.1126/sciadv.adi9135

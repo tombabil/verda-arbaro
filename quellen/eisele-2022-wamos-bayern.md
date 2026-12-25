@@ -22,7 +22,7 @@ Repräsentative Einstellungen in Bayern zu Förstern, Holznutzung und Kalamität
 ## Kernaussagen (eigene Worte)
 
 - Befragung 2020 mit 3.504 Personen.
-- 85 % meinen, Försterinnen und Förster kümmerten sich gut um den Wald.
+- 85 % meinen, Förster kümmerten sich gut um den Wald.
 - Holznutzung: 44 % halten das Maß für richtig, 40 % für zu hoch.
 - Nach Kalamitäten befürworten 57 % Räumen und Pflanzen.
 

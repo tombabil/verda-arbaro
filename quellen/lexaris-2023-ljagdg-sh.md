@@ -19,7 +19,7 @@ Notbehelf: Das amtliche Landesportal war am 19.12.2026 nicht erreichbar. Die Sei
 
 ## Kernaussagen (eigene Worte)
 
-- § 5: Keine eigene Mindestgröße für Eigenjagdbezirke (es gilt § 7 BJagdG); Begrenzung der benannten Jagdausübenden bis 300 ha auf zwei, je weitere 150 ha einer mehr; Verzicht auf Selbständigkeit und Wiederherstellung mit sechs Monaten Frist.
+- § 5: Keine eigene Mindestgröße für Eigenjagdbezirke (es gilt § 7 BJagdG); Begrenzung der benannten Jagdausübungsberechtigten bis 300 ha auf zwei, je weitere 150 ha einer mehr; Verzicht auf Selbständigkeit und Wiederherstellung mit sechs Monaten Frist.
 - § 6: Gemeinschaftliche Jagdbezirke mindestens 250 ha; Teilung nur in Teile von mindestens 250 ha.
 - § 7: Sinkt die bejagbare Fläche um mehr als ein Drittel unter die Mindestgröße, wird angegliedert.
 - § 11 Abs. 1: Mindestpachtzeit neun Jahre für Niederwildjagden, zwölf Jahre für Hochwildjagden. Abs. 2: bis 300 ha höchstens zwei Pächter, je weitere volle 150 ha einer mehr. Abs. 4: Anzeige von Pachtverträgen binnen eines Monats.

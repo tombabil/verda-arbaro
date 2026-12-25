@@ -63,7 +63,7 @@ Das BremWaldG enthält keine Regeln zu Beratung, Betreuung oder Förderung [brem
 ### (8) Jagd
 
 - **Fassung:** Bremisches Landesjagdgesetz vom 26.10.1981, letzte berücksichtigte Änderung 2.9.2025 [ljagdg-hb-2025, Kopf]. Das Portal führt die Gesamtausgabe zugleich mit dem Vermerk „Außer Kraft“ (Gültigkeit bis 29.6.2025); das ist ungeklärt [ljagdg-hb-2025, Prüfvermerk 19.12.2026].
-- **Eigenjagdbezirk:** keine eigene Größe; es gilt § 7 BJagdG mit 75 ha [ljagdg-hb-2025, Art. 8; bjagdg-2026, § 7]. Bis 250 ha höchstens zwei benannte Jagdausübende, je weitere volle 125 ha einer mehr [ljagdg-hb-2025, Art. 8].
+- **Eigenjagdbezirk:** keine eigene Größe; es gilt § 7 BJagdG mit 75 ha [ljagdg-hb-2025, Art. 8; bjagdg-2026, § 7]. Bis 250 ha höchstens zwei benannte Jagdausübungsberechtigte, je weitere volle 125 ha einer mehr [ljagdg-hb-2025, Art. 8].
 - **Gemeinschaftlicher Jagdbezirk:** mindestens 250 ha; unter 200 ha oder unter 75 ha bejagbarer Fläche wird angegliedert [ljagdg-hb-2025, Art. 9].
 - **Pachtdauer:** keine eigene Regel; es gilt die Bundesregel von mindestens neun Jahren (Soll) [ljagdg-hb-2025, Art. 13–17; bjagdg-2026, § 11]. Pachtverträge sind binnen eines Monats anzuzeigen [ljagdg-hb-2025, Art. 17].
 - **Abschussplanung:** jährlich; der Revierinhaber legt den Plan bis 28. Februar vor (verpachteter Eigenjagdbezirk: im Einvernehmen mit dem Verpächter), gegliedert nach Wildart und Geschlecht, beim Schalenwild auch nach Alter; die Jagdbehörde bestätigt oder setzt fest, im Einvernehmen mit dem Jagdbeirat; Strecke bis 15. April [ljagdg-hb-2025, Art. 23].

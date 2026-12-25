@@ -21,7 +21,7 @@ Presseinformation Nr. 136 vom 20.09.2023. Die Pressemitteilung nennt als Erschei
 
 ## Kernaussagen (eigene Worte)
 
-- 32 Forschende aus elf Ländern, federführend Göttingen, Heidelberg und Umeå, haben Aussagen der beiden Bücher mit dem Forschungsstand verglichen (Pressetext, Absatz 1–2).
+- 32 Forscher aus elf Ländern, federführend Göttingen, Heidelberg und Umeå, haben Aussagen der beiden Bücher mit dem Forschungsstand verglichen (Pressetext, Absatz 1–2).
 - Viele Vermutungen würden in den Büchern als Tatsachen dargestellt; vor dem Vermenschlichen von Pflanzen wird gewarnt.
 - Die These, Bäume einer Art glichen gegenseitig Verluste aus, stehe im Widerspruch zu vielen Studien über Konkurrenz innerhalb einer Art.
 - Das „Mutterbaum“-Konzept (gezielte Kohlenstoffweitergabe über Pilzgeflechte) sei nicht zutreffend; wo Übertragung nachweisbar sei, sei die Menge meist physiologisch bedeutungslos.

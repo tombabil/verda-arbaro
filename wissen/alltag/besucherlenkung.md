@@ -62,7 +62,7 @@ Schilder und Absperrbänder im Gelände ändern das Verhalten kaum; wirksamer is
 | Landesbeitrag Mountainbike | 0,20 € je lfm (Routen), 0,30 € (Singletrails); 6.600 km Routen, rund 2.000 Grundeigentümer | Tirol 2024 | [land-tirol-2024-pm-mountainbike-abgeltung] |
 | Mountainbike-Mindestrichtsatz | 0,37 € je lfm und Jahr, wertgesichert | Kärnten 2024 | [ktn-2024-mtb-mustervertrag, Fn. 1 zu Pkt. 3.1] |
 | Sperrtage ohne Entgeltkürzung | bis 30 Tage im Jahr, einzeln höchstens 10 | Tirol | [land-tirol-2023-musteruebereinkommen-singletrail, Pkt. II] |
-| Sportveranstaltung im Staatswald | mindestens 50 €, bei Einnahmen über 500 € rund 10 % davon; Vereine des Landessportbunds unter 200 Teilnehmenden frei | Sachsen ab 2020 | [sachsenforst-lsb-2020-krv-sportveranstaltungen, Anlage 7] |
+| Sportveranstaltung im Staatswald | mindestens 50 €, bei Einnahmen über 500 € rund 10 % davon; Vereine des Landessportbunds unter 200 Teilnehmern frei | Sachsen ab 2020 | [sachsenforst-lsb-2020-krv-sportveranstaltungen, Anlage 7] |
 | Veranstaltungspauschale Staatswald | 60 / 100 / 250 € (nur sekundär) | Hessen 2016 | [erdel-2023-rechtsgutachten-wanderveranstaltungen-hessen, S. 2] |
 | Waldpädagogik-Honorar | 300 € je Termin von 3 Stunden | Deutschland 2026 | [sdw-2026-ausschreibung-honorarkraefte-waldpaedagogik] |
 | Ausgleich Erholungswald | +10 € je ha und Jahr zum Grundbetrag von 10 € (nur Körperschaftswald) | Bayern 2023 | [gvbl-by-2023-kwaldv-anlage-2-mehrbelastungsausgleich, Anlage 2] |

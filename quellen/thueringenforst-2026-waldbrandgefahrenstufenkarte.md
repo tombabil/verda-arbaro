@@ -26,7 +26,7 @@ Sagt, was die fünf Stufen in Thüringen für Waldbesucher und Forstämter prakt
 - Stufe 5: Extrem gefährdete Waldgebiete können flächig gesperrt werden, etwa Badeseen mit angrenzenden Kiefernwäldern an sehr heißen Tagen (Stufenerläuterung).
 - Mit steigender Stufe werden Vorbeugung und Überwachung der Forstämter intensiver; Sperrungen werden durch Schilder und örtliche Presse bekanntgegeben (Abschnitt Maßnahmen der Forstämter bei Waldbrandgefahr).
 - Als Grundlage der Sperrung bei Stufe 5 nennt die Seite § 12 Abs. 6 in Verbindung mit § 6 Abs. 8 ThürWaldG (Abschnitt Maßnahmen der Forstämter bei Waldbrandgefahr).
-- Genehmigte Ausnahmen vom Feuerverbot im Wald (etwa für Waldbesitzende) gelten nicht ab Stufe 4: „ab Waldbrandstufe 4 ist Feuer im Wald generell verboten“ (Abschnitt Wichtiger Hinweis zur Genehmigung).
+- Genehmigte Ausnahmen vom Feuerverbot im Wald (etwa für Waldbesitzer) gelten nicht ab Stufe 4: „ab Waldbrandstufe 4 ist Feuer im Wald generell verboten“ (Abschnitt Wichtiger Hinweis zur Genehmigung).
 
 ## Grenzen
 

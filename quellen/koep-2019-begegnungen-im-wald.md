@@ -23,7 +23,7 @@ Wie oft sich Waldbesucher gestört fühlen.
 
 - Befragung in Baden-Württemberg mit 3.109 Personen.
 - Rund 7 % fühlten sich am Befragungstag durch irgendetwas gestört, 89 % gar nicht. Durch die jeweils andere Nutzergruppe (Rad bzw. Fuß) fühlten sich am Befragungstag nur 2,6 % bzw. 2,7 % gestört, in der Rückschau auf frühere Besuche 10,9 % bzw. 11,2 % (Abschnitt Störungen, Abb. 4–5).
-- Ab etwa mehr als 25 Begegnungen je Besuch empfinden die meisten Besucher den Wald als zu voll; 56,8 % haben mindestens einmal eine gefährliche Situation mit Radfahrenden erlebt (Abschnitte Crowding und Störungen).
+- Ab etwa mehr als 25 Begegnungen je Besuch empfinden die meisten Besucher den Wald als zu voll; 56,8 % haben mindestens einmal eine gefährliche Situation mit Radfahrern erlebt (Abschnitte Crowding und Störungen).
 - Berichtigung 21.12.2026: Autorenzeile (vorher „Lena Koep u. a.“) und Bezug der 7 % (vorher „durch andere Nutzergruppen“) nach dem Zitierhinweis und Text der waldwissen-Fassung (FVA-einblick 1/2019, S. 13–18) korrigiert.
 
 ## Grenzen

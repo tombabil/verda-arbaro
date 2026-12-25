@@ -68,7 +68,7 @@ Das Landeswaldgesetz (LWaldG) von 2004 enthält die strengste Kahlschlagregel de
 
 Das amtliche Landesportal war für diesen Block nach dem Abruf des Waldgesetzes nicht mehr erreichbar. Gelesen wurde eine nicht amtliche Wiedergabe der Gesamtausgabe zum 9.6.2023 [lexaris-2023-ljagdg-sh]. Die amtliche Gesamtausgabe mit Stand Gesetz vom 9.1.2024 enthält laut einem in einem anderen Block angelegten Steckbrief zu §§ 5, 6 und 11 dieselben Regeln [ljagdg-sh-2024, §§ 5, 6, 11].
 
-- **Eigenjagdbezirk:** keine eigene Größe; es gilt § 7 BJagdG mit 75 ha [lexaris-2023-ljagdg-sh, § 5; bjagdg-2026, § 7]. Bis 300 ha können die Jagdausübenden auf zwei begrenzt werden, je weitere 150 ha einer mehr [lexaris-2023-ljagdg-sh, § 5].
+- **Eigenjagdbezirk:** keine eigene Größe; es gilt § 7 BJagdG mit 75 ha [lexaris-2023-ljagdg-sh, § 5; bjagdg-2026, § 7]. Bis 300 ha können die Jagdausübungsberechtigten auf zwei begrenzt werden, je weitere 150 ha einer mehr [lexaris-2023-ljagdg-sh, § 5].
 - **Gemeinschaftlicher Jagdbezirk:** mindestens 250 ha [lexaris-2023-ljagdg-sh, § 6]; sinkt die bejagbare Fläche um mehr als ein Drittel unter die Mindestgröße, wird angegliedert [lexaris-2023-ljagdg-sh, § 7].
 - **Pachtdauer:** mindestens neun Jahre für Niederwild-, zwölf Jahre für Hochwildjagden; bis 300 ha höchstens zwei Pächter; Anzeige binnen eines Monats [lexaris-2023-ljagdg-sh, § 11].
 - **Abschussplanung:** für Schalenwild außer Schwarz- und Rehwild, für drei Jagdjahre; die Jagdbehörde bestätigt oder setzt fest, im Einvernehmen mit Jagdbeirat, Verpächter und – bei Hinweis auf zu hohe Wildbestände – der Forstbehörde; Mindestabschuss, Überschreitung bis 30 % zulässig [lexaris-2023-ljagdg-sh, § 17].

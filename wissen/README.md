@@ -10,6 +10,7 @@ Diese Regeln gelten für jede Datei in `wissen/` und `quellen/`. Das Prüfwerkze
 4. Wo die Fachwelt uneins ist, stehen die Positionen mit ihren Belegen nebeneinander. Der Eintrag bekommt den Status `umstritten`.
 5. Eigene Formulierungen. Wörtlich übernommen wird nur, was die Lizenz der Quelle erlaubt (siehe unten), und dann als Zitat gekennzeichnet.
 6. Was nicht geprüft werden konnte, wird nicht geschrieben oder als `offen` markiert und in `wissen/nachrecherche.md` eingetragen.
+7. Sprache. Eigene Texte stehen in üblichem Deutsch ohne Gender-Formen: kein Stern, Doppelpunkt oder Binnen-I, keine Doppelnennungen, kein Partizip als Ersatz für die Personenbezeichnung (Waldbesitzer, Studenten, Mitarbeiter, Jäger; nicht „Waldbesitzende“). Das Partizip steht nur als Eigenschaftswort (jagende Hunde, waldbesitzende Körperschaften). Originaltitel, Eigennamen und wörtliche Zitate bleiben, wie sie sind.
 
 ## Einträge in `wissen/`
 

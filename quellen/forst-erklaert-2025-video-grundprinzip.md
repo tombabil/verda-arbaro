@@ -21,7 +21,7 @@ verlaesslichkeit: niedrig
 
 ## Sprecher und Interessenlage
 
-- **Felix** vom Kanal „Forst erklärt“ (Göttinger Forststudierende bzw. -absolventen, siehe Kanal-Steckbrief forst-erklaert-2026-youtube) moderiert.
+- **Felix** vom Kanal „Forst erklärt“ (Göttinger Forststudenten bzw. -absolventen, siehe Kanal-Steckbrief forst-erklaert-2026-youtube) moderiert.
 - Fachlich erklärt **Försterin Paula** von Landesforsten Rheinland-Pfalz. Im Video werden nur Vornamen genannt.
 - **Interessenlage:** Wissenschaftskommunikation aus Sicht der ausgebildeten Forstwirtschaft. Das Video entstand in Zusammenarbeit mit Landesforsten Rheinland-Pfalz (7:13), ist also auch Öffentlichkeitsarbeit eines Landesbetriebs. Es handelt sich um einen kurzen Erklärfilm ohne Zahlen und ohne Quellen.
 

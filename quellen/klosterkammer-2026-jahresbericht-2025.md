@@ -21,7 +21,7 @@ Personal und Betriebsergebnis des Stiftsforstbetriebs Ilfeld in Thüringen im Ja
 
 - Ilfeld: rund 1.700 ha, 4 Vollzeitkräfte; Einschlag 6.777 m³ (77 % des Solls), 68,65 €/fm (PDF-S. 65).
 - Kulturen 123.450 €, Wegebau 19.244 €, Betriebsergebnis −3.312 €. Rund 85 % der Kalamitätsflächen und Hauptwege sind wieder aufgeforstet oder saniert (PDF-S. 65).
-- Der Betrieb in Niedersachsen: rund 25.000 ha, 50 Mitarbeitende, Betriebsergebnis 2.157.190 € (PDF-S. 65).
+- Der Betrieb in Niedersachsen: rund 25.000 ha, 50 Mitarbeiter, Betriebsergebnis 2.157.190 € (PDF-S. 65).
 
 ## Grenzen
 

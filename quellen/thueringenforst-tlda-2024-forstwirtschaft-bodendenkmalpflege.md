@@ -1,7 +1,7 @@
 ---
 id: thueringenforst-tlda-2024-forstwirtschaft-bodendenkmalpflege
 titel: Forstwirtschaft und Bodendenkmalpflege – Denk mal an die Denkmale im Wald (Mitteilungen 32/2013, 2. überarbeitete Auflage)
-autoren: Ines Spazier, Thomas Grasselt (Redaktion) und weitere Autorinnen und Autoren von ThüringenForst und TLDA
+autoren: Ines Spazier, Thomas Grasselt (Redaktion) und weitere Autoren von ThüringenForst und TLDA
 jahr: 2024
 art: amtlich
 herausgeber: ThüringenForst AöR, Erfurt, und Thüringisches Landesamt für Denkmalpflege und Archäologie (TLDA), Weimar; 1. Auflage 2013, 2. überarbeitete Auflage 2024

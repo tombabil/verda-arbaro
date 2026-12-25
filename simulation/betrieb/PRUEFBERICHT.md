@@ -752,7 +752,7 @@ Startwerte je Jahr; Mast und neu entstandene Bestände ziehen aus abgeleiteten S
 |---|---|---|---|
 | `zaunAbbau` | setzt nur den Zaun auf null, keine Buchung | wie bisher; war der Zaun mit `abbauSpaeter` gebaut, wird der Abbau als Maßnahme `zaunabbau` gebucht | Bau + späterer Abbau = Vollkosten (Wirtschaftsmodul Stand 7) |
 | Förderangaben | unverändert weitergegeben | mit der Betriebseinstellung `foerderung` ergänzt (nur wenn gesetzt) | Landesprogramm und laufende Verpflichtung als Betriebseinstellung |
-| Protokoll | ohne Meldungen | `meldungen` in Du-Form, `kalender` (Planprüfung, Standard an) | Hinweise für Spielende; die Planprüfung bricht nichts ab |
+| Protokoll | ohne Meldungen | `meldungen` in Du-Form, `kalender` (Planprüfung, Standard an) | Hinweise für Spieler; die Planprüfung bricht nichts ab |
 
 Gesamtlauf (`test/verzahnung.test.js`, Startwert 2027, 30 Jahre, `test/verzahnung-betrieb.js`): 6 ha Wald in drei
 Beständen, Wiese 2 ha mit zweimaliger Mahd, Brache 1 ha (C6, 12 Jahre brach). Klimapfad „mittel“, Mast an, Wolf

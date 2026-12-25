@@ -124,7 +124,7 @@ Die Reihenfolge ist aus den Zuständigkeiten in den Einzeleinträgen abgeleitet.
 **Frauenanteil in einzelnen Stellungen:**
 - Revierförster der Thüringer Landesforstanstalt 2022: 12 % [tlt-2023-drs-7-7376-personal-thueringenforst, Tab. 1]
 - Auszubildende zum Forstwirt: 10,8 % [bibb-2026-dazubi-forstwirt, S. 1]
-- Studierende der Forstwissenschaften: 34 % [staeding-2023-unser-wald-wird-weiblicher, Abschnitt „Studentinnen“]
+- Studenten der Forstwissenschaften: 34 % [staeding-2023-unser-wald-wird-weiblicher, Abschnitt „Studentinnen“]
 - Tierärzte in Thüringer Kreisveterinärämtern: 74 % [btk-2026-tieraerztestatistik-2025, Tab. 1]
 
 **Entgelt.** Der Median für Vollzeitbeschäftigte in Land-, Tier- und Forstberufen lag Ende 2025 bei 3.070 € brutto im Monat, in Thüringen bei 2.927 €. Über alle Berufe waren es 4.217 € und 3.508 € [ba-2026-entgelt-berufe-2025-12, Tab. 5.1, 8.1, 8.4]. Forstwirte weist die Tabelle nicht einzeln aus.

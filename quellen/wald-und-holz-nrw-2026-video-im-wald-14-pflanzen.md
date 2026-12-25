@@ -27,7 +27,7 @@ Interessenlage: Landesforstbetrieb mit Bildungs- und Öffentlichkeitsauftrag; ke
 
 ## Kernaussagen (eigene Worte, Zeitmarken nach Verschriftung)
 
-- Wo nach Dürre und Borkenkäfer keine Bäume von selbst kommen, wird gepflanzt; Försterinnen und Förster versuchten aber, möglichst ohne Pflanzung auszukommen (0:14–0:44; 9:39).
+- Wo nach Dürre und Borkenkäfer keine Bäume von selbst kommen, wird gepflanzt; Förster versuchten aber, möglichst ohne Pflanzung auszukommen (0:14–0:44; 9:39).
 - Das Pflanzloch muss tief genug sein, damit die Wurzeln nicht gestaucht werden. Die Rohhumusauflage wird beiseitegelegt, die Pflanze kommt in den gewachsenen Boden; Erde zwischen die Wurzeln krümeln, andrücken und die Pflanze dabei leicht hochziehen, damit die Wurzeln gerade hängen (0:44–1:52).
 - Bei einer Eiche mit großer Pfahlwurzel wird die Wurzel gekürzt, weil der Boden kein tieferes Loch zulässt; dabei solle man nicht zu viel wegschneiden. Gepflanzt wird mit einem Hohlspaten, eingefüllt wird Mutterboden ohne Rohhumus, Äste oder Steine (2:22–3:56).
 - Das Werkzeug richte sich nach Baumart und Boden. Für Tannen mit Ballen (Topfpflanzen) dient ein Erdbohrer; angetreten wird seitlich, damit der Ballen nicht gestaucht wird (3:56–4:34).

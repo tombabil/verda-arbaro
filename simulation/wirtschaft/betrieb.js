@@ -129,7 +129,7 @@ function kalamitaetsKosten(zahlen, h) {
 /** Absatzwege eines Hiebs (Stand 7): selbst aufarbeiten und verkaufen (bisher einziger Weg) oder auf dem Stock verkaufen. */
 export const ABSATZWEGE = ['aufgearbeitet', 'stockverkauf'];
 
-/** Hinweise für Spielende zum Stockverkauf (Belege: siehe README, Abschnitt Stockverkauf). */
+/** Hinweise für Spieler zum Stockverkauf (Belege: siehe README, Abschnitt Stockverkauf). */
 export const STOCKVERKAUF_HINWEISE = [
   'Beim Stockverkauf fällt, arbeitet und rückt der Käufer selbst; du hast keine Erntekosten, aber auch keinen Einfluss auf Sortierung und Verkauf.',
   'Private Selbstwerber sind bei der Arbeit nicht gesetzlich unfallversichert. Halte Fläche, Menge, Preis, Fachkunde, Schutzausrüstung und Haftung schriftlich fest (Muster der SVLFG).',

@@ -22,7 +22,7 @@ verlaesslichkeit: mittel
 ## Sprecher und Interessenlage
 
 - Vortrag in einer Online-Kolloquiumsreihe der Forstlichen Versuchs- und Forschungsanstalt Baden-Württemberg (FVA), mit anschließender Fragerunde. Es spricht Heike Puhlmann, nach eigener Angabe Hydrologin und Leiterin der zuständigen FVA-Abteilung, für ein Projektteam aus FVA (Projektleitung Ruth Haselsteiner) und Hydrologie der Universität Freiburg (Prof. Markus Weiler und ein Mitarbeiter; dessen Name ist unsicher erkannt). Die Fragen stellt eine Moderatorin (Name unsicher erkannt) aus dem Chat.
-- Interessenlage: Landesforschungsanstalt stellt ein laufendes Projekt im Rahmen der Waldstrategie des Landes vor; sie will Waldbewirtschaftende für Wasserrückhalt gewinnen („missionarische Ziele“), warnt aber zugleich vor vorschnellem Aktionismus und Rechtsfehlern. Keine kommerziellen Interessen erkennbar.
+- Interessenlage: Landesforschungsanstalt stellt ein laufendes Projekt im Rahmen der Waldstrategie des Landes vor; sie will Waldbewirtschafter für Wasserrückhalt gewinnen („missionarische Ziele“), warnt aber zugleich vor vorschnellem Aktionismus und Rechtsfehlern. Keine kommerziellen Interessen erkennbar.
 - Lager: staatliche Forschung.
 
 ## Kernaussagen (eigene Worte, Zeitmarken nach Untertitelspur)

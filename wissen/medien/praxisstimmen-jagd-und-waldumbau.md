@@ -40,7 +40,7 @@ Dieser Eintrag gibt **Praxis- und Expertenmeinungen** aus Videos und Podcasts wi
 
 | Titel | Kanal/Reihe | Adresse | Datum | Sprecherrolle | Interessenlage | Steckbrief |
 |---|---|---|---|---|---|---|
-| Wildverbiss: Wie wirkt er sich auf die Verjüngung unserer Wälder aus? | FVA BW | https://www.youtube.com/watch?v=rOC9srvKzxU | 02.06.2026 | zwei FVA-Mitarbeitende (Wildtierinstitut, Forstwissenschaft) | staatliche Versuchsanstalt, Runde Tische Waldumbau & Jagd | [fva-bw-2026-video-wildverbiss] |
+| Wildverbiss: Wie wirkt er sich auf die Verjüngung unserer Wälder aus? | FVA BW | https://www.youtube.com/watch?v=rOC9srvKzxU | 02.06.2026 | zwei FVA-Mitarbeiter (Wildtierinstitut, Forstwissenschaft) | staatliche Versuchsanstalt, Runde Tische Waldumbau & Jagd | [fva-bw-2026-video-wildverbiss] |
 | Jagd: Ihre Rolle bei der Anpassung der Wälder an den Klimawandel | FVA BW | https://www.youtube.com/watch?v=Nz-sucVByvw | 02.06.2026 | FVA-Mitarbeiterin; Leiter Arbeitsbereich Wildtiermanagement und Wald, zugleich Jäger im gezeigten Revier | staatliche Versuchsanstalt; Eigendarstellung des Revierbeispiels | [fva-bw-2026-video-jagd-anpassung] |
 | Jagdpraxis: Rehwildbejagung im Klimawandel | FVA BW | https://www.youtube.com/watch?v=PS7KcS16h64 | 02.06.2026 | FVA-Mitarbeiterin; Jägerin (Auwaldrevier Oberrhein) | staatliche Versuchsanstalt | [fva-bw-2026-video-rehwildbejagung] |
 | Dr. Ralf Petercord – Erfordernisse an die Jagd im Klimawandel | Ökologischer Jagdverein NRW | https://www.youtube.com/watch?v=2UA_Id2TH7g | 13.11.2024 | Referent für Waldbau (Landesministerium NRW) | Landesbehörde, forstwirtschaftliche Position; Veranstalter Jagdverband „Wald vor Wild“ | [oejv-nrw-2024-video-petercord-jagd-klimawandel] |

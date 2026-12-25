@@ -19,7 +19,7 @@ Beleg, dass die Außenaufnahmen für ein Gutachten 2025 begonnen haben, und für
 
 ## Kernaussagen (eigene Worte)
 
-- Die Außenaufnahmen für das neue Verbissgutachten beginnen im Februar 2025 (im Forstamt ab Mitte Februar) mit einem festen Aufnahmeteam; Jagdgenossenschaften und Waldbesitzende werden über die Amtsblätter informiert und können teilnehmen.
+- Die Außenaufnahmen für das neue Verbissgutachten beginnen im Februar 2025 (im Forstamt ab Mitte Februar) mit einem festen Aufnahmeteam; Jagdgenossenschaften und Waldbesitzer werden über die Amtsblätter informiert und können teilnehmen.
 - Das Gutachten wird forstamtsweise für die Landkreise erstellt; die Ergebnisse fließen in die nächsten Dreijahres-Abschusspläne für Reh-, Dam-, Muffel- und Rotwild.
 - Das Stichprobenverfahren sei höchstens für Forstamt bzw. Landkreis aussagefähig, nicht für einzelne Reviere oder Jagdbezirke.
 
