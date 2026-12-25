@@ -57,9 +57,9 @@
   },
   {
     "id": "sa-jagdpacht-genossenschaft",
-    "wert": "rn-kosten-jagdpacht-mindestgebot-gera-2026",
-    "regel": "Ohne Eigenjagd erhält der Betrieb je ha und Jahr eine Jagdpacht in Höhe dieser Kennzahl aus der Jagdgenossenschaft.",
-    "begruendung": "Mindestgebot (Untergrenze) einer Thüringer Verpachtung; die Auszahlung an die Mitglieder ist nicht belegt und wird von vielen Genossenschaften anders verwendet (z. B. Wegebau).",
+    "wert": "n3-jagd-reinertrag-th",
+    "regel": "Ohne Eigenjagd erhält der Betrieb je ha und Jahr den Reinertrag in Höhe dieser Kennzahl aus der Jagdgenossenschaft.",
+    "begruendung": "Median des ausgezahlten Reinertrags aus zehn Einzelwerten von sechs Thüringer Jagdgenossenschaften 2023–2026 (3,70 €/ha, Spanne 1,04–7,78; keine Zufallsauswahl). Bis zum 25.12.2026 stand hier das Mindestgebot einer Verpachtung (10 €/ha); das ist der Pachtpreis, nicht der Anteil des Eigentümers. Viele Genossenschaften zahlen gar nicht aus, sondern verwenden den Ertrag anders (z. B. Wegebau); der Wert ist deshalb eher günstig.",
     "status": "spielannahme"
   },
   {
