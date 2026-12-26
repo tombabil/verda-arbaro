@@ -2,9 +2,9 @@
 titel: Wasserhaushalt nach Baumart und Bestandesstruktur – Douglasie, Waldumbau, Durchforstung, Kahlfläche, Jahreszeit
 thema: wasser-landschaft
 status: belegt
-stand: 2026-12-21
+stand: 2026-12-26
 geltung: Mitteleuropa; Messungen aus Nord- und Süddeutschland, den Niederlanden und dem Böhmerwald, für Thüringen als Größenordnung übertragen. Absolute Werte gelten nur für den genannten Niederschlag und Boden.
-quellen: [ahrends-2013-interzeption-bestandesstruktur, natkhin-2022-tiefenversickerung-britz, loesch-2024-kiefernumbau-sickerwasser, mueller-2009-britz-wasserhaushalt-baumarten, cisneros-vaca-2018-douglasie-interzeption, prietzel-bachmann-2011-douglasie-sickerwasser, cremer-prietzel-2017-douglasie-buche-misch, fleck-2024-saftfluss-baumartenpaare, bosch-2024-tiefenversickerung-douglasie-kiefer, gebhardt-2012-durchforstung-trockenheit, markart-2006-bergwald-hydrologie, sutmoeller-2011-waldbau-hydrologie-harz, herbst-2014-bewirtschaftung-buche-egu, klinck-2013-fichten-kahlschlag-stoffaustrag, beudert-2018-borkenkaefer-abfluss, sramek-2026-kahlschlag-borkenkaefer-hydrologie, jenicek-2017-schnee-waldstruktur, teschemacher-2018-aufforstung-mangfall, lwf-2004-wissen-44-hochwasserschutz]
+quellen: [ahrends-2013-interzeption-bestandesstruktur, natkhin-2022-tiefenversickerung-britz, loesch-2024-kiefernumbau-sickerwasser, mueller-2009-britz-wasserhaushalt-baumarten, cisneros-vaca-2018-douglasie-interzeption, prietzel-bachmann-2011-douglasie-sickerwasser, cremer-prietzel-2017-douglasie-buche-misch, fleck-2024-saftfluss-baumartenpaare, bosch-2024-tiefenversickerung-douglasie-kiefer, gebhardt-2012-durchforstung-trockenheit, markart-2006-bergwald-hydrologie, sutmoeller-2011-waldbau-hydrologie-harz, herbst-2014-bewirtschaftung-buche-egu, klinck-2013-fichten-kahlschlag-stoffaustrag, beudert-2018-borkenkaefer-abfluss, sramek-2026-kahlschlag-borkenkaefer-hydrologie, jenicek-2017-schnee-waldstruktur, teschemacher-2018-aufforstung-mangfall, lwf-2004-wissen-44-hochwasserschutz, gebhardt-2014-durchforstung-fichte-wasser, sohn-2016-durchforstung-trockenstress-metaanalyse, brown-2005-paired-catchments-review, schwaerzel-2009-buche-fichte-tharandt]
 ---
 
 # Wasserhaushalt nach Baumart und Bestandesstruktur
@@ -61,6 +61,8 @@ Was daraus folgt:
 ### Durchforstung und Bestandesdichte
 
 - **Messung im Bestand:** Pfeffenhausen (Niederbayern), 26-jährige Fichte mit 44 m²/ha Grundfläche. Nach Absenkung um 35 % kam im zweiten Jahr 11 % mehr Niederschlag am Boden an, nach Absenkung um 70 % 39 % mehr. Der Boden war in allen Tiefen feuchter [gebhardt-2012-durchforstung-trockenheit, S. 9–10].
+- **Dieselbe Fläche über drei Jahre:** Die begutachtete Auswertung nennt 43 und 67 % entnommene Grundfläche (Praxisbeitrag: 35 und 70 %). Die Bäume verbrauchten 2009, 2010 und 2011 je Vegetationszeit 114, 72 und 40 mm weniger (mäßig) bzw. 201, 93 und 51 mm weniger (stark) [gebhardt-2014-durchforstung-fichte-wasser, S. 239]. Die Einsparung fiel also bis zum dritten Jahr auf etwa ein Drittel bis ein Viertel. Der Boden war im dritten Jahr trotzdem noch 30 bzw. 50 mm feuchter. Nach starkem Eingriff verbrauchte der Unterwuchs 35 % dessen, was die Bäume transpirierten [ebenda].
+- **Dürre und Zuwachs, 23 Versuche:** Bei Nadelholz brach der Zuwachs im Dürrejahr um 31–39 % ein, ob durchforstet oder nicht; durchforstete Bestände erholten sich danach besser. Bei Laubholz (undurchforstet −55 %) milderte die Durchforstung schon den Einbruch [sohn-2016-durchforstung-trockenstress-metaanalyse, S. 267].
 - **Bergmischwald:** Nach Entnahme von 55 % der Holzmasse sank die Interzeption von etwa 25 % auf deutlich unter 20 % des Jahresniederschlags [markart-2006-bergwald-hydrologie, S. 34–35].
 - **Statistik über viele Bestände:** Die Interzeption steigt mit der Grundfläche. Zwischen 20 und 50 m²/ha sind das etwa 2,5–3 mm/a je m²/ha (eigene Ablesung aus der Effektkurve) [ahrends-2013-interzeption-bestandesstruktur, Abb. 8, S. 50].
 - **Kiefer auf Sand:** Nach Absenkung von etwa 34,5 auf etwa 23–24 m²/ha mit Unterbau sickerten etwa 5 % des Niederschlags [mueller-2009-britz-wasserhaushalt-baumarten, S. 143]. Eine Auflichtung auf Bestockungsgrad 0,7 brachte 5–15 % mehr Sickerung, aber nur vorübergehend [loesch-2024-kiefernumbau-sickerwasser, S. 3].
@@ -93,6 +95,7 @@ Was daraus folgt:
 - **Schnee:** In der Aufbauphase lag im gesunden Fichtenwald 41 % weniger Schnee als im Freiland (größte Rücklage 242 gegen 322 mm Wasser) [jenicek-2017-schnee-waldstruktur, S. 64–65]. Nach Literatur sind es meist 40–50 % [ebenda, S. 61–62]. Unter Wald schmilzt der Schnee langsamer (−32 %) [ebenda, Abstract].
 - **Kahle Laubbäume:** Eine unbelaubte Hainbuche speichert weniger als 1 mm, eine 90-jährige Fichte bis etwa 5 mm [teschemacher-2018-aufforstung-mangfall, S. 11]. Laubwald lässt im Winter deshalb fast den ganzen Niederschlag durch. Bei der Buche kommt viel Wasser als Stammabfluss an (6–8 % des Niederschlags) [mueller-2009-britz-wasserhaushalt-baumarten, S. 143].
 - **Vegetationszeit:** Douglasie transpirierte in Klötze mehr als doppelt so viel wie Kiefer [fleck-2024-saftfluss-baumartenpaare].
+- **Dürre im Juli 2006, Tharandter Wald:** Vom 9. Juli bis 4. August verdunstete der Buchenbestand 89 mm, der Fichtenbestand 38 mm [schwaerzel-2009-buche-fichte-tharandt, S. 2000, Tab. 4]. Die Fichte drosselte, sobald weniger als 40 % des nutzbaren Bodenwassers übrig waren, die Buche nicht [ebenda, S. 2004]. In einer Sommerdürre kann Buche den Boden also stärker leeren als Fichte, obwohl unter ihr übers Jahr mehr Wasser versickert.
 - **Bodenvegetation:** In Kiefernforsten mit Grasdecke verdunstet die Bodenvegetation etwa so viel, wie die Bäume transpirieren [mueller-2009-britz-wasserhaushalt-baumarten, S. 139–140, 145].
 
 ## Zahlen
@@ -105,9 +108,12 @@ Was daraus folgt:
 | Sickerung Klötze 2023: Kiefer / Douglasie | 138 / 107 mm | [bosch-2024-tiefenversickerung-douglasie-kiefer] |
 | Transpiration Klötze: Douglasie / Kiefer | 109 / 48 mm | [fleck-2024-saftfluss-baumartenpaare] |
 | Mehr Bestandesniederschlag nach −35 / −70 % Grundfläche | +11 / +39 % | [gebhardt-2012-durchforstung-trockenheit, S. 9–10] |
+| Weniger Transpiration nach −43 % Grundfläche, Jahr 1 / 2 / 3 | 114 / 72 / 40 mm | [gebhardt-2014-durchforstung-fichte-wasser, S. 239] |
+| Weniger Transpiration nach −67 % Grundfläche, Jahr 1 / 2 / 3 | 201 / 93 / 51 mm | ebenda |
+| Verdunstung in der Dürre 9.7.–4.8.2006: Buche / Fichte | 89 / 38 mm | [schwaerzel-2009-buche-fichte-tharandt, S. 2000, Tab. 4] |
 | Interzeption je m²/ha Grundfläche | etwa 2,5–3 mm/a (abgelesen) | [ahrends-2013-interzeption-bestandesstruktur, Abb. 8] |
 | Mehr Sickerung auf Kahlfläche, Jahre 2–4 (Solling) | +194 / +182 / +171 mm | [klinck-2013-fichten-kahlschlag-stoffaustrag, Tab. 1] |
-| Störungsschwelle für messbare Abflussänderung | etwa 30 % (Literatur 20–25 %) | [beudert-2018-borkenkaefer-abfluss, S. 35, 38–39] |
+| Störungsschwelle für messbare Abflussänderung | etwa 30 % (Literatur 20–25 %) | [beudert-2018-borkenkaefer-abfluss, S. 35, 38–39]; weltweit etwa 20 % [brown-2005-paired-catchments-review, S. 46] |
 | Mehrabfluss nach Absterben, gestörte Gebiete | 103–147 mm/a | [beudert-2018-borkenkaefer-abfluss, S. 35] |
 | Rückkehr zum Ausgangszustand | 15–25 Jahre (Erwartung) | [beudert-2018-borkenkaefer-abfluss, S. 38–39] |
 | Mehr Jahresabfluss nach Kahlschlag (Übersicht) | 6–21 % | [sramek-2026-kahlschlag-borkenkaefer-hydrologie, Abstract] |
@@ -117,8 +123,8 @@ Was daraus folgt:
 ## Streitpunkte
 
 - **Douglasie gegen Kiefer:** In Britz sickerte unter Douglasie deutlich mehr Wasser als unter Kiefer (41 gegen 10 mm/a) [mueller-2009-britz-wasserhaushalt-baumarten, S. 143]. In Klötze war es etwas weniger (107 gegen 138 mm) [bosch-2024-tiefenversickerung-douglasie-kiefer]. Die Douglasie transpirierte dort doppelt so viel wie die Kiefer [fleck-2024-saftfluss-baumartenpaare]. Die Messungen sind kurz oder alt. Dass die Douglasie mehr Wasser verbraucht als die Buche, ist dagegen in allen Vergleichen einheitlich.
-- **Wie schnell kehrt der Wasserhaushalt nach Kahlfläche zurück?** Im Solling näherte sich das Sickermuster schon im vierten Jahr dem Altbestand an [klinck-2013-fichten-kahlschlag-stoffaustrag, S. 96]. Im Bayerischen Wald war nach 10–15 Jahren erst ein Viertel der Wirkung abgebaut [beudert-2018-borkenkaefer-abfluss, S. 38–39]. Zum Teil erklärt sich das durch die Lage: Hochlage mit langsamer Verjüngung gegen Mittelgebirge mit dichter Schlagflora. Zum Teil liegt es am Maßstab: einzelner Bestand gegen Einzugsgebiet.
-- **Wirkt Durchforstung dauerhaft?** Die Messungen zeigen eine deutliche Wirkung in den ersten Jahren [gebhardt-2012-durchforstung-trockenheit]. Modelle sehen sie als vorübergehend [loesch-2024-kiefernumbau-sickerwasser, S. 3]. Wie lange sie anhält, ist nicht gemessen.
+- **Wie schnell kehrt der Wasserhaushalt nach Kahlfläche zurück?** Im Solling näherte sich das Sickermuster schon im vierten Jahr dem Altbestand an [klinck-2013-fichten-kahlschlag-stoffaustrag, S. 96]. Im Bayerischen Wald war nach 10–15 Jahren erst ein Viertel der Wirkung abgebaut [beudert-2018-borkenkaefer-abfluss, S. 38–39]. Zum Teil erklärt sich das durch die Lage: Hochlage mit langsamer Verjüngung gegen Mittelgebirge mit dichter Schlagflora. Zum Teil liegt es am Maßstab: einzelner Bestand gegen Einzugsgebiet. Weltweite Vergleiche benachbarter Einzugsgebiete nennen für Kahlschlag mit Wiederbewuchs meist 3–10 Jahre, wo der Aufwuchs unterdrückt wurde, deutlich länger [brown-2005-paired-catchments-review, S. 36–37]. Danach kann der Abfluss sogar unter den Ausgangswert fallen, weil dichte junge Bestände viel verbrauchen.
+- **Wirkt Durchforstung dauerhaft?** Die Messungen zeigen eine deutliche Wirkung in den ersten Jahren [gebhardt-2012-durchforstung-trockenheit]. Modelle sehen sie als vorübergehend [loesch-2024-kiefernumbau-sickerwasser, S. 3]. Gemessen sind drei Jahre: Der geringere Verbrauch der Bäume ging in dieser Zeit auf etwa ein Drittel bis ein Viertel zurück, der Vorsprung an Bodenwasser blieb [gebhardt-2014-durchforstung-fichte-wasser, S. 239]. Beim Zuwachs nimmt der Nutzen mit den Jahren seit dem Eingriff ab; eine Untersuchung an Zeder fand ihn bis zu zehn Jahre lang [sohn-2016-durchforstung-trockenstress-metaanalyse, S. 271].
 - **Nutzungsverzicht:** Vorratsreiche ungenutzte Wälder verdunsten mehr [sutmoeller-2011-waldbau-hydrologie-harz; herbst-2014-bewirtschaftung-buche-egu]. Aus der Sicht der Wasserversorgung spricht das für Nutzung. Aus der Sicht von Kühlung und Bodenschutz wird dagegen ein geschlossenes Kronendach angeführt [sramek-2026-kahlschlag-borkenkaefer-hydrologie, S. 163–164]. Beide Lager haben Belege; welche Wirkung schwerer wiegt, hängt vom Ziel ab.
 
 ## Bedeutung für Waldbesitzer
@@ -140,7 +146,7 @@ Vorschläge für einfache, belegte Stellgrößen. Alle Prozentwerte beziehen sic
    - Eiche etwa 16 % [ahrends-2013-interzeption-bestandesstruktur, Tab. 2]
    - Korrektur nach Dichte: etwa ±3 mm/a je m²/ha Grundfläche über oder unter dem Mittel (Ablesung) [ahrends-2013-interzeption-bestandesstruktur, Abb. 8]
 2. **Sickerungsänderung bei Umbau zu Laubholz:** +50 bis +120 mm/a gegenüber Nadelholz, sobald das Laubholz die Fläche beherrscht [mueller-2009-britz-wasserhaushalt-baumarten; loesch-2024-kiefernumbau-sickerwasser]. Unter einem Voranbau ändert sich nichts, solange der Schirm steht.
-3. **Durchforstung:** Bestandesniederschlag +11 % bei −35 % Grundfläche, +39 % bei −70 % [gebhardt-2012-durchforstung-trockenheit]. Abklingen über etwa 5–10 Jahre (Annahme, nicht gemessen).
+3. **Durchforstung:** Bestandesniederschlag +11 % bei −35 % Grundfläche, +39 % bei −70 % [gebhardt-2012-durchforstung-trockenheit]. Abklingen über etwa 5–10 Jahre (Annahme; gemessen sind nur drei Jahre, in denen der Minderverbrauch der Bäume auf ein Drittel bis ein Viertel fiel [gebhardt-2014-durchforstung-fichte-wasser, S. 239]).
 4. **Kahlfläche oder abgestorbener Bestand:**
    - Sickerung im 2.–4. Jahr +170 bis +190 mm/a bei etwa 900 mm Niederschlag [klinck-2013-fichten-kahlschlag-stoffaustrag]
    - auf Einzugsgebietsebene erst messbar ab etwa 30 % gestörter Fläche [beudert-2018-borkenkaefer-abfluss]
@@ -154,4 +160,4 @@ Vorschläge für einfache, belegte Stellgrößen. Alle Prozentwerte beziehen sic
 - Interzeption der Douglasie in Deutschland ist nur im Vergleich (Britz) belegt, nicht als absoluter Jahreswert eines deutschen Bestands.
 - Der Abschlussbericht des Projekts KliBW-GW (Baumartenwahl und Grundwasserneubildung, NW-FVA) war unter der bekannten Adresse nicht abrufbar.
 - Gemessene Werte für Thüringer Douglasien- oder Fichtenkahlflächen fehlen; die Thüringer Bodenfeuchteberichte zeigen nur Grafiken (siehe `../boden/wasserhaushalt-trockenstress.md`).
-- Wie lange die Wirkung einer Durchforstung auf die Sickerung anhält, ist nicht gemessen.
+- Wie lange die Wirkung einer Durchforstung auf die Sickerung anhält, ist über das dritte Jahr hinaus nicht gemessen.

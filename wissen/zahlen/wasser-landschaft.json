@@ -2150,10 +2150,10 @@
     "einheit": "%",
     "bezugsjahr": 2014,
     "geltung": "Erzgebirge, etwa 3,5-jährliche Welle",
-    "quelle": "burgess-gamble-2018-wwnp-evidenzverzeichnis",
-    "fundstelle": "S. 37",
+    "quelle": "wenzel-2014-grossholz-erzgebirge-ganglinien",
+    "fundstelle": "S. 5",
     "status": "belegt",
-    "anmerkung": "Sekundärangabe (Wenzel u. a. 2014), Original nicht gelesen"
+    "anmerkung": "183 auf 179 l/s, Mittel aus 8 Läufen mit und 12 ohne Holz; Scheitel 166 s später; nicht auf größere Hochwasser übertragbar"
   },
   {
     "id": "wl-drm-grossholz-rauheit",
@@ -3296,5 +3296,299 @@
     "fundstelle": "S. 108",
     "status": "belegt",
     "anmerkung": "Entspricht 160–600 m Wegeabstand"
+  },
+  {
+    "id": "wl-abw-beregnung-abflussbeiwert-laubwald",
+    "groesse": "Abflussbeiwert bei Beregnung mit 40 mm/h über 30 Minuten auf Laubwald (Median)",
+    "wert": 0.2,
+    "einheit": "%",
+    "bezugsjahr": 2014,
+    "geltung": "Rheinland-Pfalz und Luxemburg, Mittelgebirge",
+    "quelle": "butzen-2014-hortonscher-abfluss-beregnung",
+    "fundstelle": "S. 208",
+    "status": "belegt",
+    "anmerkung": "Beregnungsfläche 0,28 m²"
+  },
+  {
+    "id": "wl-abw-beregnung-abflussbeiwert-nadelwald",
+    "groesse": "Abflussbeiwert bei Beregnung mit 40 mm/h über 30 Minuten auf Nadelwald (Median)",
+    "wert": 1.3,
+    "spanne": [
+      0,
+      86.9
+    ],
+    "einheit": "%",
+    "bezugsjahr": 2014,
+    "geltung": "Rheinland-Pfalz und Luxemburg, Mittelgebirge",
+    "quelle": "butzen-2014-hortonscher-abfluss-beregnung",
+    "fundstelle": "S. 208",
+    "status": "belegt",
+    "anmerkung": "Beregnungsfläche 0,28 m²"
+  },
+  {
+    "id": "wl-abw-beregnung-abflussbeiwert-gasse-weg",
+    "groesse": "Abflussbeiwert bei Beregnung mit 40 mm/h über 30 Minuten auf Rückegassen und Wegen (Median)",
+    "wert": 78.6,
+    "spanne": [
+      41.2,
+      97.1
+    ],
+    "einheit": "%",
+    "bezugsjahr": 2014,
+    "geltung": "Rheinland-Pfalz und Luxemburg, Mittelgebirge",
+    "quelle": "butzen-2014-hortonscher-abfluss-beregnung",
+    "fundstelle": "S. 208",
+    "status": "belegt",
+    "anmerkung": "Beregnungsfläche 0,28 m²"
+  },
+  {
+    "id": "wl-abw-auslauf-versickerungsweg-hq10",
+    "groesse": "Laufweg des Wegewassers unterhalb des Auslaufs bis zur Versickerung, ohne Rinne, 10-jährlicher Regen",
+    "spanne": [
+      16,
+      25
+    ],
+    "einheit": "m",
+    "bezugsjahr": 2005,
+    "geltung": "Südostaustralien, Cuttagee Creek",
+    "quelle": "croke-2005-forstwege-sediment-konnektivitaet",
+    "fundstelle": "S. 263",
+    "status": "belegt",
+    "anmerkung": "75 mm/h; auf Mitteleuropa nur als Größenordnung"
+  },
+  {
+    "id": "wl-abw-auslauf-versickerungsweg-hq100",
+    "groesse": "Laufweg des Wegewassers unterhalb des Auslaufs bis zur Versickerung, ohne Rinne, 100-jährlicher Regen",
+    "spanne": [
+      28,
+      42
+    ],
+    "einheit": "m",
+    "bezugsjahr": 2005,
+    "geltung": "Südostaustralien, Cuttagee Creek",
+    "quelle": "croke-2005-forstwege-sediment-konnektivitaet",
+    "fundstelle": "S. 263",
+    "status": "belegt",
+    "anmerkung": "110 mm/h; auf Mitteleuropa nur als Größenordnung"
+  },
+  {
+    "id": "wl-abw-auslauf-rinnenschwelle-weglaenge",
+    "groesse": "Entwässerte Weglänge je Auslauf, ab der unterhalb Rinnen entstehen",
+    "wert": 25,
+    "einheit": "m",
+    "bezugsjahr": 2005,
+    "geltung": "Südostaustralien, Cuttagee Creek",
+    "quelle": "croke-2005-forstwege-sediment-konnektivitaet",
+    "fundstelle": "S. 266",
+    "status": "belegt",
+    "anmerkung": "hängt von der Hangneigung ab; entspricht etwa 70 m² Wegfläche"
+  },
+  {
+    "id": "wl-abw-hangmodell-pfaelzerwald-wege-50",
+    "groesse": "Abflussanteil am Niederschlag eines Waldhangs mit 50 m/ha Wegen mit Seitengräben und Gassen alle 25 m, Starkregen auf trockenem Boden",
+    "wert": 3.2,
+    "einheit": "%",
+    "bezugsjahr": 2002,
+    "geltung": "Pfälzerwald, Buntsandstein, Modell CATFLOW, 67 mm in 4 Stunden",
+    "quelle": "bott-2002-diss-wassertransport-soonwald",
+    "fundstelle": "S. 65, Abb. 6.18",
+    "status": "belegt",
+    "anmerkung": "Modell nicht geeicht; ohne Erschließung 0 %; bei gesättigtem Boden 9,3 / 12,3 / 6,3 %"
+  },
+  {
+    "id": "wl-abw-hangmodell-pfaelzerwald-wege-100",
+    "groesse": "Abflussanteil am Niederschlag eines Waldhangs mit 100 m/ha Wegen mit Seitengräben und Gassen alle 25 m, Starkregen auf trockenem Boden",
+    "wert": 6.3,
+    "einheit": "%",
+    "bezugsjahr": 2002,
+    "geltung": "Pfälzerwald, Buntsandstein, Modell CATFLOW, 67 mm in 4 Stunden",
+    "quelle": "bott-2002-diss-wassertransport-soonwald",
+    "fundstelle": "S. 65, Abb. 6.18",
+    "status": "belegt",
+    "anmerkung": "Modell nicht geeicht; ohne Erschließung 0 %; bei gesättigtem Boden 9,3 / 12,3 / 6,3 %"
+  },
+  {
+    "id": "wl-abw-hangmodell-pfaelzerwald-wege-100-bestand",
+    "groesse": "Abflussanteil am Niederschlag eines Waldhangs mit 100 m/ha Wegen, Wasser in den Bestand geleitet und Gassen alle 25 m, Starkregen auf trockenem Boden",
+    "wert": 0.2,
+    "einheit": "%",
+    "bezugsjahr": 2002,
+    "geltung": "Pfälzerwald, Buntsandstein, Modell CATFLOW, 67 mm in 4 Stunden",
+    "quelle": "bott-2002-diss-wassertransport-soonwald",
+    "fundstelle": "S. 65, Abb. 6.18",
+    "status": "belegt",
+    "anmerkung": "Modell nicht geeicht; ohne Erschließung 0 %; bei gesättigtem Boden 9,3 / 12,3 / 6,3 %"
+  },
+  {
+    "id": "wl-wh-durchforstung-transpiration-43-jahr1",
+    "groesse": "Weniger Transpiration je Vegetationszeit nach Entnahme von 43 % der Grundfläche, Jahr 1",
+    "wert": -113.8,
+    "einheit": "mm",
+    "bezugsjahr": 2009,
+    "geltung": "Bayern (Landkreis Landshut), Fichte 26 Jahre",
+    "quelle": "gebhardt-2014-durchforstung-fichte-wasser",
+    "fundstelle": "S. 239",
+    "status": "belegt",
+    "anmerkung": "gegen undurchforstete Kontrolle"
+  },
+  {
+    "id": "wl-wh-durchforstung-transpiration-43-jahr2",
+    "groesse": "Weniger Transpiration je Vegetationszeit nach Entnahme von 43 % der Grundfläche, Jahr 2",
+    "wert": -72.2,
+    "einheit": "mm",
+    "bezugsjahr": 2010,
+    "geltung": "Bayern (Landkreis Landshut), Fichte 26 Jahre",
+    "quelle": "gebhardt-2014-durchforstung-fichte-wasser",
+    "fundstelle": "S. 239",
+    "status": "belegt",
+    "anmerkung": "gegen undurchforstete Kontrolle"
+  },
+  {
+    "id": "wl-wh-durchforstung-transpiration-43-jahr3",
+    "groesse": "Weniger Transpiration je Vegetationszeit nach Entnahme von 43 % der Grundfläche, Jahr 3",
+    "wert": -40.3,
+    "einheit": "mm",
+    "bezugsjahr": 2011,
+    "geltung": "Bayern (Landkreis Landshut), Fichte 26 Jahre",
+    "quelle": "gebhardt-2014-durchforstung-fichte-wasser",
+    "fundstelle": "S. 239",
+    "status": "belegt",
+    "anmerkung": "gegen undurchforstete Kontrolle"
+  },
+  {
+    "id": "wl-wh-durchforstung-transpiration-67-jahr1",
+    "groesse": "Weniger Transpiration je Vegetationszeit nach Entnahme von 67 % der Grundfläche, Jahr 1",
+    "wert": -200.7,
+    "einheit": "mm",
+    "bezugsjahr": 2009,
+    "geltung": "Bayern (Landkreis Landshut), Fichte 26 Jahre",
+    "quelle": "gebhardt-2014-durchforstung-fichte-wasser",
+    "fundstelle": "S. 239",
+    "status": "belegt",
+    "anmerkung": "gegen undurchforstete Kontrolle"
+  },
+  {
+    "id": "wl-wh-durchforstung-transpiration-67-jahr2",
+    "groesse": "Weniger Transpiration je Vegetationszeit nach Entnahme von 67 % der Grundfläche, Jahr 2",
+    "wert": -93.4,
+    "einheit": "mm",
+    "bezugsjahr": 2010,
+    "geltung": "Bayern (Landkreis Landshut), Fichte 26 Jahre",
+    "quelle": "gebhardt-2014-durchforstung-fichte-wasser",
+    "fundstelle": "S. 239",
+    "status": "belegt",
+    "anmerkung": "gegen undurchforstete Kontrolle"
+  },
+  {
+    "id": "wl-wh-durchforstung-transpiration-67-jahr3",
+    "groesse": "Weniger Transpiration je Vegetationszeit nach Entnahme von 67 % der Grundfläche, Jahr 3",
+    "wert": -51.0,
+    "einheit": "mm",
+    "bezugsjahr": 2011,
+    "geltung": "Bayern (Landkreis Landshut), Fichte 26 Jahre",
+    "quelle": "gebhardt-2014-durchforstung-fichte-wasser",
+    "fundstelle": "S. 239",
+    "status": "belegt",
+    "anmerkung": "gegen undurchforstete Kontrolle"
+  },
+  {
+    "id": "wl-wh-duerre-2006-verdunstung-buche",
+    "groesse": "Gesamtverdunstung eines Altbestands aus Buche in der Dürre vom 9.7. bis 4.8.2006",
+    "wert": 89,
+    "einheit": "mm",
+    "bezugsjahr": 2006,
+    "geltung": "Tharandter Wald (Sachsen)",
+    "quelle": "schwaerzel-2009-buche-fichte-tharandt",
+    "fundstelle": "S. 2000, Tab. 4; S. 2002",
+    "status": "belegt",
+    "anmerkung": "Eddy-Kovarianz"
+  },
+  {
+    "id": "wl-wh-duerre-2006-verdunstung-fichte",
+    "groesse": "Gesamtverdunstung eines Altbestands aus Fichte in der Dürre vom 9.7. bis 4.8.2006",
+    "wert": 38,
+    "einheit": "mm",
+    "bezugsjahr": 2006,
+    "geltung": "Tharandter Wald (Sachsen)",
+    "quelle": "schwaerzel-2009-buche-fichte-tharandt",
+    "fundstelle": "S. 2000, Tab. 4; S. 2002",
+    "status": "belegt",
+    "anmerkung": "Eddy-Kovarianz"
+  },
+  {
+    "id": "wl-wh-fichte-drosselung-bodenwasser",
+    "groesse": "Anteil des nutzbaren Bodenwassers, unter dem Fichte die Transpiration drosselt",
+    "wert": 40,
+    "einheit": "%",
+    "bezugsjahr": 2006,
+    "geltung": "Tharandter Wald (Sachsen), Fichte 113 Jahre",
+    "quelle": "schwaerzel-2009-buche-fichte-tharandt",
+    "fundstelle": "S. 2004",
+    "status": "belegt",
+    "anmerkung": "Buche drosselte im selben Sommer nicht"
+  },
+  {
+    "id": "wl-hw-sturm-beiwert-gering",
+    "groesse": "Direktabflussbeiwert bei Dauerregen, 21 % der Bäume sturmgeschädigt",
+    "wert": 0.111,
+    "einheit": "Anteil",
+    "bezugsjahr": 2006,
+    "geltung": "Sperbelgraben (Emmental), 2 ha",
+    "quelle": "badoux-2006-sturmschaden-sperbelgraben",
+    "fundstelle": "S. 34, Tab. 5",
+    "status": "belegt",
+    "anmerkung": "Unterschied zum stark geschädigten Gebiet liegt laut Autoren an Gerinnedichte und Nassflächen"
+  },
+  {
+    "id": "wl-hw-sturm-beiwert-stark",
+    "groesse": "Direktabflussbeiwert bei Dauerregen, 63 % der Bäume sturmgeschädigt",
+    "wert": 0.199,
+    "einheit": "Anteil",
+    "bezugsjahr": 2006,
+    "geltung": "Sperbelgraben (Emmental), 1,8 ha",
+    "quelle": "badoux-2006-sturmschaden-sperbelgraben",
+    "fundstelle": "S. 34, Tab. 5",
+    "status": "belegt",
+    "anmerkung": "keine Messung vor dem Sturm"
+  },
+  {
+    "id": "wl-hw-schlettenbach-wald-64",
+    "groesse": "Änderung des Hochwasserscheitels bei Bewaldung von 35 auf 64 %, zehn Ereignisse",
+    "spanne": [
+      -46,
+      -3
+    ],
+    "einheit": "%",
+    "bezugsjahr": 2012,
+    "geltung": "Schlettenbach (Erzgebirge), 6,8 km², Modell AKWA-M",
+    "quelle": "wahren-2012-hochwasserrueckhalt-wald",
+    "fundstelle": "S. 327",
+    "status": "belegt"
+  },
+  {
+    "id": "wl-hw-schlettenbach-wald-99",
+    "groesse": "Änderung des Hochwasserscheitels bei Bewaldung von 35 auf 99 %, zehn Ereignisse",
+    "spanne": [
+      -70,
+      -7
+    ],
+    "einheit": "%",
+    "bezugsjahr": 2012,
+    "geltung": "Schlettenbach (Erzgebirge), 6,8 km², Modell AKWA-M",
+    "quelle": "wahren-2012-hochwasserrueckhalt-wald",
+    "fundstelle": "S. 327",
+    "status": "belegt"
+  },
+  {
+    "id": "wl-graben-raeumung-grundwasser-kahlflaeche",
+    "groesse": "Änderung des Grundwasserstands durch Räumen der Gräben auf Mineralboden, Kahlfläche",
+    "wert": -12,
+    "einheit": "cm",
+    "bezugsjahr": 2021,
+    "geltung": "Nordschweden (Robertsfors)",
+    "quelle": "tong-2022-grabenraeumung-kahlflaeche",
+    "fundstelle": "S. 9–10",
+    "status": "belegt",
+    "anmerkung": "Standardfehler 2 cm; nasse Jahre; umgekehrter Eingriff zum Verschluss"
   }
 ]

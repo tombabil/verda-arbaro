@@ -6241,10 +6241,10 @@
     "einheit": "m",
     "bezugsjahr": 2025,
     "geltung": "Thüringen",
-    "quelle": "saga-2025-dgm1-thueringen",
-    "fundstelle": "Werkzeugbeschreibung",
-    "status": "schaetzung",
-    "anmerkung": "Rasterweite in Metern nur sekundär; dass das TLBG ein DGM1 aus Laserscanning herstellt, ist amtlich belegt (ted-2019-2025-tlbg-laserscanning, 224987-2019, II.1.4). Amtliche Beschreibung am 23.12.2026 nicht erreichbar."
+    "quelle": "tlbg-2026-readme-hoehendaten-2020-2025",
+    "fundstelle": "S. 1–3, Abschnitt Datenformate",
+    "status": "belegt",
+    "anmerkung": "gilt für die Daten 2020–2025; Kacheln 1 × 1 km. Für 2014–2019 nur sekundär (saga-2025-dgm1-thueringen)."
   },
   {
     "id": "geo-befliegung-dgm1-zeitraum",

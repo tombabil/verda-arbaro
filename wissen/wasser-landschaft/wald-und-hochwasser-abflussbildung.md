@@ -4,7 +4,7 @@ thema: wasser-landschaft
 status: umstritten
 stand: 2026-12-26
 geltung: Mitteleuropa; Messungen und Modelle aus Bayern, Erzgebirge, Schweiz, Österreich und Böhmerwald. Für Thüringer Mittelgebirgslagen als Größenordnung übertragbar; kein Thüringer Messwert.
-quellen: [lwf-2004-wissen-44-hochwasserschutz, hegg-2006-waldwirkung-hochwasser, markart-2006-bergwald-hydrologie, teschemacher-2018-aufforstung-mangfall, teschemacher-2020-pronaho, salazar-2012-wasserrueckhalt-landschaft, wahren-2007-landnutzung-rueckhalt-erzgebirge, mohr-2023-flut-juli-2021, fao-cifor-2005-forests-floods, beudert-2018-borkenkaefer-abfluss, sramek-2026-kahlschlag-borkenkaefer-hydrologie, jenicek-2017-schnee-waldstruktur, ilek-2015-humusauflage-wasserspeicher, schueler-2006-hochwasserentstehung-waldflaechen-fslr]
+quellen: [lwf-2004-wissen-44-hochwasserschutz, hegg-2006-waldwirkung-hochwasser, markart-2006-bergwald-hydrologie, teschemacher-2018-aufforstung-mangfall, teschemacher-2020-pronaho, salazar-2012-wasserrueckhalt-landschaft, wahren-2007-landnutzung-rueckhalt-erzgebirge, mohr-2023-flut-juli-2021, fao-cifor-2005-forests-floods, beudert-2018-borkenkaefer-abfluss, sramek-2026-kahlschlag-borkenkaefer-hydrologie, jenicek-2017-schnee-waldstruktur, ilek-2015-humusauflage-wasserspeicher, schueler-2006-hochwasserentstehung-waldflaechen-fslr, badoux-2006-sturmschaden-sperbelgraben, huemann-2011-abflussprozesse-waldtypen, butzen-2014-hortonscher-abfluss-beregnung, wahren-2012-hochwasserrueckhalt-wald]
 ---
 
 # Wald und Hochwasser
@@ -61,6 +61,9 @@ Gegen den ersten Weg hilft der Wald stark, gegen den zweiten nur so weit, wie se
 - **Beregnungen in den Ostalpen (über 230 Versuche):** Über alle Flächen reichte der Abflussbeiwert von etwa 0,15 bei geringer bis 0,55 bei hoher Vorfeuchte. Rasen lag bei 0,31 bzw. 0,55, planierte Flächen bei 0,16 bzw. 0,40. Waldflächen reagierten deutlich weniger auf die Vorfeuchte [markart-2006-bergwald-hydrologie, S. 37].
 - **Fichtenbestand Ziepelbach (Tirol):** 170 mm Dauerregen in 46 Stunden ohne Oberflächenabfluss. Danach 97 mm in 90 Minuten mit nur 8 % Abfluss [markart-2006-bergwald-hydrologie, S. 38–39].
 - **Starkregen Vorarlberg 2005** (etwa 90 mm in 5 Stunden): Oberflächenabfluss vor allem auf Almböden, im Wald kaum [markart-2006-bergwald-hydrologie, S. 38].
+- **Sturmschaden im Sperbelgraben (nach Lothar 1999):** In zwei Teilgebieten von rund 2 ha waren 21 bzw. 63 % der Bäume geschädigt. Bei Dauerregen floss im stark geschädigten Gebiet mehr direkt ab (Beiwert 0,199 gegen 0,111), die Spitze war nicht gesichert höher; bei Schauern war sie sogar niedriger (241 gegen 290 l/s·km²) [badoux-2006-sturmschaden-sperbelgraben, S. 34, Tab. 5]. Die Autoren führen den Unterschied auf Gerinnedichte und nasse Flächen zurück, nicht auf Sturm und Räumung: Mehr Oberflächenabfluss entstand dadurch nicht. Eine Messung vor dem Sturm fehlt.
+- **Beregnung nach Waldtyp, Rheinland-Pfalz:** 3 × 40 mm auf 30 m² ergaben 5,5 % Abfluss im alten Nadelwald, 5,6 % unter Douglasie, 17,3 % im alten Laubwald, 11,6 % in einer 30-jährigen und 20 % in einer einjährigen Aufforstung, 16 % auf Acker [huemann-2011-abflussprozesse-waldtypen, S. 643, Tab. 4.1]. Im Hunsrück lag Buche bei 0,2–3,7 und Fichte bei höchstens 0,6 % [ebenda, S. 646, Tab. 4.3]. Der Boden erklärt mehr als die Baumart; nach 30 Jahren Aufforstung wirkt die Ackernutzung noch nach.
+- **Trockener Nadelwaldboden:** Auf 0,28 m² lag der Beiwert im Laubwald bei 0,2 %, im Nadelwald bei 1,3 % (Median), einzelne Nadelwaldstellen erreichten aber 87 % [butzen-2014-hortonscher-abfluss-beregnung, S. 208]. Ursache ist die Wasserabweisung des ausgetrockneten Oberbodens [ebenda, S. 210].
 
 ### Modelle: Waldverlust und Aufforstung
 
@@ -81,6 +84,7 @@ Gegen den ersten Weg hilft der Wald stark, gegen den zweiten nur so weit, wie se
   - etwa −20 % bei etwa 60 mm am Tag
   - etwa −3 % im August 2002
 - **Drei europäische Gebiete:** Bei kleinen Ereignissen bis −33 %, an der Iller (954 km², Wald von 32 auf 65 %) 2–8 %, bei den größten Ereignissen nahezu 0 %. Bei trockenem Boden wirkt Wald stärker als bei nassem [salazar-2012-wasserrueckhalt-landschaft, S. 3299–3301].
+- **Schlettenbach (Erzgebirge, 6,8 km²)**, Wald von 35 auf 64 bzw. 99 %. Über zehn Ereignisse sank der Scheitel um 3–46 bzw. 7–70 % [wahren-2012-hochwasserrueckhalt-wald, S. 327]. Bei nassem Boden waren es 9 und 11 %, im August 2002 bei der ersten Spitze 46 und 70 %, bei der zweiten, größeren nur noch 17 und 8 % [ebenda, S. 329, Tab. 3]. 60 Jahre nach einer Aufforstung hielten die obersten 30 cm 66 mm mehr nutzbares Wasser als Acker [ebenda, S. 325–326].
 
 ### Extremereignisse
 
@@ -108,6 +112,8 @@ Gegen den ersten Weg hilft der Wald stark, gegen den zweiten nur so weit, wie se
 | Scheitelminderung je 10 % mehr Wald, Mangfall | 2,4–3,0 % | [teschemacher-2018-aufforstung-mangfall, S. 15] |
 | Scheitelminderung HQ100: Aufforstung (10 %) / Waldumbau | −4,9 / −1,5 % (Mittel) | [teschemacher-2020-pronaho, S. 24] |
 | Gewitterspitzen bewaldet gegen teilbewaldet (Emmental) | −30 bis −50 % | [hegg-2006-waldwirkung-hochwasser, S. 29] |
+| Direktabflussbeiwert bei Dauerregen, 21 / 63 % der Bäume sturmgeschädigt | 0,111 / 0,199 | [badoux-2006-sturmschaden-sperbelgraben, Tab. 5, S. 34] |
+| Scheitelminderung bei Bewaldung 35 → 64 / 35 → 99 %, 6,8 km² (zehn Ereignisse) | 3–46 / 7–70 % | [wahren-2012-hochwasserrueckhalt-wald, S. 327] |
 | Größe, bis zu der Landnutzungseffekte beobachtbar sind | etwa 100 km² | [fao-cifor-2005-forests-floods, S. 7, Tab. 1] |
 | Schneeschmelze unter gesunder Fichte | 32 % langsamer | [jenicek-2017-schnee-waldstruktur, Abstract] |
 | Grob geschätzter Geldwert des Hochwasserschutzes: Auwald / Bergwald | 0–20.000 / 0–2.000 €/ha | [lwf-2004-wissen-44-hochwasserschutz, S. 23] |
@@ -117,6 +123,7 @@ Gegen den ersten Weg hilft der Wald stark, gegen den zweiten nur so weit, wie se
 - **„Wald schützt vor Hochwasser“ gegen „Wald hilft bei Katastrophen nicht“:** Beide Aussagen werden vertreten und sind je für sich belegt. Sie beziehen sich auf verschiedene Ereignisgrößen und Flächen. Die Messungen im Emmental und die Beregnungsversuche zeigen deutliche Wirkungen bei Gewittern und in kleinen Gebieten [hegg-2006-waldwirkung-hochwasser; markart-2006-bergwald-hydrologie]. Die Modelle für Elbe 2002 und die internationale Übersicht zeigen kaum Wirkung bei Extremereignissen und großen Flussgebieten [wahren-2007-landnutzung-rueckhalt-erzgebirge; fao-cifor-2005-forests-floods].
 - **Hängt die Wirkung von der Jährlichkeit ab?** Viele Studien finden eine klare Abnahme mit der Ereignisgröße [salazar-2012-wasserrueckhalt-landschaft; wahren-2007-landnutzung-rueckhalt-erzgebirge; lwf-2004-wissen-44-hochwasserschutz, Tab. 5]. Im Mangfallgebiet hatte die Jährlichkeit kaum Einfluss, dort entschieden Ereignistyp und Gebiet [teschemacher-2018-aufforstung-mangfall, S. 15]. Eine mögliche Erklärung (Vermutung): Die Mangfall ist schon zu etwa 58 % bewaldet [teschemacher-2018-aufforstung-mangfall, S. 13], zusätzliche Waldflächen ändern dort wenig.
 - **Spitzen nach Kalamität:** Im Bayerischen Wald stiegen die Spitzen nach Käferbefall nur leicht [beudert-2018-borkenkaefer-abfluss, S. 39–40]. Andere Studien nennen in Quellgebieten mehr als +50 % [sramek-2026-kahlschlag-borkenkaefer-hydrologie, Abstract]. Der Unterschied liegt vermutlich an Räumung und Befahrung: Im Nationalpark blieben Totholz und Humus unberührt.
+- **August 2002, wirkte der Wald?** An der Schwarzen Pockau (129 km²) ergab das Modell nur −3 % [wahren-2007-landnutzung-rueckhalt-erzgebirge, S. 53–54], am kleinen Schlettenbach für die erste Spitze bis −70 %, für die zweite −8 % [wahren-2012-hochwasserrueckhalt-wald, S. 329, Tab. 3]. Beides passt zusammen: Der freie Bodenspeicher fängt den Beginn ab und ist bei der großen Spitze voll. Eine einzelne Prozentzahl für „2002“ sagt deshalb wenig.
 - **Vorfeuchte an der Ahr:** Die Ereignisanalyse nennt die Vorfeuchte an einer Stelle „mäßig, nicht ausschlaggebend“, in der Zusammenfassung „fast gesättigte Böden“ [mohr-2023-flut-juli-2021, S. 534 und 542]. Für die Frage nach dem Wald ist das zweitrangig: Bei über 100 mm in wenigen Stunden ist auch ein trockener Speicher schnell gefüllt.
 
 ## Bedeutung für Waldbesitzer
@@ -151,4 +158,4 @@ Vorschläge für einfache Stellgrößen:
 - **Ahr 2021:** Eine Auswertung zum Einfluss von Wald und Waldzustand auf die Flut von 2021 wurde nicht gefunden.
 - **Totholz am Hang:** Gemessene Werte zur Bremswirkung von liegendem Totholz auf den Oberflächenabfluss fehlen.
 - **Thüringen:** Messungen zu Abflussbeiwerten auf Thüringer Waldböden (Schiefer, Buntsandstein, Muschelkalk) wurden nicht gefunden. Die Thüringer Modellrechnung für Ruhla steht in `wasserrueckhalt-thueringen-projekte-und-messungen.md`.
-- **Badoux et al. 2006:** Die Messung von Sturmschäden im Sperbelgraben, Wiederholung der Emmentaler Versuche nach Lothar, war nicht abrufbar.
+- **Sturm und Räumung:** Ein Vergleich mit Messung vor und nach dem Schaden fehlt; am Sperbelgraben begann die Messung der Teilgebiete erst nach dem Sturm [badoux-2006-sturmschaden-sperbelgraben].

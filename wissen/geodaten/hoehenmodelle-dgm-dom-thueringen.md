@@ -2,9 +2,9 @@
 titel: Digitale Höhenmodelle Thüringens (DGM und DOM) als offene Daten
 thema: geodaten-standort
 status: belegt
-stand: 2026-12-23
+stand: 2026-12-26
 geltung: Freistaat Thüringen, Geobasisdaten des TLBG
-quellen: [gdi-th-2026-metadaten-geobasisdaten, saga-2025-dgm1-thueringen, osm-forum-2026-lizenzwechsel-thueringen, ted-2019-2025-tlbg-laserscanning]
+quellen: [gdi-th-2026-metadaten-geobasisdaten, saga-2025-dgm1-thueringen, osm-forum-2026-lizenzwechsel-thueringen, ted-2019-2025-tlbg-laserscanning, tlbg-2026-readme-hoehendaten-2020-2025]
 ---
 
 # Digitale Höhenmodelle Thüringens (DGM und DOM)
@@ -18,6 +18,7 @@ Das Landesamt für Bodenmanagement und Geoinformation (TLBG) bietet das Digitale
 - **Inhalt:** DGM = Höhe des Bodens als Punktraster; DOM = Höhe der obersten Fläche einschließlich Bewuchs und Bauwerke. Es gibt mehrere Varianten je nach Rasterweite [gdi-th-2026-metadaten-geobasisdaten, Abstracts DGM und DOM].
 - **Auflösung:** DOM5 (5-m-Raster) erfasst 1996–2006, DOM2 (2-m-Raster) ab 2010 [gdi-th-2026-metadaten-geobasisdaten, Metadatum DOM 3b5d8d9c…]. Das DGM-Metadatum nennt als Auflösung 2 m; der Kartendienst zeigt Schummerungen (schattierte Reliefbilder) aus DGM2 und DGM5 [gdi-th-2026-metadaten-geobasisdaten, WMS-Capabilities DGM]. Ein DGM1 mit 1 m Rasterweite ist laut einer Software-Dokumentation über den OpenGeoData-Server kachelweise abrufbar, getrennt nach den Befliegungszeiträumen 2014–2019 und 2020–2025 [saga-2025-dgm1-thueringen, Abschnitt Beschreibung]; die amtliche Downloadseite selbst war wegen einer Captcha-Sperre nicht lesbar.
 - **DGM1, amtlicher Beleg (Ergänzung 23.12.2026):** Das Landesamt schrieb die Befliegungen für ein DGM1 und ein DOM1 europaweit aus [ted-2019-2025-tlbg-laserscanning, 224987-2019, II.1.4]. Vorgesehen waren 2020 und 2021 (Los 2020_1 in Mittel- und Ostthüringen), 2022 und 2023 Nord- und Westthüringen, 2024 und 2025 Südthüringen [ebenda, 224987-2019, 128644-2021, 275661-2023]. Weitere Befliegungen sind für 2026 und 2027 ausgeschrieben [ebenda, 390036-2025]. Das sind geplante Flugjahre; das Datum je Kachel steht dort nicht.
+- **Aufbau der Dateien 2020–2025 (amtlich):** DGM und DOM liegen als Raster mit 1 m Weite in Kacheln von 1 × 1 km vor, als GeoTIFF (Leerwert −9999) und als XYZ-Textdatei; dazu Punktwolken als LAS oder LAZ. Lage ETRS89/UTM Zone 32, Höhe DHHN2016 [tlbg-2026-readme-hoehendaten-2020-2025, S. 1–3]. Weitere Angaben stehen in einer Metadatendatei je Kachel [ebenda].
 - **Aktualität:** fortlaufende Pflege („continual“) [gdi-th-2026-metadaten-geobasisdaten, Metadatum DGM].
 - **Format:** ASCII-Textdateien mit Koordinatentripeln (Rechtswert, Hochwert, Höhe), Bezugssystem ETRS89 / UTM Zone 32 (EPSG:25832) [gdi-th-2026-metadaten-geobasisdaten, Metadatum DGM].
 - **Bezugsadresse:** Downloadseite „Download Offene Geodaten – Höhendaten“ unter `https://geoportal.thueringen.de/gdi-th/download-offene-geodaten/download-hoehendaten`; Kartendienst `https://www.geoproxy.geoportal-th.de/geoproxy/services/DGM` [gdi-th-2026-metadaten-geobasisdaten, Verweise im Metadatum DGM].
@@ -30,7 +31,7 @@ Das Landesamt für Bodenmanagement und Geoinformation (TLBG) bietet das Digitale
 |---|---|---|
 | Rasterweite DOM2 | 2 m (seit 2010) | [gdi-th-2026-metadaten-geobasisdaten, Metadatum DOM] |
 | Rasterweite DGM laut Metadatum | 2 m | [gdi-th-2026-metadaten-geobasisdaten, Metadatum DGM] |
-| Rasterweite DGM1 | 1 m (Zeiträume 2014–2019, 2020–2025) | [saga-2025-dgm1-thueringen, Beschreibung], Sekundärquelle |
+| Rasterweite DGM1 | 1 m (Zeiträume 2014–2019, 2020–2025) | 2020–2025: [tlbg-2026-readme-hoehendaten-2020-2025, S. 1–3]; 2014–2019: [saga-2025-dgm1-thueringen, Beschreibung], Sekundärquelle |
 | Ausgeschriebene Flugjahre Laserscanning (geplant) | 2020–2025 | [ted-2019-2025-tlbg-laserscanning] |
 | Beginn Laserscanning | 1996 | [gdi-th-2026-metadaten-geobasisdaten, Abschnitt Entstehung DGM] |
 
@@ -50,6 +51,6 @@ Aus DGM und DOM lassen sich Hangneigung, Rückegassen-Gefälle, Nassstellen in M
 
 ## Offene Fragen
 
-- Kachelgröße, Höhengenauigkeit und Befliegungsjahr je Kachel des DGM1. Sie dürften in der amtlichen Datei `README_Hoehendaten_2020-2025.pdf` stehen; der Server zeigte am 23.12.2026 nur eine Ausfallseite.
+- Höhengenauigkeit und Befliegungsjahr je Kachel des DGM1. Die amtliche Beschreibung nennt beides nicht und verweist auf die Metadatendatei je Kachel [tlbg-2026-readme-hoehendaten-2020-2025]. Einen Rahmen setzt der Produktstandard PQS-DGM der Vermessungsverwaltungen (nicht gelesen).
 - Amtliche Ankündigung und Stichtag des Lizenzwechsels zu CC BY 4.0.
 - Ob die Atom-Feeds für Höhendaten (am 18.12.2026 „noch nicht verfügbar“) künftig einen Massendownload ermöglichen.
