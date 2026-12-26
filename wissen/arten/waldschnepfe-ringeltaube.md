@@ -2,9 +2,9 @@
 titel: Waldschnepfe und Ringeltaube in Thüringen – Status, Recht, Strecken, Lebensraum im Wald
 thema: arten
 status: belegt
-stand: 2026-12-20
+stand: 2026-12-26
 geltung: Thüringen (Rote Liste, Strecken, Recht); Deutschland (Bestand, Bundesrecht); Baden-Württemberg (Balz und Monitoring Waldschnepfe)
-quellen: [thjg-2025, tlubn-2021-rote-listen-thueringen, bmu-2020-bestand-brutvoegel, bjagdg-2026, jagdzeitv-2018, thuerjzvo-2019, vogelschutzrichtlinie-2019, djv-2026-jahresstrecken-niederwild-federwild, holderried-2020-waldschnepfe-monitoring, utschick-2004-leitarten-waldvoegel]
+quellen: [thjg-2025, tlubn-2021-rote-listen-thueringen, bmu-2020-bestand-brutvoegel, bjagdg-2026, jagdzeitv-2018, thuerjzvo-2019, vogelschutzrichtlinie-2019, djv-2026-jahresstrecken-niederwild-federwild, holderried-2020-waldschnepfe-monitoring, utschick-2004-leitarten-waldvoegel, murton-1974-ringeltaube-bejagung]
 ---
 
 # Waldschnepfe und Ringeltaube
@@ -65,6 +65,7 @@ Kennzahlen in `../zahlen/wildarten-thueringen.json` (Kennungen `wa-waldschnepfe-
 - **Waldschnepfenjagd:** Die Art steht bundesweit auf der Vorwarnliste und ist langfristig zurückgegangen [holderried-2020-waldschnepfe-monitoring; bmu-2020-bestand-brutvoegel, S. 30], ist aber EU-rechtlich bejagbar und in Thüringen ungefährdet. Die Bundesstrecke hat sich von 4.197 (2020/21) auf 14.441 (2024/25) mehr als verdreifacht, fast ganz in Niedersachsen und Schleswig-Holstein [djv-2026-jahresstrecken-niederwild-federwild]. Ob das mehr Zugvögel oder mehr Jagd bedeutet, sagt die Quelle nicht.
 - **Ausreißer 2020/21 in Thüringen (49 Schnepfen):** gegen den Bundestrend (Tiefstand); Ursache unbekannt, möglicherweise Meldefehler.
 - **Taubenstrecke fällt, Bestand steigt:** Ringeltaubenbestand bundesweit zunehmend [bmu-2020-bestand-brutvoegel, S. 29], Rote Liste Thüringen kurzfristig deutliche Zunahme, Strecken in Thüringen und im Bund mehr als halbiert. Das spricht für sinkenden Jagddruck; ein Beleg dafür fehlt.
+- **Senkt Jagd den Taubenbestand? (Ergänzung 26.12.2026)** In einem englischen Ackergebiet hing die Bestandsänderung bis April nicht davon ab, ob im Winter keine oder 60 % der Tauben erlegt wurden; Zuzug und Futter gaben den Ausschlag [murton-1974-ringeltaube-bejagung, Tab. 1, S. 67–68]. Mehr in `../verfahren/lockjagd.md`.
 
 ## Bedeutung für Waldbesitzer
 

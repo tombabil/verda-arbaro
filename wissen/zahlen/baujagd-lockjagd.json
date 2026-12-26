@@ -386,5 +386,77 @@
   "fundstelle": "S. 230",
   "status": "belegt",
   "anmerkung": "doppelt große weiße Flügelbinde 8 % (S. 234)"
+ },
+ {
+  "id": "bl-lock-ringeltaube-erlegt-5-lockbilder",
+  "groesse": "Anteil vorbeifliegender Ringeltauben, die erlegt werden, 5 Lockbilder",
+  "wert": 7,
+  "einheit": "%",
+  "bezugsjahr": 1970,
+  "geltung": "Cambridgeshire, England, Klee und Stoppel, ein sehr guter Schütze",
+  "quelle": "murton-1974-ringeltaube-bejagung",
+  "fundstelle": "Fig. 9, S. 71, S. 81",
+  "status": "belegt",
+  "anmerkung": "tote Tauben als Lockbild"
+ },
+ {
+  "id": "bl-lock-ringeltaube-erlegt-20-lockbilder",
+  "groesse": "Anteil vorbeifliegender Ringeltauben, die erlegt werden, 20 Lockbilder",
+  "wert": 14,
+  "einheit": "%",
+  "bezugsjahr": 1970,
+  "geltung": "Cambridgeshire, England, Klee und Stoppel, ein sehr guter Schütze",
+  "quelle": "murton-1974-ringeltaube-bejagung",
+  "fundstelle": "Fig. 9, S. 71, S. 81",
+  "status": "belegt",
+  "anmerkung": "tote Tauben als Lockbild"
+ },
+ {
+  "id": "bl-lock-ringeltaube-erlegt-80-lockbilder",
+  "groesse": "Anteil vorbeifliegender Ringeltauben, die erlegt werden, 80 Lockbilder",
+  "wert": 23,
+  "einheit": "%",
+  "bezugsjahr": 1970,
+  "geltung": "Cambridgeshire, England, Klee und Stoppel, ein sehr guter Schütze",
+  "quelle": "murton-1974-ringeltaube-bejagung",
+  "fundstelle": "Fig. 9, S. 71, S. 81",
+  "status": "belegt",
+  "anmerkung": "tote Tauben als Lockbild"
+ },
+ {
+  "id": "bl-lock-ringeltaube-stunden-je-taube",
+  "groesse": "Zeitaufwand je erlegter Ringeltaube am Lockbild",
+  "wert": 0.23,
+  "einheit": "Stunden",
+  "bezugsjahr": 1970,
+  "geltung": "Cambridgeshire, England, Klee und Stoppel, ein sehr guter Schütze",
+  "quelle": "murton-1974-ringeltaube-bejagung",
+  "fundstelle": "Tab. 2",
+  "status": "belegt",
+  "anmerkung": "1.712 Tauben in 399,9 Stunden; 1,7 Patronen je Taube"
+ },
+ {
+  "id": "bl-lock-fuchs-vogelstimme-stellen",
+  "groesse": "Lockstellen mit Fuchsspur nach drei Tagen, Vogelstimme",
+  "wert": 17,
+  "einheit": "%",
+  "bezugsjahr": 2001,
+  "geltung": "Roxby Downs, Südaustralien, Wüste",
+  "quelle": "moseby-2004-lockmittel-fuchs-katze",
+  "fundstelle": "Tab. 1",
+  "status": "belegt",
+  "anmerkung": "6 von 36; ohne Lockmittel 1 von 34 (3 %)"
+ },
+ {
+  "id": "bl-kraehe-maisschaden-unbehandelt",
+  "groesse": "Geschädigte Maispflanzen durch Rabenkrähen, unbehandelte Felder",
+  "wert": 0.037,
+  "einheit": "%",
+  "bezugsjahr": 1981,
+  "geltung": "Kantone Luzern und Zürich, zwölf Felder",
+  "quelle": "naef-daenzer-1984-rabenkraehe-maisfelder",
+  "fundstelle": "Ergebnisse",
+  "status": "belegt",
+  "anmerkung": "mit toten Krähen 0,09 %, mit Angstschreien 0,005 %; Höchstwert 4,4 %"
  }
 ]

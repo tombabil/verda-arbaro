@@ -4,7 +4,7 @@ thema: wild-jagd
 status: umstritten
 stand: 2026-12-26
 geltung: Thüringen, Deutschland, Mitteleuropa
-quellen: [pefc-thueringen-2015-waldbericht, thuenen-2026-bwi-rohdaten-api, bmel-2021-aufnahmeanweisung-bwi2022, lfp-sachsen-2004-bwi2-stammschaeden, vospernik-2006-schaele-oesterreich, kiffner-2008-schaele-harz, candaele-2021-schaele-wallonien, fechter-2023-rotwildkonzeption-nordschwarzwald, peters-2020-einflussfaktoren-schaele-sachsen, hmulv-2008-erlass-schaelschadensaufnahme, cermak-strejcek-2007-schaelfaeule-fichte, jelonek-2022-buchenschaele-faeule, kranjec-orlovic-2024-schaele-esche, dfwr-2024-wildschadenskonvention-schaele, dfwr-2013-bewertungskonvention-konzept, bmluk-2026-wildschadensbericht-2025, stmelf-2024-forstliches-gutachten-bayern, gill-1992-wildschaeden-review-deer, gill-1992-wildschaeden-review-baeume, verheyden-2006-schaele-europa, saint-andrieux-2009-buchenschaele, vacek-2020-schaele-stammfaeule, ligot-2013-schaele-modell-belgien, putman-2004-winterfuetterung-rotwild, gaertner-1999-rotwild-westerzgebirge, welch-scott-2017-schaele-sitkafichte, lejeune-2002-schaelinventur-wallonien, cermak-2004-wundfaeule-stabilitaet, cukor-2019-sika-schaele-fichte, cukor-2019-sika-schaele-fichte, krisans-2020-schaele-standfestigkeit, liepina-2024-schaele-zuwachs-fichte, snepsts-2020-stammschaden-windwurf, welch-scott-2017-schaele-sitkafichte, cukor-2019-sika-schaele-fichte, konopka-2023-rindenaesung-bestand, brabec-2024-wildschaeden-klimawandel, cermak-2004-schaele-morkov, gill-2000-deer-damage-economics, ligot-2023-ecorcement-kosten, cermak-2004-schaele-morkov, ligot-2023-ecorcement-kosten, simon-2001-schaele-oekonomie-jesenik, akashi-terazawa-2005-sika-schaele, ligot-2023-ejfr-schaelkosten]
+quellen: [pefc-thueringen-2015-waldbericht, thuenen-2026-bwi-rohdaten-api, bmel-2021-aufnahmeanweisung-bwi2022, lfp-sachsen-2004-bwi2-stammschaeden, vospernik-2006-schaele-oesterreich, kiffner-2008-schaele-harz, candaele-2021-schaele-wallonien, fechter-2023-rotwildkonzeption-nordschwarzwald, peters-2020-einflussfaktoren-schaele-sachsen, hmulv-2008-erlass-schaelschadensaufnahme, cermak-strejcek-2007-schaelfaeule-fichte, jelonek-2022-buchenschaele-faeule, kranjec-orlovic-2024-schaele-esche, dfwr-2024-wildschadenskonvention-schaele, dfwr-2013-bewertungskonvention-konzept, bmluk-2026-wildschadensbericht-2025, stmelf-2024-forstliches-gutachten-bayern, gill-1992-wildschaeden-review-deer, gill-1992-wildschaeden-review-baeume, verheyden-2006-schaele-europa, saint-andrieux-2009-buchenschaele, vacek-2020-schaele-stammfaeule, ligot-2013-schaele-modell-belgien, putman-2004-winterfuetterung-rotwild, gaertner-1999-rotwild-westerzgebirge, welch-scott-2017-schaele-sitkafichte, lejeune-2002-schaelinventur-wallonien, cermak-2004-wundfaeule-stabilitaet, cukor-2019-sika-schaele-fichte, cukor-2019-sika-schaele-fichte, krisans-2020-schaele-standfestigkeit, liepina-2024-schaele-zuwachs-fichte, snepsts-2020-stammschaden-windwurf, welch-scott-2017-schaele-sitkafichte, cukor-2019-sika-schaele-fichte, konopka-2023-rindenaesung-bestand, brabec-2024-wildschaeden-klimawandel, cermak-2004-schaele-morkov, gill-2000-deer-damage-economics, ligot-2023-ecorcement-kosten, cermak-2004-schaele-morkov, ligot-2023-ecorcement-kosten, simon-2001-schaele-oekonomie-jesenik, akashi-terazawa-2005-sika-schaele, ligot-2023-ejfr-schaelkosten, speidel-1980-wildschaeden-beurteilung]
 ---
 
 # Schäle durch Rotwild
@@ -112,6 +112,18 @@ Prozentuale Wertverluste nennt die Konvention nicht. Zitiert werden 5–15 % fü
 | Bestandeswert, Fichte 100–120 Jahre, 60–100 % geschält, samt geringerem Vorrat | 21–26 % (eigene Rechnung) | [simon-2001-schaele-oekonomie-jesenik, S. 407, Tab. 2] |
 | Sitkafichte, alle Bäume geschält | 3,8–6,8 % | [gill-2000-deer-damage-economics, S. 25, Tab. 6] |
 | je geschälter Fichte bei der Ernte (eigene Rechnung) | rund 11–24 % | [cermak-2004-schaele-morkov, S. 26–27]; [ligot-2023-ecorcement-kosten, S. 6] |
+
+**Was gezielte Durchforstung ausmacht (Ergänzung 26.12.2026).** Eine ältere Modellrechnung für Fichte (Umtrieb 100 Jahre, Preise der 1970er Jahre) gibt den Verlust am Reinerlös so an [speidel-1980-wildschaeden-beurteilung, S. 78–80, Tab. 2]:
+
+| Schäle | Verlust am Reinerlös |
+|---|---|
+| 35 % der Stämme mit 25 Jahren, danach keine neue, geschälte bevorzugt entnommen | 4 % (nach Ansicht des Verfassers zu günstig) |
+| 45 % mit 25 Jahren, geschälte bevorzugt entnommen | 7 % |
+| 45 % mit 25 Jahren, ohne bevorzugte Entnahme | 16 % |
+| bis 50 Jahre immer wieder auf 45 % | 20 % |
+| alle Stämme | 40 % |
+
+Wer geschälte Stämme früh herausnimmt, senkt den Verlust in dieser Rechnung also auf weniger als die Hälfte. Bei weiten Pflanzverbänden reicht die Stammzahl dafür nicht. Stark geschälte Bestände vorzeitig abzutreiben, kostet nach dieser Rechnung mehr, als sie stehen zu lassen (S. 80).
 
 ## Streitpunkte
 

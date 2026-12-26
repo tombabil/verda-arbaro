@@ -778,5 +778,113 @@
     "fundstelle": "Tab. 1, S. 360",
     "status": "belegt",
     "anmerkung": "95 % 19–42; Mischlinge mit Hauskatzen möglich"
+  },
+  {
+    "id": "wk-rem-mindeststandorte",
+    "groesse": "Mindestzahl der Kamerastandorte für das REM",
+    "wert": 20,
+    "spanne": [
+      20,
+      40
+    ],
+    "einheit": "Standorte",
+    "bezugsjahr": 2008,
+    "geltung": "allgemein, aus Simulation",
+    "quelle": "rowcliffe-2008-random-encounter-model",
+    "fundstelle": "Ergebnisse, Diskussion",
+    "status": "belegt",
+    "anmerkung": "besser 40 bei starker Streuung"
+  },
+  {
+    "id": "wk-rem-mindestaufnahmen",
+    "groesse": "Mindestzahl der Aufnahmen je Art für das REM",
+    "wert": 10,
+    "spanne": [
+      10,
+      20
+    ],
+    "einheit": "Aufnahmen",
+    "bezugsjahr": 2008,
+    "geltung": "allgemein, aus Simulation",
+    "quelle": "rowcliffe-2008-random-encounter-model",
+    "fundstelle": "Ergebnisse, Diskussion",
+    "status": "belegt",
+    "anmerkung": "besser 20"
+  },
+  {
+    "id": "wk-rest-cv-spanien-2021",
+    "groesse": "Variationskoeffizient der Dichte, REST",
+    "wert": 0.28,
+    "einheit": "Anteil",
+    "bezugsjahr": 2019,
+    "geltung": "Spanien, sechs Bestände (Rothirsch, Wildschwein, Fuchs), 2018–2019",
+    "quelle": "palencia-2021-kamerafallen-methodenvergleich",
+    "fundstelle": "Zusammenfassung",
+    "status": "belegt",
+    "anmerkung": "Unterschiede zwischen den Verfahren nicht gesichert; Ergebnisteil nicht gelesen"
+  },
+  {
+    "id": "wk-rem-cv-spanien-2021",
+    "groesse": "Variationskoeffizient der Dichte, REM",
+    "wert": 0.36,
+    "einheit": "Anteil",
+    "bezugsjahr": 2019,
+    "geltung": "Spanien, sechs Bestände (Rothirsch, Wildschwein, Fuchs), 2018–2019",
+    "quelle": "palencia-2021-kamerafallen-methodenvergleich",
+    "fundstelle": "Zusammenfassung",
+    "status": "belegt",
+    "anmerkung": "Unterschiede zwischen den Verfahren nicht gesichert; Ergebnisteil nicht gelesen"
+  },
+  {
+    "id": "wk-ctds-cv-spanien-2021",
+    "groesse": "Variationskoeffizient der Dichte, Kamera-Distanzstichprobe",
+    "wert": 0.42,
+    "einheit": "Anteil",
+    "bezugsjahr": 2019,
+    "geltung": "Spanien, sechs Bestände (Rothirsch, Wildschwein, Fuchs), 2018–2019",
+    "quelle": "palencia-2021-kamerafallen-methodenvergleich",
+    "fundstelle": "Zusammenfassung",
+    "status": "belegt",
+    "anmerkung": "Unterschiede zwischen den Verfahren nicht gesichert; Ergebnisteil nicht gelesen"
+  },
+  {
+    "id": "wk-koeder-mais-ereignisse-wildschwein",
+    "groesse": "Aufnahmen von Schwarzwild mit Mais gegen ohne",
+    "wert": 2.4,
+    "spanne": [
+      0.98,
+      5.3
+    ],
+    "einheit": "Faktor",
+    "bezugsjahr": 2014,
+    "geltung": "Sant Llorenç del Munt, Katalonien, 588 ha, neun Kameras",
+    "quelle": "peris-2019-koeder-wildschwein-kamera",
+    "fundstelle": "Ergebnisse, Tab. 1",
+    "status": "belegt",
+    "anmerkung": "eigene Umrechnung exp(0,86); Spanne aus den drei Durchgängen (73,21/74,48 bis 139,68/26,19)"
+  },
+  {
+    "id": "wk-koeder-mais-rotte-wildschwein",
+    "groesse": "Gesehene Rottengröße mit Mais gegen ohne",
+    "wert": 1.8,
+    "einheit": "Faktor",
+    "bezugsjahr": 2014,
+    "geltung": "Sant Llorenç del Munt, Katalonien, 588 ha, neun Kameras",
+    "quelle": "peris-2019-koeder-wildschwein-kamera",
+    "fundstelle": "Ergebnisse, Tab. 3",
+    "status": "belegt",
+    "anmerkung": "eigene Umrechnung exp(0,6); Standardfehler 0,13 auf der Logarithmusskala"
+  },
+  {
+    "id": "wk-aktivitaet-cv-100-aufnahmen",
+    "groesse": "Variationskoeffizient des Aktivitätsanteils bei rund 100 Aufnahmen",
+    "wert": 10,
+    "einheit": "%",
+    "bezugsjahr": 2014,
+    "geltung": "Panama, 13 Arten",
+    "quelle": "rowcliffe-2014-aktivitaet-kamerafallen",
+    "fundstelle": "Ergebnisse",
+    "status": "belegt",
+    "anmerkung": "bei 42 Aufnahmen 21 %"
   }
 ]

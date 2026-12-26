@@ -1071,5 +1071,89 @@
   "fundstelle": "S. 10–11",
   "status": "belegt",
   "anmerkung": "Standardabweichung 251 ha"
+ },
+ {
+  "id": "rn-sw-tagesstrecke-bialowieza",
+  "groesse": "Tagesstrecke Wildschwein",
+  "wert": 6.8,
+  "einheit": "km je Tag",
+  "bezugsjahr": 2008,
+  "geltung": "Białowieża, 29 Tiere",
+  "quelle": "podgorski-2013-wildschwein-verhalten-stadt-urwald",
+  "fundstelle": "Tab. 1",
+  "status": "belegt",
+  "anmerkung": "Standardabweichung 2,56"
+ },
+ {
+  "id": "rn-sw-tagaktivitaet-bialowieza",
+  "groesse": "Anteil der Aktivität am Tag, Wildschwein",
+  "wert": 0.52,
+  "einheit": "Anteil",
+  "bezugsjahr": 2008,
+  "geltung": "Białowieża, 29 Tiere",
+  "quelle": "podgorski-2013-wildschwein-verhalten-stadt-urwald",
+  "fundstelle": "Tab. 1",
+  "status": "belegt",
+  "anmerkung": "Standardabweichung 0,24"
+ },
+ {
+  "id": "rn-sw-tagesstrecke-krakau",
+  "groesse": "Tagesstrecke Wildschwein",
+  "wert": 12.9,
+  "einheit": "km je Tag",
+  "bezugsjahr": 2008,
+  "geltung": "Krakau, Stadtrand, 6 Tiere",
+  "quelle": "podgorski-2013-wildschwein-verhalten-stadt-urwald",
+  "fundstelle": "Tab. 1",
+  "status": "belegt",
+  "anmerkung": "Standardabweichung 6,51"
+ },
+ {
+  "id": "rn-sw-tagaktivitaet-krakau",
+  "groesse": "Anteil der Aktivität am Tag, Wildschwein",
+  "wert": 0.1,
+  "einheit": "Anteil",
+  "bezugsjahr": 2008,
+  "geltung": "Krakau, Stadtrand, 6 Tiere",
+  "quelle": "podgorski-2013-wildschwein-verhalten-stadt-urwald",
+  "fundstelle": "Tab. 1",
+  "status": "belegt",
+  "anmerkung": "Standardabweichung 0,08"
+ },
+ {
+  "id": "rn-luchs-rissrate-einzeltier-norwegen",
+  "groesse": "Risse eines einzelnen Luchses bei Sättigung",
+  "wert": 10.14,
+  "einheit": "Rehe je 100 Tage",
+  "bezugsjahr": 2007,
+  "geltung": "Südostnorwegen, 34 Luchse, 254 Risse, 1995–2007",
+  "quelle": "nilsen-2009-luchs-funktionelle-reaktion",
+  "fundstelle": "Tab. 3",
+  "status": "belegt",
+  "anmerkung": "Standardfehler 1,22; Kuder und Luchsin nicht getrennt"
+ },
+ {
+  "id": "rn-luchs-rissrate-familie-norwegen",
+  "groesse": "Risse einer Luchsin mit Jungen bei Sättigung",
+  "wert": 19.19,
+  "einheit": "Rehe je 100 Tage",
+  "bezugsjahr": 2007,
+  "geltung": "Südostnorwegen, 34 Luchse, 254 Risse, 1995–2007",
+  "quelle": "nilsen-2009-luchs-funktionelle-reaktion",
+  "fundstelle": "Tab. 3",
+  "status": "belegt",
+  "anmerkung": "eigene Summe 10,14 + 9,05"
+ },
+ {
+  "id": "rn-luchs-halbsaettigung-reh-norwegen",
+  "groesse": "Rehdichte, bei der der Luchs die halbe Sättigungsrate erreicht",
+  "wert": 0.33,
+  "einheit": "Rehe je km² Wald",
+  "bezugsjahr": 2007,
+  "geltung": "Südostnorwegen, 34 Luchse, 254 Risse, 1995–2007",
+  "quelle": "nilsen-2009-luchs-funktionelle-reaktion",
+  "fundstelle": "Tab. 4",
+  "status": "belegt",
+  "anmerkung": "Mittel über alle Modelle, Standardfehler 0,20; bestes Modell 0,37 im Sommer, im Winter 0,04"
  }
 ]

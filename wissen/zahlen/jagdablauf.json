@@ -1109,5 +1109,69 @@
   "fundstelle": "Tab. 1",
   "status": "belegt",
   "anmerkung": "21 von 22; Gewöhnung nach zwei bis drei Tagen"
+ },
+ {
+  "id": "ja-schuss-reh-ansitz-norwegen",
+  "groesse": "Mittlere Schussentfernung beim Reh, Ansitz",
+  "wert": 52,
+  "spanne": [
+   34,
+   81
+  ],
+  "einheit": "m",
+  "bezugsjahr": 2015,
+  "geltung": "Südostnorwegen, 102 Erlegungsorte, 13 Jäger",
+  "quelle": "norum-2015-reh-risikolandschaft-luchs-jagd",
+  "fundstelle": "Tab. 3, Fig. 3",
+  "status": "belegt",
+  "anmerkung": "aus der Logarithmusskala zurückgerechnet; Spanne aus Fig. 3 abgelesen"
+ },
+ {
+  "id": "ja-schuss-reh-drueckjagd-buechse-norwegen",
+  "groesse": "Mittlere Schussentfernung beim Reh, Drückjagd mit Büchse",
+  "wert": 27,
+  "spanne": [
+   19,
+   39
+  ],
+  "einheit": "m",
+  "bezugsjahr": 2015,
+  "geltung": "Südostnorwegen, 102 Erlegungsorte, 13 Jäger",
+  "quelle": "norum-2015-reh-risikolandschaft-luchs-jagd",
+  "fundstelle": "Tab. 3, Fig. 3",
+  "status": "belegt",
+  "anmerkung": "aus der Logarithmusskala zurückgerechnet; Spanne aus Fig. 3 abgelesen"
+ },
+ {
+  "id": "ja-schuss-reh-pirsch-norwegen",
+  "groesse": "Mittlere Schussentfernung beim Reh, Pirsch",
+  "wert": 25,
+  "spanne": [
+   15,
+   43
+  ],
+  "einheit": "m",
+  "bezugsjahr": 2015,
+  "geltung": "Südostnorwegen, 102 Erlegungsorte, 13 Jäger",
+  "quelle": "norum-2015-reh-risikolandschaft-luchs-jagd",
+  "fundstelle": "Tab. 3, Fig. 3",
+  "status": "belegt",
+  "anmerkung": "aus der Logarithmusskala zurückgerechnet; Spanne aus Fig. 3 abgelesen"
+ },
+ {
+  "id": "ja-schuss-reh-drueckjagd-flinte-norwegen",
+  "groesse": "Mittlere Schussentfernung beim Reh, Drückjagd mit Flinte",
+  "wert": 13,
+  "spanne": [
+   9,
+   21
+  ],
+  "einheit": "m",
+  "bezugsjahr": 2015,
+  "geltung": "Südostnorwegen, 102 Erlegungsorte, 13 Jäger",
+  "quelle": "norum-2015-reh-risikolandschaft-luchs-jagd",
+  "fundstelle": "Tab. 3, Fig. 3",
+  "status": "belegt",
+  "anmerkung": "aus der Logarithmusskala zurückgerechnet; Spanne aus Fig. 3 abgelesen; der Text nennt 20–30 m"
  }
 ]
