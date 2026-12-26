@@ -969,5 +969,29 @@
     "fundstelle": "S. 291, Abb. 4",
     "status": "belegt",
     "anmerkung": "1963: 27,0; 1988: 13,3; extensiviert ohne Samenquelle: 14,2 unverändert"
+  },
+  {
+    "id": "fw-wuehlschaden-haeufigkeit-gruenland",
+    "groesse": "Wühlschäden durch Schwarzwild auf Grünland",
+    "spanne": [0.16, 1.47],
+    "einheit": "Schäden/(ha·a)",
+    "bezugsjahr": 2015,
+    "geltung": "Baden-Württemberg, drei Gebiete, 2013–2015",
+    "quelle": "wfs-schwarzwildproblematik-schutzgebiete-teil-2",
+    "fundstelle": "S. 128, Tab. 6.14",
+    "status": "belegt",
+    "anmerkung": "Alb 0,16, Wurzacher Ried 1,03, Altdorfer Wald 1,47"
+  },
+  {
+    "id": "fw-wuehlschaden-flaeche-gruenland",
+    "groesse": "Durch Schwarzwild umgebrochenes Grünland",
+    "spanne": [4, 130],
+    "einheit": "m²/(ha·a)",
+    "bezugsjahr": 2015,
+    "geltung": "Baden-Württemberg, drei Gebiete, 2013–2015",
+    "quelle": "wfs-schwarzwildproblematik-schutzgebiete-teil-2",
+    "fundstelle": "S. 128–129, Tab. 6.14, Abb. 6.47",
+    "status": "belegt",
+    "anmerkung": "Eigene Rechnung: offener Boden / Fläche / 34 Monate × 12; Wurzacher Ried 37"
   }
 ]

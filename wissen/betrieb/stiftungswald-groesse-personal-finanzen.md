@@ -2,9 +2,9 @@
 titel: Stiftungswald – Größe, Personal und Finanzen im Vergleich zum Privatbetrieb
 thema: betrieb
 status: belegt
-stand: 2026-12-23
+stand: 2026-12-26
 geltung: Deutschland (Einzelbeispiele), Schwerpunkt Thüringen und Nachbarländer; Bundesrecht
-quellen: [lwv-hessen-2025-haina-jahresabschluss-2024, klosterkammer-2018-jahresbericht-2017, klosterkammer-2019-jahresbericht-2018, klosterkammer-2020-jahresbericht-2019, klosterkammer-2021-flyer-klosterforsten, snlb-2025-jahresbericht-2024, dbu-naturerbe-2025-jahresbericht-2024, naturstiftung-david-2025-jahresbericht-2024, nabu-stiftung-2026-jahresbericht-2025, pefc-2014-pm-pflege-schoenau, stift-neuzelle-2022-pm-weihnachtsbaum, lwf-2022-aktuell-137-testbetriebe, spandau-2007-stadtwaldstiftung-laubach, tfm-2026-haushaltsplan-ep09, tmuen-2024-lage-der-natur-thueringen, bmleh-2026-tbn-forst-2024, destatis-2022-strukturerhebung-forstbetriebe, tls-2017-agrarstruktur-betriebe-wald-2016, tlt-2022-drs-7-6807-flaechennutzung, kstg-2026, gewstg-2026, grstg-2026, ao-2026, bgb-2026, klosterkammer-2021-jahresbericht-2020, klosterkammer-2022-jahresbericht-2021, klosterkammer-2023-jahresbericht-2022, klosterkammer-2024-jahresbericht-2023, klosterkammer-2025-jahresbericht-2024, klosterkammer-2026-jahresbericht-2025, nds-landesforsten-2026-tabellen-waldbewertung, thuer-5-dvo-waldg-2014, dbu-naturerbe-2024-pm-114-uebertragung, dbu-naturerbe-2026-pm-jahresbericht-2025]
+quellen: [lwv-hessen-2025-haina-jahresabschluss-2024, klosterkammer-2018-jahresbericht-2017, klosterkammer-2019-jahresbericht-2018, klosterkammer-2020-jahresbericht-2019, klosterkammer-2021-flyer-klosterforsten, snlb-2025-jahresbericht-2024, dbu-naturerbe-2025-jahresbericht-2024, naturstiftung-david-2025-jahresbericht-2024, nabu-stiftung-2026-jahresbericht-2025, pefc-2014-pm-pflege-schoenau, stift-neuzelle-2022-pm-weihnachtsbaum, lwf-2022-aktuell-137-testbetriebe, spandau-2007-stadtwaldstiftung-laubach, tfm-2026-haushaltsplan-ep09, tmuen-2024-lage-der-natur-thueringen, bmleh-2026-tbn-forst-2024, destatis-2022-strukturerhebung-forstbetriebe, tls-2017-agrarstruktur-betriebe-wald-2016, tlt-2022-drs-7-6807-flaechennutzung, kstg-2026, gewstg-2026, grstg-2026, ao-2026, bgb-2026, klosterkammer-2021-jahresbericht-2020, klosterkammer-2022-jahresbericht-2021, klosterkammer-2023-jahresbericht-2022, klosterkammer-2024-jahresbericht-2023, klosterkammer-2025-jahresbericht-2024, klosterkammer-2026-jahresbericht-2025, nds-landesforsten-2026-tabellen-waldbewertung, thuer-5-dvo-waldg-2014, dbu-naturerbe-2024-pm-114-uebertragung, dbu-naturerbe-2026-pm-jahresbericht-2025, pflege-schoenau-geschaeftsbericht-aktuell]
 ---
 
 # Stiftungswald – Größe, Personal und Finanzen
@@ -24,7 +24,7 @@ Stiftungswald reicht von einigen hundert bis über 25.000 ha. Betriebe um 1.600 
 | Stiftsforstbetrieb Ilfeld, Thüringen | rund 1.700 ha (Faltblatt: 1.600 ha) | 3 Vollzeitkräfte 2021 und 2022, 4 seit 2023; Bewirtschaftung durch eine Tochtergesellschaft | [klosterkammer-2022-jahresbericht-2021, S. 57; klosterkammer-2026-jahresbericht-2025, PDF-S. 65; klosterkammer-2021-flyer-klosterforsten] |
 | Stadtwaldstiftung Laubach, Hessen (kommunal) | 1.881 ha Holzboden | privates Management, städtische Waldarbeiter, Unternehmer | [spandau-2007-stadtwaldstiftung-laubach, Folien 2–6] |
 | Familienstiftung in Franken | rund 1.900 ha | 2 Revierleitungen, 3 Forstwirte | [lwf-2022-aktuell-137-testbetriebe, S. 9] |
-| Evangelische Stiftung Pflege Schönau (Stand 2014) | rund 7.500 ha | 17 Beschäftigte | [pefc-2014-pm-pflege-schoenau, S. 1–2] |
+| Evangelische Stiftung Pflege Schönau | rund 7.600 ha (2025) | 17 Beschäftigte (2014, bei 7.500 ha); neuere Forstzahl nicht ausgewiesen | [pflege-schoenau-geschaeftsbericht-aktuell, S. 18, 67]; [pefc-2014-pm-pflege-schoenau, S. 1–2] |
 | Stiftungsforsten Kloster Haina, Hessen | 7.588 ha | 25 Vollzeitstellen | [lwv-hessen-2025-haina-jahresabschluss-2024, PDF-S. 34; Lagebericht S. 22] |
 | Stift Neuzelle, Brandenburg | über 9.000 ha Wald | eigener Forstbetrieb | [stift-neuzelle-2022-pm-weihnachtsbaum, S. 2] |
 
@@ -46,7 +46,7 @@ Stiftungswald reicht von einigen hundert bis über 25.000 ha. Betriebe um 1.600 
 - *Vermögen:* Das Grundstockvermögen ist ungeschmälert zu erhalten, der Zweck wird aus den Nutzungen erfüllt [bgb-2026, § 83c Abs. 1]. Einzelheiten und Aufsicht: `wissen/betrieb/rechtsformen-stiftungen-eigentum.md`.
 - *Überschüsse:* Gemeinnützige Stiftungen müssen Mittel grundsätzlich bis zum Ende des zweiten Folgejahres für ihren Zweck ausgeben, außer bei Jahreseinnahmen bis 100.000 € [ao-2026, § 55 Abs. 1 Nr. 5]. Zweckgebundene Rücklagen sind erlaubt, eine freie Rücklage nur bis zu festen Grenzen [ao-2026, § 62]. Für eine Familienstiftung ohne Gemeinnützigkeit gilt das nicht.
 - *Steuern:* Körperschaft- und Gewerbesteuer nehmen den selbst bewirtschafteten Forstbetrieb gemeinnütziger Stiftungen aus [kstg-2026, § 5 Abs. 1 Nr. 9 Satz 3; gewstg-2026, § 3 Nr. 6]. Grundsteuer fällt auf forstlich genutzten Boden in der Regel an [grstg-2026, § 6].
-- *Rücklagen in der Praxis:* Haina hält 14,4 Mio. €, also rund 1.900 €/ha. Zuführungen gehen zu zwei Dritteln in eine Wald- und zu einem Drittel in eine Risikorücklage [lwv-hessen-2025-haina-jahresabschluss-2024, PDF-S. 4, 46].
+- *Rücklagen in der Praxis:* Haina hält 14,4 Mio. €, also rund 1.900 €/ha. Zuführungen gehen zu zwei Dritteln in eine Wald- und zu einem Drittel in eine Risikorücklage [lwv-hessen-2025-haina-jahresabschluss-2024, PDF-S. 4, 46]. Schönau hat erst 1,25 Mio. € Forstrücklage, rund 160 €/ha (eigene Rechnung); Ziel sind 4 Mio. € [pflege-schoenau-geschaeftsbericht-aktuell, S. 63–64, 68–69].
 - *Zweckbindung der Erlöse:* In Neuzelle finanziert der Wald das Kloster mit [stift-neuzelle-2022-pm-weihnachtsbaum, S. 3].
 - *Jagd:* Haina bejagt 52,5 % der Jagdfläche selbst und verpachtet den Rest [lwv-hessen-2025-haina-jahresabschluss-2024, PDF-S. 42]. Die Brandenburger Wildnisstiftung greift in den Kernzonen nicht ein [snlb-2025-jahresbericht-2024, S. 21]. DBU Naturerbe jagt in der Regel nicht von Januar bis August [dbu-naturerbe-2025-jahresbericht-2024, S. 25].
 
@@ -56,7 +56,7 @@ Werte je Hektar sind eigene Rechnungen aus den Berichtszahlen (`wissen/zahlen/st
 
 | Größe | Bewirtschaftet | Naturschutz |
 |---|---|---|
-| Personal je 1.000 ha | 1,8 bis 2,4 (Ilfeld), 2,3 (Schönau), 3,3 (Haina) | 1,05 (Brandenburg), 1,07 (NABU); 0,36 plus Dienstleister (DBU) |
+| Personal je 1.000 ha | 1,8 bis 2,4 (Ilfeld), 2,3 (Schönau 2014), 3,3 (Haina) | 1,05 (Brandenburg), 1,07 (NABU); 0,36 plus Dienstleister (DBU) |
 | Personalaufwand | 216 €/ha, mit Pensionen 279 €/ha (Haina) | 64 €/ha (Brandenburg), 73 €/ha (NABU) |
 | Gesamtaufwand | 830 €/ha (Haina 2024) | 125 €/ha (Brandenburg), 233 €/ha (DBU) |
 | Ergebnis | 41 €/ha (Ilfeld 2017); 17 bis 294 €/ha (Haina 2022–2024) | −18 €/ha vor Finanzergebnis (Brandenburg 2024) |
@@ -76,6 +76,7 @@ Werte je Hektar sind eigene Rechnungen aus den Berichtszahlen (`wissen/zahlen/st
   Über die fünf Jahre bleiben im Mittel rund 28 € je ha und Jahr (eigene Rechnung). 2020 lag der Fehlbetrag bei rund 180.500 € [klosterkammer-2021-jahresbericht-2020, S. 60]. Der Gewinn von 2021 war ein Einmaleffekt; ihm stand ein hoher Substanzverlust gegenüber [klosterkammer-2022-jahresbericht-2021, S. 59].
 - **Wald ohne Nutzung, nur ein Bewertungsansatz:** Niedersachsen rechnet 2026 mit 110 €/ha Verwaltungskosten im Jahr, wenn die forstliche Nutzung verhindert ist, statt 180 €/ha im genutzten Wald. Bleiben die Wege in Betrieb, kommen 30 €/ha hinzu [nds-landesforsten-2026-tabellen-waldbewertung, Tab. 1.16]. Das ist ein Satz für Entschädigungen, keine gemessene Ausgabe.
 - **Betreuung durch ThüringenForst:** Einen eigenen Satz für ungenutzten Wald gibt es in der Verordnung nicht. Die kleinste Vertragsform, nur forsttechnische Leitung, kostet über 50 ha 8 €/ha im Jahr. Der volle Betrieb kostet bei über 1.000 ha 33 €/ha [thuer-5-dvo-waldg-2014, § 3 Abs. 5 und 6]. Die Sätze von 2014 standen bei der Prüfung im Dezember 2026 unverändert im Landesrechtsportal.
+- **Schönau 2025, Jahr ohne größere Schäden:** 74.000 Efm Einschlag, rund 9,7 Efm/ha (eigene Rechnung) [pflege-schoenau-geschaeftsbericht-aktuell, S. 27–28]. Der Umsatz stieg von 3,52 auf 5,82 Mio. €, rund 766 €/ha (eigene Rechnung); Grund waren hohe Holzpreise und mehr Einschlag [ebenda, S. 66, 69]. Ein Ergebnis des Forstbetriebs weist der Bericht nicht aus.
 - **Vergleich Privatwald ab 1.000 ha 2024:** Aufwand 401 €/ha, Reinertrag I 74 €/ha [bmleh-2026-tbn-forst-2024, Übersicht 8].
 - **Einnahmen der Brandenburger Wildnisstiftung:** Pachten 39,1 %, Fördermittel 16,5 %, Sonderposten aus Spenden 12,9 %, Finanzanlagen 12,4 % [snlb-2025-jahresbericht-2024, S. 37].
 - **Öffentliche Mittel in Thüringen:** Das Land deckt den Fehlbedarf der Verwaltung der Stiftung Naturschutz Thüringen, Ansatz 2026 1,32 Mio. € [tfm-2026-haushaltsplan-ep09, S. 117].
@@ -104,6 +105,7 @@ Werte je Hektar sind eigene Rechnungen aus den Berichtszahlen (`wissen/zahlen/st
 
 ## Offene Fragen
 
+- Heutiges Forstpersonal der Stiftung Schönau; der Jahresbericht 2025 nennt nur 96 Beschäftigte für die ganze Stiftung [pflege-schoenau-geschaeftsbericht-aktuell, S. 70].
 - Gesamtfläche und Größenverteilung des Stiftungswalds in Deutschland und Thüringen.
 - Betriebszahlen einer privaten Familienstiftung; gefunden wurde nur ein Porträt ohne Beträge.
 - Gemessene Kosten einer reinen Waldfläche ohne Nutzung, getrennt von Offenlandpflege; belegt ist nur der niedersächsische Bewertungsansatz.

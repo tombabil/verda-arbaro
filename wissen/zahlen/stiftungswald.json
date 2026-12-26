@@ -439,5 +439,53 @@
     "fundstelle": "§ 64 Abs. 3",
     "status": "belegt",
     "anmerkung": "Einnahmen einschließlich Umsatzsteuer, alle Geschäftsbetriebe zusammen. Wird sie überschritten, ist der ganze Gewinn steuerpflichtig, nicht nur der Teil darüber. Der Anwendungserlass nennt noch 45.000 €."
+  },
+  {
+    "id": "stw-schoenau-flaeche",
+    "groesse": "Waldfläche kirchlicher Stiftungswald",
+    "wert": 7600,
+    "einheit": "ha",
+    "bezugsjahr": 2025,
+    "geltung": "Evangelische Stiftung Pflege Schönau, Baden-Württemberg",
+    "quelle": "pflege-schoenau-geschaeftsbericht-aktuell",
+    "fundstelle": "S. 18, 67",
+    "status": "belegt",
+    "anmerkung": "Rundwert"
+  },
+  {
+    "id": "stw-schoenau-einschlag-2025",
+    "groesse": "Holzeinschlag",
+    "wert": 74000,
+    "einheit": "Efm",
+    "bezugsjahr": 2025,
+    "geltung": "Evangelische Stiftung Pflege Schönau, Baden-Württemberg",
+    "quelle": "pflege-schoenau-geschaeftsbericht-aktuell",
+    "fundstelle": "S. 28",
+    "status": "belegt",
+    "anmerkung": "Rund 9,7 Efm/ha (eigene Rechnung)"
+  },
+  {
+    "id": "stw-schoenau-umsatz-forst-2025",
+    "groesse": "Umsatz Forstwirtschaft",
+    "wert": 5819874,
+    "einheit": "€",
+    "bezugsjahr": 2025,
+    "geltung": "Evangelische Stiftung Pflege Schönau, Baden-Württemberg",
+    "quelle": "pflege-schoenau-geschaeftsbericht-aktuell",
+    "fundstelle": "S. 66",
+    "status": "belegt",
+    "anmerkung": "Vorjahr 3.516.411 €; rund 766 €/ha (eigene Rechnung)"
+  },
+  {
+    "id": "stw-schoenau-ruecklage-forst",
+    "groesse": "Zweckgebundene Forstrücklage",
+    "wert": 1250000,
+    "einheit": "€",
+    "bezugsjahr": 2025,
+    "geltung": "Evangelische Stiftung Pflege Schönau, Baden-Württemberg",
+    "quelle": "pflege-schoenau-geschaeftsbericht-aktuell",
+    "fundstelle": "S. 63–64, 68–69",
+    "status": "belegt",
+    "anmerkung": "Ziel 4 Mio. €; 2025 keine Zuführung"
   }
 ]

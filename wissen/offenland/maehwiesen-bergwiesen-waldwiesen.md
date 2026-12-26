@@ -2,9 +2,9 @@
 titel: Mähwiesen, Bergwiesen, Waldwiesen und Wildwiesen – Steckbriefe, Pflege, Sukzession und Äsung in Thüringen
 thema: offenland
 status: belegt
-stand: 2026-12-22
+stand: 2026-12-26
 geltung: Thüringen (Flächen, Gefährdung, Naturschutzgroßprojekt Thüringer Wald); Pflegewerte aus Sachsen, Bayern, Niedersachsen, Baden-Württemberg und dem Harz übertragen
-quellen: [tlubn-2026-offenlandbiotopkartierung-datensatz, tlubn-2021-rote-listen-thueringen, hlnug-2025-lrt-vergleich-he-de, trostorff-2025-pepl-ngp-thueringer-wald, tmuen-2024-lage-der-natur-thueringen, lux-2014-ehz-ffh-thueringen, anl-2025-leitfaden-ffh-maehwiesen, anl-2025-infoblatt-ffh-maehwiesen, lfulg-2017-versuch-037-bergmaehwiese, lfulg-2016-versuch-018-mindestpflege-bergwiesen, dierschke-peppler-lisbach-2009-bergwiesen-harz, schreiber-2009-weinbergsbrachen-offenhaltung, schreiber-1980-brachflaechen-landschaftspflege, schreiber-1995-renaturierung-gruenland-brache, schmidt-2009-ackerbrache-neophyten-goettingen, bohner-starlinger-2012-nutzungsaufgabe-gruenland, prach-2021-duengungsende-bergwiese, honsova-2007-auenwiese-npk, schmidt-2007-extensivierung-wiesenfuchsschwanz, wittig-2007-gruenland-holtumer-moor, ml-nds-2014-kalkulation-biotoppflege-mahd, bartsch-2008-landschaftspflegedaten-sachsen, beiersdorf-ullmann-2011-kostendatei-landschaftspflege, hunger-herzog-2019-rotwild-erzgebirge, petrak-2019-verhuetung-wildschaeden, kellerhoff-2026-gruenland-im-wald, metz-2026-gruenlandschaeden-schwarzwild, hiekel-2004-naturraeume-thueringens, thuernatg-2019, bnatschg-2026, thuerwaldg-2026-amtlich, koffijberg-schaeffer-2006-aktionsplan-wachtelkoenig, scheinpflug-deumlich-2017-wiesenbrueterprojekt-sachsen]
+quellen: [tlubn-2026-offenlandbiotopkartierung-datensatz, tlubn-2021-rote-listen-thueringen, hlnug-2025-lrt-vergleich-he-de, trostorff-2025-pepl-ngp-thueringer-wald, tmuen-2024-lage-der-natur-thueringen, lux-2014-ehz-ffh-thueringen, anl-2025-leitfaden-ffh-maehwiesen, anl-2025-infoblatt-ffh-maehwiesen, lfulg-2017-versuch-037-bergmaehwiese, lfulg-2016-versuch-018-mindestpflege-bergwiesen, dierschke-peppler-lisbach-2009-bergwiesen-harz, schreiber-2009-weinbergsbrachen-offenhaltung, schreiber-1980-brachflaechen-landschaftspflege, schreiber-1995-renaturierung-gruenland-brache, schmidt-2009-ackerbrache-neophyten-goettingen, bohner-starlinger-2012-nutzungsaufgabe-gruenland, prach-2021-duengungsende-bergwiese, honsova-2007-auenwiese-npk, schmidt-2007-extensivierung-wiesenfuchsschwanz, wittig-2007-gruenland-holtumer-moor, ml-nds-2014-kalkulation-biotoppflege-mahd, bartsch-2008-landschaftspflegedaten-sachsen, beiersdorf-ullmann-2011-kostendatei-landschaftspflege, hunger-herzog-2019-rotwild-erzgebirge, petrak-2019-verhuetung-wildschaeden, kellerhoff-2026-gruenland-im-wald, metz-2026-gruenlandschaeden-schwarzwild, hiekel-2004-naturraeume-thueringens, thuernatg-2019, bnatschg-2026, thuerwaldg-2026-amtlich, koffijberg-schaeffer-2006-aktionsplan-wachtelkoenig, scheinpflug-deumlich-2017-wiesenbrueterprojekt-sachsen, wfs-schwarzwildproblematik-schutzgebiete-teil-2]
 ---
 
 # Mähwiesen, Bergwiesen, Waldwiesen und Wildwiesen
@@ -112,7 +112,7 @@ Thüringer Fördersätze (KULAP 2022) stehen im Recht-Eintrag (`olr-`-Kennzahlen
 
 - **Wiesen im Waldbesitz** sind entweder Waldwiesen (rechtlich Wald) oder landwirtschaftliche Flächen mit Agrarförderung; davon hängt ab, ob KULAP-Geld fließen kann und ob Aufforstung eine Genehmigung braucht (Recht-Eintrag).
 - **Kosten tragen:** Ohne Landwirt, der das Heu nutzt, kostet die Offenhaltung einer kleinen, hängigen Bergwiese leicht 600–1.000 € je ha und Jahr [ml-nds-2014-kalkulation-biotoppflege-mahd, S. 4]. Mit Landwirt und KULAP trägt sie sich meist selbst. Die beste Lösung ist oft die Verpachtung an einen Betrieb mit Raufutterbedarf (Mutterkühe, Pferde, Schafe).
-- **Schwarzwild:** Wühlschäden auf Wiesen am Waldrand kosten bei flachem Schaden 50–60 €/ha Reparatur, bei tiefem 270–350 €/ha, zertifiziertes Regio-Saatgut für FFH-Wiesen bis etwa 100 €/kg [metz-2026-gruenlandschaeden-schwarzwild, S. 28–29]; ob der Jagdausübungsberechtigte ersetzt, regelt der Pachtvertrag.
+- **Schwarzwild:** Wühlschäden auf Wiesen am Waldrand kosten bei flachem Schaden 50–60 €/ha Reparatur, bei tiefem 270–350 €/ha, zertifiziertes Regio-Saatgut für FFH-Wiesen bis etwa 100 €/kg [metz-2026-gruenlandschaeden-schwarzwild, S. 28–29]; ob der Jagdausübungsberechtigte ersetzt, regelt der Pachtvertrag. In drei Gebieten Baden-Württembergs entstanden 2013–2015 je ha Grünland und Jahr 0,16 bis 1,47 Schäden [wfs-schwarzwildproblematik-schutzgebiete-teil-2, S. 128, Tab. 6.14]. Umgebrochen waren rund 4, 37 und 130 m² je ha und Jahr (eigene Rechnung nach ebd., S. 129, Abb. 6.47), also höchstens gut 1 % der Fläche.
 - **Waldrand:** Bergwiesen verlieren Fläche vor allem an einwachsenden Waldrand; Waldrandrücknahme ist Teil der Pflegeplanung [trostorff-2025-pepl-ngp-thueringer-wald, S. 10].
 
 ## Bedeutung für die Simulation
@@ -152,12 +152,12 @@ Thüringer Fördersätze (KULAP 2022) stehen im Recht-Eintrag (`olr-`-Kennzahlen
 - **Ertrag:** Heu 45–55 dt TM/ha (ungedüngt, 1–2 Schnitte), Preis 13,50 €/dt [lfulg-2016-versuch-018-mindestpflege-bergwiesen; ml-nds-2014-kalkulation-biotoppflege-mahd, S. 3]. Status belegt.
 - **Arbeitszeit:** Großtechnik je Arbeitsgang rund 1–4 AKh/ha, Handtechnik auf Bergwiesen rund 50 AKh/ha [bartsch-2008-landschaftspflegedaten-sachsen, Tab. 4]. Status belegt.
 - **Äsungsindex** (Wald-Mittel = 1): Waldwiese/Grasland ≈ 2,0 im Winter (Schätzung aus dem Wild-Eintrag); Sommer höher, Brache im Winter etwas besser als frisch gemähte Wiese (Schätzung, nicht belegt).
-- **Schwarzwild-Wühlschaden:** Wahrscheinlichkeit je Jahr am Waldrand als Spielparameter, Reparaturkosten 50–350 €/ha (Schätzung).
+- **Schwarzwild-Wühlschaden:** Wahrscheinlichkeit je Jahr am Waldrand als Spielparameter, Reparaturkosten 50–350 €/ha (Schätzung). Anhalt für die Häufigkeit: 0,16 / 1,03 / 1,47 Schäden je ha und Jahr in drei Gebieten Baden-Württembergs, meist 10–300 m² je Schaden [wfs-schwarzwildproblematik-schutzgebiete-teil-2, S. 128–129]; der Zusammenhang mit dem Waldabstand ist nicht belegt.
 
 ## Offene Fragen
 
 - Fläche der FFH-LRT 6510 und 6520 in Thüringen nach dem Bericht 2019/2025 und deren Erhaltungszustand je Land (BfN-Länderdaten nicht abrufbar).
 - Thüringer Versuchsdaten zu Mulchen gegen Mahd auf Bergwiesen; der sächsische Versuch ist der nächste Vergleich.
 - Wie viele der 4.645 ha OBK-Bergwiesen werden heute tatsächlich gemäht? Die OBK stammt aus 1996–2013.
-- Belastbare Zahl zur Wildschadenshäufigkeit durch Schwarzwild auf Wiesen am Waldrand in Thüringen.
+- Belastbare Zahl zur Wildschadenshäufigkeit durch Schwarzwild auf Wiesen am Waldrand in Thüringen; Werte gibt es nur aus Baden-Württemberg (siehe oben), ohne Zahlen zu Jahreszeit und Waldabstand der Schäden.
 - Thüringer Pflegekosten (Landschaftspflegeverbände); hier nur Niedersachsen 2014 und Sachsen 2008.

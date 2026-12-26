@@ -2384,5 +2384,44 @@
     "fundstelle": "S. 16",
     "status": "belegt",
     "anmerkung": "„ca. 1/3“; je Platz 74 lebende Lärchen- oder 328 Fichtensamen gesät"
-  }
+  },
+ {
+  "id": "fw-mm-aufarbeitung-altersklassenwald",
+  "groesse": "Leistung motormanuelle Aufarbeitung, Altersklassenwald",
+  "wert": 2.3,
+  "spanne": [1.0, 3.4],
+  "einheit": "Efm/h",
+  "bezugsjahr": 1999,
+  "geltung": "Südschwarzwald, Langholz, 1997–1999",
+  "quelle": "bacher-winterhalter-2004-mechanisierte-holzernte-suedschwarzwald",
+  "fundstelle": "S. 40, Tab. 5.3",
+  "status": "belegt",
+  "anmerkung": "Schätzwerte der Revierleiter; 24 Hiebe; Kosten 8,23 €/Efm ohne Lohnnebenkosten"
+ },
+ {
+  "id": "fw-mm-aufarbeitung-ueberfuehrung",
+  "groesse": "Leistung motormanuelle Aufarbeitung, Überführungswald",
+  "wert": 2.5,
+  "spanne": [1.3, 12.0],
+  "einheit": "Efm/h",
+  "bezugsjahr": 1999,
+  "geltung": "Südschwarzwald, Langholz, 1997–1999",
+  "quelle": "bacher-winterhalter-2004-mechanisierte-holzernte-suedschwarzwald",
+  "fundstelle": "S. 40, Tab. 5.3",
+  "status": "belegt",
+  "anmerkung": "Schätzwerte der Revierleiter; 29 Hiebe; Kosten 9,41 €/Efm ohne Lohnnebenkosten"
+ },
+ {
+  "id": "fw-mm-aufarbeitung-dauerwald",
+  "groesse": "Leistung motormanuelle Aufarbeitung, Dauerwald",
+  "wert": 2.7,
+  "spanne": [2.0, 3.3],
+  "einheit": "Efm/h",
+  "bezugsjahr": 1999,
+  "geltung": "Südschwarzwald, Langholz, 1997–1999",
+  "quelle": "bacher-winterhalter-2004-mechanisierte-holzernte-suedschwarzwald",
+  "fundstelle": "S. 40, Tab. 5.3",
+  "status": "belegt",
+  "anmerkung": "Schätzwerte der Revierleiter; 14 Hiebe; Kosten 6,27 €/Efm ohne Lohnnebenkosten"
+ }
 ]

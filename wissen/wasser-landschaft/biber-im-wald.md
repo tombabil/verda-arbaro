@@ -2,9 +2,9 @@
 titel: Biber im Wald – Bestand in Thüringen, Dämme, Wasserrückhalt, Schäden und Ausgleich
 thema: wasser-landschaft
 status: umstritten
-stand: 2026-12-21
+stand: 2026-12-26
 geltung: Thüringen (Bestand, Schäden); Bayern, Schweiz, Großbritannien (Messwerte); Hessen, Bayern, Brandenburg (Ausgleich und Rechtsprechung)
-quellen: [law-2017-biber-feuchtgebiete-rewilding, stringer-2016-biber-biodiversitaet, tlt-2024-drs-7-9634-biber, tlt-2024-drs-7-9635-biber, tlt-2025-drs-8-2329-richtlinie-biber, dpa-2026-biber-thueringen, lfu-2018-biber-wasserrueckhalt, zahner-1997-biber-bayern-lwf, teschemacher-2020-pronaho, puttock-2017-biber-devon, puttock-2021-biber-multisite, bafu-2025-biber-synthese, orazi-2022-biber-bayerischer-wald, bylt-2024-drs-19-1453-biber, stmuv-2020-richtlinien-bibermanagement, hmlu-2026-biber-billigkeitsrichtlinie, ovg-bb-2017-11-b-17-12, nnz-2025-biber]
+quellen: [law-2017-biber-feuchtgebiete-rewilding, stringer-2016-biber-biodiversitaet, tlt-2024-drs-7-9634-biber, tlt-2024-drs-7-9635-biber, tlt-2025-drs-8-2329-richtlinie-biber, dpa-2026-biber-thueringen, lfu-2018-biber-wasserrueckhalt, zahner-1997-biber-bayern-lwf, teschemacher-2020-pronaho, puttock-2017-biber-devon, puttock-2021-biber-multisite, bafu-2025-biber-synthese, orazi-2022-biber-bayerischer-wald, bylt-2024-drs-19-1453-biber, stmuv-2020-richtlinien-bibermanagement, hmlu-2026-biber-billigkeitsrichtlinie, ovg-bb-2017-11-b-17-12, nnz-2025-biber, macher-2008-baeume-hochwassertoleranz]
 ---
 
 # Biber im Wald
@@ -19,7 +19,7 @@ Der Biber ist nach Thüringen zurückgekehrt und breitet sich schnell aus: Die H
 
 **Was Biber fällen.** Biber bevorzugen Weiden und Pappeln; Fichte wird im Verhältnis zu ihrer Häufigkeit kaum gefällt und weder gefressen noch verbaut [zahner-1997-biber-bayern-lwf, S. 24–25]. In 97 % der Ansiedlungen lag die mittlere Fällentfernung unter 20 m vom Ufer, Einzelfälle bis 200 m [ebenda, S. 26–27]. Zwei Drittel der genutzten Bäume hatten an der Mittleren Isar höchstens 5 cm Durchmesser [ebenda, S. 25]. Eine Biberfamilie braucht etwa 2–3 ha Weichlaubholz, nach anderer Angabe 4,5–5,5 ha je Revier [ebenda, S. 28].
 
-**Überstau.** Ein Bach stieg nach Dammbau in 21 Tagen um 71 cm; in 100 m Abstand vom Damm stieg das Grundwasser um über 50 cm [zahner-1997-biber-bayern-lwf, S. 34–38]. Dauerstau vertragen nur Silber- und Purpurweide bis 30–40 cm Wassertiefe; die Überflutungshöhe bestimmt, wie schnell Bäume absterben [ebenda, S. 38–39]. Eine Zahl in Tagen bis zum Absterben von Fichte oder Buche fand sich nicht.
+**Überstau.** Ein Bach stieg nach Dammbau in 21 Tagen um 71 cm; in 100 m Abstand vom Damm stieg das Grundwasser um über 50 cm [zahner-1997-biber-bayern-lwf, S. 34–38]. Dauerstau vertragen nur Silber- und Purpurweide bis 30–40 cm Wassertiefe; die Überflutungshöhe bestimmt, wie schnell Bäume absterben [ebenda, S. 38–39]. Eine Zahl in Tagen bis zum Absterben von Fichte oder Buche fand sich nicht. Nächster Anhalt ist eine bayerische Befragung zu Hochwasser: Nach mehr als zwei Wochen blieben nur 6 % der Fichten und 17 % der Buchen ohne Schaden [macher-2008-baeume-hochwassertoleranz, S. 28].
 
 **Artenvielfalt.** 16 Schweizer Biberreviere hatten 2,6-mal mehr Arten und 5,9-mal mehr Individuen als Kontrollstrecken; Amphibien kamen in 87,5 % der Reviere vor, aber nur in 25 % der Kontrollen [bafu-2025-biber-synthese, S. 15–20]. Im Nationalpark Bayerischer Wald fanden sich an 10 Biberteichen 196 Arten, die an Fluss- und Waldflächen fehlten; Fledermäuse hatten dort 70 % mehr Arten als im Wald [orazi-2022-biber-bayerischer-wald]. In einem schottischen Gehege (13 ha entwässertes Niedermoor) stieg nach 10–12 Jahren Biberaktivität die Pflanzenartenzahl je Probefläche um 46 % und die Gesamtartenzahl um 148 %; Hauptursache war die Vernässung, der Fraß wirkte zusätzlich [law-2017-biber-feuchtgebiete-rewilding, S. 1021, 1025–1027]. Eine Auswertung von 49 Studien fand 73 % positive, 17 % neutrale und 10 % negative Befunde zur Wirkung auf andere Arten; beim Europäischen Biber waren 14 von 16 Befunden positiv [stringer-2016-biber-biodiversitaet, Tab. 1]. Verlierer können seltene Ufer-Altbestände wie Zitterpappel- oder atlantische Haselwälder sein, vor allem wenn viel Rotwild die Verjüngung zusätzlich verhindert [stringer-2016-biber-biodiversitaet, S. 1, 9]. Im schottischen Versuch Knapdale trieben nach fünf Jahren nur 26 % der benagten Stöcke wieder aus, und über 68 % der Ausschläge bevorzugter Arten waren von Hirschen verbissen [stringer-2016-biber-biodiversitaet, S. 4, referiert]. Unterhalb von Dämmen ist die Wirkung auf Wasserwirbellose nach etwa 100 m stark abgeschwächt, Steinfliegen erholen sich nach rund 250 m [ebd., S. 5, referiert].
 
@@ -74,5 +74,5 @@ Eigene Umrechnung: In Bayern lag der anerkannte Forstschaden 2021 bei etwa 629 �
 ## Offene Fragen
 
 - Thüringer Förderrichtlinie Biber: erlassen oder nicht?
-- Tageswerte bis zum Absterben von Fichte und Buche im Überstau.
+- Tageswerte bis zum Absterben von Fichte und Buche im Überstau; belegt ist nur der Schaden nach mehr als zwei Wochen Hochwasser (siehe oben).
 - Dichte der Biberreviere je km Bach im Thüringer Wald.

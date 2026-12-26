@@ -2,9 +2,9 @@
 titel: Wald und Hochwasser – Abflussbildung, Grenzen bei Extremereignissen und Rolle von Boden, Humus und Totholz
 thema: wasser-landschaft
 status: umstritten
-stand: 2026-12-21
+stand: 2026-12-26
 geltung: Mitteleuropa; Messungen und Modelle aus Bayern, Erzgebirge, Schweiz, Österreich und Böhmerwald. Für Thüringer Mittelgebirgslagen als Größenordnung übertragbar; kein Thüringer Messwert.
-quellen: [lwf-2004-wissen-44-hochwasserschutz, hegg-2006-waldwirkung-hochwasser, markart-2006-bergwald-hydrologie, teschemacher-2018-aufforstung-mangfall, teschemacher-2020-pronaho, salazar-2012-wasserrueckhalt-landschaft, wahren-2007-landnutzung-rueckhalt-erzgebirge, mohr-2023-flut-juli-2021, fao-cifor-2005-forests-floods, beudert-2018-borkenkaefer-abfluss, sramek-2026-kahlschlag-borkenkaefer-hydrologie, jenicek-2017-schnee-waldstruktur, ilek-2015-humusauflage-wasserspeicher]
+quellen: [lwf-2004-wissen-44-hochwasserschutz, hegg-2006-waldwirkung-hochwasser, markart-2006-bergwald-hydrologie, teschemacher-2018-aufforstung-mangfall, teschemacher-2020-pronaho, salazar-2012-wasserrueckhalt-landschaft, wahren-2007-landnutzung-rueckhalt-erzgebirge, mohr-2023-flut-juli-2021, fao-cifor-2005-forests-floods, beudert-2018-borkenkaefer-abfluss, sramek-2026-kahlschlag-borkenkaefer-hydrologie, jenicek-2017-schnee-waldstruktur, ilek-2015-humusauflage-wasserspeicher, schueler-2006-hochwasserentstehung-waldflaechen-fslr]
 ---
 
 # Wald und Hochwasser
@@ -52,6 +52,8 @@ Gegen den ersten Weg hilft der Wald stark, gegen den zweiten nur so weit, wie se
 **Schnee.** Unter Wald schmilzt der Schnee langsamer [lwf-2004-wissen-44-hochwasserschutz, S. 17], im gesunden Fichtenwald um etwa 32 %, im abgestorbenen nur um 7 % [jenicek-2017-schnee-waldstruktur, Abstract]. Für Mittelgebirge mit Schneeschmelzhochwasser im Frühjahr ist das eine eigene Waldwirkung.
 
 **Auwald.** Auwald bremst ablaufendes Hochwasser durch Rauigkeit: Strickler-Beiwert etwa 10 gegen 25 bei Wiese. In einem Beispiel stieg die Überflutungshöhe dadurch von 0,8 auf 1,4 m, das Wasser wird also in der Fläche zurückgehalten [lwf-2004-wissen-44-hochwasserschutz, S. 17].
+
+**Abflussbildende Flächen erkennen.** Ein Verfahren aus Rheinland-Pfalz leitet aus der Forststandortkartierung ab, wo schneller Abfluss entsteht. Es fragt nach undurchlässiger Schicht, Wasserleitfähigkeit des Oberbodens (Grenze 5 cm je Tag), Staunässe und nutzbarem Speicher [schueler-2006-hochwasserentstehung-waldflaechen-fslr, S. 102–104, Abb. 2]. Die Hangneigung stuft das Tempo ab: bis 2° stark verzögert, über 20° schnell, auf empfindlichen Flächen schon ab 5° [ebenda, S. 104]. Verzicht auf Kahlschlag lohnt danach vor allem auf Flächen mit Zwischenabfluss oder geringer Versickerung, weniger bei Tiefensickerung [ebenda, S. 107]. Gemessene Wirkungen nennt der Beitrag nicht.
 
 ### Messungen und Versuche
 
@@ -122,7 +124,7 @@ Gegen den ersten Weg hilft der Wald stark, gegen den zweiten nur so weit, wie se
 - **Bodenschutz ist Hochwasserschutz:** Verdichtung durch Befahrung, Weide und Wege kostet mehr Rückhalt als der Wechsel der Baumart. Der naturnahe geschlossene Bergwald verringerte den Abflussbeiwert nur um 12–13 %, Kahlfläche und Waldweide erhöhten ihn um bis zu 39 % [lwf-2004-wissen-44-hochwasserschutz, Tab. 11]. Zu Rückegassen und Wegen siehe die oben genannten Verfahrenseinträge.
 - **Kalamitätsflächen:** Bei der Räumung zählt, ob der Boden befahren wird. Humus, Reisig und rasche Wiederbewaldung erhalten die Aufnahmefähigkeit.
 - **Erwartungen klar halten:** Waldbau kann häufige Starkregen in kleinen Tälern deutlich abfangen. Gegen Ereignisse wie 2002 oder 2021 hilft er kaum. Für Förderanträge und Gespräche mit Gemeinden ist diese Unterscheidung wichtig.
-- **Wo es am meisten bringt:** Bei Böden mit Stauschicht in 30–50 cm Tiefe [hegg-2006-waldwirkung-hochwasser, S. 30–31]. In Thüringen trifft das zum Beispiel auf Pseudogleye und Lösslehmdecken zu (Übertragung, nicht gemessen).
+- **Wo es am meisten bringt:** Bei Böden mit Stauschicht in 30–50 cm Tiefe [hegg-2006-waldwirkung-hochwasser, S. 30–31]. Mit der Standortkarte lassen sich solche Flächen vorab aussuchen [schueler-2006-hochwasserentstehung-waldflaechen-fslr, S. 102–104]. In Thüringen trifft das zum Beispiel auf Pseudogleye und Lösslehmdecken zu (Übertragung, nicht gemessen).
 
 ## Bedeutung für die Simulation
 

@@ -6986,5 +6986,17 @@
     "fundstelle": "Tabelle tree, damage_peel_new/_old, Inventuren 2002, 2012, 2022; eigene Auswertung",
     "status": "schaetzung",
     "anmerkung": "Eigene Auswertung, geschichtet nach Land, Inventur und BHD-Klasse; alte und frische Schäle zusammen; nur frische Schäle 0,06 (0,00–0,20), 4 Bäume"
+  },
+  {
+    "id": "fw-schaele-wertverlust-fichte-altbestand",
+    "groesse": "Minderwert stark geschälter Fichtenbestände gegenüber ungeschälten",
+    "spanne": [21, 26],
+    "einheit": "% des Bestandeswerts",
+    "bezugsjahr": 2000,
+    "geltung": "Tschechien, Hrubý Jeseník, Alter 100–120 Jahre, Schälgrad 60–100 %",
+    "quelle": "simon-2001-schaele-oekonomie-jesenik",
+    "fundstelle": "S. 407, Tab. 2",
+    "status": "belegt",
+    "anmerkung": "Eigene Rechnung; enthält 16–20 % geringeren Vorrat; Erlös je Festmeter nur rund 6 % niedriger, Sortenanteile aus regionalen Mittelwerten"
   }
 ]

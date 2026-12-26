@@ -365,5 +365,42 @@
     "fundstelle": "S. 154; eigene Rechnung: 0,54 / (1 − 0,54)",
     "status": "schaetzung",
     "anmerkung": "Setzt voraus, dass sich die 54 % auf den Sommerbestand beziehen. Wächst der Bestand, ist der Zuwachs höher."
+  },
+  {
+    "id": "fw-luchs-dichte-harz",
+    "groesse": "Dichte selbständiger Luchse im Harz",
+    "wert": 2.5,
+    "spanne": [2.1, 2.9],
+    "einheit": "Tiere/100 km²",
+    "bezugsjahr": 2021,
+    "geltung": "Harz",
+    "quelle": "anders-middelhoff-2021-harz-lynx-population",
+    "fundstelle": "S. 27",
+    "status": "belegt",
+    "anmerkung": "Fotofallen; daraus rund 55 Tiere"
+  },
+  {
+    "id": "fw-luchs-weibchen-reproduktion-entfernung",
+    "groesse": "Größte Entfernung reproduzierender Luchsweibchen vom Auswilderungsort",
+    "wert": 100,
+    "einheit": "km",
+    "bezugsjahr": 2021,
+    "geltung": "Harz und Umland",
+    "quelle": "anders-middelhoff-2021-harz-lynx-population",
+    "fundstelle": "S. 24, 27",
+    "status": "belegt",
+    "anmerkung": "Rundwert; ein Weibchen ohne Junge 143 km, Männchen bis 309 km"
+  },
+  {
+    "id": "fw-luchs-ausbreitung-zellen",
+    "groesse": "Zuwachs besetzter Rasterzellen (10 × 10 km) nach der Auswilderung",
+    "wert": 7.4,
+    "einheit": "Zellen/Jahr",
+    "bezugsjahr": 2019,
+    "geltung": "Harz und Umland, 2010/11 bis 2018/19",
+    "quelle": "anders-middelhoff-2021-harz-lynx-population",
+    "fundstelle": "S. 26",
+    "status": "belegt",
+    "anmerkung": "25 auf 84 Zellen"
   }
 ]

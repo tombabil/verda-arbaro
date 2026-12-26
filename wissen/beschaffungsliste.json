@@ -1531,30 +1531,6 @@
     "anmerkung": "Bisher als Eberswalder Dissertation geführt; laut DNB Diss. A der Akademie der Landwirtschaftswissenschaften der DDR, Berlin 1986."
   },
   {
-    "id": "dobbertin-2002-sturmschaeden-vivian-lothar",
-    "abschnitt": "stoerungen",
-    "vorrang": false,
-    "autoren": [
-      "Dobbertin, Matthias"
-    ],
-    "jahr": 2002,
-    "titel": "Influence of stand structure and site factors on wind damage comparing the storms Vivian and Lothar",
-    "typ": "zeitschriftenartikel",
-    "zeitschrift": "Forest Snow and Landscape Research",
-    "band": "77",
-    "heft": "1/2",
-    "seiten": "187–205",
-    "sprache": "en",
-    "hindernis": "frei-von-hand",
-    "hindernis_detail": "Frei im Repositorium DORA der WSL, automatisch abrufbar.",
-    "wofuer": "Einfluss von Exposition und Standort auf Sturm- und Schneebruchschäden",
-    "suchhilfe": "\"Influence of stand structure and site factors on wind damage comparing the storms Vivian and Lothar\" Dobbertin 2002",
-    "nachweis": "verifiziert",
-    "nachweis_quelle": "Titelseite des PDF und OpenAlex https://api.openalex.org/works/W2113283903",
-    "anmerkung": "Bisherige Angabe „Schneebruch und Exposition“ unsicher: ein Dobbertin-Artikel von 2002 zu Schnee wurde nicht gefunden; aufgenommen ist der Sturmschadensartikel (Standort, Exposition). Heftangabe 1/2 nach Zitat, nicht an der Quelle bestätigt.",
-    "url_frei": "https://www.dora.lib4ri.ch/wsl/dload/wsl:15306/PDF/view"
-  },
-  {
     "id": "kautz-2013-sun-effect",
     "abschnitt": "stoerungen",
     "vorrang": false,
@@ -2102,31 +2078,6 @@
     "nachweis": "verifiziert",
     "nachweis_quelle": "DNB https://d-nb.info/482071273",
     "anmerkung": "II, 146 S.; Hochschulschrift Göttingen laut Erscheinungsvermerk (Dissertationsvermerk nicht geprüft)."
-  },
-  {
-    "id": "simon-2001-schaele-oekonomie-jesenik",
-    "abschnitt": "wild-jagd",
-    "vorrang": false,
-    "autoren": [
-      "Simon, J.",
-      "Kolář, C."
-    ],
-    "jahr": 2001,
-    "titel": "Economic evaluation of bark stripping by red deer on the basis of analysis on a time growth series of spruce stands in the Hrubý Jeseník Mts.",
-    "typ": "zeitschriftenartikel",
-    "zeitschrift": "Journal of Forest Science",
-    "band": "47",
-    "seiten": "402–409",
-    "sprache": "cs",
-    "hindernis": "frei-von-hand",
-    "hindernis_detail": "Im frei abrufbaren Gesamtheft 9/2001 der Zeitschrift.",
-    "wofuer": "Wertverlust (Erlösminderung) geschälter Fichtenbestände",
-    "suchhilfe": "Simon Kolář 2001 \"bark stripping by red deer\" \"Hrubý Jeseník\" Journal of Forest Science 47",
-    "nachweis": "verifiziert",
-    "nachweis_quelle": "Gesamtheft Journal of Forest Science 47 (9), Beitrag S. 402–409 gesehen",
-    "anmerkung": "Vornamen nicht ermittelt; Titel und Zusammenfassung englisch, Sprache des Haupttexts nicht geprüft.",
-    "url_frei": "https://jfs.agriculturejournals.cz/contents/jfs/2001/09.pdf",
-    "heft": "9"
   },
   {
     "id": "sodeikat-2003-fluchtbewegungen-wildschwein",
@@ -5977,29 +5928,6 @@
     "anmerkung": "Titel erschlossen; der genaue Titel des Berichts ist unbekannt. Das Video nennt zusätzlich das IZW als Partner."
   },
   {
-    "id": "anders-middelhoff-2021-harz-lynx-population",
-    "abschnitt": "wildarten",
-    "vorrang": false,
-    "autoren": [
-      "Anders, Ole",
-      "Middelhoff, Tomma Lilli"
-    ],
-    "jahr": 2021,
-    "titel": "The development of the Harz lynx population",
-    "typ": "zeitschriftenartikel",
-    "zeitschrift": "CATnews",
-    "heft": "Special Issue 14",
-    "seiten": "24–28",
-    "sprache": "en",
-    "hindernis": "frei-von-hand",
-    "wofuer": "Primärquelle der 100-km-Grenze für reproduzierende Weibchen und der Abwanderungsdistanzen (FC-X10); Entwicklung der Harzer Population",
-    "suchhilfe": "\"The development of the Harz lynx population\" Anders Middelhoff CATnews Special Issue 14 2021",
-    "nachweis": "verifiziert",
-    "nachweis_quelle": "Sonderheft CATnews SI 14 (2021), Beitrag S. 24–28 im Heft gesehen",
-    "url_frei": "https://www.catsg.org/_files/ugd/7a07e2_2ef66269a9fc49f7929ad2473f6a1088.pdf",
-    "hindernis_detail": "Im frei abrufbaren Sonderheft 14 der CATnews."
-  },
-  {
     "id": "bfn-2021-luchs-kommentierte-vorkommenskarte",
     "abschnitt": "wildarten",
     "vorrang": false,
@@ -6672,29 +6600,6 @@
     "suchhilfe": "Butzen 2014 Hortonian overland flow rainfall experiments low mountain range",
     "nachweis": "verifiziert",
     "nachweis_quelle": "Crossref https://api.crossref.org/works/10.1016/j.catena.2013.07.008; OpenAlex W2087032881 (closed)"
-  },
-  {
-    "id": "schueler-2006-hochwasserentstehung-waldflaechen-fslr",
-    "abschnitt": "boden-wasser",
-    "vorrang": false,
-    "autoren": [
-      "Schüler, Gebhard"
-    ],
-    "jahr": 2006,
-    "titel": "Identification of flood-generating forest areas and forestry measures for water retention",
-    "typ": "zeitschriftenartikel",
-    "zeitschrift": "Forest Snow and Landscape Research",
-    "band": "80",
-    "heft": "1",
-    "seiten": "99–114",
-    "sprache": "en",
-    "hindernis": "frei-von-hand",
-    "hindernis_detail": "Frei im Repositorium DORA der WSL, automatisch abrufbar.",
-    "wofuer": "Methode, abflussbildende Waldflächen zu erkennen und Maßnahmen zu verorten (Pfälzerwald); Hintergrund der rheinland-pfälzischen Praxis.",
-    "suchhilfe": "Schüler 2006 flood-generating forest areas Forest Snow Landscape Research 80",
-    "nachweis": "verifiziert",
-    "nachweis_quelle": "Titelseite des PDF und OpenAlex https://api.openalex.org/works/W2183676972",
-    "url_frei": "https://www.dora.lib4ri.ch/wsl/dload/wsl:15461/PDF/view"
   },
   {
     "id": "dwa-2016-a-904-1-laendlicher-wegebau",
@@ -9070,7 +8975,7 @@
     "typ": "bericht",
     "sprache": "en",
     "hindernis": "frei-von-hand",
-    "hindernis_detail": "Frei als Webseite; am 25.12.2026 ohne Sperre abrufbar.",
+    "hindernis_detail": "Frei als Webseite; am 25.12.2026 abrufbar, am 26.12.2026 automatischer Abruf mit Cloudflare-Prüfung abgewiesen (HTTP 403). Nur von Hand im Browser.",
     "wofuer": "Aktueller amtlicher Vergleich britischer Rotwild-Zählverfahren (Boden-, Hubschrauber-, Wärmebildzählung) mit Kosten und Präzision.",
     "suchhilfe": "\"Research Report 1410\" \"Assessment of deer survey methods\" NatureScot",
     "nachweis": "teilweise",
@@ -17269,24 +17174,6 @@
     "anmerkung": "Titel aus dem Dateinamen; Herausgeber angenommen."
   },
   {
-    "id": "pflege-schoenau-geschaeftsbericht-aktuell",
-    "abschnitt": "recht-betrieb",
-    "vorrang": true,
-    "jahr": 2026,
-    "titel": "Jahresbericht 2025",
-    "typ": "bericht",
-    "sprache": "de",
-    "hindernis": "frei-von-hand",
-    "hindernis_detail": "Frei auf der Seite der Stiftung; dort auch die Berichte ab 2011 (https://stiftungschoenau.de/service/service-jahresberichte/).",
-    "wofuer": "Aktuelle Zahlen zu Personal, Holzerlös und Schäden im kirchlichen Stiftungswald; bisher nur Stand 2014.",
-    "suchhilfe": "Stiftung Schönau Jahresbericht 2025 Forst",
-    "nachweis": "verifiziert",
-    "nachweis_quelle": "Titelseite und Inhaltsverzeichnis des PDF",
-    "anmerkung": "Erscheinungsjahr nach Dateipfad (September 2026).",
-    "url_frei": "https://stiftungschoenau.de/app/uploads/2026/09/Stiftung-Schoenau_Jahresbericht-2025_26-08_rz_Web_Boegen.pdf",
-    "koerperschaft": "Evangelische Stiftung Pflege Schönau"
-  },
-  {
     "id": "leder-2017-verjuengungspotenzial-windwurf",
     "abschnitt": "waldbau",
     "vorrang": true,
@@ -18999,7 +18886,7 @@
     "url_verlag": "https://doi.org/10.1007/s13595-021-01071-2",
     "sprache": "en",
     "hindernis": "frei-von-hand",
-    "hindernis_detail": "Frei bei HAL; laut OpenAlex eingereichte Fassung (Preprint).",
+    "hindernis_detail": "Frei bei HAL; laut OpenAlex eingereichte Fassung (Preprint). Die robots.txt des Servers schließt KI-Abrufdienste aus (Stand 26.12.2026); nur von Hand herunterladen.",
     "wofuer": "begutachtete Wirtschaftlichkeit des Mittelwalds statt Vortragsfolien von 2006",
     "suchhilfe": "Bessaad 2021 coppice-with-standards land expectation value",
     "nachweis": "verifiziert",
@@ -19065,29 +18952,6 @@
       "Stier, N."
     ],
     "jahr": 2006
-  },
-  {
-    "id": "bacher-winterhalter-2004-mechanisierte-holzernte-suedschwarzwald",
-    "abschnitt": "recht-betrieb",
-    "vorrang": false,
-    "titel": "Optimierungsmöglichkeiten und Restriktionen eines mechanisierten Holzerntesystems bei der Umsetzung moderner Waldbaukonzepte am Beispiel des Südschwarzwaldes",
-    "typ": "dissertation",
-    "sprache": "de",
-    "hindernis": "frei-von-hand",
-    "hindernis_detail": "Frei im Archiv der Deutschen Nationalbibliothek (228 PDF-Seiten).",
-    "wofuer": "Leistung und Kosten motormanueller Ernte aus 86 Hieben, möglichst nach Baumart und Stückmasse",
-    "suchhilfe": "Bacher-Winterhalter 2004 Dissertation Freiburg Holzerntesystem Südschwarzwald",
-    "nachweis": "verifiziert",
-    "nachweis_quelle": "DNB https://d-nb.info/97696872X",
-    "anmerkung": "Dissertation, mündliche Prüfung 12.11.2004; online 2005.",
-    "autoren": [
-      "Bacher-Winterhalter, Manuela"
-    ],
-    "jahr": 2004,
-    "url_frei": "https://d-nb.info/97696872X/34",
-    "hochschule": "Albert-Ludwigs-Universität Freiburg im Breisgau",
-    "urn": "urn:nbn:de:bsz:25-opus-20999",
-    "dnb_idn": "97696872X"
   },
   {
     "id": "thueringen-estdv-68-anerkennungsstelle",
@@ -19572,7 +19436,7 @@
     "nachweis": "verifiziert",
     "nachweis_quelle": "Crossref https://api.crossref.org/works/10.4267/2042/26354 und Deckblatt bei HAL",
     "url_frei": "https://hal.science/hal-03443809/document",
-    "hindernis_detail": "Frei bei HAL.",
+    "hindernis_detail": "Frei bei HAL. Die robots.txt des Servers schließt KI-Abrufdienste aus (Stand 26.12.2026); nur von Hand herunterladen.",
     "band": "44",
     "doi": "10.4267/2042/26354"
   },
@@ -20058,34 +19922,6 @@
     "nachweis_quelle": "Crossref https://api.crossref.org/works/10.1071/wf07032"
   },
   {
-    "id": "schuetz-2006-sturmanfaelligkeit-lothar",
-    "abschnitt": "boden-wasser",
-    "vorrang": false,
-    "autoren": [
-      "Schütz, Jean-Philippe",
-      "Götz, Michael",
-      "Schmid, Willi",
-      "Mandallaz, Daniel"
-    ],
-    "jahr": 2006,
-    "titel": "Vulnerability of spruce (Picea abies) and beech (Fagus sylvatica) forest stands to storms and consequences for silviculture",
-    "typ": "zeitschriftenartikel",
-    "zeitschrift": "European Journal of Forest Research",
-    "band": "125",
-    "heft": "3",
-    "seiten": "291–302",
-    "doi": "10.1007/s10342-006-0111-0",
-    "issn": "1612-4669",
-    "sprache": "en",
-    "hindernis": "frei-von-hand",
-    "hindernis_detail": "Verlagsfassung frei in der ETH Research Collection (DOI 10.3929/ethz-b-000412899).",
-    "wofuer": "Einfluss der Entfernung zum Waldrand auf Sturmschäden nach Lothar; bisher nur sekundär belegt.",
-    "suchhilfe": "Titel und „Mandallaz“; nach „forest edge“ suchen",
-    "nachweis": "verifiziert",
-    "nachweis_quelle": "Crossref https://api.crossref.org/works/10.1007/s10342-006-0111-0",
-    "url_frei": "https://www.research-collection.ethz.ch/bitstreams/8c6f2e1a-37d9-41d5-89e0-44c8a8045d17/download"
-  },
-  {
     "id": "nw-fva-waldmoore-hessen-abschlussbericht",
     "abschnitt": "boden-wasser",
     "vorrang": true,
@@ -20156,28 +19992,6 @@
     "nachweis_quelle": "Zitierangabe des PDF 2019_02_111au.pdf bei agro.icm.edu.pl, nur im Suchauszug gesehen"
   },
   {
-    "id": "macher-2008-baeume-hochwassertoleranz",
-    "abschnitt": "boden-wasser",
-    "vorrang": false,
-    "autoren": [
-      "Macher, Christian"
-    ],
-    "jahr": 2008,
-    "titel": "Wenn Bäumen das Wasser bis zum Hals steht",
-    "typ": "zeitschriftenartikel",
-    "sprache": "de",
-    "zeitschrift": "LWF aktuell",
-    "heft": "66",
-    "hindernis": "frei-von-hand",
-    "hindernis_detail": "Im frei abrufbaren Gesamtheft LWF aktuell 66, Beitrag ab S. 26.",
-    "wofuer": "Umfrage unter bayerischen Forstleuten zur Dauer, die Buche und Fichte Überflutung aushalten.",
-    "suchhilfe": "LWF aktuell 66 (2008)",
-    "nachweis": "verifiziert",
-    "url_frei": "https://lfl.bayern.de/mam/cms04/service/dateien/a66_wasser_web.pdf",
-    "issn": "1435-4098",
-    "nachweis_quelle": "Heft LWF aktuell 66 (5/2008), Beitrag im Heft gesehen"
-  },
-  {
     "id": "bernardo-2011-signalkrebs-portugal",
     "abschnitt": "arten-naturschutz",
     "vorrang": false,
@@ -20198,25 +20012,6 @@
     "nachweis": "teilweise",
     "nachweis_quelle": "Suchtreffer des Repositoriums rdpc.uevora.pt",
     "anmerkung": "Autorenliste und Titel aus Suchtreffer und Literaturkenntnis, vor Gebrauch am Original prüfen."
-  },
-  {
-    "id": "wfs-schwarzwildproblematik-schutzgebiete-teil-2",
-    "abschnitt": "wild-jagd",
-    "vorrang": false,
-    "autoren": [
-      "Biosphärengebiet Schwäbische Alb"
-    ],
-    "jahr": 2020,
-    "titel": "Schwarzwildproblematik im Umfeld von Schutzgebieten, Forschungsbericht 2020, weitere Teile (Ergebnisse, Kapitel 6.5 Grünlandschäden)",
-    "typ": "bericht",
-    "sprache": "de",
-    "hindernis": "frei-von-hand",
-    "hindernis_detail": "Teil 2 (ab Kapitel 6 Ergebnisse, 68 PDF-Seiten) frei abrufbar. Es fehlte bisher der Ergebnisteil; gelesen ist nur Teil 1.",
-    "wofuer": "Wühlschäden auf Grünland am Waldrand: Fläche, Jahreszeit, Entfernung zum Wald.",
-    "suchhilfe": "Forschungsbericht Schwarzwildproblematik 2020 Biosphärengebiet Schwäbische Alb Teil 2",
-    "nachweis": "verifiziert",
-    "nachweis_quelle": "PDF von Teil 2 gesehen (Kapitel 6 Ergebnisse)",
-    "url_frei": "https://www.biosphaerengebiet-alb.de/fileadmin/projekte/Naturschutz_Schwarzwild/Forschungsbericht_Schwarzwildproblematik_2020_Teil_2.pdf"
   },
   {
     "id": "vebforstprojektierung-1974-sea-74",

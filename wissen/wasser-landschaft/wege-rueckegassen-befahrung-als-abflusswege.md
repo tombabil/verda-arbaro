@@ -2,9 +2,9 @@
 titel: Wege, Rückegassen und Befahrung als Abflusswege – Infiltration, Anschluss an das Gewässernetz, Erosion und Erholung
 thema: wasser-landschaft
 status: umstritten
-stand: 2026-12-21
+stand: 2026-12-26
 geltung: Mitteleuropäische Mittelgebirge (Eifel, Hunsrück, Pfälzerwald, Schwarzwald, Erzgebirge) für Messungen und Modelle; Nordamerika und Großbritannien für Anschluss an das Gewässernetz und Nebenwirkungen; Übertragung auf Thüringen nicht geprüft
-quellen: [zemke-2015-diss-wege-abfluss-erosion, mueller-2024-fawf-pfaelzerwald-wasserhaushalt, puhlmann-2023-waldboeden-wasserhaushalt, wemple-1996-wegenetz-gewaessernetz, wemple-2001-forstwege-geomorphologie, kastridis-2020-forstwege-hydrologie, seibert-auerswald-2020-hochwasserminderung, koenig-2016-wasserrueckhalt-waldeinzugsgebiete, kreiter-2007-diss-dezentrale-retention, dadson-2017-nfm-evidenz, burgess-gamble-2018-wwnp-evidenzverzeichnis, nazari-2021-metaanalyse-bodenverdichtung, lwf-2004-wissen-44-hochwasserschutz, lwf-2017-merkblatt-38-feinerschliessung, lwf-2019-merkblatt-41-forstwege, helbig-2022-pflege-holzabfuhrwege, runkel-2025-dauerwald-wasserfreundlich]
+quellen: [zemke-2015-diss-wege-abfluss-erosion, mueller-2024-fawf-pfaelzerwald-wasserhaushalt, puhlmann-2023-waldboeden-wasserhaushalt, wemple-1996-wegenetz-gewaessernetz, wemple-2001-forstwege-geomorphologie, kastridis-2020-forstwege-hydrologie, seibert-auerswald-2020-hochwasserminderung, koenig-2016-wasserrueckhalt-waldeinzugsgebiete, kreiter-2007-diss-dezentrale-retention, dadson-2017-nfm-evidenz, burgess-gamble-2018-wwnp-evidenzverzeichnis, nazari-2021-metaanalyse-bodenverdichtung, lwf-2004-wissen-44-hochwasserschutz, lwf-2017-merkblatt-38-feinerschliessung, lwf-2019-merkblatt-41-forstwege, helbig-2022-pflege-holzabfuhrwege, runkel-2025-dauerwald-wasserfreundlich, schueler-2006-hochwasserentstehung-waldflaechen-fslr]
 ---
 
 # Wege, Rückegassen und Befahrung als Abflusswege
@@ -21,6 +21,8 @@ Waldboden lässt Starkregen fast vollständig versickern, Wege und Fahrspuren ni
 3. *Anschluss an das Gewässernetz.* Seitengräben sammeln das Wasser, Durchlässe geben es gebündelt ab. Mündet der Auslauf in einen Bach oder entsteht unterhalb eine Rinne, wirkt der Weg wie ein zusätzlicher Bach. In zwei Gebieten in Oregon (62 und 119 km²) mündeten 35 % der 436 kartierten Durchlässe direkt in ein Gewässer, unter 23 % hatten sich Rinnen gebildet [wemple-1996-wegenetz-gewaessernetz, S. 1195].
 
 **Rinnen und Rutschungen.** Unterhalb von Durchlässen entstehen Rinnen vor allem an steilen Hängen; Länge und Gefälle des entwässerten Wegabschnitts allein sagten das in Oregon nicht voraus [wemple-1996-wegenetz-gewaessernetz, S. 1202–1204]. Bei einem Extremhochwasser verstopften Durchlässe, umgelenktes Wasser löste Rinnen und Rutschungen der talseitigen Böschung aus; fast die Hälfte der kartierten Schäden hing so zusammen [wemple-2001-forstwege-geomorphologie, S. 197, 199]. Das LWF-Merkblatt verlangt deshalb, Wegewasser möglichst breit über ungestörten Waldboden zu verteilen [lwf-2019-merkblatt-41-forstwege, Entwässerung].
+
+**Wege einstufen.** Das rheinland-pfälzische Verfahren bewertet Wege mit einem eigenen Entscheidungsbaum. Leitet ein Weg sein Wasser breitflächig in den Bestand, gilt er wie seine Umgebung; sonst zählt er als schnelle Abflussfläche [schueler-2006-hochwasserentstehung-waldflaechen-fslr, S. 104–106, Abb. 4]. Empfohlen werden dort 160–600 m Wegeabstand, also 16,7–62,5 m/ha [ebenda, S. 108]. 50 m/ha liefern deutlich mehr Abfluss als 20 m/ha (Sekundärzitat Bott 2002) [ebenda, S. 108].
 
 **Grabennetz.** Im Soonwald (Hunsrück) kommen auf etwa 192 km Entwässerungsgräben noch etwa 103 km Wegseitengräben; die Grabendichte beträgt im Mittel 107 lfm/ha, auf staunassen Flächen 135 lfm/ha. Zum Vergleich: die ganzjährig befahrbaren Wege in Thüringen haben 23,8 lfm/ha (siehe Verfahren Wegebau). Auf einem Modellhang flossen dort zum Teil über 50 % des Jahresniederschlags ab [koenig-2016-wasserrueckhalt-waldeinzugsgebiete, Folien 21–24].
 

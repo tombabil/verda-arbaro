@@ -3236,5 +3236,65 @@
     "fundstelle": "Ergebnisse",
     "status": "belegt",
     "anmerkung": "keine Obergrenze; Beobachtung bis sechs Wochen danach"
+  },
+  {
+    "id": "fw-hochwasser-2wochen-fichte-schadfrei",
+    "groesse": "Fichten ohne Schaden nach mehr als zwei Wochen Überflutung",
+    "wert": 6,
+    "einheit": "%",
+    "bezugsjahr": 2008,
+    "geltung": "Bayern, Befragung von Waldbesitzern",
+    "quelle": "macher-2008-baeume-hochwassertoleranz",
+    "fundstelle": "S. 28",
+    "status": "belegt",
+    "anmerkung": "Einschätzungen, keine Messung"
+  },
+  {
+    "id": "fw-hochwasser-2wochen-buche-schadfrei",
+    "groesse": "Buchen ohne Schaden nach mehr als zwei Wochen Überflutung",
+    "wert": 17,
+    "einheit": "%",
+    "bezugsjahr": 2008,
+    "geltung": "Bayern, Befragung von Waldbesitzern",
+    "quelle": "macher-2008-baeume-hochwassertoleranz",
+    "fundstelle": "S. 28",
+    "status": "belegt",
+    "anmerkung": "Einschätzungen, keine Messung"
+  },
+  {
+    "id": "fw-hochwasser-ausfall-fichte",
+    "groesse": "Ausgefallene Fichten nach Hochwasser, alle Dauern",
+    "wert": 31,
+    "einheit": "%",
+    "bezugsjahr": 2008,
+    "geltung": "Bayern, Befragung von Waldbesitzern",
+    "quelle": "macher-2008-baeume-hochwassertoleranz",
+    "fundstelle": "S. 27, Tab. 2",
+    "status": "belegt",
+    "anmerkung": "Dazu 44 % mit Vitalitätsverlust"
+  },
+  {
+    "id": "fw-hochwasser-ausfall-buche",
+    "groesse": "Ausgefallene Buchen nach Hochwasser, alle Dauern",
+    "wert": 20,
+    "einheit": "%",
+    "bezugsjahr": 2008,
+    "geltung": "Bayern, Befragung von Waldbesitzern",
+    "quelle": "macher-2008-baeume-hochwassertoleranz",
+    "fundstelle": "S. 27, Tab. 2",
+    "status": "belegt",
+    "anmerkung": "Dazu 35 % mit Vitalitätsverlust"
+  },
+  {
+    "id": "fw-wegedichte-empfehlung-rlp",
+    "groesse": "Empfohlene Wegedichte im Wald",
+    "spanne": [16.7, 62.5],
+    "einheit": "m/ha",
+    "bezugsjahr": 2006,
+    "geltung": "Rheinland-Pfalz",
+    "quelle": "schueler-2006-hochwasserentstehung-waldflaechen-fslr",
+    "fundstelle": "S. 108",
+    "status": "belegt",
+    "anmerkung": "Entspricht 160–600 m Wegeabstand"
   }
 ]

@@ -1002,5 +1002,53 @@
   "fundstelle": "eigene Auswertung der Stundenwerte (werkzeuge/kalibrierung/dwd_sturmwind.py)",
   "status": "belegt",
   "anmerkung": "Gewichtet mit v². Spanne = kleinster und größter Stationswert; Standardfehler des Mittels 7 Grad. Leinefelde uneinheitlich (Bündelung 0,51)."
+ },
+ {
+  "id": "fw-sturm-vernaessung-schadanteil",
+  "groesse": "Flächen mit Sturmschaden bei Vernässung",
+  "wert": 25,
+  "einheit": "% der Flächen",
+  "bezugsjahr": 2002,
+  "geltung": "Schweiz, Inventurflächen",
+  "quelle": "dobbertin-2002-sturmschaeden-vivian-lothar",
+  "fundstelle": "S. 197, Abb. 4",
+  "status": "belegt",
+  "anmerkung": "Eigene Rechnung: 34 von 138; ohne Vernässung 34 von 271 (13 %)"
+ },
+ {
+  "id": "fw-sturm-westhang-flach-zu-sehr-steil",
+  "groesse": "Sturmschaden flacher (unter 20 %) gegenüber sehr steilen (über 50 %) Westhängen",
+  "wert": 6,
+  "einheit": "Faktor",
+  "bezugsjahr": 1999,
+  "geltung": "Schweizer Mittelland, reine Untersuchungsbestände, Orkan Lothar",
+  "quelle": "schuetz-2006-sturmanfaelligkeit-lothar",
+  "fundstelle": "S. 300; Abb. 11, S. 299",
+  "status": "belegt",
+  "anmerkung": "Aus Luftbildern, ohne Baumart und Struktur; Neigung 20–49 % Faktor 3"
+ },
+ {
+  "id": "fw-sturm-laubbeimischung-fichte",
+  "groesse": "Schadindex reiner Fichtenbestände gegenüber Fichte mit 10–20 % Laubholz",
+  "wert": 3.4,
+  "einheit": "Faktor",
+  "bezugsjahr": 1999,
+  "geltung": "Schweizer Mittelland, reine Untersuchungsbestände, Orkan Lothar",
+  "quelle": "schuetz-2006-sturmanfaelligkeit-lothar",
+  "fundstelle": "S. 297; Abb. 10, S. 298",
+  "status": "umstritten",
+  "anmerkung": "Inventurdaten aus Thüringen und Nachbarländern zeigen keinen Unterschied"
+ },
+ {
+  "id": "fw-sturm-luecken-fichte",
+  "groesse": "Reine Fichtenbestände mit Sturmlücken ab 0,2 ha",
+  "wert": 35.3,
+  "einheit": "% der Bestände",
+  "bezugsjahr": 1999,
+  "geltung": "Schweizer Mittelland, reine Untersuchungsbestände, Orkan Lothar",
+  "quelle": "schuetz-2006-sturmanfaelligkeit-lothar",
+  "fundstelle": "S. 296",
+  "status": "belegt",
+  "anmerkung": "Buche 11,2 %"
  }
 ]

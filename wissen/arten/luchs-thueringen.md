@@ -2,9 +2,9 @@
 titel: Luchs in Thüringen – Bestand und Wiederansiedlungsprojekt „Luchs Thüringen“
 thema: arten
 status: umstritten
-stand: 2026-12-23
+stand: 2026-12-26
 geltung: Thüringen
-quellen: [andren-2006-luchs-ueberleben-skandinavien, forsa-2021-akzeptanz-luchs-thueringen, tlt-2022-drs-7-6103-luchs, tlt-2024-drs-7-9668-luchs, tmuen-2024-lage-der-natur-thueringen, wwf-2026-luchse-thueringen, bund-th-2026-pm-luchsweibchen, thueringenforst-2023-geschaeftsbericht-2022, thueringenforst-2024-geschaeftsbericht-2023, bonnot-2020-fear-of-the-dark, oaz-2026-luchsin-nachwuchs-thueringer-wald, dbbw-2025-luchs-monitoring-2024-25, nabu-th-2026-pm-luchsbestand, nabu-th-2026-pm-luchs-wolf-januar]
+quellen: [andren-2006-luchs-ueberleben-skandinavien, forsa-2021-akzeptanz-luchs-thueringen, tlt-2022-drs-7-6103-luchs, tlt-2024-drs-7-9668-luchs, tmuen-2024-lage-der-natur-thueringen, wwf-2026-luchse-thueringen, bund-th-2026-pm-luchsweibchen, thueringenforst-2023-geschaeftsbericht-2022, thueringenforst-2024-geschaeftsbericht-2023, bonnot-2020-fear-of-the-dark, oaz-2026-luchsin-nachwuchs-thueringer-wald, dbbw-2025-luchs-monitoring-2024-25, nabu-th-2026-pm-luchsbestand, nabu-th-2026-pm-luchs-wolf-januar, anders-middelhoff-2021-harz-lynx-population]
 ---
 
 # Luchs in Thüringen
@@ -14,6 +14,8 @@ Zum Thema Wolf und zum Zusammenspiel der großen Beutegreifer mit der Jagd siehe
 ## Kurzfassung
 
 Vor dem Projekt lebten in Thüringen nur wenige Luchse. Im Monitoringjahr 2020/21 waren es acht territoriale Tiere im Südharz und im Eichsfeld. Dazu kam eine einzelne Luchsin weiter östlich [tlt-2022-drs-7-6103-luchs, S. 1]. Das Projekt „Luchs Thüringen“ soll von 2024 bis 2027 bis zu 20 Luchse im Thüringer Wald freilassen. Ziel ist ein Bindeglied zwischen Harz und Bayerischem Wald [tlt-2024-drs-7-9668-luchs, S. 2; tmuen-2024-lage-der-natur-thueringen, S. 61]. Bis August 2026 wurden neun Luchse ausgewildert. Der erste nachgewiesene Nachwuchs einer ausgewilderten Luchsin wurde im Mai 2026 bekannt: Das Jungtier kam vermutlich im Frühjahr 2025 zur Welt, im ersten Jahr nach der Freilassung vom August 2024 [oaz-2026-luchsin-nachwuchs-thueringer-wald]. Im Oktober 2026 meldeten die Träger ein Weibchen mit Jungtier als ersten Nachwuchs zweier Projekttiere [wwf-2026-luchse-thueringen; bund-th-2026-pm-luchsweibchen]. Es ist die einzige aktive Wiederansiedlung einer großen Säugetierart in Thüringen. Sie ist das deutlichste Beispiel für Rewilding im engeren Sinn.
+
+**Vergleich Harz.** Nach 24 freigelassenen Luchsen (2000–2006) wuchs das besetzte Gebiet von 25 Rasterzellen zu 100 km² (2010/11) auf 84 (2018/19). Im Harz leben im Mittel 2,5 selbständige Luchse je 100 km², zusammen rund 55. Weibchen mit Jungen fanden sich höchstens rund 100 km vom Auswilderungsort entfernt, Männchen bis 309 km [anders-middelhoff-2021-harz-lynx-population, S. 24–27].
 
 ## Grundlagen
 

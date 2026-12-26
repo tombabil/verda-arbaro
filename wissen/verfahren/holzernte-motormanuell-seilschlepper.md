@@ -2,9 +2,9 @@
 titel: Motormanuelle Holzernte mit Seilschlepper (Rückeschlepper)
 thema: verfahren
 status: belegt
-stand: 2026-12-23
+stand: 2026-12-26
 geltung: Deutschland, vor allem Bayern (Daten 1996–2001) und Baden-Württemberg; Ebene und Hang bis etwa 50 % mit Rückewegen
-quellen: [lwf-2002-wissen-36-holzernte-hang, lwf-2019-merkblatt-13-steilhang, fva-2025-bewertungsmatrix-holzernte, lwf-2026-merkblatt-53-schadholzernte, pefc-2020-d-1002-1-standards, runkel-2022-pferderueckung, lwf-2017-merkblatt-38-feinerschliessung, holm-2020-hepromo, pausch-2002-waldstruktur-holzernte, cremer-2008-infor-107-industrieholzbereitstellung, kwf-lwf-unique-2022-bestharvest]
+quellen: [lwf-2002-wissen-36-holzernte-hang, lwf-2019-merkblatt-13-steilhang, fva-2025-bewertungsmatrix-holzernte, lwf-2026-merkblatt-53-schadholzernte, pefc-2020-d-1002-1-standards, runkel-2022-pferderueckung, lwf-2017-merkblatt-38-feinerschliessung, holm-2020-hepromo, pausch-2002-waldstruktur-holzernte, cremer-2008-infor-107-industrieholzbereitstellung, kwf-lwf-unique-2022-bestharvest, bacher-winterhalter-2004-mechanisierte-holzernte-suedschwarzwald]
 ---
 
 # Motormanuelle Holzernte mit Seilschlepper
@@ -42,6 +42,8 @@ Forstwirte fällen und entasten die Bäume mit der Motorsäge („motormanuell�
 | Rücken Rohschäfte mit Forstspezialschlepper | 3,0 / 4,5 / 6,0 / 8,0 / 10,0 Efm/MAS bei BHD 15 / 20 / 25 / 30 / 35 cm | [lwf-2002-wissen-36-holzernte-hang, Tab. 12 S. 27] |
 | Rückekosten | 20,32 / 13,55 / 10,16 / 7,62 / 6,10 €/Efm (gleiche BHD-Stufen) | ebenda |
 | Gesamtkosten Fällen, Aufarbeiten, Rücken | 49,05 / 35,05 / 26,55 / 21,45 €/Fm bei BHD 20 / 25 / 30 / 35 cm | [lwf-2002-wissen-36-holzernte-hang, Tab. 21 S. 49] |
+| Aufarbeitung Langholz, Südschwarzwald: Altersklassenwald / Überführung / Dauerwald, 1997–1999 | 2,3 / 2,5 / 2,7 Efm/h; 8,23 / 9,41 / 6,27 €/Efm | [bacher-winterhalter-2004-mechanisierte-holzernte-suedschwarzwald, S. 40, Tab. 5.3] (ohne Lohnnebenkosten; Schätzwerte) |
+| Rücken dazu | 7,7 / 7,0 / 8,3 Efm/h; 7,12 / 9,35 / 7,48 €/Efm | ebenda |
 | Seilauszug | bis etwa 100 m | [lwf-2019-merkblatt-13-steilhang, S. 2] |
 | Befahrungsgrenze Schlepper ohne Rückewege | ca. 35 % | [lwf-2002-wissen-36-holzernte-hang, S. 25] |
 
@@ -58,7 +60,7 @@ Fällen und Aufarbeiten, Arbeitsstunden je Efm (eigene Rechnung vom 23.12.2026; 
 | Buche 30 cm | 0,63 | 0,36 | 0,52 | 0,49 |
 | Buche 40 cm | 1,37 | 0,29 | 0,35 | – |
 
-Quellen: [holm-2020-hepromo]; [pausch-2002-waldstruktur-holzernte, Gl. 20, S. 73]; [cremer-2008-infor-107-industrieholzbereitstellung, Tab. 64, S. 170]. Der Sortentarif gibt Vorgabezeiten an, keine gemessenen Zeiten. In Fichte liegt HeProMo zwischen den beiden anderen. In Buche bis etwa 35 cm ist HeProMo 20–45 % schneller als beide; Zeitstudien in fünf bayerischen und württembergischen Laubholzhieben kamen dagegen auf 0,12–0,26 Stunden je Efm [kwf-lwf-unique-2022-bestharvest, S. 44–64 und 82–84]. Beide bayerischen Datensätze stammen aus derselben Verwaltung und prüfen einander nur bedingt. Eine Auswertung von 86 Hieben in Baden-Württemberg (Bacher-Winterhalter 2004, Original nicht gelesen) ergab in Altersklassenwäldern im Mittel 2,3 Efm je Stunde, mindestens 1,0 und höchstens 3,4; das sind 0,43 (0,29–1,0) Stunden je Efm (eigene Umrechnung), ohne Trennung nach Baumart und Durchmesser [kwf-lwf-unique-2022-bestharvest, S. 9–10].
+Quellen: [holm-2020-hepromo]; [pausch-2002-waldstruktur-holzernte, Gl. 20, S. 73]; [cremer-2008-infor-107-industrieholzbereitstellung, Tab. 64, S. 170]. Der Sortentarif gibt Vorgabezeiten an, keine gemessenen Zeiten. In Fichte liegt HeProMo zwischen den beiden anderen. In Buche bis etwa 35 cm ist HeProMo 20–45 % schneller als beide; Zeitstudien in fünf bayerischen und württembergischen Laubholzhieben kamen dagegen auf 0,12–0,26 Stunden je Efm [kwf-lwf-unique-2022-bestharvest, S. 44–64 und 82–84]. Beide bayerischen Datensätze stammen aus derselben Verwaltung und prüfen einander nur bedingt. Im Südschwarzwald schätzten Revierleiter die Leistung für motormanuelle Langholzhiebe der Jahre 1997–1999: im Altersklassenwald (Nadelholzbestände) im Mittel 2,3 Efm je Stunde (1,0–3,4; 24 Hiebe), in der Überführung 2,5 (1,3–12,0; 29 Hiebe), im Dauerwald 2,7 (2,0–3,3; 14 Hiebe) [bacher-winterhalter-2004-mechanisierte-holzernte-suedschwarzwald, S. 39–40, Tab. 5.3]. Das sind 0,43 (0,29–1,0), 0,40 und 0,37 (0,30–0,50) Stunden je Efm (eigene Umrechnung). Der Wert 0,43 gilt also nicht für alle 86 Hiebe der Befragung und nicht für Laubholz im Altersklassenwald; nach Baumart und Durchmesser trennt die Arbeit nicht.
 
 Schlepper: HeProMo rechnet bei 30 cm BHD 0,10–0,12 Maschinenstunden je Efm, eine Metaanalyse mit nur 17 Fällen 0,11 [cremer-2008-infor-107-industrieholzbereitstellung, S. 91 und Tab. 67].
 
