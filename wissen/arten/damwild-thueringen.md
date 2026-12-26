@@ -2,9 +2,9 @@
 titel: Damwild in Thüringen
 thema: arten
 status: umstritten
-stand: 2026-12-22
+stand: 2026-12-26
 geltung: Thüringen; Vergleichswerte Niedersachsen und Deutschland
-quellen: [thueregvo-2014, thjgavo-2026, lra-sm-2021-thjgavo-lesefassung, gvbl-th-2026-nr6-entlastungsgesetz, tlt-2018-drs-6-5775-wildtiere-bejagung, thuerjzvo-2019, djv-2026-jahresstrecken-laender, pefc-thueringen-2015-waldbericht, tlt-2023-drs-7-7753-rotwild-verinselung, bfn-2015-skripten-409-invasivitaet-wirbeltiere, ffh-richtlinie-2025, nlt-2017-drs-17-8065-mufflon-wolf, ml-ni-2024-landesjagdbericht-2023-24, tll-2012-richtwerte-gehegewild, anke-2007-winteraesung-schalenwild, thueringenforst-2026-wildbret-erfurt-willrode, gleich-2008-damwild-telemetrie]
+quellen: [thueregvo-2014, thjgavo-2026, lra-sm-2021-thjgavo-lesefassung, gvbl-th-2026-nr6-entlastungsgesetz, tlt-2018-drs-6-5775-wildtiere-bejagung, thuerjzvo-2019, djv-2026-jahresstrecken-laender, pefc-thueringen-2015-waldbericht, tlt-2023-drs-7-7753-rotwild-verinselung, bfn-2015-skripten-409-invasivitaet-wirbeltiere, ffh-richtlinie-2025, nlt-2017-drs-17-8065-mufflon-wolf, ml-ni-2024-landesjagdbericht-2023-24, tll-2012-richtwerte-gehegewild, anke-2007-winteraesung-schalenwild, thueringenforst-2026-wildbret-erfurt-willrode, gleich-2008-damwild-telemetrie, lanuv-damwild-waldentwicklung-nahrung]
 ---
 
 # Damwild in Thüringen
@@ -78,6 +78,8 @@ Für Thüringen gibt es keine Daten zu Damwild als Wolfsbeute. Die niedersächsi
 ## Einfluss auf den Wald (knapp)
 
 Damwild verbeißt und schält; als Rudeltier kann es örtlich starke Schäden verursachen. Messwerte und Bewertung stehen im gesperrten Eintrag zu Wildeinfluss und Verjüngung und werden hier nicht ausgearbeitet. Im Nationalpark Hainich wird Damwild auch in der Zone ohne Schalenwildregulierung weiter bejagt (siehe [nationalpark-hainich](../rewilding/nationalpark-hainich.md)).
+
+**Was Damwild frisst.** Eine ältere Untersuchung mit rund 1.700 Vegetationsaufnahmen bewertet die Beäsung von 0 bis 5. In der Strauchschicht stehen Brombeere (3,1) und Tanne (3,0) vorn, dann Hainbuche und Eberesche (2,4), Buche (2,3) und Traubeneiche (2,2); Fichte (0,9), Kiefer und Douglasie (0,2) werden kaum genommen [lanuv-damwild-waldentwicklung-nahrung, Äsungstafel, nach Petrak 1987]. Buche und Eiche stehen damit weiter vorn als in der allgemeinen Rangfolge für Schalenwild, der Bergahorn (0,6) weit dahinter; bei ihm und der Esche ist unklar, wie viele Aufnahmen dahinterstehen. Zur Schäle macht die Quelle keine Angaben.
 
 ## Streitpunkte
 

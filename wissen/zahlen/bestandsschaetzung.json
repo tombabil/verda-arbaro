@@ -1025,5 +1025,133 @@
     "fundstelle": "Tab. 5, S. 244",
     "status": "belegt",
     "anmerkung": "150 £ je Personentag"
+  },
+  {
+    "id": "bs-losung-defaekation-reh-reicher-standort",
+    "groesse": "Defäkationsrate Reh, reicher Standort",
+    "wert": 23.4,
+    "einheit": "Losungshaufen je Tier und Tag",
+    "bezugsjahr": 1985,
+    "geltung": "Südengland (Alice Holt)",
+    "quelle": "mitchell-1985-defecation-roe-deer",
+    "fundstelle": "Tab. I",
+    "status": "belegt",
+    "anmerkung": "± 6,5; kleine Gruppe im Gatter; Ursprung der britischen Rate"
+  },
+  {
+    "id": "bs-losung-defaekation-reh-armer-standort",
+    "groesse": "Defäkationsrate Reh, armer Standort",
+    "wert": 16.5,
+    "einheit": "Losungshaufen je Tier und Tag",
+    "bezugsjahr": 1985,
+    "geltung": "Nordschottland (Beinn Eighe)",
+    "quelle": "mitchell-1985-defecation-roe-deer",
+    "fundstelle": "Tab. II",
+    "status": "belegt",
+    "anmerkung": "± 2,9; kleine Gruppe im Gatter; Eberswalder Wert 14 liegt darunter"
+  },
+  {
+    "id": "bs-losung-zerfall-rotwild-abernethy",
+    "groesse": "Mittlere Zerfallszeit Rotwildlosung, Stichtag 15. Mai",
+    "wert": 295,
+    "spanne": [
+      240,
+      362
+    ],
+    "einheit": "Tage",
+    "bezugsjahr": 2001,
+    "geltung": "Schottland, Kiefernwald",
+    "quelle": "laing-2003-dung-decay-rates",
+    "fundstelle": "Tab. 3, S. 1108",
+    "status": "belegt",
+    "anmerkung": "Spanne = 95-%-Bereich; 54 Haufen; zerfallen unter 6 Kügelchen"
+  },
+  {
+    "id": "bs-losung-zerfall-reh-abernethy",
+    "groesse": "Mittlere Zerfallszeit Rehlosung, Stichtag 15. Mai",
+    "wert": 260,
+    "spanne": [
+      215,
+      315
+    ],
+    "einheit": "Tage",
+    "bezugsjahr": 2001,
+    "geltung": "Schottland, Kiefernwald",
+    "quelle": "laing-2003-dung-decay-rates",
+    "fundstelle": "Tab. 3, S. 1108",
+    "status": "belegt",
+    "anmerkung": "Spanne = 95-%-Bereich; 72 Haufen"
+  },
+  {
+    "id": "bs-losung-zerfall-sika-stangenholz",
+    "groesse": "Zerfallszeit Sikalosung im Stangenholz, Zählung Februar bis Mai",
+    "spanne": [
+      287,
+      324
+    ],
+    "einheit": "Tage",
+    "bezugsjahr": 2001,
+    "geltung": "Südschottland, Fichtenforst",
+    "quelle": "marques-2001-sika-dung-line-transect",
+    "fundstelle": "Tab. 1, S. 356",
+    "status": "belegt",
+    "anmerkung": "Februar 324, Mai 287"
+  },
+  {
+    "id": "bs-losung-zerfall-sika-offenland",
+    "groesse": "Zerfallszeit Sikalosung im Offenland, Zählung Februar bis Mai",
+    "spanne": [
+      137,
+      174
+    ],
+    "einheit": "Tage",
+    "bezugsjahr": 2001,
+    "geltung": "Südschottland",
+    "quelle": "marques-2001-sika-dung-line-transect",
+    "fundstelle": "Tab. 1, S. 356",
+    "status": "belegt",
+    "anmerkung": "Februar 137, Mai 174"
+  },
+  {
+    "id": "bs-losung-transekt-cv-gebiet",
+    "groesse": "Variationskoeffizient Linientransekt Losung, ganzes Gebiet",
+    "spanne": [
+      9.4,
+      10.3
+    ],
+    "einheit": "%",
+    "bezugsjahr": 2001,
+    "geltung": "Südschottland, Sikawild",
+    "quelle": "marques-2001-sika-dung-line-transect",
+    "fundstelle": "Ergebnisse, Tweedsmuir und Peeblesshire",
+    "status": "belegt",
+    "anmerkung": "ohne Streuung der Defäkationsrate, daher zu klein; einzelne Blöcke 10–102 %"
+  },
+  {
+    "id": "bs-losung-zerfall-markierte-haufen",
+    "groesse": "Zu markierende frische Haufen für eine örtliche Zerfallszeit",
+    "spanne": [
+      50,
+      100
+    ],
+    "einheit": "Haufen",
+    "bezugsjahr": 2003,
+    "geltung": "allgemein",
+    "quelle": "laing-2003-dung-decay-rates",
+    "fundstelle": "Methoden, Diskussion",
+    "status": "belegt",
+    "anmerkung": "an mindestens 5–6 Terminen vor der Zählung"
+  },
+  {
+    "id": "bs-kilometerindex-reh-erklaerte-varianz-chize",
+    "groesse": "Vom Kilometerindex erklärte Schwankung des Rehbestands",
+    "wert": 86,
+    "einheit": "%",
+    "bezugsjahr": 2007,
+    "geltung": "Frankreich (Chizé), 18 Jahre",
+    "quelle": "morellet-2007-indicators-ecological-change",
+    "fundstelle": "S. 638",
+    "status": "belegt",
+    "anmerkung": "unveröffentlichte Daten der Autoren"
   }
 ]

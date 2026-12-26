@@ -2,9 +2,9 @@
 titel: Lockjagd – Blatten, Reizen, Hirschruf, Lockbild und Lockstoffe
 thema: verfahren
 status: umstritten
-stand: 2026-12-22
+stand: 2026-12-26
 geltung: Thüringen; Messungen aus Polen, Frankreich, Großbritannien, Österreich und den USA; Rechtsvergleich mit anderen Ländern und der Schweiz
-quellen: [bjagdg-2026, vogelschutzrichtlinie-2019, bartschv-2026, thjg-2025, lra-sm-2021-thjgavo-lesefassung, gvbl-th-2026-nr6-entlastungsgesetz, thuerjzvo-2019, thuervsrvo-2022, jagdzeitv-2018, bayjg-2026, jwmg-bw-2024-gesamtausgabe-faolex, ljg-rp-2025, ljg-nrw-2025, jsv-ch-2026, kamieniarz-2024-reh-spaetbrunft-polen, culioli-2026-reh-brunftexkursionen-geissen, reby-1999-reh-bellen, garcia-2013-rothirsch-playback-grundfrequenz, reby-2005-rothirsch-formanten-playback, charlton-2007-rotwild-tiere-roehren-vorliebe, csanyi-2022-rothirsch-brunft-aktivitaet, bocci-2013-rothirsch-roehren, rusin-2021-roehrdynamik-rothirsch, sumner-hill-1980-praedatorenruf-duftstationen-alabama, njdfw-2006-kojote-fuchs-jaegerumfrage, weissmair-uhl-2009-corviden-monitoring-ooe, jiguet-gantin-2025-rabenkraehe-jungvoegel-bekaempfung, djv-2014-hintergrundpapier-rabenvoegel]
+quellen: [bjagdg-2026, vogelschutzrichtlinie-2019, bartschv-2026, thjg-2025, lra-sm-2021-thjgavo-lesefassung, gvbl-th-2026-nr6-entlastungsgesetz, thuerjzvo-2019, thuervsrvo-2022, jagdzeitv-2018, bayjg-2026, jwmg-bw-2024-gesamtausgabe-faolex, ljg-rp-2025, ljg-nrw-2025, jsv-ch-2026, kamieniarz-2024-reh-spaetbrunft-polen, culioli-2026-reh-brunftexkursionen-geissen, reby-1999-reh-bellen, garcia-2013-rothirsch-playback-grundfrequenz, reby-2005-rothirsch-formanten-playback, charlton-2007-rotwild-tiere-roehren-vorliebe, csanyi-2022-rothirsch-brunft-aktivitaet, bocci-2013-rothirsch-roehren, rusin-2021-roehrdynamik-rothirsch, sumner-hill-1980-praedatorenruf-duftstationen-alabama, njdfw-2006-kojote-fuchs-jaegerumfrage, weissmair-uhl-2009-corviden-monitoring-ooe, jiguet-gantin-2025-rabenkraehe-jungvoegel-bekaempfung, djv-2014-hintergrundpapier-rabenvoegel, morse-balser-1961-fuchs-reizjagd, lavelle-2017-lockmittel-wildschwein]
 ---
 
 # Lockjagd
@@ -40,6 +40,14 @@ Gemessen ist vor allem die Biologie, an die die Lockjagd anknüpft: die Brunftze
 **Ablauf.** Der Jäger lockt mit dem Klagelaut eines Hasen oder Kaninchens („Hasenklage“) oder mit dem Pfeifen einer Maus („Mäuseln“). Das ist Praxisbeschreibung.
 
 **Messung (USA).** In Alabama wurden im Winter 1979/80 180 Rufstationen nachts je 15 Minuten mit einem Hasen-Angstschrei vom Band beschallt. Ein Rotfuchs erschien an etwa 6 % der Stationen (Index 61,1 je 1.000 Stationen), ein Graufuchs an etwa 28 %. Regional reichte der Wert beim Rotfuchs von 0 bis 166,7 je 1.000 Stationen. Für Füchse wirkte der Ruf etwa so gut wie Duftstationen [sumner-hill-1980-praedatorenruf-duftstationen-alabama, S. 575, Tab. 5 S. 581]. Die Prozentwerte sind aus Index und Stationszahl umgerechnet.
+
+**Messung mit Tageszeit und Wind (USA).** In Minnesota kam 1958/59 bei 401 Rufversuchen von mindestens 15 Minuten in 14,4 % der Fälle ein Fuchs, auf drei Rotfüchse ein Graufuchs. Das sind rund zwei Stunden Rufen je erschienenem Fuchs [morse-balser-1961-fuchs-reizjagd, S. 150]. Im Einzelnen:
+- **Wartezeit:** 74 % der Füchse kamen binnen 10 Minuten, ein Viertel binnen 3 (Tab. 1).
+- **Tageszeit:** 1–3 Stunden nach Sonnenaufgang 3,9 %, 1–3 Stunden vor Sonnenuntergang 20,4 %, letzte Stunde bis Dunkelheit 16,3 %. Nachts mit Lampe waren es 33,3 %, aber nur bei 12 Versuchen (Tab. 2, S. 151).
+- **Wind:** unter 5 km/h 20,2 %, über 16 km/h 4,0 % (Tab. 3).
+- **Monat:** 7–28 %, am besten April, Mai und August; die Unterschiede sind womöglich zufällig (S. 151). Das stützt die Praxisregel „Reizjagd ist Winterjagd“ nicht.
+
+Die Versuche fielen in ein Jahr mit sehr hohem Fuchsbestand, und gezählt wurde das Erscheinen, nicht der Schuss. Der Wert liegt höher als in Alabama (6 % Rotfuchs), wo die Stationen nach festem Muster lagen und nicht nach gutem Fuchslebensraum ausgesucht waren.
 
 **Praxiserfahrung, amtlich erhoben (USA).** In New Jersey war bei einer Sonderjagd im Februar 2005 ein Reizruf Pflicht. 358 Jäger meldeten 1.646 Jägertage. Die geschätzte Strecke lag bei 93 Rotfüchsen, 11 Graufüchsen und 4 Kojoten [njdfw-2006-kojote-fuchs-jaegerumfrage, S. 5, Tab. 8], also rund einem Rotfuchs je 18 Jägertage (eigene Umrechnung). Weitere Ergebnisse der Befragung:
 - 93,2 % ahmten einen Hasen nach, ein Drittel nutzte elektronische Rufe; das wäre in Deutschland verboten.
@@ -85,7 +93,7 @@ Das sind Verhaltensversuche, keine Streckenmessungen. Eine Studie, wie oft ein g
 
 ### Lockstoffe für Schwarzwild
 
-**Praxis.** Verwendet werden Buchenholzteer an Bäumen oder Pfählen, Malz- und Anisprodukte und Duftöle, meist an Kirrungen oder Suhlen. Zu ihrer Wirkung wurde keine Primärquelle gefunden, nur Produktwerbung und Praxisberichte. Die einzige bekannte Feldprüfung (Birkenteer, USA) war nicht abrufbar und steht auf der Wunschliste.
+**Praxis.** Verwendet werden Buchenholzteer an Bäumen oder Pfählen, Malz- und Anisprodukte und Duftöle, meist an Kirrungen oder Suhlen. Zu ihrer Wirkung in Europa wurde keine Primärquelle gefunden, nur Produktwerbung und Praxisberichte. Eine Übersicht aus den USA kommt zum selben Schluss: Mais ist das verlässlichste Lockmittel, für Handelsprodukte fehlt ein strenger Wirkungsnachweis, und Harn- oder Pheromonstoffe bringen ohne Futter nur erste Besuche. Vergorener Mais zog nicht schneller an als trockener. In einem Versuch wurden bloß geharkte Flächen ohne Lockmittel öfter besucht als beköderte. Kreosot, dem Buchenholzteer verwandt, wurde dort von Bären ebenso aufgesucht wie von Schweinen [lavelle-2017-lockmittel-wildschwein, S. 6–10]. Die einzige bekannte Feldprüfung (Birkenteer, USA) war nicht abrufbar und steht auf der Wunschliste.
 
 **Recht Thüringen.** Lockstoffe gelten als Kirrung: Sie dürfen nicht näher als 100 m an der Reviergrenze und nicht auf den Verbotsflächen des § 16 ausgebracht werden. Die Mengenregeln der Kirrung gelten für sie nicht [lra-sm-2021-thjgavo-lesefassung, § 15 Abs. 6, § 16]. Einzelheiten stehen in `kirrung-thueringen.md`.
 
@@ -123,6 +131,7 @@ Das sind Verhaltensversuche, keine Streckenmessungen. Eine Studie, wie oft ein g
 | Platzhirsch röhrt auf Vorspiel zurück | 94 % (30 von 32) | Richmond Park | belegt | [garcia-2013-rothirsch-playback-grundfrequenz, Ergebnisse] |
 | Platzhirsch geht auf Lautsprecher zu | 50 % (16 von 32) | Richmond Park | belegt | [garcia-2013-rothirsch-playback-grundfrequenz, Ergebnisse] |
 | Rotfuchs erscheint auf Hasenklage (15 min, nachts) | etwa 6 % der Stationen | Alabama | belegt | [sumner-hill-1980-praedatorenruf-duftstationen-alabama, Tab. 5] |
+| Fuchs erscheint auf Hasenklage (mindestens 15 min, meist am Tag) | 14,4 % der Versuche; bei Wind über 16 km/h 4 % | Minnesota, hoher Fuchsbestand | belegt | [morse-balser-1961-fuchs-reizjagd, S. 150, Tab. 3] |
 | Jägertage je Rotfuchs bei Reizjagd | etwa 18 | New Jersey, Februar 2005 | Schätzung (Selbstauskunft) | [njdfw-2006-kojote-fuchs-jaegerumfrage, Tab. 8] |
 | Rabenkrähe Brutpaare | 2,9 je km² (2,0–4,3) | Oberösterreich, Agrarland | belegt | [weissmair-uhl-2009-corviden-monitoring-ooe, Tab. 5] |
 
@@ -148,6 +157,7 @@ Für den Waldbesitzer sind vor allem Blattjagd und Hirschruf von Belang. Sie erg
 - **Wirkung als Zuschlag auf den Ansitz:** In der Brunft kann ein Ansitz mit Blatten oder Rufen eine erhöhte Begegnungsrate mit männlichem Wild erhalten. Startwert für den Hirschruf: Zustehen in etwa der Hälfte der Versuche bei vorhandenem Platzhirsch (aus Garcia 2013, übertragen). Für die Blattjagd gibt es keinen Wert; als Spielannahme einen kleinen Zuschlag ansetzen und ihn als unbelegt kennzeichnen.
 - **Klimaereignis:** In Hitzesommern kann ein Teil der Geißen erst im Spätherbst brunften; die Blattjagd im Juli/August wird dann schwächer. Der polnische Befund ist ein einzelnes Jahr.
 - **Reizjagd:** Startwert etwa 18 Jägertage je Fuchs (USA, Selbstauskunft, mit elektronischen Rufen), für Mundrufe eher mehr. Mit Nachtzieltechnik (Thüringen seit 2026) höher bewerten; das ist eine Spielannahme.
+  - Erscheinen je Rufversuch (15 Minuten): 6 % (Alabama) bis 14 % (Minnesota, hoher Bestand). Als Faktoren taugen Wind (über 16 km/h etwa ein Fünftel des Werts bei Windstille) und Tageszeit (Nachmittag und Abend vier- bis fünfmal so gut wie der Vormittag 1–3 Stunden nach Sonnenaufgang) [morse-balser-1961-fuchs-reizjagd, Tab. 2–3]. Beide Einflüsse sind nicht getrennt ausgewertet.
 - **Recht als Schalter:** elektronische Lockrufe in Thüringen verboten, in einer Bayern-Variante für Haarraubwild erlaubt. Lebende Lockvögel: Bund ohne ausdrückliches Verbot für unversehrte Vögel, Baden-Württemberg und Schweiz verboten.
 - **Lockstoffe:** als Kirrung mit 100-m-Grenzabstand behandeln; Wirkung unbelegt.
 

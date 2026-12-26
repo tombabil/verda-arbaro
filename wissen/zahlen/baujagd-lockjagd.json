@@ -303,5 +303,64 @@
   "fundstelle": "§ 1 Abs. 1 Nr. 17",
   "status": "belegt",
   "anmerkung": "1. November; Jagdzeit 1.11.–20.2."
+ },
+ {
+  "id": "bl-lock-fuchs-erscheinen-hasenklage-minnesota",
+  "groesse": "Anteil der Rufversuche (mindestens 15 min Hasenklage), bei denen ein Fuchs erscheint",
+  "wert": 14.4,
+  "einheit": "%",
+  "bezugsjahr": 1959,
+  "geltung": "Minnesota, sehr hoher Fuchsbestand",
+  "quelle": "morse-balser-1961-fuchs-reizjagd",
+  "fundstelle": "S. 150",
+  "status": "belegt",
+  "anmerkung": "401 Versuche, meist am Tag; drei Rotfüchse je Graufuchs; erschienen, nicht erlegt"
+ },
+ {
+  "id": "bl-lock-fuchs-antwort-binnen-10-min",
+  "groesse": "Anteil der erscheinenden Füchse, die binnen 10 Minuten kommen",
+  "wert": 74,
+  "einheit": "%",
+  "bezugsjahr": 1959,
+  "geltung": "Minnesota, sehr hoher Fuchsbestand",
+  "quelle": "morse-balser-1961-fuchs-reizjagd",
+  "fundstelle": "Tab. 1, S. 150",
+  "status": "belegt"
+ },
+ {
+  "id": "bl-lock-fuchs-erscheinen-windstill",
+  "groesse": "Anteil erfolgreicher Rufversuche bei Wind unter 5 km/h",
+  "wert": 20.2,
+  "einheit": "%",
+  "bezugsjahr": 1959,
+  "geltung": "Minnesota, sehr hoher Fuchsbestand",
+  "quelle": "morse-balser-1961-fuchs-reizjagd",
+  "fundstelle": "Tab. 3, S. 151",
+  "status": "belegt",
+  "anmerkung": "193 Versuche; Grenze 3 Meilen je Stunde"
+ },
+ {
+  "id": "bl-lock-fuchs-erscheinen-starker-wind",
+  "groesse": "Anteil erfolgreicher Rufversuche bei Wind über 16 km/h",
+  "wert": 4,
+  "einheit": "%",
+  "bezugsjahr": 1959,
+  "geltung": "Minnesota, sehr hoher Fuchsbestand",
+  "quelle": "morse-balser-1961-fuchs-reizjagd",
+  "fundstelle": "Tab. 3, S. 151",
+  "status": "belegt",
+  "anmerkung": "25 Versuche; Grenze 10 Meilen je Stunde"
+ },
+ {
+  "id": "bl-lock-fuchs-erscheinen-spaetnachmittag",
+  "groesse": "Anteil erfolgreicher Rufversuche 3 bis 1 Stunde vor Sonnenuntergang",
+  "wert": 20.4,
+  "einheit": "%",
+  "bezugsjahr": 1959,
+  "geltung": "Minnesota, sehr hoher Fuchsbestand",
+  "quelle": "morse-balser-1961-fuchs-reizjagd",
+  "fundstelle": "Tab. 2, S. 151",
+  "status": "belegt",
+  "anmerkung": "54 Versuche; 1–3 Stunden nach Sonnenaufgang nur 3,9 % (53 Versuche)"
  }
 ]

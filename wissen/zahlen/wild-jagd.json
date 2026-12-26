@@ -4391,5 +4391,17 @@
     "fundstelle": "Tab. 1, S. 117",
     "status": "belegt",
     "anmerkung": "193 auf 151 kg/ha, nicht gesichert (P = 0,08)"
+  },
+  {
+    "id": "jv-unfall-wildschwein-nachsuche-anteil",
+    "groesse": "Anteil der Nachsuche an gemeldeten Verletzungen von Jägern durch Wildschweine",
+    "wert": 83,
+    "einheit": "%",
+    "bezugsjahr": 2026,
+    "geltung": "Deutschland, 101 Selbstmeldungen",
+    "quelle": "maier-2026-wildschwein-verletzungen-jaeger",
+    "fundstelle": "Tab. 5",
+    "status": "schaetzung",
+    "anmerkung": "Vorabdruck; Drückjagd 15 %; kein Risiko je Einsatz ableitbar"
   }
 ]
