@@ -2,9 +2,9 @@
 titel: Pirsch – Einzeljagd in Bewegung
 thema: verfahren
 status: schaetzung
-stand: 2026-12-23
+stand: 2026-12-26
 geltung: Deutschland; Rechtsrahmen Thüringen
-quellen: [sigmund-2018-schwarzwildbewirtschaftung-bw, martin-2017-bleifreie-munition-jagd, thjg-2025, svlfg-2024-vsg-4-4-jagd, tlt-2017-drs-6-4860-jagd-suedthueringen, heute-2022-rehwildprojekt-nrw, deutz-pless-2006-oebf-stoeberjagd-wildbret, baur-2021-wetter-rehwildstrecke-bayern, gordigiani-2021-mondlicht-wildschwein, deboer-2004-fluchtdistanz-reh-damwild, fraser-1996-pureora-jagderfolg, fraser-speedy-1997-kaimanawa-jagddruck, malham-2019-rothirsch-begegnungsrate-westland]
+quellen: [sigmund-2018-schwarzwildbewirtschaftung-bw, martin-2017-bleifreie-munition-jagd, thjg-2025, svlfg-2024-vsg-4-4-jagd, tlt-2017-drs-6-4860-jagd-suedthueringen, heute-2022-rehwildprojekt-nrw, deutz-pless-2006-oebf-stoeberjagd-wildbret, baur-2021-wetter-rehwildstrecke-bayern, gordigiani-2021-mondlicht-wildschwein, deboer-2004-fluchtdistanz-reh-damwild, fraser-1996-pureora-jagderfolg, fraser-speedy-1997-kaimanawa-jagddruck, malham-2019-rothirsch-begegnungsrate-westland, borkowski-2001-sikahirsch-fluchtverhalten]
 ---
 
 # Pirsch
@@ -59,9 +59,10 @@ Pirsch braucht erfahrene Jäger und ruhige Reviere. Für die Verjüngungsbejagun
 
 - Als eigene Jagdart nur mit Spielannahmen abbildbar: höhere Störung je Stunde als Ansitz, geringere Strecke je Stunde als Kirrungsansitz (Annahme).
 - Wetterfaktoren für die Erfolgswahrscheinlichkeit aus den Ansitzwerten übernehmen (Temperatur, Regen, Wind; Kennzahlen in `wissen/zahlen/wetter-wild-jagd.json`), als Annahme gekennzeichnet; Wirkung der Windrichtung auf den Erfolg nur als Spielregel.
-- Ob das Wild den Jäger bemerkt: Fluchtdistanz mit dem Wind rund 1,5-mal so groß wie bei Windstille, gegen den Wind wenig kleiner (Reh und Damwild) [deboer-2004-fluchtdistanz-reh-damwild, Zusammenfassung].
+- Ob das Wild den Jäger bemerkt: Fluchtdistanz mit dem Wind rund 1,5-mal so groß wie bei Windstille, gegen den Wind wenig kleiner (Reh und Damwild) [deboer-2004-fluchtdistanz-reh-damwild, S. 38].
+- Anhalten nach Sichtkontakt: Sikawild floh eher, wenn der Mensch stehen blieb (rund 77 gegen 45 % der Rudel) [borkowski-2001-sikahirsch-fluchtverhalten, S. 200, Abb. 5]. Gemessen an Wanderwegen, nicht bei der Jagd.
 
 ## Offene Fragen
 
 - Stunden je erlegtem Stück bei der Pirsch (Primärdaten der WILD-Befragung BW oder Masterarbeit FH Erfurt nicht eingesehen).
-- Fluchtdistanzen bei Begegnungen zu Fuß in bejagten und unbejagten Gebieten.
+- Fluchtdistanzen bei Begegnungen zu Fuß im bejagten Wald. Für Gebiete mit unterschiedlicher Jagd nennt de Boer u. a. 39–85 m beim Reh [deboer-2004-fluchtdistanz-reh-damwild, S. 38]; Gebiet und Jagd sind dort nicht zu trennen.

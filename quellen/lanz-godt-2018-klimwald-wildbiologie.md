@@ -23,7 +23,7 @@ Zusammenstellung von Literaturwerten zu Zuwachsraten (Schwarz-, Reh-, Rotwild), 
 
 - S. 11: Streifgebiete adulter Hirsche in den bayerischen Alpen im Mittel 113 ha im Winter und 386 ha im Frühjahr/Sommer (Zitat Georgii und Schröder 1983). S. 12: Streifgebiete weiblichen Rotwilds in den Alpen 65 bis 170 ha (Zitat Georgii 1980).
 - S. 21: Typische Zuwachsrate beim Rehwild etwa 60 % des Frühjahrsbestands bei ausgeglichenem Geschlechterverhältnis (Zitat Widl 2012 nach Menzel 2007); Zwillingsgeburten rund 40 %.
-- S. 26: Zuwachsraten beim Schwarzwild schwanken stark mit dem Nahrungsangebot: 50–60 % in Jahren ohne Mast, 80–100 % bei Teilmast, bis 150 % nach Vollmast (Zitat Feichtner 1998 nach Oloff 1951), fast 250 % in sehr günstigen Jahren (Zitat Bieber und Ruf 2005); Bezug jeweils Frühjahrsbestand.
+- S. 26: Zuwachsraten beim Schwarzwild schwanken stark mit dem Nahrungsangebot: 50–60 % in Jahren ohne Mast, 80–100 % bei Teilmast, bis 150 % nach Vollmast (Zitat Feichtner 1998 nach Oloff 1951), fast 250 % in sehr günstigen Jahren (Zitat Bieber und Ruf 2005); Bezug jeweils Frühjahrsbestand. Prüfvermerk 26.12.2026: Der letzte Wert steht so nicht in der zitierten Arbeit; ihr höchster Wachstumsfaktor je Jahr ist 1,63 [bieber-ruf-2005-populationsdynamik-wildschwein, S. 1207, Tab. 3].
 - S. 30–31: Im Böhmerwald sank die jährliche Überlebensrate von Rehen nach der Rückkehr des Luchses von 0,79 auf 0,61 (Zitat Heurich et al. 2016).
 - S. 38: Bei ausgeglichenem Geschlechterverhältnis ist beim Rotwild ein Zuwachs von etwa 40 % des Frühjahrsbestands zu erwarten.
 

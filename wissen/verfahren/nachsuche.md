@@ -2,9 +2,9 @@
 titel: Nachsuche – Pflicht, Anteile, Erfolg
 thema: verfahren
 status: schaetzung
-stand: 2026-12-21
+stand: 2026-12-26
 geltung: Deutschland (Melde- und Feldstudien); Rechtsrahmen Bund und Thüringen
-quellen: [thjg-2025, bjagdg-2026, lra-sm-2021-thjgavo-lesefassung, martin-2017-bleifreie-munition-jagd, kelle-2013-6000-nachsuchen, baumann-2003-bewegungsjagd-solothurn, spichale-engel-2010-ansitzdrueckjagd, heute-2022-rehwildprojekt-nrw, svlfg-2024-vsg-4-4-jagd, walch-2023-pirsch-hundeentschaedigung, tier-lmhv-2026, ljv-th-2026-bestaetigte-schweisshundefuehrer, ljv-th-2026-jagdhundefoerderung, ljv-th-2023-thuerjhvo-thuerjhpr, gentsch-2018-cortisol-trauma-jagdart, kuhnhenn-2025-drueckjagd-wildbretqualitaet, tomljanovic-2022-todeszeit-fleischqualitaet, svlfg-2025-versichert-bei-der-jagd, shs-mitteldeutschland-2026-nachsuche, kjs-ploen-2026-schweisshundefuehrer, tlt-2017-drs-6-4860-jagd-suedthueringen, deutz-pless-2006-oebf-stoeberjagd-wildbret]
+quellen: [thjg-2025, bjagdg-2026, lra-sm-2021-thjgavo-lesefassung, martin-2017-bleifreie-munition-jagd, kelle-2013-6000-nachsuchen, baumann-2003-bewegungsjagd-solothurn, spichale-engel-2010-ansitzdrueckjagd, heute-2022-rehwildprojekt-nrw, svlfg-2024-vsg-4-4-jagd, walch-2023-pirsch-hundeentschaedigung, tier-lmhv-2026, ljv-th-2026-bestaetigte-schweisshundefuehrer, ljv-th-2026-jagdhundefoerderung, ljv-th-2023-thuerjhvo-thuerjhpr, gentsch-2018-cortisol-trauma-jagdart, kuhnhenn-2025-drueckjagd-wildbretqualitaet, tomljanovic-2022-todeszeit-fleischqualitaet, svlfg-2025-versichert-bei-der-jagd, shs-mitteldeutschland-2026-nachsuche, kjs-ploen-2026-schweisshundefuehrer, tlt-2017-drs-6-4860-jagd-suedthueringen, deutz-pless-2006-oebf-stoeberjagd-wildbret, aebischer-2014-schussgenauigkeit-hirsche-uk, bradshaw-bateson-2000-rotwild-tierschutz-abschuss]
 ---
 
 # Nachsuche
@@ -66,4 +66,4 @@ Bei Bewegungsjagden müssen Schweißhundgespanne eingeplant werden (1–2 je Jag
 ## Offene Fragen
 
 - Nachsuchenzahlen der Thüringer Schweißhundeführer (die Zahl der bestätigten Führer ist jetzt belegt, ihre Einsätze nicht; eine Landtagsanfrage dazu wurde nicht gefunden).
-- Anteil der nicht gefundenen Stücke an allen beschossenen Stücken (Krankschussrate).
+- Anteil der nicht gefundenen Stücke an allen beschossenen Stücken (Krankschussrate) in Deutschland. Für die Einzeljagd in Großbritannien liegen Selbstangaben vor: 1,2 % aller ersten Schüsse über mehrere Hirscharten [aebischer-2014-schussgenauigkeit-hirsche-uk, Results], 2 % der beschossenen Stücke bei Rotwild [bradshaw-bateson-2000-rotwild-tierschutz-abschuss, S. 13].
