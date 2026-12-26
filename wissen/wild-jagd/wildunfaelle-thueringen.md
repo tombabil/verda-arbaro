@@ -2,9 +2,9 @@
 titel: Wildunfälle in Thüringen
 thema: wild-jagd
 status: belegt
-stand: 2026-12-22
+stand: 2026-12-26
 geltung: Thüringen
-quellen: [tls-2026-strassenverkehrsunfaelle-2025, djv-2026-wildunfallstatistik, gdv-2026-wildunfaelle-2025, proplanta-2026-wildunfaelle-thueringen, djv-2025-wild-bericht-2023, djv-2026-jahresstrecken-laender, steiner-2021-rehwildunfaelle-mondphase, jevremovic-2026-wildunfaelle-wetterextreme]
+quellen: [tls-2026-strassenverkehrsunfaelle-2025, djv-2026-wildunfallstatistik, gdv-2026-wildunfaelle-2025, proplanta-2026-wildunfaelle-thueringen, djv-2025-wild-bericht-2023, djv-2026-jahresstrecken-laender, steiner-2021-rehwildunfaelle-mondphase, jevremovic-2026-wildunfaelle-wetterextreme, colino-rabanal-2018-mond-huftier-verkehrsunfaelle]
 ---
 
 # Wildunfälle in Thüringen
@@ -49,7 +49,7 @@ Bezogen auf die Jahresstrecke 2024/25 (Rehwild 41.063, Schwarzwild 34.934, Rotwi
 
 Kennzahlen: `../zahlen/wildarten-thueringen.json`, Kennungen `wa-wildunfall-*`.
 
-**Zeit, Wetter und Mond (Ergänzung 22.12.2026; keine Thüringer Daten).** Für Rehwildunfälle im Burgenland entfielen 52,4 % auf die Nacht, 25,4 % auf den Tag und 22,3 % auf die Dämmerung; am häufigsten waren sie im November (11,0 %), am seltensten im Februar (5,9 %), unter den Wochentagen am Freitag (16,2 %); um Vollmond waren sie häufiger [steiner-2021-rehwildunfaelle-mondphase, Tab. 2]. In Serbien (alle Arten) senkte mäßiger Regen die gemeldeten Unfälle auf das 0,82-Fache, starker Regen auf 0,76, Schneetage auf 0,78, Trockenperioden ab sieben Tagen um rund 10 %; am Tag eines Temperatursturzes stiegen sie auf das 1,15-Fache, Tagesmitteltemperatur und Luftdruck wirkten nicht für sich [jevremovic-2026-wildunfaelle-wetterextreme, Ergebnisse]. Die Übertragung auf Thüringen ist eine Annahme; Einzelheiten und Kennzahlen in `wetter-mond-wild-und-jagd.md`.
+**Zeit, Wetter und Mond (Ergänzung 22.12.2026; keine Thüringer Daten).** Für Rehwildunfälle im Burgenland entfielen 52,4 % auf die Nacht, 25,4 % auf den Tag und 22,3 % auf die Dämmerung; am häufigsten waren sie im November (11,0 %), am seltensten im Februar (5,9 %), unter den Wochentagen am Freitag (16,2 %); um Vollmond waren sie häufiger [steiner-2021-rehwildunfaelle-mondphase, Tab. 2]. In Nordwestspanien gab es bei Vollmond nachts 71 % mehr Unfälle mit Rehen und 29 % mehr mit Wildschweinen als bei Neumond [colino-rabanal-2018-mond-huftier-verkehrsunfaelle, S. 685]. In Serbien (alle Arten) senkte mäßiger Regen die gemeldeten Unfälle auf das 0,82-Fache, starker Regen auf 0,76, Schneetage auf 0,78, Trockenperioden ab sieben Tagen um rund 10 %; am Tag eines Temperatursturzes stiegen sie auf das 1,15-Fache, Tagesmitteltemperatur und Luftdruck wirkten nicht für sich [jevremovic-2026-wildunfaelle-wetterextreme, Ergebnisse]. Die Übertragung auf Thüringen ist eine Annahme; Einzelheiten und Kennzahlen in `wetter-mond-wild-und-jagd.md`.
 
 ## Streitpunkte
 

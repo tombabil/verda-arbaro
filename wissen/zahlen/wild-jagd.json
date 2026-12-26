@@ -3996,5 +3996,400 @@
     "fundstelle": "§ 2",
     "status": "belegt",
     "anmerkung": "16.10. bis 15.1.; Tag 15 liegt im Folgejahr. Nach dem vorhandenen Steckbrief, nicht neu am Text geprüft."
+  },
+  {
+    "id": "lw1-fuchs-winterstrecke-wales",
+    "groesse": "Im Winter erlegte Füchse je Fläche, ohne erkennbare Senkung der Dichte",
+    "wert": 3.59,
+    "spanne": [
+      0.43,
+      17.46
+    ],
+    "einheit": "Füchse/km²",
+    "bezugsjahr": 2004,
+    "geltung": "Wales, 29 Fichten-Wirtschaftswälder",
+    "quelle": "baker-harris-2006-fuchsbejagung-wales",
+    "fundstelle": "S. 105",
+    "status": "belegt",
+    "anmerkung": "Standardabweichung 3,80"
+  },
+  {
+    "id": "lw1-fuchs-strecke-nancy-gesamt",
+    "groesse": "Jährliche Fuchsstrecke aus Jagd, Fang und zusätzlichem Nachtabschuss, ohne Rückgang der Häufigkeit",
+    "spanne": [
+      1.07,
+      1.19
+    ],
+    "einheit": "Füchse/km² und Jahr",
+    "bezugsjahr": 2012,
+    "geltung": "Raum Nancy, 693 km², 2008–2012",
+    "quelle": "comte-2017-fuchsbejagung-fuchsbandwurm",
+    "fundstelle": "Tab. 1; eigene Summe",
+    "status": "belegt",
+    "anmerkung": "Zusatzstrecke 0,15–0,35 plus 0,80–0,92 im Département"
+  },
+  {
+    "id": "lw1-fuchsbandwurm-befall-nancy-bejagt",
+    "groesse": "Befallsrate Fuchsbandwurm im vierten Jahr zusätzlicher Bejagung",
+    "wert": 55,
+    "einheit": "%",
+    "bezugsjahr": 2012,
+    "geltung": "Raum Nancy",
+    "quelle": "comte-2017-fuchsbejagung-fuchsbandwurm",
+    "fundstelle": "Tab. 4, S. 183",
+    "status": "belegt",
+    "anmerkung": "erstes Jahr 40 %; Vergleichsgebiet 45, 44, 40, 40 %"
+  },
+  {
+    "id": "lw1-elster-einjaehrige-anteil",
+    "groesse": "Anteil einjähriger Tiere an gefangenen Elstern",
+    "wert": 47,
+    "einheit": "%",
+    "bezugsjahr": 2005,
+    "geltung": "Frankreich",
+    "quelle": "chiron-julliard-2013-fallenfang-schadvoegel-frankreich",
+    "fundstelle": "Ergebnisse",
+    "status": "belegt",
+    "anmerkung": "1.649 Flügel; steigt mit dem Fangaufwand"
+  },
+  {
+    "id": "lw1-sw-lambda-schlecht",
+    "groesse": "Wachstumsfaktor eines bejagten Wildschweinbestands in schlechten Jahren",
+    "wert": 0.85,
+    "einheit": "Faktor je Jahr",
+    "bezugsjahr": 2005,
+    "geltung": "Mitteleuropa (Modell, Daten überwiegend Ostdeutschland)",
+    "quelle": "bieber-ruf-2005-populationsdynamik-wildschwein",
+    "fundstelle": "Tab. 3, S. 1207",
+    "status": "belegt",
+    "anmerkung": "Jagd ist in den Überlebensraten enthalten; keine Dichteabhängigkeit"
+  },
+  {
+    "id": "lw1-sw-lambda-mittel",
+    "groesse": "Wachstumsfaktor eines bejagten Wildschweinbestands in mittleren Jahren",
+    "wert": 1.09,
+    "einheit": "Faktor je Jahr",
+    "bezugsjahr": 2005,
+    "geltung": "Mitteleuropa (Modell, Daten überwiegend Ostdeutschland)",
+    "quelle": "bieber-ruf-2005-populationsdynamik-wildschwein",
+    "fundstelle": "Tab. 3, S. 1207",
+    "status": "belegt",
+    "anmerkung": "Jagd ist in den Überlebensraten enthalten; keine Dichteabhängigkeit"
+  },
+  {
+    "id": "lw1-sw-lambda-gut",
+    "groesse": "Wachstumsfaktor eines bejagten Wildschweinbestands in guten Jahren",
+    "wert": 1.63,
+    "einheit": "Faktor je Jahr",
+    "bezugsjahr": 2005,
+    "geltung": "Mitteleuropa (Modell, Daten überwiegend Ostdeutschland)",
+    "quelle": "bieber-ruf-2005-populationsdynamik-wildschwein",
+    "fundstelle": "Tab. 3, S. 1207",
+    "status": "belegt",
+    "anmerkung": "Jagd ist in den Überlebensraten enthalten; keine Dichteabhängigkeit"
+  },
+  {
+    "id": "lw1-sw-ueberleben-frischling-schlecht",
+    "groesse": "Jährliches Überleben Frischlinge, Bedingungen schlecht",
+    "wert": 0.25,
+    "einheit": "Anteil/a",
+    "bezugsjahr": 2005,
+    "geltung": "Mitteleuropa (Lebenstafel nach Briedermann 1990)",
+    "quelle": "bieber-ruf-2005-populationsdynamik-wildschwein",
+    "fundstelle": "Tab. 2, S. 1205",
+    "status": "belegt",
+    "anmerkung": "einschließlich Jagd"
+  },
+  {
+    "id": "lw1-sw-ueberleben-ueberlaeufer-schlecht",
+    "groesse": "Jährliches Überleben Überläufer, Bedingungen schlecht",
+    "wert": 0.31,
+    "einheit": "Anteil/a",
+    "bezugsjahr": 2005,
+    "geltung": "Mitteleuropa (Lebenstafel nach Briedermann 1990)",
+    "quelle": "bieber-ruf-2005-populationsdynamik-wildschwein",
+    "fundstelle": "Tab. 2, S. 1205",
+    "status": "belegt",
+    "anmerkung": "einschließlich Jagd"
+  },
+  {
+    "id": "lw1-sw-ueberleben-bache-schlecht",
+    "groesse": "Jährliches Überleben ältere Bachen, Bedingungen schlecht",
+    "wert": 0.58,
+    "einheit": "Anteil/a",
+    "bezugsjahr": 2005,
+    "geltung": "Mitteleuropa (Lebenstafel nach Briedermann 1990)",
+    "quelle": "bieber-ruf-2005-populationsdynamik-wildschwein",
+    "fundstelle": "Tab. 2, S. 1205",
+    "status": "belegt",
+    "anmerkung": "einschließlich Jagd"
+  },
+  {
+    "id": "lw1-sw-ueberleben-frischling-mittel",
+    "groesse": "Jährliches Überleben Frischlinge, Bedingungen mittel",
+    "wert": 0.33,
+    "einheit": "Anteil/a",
+    "bezugsjahr": 2005,
+    "geltung": "Mitteleuropa (Lebenstafel nach Briedermann 1990)",
+    "quelle": "bieber-ruf-2005-populationsdynamik-wildschwein",
+    "fundstelle": "Tab. 2, S. 1205",
+    "status": "belegt",
+    "anmerkung": "einschließlich Jagd"
+  },
+  {
+    "id": "lw1-sw-ueberleben-ueberlaeufer-mittel",
+    "groesse": "Jährliches Überleben Überläufer, Bedingungen mittel",
+    "wert": 0.4,
+    "einheit": "Anteil/a",
+    "bezugsjahr": 2005,
+    "geltung": "Mitteleuropa (Lebenstafel nach Briedermann 1990)",
+    "quelle": "bieber-ruf-2005-populationsdynamik-wildschwein",
+    "fundstelle": "Tab. 2, S. 1205",
+    "status": "belegt",
+    "anmerkung": "einschließlich Jagd"
+  },
+  {
+    "id": "lw1-sw-ueberleben-bache-mittel",
+    "groesse": "Jährliches Überleben ältere Bachen, Bedingungen mittel",
+    "wert": 0.66,
+    "einheit": "Anteil/a",
+    "bezugsjahr": 2005,
+    "geltung": "Mitteleuropa (Lebenstafel nach Briedermann 1990)",
+    "quelle": "bieber-ruf-2005-populationsdynamik-wildschwein",
+    "fundstelle": "Tab. 2, S. 1205",
+    "status": "belegt",
+    "anmerkung": "einschließlich Jagd"
+  },
+  {
+    "id": "lw1-sw-ueberleben-frischling-gut",
+    "groesse": "Jährliches Überleben Frischlinge, Bedingungen gut",
+    "wert": 0.52,
+    "einheit": "Anteil/a",
+    "bezugsjahr": 2005,
+    "geltung": "Mitteleuropa (Lebenstafel nach Briedermann 1990)",
+    "quelle": "bieber-ruf-2005-populationsdynamik-wildschwein",
+    "fundstelle": "Tab. 2, S. 1205",
+    "status": "belegt",
+    "anmerkung": "einschließlich Jagd"
+  },
+  {
+    "id": "lw1-sw-ueberleben-ueberlaeufer-gut",
+    "groesse": "Jährliches Überleben Überläufer, Bedingungen gut",
+    "wert": 0.6,
+    "einheit": "Anteil/a",
+    "bezugsjahr": 2005,
+    "geltung": "Mitteleuropa (Lebenstafel nach Briedermann 1990)",
+    "quelle": "bieber-ruf-2005-populationsdynamik-wildschwein",
+    "fundstelle": "Tab. 2, S. 1205",
+    "status": "belegt",
+    "anmerkung": "einschließlich Jagd"
+  },
+  {
+    "id": "lw1-sw-ueberleben-bache-gut",
+    "groesse": "Jährliches Überleben ältere Bachen, Bedingungen gut",
+    "wert": 0.71,
+    "einheit": "Anteil/a",
+    "bezugsjahr": 2005,
+    "geltung": "Mitteleuropa (Lebenstafel nach Briedermann 1990)",
+    "quelle": "bieber-ruf-2005-populationsdynamik-wildschwein",
+    "fundstelle": "Tab. 2, S. 1205",
+    "status": "belegt",
+    "anmerkung": "einschließlich Jagd"
+  },
+  {
+    "id": "lw1-sw-geburten-je-stueck-gut",
+    "groesse": "Frischlinge je Stück des Bestands vor der Frischzeit, gute Bedingungen",
+    "wert": 1.9,
+    "spanne": [
+      1.6,
+      1.9
+    ],
+    "einheit": "Frischlinge/Stück",
+    "bezugsjahr": 2005,
+    "geltung": "Mitteleuropa (Lebenstafel)",
+    "quelle": "bieber-ruf-2005-populationsdynamik-wildschwein",
+    "fundstelle": "Tab. 2, S. 1205; eigene Rechnung mit stabilem Altersaufbau",
+    "status": "schaetzung",
+    "anmerkung": "schlecht 1,6, mittel 1,7; vor allen Verlusten"
+  },
+  {
+    "id": "lw1-rot-kaelber-je-100-weiblich-polen",
+    "groesse": "Führende weibliche Tiere je 100 beprobte weibliche Tiere ab einem Jahr",
+    "wert": 52,
+    "einheit": "Kälber/100 weibliche Tiere",
+    "bezugsjahr": 2011,
+    "geltung": "Nordostpolen, mit Wolf und Luchs",
+    "quelle": "borowik-2016-rotwild-fertilitaet-ueberleben-polen",
+    "fundstelle": "V-S. 5",
+    "status": "belegt",
+    "anmerkung": "Dichte 2,6–7,6 je km²"
+  },
+  {
+    "id": "lw1-rot-kaelberueberleben-halbjahr-polen",
+    "groesse": "Kälberüberleben bis zum Alter von einem halben Jahr",
+    "wert": 73,
+    "spanne": [
+      61,
+      93
+    ],
+    "einheit": "%",
+    "bezugsjahr": 2011,
+    "geltung": "Nordostpolen, mit Wolf und Luchs",
+    "quelle": "borowik-2016-rotwild-fertilitaet-ueberleben-polen",
+    "fundstelle": "V-S. 5",
+    "status": "belegt",
+    "anmerkung": "indirekt aus Trächtigkeit und Milchleistung; Spanne nach Alter der Mutter"
+  },
+  {
+    "id": "lw1-rot-traechtig-polen",
+    "groesse": "Trächtige weibliche Tiere ab einem Jahr",
+    "wert": 85,
+    "einheit": "%",
+    "bezugsjahr": 2011,
+    "geltung": "Nordostpolen",
+    "quelle": "borowik-2016-rotwild-fertilitaet-ueberleben-polen",
+    "fundstelle": "Ergebnisse",
+    "status": "belegt",
+    "anmerkung": "einjährig 40 %, zweijährig 88 %"
+  },
+  {
+    "id": "lw1-rot-schmaltier-gewicht-dichte",
+    "groesse": "Aufbruchgewicht Schmaltier bei hoher und bei niedriger Dichte",
+    "spanne": [
+      43.0,
+      48.4
+    ],
+    "einheit": "kg",
+    "bezugsjahr": 2002,
+    "geltung": "La Petite Pierre (Vogesen)",
+    "quelle": "bonenfant-2002-rotwild-dichte-lebenslauf",
+    "fundstelle": "S. 449",
+    "status": "belegt",
+    "anmerkung": "Dichte nur als Index"
+  },
+  {
+    "id": "lw1-rot-hirschkalb-gewicht-dichte",
+    "groesse": "Aufbruchgewicht Hirschkalb bei hoher und bei niedriger Dichte",
+    "spanne": [
+      30.6,
+      34.8
+    ],
+    "einheit": "kg",
+    "bezugsjahr": 2002,
+    "geltung": "La Petite Pierre (Vogesen)",
+    "quelle": "bonenfant-2002-rotwild-dichte-lebenslauf",
+    "fundstelle": "S. 449",
+    "status": "belegt",
+    "anmerkung": "Dichte nur als Index"
+  },
+  {
+    "id": "lw1-rot-schmaltier-traechtig-dichte",
+    "groesse": "Anteil trächtiger Schmaltiere bei hoher und bei niedriger Dichte",
+    "spanne": [
+      0.06,
+      0.63
+    ],
+    "einheit": "Anteil",
+    "bezugsjahr": 2002,
+    "geltung": "La Petite Pierre (Vogesen)",
+    "quelle": "bonenfant-2002-rotwild-dichte-lebenslauf",
+    "fundstelle": "S. 450",
+    "status": "belegt",
+    "anmerkung": "Alttiere unverändert rund 0,85"
+  },
+  {
+    "id": "lw1-reh-fluchtdistanz-feld-median",
+    "groesse": "Fluchtdistanz des Rehs vor einem Menschen zu Fuß auf offener Fläche, Median",
+    "wert": 125,
+    "einheit": "m",
+    "bezugsjahr": 2017,
+    "geltung": "Aurignac, Südwestfrankreich, bejagt, März und April",
+    "quelle": "bonnot-2017-reh-fluchtverhalten",
+    "fundstelle": "S. 37",
+    "status": "belegt",
+    "anmerkung": "nur Annäherungen ab 125 m Startabstand ausgewertet"
+  },
+  {
+    "id": "lw1-reh-aufwerfen-bis-flucht",
+    "groesse": "Annäherung zwischen Aufwerfen und Flucht des Rehs",
+    "wert": 30,
+    "spanne": [
+      0,
+      184
+    ],
+    "einheit": "m",
+    "bezugsjahr": 2017,
+    "geltung": "Aurignac, Südwestfrankreich",
+    "quelle": "bonnot-2017-reh-fluchtverhalten",
+    "fundstelle": "Ergebnisse",
+    "status": "belegt",
+    "anmerkung": "Standardabweichung 30 m"
+  },
+  {
+    "id": "lw1-sika-flucht-stehenbleiben",
+    "groesse": "Anteil fliehender Sikarudel, wenn der Mensch stehen bleibt",
+    "wert": 77,
+    "einheit": "%",
+    "bezugsjahr": 1995,
+    "geltung": "Tanzawa, Japan, Wanderwege",
+    "quelle": "borkowski-2001-sikahirsch-fluchtverhalten",
+    "fundstelle": "S. 200, Abb. 5 (abgelesen)",
+    "status": "belegt",
+    "anmerkung": "beim Weitergehen rund 45 %; p = 0,0001"
+  },
+  {
+    "id": "lw1-pirsch-rot-zwei-schuesse",
+    "groesse": "Rotwild mit zwei oder mehr Schüssen bei der Pirsch",
+    "wert": 11,
+    "einheit": "%",
+    "bezugsjahr": 1996,
+    "geltung": "Südwestengland, erfahrene Schützen",
+    "quelle": "bradshaw-bateson-2000-rotwild-tierschutz-abschuss",
+    "fundstelle": "S. 13, 20",
+    "status": "belegt",
+    "anmerkung": "Selbstangaben"
+  },
+  {
+    "id": "lw1-pirsch-rot-verletzt-entkommen",
+    "groesse": "Bei der Pirsch verletzt entkommenes Rotwild",
+    "wert": 2,
+    "spanne": [
+      0,
+      3.5
+    ],
+    "einheit": "%",
+    "bezugsjahr": 1996,
+    "geltung": "Südwestengland, erfahrene Schützen",
+    "quelle": "bradshaw-bateson-2000-rotwild-tierschutz-abschuss",
+    "fundstelle": "S. 13, 20",
+    "status": "belegt",
+    "anmerkung": "Selbstangaben, eher zu niedrig"
+  },
+  {
+    "id": "lw1-sw-kochverlust-drueckjagd",
+    "groesse": "Kochverlust von Wildschweinfleisch nach Hundedrückjagd",
+    "wert": 29.91,
+    "einheit": "%",
+    "bezugsjahr": 2014,
+    "geltung": "Mittelitalien, 16 Sauen",
+    "quelle": "cifuni-2014-jagdmethode-fleischqualitaet",
+    "fundstelle": "Tab. 3, S. 522",
+    "status": "belegt",
+    "anmerkung": "Einzelabschuss 32,85 % (9 Sauen)"
+  },
+  {
+    "id": "lw1-ablenkfuetterung-mais-schaden",
+    "groesse": "Schaden an Weinbergen vor und mit Ablenkfütterung",
+    "spanne": [
+      151,
+      193
+    ],
+    "einheit": "kg/ha",
+    "bezugsjahr": 1993,
+    "geltung": "Puéchabon, Südfrankreich, 125 ha Weinberge",
+    "quelle": "calenge-2004-ablenkfuetterung-mais-weinberge",
+    "fundstelle": "Tab. 1, S. 117",
+    "status": "belegt",
+    "anmerkung": "193 auf 151 kg/ha, nicht gesichert (P = 0,08)"
   }
 ]

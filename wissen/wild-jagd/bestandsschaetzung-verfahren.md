@@ -2,9 +2,9 @@
 titel: Schalenwildbestand schätzen – Verfahren ohne Wildkameras, Genauigkeit, Aufwand, Kosten
 thema: wild-jagd
 status: belegt
-stand: 2026-12-23
+stand: 2026-12-26
 geltung: Deutschland, Mitteleuropa; Thüringen-Bezug ausgewiesen
-quellen: [graeber-2016-dbu-methodenvergleich-huftiere, ehrhart-2016-wildmanagement-nationalparke, mayle-1999-how-many-deer, buesching-2014-freiwillige-losungszaehlung, voth-meyer-2015-losungszaehlung-mv, krueger-2010-losungszaehlung-mueritz, stubbe-1996-losungsunterschiede-schalenwild, tottewitz-1996-losungszaehlung-thueringen, tottewitz-1996-rasterflaechennetz-losungszaehlung, tottewitz-1999-losungszaehlung-thueringen-landesweit, ebert-2021-rotwild-kot-dna-dichte, ebert-2012-wildschwein-kot-dna-pfaelzerwald, ebert-2007-wildschwein-haar-kot-pfaelzerwald, kolodziej-2012-wildschwein-genotypisierung-diss, ebert-klamm-2022-kotgenotypisierung-hainich, fechter-2023-rotwildkonzeption-nordschwarzwald, hohmann-2015-vortrag-schalenwild-hunsrueck, schneider-2021-wildtiermonitoring-hunsrueck-hochwald, strauss-2020-scheinwerfertaxation-feldhase, franke-2012-ir-vis-befliegung-huftiere, franke-ebert-2020-befliegung-reinhardswald, franke-2025-befliegung-krofdorfer-forst, franke-2025-befliegung-burgwald-kellerwald, troeger-hohmann-2021-drohne-waermebild, harrower-2025-drohnenzaehlung-hamburg, wohlfahrt-2025-drohne-reh-dichte, borkowski-2011-zaehltreiben-simulation, marcon-2019-reh-zaehlmethoden-vergleich, jedrzejewska-1997-bialowieza-huftiere-dichte, luke-2026-wildlife-triangle-schneespur, vincent-1991-reh-kilometerindex, chevrier-2015-ice-fiches-techniques, petrak-2022-beobachtungen-im-revier, donini-2021-rotwild-kohortenanalyse, jfk-2022-jagdplanung-rothirsch-schweiz, ajf-gr-2026-jagdplanung-rothirsch, hmlu-2025-erlass-abschussplanung, hmlu-2025-richtlinie-schalenwild, hunger-herzog-2019-rotwild-erzgebirge, andersen-1953-reh-kaloe-totalabschuss, graeber-strauss-2021-unterschaetztes-reh, pettorelli-2002-reh-koerpermasse-dichte, thjgavo-2026, lra-sm-2021-thjgavo-lesefassung, tlt-2023-drs-7-8215-muffelwild, tlt-2025-drs-8-2194-muffelwild, bjagdg-2026, waffg-2020, eu-2019-947-uas-betrieb, luftvo-2025, djv-2025-nachtsichttechnik-laender, bmdv-2024-allgemeinverfuegung-wildtierrettung, nlp-hainich-2026-losung-schwarzwild, wuh-2019-schwarzwild-hainich, feuereisel-2008-rotwild-erzgebirge]
+quellen: [graeber-2016-dbu-methodenvergleich-huftiere, ehrhart-2016-wildmanagement-nationalparke, mayle-1999-how-many-deer, buesching-2014-freiwillige-losungszaehlung, voth-meyer-2015-losungszaehlung-mv, krueger-2010-losungszaehlung-mueritz, stubbe-1996-losungsunterschiede-schalenwild, tottewitz-1996-losungszaehlung-thueringen, tottewitz-1996-rasterflaechennetz-losungszaehlung, tottewitz-1999-losungszaehlung-thueringen-landesweit, ebert-2021-rotwild-kot-dna-dichte, ebert-2012-wildschwein-kot-dna-pfaelzerwald, ebert-2007-wildschwein-haar-kot-pfaelzerwald, kolodziej-2012-wildschwein-genotypisierung-diss, ebert-klamm-2022-kotgenotypisierung-hainich, fechter-2023-rotwildkonzeption-nordschwarzwald, hohmann-2015-vortrag-schalenwild-hunsrueck, schneider-2021-wildtiermonitoring-hunsrueck-hochwald, strauss-2020-scheinwerfertaxation-feldhase, franke-2012-ir-vis-befliegung-huftiere, franke-ebert-2020-befliegung-reinhardswald, franke-2025-befliegung-krofdorfer-forst, franke-2025-befliegung-burgwald-kellerwald, troeger-hohmann-2021-drohne-waermebild, harrower-2025-drohnenzaehlung-hamburg, wohlfahrt-2025-drohne-reh-dichte, borkowski-2011-zaehltreiben-simulation, marcon-2019-reh-zaehlmethoden-vergleich, jedrzejewska-1997-bialowieza-huftiere-dichte, luke-2026-wildlife-triangle-schneespur, vincent-1991-reh-kilometerindex, chevrier-2015-ice-fiches-techniques, petrak-2022-beobachtungen-im-revier, donini-2021-rotwild-kohortenanalyse, jfk-2022-jagdplanung-rothirsch-schweiz, ajf-gr-2026-jagdplanung-rothirsch, hmlu-2025-erlass-abschussplanung, hmlu-2025-richtlinie-schalenwild, hunger-herzog-2019-rotwild-erzgebirge, andersen-1953-reh-kaloe-totalabschuss, graeber-strauss-2021-unterschaetztes-reh, pettorelli-2002-reh-koerpermasse-dichte, thjgavo-2026, lra-sm-2021-thjgavo-lesefassung, tlt-2023-drs-7-8215-muffelwild, tlt-2025-drs-8-2194-muffelwild, bjagdg-2026, waffg-2020, eu-2019-947-uas-betrieb, luftvo-2025, djv-2025-nachtsichttechnik-laender, bmdv-2024-allgemeinverfuegung-wildtierrettung, nlp-hainich-2026-losung-schwarzwild, wuh-2019-schwarzwild-hainich, feuereisel-2008-rotwild-erzgebirge, campbell-2004-pellet-count-precision-cost, daniels-2006-rotwild-zaehlmethoden-kosten, bonenfant-2002-rotwild-dichte-lebenslauf]
 ---
 
 # Schalenwildbestand schätzen – Verfahren ohne Wildkameras
@@ -76,6 +76,7 @@ Bei gleicher Haufenzahl unterscheiden sich die errechneten Dichten deshalb um de
 - Praxis in Mecklenburg-Vorpommern und Brandenburg 2002–2007 [voth-meyer-2015-losungszaehlung-mv, S. 113–115, 124–126]:
   - Die errechneten Bestände sprangen mit dem Winter. Im Nationalpark Müritz ergab Rotwild erst +13 %, dann fast −60 %; bei Beeskow erst +62 %, danach ein Absturz auf etwa ein Drittel.
   - Brauchbar war das Verfahren nur im Nadelwald und nur über Reihen von fünf und mehr Jahren. Mecklenburg-Vorpommern beendete es 2007.
+- Schottische Wälder und Heiden (26 Gebiete, 1.483–16.162 ha) [campbell-2004-pellet-count-precision-cost, Tab. 4]: Variationskoeffizient der einmaligen Zählung 9–23 %, der Zählung auf vorher geräumten Streifen 11–29 %. Die Unsicherheit der Losungsrate ist darin nicht enthalten.
 - Ein Abgleich der Losungszählung mit einem genau bekannten Bestand wurde in den gelesenen Quellen nicht gefunden.
 
 **Fehlerquellen:**
@@ -87,6 +88,7 @@ Bei gleicher Haufenzahl unterscheiden sich die errechneten Dichten deshalb um de
 **Aufwand und Kosten:**
 - In Thüringen dauerten Anlage und Zählung einen halben bis einen Tag je Revier [tottewitz-1996-losungszaehlung-thueringen, S. 116]. Ausreichend waren 140–250 Trakte je Forstamt [tottewitz-1996-rasterflaechennetz-losungszaehlung, S. 112–113].
 - Etwa 0,50 €/ha bei 10.000 ha [ehrhart-2016-wildmanagement-nationalparke, S. 42–43]. Im Nationalpark Jasmund kostete die Losungszählung 240 Stunden im Jahr (ebd., S. 59–60).
+- Schottland, mit Fahrt und Auswertung: je Probestreifen von 50 m² rund 80 Minuten bei einmaliger Zählung, 140 bei Räumung und zweiter Zählung [campbell-2004-pellet-count-precision-cost, Tab. 5]. 100 geräumte Streifen kosten also rund 230 Stunden (eigene Rechnung). Die Autoren raten trotzdem dazu, weil die einmalige Zählung zusätzlich einen Zerfallsversuch am Ort braucht.
 
 **Thüringen:**
 - Forstämter Ilmenau, Schmiedefeld und Schleusingen, 1992/93–1994/95: Das Rotwild sank von 5,3–15,7 auf 2,9–7,1 Stück je 100 ha. Die neue Schäle ging mit der Dichte zurück (Korrelation 0,8). Verbiss allein hätte falsche Trends angezeigt [tottewitz-1996-losungszaehlung-thueringen, S. 116–124, Tab. 2].
@@ -218,7 +220,7 @@ Frankreich steuert die Jagd seit Jahren über „Indikatoren ökologischen Wande
 - Aufwand ein Personentag je 30 Tiere, Gerät 70–270 € (Stand 2015);
 - Auslegung nur über mindestens vier bis fünf Jahre und zusammen mit Abundanz- und Verbissindizes [chevrier-2015-ice-fiches-techniques, S. 11, 39–41, 53–54].
 
-Beim Reh wirkt die Dichte verzögert: Je Reh und km² mehr im Geburtsjahr waren die Tiere als Erwachsene rund 0,2 kg leichter [pettorelli-2002-reh-koerpermasse-dichte, S. 750]. Thüringen nennt in der Mustersatzung der Hegegemeinschaften die „körperliche Verfassung des Wildes“ als Analysegegenstand [lra-sm-2021-thjgavo-lesefassung, Ergänzung, S. 40], Hessen als amtlichen Weiser [hmlu-2025-richtlinie-schalenwild, Abschnitt 1].
+Beim Reh wirkt die Dichte verzögert: Je Reh und km² mehr im Geburtsjahr waren die Tiere als Erwachsene rund 0,2 kg leichter [pettorelli-2002-reh-koerpermasse-dichte, S. 750]. Beim Rotwild in den Vogesen wogen Schmaltiere nach einer Absenkung aufgebrochen 48,4 statt 43,0 kg, Hirschkälber 34,8 statt 30,6 kg; trächtig waren 63 statt 6 % der Schmaltiere. Die Alttiere blieben bei rund 85 % [bonenfant-2002-rotwild-dichte-lebenslauf, S. 449–450]. Als Weiser taugen also Kälber und Schmaltiere, nicht Alttiere. Eine Steigung je Stück fehlt, weil die Dichte dort nur als Index vorliegt. Thüringen nennt in der Mustersatzung der Hegegemeinschaften die „körperliche Verfassung des Wildes“ als Analysegegenstand [lra-sm-2021-thjgavo-lesefassung, Ergänzung, S. 40], Hessen als amtlichen Weiser [hmlu-2025-richtlinie-schalenwild, Abschnitt 1].
 
 ### 11. Was Thüringen amtlich verwendet
 
@@ -264,6 +266,8 @@ Die Faktoren in der vorletzten und letzten Zeile sind eigene Rechnungen.
 Ein Rotwild- oder Schwarzwild-Totalabschuss in einem Gatter mit vorheriger Schätzung wurde in frei lesbaren Quellen nicht gefunden. Die einschlägigen Rehgatter-Arbeiten stehen auf der Wunschliste.
 
 Kennzahlen: `../zahlen/bestandsschaetzung.json`, Kennungen `bs-*`.
+
+**Wiederholbar heißt nicht richtig (Ergänzung 26.12.2026).** Im schottischen Offenland streuten Wiederholungen je Verfahren nur um 5–16 % (Variationskoeffizient) [daniels-2006-rotwild-zaehlmethoden-kosten, S. 239, Tab. 2]. Zwischen den Verfahren lagen aber Welten: Im selben Gebiet ergaben sie im Mittel 280 (Infrarot), 575 (Losung), 625 (Hubschrauber) und 703 Stück (Boden). Die Kosten lagen bei 0,15–0,90 £ je ha (ebd., S. 244, Tab. 5). Für dichten Wald gelten diese Werte nicht.
 
 ## Streitpunkte
 
@@ -315,6 +319,6 @@ Die Faktoren der Schneefährten sind die Kehrwerte der Białowieża-Faktoren. Fe
 - Euro-Kosten für Zähltreiben und Fährtenzählung sowie aktuelle Preise 2026 für Befliegung und Drohne.
 - Zerfallsraten und Defäkationsraten unter Thüringer Bedingungen; Herkunft der Eberswalder Raten.
 - Totalabschüsse von Rotwild oder Schwarzwild in Gattern mit vorheriger Schätzung.
-- Nierenfettindex und Kälbergewicht des Rotwilds als Dichteweiser (Effektgröße).
+- Nierenfettindex des Rotwilds als Dichteweiser; Kälbergewicht des Rotwilds je Stück und 100 ha (die Richtung ist belegt).
 - Betreten und Starten im Wald nach Thüringer Waldrecht. Die Nachtflugregeln sind seit 21.12.2026 erledigt.
 - Thüringer Handreichung zum Drohneneinsatz im Wildtiermanagement (2024), Datei nicht abrufbar.

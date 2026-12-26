@@ -27,7 +27,7 @@ Neueres Feldexperiment im französischen Jura (Mittelgebirge mit viel Wald) mit 
 - Mit einem Umrechnungsfaktor von 2,5 aus einer früheren Distanzstudie schätzen die Autoren 3,8–6 Füchse/km² im Frühjahr im Offenland; die Entnahme lag größenordnungsmäßig unter 10 % (Berg) bzw. bis 16 % (Tieflage) des Bestands und reichte nicht, um die Dichte messbar zu senken (Discussion).
 - Füchse wurden meist nicht gezielt, sondern nebenbei bei anderen Jagden (z. B. auf Rehe) geschossen (Discussion).
 - Der Schutzstatus hatte keinen messbaren Einfluss auf Geflügelschäden; Füchse waren an mindestens 30 % der Übergriffe und 48 % der getöteten Vögel beteiligt (Results, Discussion).
-- Die Autoren verweisen auf ein ostfranzösisches Experiment, in dem auch intensive Bejagung die Fuchsdichte nicht senkte (Discussion; Bezug auf Comte et al. 2017, hier nur sekundär).
+- Die Autoren verweisen auf ein ostfranzösisches Experiment, in dem auch intensive Bejagung die Fuchsdichte nicht senkte (Discussion; Bezug auf Comte et al. 2017, am Original bestätigt: [comte-2017-fuchsbejagung-fuchsbandwurm]).
 
 ## Grenzen
 

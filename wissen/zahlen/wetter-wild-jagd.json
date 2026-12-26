@@ -457,5 +457,41 @@
     "fundstelle": "Kap. 5.3, Abb. 5.4–5.5",
     "status": "belegt",
     "anmerkung": ""
+  },
+  {
+    "id": "tw-wildunfall-nacht-vollmond-reh",
+    "groesse": "Nächtliche Wildunfälle mit Rehen, Vollmond gegen Neumond",
+    "wert": 71.3,
+    "einheit": "% mehr",
+    "bezugsjahr": 2007,
+    "geltung": "Kastilien und León, Spanien, 2003–2007",
+    "quelle": "colino-rabanal-2018-mond-huftier-verkehrsunfaelle",
+    "fundstelle": "S. 685",
+    "status": "belegt",
+    "anmerkung": "nur Nachtunfälle; Bewölkung nicht berücksichtigt"
+  },
+  {
+    "id": "tw-wildunfall-nacht-vollmond-schwarzwild",
+    "groesse": "Nächtliche Wildunfälle mit Wildschweinen, Vollmond gegen Neumond",
+    "wert": 28.8,
+    "einheit": "% mehr",
+    "bezugsjahr": 2007,
+    "geltung": "Kastilien und León, Spanien, 2003–2007",
+    "quelle": "colino-rabanal-2018-mond-huftier-verkehrsunfaelle",
+    "fundstelle": "S. 685",
+    "status": "belegt",
+    "anmerkung": "nur Nachtunfälle; Rotwild ohne gesicherten Unterschied"
+  },
+  {
+    "id": "tw-sw-nachtaktivitaet-mondlicht-toskana",
+    "groesse": "Nachtaktivität von Wildschweinen bei vollem Mondlicht gegenüber keinem",
+    "wert": 7,
+    "einheit": "% mehr",
+    "bezugsjahr": 2015,
+    "geltung": "Toskana, neun besenderte Sauen",
+    "quelle": "brivio-2017-aktivitaet-wildschwein-faktoren",
+    "fundstelle": "Abb. 3D (abgelesen); eigene Rechnung",
+    "status": "belegt",
+    "anmerkung": "rund 0,42 auf 0,45; in der Jagdzeit kein klarer Einfluss"
   }
 ]

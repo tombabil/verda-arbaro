@@ -26,7 +26,7 @@ Fotofallenstudie (25 Standorte, 2019–2020, 1.048 unabhängige Nachweise) zur n
 - Die Nachtaktivität war bei Indexwerten 0–2,5 am höchsten, fiel darüber stark ab und ging bei etwa 4 (heller Vollmond, klarer Himmel) gegen null (Ergebnisse, Abb. 3C).
 - Die Mondphase allein erklärte schlechter als die tatsächliche Helligkeit; die Autoren sehen daher keinen inneren Mondrhythmus, sondern eine Reaktion Nacht für Nacht (Diskussion).
 - Nachtaktivität im Jahresverlauf am höchsten um den 3. November (Jagdzeit, Laubfall), am niedrigsten um den 3. Mai (Ergebnisse, Abb. 3A).
-- Literaturüberblick: Brivio et al. (2017) fanden in Italien mehr Aktivität in hellen Nächten, Johann et al. (2020) in Baden-Württemberg keinen Mondeinfluss; Colino-Rabanal et al. (2018) berichten mehr Wildschwein-Verkehrsunfälle in hellen Nächten (Einleitung; nur sekundär).
+- Literaturüberblick: Brivio et al. (2017) fanden in Italien mehr Aktivität in hellen Nächten, Johann et al. (2020) in Baden-Württemberg keinen Mondeinfluss; Colino-Rabanal et al. (2018) berichten mehr Wildschwein-Verkehrsunfälle in hellen Nächten (Einleitung). Brivio und Colino-Rabanal sind inzwischen am Original gelesen: Der Unterschied bei Brivio ist klein und fehlt in der Jagdzeit [brivio-2017-aktivitaet-wildschwein-faktoren; colino-rabanal-2018-mond-huftier-verkehrsunfaelle].
 
 ## Grenzen
 

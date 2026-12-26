@@ -941,5 +941,89 @@
     "fundstelle": "PDF-S. 4–8",
     "status": "belegt",
     "anmerkung": "30–40 Flächen je Hegegemeinschaft."
+  },
+  {
+    "id": "bs-losung-vk-einmalzaehlung-schottland",
+    "groesse": "Variationskoeffizient der einmaligen Losungszählung",
+    "spanne": [
+      9,
+      23
+    ],
+    "einheit": "%",
+    "bezugsjahr": 2004,
+    "geltung": "Schottland, 26 Gebiete",
+    "quelle": "campbell-2004-pellet-count-precision-cost",
+    "fundstelle": "Tab. 4",
+    "status": "belegt",
+    "anmerkung": "ohne Unsicherheit der Losungsrate"
+  },
+  {
+    "id": "bs-losung-vk-raeumungszaehlung-schottland",
+    "groesse": "Variationskoeffizient der Losungszählung auf geräumten Streifen",
+    "spanne": [
+      11,
+      29
+    ],
+    "einheit": "%",
+    "bezugsjahr": 2004,
+    "geltung": "Schottland, 26 Gebiete",
+    "quelle": "campbell-2004-pellet-count-precision-cost",
+    "fundstelle": "Tab. 4",
+    "status": "belegt",
+    "anmerkung": "ohne Unsicherheit der Losungsrate"
+  },
+  {
+    "id": "bs-losung-zeit-je-streifen-einmal",
+    "groesse": "Zeit je Probestreifen (50 m²) bei einmaliger Losungszählung, mit Fahrt und Auswertung",
+    "wert": 80,
+    "einheit": "min",
+    "bezugsjahr": 2004,
+    "geltung": "Schottland",
+    "quelle": "campbell-2004-pellet-count-precision-cost",
+    "fundstelle": "Tab. 5",
+    "status": "belegt",
+    "anmerkung": "gerundet"
+  },
+  {
+    "id": "bs-losung-zeit-je-streifen-raeumung",
+    "groesse": "Zeit je Probestreifen (50 m²) bei Räumung und zweiter Zählung, mit Fahrt und Auswertung",
+    "wert": 140,
+    "einheit": "min",
+    "bezugsjahr": 2004,
+    "geltung": "Schottland",
+    "quelle": "campbell-2004-pellet-count-precision-cost",
+    "fundstelle": "Tab. 5",
+    "status": "belegt",
+    "anmerkung": "gerundet"
+  },
+  {
+    "id": "bs-rot-vk-bodenzaehlung-offenland",
+    "groesse": "Variationskoeffizient wiederholter Bodenzählungen von Rotwild",
+    "spanne": [
+      5,
+      11
+    ],
+    "einheit": "%",
+    "bezugsjahr": 2005,
+    "geltung": "Schottland, Offenland, drei Gebiete",
+    "quelle": "daniels-2006-rotwild-zaehlmethoden-kosten",
+    "fundstelle": "Tab. 2, S. 239",
+    "status": "belegt",
+    "anmerkung": "Wiederholbarkeit, nicht Richtigkeit"
+  },
+  {
+    "id": "bs-rot-kosten-bodenzaehlung-offenland",
+    "groesse": "Kosten der Bodenzählung von Rotwild",
+    "spanne": [
+      34,
+      58
+    ],
+    "einheit": "GBP/km²",
+    "bezugsjahr": 2005,
+    "geltung": "Schottland, Offenland",
+    "quelle": "daniels-2006-rotwild-zaehlmethoden-kosten",
+    "fundstelle": "Tab. 5, S. 244",
+    "status": "belegt",
+    "anmerkung": "150 £ je Personentag"
   }
 ]
