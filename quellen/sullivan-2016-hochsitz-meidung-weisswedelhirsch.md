@@ -27,4 +27,4 @@ Messung, ob Hirsche den Umkreis eines Hochsitzes nach einem Ansitz meiden. Unmit
 
 ## Grenzen
 
-Weißwedelhirsch, nur weibliche Tiere, Fütterungen und Wildäcker im Gebiet. Für den Tageseffekt passen Schätzwert und angegebener Vertrauensbereich in der Arbeit nicht zusammen; deshalb nur die Richtung verwenden.
+Weißwedelhirsch, nur weibliche Tiere, Fütterungen und Wildäcker im Gebiet. Für den Tageseffekt passen Schätzwert und angegebener Vertrauensbereich in der Arbeit nicht zusammen; deshalb nur die Richtung verwenden. Der begutachtete Artikel von 2018 (`sullivan-2018-danger-zone`) klärt das nicht.

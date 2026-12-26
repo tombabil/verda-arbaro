@@ -13,7 +13,7 @@ uebernahme: nur-zusammenfassung
 verlaesslichkeit: hoch
 ---
 
-Volltext gelesen (3 Seiten). Eine neuere Fassung von 2025 existiert, wurde aber nicht gelesen; die Gebühr kann sich geändert haben.
+Volltext gelesen (3 Seiten). Die neuere Fassung (Stand 12.09.2024) ist unter `zvl-2025-trichinenprobenahme-jaeger` erfasst; die Gebühren sind gleich geblieben.
 
 ## Wofür die Quelle taugt
 

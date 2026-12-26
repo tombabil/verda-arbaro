@@ -4,7 +4,7 @@ thema: wild-jagd
 status: belegt
 stand: 2026-12-26
 geltung: Thüringen
-quellen: [tls-2026-strassenverkehrsunfaelle-2025, djv-2026-wildunfallstatistik, gdv-2026-wildunfaelle-2025, proplanta-2026-wildunfaelle-thueringen, djv-2025-wild-bericht-2023, djv-2026-jahresstrecken-laender, steiner-2021-rehwildunfaelle-mondphase, jevremovic-2026-wildunfaelle-wetterextreme, colino-rabanal-2018-mond-huftier-verkehrsunfaelle, hothorn-2015-wildunfall-tageszeit-reh]
+quellen: [tls-2026-strassenverkehrsunfaelle-2025, djv-2026-wildunfallstatistik, gdv-2026-wildunfaelle-2025, proplanta-2026-wildunfaelle-thueringen, djv-2025-wild-bericht-2023, djv-2026-jahresstrecken-laender, steiner-2021-rehwildunfaelle-mondphase, jevremovic-2026-wildunfaelle-wetterextreme, colino-rabanal-2018-mond-huftier-verkehrsunfaelle, hothorn-2015-wildunfall-tageszeit-reh, steiner-2014-wildunfaelle-zeitmuster-review]
 ---
 
 # Wildunfälle in Thüringen
@@ -50,6 +50,8 @@ Bezogen auf die Jahresstrecke 2024/25 (Rehwild 41.063, Schwarzwild 34.934, Rotwi
 Kennzahlen: `../zahlen/wildarten-thueringen.json`, Kennungen `wa-wildunfall-*`.
 
 **Zeit, Wetter und Mond (Ergänzung 22.12.2026; keine Thüringer Daten).** Für Rehwildunfälle im Burgenland entfielen 52,4 % auf die Nacht, 25,4 % auf den Tag und 22,3 % auf die Dämmerung; am häufigsten waren sie im November (11,0 %), am seltensten im Februar (5,9 %), unter den Wochentagen am Freitag (16,2 %); um Vollmond waren sie häufiger [steiner-2021-rehwildunfaelle-mondphase, Tab. 2]. In Nordwestspanien gab es bei Vollmond nachts 71 % mehr Unfälle mit Rehen und 29 % mehr mit Wildschweinen als bei Neumond [colino-rabanal-2018-mond-huftier-verkehrsunfaelle, S. 685]. In Serbien (alle Arten) senkte mäßiger Regen die gemeldeten Unfälle auf das 0,82-Fache, starker Regen auf 0,76, Schneetage auf 0,78, Trockenperioden ab sieben Tagen um rund 10 %; am Tag eines Temperatursturzes stiegen sie auf das 1,15-Fache, Tagesmitteltemperatur und Luftdruck wirkten nicht für sich [jevremovic-2026-wildunfaelle-wetterextreme, Ergebnisse]. Die Übertragung auf Thüringen ist eine Annahme; Einzelheiten und Kennzahlen in `wetter-mond-wild-und-jagd.md`.
+
+**Jahresgang im Vergleich (Ergänzung 26.12.2026).** Eine Übersicht über 47 Arbeiten bestätigt das Bild beim Reh: In Mitteleuropa verteilen sich die Unfälle fast gleichmäßig über das Jahr, mit wenig Unfällen im ersten Quartal und kleinen Gipfeln im April, Mai und November [steiner-2014-wildunfaelle-zeitmuster-review, S. 177]. Beim Rothirsch liegt der Gipfel um den Oktober. Zur Mondphase fand die Übersicht für das Reh keine einzige Angabe; die Mondzahlen oben stammen aus neueren Arbeiten.
 
 **Tagesgang in Bayern (Ergänzung 26.12.2026).** Ausgewertet sind 341.655 Rehwildunfälle der Jahre 2002–2011, verglichen mit 854.659 anderen Unfällen [hothorn-2015-wildunfall-tageszeit-reh, S. 148, Abb. 3B, 5]. Die Zahlen der Tafel sind aus der Abbildung abgelesen; Bezug ist der Montagvormittag.
 

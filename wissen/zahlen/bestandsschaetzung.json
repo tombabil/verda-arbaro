@@ -1300,5 +1300,64 @@
     "fundstelle": "S. 97–98",
     "status": "belegt",
     "anmerkung": "95 % −0,36 bis 0,34; nicht gesichert"
+  },
+  {
+    "id": "bs-losung-defaekation-damwild-gatter",
+    "groesse": "Defäkationsrate Damwild, im Gatter gemessen",
+    "spanne": [
+      22.05,
+      23.58
+    ],
+    "einheit": "Losungshaufen je Tier und Tag",
+    "bezugsjahr": 1985,
+    "geltung": "Gatter Nedlitz und Rädikow, Winter und Frühjahr",
+    "quelle": "stubbe-goretzki-1991-defaekationsrate-damwild",
+    "fundstelle": "S. 275",
+    "status": "belegt",
+    "anmerkung": "von den Verfassern auf 24 gerundet (S. 276); Herkunft des Eberswalder Werts"
+  },
+  {
+    "id": "bs-trend-nachweis-jahre-einmalzaehlung-distanz",
+    "groesse": "Jahre bis zum Nachweis einer Bestandsänderung von 10 % je Jahr, Einmalzählung der Losung und Distanzverfahren",
+    "spanne": [
+      3,
+      8
+    ],
+    "einheit": "Jahre",
+    "bezugsjahr": 2004,
+    "geltung": "Simulation, Rehe, Großbritannien",
+    "quelle": "smart-2004-monitoring-woodland-deer-uk",
+    "fundstelle": "S. 110, Tab. 3",
+    "status": "belegt"
+  },
+  {
+    "id": "bs-trend-nachweis-jahre-raeumungszaehlung",
+    "groesse": "Jahre bis zum Nachweis einer Bestandsänderung von 10 % je Jahr, Räumungszählung der Losung",
+    "spanne": [
+      7,
+      19
+    ],
+    "einheit": "Jahre",
+    "bezugsjahr": 2004,
+    "geltung": "Simulation, Rehe, Großbritannien",
+    "quelle": "smart-2004-monitoring-woodland-deer-uk",
+    "fundstelle": "S. 110, Tab. 3",
+    "status": "belegt",
+    "anmerkung": "teils gar nicht nachweisbar; rund 60 Tage Liegezeit"
+  },
+  {
+    "id": "bs-reh-hinterlauf-hoher-bestand",
+    "groesse": "Verkürzung der Hinterläufe von Rehkitzen bei hohem gegenüber niedrigem Bestand",
+    "spanne": [
+      2.35,
+      3.2
+    ],
+    "einheit": "mm",
+    "bezugsjahr": 2002,
+    "geltung": "Departement Tarn, Frankreich, zwei von drei Regionen",
+    "quelle": "zannese-2006-hinterlauflaenge-reh",
+    "fundstelle": "S. 355–356",
+    "status": "belegt",
+    "anmerkung": "Bestand nur über die Strecke geschätzt; dritte Region ohne gesicherten Unterschied"
   }
 ]

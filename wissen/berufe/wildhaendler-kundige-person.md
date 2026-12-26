@@ -2,9 +2,9 @@
 titel: Wildhändler, Wildmetzger und kundige Person
 thema: berufe
 status: belegt
-stand: 2026-12-23
+stand: 2026-12-26
 geltung: Thüringen, auf Grundlage von Bundes- und EU-Recht
-quellen: [tlv-2021-vermarktung-wildbret, eu-2004-vo-853-hygiene-tierische-lebensmittel, tier-lmhv-2026, tier-lmuev-2026, lra-sm-2021-thjgavo-lesefassung, thjg-2025, zvl-jena-2022-trichinenprobenahme]
+quellen: [tlv-2021-vermarktung-wildbret, eu-2004-vo-853-hygiene-tierische-lebensmittel, tier-lmhv-2026, tier-lmuev-2026, lra-sm-2021-thjgavo-lesefassung, thjg-2025, zvl-jena-2022-trichinenprobenahme, zvl-2025-trichinenprobenahme-jaeger]
 ---
 
 # Vom Revier zum Teller
@@ -44,7 +44,7 @@ Fundstelle: [tlv-2021-vermarktung-wildbret, Nr. 1–2].
 ## Zahlen
 
 - Kühlung: Großwild auf höchstens 7 °C, Kleinwild 4 °C [tlv-2021-vermarktung-wildbret, Nr. 1.1].
-- Trichinen, Raum Jena: Erlaubnis zur Probenahme einmalig 20 €, Untersuchung 11 € je Probe (2022) [zvl-jena-2022-trichinenprobenahme].
+- Trichinen, Raum Jena: Erlaubnis zur Probenahme einmalig 20 €, Untersuchung 11 € je Probe (2022) [zvl-jena-2022-trichinenprobenahme]. Stand September 2024 unverändert; Annahme montags und donnerstags bis 10 Uhr, Freigabe am selben Abend (Februar bis Oktober) oder am Folgetag (November bis Januar) [zvl-2025-trichinenprobenahme-jaeger, Abschn. 2, 6].
 - Wildbretpreise und Erlöse: `../oekonomie/wildbret.md`.
 
 ## Streitpunkte und Verwechslungen

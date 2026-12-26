@@ -1109,5 +1109,52 @@
   "fundstelle": "Tab. 1",
   "status": "belegt",
   "anmerkung": "21 von 22; Gewöhnung nach zwei bis drei Tagen"
+ },
+ {
+  "id": "ja-rot-mehr-als-ein-wundkanal",
+  "groesse": "Rotwild mit mehr als einem Wundkanal",
+  "wert": 14.3,
+  "einheit": "%",
+  "bezugsjahr": 2001,
+  "geltung": "Schottland, 943 Stück beim Wildhändler",
+  "quelle": "urquhart-mckendrick-2003-wundkanaele-rotwild",
+  "fundstelle": "S. 498, Tab. 2; S. 500",
+  "status": "belegt",
+  "anmerkung": "überwiegend Hirsche 17,9 %, überwiegend Kahlwild und Kälber 10,2 %"
+ },
+ {
+  "id": "ja-rot-erster-treffer-genuegt",
+  "groesse": "Anteil der Stücke, bei denen der erste Wundkanal der letzte war",
+  "wert": 89,
+  "einheit": "%",
+  "bezugsjahr": 2001,
+  "geltung": "Schottland, außerhalb zweier Brunfttage",
+  "quelle": "urquhart-mckendrick-2003-wundkanaele-rotwild",
+  "fundstelle": "S. 498",
+  "status": "belegt",
+  "anmerkung": "an zwei Brunfttagen 71 %"
+ },
+ {
+  "id": "ja-rot-treffer-herz-lunge",
+  "groesse": "Treffer in Lunge oder Herz bei Stücken mit einem Treffer im Rumpf",
+  "wert": 80,
+  "einheit": "%",
+  "bezugsjahr": 2001,
+  "geltung": "Schottland, 122 Stück, überwiegend Hirsche",
+  "quelle": "urquhart-mckendrick-2003-wundkanaele-rotwild",
+  "fundstelle": "S. 500",
+  "status": "belegt"
+ },
+ {
+  "id": "ja-ausschuss-kammertreffer",
+  "groesse": "Kammertreffer mit Ausschuss",
+  "wert": 97,
+  "einheit": "%",
+  "bezugsjahr": 2009,
+  "geltung": "Deutschland, 34 Stück, bleifrei und Blei",
+  "quelle": "trinogga-2013-bleifrei-wundgroesse",
+  "fundstelle": "S. 230, eigene Rechnung",
+  "status": "belegt",
+  "anmerkung": "33 von 34"
  }
 ]
