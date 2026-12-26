@@ -435,5 +435,73 @@
     "fundstelle": "Infografik Feldhase 2024/25 (eigene Rechnung mit 16.202 km²)",
     "status": "schaetzung",
     "anmerkung": "1.006 Stück einschließlich Fallwild"
+  },
+  {
+    "id": "tn-hase-dichte-acker-europa-herbst",
+    "groesse": "Mittlere Herbstdichte Feldhase auf Ackerland",
+    "wert": 48,
+    "einheit": "Hasen/100 ha",
+    "bezugsjahr": 2003,
+    "geltung": "Europa, 1952–2003, 30 Werte",
+    "quelle": "smith-2005-feldhase-metaanalyse",
+    "fundstelle": "S. 11",
+    "status": "belegt",
+    "anmerkung": "± 37; gemischte Feldflur 29 ± 17, Grünland 13 ± 8"
+  },
+  {
+    "id": "tn-hase-junge-je-haesin-acker",
+    "groesse": "Junge je Häsin und Jahr, Ackerland",
+    "wert": 8.2,
+    "spanne": [
+      3.5,
+      14.5
+    ],
+    "einheit": "Junge/Häsin/Jahr",
+    "bezugsjahr": 2003,
+    "geltung": "Europa",
+    "quelle": "smith-2005-feldhase-metaanalyse",
+    "fundstelle": "Tab. 4, S. 12",
+    "status": "belegt",
+    "anmerkung": "gemischte Feldflur 7,3"
+  },
+  {
+    "id": "tn-hase-jungenueberleben-acker",
+    "groesse": "Überleben der Junghasen bis zum Herbst, Ackerland",
+    "wert": 0.27,
+    "spanne": [
+      0.11,
+      0.52
+    ],
+    "einheit": "Anteil",
+    "bezugsjahr": 2003,
+    "geltung": "Europa",
+    "quelle": "smith-2005-feldhase-metaanalyse",
+    "fundstelle": "Tab. 4, S. 12",
+    "status": "belegt",
+    "anmerkung": "gemischte Feldflur 0,33; Auvergne im Mittel 0,22 (Marboutin u. a. 2003)"
+  },
+  {
+    "id": "tn-hase-entnahme-modell-bis-5",
+    "groesse": "Tragbare Entnahme am Herbstbesatz bei höchstens 5 Hasen je 100 ha",
+    "wert": 0.2,
+    "einheit": "Anteil des Herbstbesatzes",
+    "bezugsjahr": 2003,
+    "geltung": "Auvergne (Frankreich), Modell mit 50 km²",
+    "quelle": "marboutin-2003-feldhase-nachhaltige-entnahme",
+    "fundstelle": "S. 585, Abb. 5",
+    "status": "schaetzung",
+    "anmerkung": "setzt Zuwachs auf das 1,44-Fache ohne Jagd voraus; für Thüringen zu hoch"
+  },
+  {
+    "id": "tn-hase-entnahme-modell-ab-10",
+    "groesse": "Tragbare Entnahme am Herbstbesatz ab 10 Hasen je 100 ha",
+    "wert": 0.3,
+    "einheit": "Anteil des Herbstbesatzes",
+    "bezugsjahr": 2003,
+    "geltung": "Auvergne (Frankreich), Modell mit 50 km²",
+    "quelle": "marboutin-2003-feldhase-nachhaltige-entnahme",
+    "fundstelle": "S. 585, Abb. 5",
+    "status": "schaetzung",
+    "anmerkung": "bis 0,35 ab 25 Hasen je 100 ha"
   }
 ]

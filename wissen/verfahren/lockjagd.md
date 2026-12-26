@@ -4,7 +4,7 @@ thema: verfahren
 status: umstritten
 stand: 2026-12-26
 geltung: Thüringen; Messungen aus Polen, Frankreich, Großbritannien, Österreich und den USA; Rechtsvergleich mit anderen Ländern und der Schweiz
-quellen: [bjagdg-2026, vogelschutzrichtlinie-2019, bartschv-2026, thjg-2025, lra-sm-2021-thjgavo-lesefassung, gvbl-th-2026-nr6-entlastungsgesetz, thuerjzvo-2019, thuervsrvo-2022, jagdzeitv-2018, bayjg-2026, jwmg-bw-2024-gesamtausgabe-faolex, ljg-rp-2025, ljg-nrw-2025, jsv-ch-2026, kamieniarz-2024-reh-spaetbrunft-polen, culioli-2026-reh-brunftexkursionen-geissen, reby-1999-reh-bellen, garcia-2013-rothirsch-playback-grundfrequenz, reby-2005-rothirsch-formanten-playback, charlton-2007-rotwild-tiere-roehren-vorliebe, csanyi-2022-rothirsch-brunft-aktivitaet, bocci-2013-rothirsch-roehren, rusin-2021-roehrdynamik-rothirsch, sumner-hill-1980-praedatorenruf-duftstationen-alabama, njdfw-2006-kojote-fuchs-jaegerumfrage, weissmair-uhl-2009-corviden-monitoring-ooe, jiguet-gantin-2025-rabenkraehe-jungvoegel-bekaempfung, djv-2014-hintergrundpapier-rabenvoegel, morse-balser-1961-fuchs-reizjagd, lavelle-2017-lockmittel-wildschwein, inglis-isaacson-1984-ringeltaube-lockbilder, murton-1974-ringeltaube-bejagung, naef-daenzer-1984-rabenkraehe-maisfelder, moseby-2004-lockmittel-fuchs-katze]
+quellen: [bjagdg-2026, vogelschutzrichtlinie-2019, bartschv-2026, thjg-2025, lra-sm-2021-thjgavo-lesefassung, gvbl-th-2026-nr6-entlastungsgesetz, thuerjzvo-2019, thuervsrvo-2022, jagdzeitv-2018, bayjg-2026, jwmg-bw-2024-gesamtausgabe-faolex, ljg-rp-2025, ljg-nrw-2025, jsv-ch-2026, kamieniarz-2024-reh-spaetbrunft-polen, culioli-2026-reh-brunftexkursionen-geissen, reby-1999-reh-bellen, garcia-2013-rothirsch-playback-grundfrequenz, reby-2005-rothirsch-formanten-playback, charlton-2007-rotwild-tiere-roehren-vorliebe, csanyi-2022-rothirsch-brunft-aktivitaet, bocci-2013-rothirsch-roehren, rusin-2021-roehrdynamik-rothirsch, sumner-hill-1980-praedatorenruf-duftstationen-alabama, njdfw-2006-kojote-fuchs-jaegerumfrage, weissmair-uhl-2009-corviden-monitoring-ooe, jiguet-gantin-2025-rabenkraehe-jungvoegel-bekaempfung, djv-2014-hintergrundpapier-rabenvoegel, morse-balser-1961-fuchs-reizjagd, lavelle-2017-lockmittel-wildschwein, inglis-isaacson-1984-ringeltaube-lockbilder, murton-1974-ringeltaube-bejagung, naef-daenzer-1984-rabenkraehe-maisfelder, moseby-2004-lockmittel-fuchs-katze, mccomb-1987-roehren-oestrus, mccomb-1991-roehrrate-partnerwahl]
 ---
 
 # Lockjagd
@@ -74,6 +74,8 @@ Es handelt sich um Selbstauskünfte. Eine europäische Messung wurde nicht gefun
 - Richmond Park, Oktober 2012, 8 Platzhirsche, Lautsprecher 40–70 m entfernt: In allen 32 Versuchen schaute der Hirsch zum Lautsprecher, in 30 röhrte er zurück (94 %), in 16 ging er darauf zu (50 %). Über vier Vorführungen im Abstand von mindestens zwei Stunden gewöhnten sich die Hirsche nicht. Die Tonhöhe änderte die Antwort nicht [garcia-2013-rothirsch-playback-grundfrequenz, Methoden, Ergebnisse].
 - Insel Rum, Brunft 2000/01: Klang der vorgespielte Rivale größer (tiefere Formanten), schauten die Hirsche länger hin oder gingen hin (70 s gegen 49 s und 59 s gegen 38 s in 2 Minuten) und röhrten häufiger zurück (6,3 gegen 3,1 Röhrlaute) [reby-2005-rothirsch-formanten-playback, Tab. 1–2].
 - Brunftige Alttiere gingen im Gehege auf tiefere, größer klingende Röhrlaute zu [charlton-2007-rotwild-tiere-roehren-vorliebe, Abschn. 3, Abb. 2].
+- Häufiges Röhren zieht Alttiere stärker an: Im Gatter gingen sie eher zum Lautsprecher mit 10–13 als zu dem mit 1,5 Rufen je Minute, auch bei gleicher Lautstärke. Eine Vorliebe für tiefe Stimmen fand diese ältere Arbeit nicht [mccomb-1991-roehrrate-partnerwahl, S. 82–84]. Beide Versuche liefen im Gatter; bei McComb hatte die Brunft noch nicht begonnen.
+- Röhren verlegt die Brunft der Alttiere vor: Wo es 14 Tage lang vom Band lief, empfingen sie im Mittel sechs Tage früher [mccomb-1987-roehren-oestrus, S. 649]. Für die Rufjagd folgt daraus nichts, es betrifft den Zeitpunkt der Brunft.
 
 Das sind Verhaltensversuche, keine Streckenmessungen. Eine Studie, wie oft ein gerufener Hirsch tatsächlich zu Schuss kommt, wurde nicht gefunden. Die Versuche sprechen dafür, einen großen Rivalen nachzuahmen, und dafür, dass wiederholtes Rufen an einem Tag die Antwort nicht abschwächt. Das ist eine Übertragung auf die Jagd.
 
@@ -184,7 +186,7 @@ Für den Waldbesitzer sind vor allem Blattjagd und Hirschruf von Belang. Sie erg
 ## Offene Fragen
 
 - Reaktionsrate von Rehböcken auf Blattrufe, Anteil der Blattjagd an der Bockstrecke, Einfluss von Wetter und Tageszeit.
-- Jagdliche Erfolgsquote des Hirschrufs (Zustehen und Erlegung je Rufversuch).
+- Jagdliche Erfolgsquote des Hirschrufs (Zustehen und Erlegung je Rufversuch). Auch ob Hirsche auf häufigeres Rufen eher zustehen, ist nicht gemessen.
 - Europäische Messungen zur Reizjagd auf den Fuchs; Aufwand je erlegtem Fuchs bei Mund- und Reizrufen.
 - Wirkung von Lockbildern auf Rabenkrähen, Jagderfolg am Lockbild bei Ringeltauben unter heutigen Bedingungen und Wirkung der Bejagung auf Fraßschäden.
 - Wirkung von Buchenholzteer und anderen Lockstoffen auf Schwarzwild.

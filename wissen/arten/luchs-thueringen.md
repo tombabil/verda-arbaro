@@ -4,7 +4,7 @@ thema: arten
 status: umstritten
 stand: 2026-12-26
 geltung: Thüringen
-quellen: [andren-2006-luchs-ueberleben-skandinavien, forsa-2021-akzeptanz-luchs-thueringen, tlt-2022-drs-7-6103-luchs, tlt-2024-drs-7-9668-luchs, tmuen-2024-lage-der-natur-thueringen, wwf-2026-luchse-thueringen, bund-th-2026-pm-luchsweibchen, thueringenforst-2023-geschaeftsbericht-2022, thueringenforst-2024-geschaeftsbericht-2023, bonnot-2020-fear-of-the-dark, oaz-2026-luchsin-nachwuchs-thueringer-wald, dbbw-2025-luchs-monitoring-2024-25, nabu-th-2026-pm-luchsbestand, nabu-th-2026-pm-luchs-wolf-januar, anders-middelhoff-2021-harz-lynx-population, breitenmoser-wuersten-2007-luchs-jura-raumstabilitaet]
+quellen: [andren-2006-luchs-ueberleben-skandinavien, forsa-2021-akzeptanz-luchs-thueringen, tlt-2022-drs-7-6103-luchs, tlt-2024-drs-7-9668-luchs, tmuen-2024-lage-der-natur-thueringen, wwf-2026-luchse-thueringen, bund-th-2026-pm-luchsweibchen, thueringenforst-2023-geschaeftsbericht-2022, thueringenforst-2024-geschaeftsbericht-2023, bonnot-2020-fear-of-the-dark, oaz-2026-luchsin-nachwuchs-thueringer-wald, dbbw-2025-luchs-monitoring-2024-25, nabu-th-2026-pm-luchsbestand, nabu-th-2026-pm-luchs-wolf-januar, anders-middelhoff-2021-harz-lynx-population, breitenmoser-wuersten-2007-luchs-jura-raumstabilitaet, molinari-jobin-2002-luchs-reh-gams-jura]
 ---
 
 # Luchs in Thüringen
@@ -18,6 +18,8 @@ Vor dem Projekt lebten in Thüringen nur wenige Luchse. Im Monitoringjahr 2020/2
 **Vergleich Harz.** Nach 24 freigelassenen Luchsen (2000–2006) wuchs das besetzte Gebiet von 25 Rasterzellen zu 100 km² (2010/11) auf 84 (2018/19). Im Harz leben im Mittel 2,5 selbständige Luchse je 100 km², zusammen rund 55. Weibchen mit Jungen fanden sich höchstens rund 100 km vom Auswilderungsort entfernt, Männchen bis 309 km [anders-middelhoff-2021-harz-lynx-population, S. 24–27].
 
 **Vergleich Jura (Ergänzung 26.12.2026).** Zehn Jahre Telemetrie im ebenfalls wieder angesiedelten Vorkommen des Schweizer und französischen Jura (1988–1998): Kuder nutzten langfristig im Median 283 km², Luchsinnen 185 km²; im einzelnen Jahr waren es im Mittel 270 und 126 km² [breitenmoser-wuersten-2007-luchs-jura-raumstabilitaet, S. 371–374]. Die Gebiete blieben von Jahr zu Jahr zu 72–78 % gleich, Nachbarn gleichen Geschlechts teilten sie kaum [ebd., S. 373–374]. Dort lebten 0,7–0,8 ansässige Erwachsene je 100 km² [ebd., Tab. 6, S. 376]. Fiel eine Luchsin aus, war ihr Gebiet binnen eines halben Jahres neu besetzt; nach der Wilderei an zwei Kudern dauerte es drei und fünf Jahre [ebd., S. 375, Tab. 5]. Für ein kleines Vorkommen wie in Thüringen heißt das: Der Verlust einzelner Kuder kann lange nachwirken (eigene Folgerung).
+
+**Beute im Jura (Ergänzung 26.12.2026).** Bei rund einem selbständigen Luchs je 100 km² nahmen die Luchse im Jahr etwa ein Reh je 2 km². Das waren 24–37 % aller bekannten Todesfälle beim Reh, die Jagd kam auf 45–56 %, die Straße auf 14–17 % [molinari-jobin-2002-luchs-reh-gams-jura, S. 113, Tab. 5]. Die Rehstrecke stieg im selben Zeitraum von 373 auf 1.033, der Bestand wuchs trotz Luchs [ebd., S. 114]. Ein Luchs riss 56–59 Huftiere im Jahr, eine Luchsin mit Jungen 72 [ebd., Tab. 2, S. 112].
 
 ## Grundlagen
 
@@ -66,7 +68,7 @@ Vor dem Projekt lebten in Thüringen nur wenige Luchse. Im Monitoringjahr 2020/2
 ## Bedeutung für die Simulation
 
 - Möglich ist ein Ereignis „Luchs im Revier“ mit niedriger Eintrittswahrscheinlichkeit im Thüringer Wald.
-- Die Wirkung auf den Rehwildbestand bleibt eine Annahme und ist als solche zu kennzeichnen.
+- Die Wirkung auf den Rehwildbestand bleibt eine Annahme und ist als solche zu kennzeichnen. Anhalt aus dem Schweizer Jura bei etablierter Dichte: 0,5 Rehe je 100 ha und Jahr, höchstens 9 % des Frühjahrsbestands [molinari-jobin-2002-luchs-reh-gams-jura, S. 113–114].
 - Für die Bestandsentwicklung freier Luchse gibt es Vergleichswerte aus Skandinavien: Erwachsene überleben ohne menschliche Verluste fast sicher (etwa 98 % je Jahr), mit Jagd, Wilderei und Verkehr etwa 83 %; die Wachstumsrate sinkt dadurch von über 1,2 auf 1,0–1,2 je Jahr. Wilderei war dort die häufigste Todesursache Erwachsener und hing nicht mit der Abschussquote zusammen [andren-2006-luchs-ueberleben-skandinavien, S. 26–27, Tab. 2–3]. Die Übertragung auf Thüringen ist eine Annahme.
 
 ## Offene Fragen
