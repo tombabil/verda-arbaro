@@ -816,6 +816,46 @@
     "anmerkung": "mindestens 25 cm Durchmesser; Reststau mindestens 80 cm"
   },
   {
+    "id": "bw-biber-drainage-einbau-ca",
+    "groesse": "Einbau einer Biber-Dammdrainage mit Schutzkorb",
+    "wert": 899,
+    "spanne": [
+      319,
+      1635
+    ],
+    "einheit": "CAD/Anlage",
+    "bezugsjahr": 2013,
+    "geltung": "Kanada, Alberta",
+    "quelle": "hood-2018-beaver-flooding-cost-benefit",
+    "fundstelle": "S. 153, Tab. 1",
+    "status": "belegt",
+    "anmerkung": "Material, Arbeit, Fahrt; ohne Startmaterial (1.672 CAD für 12 Anlagen), Planung und Genehmigung. Einbau durch die Forscher."
+  },
+  {
+    "id": "bw-biber-drainage-kontrolle-ca",
+    "groesse": "Kontrolle einer Biber-Dammdrainage",
+    "wert": 128,
+    "einheit": "CAD/Anlage und Jahr",
+    "bezugsjahr": 2013,
+    "geltung": "Kanada, Alberta",
+    "quelle": "hood-2018-beaver-flooding-cost-benefit",
+    "fundstelle": "S. 153",
+    "status": "belegt",
+    "anmerkung": "Arbeit und Fahrt"
+  },
+  {
+    "id": "bw-biber-raeumen-reparatur-ca",
+    "groesse": "Räumen von Biberdämmen und Reparatur überfluteter Wege",
+    "wert": 2803,
+    "einheit": "CAD/Stelle und Jahr",
+    "bezugsjahr": 2013,
+    "geltung": "Kanada, Alberta",
+    "quelle": "hood-2018-beaver-flooding-cost-benefit",
+    "fundstelle": "S. 154–155, Tab. 1",
+    "status": "schaetzung",
+    "anmerkung": "Auskunft der Parkverwaltung, Annahme eine Überflutung je Jahr"
+  },
+  {
     "id": "bw-biber-anstrich-wirkdauer",
     "groesse": "Wirkdauer eines Schutzanstrichs gegen Biber in der Praxis",
     "wert": 6,

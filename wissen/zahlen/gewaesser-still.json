@@ -742,5 +742,113 @@
     "quelle": "tmuen-2023-nalap-richtlinie",
     "fundstelle": "Nr. 5.3",
     "status": "belegt"
+  },
+  {
+    "id": "gw-st-lrt-3130-flaeche-de-2025",
+    "groesse": "Fläche LRT 3130 (nährstoffarm, Strandling oder Zwergbinsen)",
+    "wert": 4759.51,
+    "einheit": "ha",
+    "bezugsjahr": 2025,
+    "geltung": "Deutschland, kontinentale Region",
+    "quelle": "bfn-2025-ffh-bericht-binnengewaesser-kon",
+    "fundstelle": "PDF-S. 11",
+    "status": "belegt",
+    "anmerkung": "gesamt U2, sich verschlechternd (PDF-S. 16)"
+  },
+  {
+    "id": "gw-st-lrt-3130-nicht-gut-de-2025",
+    "groesse": "Anteil der Fläche LRT 3130 in nicht gutem Zustand",
+    "spanne": [
+      37,
+      42
+    ],
+    "einheit": "%",
+    "bezugsjahr": 2025,
+    "geltung": "Deutschland, kontinentale Region",
+    "quelle": "bfn-2025-ffh-bericht-binnengewaesser-kon",
+    "fundstelle": "PDF-S. 12; eigene Umrechnung aus ha",
+    "status": "belegt",
+    "anmerkung": "Zustand der übrigen Fläche gut oder unbekannt"
+  },
+  {
+    "id": "gw-st-lrt-3150-flaeche-de-2025",
+    "groesse": "Fläche LRT 3150 (nährstoffreich, Laichkraut oder Froschbiss)",
+    "wert": 88136.04,
+    "einheit": "ha",
+    "bezugsjahr": 2025,
+    "geltung": "Deutschland, kontinentale Region",
+    "quelle": "bfn-2025-ffh-bericht-binnengewaesser-kon",
+    "fundstelle": "PDF-S. 29",
+    "status": "belegt",
+    "anmerkung": "gesamt U2, sich verschlechternd (PDF-S. 34)"
+  },
+  {
+    "id": "gw-st-lrt-3150-nicht-gut-de-2025",
+    "groesse": "Anteil der Fläche LRT 3150 in nicht gutem Zustand",
+    "spanne": [
+      28,
+      41
+    ],
+    "einheit": "%",
+    "bezugsjahr": 2025,
+    "geltung": "Deutschland, kontinentale Region",
+    "quelle": "bfn-2025-ffh-bericht-binnengewaesser-kon",
+    "fundstelle": "PDF-S. 30; eigene Umrechnung aus ha",
+    "status": "belegt",
+    "anmerkung": "Zustand der übrigen Fläche gut oder unbekannt"
+  },
+  {
+    "id": "gw-st-lrt-3160-flaeche-de-2025",
+    "groesse": "Fläche LRT 3160 (dystroph)",
+    "wert": 1184.45,
+    "einheit": "ha",
+    "bezugsjahr": 2025,
+    "geltung": "Deutschland, kontinentale Region",
+    "quelle": "bfn-2025-ffh-bericht-binnengewaesser-kon",
+    "fundstelle": "PDF-S. 38",
+    "status": "belegt",
+    "anmerkung": "gesamt U1, sich verschlechternd (PDF-S. 43)"
+  },
+  {
+    "id": "gw-st-lrt-3160-nicht-gut-de-2025",
+    "groesse": "Anteil der Fläche LRT 3160 in nicht gutem Zustand",
+    "spanne": [
+      14,
+      35
+    ],
+    "einheit": "%",
+    "bezugsjahr": 2025,
+    "geltung": "Deutschland, kontinentale Region",
+    "quelle": "bfn-2025-ffh-bericht-binnengewaesser-kon",
+    "fundstelle": "PDF-S. 39; eigene Umrechnung aus ha",
+    "status": "belegt",
+    "anmerkung": "Zustand der übrigen Fläche gut oder unbekannt"
+  },
+  {
+    "id": "gw-st-lrt-3190-flaeche-de-2025",
+    "groesse": "Fläche LRT 3190 (Gipskarstseen)",
+    "wert": 25.71,
+    "einheit": "ha",
+    "bezugsjahr": 2025,
+    "geltung": "Deutschland, kontinentale Region",
+    "quelle": "bfn-2025-ffh-bericht-binnengewaesser-kon",
+    "fundstelle": "PDF-S. 55",
+    "status": "belegt",
+    "anmerkung": "gesamt U2, stabil (PDF-S. 58)"
+  },
+  {
+    "id": "gw-st-lrt-3190-nicht-gut-de-2025",
+    "groesse": "Anteil der Fläche LRT 3190 in nicht gutem Zustand",
+    "spanne": [
+      3,
+      42
+    ],
+    "einheit": "%",
+    "bezugsjahr": 2025,
+    "geltung": "Deutschland, kontinentale Region",
+    "quelle": "bfn-2025-ffh-bericht-binnengewaesser-kon",
+    "fundstelle": "PDF-S. 56; eigene Umrechnung aus ha",
+    "status": "belegt",
+    "anmerkung": "Zustand der übrigen Fläche gut oder unbekannt"
   }
 ]

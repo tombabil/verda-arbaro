@@ -22,7 +22,7 @@ Wirkung und Ausführung der Markierung von Wild- und Weidezäunen gegen Kollisio
 ## Kernaussagen (eigene Worte)
 
 - Zaunanflüge sind eine bedeutende und oft vermeidbare Todesursache für Auer- und Birkhuhn; neue Zäune in deren Lebensräumen sollen minimiert und nach Zweckerfüllung entfernt werden. Entfernen ist die wirksamste Lösung (S. 1–2).
-- Frühe Versuche mit orangem Absperrnetz senkten die Kollisionen beim Auerhuhn um 64 % und beim Birkhuhn um 91 % (S. 2; die Studie selbst, Baines & Andrew 2003, wird nicht im Detail referiert). Das damalige Netz war nicht UV-stabil, riss und wurde zu Abfall. An exponierten Zäunen erhöhte das Netz die Windlast so stark, dass schwächere Zäune umgeweht wurden; Wind, Schneeverwehung und Eis beschädigten markierte Zäune vor allem nahe Birkhuhngebieten (S. 2).
+- Frühe Versuche mit orangem Absperrnetz senkten die Kollisionen beim Auerhuhn um 64 % und beim Birkhuhn um 91 % (S. 2; die Studie selbst, Baines & Andrew 2003, wird nicht im Detail referiert; Werte am Original bestätigt, beim Auerhuhn mit einem Vertrauensbereich von 8–86 % [baines-2003-zaunmarkierung-raufusshuehner, S. 174]). Das damalige Netz war nicht UV-stabil, riss und wurde zu Abfall. An exponierten Zäunen erhöhte das Netz die Windlast so stark, dass schwächere Zäune umgeweht wurden; Wind, Schneeverwehung und Eis beschädigten markierte Zäune vor allem nahe Birkhuhngebieten (S. 2).
 - Nach Bewertungen von RSPB und Forest Research sind Kastanienspaltlatten und gesägte Holzleisten sichtbarer als das Netz; Bambus schnitt schlechter ab (Sichtfläche nur rund 25 % anderer Materialien) (S. 2, 8).
 - Auswahl nach Lage (Tab. 1–2, S. 4): Maßgeblich ist, ob der Zaun innerhalb 1 km eines Auerhuhn- oder 2 km eines Birkhuhn-Balzplatzes liegt (dort ziehen die meisten Hennen ihre Küken auf) und wie windexponiert er ist.
 - Arbeitsleistung je Mann und Tag (Tab. 2.1–2.4, S. 5–8): UV-stabiles Netz 250–500 m; einzelne Holzleisten 100 m; Spaltlattenrollen 150 m (mindestens zwei Personen); Bambus 100 m. UV-stabiles Netz hat 8 Jahre Garantie.
@@ -30,4 +30,4 @@ Wirkung und Ausführung der Markierung von Wild- und Weidezäunen gegen Kollisio
 
 ## Grenzen
 
-Schottland; die Wirkungszahlen 64 % und 91 % stammen aus einer zitierten Studie (hier nur sekundär). Keine Materialpreise.
+Schottland; die Wirkungszahlen 64 % und 91 % stammen aus einer zitierten Studie; Primärbeleg ist baines-2003-zaunmarkierung-raufusshuehner. Keine Materialpreise.

@@ -2,9 +2,9 @@
 titel: Vögel als Zeiger der Nichtwald-Flächen – Wiesen und Hecken, Bäche und Teiche, Felsen und Brüche
 thema: arten
 status: belegt
-stand: 2026-12-21
+stand: 2026-12-26
 geltung: Thüringen (Bestand, Rote Liste, Thüringer Wald); Mittelgebirge Deutschlands und Nachbarländer (Dichten, Mahd, Maßnahmen)
-quellen: [tlubn-2021-rote-listen-thueringen, bmu-2020-bestand-brutvoegel, mey-1997-thueringer-wald-offenlandvoegel, rost-1996-braunkehlchen-thueringer-wald, scheinpflug-deumlich-2017-wiesenbrueterprojekt-sachsen, koffijberg-schaeffer-2006-aktionsplan-wachtelkoenig, lanuk-2025-planungsrelevante-arten-voegel-nrw, tlt-2022-drs-7-6034-feldhase-waschbaer, hlnug-2016-massnahmenblatt-wasseramsel, schneider-2001-wasseramsel-edertal, sackl-dick-1988-gebirgsstelze-kamp, ege-2006-uhu-vogelschutzgebiete, tlt-2024-drs-7-10306-seeadler-greifvoegel, garniel-mierwald-2010-arbeitshilfe-voegel-strassenverkehr, vsw-neschwitz-2022-erfassungshinweise-brutvoegel]
+quellen: [tlubn-2021-rote-listen-thueringen, bmu-2020-bestand-brutvoegel, mey-1997-thueringer-wald-offenlandvoegel, rost-1996-braunkehlchen-thueringer-wald, scheinpflug-deumlich-2017-wiesenbrueterprojekt-sachsen, koffijberg-schaeffer-2006-aktionsplan-wachtelkoenig, lanuk-2025-planungsrelevante-arten-voegel-nrw, tlt-2022-drs-7-6034-feldhase-waschbaer, hlnug-2016-massnahmenblatt-wasseramsel, schneider-2001-wasseramsel-edertal, sackl-dick-1988-gebirgsstelze-kamp, ege-2006-uhu-vogelschutzgebiete, tlt-2024-drs-7-10306-seeadler-greifvoegel, garniel-mierwald-2010-arbeitshilfe-voegel-strassenverkehr, vsw-neschwitz-2022-erfassungshinweise-brutvoegel, britschgi-2006-braunkehlchen-intensivierung]
 ---
 
 # Vögel als Zeiger der Nichtwald-Flächen
@@ -86,6 +86,8 @@ Quellen der Tabelle:
   - Intensivgrünland wird gemieden. 1994 wurde in der Brutzeit Vieh aufgetrieben: Von 13 Revieren blieben 10, und Junge führten die Paare nur auf unbeweideten Teilen [rost-1996-braunkehlchen-thueringer-wald, S. 107–108].
   - Wird zur Brutzeit gemäht, gehen Gelege und Junge verloren, im schlimmsten Fall auch das Weibchen [scheinpflug-deumlich-2017-wiesenbrueterprojekt-sachsen, S. 24].
   - Förderprogramme setzen den frühesten Mahdtermin auf den 15. Juli. Ist das Nest bekannt, reichen 100 m² ungemähte Fläche [scheinpflug-deumlich-2017-wiesenbrueterprojekt-sachsen, S. 24–26].
+  - Im Unterengadin hätte auf Intensivwiesen, die Mitte Juni zur Hälfte gemäht waren, nur eines von neun Nestern die Mahd ohne Absprache mit den Bauern überstanden [britschgi-2006-braunkehlchen-intensivierung, S. 196, 200, Tab. 1].
+  - Später mähen allein genügt nicht: Auch ohne Mahdverluste flogen auf Intensivwiesen weniger geschlüpfte Junge aus (87 gegen 98 %), weil die Insektenbiomasse nur etwa ein Siebtel bis ein Achtel betrug [ebd., S. 198–199]. Den Zusammenhang mit der Nahrung leiten die Autoren aus dem Vergleich ab. Weniger Düngung gehört deshalb zur späten Mahd [ebd., S. 203].
 - **Verbuschung:** Nimmt sie zu, besiedelt die Art nur noch die offenen Teile [rost-1996-braunkehlchen-thueringer-wald, S. 107]. In rauen Kammlagen verbuschen Brachen langsam; manche zeigen über mehrere Jahre keine spürbare Sukzession [scheinpflug-deumlich-2017-wiesenbrueterprojekt-sachsen, S. 23]. Wie viele Jahre Brache das Braunkehlchen verträgt, ist nicht gemessen.
 - **Jahreslauf:** Die Ankunft hat ihren Schwerpunkt im Mai [scheinpflug-deumlich-2017-wiesenbrueterprojekt-sachsen, S. 24]. Eiablage ab Mitte Mai, Junge flügge bis Mitte Juli [lanuk-2025-planungsrelevante-arten-voegel-nrw, Braunkehlchen, Kurzbeschreibung]. Singende Durchzügler sind keine Brutvögel [vsw-neschwitz-2022-erfassungshinweise-brutvoegel, S. 2].
 
@@ -247,6 +249,7 @@ Quellen der Tabelle:
 | Braunkehlchen, Revier | 0,5–3 ha | NRW | [lanuk-2025-planungsrelevante-arten-voegel-nrw, Braunkehlchen] |
 | Wiesenbrüter, frühester Mahdtermin (Förderung) | 15. Juli | Sachsen | [scheinpflug-deumlich-2017-wiesenbrueterprojekt-sachsen, S. 24] |
 | Nestschutzfläche Braunkehlchen/Wiesenpieper | 100 m² | Sachsen | [scheinpflug-deumlich-2017-wiesenbrueterprojekt-sachsen, S. 24] |
+| Braunkehlchen, Anteil ausgeflogener Junge ohne Mahdverluste, intensiv / traditionell genutzt | 0,87 / 0,98 | Unterengadin, 2002, 17 Bruten | [britschgi-2006-braunkehlchen-intensivierung, S. 199] |
 | Wiesenpieper, Spitzendichte | ≈ 24 Sänger/10 ha | Thüringer Wald | [mey-1997-thueringer-wald-offenlandvoegel, S. 116] |
 | Wiesenpieper, erste Mahd über 600 m | ab 2. Julidekade | Hessen/NRW | [lanuk-2025-planungsrelevante-arten-voegel-nrw, Wiesenpieper] |
 | Wachtelkönig, Vegetation bei Ankunft | ≥ 20 cm | Europa | [koffijberg-schaeffer-2006-aktionsplan-wachtelkoenig, S. 11] |
@@ -341,7 +344,7 @@ Bedingungen je Art. „Beleg“ heißt, dass die Zahl aus einer Quelle stammt (o
 - **Thüringer Bestandszahlen der Rote-Liste-Arten:** Für Braunkehlchen, Wiesenpieper, Wachtelkönig und Eisvogel stehen sie im Thüringer Brutvogelatlas (Frick u. a. 2022), der nicht frei vorliegt.
 - **Gemessene Zeiträume:**
   - Wie viele Jahre Brache vertragen Braunkehlchen und Wiesenpieper, bevor die Verbuschung sie verdrängt? Gesucht ist eine Thüringer oder Erzgebirgsmessung.
-  - Bruterfolg von Braunkehlchen bei Mahd vor bzw. nach dem 15. Juli in Zahlen; Britschgi u. a. 2006 steht auf der Beschaffungsliste.
+  - Bruterfolg von Braunkehlchen bei Mahd vor bzw. nach dem 15. Juli in Zahlen. Britschgi u. a. 2006 ist ausgewertet, misst das aber nicht: Die Nester wurden dort vor der Mahd geschützt. Der Mahdeffekt steht nach deren Angabe bei Müller u. a. 2005 (Journal of Ornithology 146, S. 14–23), nicht gelesen.
 - **Störungen am Brutfels:** Brutverluste durch Kletterer und Wanderer bei Uhu und Wanderfalke in Thüringen; Zahlen der Arbeitsgemeinschaften Wanderfalkenschutz und Eulenschutz wurden nicht frei gefunden.
 - **Thüringer Dichten an Bächen:** Wasseramsel und Gebirgsstelze sind nur aus Hessen und Österreich belegt.
 - **Eisvogel:** Ab welcher Uferhöhe brütet er im Mittelgebirge tatsächlich? Der Thüringer Einzelfall mit 20 cm spricht gegen eine feste Untergrenze.

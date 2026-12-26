@@ -2,9 +2,9 @@
 titel: Tümpel, Kleingewässer und Altwasser in und an Thüringer Wäldern – Lebensraum, Gefährdung, Zustände
 thema: wasser-landschaft
 status: schaetzung
-stand: 2026-12-23
+stand: 2026-12-26
 geltung: Thüringen (Gefährdung, Recht, Verbreitung); Bayern (Lebensraumbeschreibung, Verlandung)
-quellen: [tlubn-2021-rote-listen-thueringen, bnatschg-2026, thuernatg-2019, ffh-richtlinie-2025, lfu-2007-lrt-stillgewaesser-bayern, anl-1994-lpk-stehende-kleingewaesser, anl-1995-lpk-teiche-pflegekonzept, tlt-2022-drs-7-6221-altarme, tlt-2022-drs-7-6322-verschlammung, tls-2025-pm-211-flaechennutzung, planetwissen-2020-erdfaelle-thueringen, dpa-2026-trockenheit-amphibien-fische, tmuen-2024-lage-der-natur-thueringen, lfu-2018-biber-wasserrueckhalt, hlnug-2025-lrt-vergleich-he-de, opitz-2019-kleingewaesser-freiberg]
+quellen: [tlubn-2021-rote-listen-thueringen, bnatschg-2026, thuernatg-2019, ffh-richtlinie-2025, lfu-2007-lrt-stillgewaesser-bayern, anl-1994-lpk-stehende-kleingewaesser, anl-1995-lpk-teiche-pflegekonzept, tlt-2022-drs-7-6221-altarme, tlt-2022-drs-7-6322-verschlammung, tls-2025-pm-211-flaechennutzung, planetwissen-2020-erdfaelle-thueringen, dpa-2026-trockenheit-amphibien-fische, tmuen-2024-lage-der-natur-thueringen, lfu-2018-biber-wasserrueckhalt, hlnug-2025-lrt-vergleich-he-de, opitz-2019-kleingewaesser-freiberg, bfn-2025-ffh-bericht-binnengewaesser-kon]
 ---
 
 # Tümpel, Kleingewässer und Altwasser
@@ -38,6 +38,19 @@ Fundstelle für die ganze Tabelle: [tlubn-2021-rote-listen-thueringen, Gesamttab
 **Trophie.** Oligotroph = nährstoffarm, klar; mesotroph = mäßig; eutroph = nährstoffreich mit Algen und Wasserlinsen; dystroph = braun und sauer durch Huminstoffe aus Torf [lfu-2007-lrt-stillgewaesser-bayern, S. 1–4].
 
 **FFH-Lebensraumtypen.** 3130 umfasst nährstoffarme, basenarme Gewässer mit Strandlingsrasen und, wenn sie im Spätsommer trockenfallen, Zwergbinsenfluren; dazu gehören auch schlammige, periodisch trockenfallende Teichufer und Altwasser [lfu-2007-lrt-stillgewaesser-bayern, S. 1]. 3150 schließt naturnahe pflanzenreiche Kleingewässer, Altwasser und nicht durchströmte Altarme ein, wenn Laichkräuter oder Froschbiss wachsen [ebd., S. 2]. Dystrophe Moorgewässer (3160) liegen in oder an Mooren [ebd., S. 4]. Die Namen der LRT folgen Anhang I [ffh-richtlinie-2025]. Thüringer Flächen und Erhaltungszustände der Gewässer-LRT wurden nicht gefunden (siehe Offene Fragen).
+
+**Bundesbewertung 2025 (kontinentale Region, ergänzt 26.12.2026)** [bfn-2025-ffh-bericht-binnengewaesser-kon, PDF-S. 11–12, 16, 20–21, 25, 29–30, 34, 38–39, 43, 47–48, 51, 55–56, 58]; Anteile sind eigene Rechnung aus den Hektarwerten:
+
+| LRT | Fläche | davon in nicht gutem Zustand | gesamt | Trend |
+|---|---|---|---|---|
+| 3130 | 4.760 ha | 37–42 % | schlecht (U2) | sich verschlechternd |
+| 3140 | 94.903 ha | 23–35 % | schlecht (U2) | sich verschlechternd |
+| 3150 | 88.136 ha | 28–41 % | schlecht (U2) | sich verschlechternd |
+| 3160 | 1.184 ha | 14–35 % | unzureichend (U1) | sich verschlechternd |
+| 3180 zeitweilige Karstseen | 24 ha | 0 % | günstig (FV) | stabil |
+| 3190 Gipskarstseen | 26 ha | 3–42 % | schlecht (U2) | stabil |
+
+Als Gefährdung mit hohem Einfluss nennt der Bericht vor allem Nährstoffe aus der Landwirtschaft, Entwässerung und veränderten Wasserhaushalt; bei Moorgewässern (3160) auch veränderten Niederschlag auf über 90 % der Fläche [bfn-2025-ffh-bericht-binnengewaesser-kon, PDF-S. 13–14, 22–23, 31–32, 40–41]. Bei 3150 gehen im Nordosten Deutschlands Kleingewässer klimabedingt zurück, Seen dagegen kaum [bfn-2025-ffh-bericht-binnengewaesser-kon, PDF-S. 34].
 
 **Schutz.** Natürliche oder naturnahe stehende Gewässer einschließlich Ufer, Verlandungsbereich und Altarme sind nach § 30 Abs. 2 Nr. 1 BNatSchG geschützt, Röhrichte nach Nr. 2 [bnatschg-2026, § 30]. Thüringen schützt zusätzlich Erdfälle und Dolinen, uferferne Landröhrichte sowie aufgelassene Lockergesteinsgruben und Steinbrüche [thuernatg-2019, § 15 Abs. 1]. Das Recht im Einzelnen steht im Eintrag „Gewässer im Waldbesitz – Recht in Grundzügen“ in diesem Ordner.
 
@@ -104,6 +117,6 @@ Kennzahlen in `../zahlen/gewaesser-still.json` (Präfix `gw-st-`).
 ## Offene Fragen
 
 - Legende der Thüringer Biotopcodes (Kartieranleitung Offenlandbiotopkartierung).
-- Fläche und Erhaltungszustand der LRT 3130, 3140, 3150, 3160 in Thüringen (FFH-Monitoring, unveröffentlicht). Bundeswerte 2025, kontinentale Region: 3130 und 3150 schlecht (U2), 3160 unzureichend (U1), alle sich verschlechternd [hlnug-2025-lrt-vergleich-he-de].
+- Fläche und Erhaltungszustand der LRT 3130, 3140, 3150, 3160 in Thüringen (FFH-Monitoring, unveröffentlicht). Bundeswerte 2025, kontinentale Region: 3130, 3140 und 3150 schlecht (U2), 3160 unzureichend (U1), alle sich verschlechternd; Gipskarstseen (3190) schlecht, aber stabil, zeitweilige Karstseen (3180) günstig und stabil [hlnug-2025-lrt-vergleich-he-de; bfn-2025-ffh-bericht-binnengewaesser-kon, PDF-S. 16, 25, 34, 43, 51, 58]. Der Bundesbericht enthält keine Zahlen je Land.
 - Thüringer Zahlen zu Laichgewässerverlusten in den Dürrejahren 2018–2020 und 2022.
 - Verlandungsrate kleiner Stillgewässer in cm je Jahr.

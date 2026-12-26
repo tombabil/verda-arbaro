@@ -5104,25 +5104,149 @@
     "id": "vb-sm-zaunmarkierung-wirkung-auerhuhn",
     "groesse": "Rückgang von Zaunkollisionen durch Markierung, Auerhuhn",
     "wert": 64,
+    "spanne": [
+      8,
+      86
+    ],
     "einheit": "%",
-    "bezugsjahr": 2003,
-    "geltung": "Schottland",
-    "quelle": "trout-kortland-2012-zaunmarkierung-raufusshuehner",
-    "fundstelle": "S. 2",
-    "status": "schaetzung",
-    "anmerkung": "nur sekundär nach Baines & Andrew 2003 (Wunschliste); Birkhuhn 91 %."
+    "bezugsjahr": 1997,
+    "geltung": "Schottisches Hochland, Rotwildzäune",
+    "quelle": "baines-2003-zaunmarkierung-raufusshuehner",
+    "fundstelle": "S. 174, Tab. 4",
+    "status": "belegt",
+    "anmerkung": "95-%-Vertrauensbereich; Wirkung gesichert, Größe unsicher. Oranges Kunststoffnetz, zehn Zäune an Häufungsstellen, ein Jahr nach Markierung. Am Original geprüft 26.12.2026, vorher nur sekundär."
   },
   {
     "id": "vb-sm-zaunmarkierung-wirkung-birkhuhn",
     "groesse": "Rückgang von Zaunkollisionen durch Markierung, Birkhuhn",
     "wert": 91,
+    "spanne": [
+      67,
+      98
+    ],
     "einheit": "%",
-    "bezugsjahr": 2003,
-    "geltung": "Schottland",
-    "quelle": "trout-kortland-2012-zaunmarkierung-raufusshuehner",
-    "fundstelle": "S. 2",
+    "bezugsjahr": 1997,
+    "geltung": "Schottisches Hochland, Rotwildzäune",
+    "quelle": "baines-2003-zaunmarkierung-raufusshuehner",
+    "fundstelle": "S. 174, Tab. 4",
+    "status": "belegt",
+    "anmerkung": "95-%-Vertrauensbereich; sonst wie Auerhuhn. Am Original geprüft 26.12.2026, vorher nur sekundär."
+  },
+  {
+    "id": "vb-sm-zaunkollision-auerhuhn-verlust-besendert",
+    "groesse": "Jährlicher Verlust besenderter Auerhühner durch Zaunkollision",
+    "wert": 32,
+    "spanne": [
+      10,
+      48
+    ],
+    "einheit": "%/Jahr",
+    "bezugsjahr": 1992,
+    "geltung": "Schottland, Kiefernwälder Abernethy und Glen Tanar",
+    "quelle": "catt-1994-zaunkollisionen-raufusshuehner",
+    "fundstelle": "S. 114, Tab. 6–7",
     "status": "schaetzung",
-    "anmerkung": "nur sekundär nach Baines & Andrew 2003"
+    "anmerkung": "Nur sieben Zaunopfer, 24 von 29 Vögeln Hennen, meist Erstjahresvögel. Spanne: eigene Rechnung aus den Vertrauensgrenzen des täglichen Kollisionsrisikos (Tab. 7) bei gleichbleibenden übrigen Verlusten. Nicht auf Thüringen übertragbar."
+  },
+  {
+    "id": "vb-sm-zaunkollision-rate-auerhuhn-2003",
+    "groesse": "Kollisionen von Auerhühnern an Rotwildzäunen (Zäune mit Kollisionen)",
+    "wert": 0.9,
+    "spanne": [
+      0.3,
+      1.5
+    ],
+    "einheit": "Kollisionen je km Zaun und Jahr",
+    "bezugsjahr": 1997,
+    "geltung": "Schottisches Hochland, Rotwildzäune",
+    "quelle": "baines-2003-zaunmarkierung-raufusshuehner",
+    "fundstelle": "S. 173",
+    "status": "belegt",
+    "anmerkung": "95-%-Vertrauensbereich; 11 von 16 gezielt gewählten Zäunen. Kollisionen, nicht Todesfälle."
+  },
+  {
+    "id": "vb-sm-zaunkollision-rate-birkhuhn-2003",
+    "groesse": "Kollisionen von Birkhühnern an Rotwildzäunen (Zäune mit Kollisionen)",
+    "wert": 1.3,
+    "spanne": [
+      0.1,
+      2.4
+    ],
+    "einheit": "Kollisionen je km Zaun und Jahr",
+    "bezugsjahr": 1997,
+    "geltung": "Schottisches Hochland, Rotwildzäune",
+    "quelle": "baines-2003-zaunmarkierung-raufusshuehner",
+    "fundstelle": "S. 173",
+    "status": "belegt",
+    "anmerkung": "95-%-Vertrauensbereich; 11 von 16 gezielt gewählten Zäunen"
+  },
+  {
+    "id": "vb-sm-zaunkollision-toedlich-birkhuhn",
+    "groesse": "Anteil tödlicher Zaunkollisionen beim Birkhuhn, korrigiert um geräumte Kadaver",
+    "wert": 0.26,
+    "einheit": "Anteil",
+    "bezugsjahr": 1997,
+    "geltung": "Schottisches Hochland, Rotwildzäune",
+    "quelle": "baines-2003-zaunmarkierung-raufusshuehner",
+    "fundstelle": "S. 173",
+    "status": "belegt",
+    "anmerkung": "Zusammenfassung nennt 29 %. Mindestwert, verletzt abgeflogene Vögel fehlen; für das Auerhuhn nur unkorrigiert 0,16."
+  },
+  {
+    "id": "vb-sm-zaunkollision-baumabstand-auerhuhn",
+    "groesse": "Abstand des nächsten Baums über 2 m vom Zaun an Kollisionspunkten des Auerhuhns (Median)",
+    "wert": 4.4,
+    "spanne": [
+      1,
+      12
+    ],
+    "einheit": "m",
+    "bezugsjahr": 1991,
+    "geltung": "Schottland, Kiefern-Naturwald Abernethy",
+    "quelle": "catt-1994-zaunkollisionen-raufusshuehner",
+    "fundstelle": "S. 113, Tab. 5",
+    "status": "belegt",
+    "anmerkung": "Zufallspunkte 11,9 m (1–90)"
+  },
+  {
+    "id": "vb-sm-zaun-abstand-waldrand-empfehlung",
+    "groesse": "Empfohlener Mindestabstand eines Wildzauns vom Waldrand in Auerhuhngebieten",
+    "wert": 25,
+    "einheit": "m",
+    "bezugsjahr": 1994,
+    "geltung": "Schottland",
+    "quelle": "catt-1994-zaunkollisionen-raufusshuehner",
+    "fundstelle": "S. 117",
+    "status": "schaetzung",
+    "anmerkung": "Empfehlung der Autoren, nicht im Versuch geprüft"
+  },
+  {
+    "id": "vb-sm-zaunopfer-fundquote-fruehjahr",
+    "groesse": "Anteil der Schneehuhn-Zaunopfer des Winters, die ein einmaliger Frühjahrsbegang findet",
+    "wert": 64,
+    "spanne": [
+      55,
+      68
+    ],
+    "einheit": "%",
+    "bezugsjahr": 1994,
+    "geltung": "Nordnorwegen, Finnmark",
+    "quelle": "bevanger-2000-rentierzaeune-schneehuehner",
+    "fundstelle": "S. 124",
+    "status": "belegt",
+    "anmerkung": "Versuch mit ausgelegten Schneehühnern; nicht für Auerhühner im Wald gemessen"
+  },
+  {
+    "id": "vb-sm-zaunkollision-rate-schneehuhn",
+    "groesse": "Schneehuhnverluste an Rentierzäunen, korrigiert um übersehene Opfer",
+    "wert": 1.4,
+    "einheit": "Tiere je km Zaun und Jahr",
+    "bezugsjahr": 1994,
+    "geltung": "Nordnorwegen, Finnmark",
+    "quelle": "bevanger-2000-rentierzaeune-schneehuehner",
+    "fundstelle": "S. 124–125, Tab. 3",
+    "status": "belegt",
+    "anmerkung": "Standardfehler 0,5; Abschnittsmittel 0 bis 5,2; laut Autoren Mindestwert"
   },
   {
     "id": "vb-sm-zaunmarkierung-leistung-netz",

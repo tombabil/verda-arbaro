@@ -82,6 +82,42 @@
   "anmerkung": "Praxiswert eines Artenhilfsprojekts"
  },
  {
+  "id": "zg-vog-braunkehlchen-ausfliegerate-intensiv",
+  "groesse": "Braunkehlchen, Anteil ausgeflogener Junge auf intensiv genutzten Wiesen ohne Mahdverluste",
+  "wert": 0.87,
+  "einheit": "Anteil der geschlüpften Jungen",
+  "bezugsjahr": 2002,
+  "geltung": "Schweiz, Unterengadin, 1.150–1.464 m",
+  "quelle": "britschgi-2006-braunkehlchen-intensivierung",
+  "fundstelle": "S. 199",
+  "status": "belegt",
+  "anmerkung": "8 Bruten; Nester vor der Mahd geschützt, Nestraub ausgeschlossen"
+ },
+ {
+  "id": "zg-vog-braunkehlchen-ausfliegerate-traditionell",
+  "groesse": "Braunkehlchen, Anteil ausgeflogener Junge auf traditionell genutzten Wiesen ohne Mahdverluste",
+  "wert": 0.98,
+  "einheit": "Anteil der geschlüpften Jungen",
+  "bezugsjahr": 2002,
+  "geltung": "Schweiz, Unterengadin, 1.473–1.711 m",
+  "quelle": "britschgi-2006-braunkehlchen-intensivierung",
+  "fundstelle": "S. 199",
+  "status": "belegt",
+  "anmerkung": "9 Bruten; Unterschied zu intensiv P = 0,028"
+ },
+ {
+  "id": "zg-vog-braunkehlchen-nest-ueberlebt-mahd-juni",
+  "groesse": "Braunkehlchen, Anteil der Nester auf Intensivwiesen, die die Mahd ohne Nestschutz überstanden hätten",
+  "wert": 0.11,
+  "einheit": "Anteil",
+  "bezugsjahr": 2002,
+  "geltung": "Schweiz, Unterengadin",
+  "quelle": "britschgi-2006-braunkehlchen-intensivierung",
+  "fundstelle": "S. 196, 200",
+  "status": "schaetzung",
+  "anmerkung": "1 von 9 Nestern; Hälfte der Fläche gemäht am 13.–16. Juni (Tab. 1); Feststellung der Autoren, kein Versuch"
+ },
+ {
   "id": "zg-vog-wiesenbrueter-mahd-frueheste-foerderung",
   "groesse": "Wiesenbrüter, frühester Mahdtermin in Fördermaßnahmen für Braunkehlchen-Flächen",
   "wert": 196,

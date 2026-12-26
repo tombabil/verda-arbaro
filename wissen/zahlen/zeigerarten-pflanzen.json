@@ -1135,5 +1135,137 @@
   "fundstelle": "Seite Morphologie & Entwicklung, Blühmonate (BiolFlor)",
   "status": "belegt",
   "anmerkung": "Mittelwerte; Höhenlage und Witterung verschieben"
+ },
+ {
+  "id": "zg-pfl-arnika-samen-entwickelt-klein",
+  "groesse": "Anteil entwickelter Samen, Arnikabestände mit 20–400 Blütenstängeln",
+  "spanne": [
+   21,
+   39
+  ],
+  "einheit": "%",
+  "bezugsjahr": 2000,
+  "geltung": "Rhön (Hessen, Bayern)",
+  "quelle": "kahmen-poschlod-2000-arnika-rhoen",
+  "fundstelle": "S. 47, Abb. 2",
+  "status": "belegt",
+  "anmerkung": "Ablesung, fünf Bestände; keine Erlöschensschwelle, nur Zusammenhang; Bezugsjahr = Erscheinungsjahr"
+ },
+ {
+  "id": "zg-pfl-arnika-samen-entwickelt-gross",
+  "groesse": "Anteil entwickelter Samen, Arnikabestände mit 500–1.500 Blütenstängeln",
+  "spanne": [
+   53,
+   77
+  ],
+  "einheit": "%",
+  "bezugsjahr": 2000,
+  "geltung": "Rhön (Hessen, Bayern)",
+  "quelle": "kahmen-poschlod-2000-arnika-rhoen",
+  "fundstelle": "S. 47, Abb. 2",
+  "status": "belegt",
+  "anmerkung": "Ablesung, sechs Bestände; keine Erlöschensschwelle, nur Zusammenhang; Bezugsjahr = Erscheinungsjahr"
+ },
+ {
+  "id": "zg-pfl-arnika-keimung-entwickelte-samen",
+  "groesse": "Keimung entwickelter Arnikasamen (Bestandsmittel, Labor)",
+  "spanne": [
+   78,
+   99
+  ],
+  "einheit": "%",
+  "bezugsjahr": 2000,
+  "geltung": "Rhön (Hessen, Bayern)",
+  "quelle": "kahmen-poschlod-2000-arnika-rhoen",
+  "fundstelle": "S. 47, Abb. 2",
+  "status": "belegt",
+  "anmerkung": "Ablesung, elf Bestände mit 20–1.500 Blütenstängeln; Bezugsjahr = Erscheinungsjahr"
+ },
+ {
+  "id": "zg-pfl-gentianella-bestandsgroesse-jura",
+  "groesse": "Blühende Pflanzen je Bestand, Deutscher Kranzenzian",
+  "spanne": [
+   40,
+   5000
+  ],
+  "einheit": "blühende Pflanzen",
+  "bezugsjahr": 1993,
+  "geltung": "Jura (Nordwestschweiz, Südwestdeutschland)",
+  "quelle": "fischer-matthies-1998-gentianella-populationsgroesse",
+  "fundstelle": "S. 195, 198",
+  "status": "belegt",
+  "anmerkung": "23 Bestände, geometrisches Mittel 386; keine Erlöschensschwelle, nur Zusammenhang"
+ },
+ {
+  "id": "zg-pfl-gentianella-bestandsaenderung-jura",
+  "groesse": "Mittlere jährliche Veränderung der Zahl blühender Pflanzen, Deutscher Kranzenzian",
+  "wert": 0.876,
+  "einheit": "Faktor je Jahr",
+  "bezugsjahr": 1995,
+  "geltung": "Jura (Nordwestschweiz, Südwestdeutschland)",
+  "quelle": "fischer-matthies-1998-gentianella-populationsgroesse",
+  "fundstelle": "S. 195, 198",
+  "status": "belegt",
+  "anmerkung": "1993–1995, insgesamt −23 %; kleine Bestände schrumpften stärker (r = 0,60); kurze Reihe, witterungsabhängig"
+ },
+ {
+  "id": "zg-pfl-gentianella-samen-je-pflanze-jura",
+  "groesse": "Samen je Pflanze Deutscher Kranzenzian, Bestandsmittel",
+  "spanne": [
+   230,
+   1450
+  ],
+  "einheit": "Samen/Pflanze",
+  "bezugsjahr": 1993,
+  "geltung": "Jura (Nordwestschweiz, Südwestdeutschland)",
+  "quelle": "fischer-matthies-1998-gentianella-populationsgroesse",
+  "fundstelle": "S. 199, Abb. 1c",
+  "status": "belegt",
+  "anmerkung": "Ablesung; große Bestände rund viermal so viel wie kleine (S. 198)"
+ },
+ {
+  "id": "zg-pfl-pulsatilla-bestandsgroesse-md",
+  "groesse": "Blütenstängel je Bestand, Gewöhnliche Küchenschelle",
+  "spanne": [
+   50,
+   7300
+  ],
+  "einheit": "Blütenstängel",
+  "bezugsjahr": 2001,
+  "geltung": "Sachsen-Anhalt und Thüringen",
+  "quelle": "hensen-2005-pulsatilla-mitteldeutschland",
+  "fundstelle": "S. 6, Tab. 1",
+  "status": "belegt",
+  "anmerkung": "elf Bestände; Kyffhäuser 400 und 1.000, Jena 460; keine Erlöschensschwelle, nur Zusammenhang"
+ },
+ {
+  "id": "zg-pfl-pulsatilla-samen-je-staengel-md",
+  "groesse": "Entwickelte Samen je Blütenstängel, Gewöhnliche Küchenschelle, Bestandsmittel",
+  "spanne": [
+   42,
+   72
+  ],
+  "einheit": "Samen/Stängel",
+  "bezugsjahr": 2001,
+  "geltung": "Sachsen-Anhalt und Thüringen",
+  "quelle": "hensen-2005-pulsatilla-mitteldeutschland",
+  "fundstelle": "S. 10, Abb. 7a",
+  "status": "belegt",
+  "anmerkung": "Ablesung; neun Bestände mit 210–7.300 Stängeln, steigend mit der Bestandsgröße"
+ },
+ {
+  "id": "zg-pfl-pulsatilla-samenansatz-md",
+  "groesse": "Samenansatz Gewöhnliche Küchenschelle, Bestandsmittel",
+  "spanne": [
+   55,
+   84
+  ],
+  "einheit": "%",
+  "bezugsjahr": 2001,
+  "geltung": "Sachsen-Anhalt und Thüringen",
+  "quelle": "hensen-2005-pulsatilla-mitteldeutschland",
+  "fundstelle": "S. 10, Abb. 7e",
+  "status": "belegt",
+  "anmerkung": "Ablesung; neun Bestände mit 210–7.300 Stängeln, steigend mit der Bestandsgröße"
  }
 ]

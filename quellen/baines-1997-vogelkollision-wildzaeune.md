@@ -31,7 +31,7 @@ Kollisionsraten von Raufußhühnern an festen Rotwildzäunen (1,8 m Maschendraht
 - Jahreszeit: Birk- und Moorschneehuhn vor allem Februar bis Mai (Balz), Auerhuhn später mit Gipfel im September (Abwanderung der Jungvögel) (S. 944, Abb. 2).
 - Auerhuhn-Kollisionen häuften sich, wo mehr Heidelbeere wuchs; 88 % lagen an Zäunen innerhalb des Waldes. Der Zauntyp (Maschendraht oder Spanndraht) machte keinen Unterschied (S. 945–946).
 - Die Autoren empfehlen, Naturverjüngung wo möglich durch Rotwildabschuss statt durch Zäune zu sichern; sie nennen etwa 6 Rotwild je km² als Dichte, bei der Kiefernverjüngung ohne Zaun aufkommt (S. 946–947).
-- Eine Vorarbeit (Catt et al. 1994, hier nur zitiert) schätzte die jährliche Sterblichkeit besenderter Auerhühner durch Zäune auf 32 % (S. 941).
+- Eine Vorarbeit (Catt et al. 1994) schätzte die jährliche Sterblichkeit besenderter Auerhühner durch Zäune auf 32 % (S. 941). Am Original bestätigt, dort aber mit nur sieben Zaunopfern und sehr weitem Vertrauensbereich [catt-1994-zaunkollisionen-raufusshuehner, S. 112–116].
 
 ## Grenzen
 

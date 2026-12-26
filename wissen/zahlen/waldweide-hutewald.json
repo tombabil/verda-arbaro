@@ -503,5 +503,103 @@
     "quelle": "vandenberghe-2009-ammenstrauch-verbissresistenz",
     "fundstelle": "Abb. 3 (abgeleitet)",
     "status": "schaetzung"
+  },
+  {
+    "id": "wt-ww-eiche-ueberleben-rasen-weide",
+    "groesse": "Überleben gepflanzter einjähriger Stieleichen im Weiderasen, erster Sommer",
+    "wert": 26,
+    "einheit": "%",
+    "bezugsjahr": 2002,
+    "geltung": "Niederlande, Flussaue (Vecht)",
+    "quelle": "bakker-2004-ecological-anachronisms",
+    "fundstelle": "S. 577, Abb. 4",
+    "status": "belegt",
+    "anmerkung": "April bis Oktober; auf beiden Flächen gleich (0,4 und 1,8 Rinder/ha)"
+  },
+  {
+    "id": "wt-ww-eiche-ueberleben-rasen-gatter",
+    "groesse": "Überleben gepflanzter einjähriger Stieleichen im Gras im Gatter, erster Sommer",
+    "spanne": [
+      67,
+      82
+    ],
+    "einheit": "%",
+    "bezugsjahr": 2002,
+    "geltung": "Niederlande, Flussaue (Vecht)",
+    "quelle": "bakker-2004-ecological-anachronisms",
+    "fundstelle": "Abb. 4 (Ablesung)",
+    "status": "belegt",
+    "anmerkung": "Hui rund 67, Junner Koeland rund 82; der Text nennt für Junner Koeland 85"
+  },
+  {
+    "id": "wt-ww-eiche-ueberleben-schlehe-jung",
+    "groesse": "Überleben gepflanzter Stieleichen am Rand junger Schlehengebüsche unter Rinderweide, erster Sommer",
+    "spanne": [
+      80,
+      85
+    ],
+    "einheit": "%",
+    "bezugsjahr": 2002,
+    "geltung": "Niederlande, Flussaue (Vecht)",
+    "quelle": "bakker-2004-ecological-anachronisms",
+    "fundstelle": "S. 577, Abb. 4",
+    "status": "belegt",
+    "anmerkung": "kein Unterschied zum Gatter, auch bei vielen Kaninchen"
+  },
+  {
+    "id": "wt-ww-eiche-ueberleben-schlehe-alt",
+    "groesse": "Überleben gepflanzter Stieleichen im Inneren alter Schlehengebüsche unter Beweidung, erster Sommer",
+    "spanne": [
+      11,
+      48
+    ],
+    "einheit": "%",
+    "bezugsjahr": 2002,
+    "geltung": "Niederlande, Flussaue (Vecht)",
+    "quelle": "bakker-2004-ecological-anachronisms",
+    "fundstelle": "S. 577, Abb. 4",
+    "status": "belegt",
+    "anmerkung": "11 bei vielen, 48 bei wenigen Kaninchen; im Gatter 33 und 48"
+  },
+  {
+    "id": "wt-ww-eiche-ueberleben-altbaeume-weide",
+    "groesse": "Überleben gepflanzter Stieleichen unter Altbäumen unter Beweidung, erster Sommer",
+    "spanne": [
+      0,
+      15
+    ],
+    "einheit": "%",
+    "bezugsjahr": 2002,
+    "geltung": "Niederlande, Flussaue (Vecht)",
+    "quelle": "bakker-2004-ecological-anachronisms",
+    "fundstelle": "S. 577",
+    "status": "belegt"
+  },
+  {
+    "id": "wt-ww-eiche-rasen-faktor-nl",
+    "groesse": "Überlebensfaktor Eiche im Weiderasen gegenüber Gatter, erster Sommer",
+    "spanne": [
+      0.3,
+      0.4
+    ],
+    "einheit": "Faktor",
+    "bezugsjahr": 2002,
+    "geltung": "Niederlande, Flussaue (Vecht)",
+    "quelle": "bakker-2004-ecological-anachronisms",
+    "fundstelle": "abgeleitet aus S. 577, Abb. 4",
+    "status": "schaetzung",
+    "anmerkung": "eigene Rechnung 26/67 und 26/82; Rinder und Kaninchen zusammen; strenger als wt-ww-verjuengung-ueberleben-faktor-eiche (Flandern)"
+  },
+  {
+    "id": "wt-ww-kaninchen-schlehe-alt",
+    "groesse": "Rechnerische Kaninchendichte, bei der alte Schlehengebüsche Eichen nicht mehr schützten",
+    "wert": 11.7,
+    "einheit": "Tiere/ha",
+    "bezugsjahr": 2002,
+    "geltung": "Niederlande, Flussaue (Vecht)",
+    "quelle": "bakker-2004-ecological-anachronisms",
+    "fundstelle": "S. 577",
+    "status": "belegt",
+    "anmerkung": "aus Losungszählung; Standardfehler 2,9; keine Schwelle, nur ein Flächenvergleich mit 0,8 Tieren/ha"
   }
 ]

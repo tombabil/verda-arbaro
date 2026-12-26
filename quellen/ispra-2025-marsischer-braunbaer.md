@@ -23,7 +23,7 @@ Behördliche Bestandsangabe zum Braunbären im Zentralapennin, unabhängig von d
 - Eine gleichzeitige genetische Erhebung im gesamten Verbreitungsgebiet war für Sommer 2025 geplant.
 - 2003 bis 2024 wurden 52 tote Bären erfasst (2,4 je Jahr); bei bekannter Ursache 50 % illegal getötet, 30 % durch andere menschliche Ursachen.
 - 2014 bis 2024 wurden 119 Jungtiere gezählt (10,8 je Jahr).
-- Aussterberisiko 17 % in 100 Jahren (dort nach Gervasi und Ciucci 2018 zitiert); der Trend könne stabil bis leicht positiv sein, robuste Daten fehlen.
+- Aussterberisiko 17 % in 100 Jahren (dort nach Gervasi und Ciucci 2018 zitiert, am Original bestätigt [gervasi-2018-apennin-baer-projektion, S. 247]); der Trend könne stabil bis leicht positiv sein, robuste Daten fehlen. Das zitierte Modell selbst sieht dagegen Stillstand oder langsamen Rückgang (−1,3 % im Jahr, Daten 2003–2014).
 
 ## Grenzen
 

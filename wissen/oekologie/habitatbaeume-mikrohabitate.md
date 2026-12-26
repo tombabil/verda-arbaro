@@ -2,9 +2,9 @@
 titel: Habitatbäume und Baummikrohabitate
 thema: oekologie
 status: belegt
-stand: 2026-12-23
+stand: 2026-12-26
 geltung: Mitteleuropa; Zahlen Deutschland, Hessen und Thüringer Staatswald
-quellen: [buetler-2020-taschenfuehrer-baummikrohabitate, larrieu-2018-mikrohabitat-typologie, larrieu-2012-mikrohabitate-buche-tanne, larrieu-2012-totholz-mikrohabitate-bewirtschaftung, grossmann-2023-retention-mikrohabitate, winter-2008-mikrohabitate-buche, moning-2009-bestandesalter-buche, kraus-krumm-2013-integrative-ansaetze, bauhus-2024-einordnung-bwi-2022, hmluv-2025-naturschutzleitlinie-staatswald, lauterbach-2010-waldnaturschutz-vogelschutzgebiete, pefc-thueringen-2025-waldbericht, pefc-thueringen-2015-waldbericht, dieler-2017-bewirtschaftung-produktivitaet, kraus-2022-trems-datensatz]
+quellen: [buetler-2020-taschenfuehrer-baummikrohabitate, larrieu-2018-mikrohabitat-typologie, larrieu-2012-mikrohabitate-buche-tanne, larrieu-2012-totholz-mikrohabitate-bewirtschaftung, grossmann-2023-retention-mikrohabitate, winter-2008-mikrohabitate-buche, moning-2009-bestandesalter-buche, kraus-krumm-2013-integrative-ansaetze, bauhus-2024-einordnung-bwi-2022, hmluv-2025-naturschutzleitlinie-staatswald, lauterbach-2010-waldnaturschutz-vogelschutzgebiete, pefc-thueringen-2025-waldbericht, pefc-thueringen-2015-waldbericht, dieler-2017-bewirtschaftung-produktivitaet, kraus-2022-trems-datensatz, courbaud-2017-mikrohabitat-bildungswahrscheinlichkeit]
 ---
 
 # Habitatbäume und Baummikrohabitate
@@ -67,4 +67,4 @@ Ein Baummikrohabitat ist eine klar abgegrenzte Struktur an einem lebenden oder t
 ## Offene Fragen
 
 - Habitatbaum- und Totholzkonzept für den Staatswald (TMLFUN 2009) im Original lesen; ob es noch gilt oder ersetzt wurde; Zahlen zu markierten Habitatbäumen in Thüringen.
-- Gemessene Entstehungsraten von Mikrohabitaten je Jahr und Baum fehlen; Schätzwerte und gemessene Raten für Spechthöhlen stehen in `mikrohabitate-entstehung-totholzdynamik.md`.
+- Beobachtete Entstehungsraten von Mikrohabitaten je Jahr und Baum fehlen. Modelliert sind 0,95 % je Baum und Jahr bei Buche und 0,52 % bei Tanne in ungenutzten Pyrenäen-Wäldern [courbaud-2017-mikrohabitat-bildungswahrscheinlichkeit, Manuskript, PDF-S. 18]; weitere Schätzwerte und gemessene Raten für Spechthöhlen stehen in `mikrohabitate-entstehung-totholzdynamik.md`.

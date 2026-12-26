@@ -2,9 +2,9 @@
 titel: Rewilding-Europe-Gebiete im Überblick
 thema: rewilding
 status: schaetzung
-stand: 2026-12-23
+stand: 2026-12-26
 geltung: Europa
-quellen: [rewilding-europe-2026-landschaften, rewilding-europe-2026-prinzipien, perino-2019-rewilding, rewilding-europe-2026-offenlegung, ispra-2025-marsischer-braunbaer, cinea-2021-wisente-tarcu]
+quellen: [rewilding-europe-2026-landschaften, rewilding-europe-2026-prinzipien, perino-2019-rewilding, rewilding-europe-2026-offenlegung, ispra-2025-marsischer-braunbaer, cinea-2021-wisente-tarcu, ciucci-2015-apennin-baer-bestand, gervasi-2018-apennin-baer-projektion]
 ---
 
 # Rewilding-Europe-Gebiete im Überblick
@@ -32,7 +32,7 @@ Quelle für alle Zeilen: [rewilding-europe-2026-landschaften, jeweilige Gebietss
 
 **Gegenprüfung an Behördenquellen.**
 
-- **Braunbär, Zentralapennin:** Die letzte förmliche Schätzung stammt nach der italienischen Umweltbehörde von 2014 und ergab 45 bis 69 Tiere im Nationalpark samt Pufferzone; eine neue genetische Erhebung war für Sommer 2025 geplant. 2003 bis 2024 wurden 52 tote Bären erfasst, bei bekannter Ursache zur Hälfte illegal getötet [ispra-2025-marsischer-braunbaer]. Eine förmliche Schätzung für 2022 nennt die Behörde nicht; die 65 Tiere von Rewilding Europe sind also nicht amtlich belegt, liegen aber innerhalb der Spanne von 2014.
+- **Braunbär, Zentralapennin:** Die letzte förmliche Schätzung stammt nach der italienischen Umweltbehörde von 2014 und ergab 45 bis 69 Tiere im Nationalpark samt Pufferzone; eine neue genetische Erhebung war für Sommer 2025 geplant. 2003 bis 2024 wurden 52 tote Bären erfasst, bei bekannter Ursache zur Hälfte illegal getötet [ispra-2025-marsischer-braunbaer]. Eine förmliche Schätzung für 2022 nennt die Behörde nicht; die 65 Tiere von Rewilding Europe sind also nicht amtlich belegt, liegen aber innerhalb der Spanne von 2014. Die Erhebung von 2011 ergab 51 Bären (47–66) auf dem Kerngebiet, 2008 waren es 40 (37–52) [ciucci-2015-apennin-baer-bestand, S. 206–207]. Eine Modellrechnung mit Daten von 2003 bis 2014 erwartet Stillstand oder langsamen Rückgang (−1,3 % im Jahr) und ein Aussterberisiko von 17 % in 100 Jahren, je nach Annahme 11–21 % [gervasi-2018-apennin-baer-projektion, S. 247–248]. Am meisten hilft dort weniger Sterblichkeit erwachsener Weibchen: Ein Viertel weniger senkt das Risiko auf 0,2 %, mehr Nahrung nur auf 4–10 % [ebd., Tab. IV]. Der von Rewilding Europe genannte Zuwachs passt nicht zu dieser Vorausberechnung; er kann trotzdem stimmen, entscheiden kann das erst eine neue Zählung.
 - **Wisent, Südkarpaten:** Die EU-Förderstelle nannte im Oktober 2021 mehr als 100 frei lebende Tiere, darunter knapp 40 in Freiheit geborene, auf etwa 89 km² [cinea-2021-wisente-tarcu]. Das passt zu mindestens 145 Tieren Ende 2022, beruht aber ebenfalls auf Projektangaben.
 
 ## Zahlen

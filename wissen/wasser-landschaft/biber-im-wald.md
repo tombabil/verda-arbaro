@@ -4,7 +4,7 @@ thema: wasser-landschaft
 status: umstritten
 stand: 2026-12-26
 geltung: Thüringen (Bestand, Schäden); Bayern, Schweiz, Großbritannien (Messwerte); Hessen, Bayern, Brandenburg (Ausgleich und Rechtsprechung)
-quellen: [law-2017-biber-feuchtgebiete-rewilding, stringer-2016-biber-biodiversitaet, tlt-2024-drs-7-9634-biber, tlt-2024-drs-7-9635-biber, tlt-2025-drs-8-2329-richtlinie-biber, dpa-2026-biber-thueringen, lfu-2018-biber-wasserrueckhalt, zahner-1997-biber-bayern-lwf, teschemacher-2020-pronaho, puttock-2017-biber-devon, puttock-2021-biber-multisite, bafu-2025-biber-synthese, orazi-2022-biber-bayerischer-wald, bylt-2024-drs-19-1453-biber, stmuv-2020-richtlinien-bibermanagement, hmlu-2026-biber-billigkeitsrichtlinie, ovg-bb-2017-11-b-17-12, nnz-2025-biber, macher-2008-baeume-hochwassertoleranz]
+quellen: [law-2017-biber-feuchtgebiete-rewilding, stringer-2016-biber-biodiversitaet, tlt-2024-drs-7-9634-biber, tlt-2024-drs-7-9635-biber, tlt-2025-drs-8-2329-richtlinie-biber, dpa-2026-biber-thueringen, lfu-2018-biber-wasserrueckhalt, zahner-1997-biber-bayern-lwf, teschemacher-2020-pronaho, puttock-2017-biber-devon, puttock-2021-biber-multisite, bafu-2025-biber-synthese, orazi-2022-biber-bayerischer-wald, bylt-2024-drs-19-1453-biber, stmuv-2020-richtlinien-bibermanagement, hmlu-2026-biber-billigkeitsrichtlinie, ovg-bb-2017-11-b-17-12, nnz-2025-biber, macher-2008-baeume-hochwassertoleranz, hood-2018-beaver-flooding-cost-benefit]
 ---
 
 # Biber im Wald
@@ -62,6 +62,7 @@ Eigene Umrechnung: In Bayern lag der anerkannte Forstschaden 2021 bei etwa 629 �
 
 - Am Waldbach mit Weichlaubholz ist mit Fällungen auf 20 m Breite und mit Vernässung zu rechnen; Fichten und Buchen in der Aue können durch Überstau absterben.
 - Dämme dürfen nicht eigenmächtig entfernt werden; Eingriffe brauchen eine artenschutzrechtliche Ausnahme (siehe Recht-Eintrag). Thüringen hat Biberberater.
+- Wo Wege immer wieder überflutet werden, ist ein Rohr durch den Damm meist billiger als wiederholtes Räumen: In Kanada kostete der Einbau im Mittel 899 CAD und die Kontrolle 128 CAD im Jahr, gegen 2.803 CAD jährlich für Räumen und Reparatur [hood-2018-beaver-flooding-cost-benefit, S. 153–155]. Der dort ausgewiesene Nettonutzen (81.519 CAD für zwölf Stellen in drei Jahren) ist überhöht; nur für die tatsächlich eingebauten Anlagen gerechnet sind es rund 34.500 CAD (eigene Rechnung aus Tab. 1). Deutsche Zahlen fehlen.
 - Vorteile: Wasserrückhalt, Artenvielfalt, Totholz; die Thüringer Förderung für Prävention und Ausgleich ist noch offen.
 
 ## Bedeutung für die Simulation

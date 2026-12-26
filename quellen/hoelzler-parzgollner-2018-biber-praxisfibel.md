@@ -25,7 +25,7 @@ Einzige gefundene Praxisquelle mit Bauvorgaben für Dammdrainagen, Wirkdauer von
 - Elektrozaun-Weidegerät für einen etwa 400 m langen Zaun rund 250–600 € (S. 28; Preisstand etwa 2018).
 - Bei Eingriffen in Dämme soll für den Biber ein Wasserstand von etwa 80 cm bleiben (S. 38).
 - Dammdrainage: Damm in der Mitte öffnen, mindestens 5 m langes Rohr mit mindestens 25 cm Durchmesser einbauen; glatte, durchgehende Kanalrohre statt gerippter oder gesteckter (S. 40). Große Rohre (etwa 80 cm) werden kaum zugebaut, brauchen aber Maschine und 2–3 Helfer (S. 41).
-- Mit Verweis auf Hood u. a. (2018): Wasserstandsregulierung ist in Kosten und Kontrollaufwand deutlich günstiger als die Sanierung von Schäden (S. 40–41).
+- Mit Verweis auf Hood u. a. (2018): Wasserstandsregulierung ist in Kosten und Kontrollaufwand deutlich günstiger als die Sanierung von Schäden (S. 40–41). Am Original bestätigt, die Ersparnis ist dort aber zu hoch angesetzt [hood-2018-beaver-flooding-cost-benefit].
 - Sicherung von Durch- und Abflüssen gegen Verstopfen durch Biber: meist 600–900 € je Anlage ohne Arbeitszeit und 2–5 Stunden Arbeit (S. 56).
 
 ## Grenzen

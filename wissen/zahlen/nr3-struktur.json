@@ -505,5 +505,84 @@
     "fundstelle": "eigene Rechnung aus der Auswertung des deutschen Teils",
     "status": "schaetzung",
     "anmerkung": "Eigene Schätzung: Unterschied der Anteile benachbarter BHD-Klassen (Kennzahlen as-mikrohabitate-*), geteilt durch die Zeit zwischen den Klassenmitten bei 4 mm Durchmesserzuwachs je Jahr; Spanne für 3 und 5 mm. Raum-für-Zeit-Annahme, Zuwachs gesetzt, Auswahl durch Nutzung nicht getrennt. Zuzüglich Ersatz der Verluste: 2 % je Jahr (Wert), 1 % und 7,6 % (Spanne), nach den Harzer Höhlen und spinu-2024."
+  },
+  {
+    "id": "nr3-struktur-trem-bildung-buche-pyrenaeen",
+    "groesse": "Wahrscheinlichkeit eines neuen Mikrohabitats je lebender Buche",
+    "wert": 0.95,
+    "spanne": [
+      0.31,
+      1.69
+    ],
+    "einheit": "% je Baum und Jahr",
+    "bezugsjahr": 2009,
+    "geltung": "Pyrenäen, sechs seit über 100 Jahren ungenutzte Buchen-Tannenwälder; nur lebende Bäume",
+    "quelle": "courbaud-2017-mikrohabitat-bildungswahrscheinlichkeit",
+    "fundstelle": "Manuskript, PDF-S. 18",
+    "status": "belegt",
+    "anmerkung": "Modell aus einmaliger Aufnahme, nicht beobachtet; sieben Typen zusammen; ohne Verlust gerechnet. Seiten der angenommenen Manuskriptfassung; Zuwachs 2,34 mm je Jahr"
+  },
+  {
+    "id": "nr3-struktur-trem-bildung-tanne-pyrenaeen",
+    "groesse": "Wahrscheinlichkeit eines neuen Mikrohabitats je lebender Weißtanne",
+    "wert": 0.52,
+    "spanne": [
+      0.15,
+      0.98
+    ],
+    "einheit": "% je Baum und Jahr",
+    "bezugsjahr": 2009,
+    "geltung": "Pyrenäen, sechs seit über 100 Jahren ungenutzte Buchen-Tannenwälder; nur lebende Bäume",
+    "quelle": "courbaud-2017-mikrohabitat-bildungswahrscheinlichkeit",
+    "fundstelle": "Manuskript, PDF-S. 18",
+    "status": "belegt",
+    "anmerkung": "Modell aus einmaliger Aufnahme, nicht beobachtet; sieben Typen zusammen; ohne Verlust gerechnet. Seiten der angenommenen Manuskriptfassung; Zuwachs 3,74 mm je Jahr"
+  },
+  {
+    "id": "nr3-struktur-trem-bildung-je-ha-pyrenaeen",
+    "groesse": "Neue Mikrohabitate je Hektar und Jahr",
+    "spanne": [
+      0.82,
+      1.28
+    ],
+    "einheit": "Mikrohabitate/ha/a",
+    "bezugsjahr": 2009,
+    "geltung": "Pyrenäen, sechs seit über 100 Jahren ungenutzte Buchen-Tannenwälder; nur lebende Bäume",
+    "quelle": "courbaud-2017-mikrohabitat-bildungswahrscheinlichkeit",
+    "fundstelle": "Manuskript, PDF-S. 18; Tab. 3, PDF-S. 34",
+    "status": "belegt",
+    "anmerkung": "Modell aus einmaliger Aufnahme, nicht beobachtet; sieben Typen zusammen; ohne Verlust gerechnet. Seiten der angenommenen Manuskriptfassung; Bestand 52–111 je ha"
+  },
+  {
+    "id": "nr3-struktur-trem-erster-bhd-buche-pyrenaeen",
+    "groesse": "Durchmesser, bei dem die Hälfte der Buchen ein erstes Mikrohabitat trägt",
+    "wert": 45,
+    "spanne": [
+      41,
+      49
+    ],
+    "einheit": "cm BHD",
+    "bezugsjahr": 2009,
+    "geltung": "Pyrenäen, sechs seit über 100 Jahren ungenutzte Buchen-Tannenwälder; nur lebende Bäume",
+    "quelle": "courbaud-2017-mikrohabitat-bildungswahrscheinlichkeit",
+    "fundstelle": "Manuskript, PDF-S. 16",
+    "status": "belegt",
+    "anmerkung": "Modell aus einmaliger Aufnahme, nicht beobachtet; sieben Typen zusammen; ohne Verlust gerechnet. Seiten der angenommenen Manuskriptfassung; Modell mit durchmesserproportionaler Rate, andere Modelle 35 und 42 cm"
+  },
+  {
+    "id": "nr3-struktur-trem-erster-bhd-tanne-pyrenaeen",
+    "groesse": "Durchmesser, bei dem die Hälfte der Tannen ein erstes Mikrohabitat trägt",
+    "wert": 74,
+    "spanne": [
+      70,
+      78
+    ],
+    "einheit": "cm BHD",
+    "bezugsjahr": 2009,
+    "geltung": "Pyrenäen, sechs seit über 100 Jahren ungenutzte Buchen-Tannenwälder; nur lebende Bäume",
+    "quelle": "courbaud-2017-mikrohabitat-bildungswahrscheinlichkeit",
+    "fundstelle": "Manuskript, PDF-S. 16",
+    "status": "belegt",
+    "anmerkung": "Modell aus einmaliger Aufnahme, nicht beobachtet; sieben Typen zusammen; ohne Verlust gerechnet. Seiten der angenommenen Manuskriptfassung; Modell mit durchmesserproportionaler Rate, andere Modelle 88 und 73 cm"
   }
 ]

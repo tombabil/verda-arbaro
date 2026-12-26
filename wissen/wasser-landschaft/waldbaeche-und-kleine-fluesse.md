@@ -2,9 +2,9 @@
 titel: Waldbäche, kleine Flüsse und Gräben im Thüringer Waldbesitz – Typen, Arten, WRRL-Zustand, Wald, Dürre
 thema: wasser-landschaft
 status: schaetzung
-stand: 2026-12-23
+stand: 2026-12-26
 geltung: Thüringen; Leitbilder Deutschland (LAWA-Typen); Messwerte zur Beschattung aus Südengland und Österreich
-quellen: [tmuen-2022-landesprogramm-gewaesserschutz, tmuen-2022-niedrigwasserstrategie, tmuen-2019-arbeitspapier-ffh-wrrl, tmuen-2024-lage-der-natur-thueringen, tlt-2018-drs-6-5692-wasserrecht-gesetzentwurf, tlt-2022-drs-7-5850-durchgaengigkeit, pottgiesser-2018-steckbriefe-fliessgewaessertypen, tlubn-2021-rote-listen-thueringen, bnatschg-2026, ffh-richtlinie-2025, broadmeadow-2011-ufergehoelz-wassertemperatur, trimmel-2018-ufergehoelz-hitzewelle, beierkuhnlein-1999-waldquellen-chemie, seidel-mutz-2012-holzeinbau-tieflandbach, naturstiftung-david-2020-steckbriefe-waldbach, wellhaeuser-schmidt-2026-nwfva-pi-3-durchgaengigkeit, whg-2026, hlnug-2025-lrt-vergleich-he-de]
+quellen: [tmuen-2022-landesprogramm-gewaesserschutz, tmuen-2022-niedrigwasserstrategie, tmuen-2019-arbeitspapier-ffh-wrrl, tmuen-2024-lage-der-natur-thueringen, tlt-2018-drs-6-5692-wasserrecht-gesetzentwurf, tlt-2022-drs-7-5850-durchgaengigkeit, pottgiesser-2018-steckbriefe-fliessgewaessertypen, tlubn-2021-rote-listen-thueringen, bnatschg-2026, ffh-richtlinie-2025, broadmeadow-2011-ufergehoelz-wassertemperatur, trimmel-2018-ufergehoelz-hitzewelle, beierkuhnlein-1999-waldquellen-chemie, seidel-mutz-2012-holzeinbau-tieflandbach, naturstiftung-david-2020-steckbriefe-waldbach, wellhaeuser-schmidt-2026-nwfva-pi-3-durchgaengigkeit, whg-2026, hlnug-2025-lrt-vergleich-he-de, bfn-2025-ffh-bericht-binnengewaesser-kon]
 ---
 
 # Waldbäche, kleine Flüsse und Gräben
@@ -201,7 +201,7 @@ Kennzahlen: Präfix `gw-fl-` in `wissen/zahlen/gewaesser-fliess.json`; Kosten de
 - Thüringer Fließgewässertypenkarte (TLUG 2007) und Anteil der Typen 5, 5.1, 6, 7 an der Fließlänge; Länge der Gewässer erster Ordnung.
 - Entwurf des Bewirtschaftungsplans 2027–2033 (FGG Elbe/Weser, Thüringer Anhörung 2026) – nicht gesucht oder nicht gefunden.
 - Drucksache 7/5437 (729 Querbauwerke, Primärantwort) lesen.
-- FFH-Erhaltungszustand LRT 3260 in Thüringen. Bundesweit (kontinentale Region) ist er 2025 schlecht (U2, wegen Strukturen und Zukunftsaussichten) mit 23.772 ha und verschlechtert sich; 3270 ist ebenfalls schlecht, aber stabil [hlnug-2025-lrt-vergleich-he-de].
+- FFH-Erhaltungszustand LRT 3260 in Thüringen. Bundesweit (kontinentale Region) ist er 2025 schlecht (U2, wegen Strukturen und Zukunftsaussichten) mit 23.772 ha und verschlechtert sich; 3270 ist ebenfalls schlecht, aber stabil [hlnug-2025-lrt-vergleich-he-de; bfn-2025-ffh-bericht-binnengewaesser-kon, PDF-S. 81, 86, 95]. In nicht gutem Zustand sind bei 3260 9.799–11.718 ha, also 41–49 % (eigene Rechnung); die Abwertung gegenüber 2019 führt der Bericht auf eine tatsächliche Verschlechterung zurück [bfn-2025-ffh-bericht-binnengewaesser-kon, PDF-S. 82, 86].
 - Anteil unpassierbarer Wegedurchlässe in Thüringer Wäldern; Länge der Waldgräben.
 - Thüringer Messungen zu Wassertemperatur unter Fichte, Laubholz und auf Kahlflächen.
 - Edelkrebs- und Signalkrebs-Verbreitung in Thüringen (keine Krebsliste in der Gesamttabelle 2021).

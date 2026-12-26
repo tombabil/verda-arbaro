@@ -147,6 +147,30 @@
   "anmerkung": "B 30–50 %, C unter 30 %"
  },
  {
+  "id": "zg-fle-hufeisennase-jagdentfernung-median",
+  "groesse": "Kleine Hufeisennase, Umkreis der Wochenstube mit der Hälfte der Ortungen",
+  "wert": 600,
+  "einheit": "m",
+  "bezugsjahr": 1998,
+  "geltung": "Wales, Wye-Tal",
+  "quelle": "bontadina-2002-hufeisennase-jagdhabitat",
+  "fundstelle": "S. 285",
+  "status": "belegt",
+  "anmerkung": "8 Weibchen, 309 Ortungen; größte Entfernung 4.177 m (Tab. 3)"
+ },
+ {
+  "id": "zg-fle-hufeisennase-waldanteil-kern",
+  "groesse": "Kleine Hufeisennase, Waldanteil in den Kernen der Jagdgebiete",
+  "wert": 58.7,
+  "einheit": "%",
+  "bezugsjahr": 1998,
+  "geltung": "Wales, Wye-Tal",
+  "quelle": "bontadina-2002-hufeisennase-jagdhabitat",
+  "fundstelle": "S. 286",
+  "status": "belegt",
+  "anmerkung": "Standardfehler 5,2; Jagdgebiete 40,8 %, Umfeld der Kolonie 14,8 %"
+ },
+ {
   "id": "zg-fle-mausohr-trend-wq",
   "groesse": "Jährliche Bestandsänderung des Großen Mausohrs in Winterquartieren 2010–2019",
   "spanne": [
@@ -306,7 +330,7 @@
   "quelle": "broadmeadow-2011-ufergehoelz-wassertemperatur",
   "fundstelle": "PDF-S. 10, Tab. III",
   "status": "belegt",
-  "anmerkung": "nach Elliott 1981 (sekundär); Wohlfühlbereich 4–19 °C"
+  "anmerkung": "nach Elliott 1981 (sekundär); Wohlfühlbereich 4–19 °C; spätere Übersicht für Jungfische 22–25 °C (zg-fis-bachforelle-letal-jungfische)"
  },
  {
   "id": "zg-fis-groppe-letal",
@@ -535,5 +559,106 @@
   "fundstelle": "Abschn. 6 (nur qualitativ)",
   "status": "schaetzung",
   "anmerkung": "Spielannahme; Quelle belegt nur, dass Wiederbesiedlung über Hindernisse ausbleibt"
+ },
+ {
+  "id": "zg-fis-bachforelle-letal-jungfische",
+  "groesse": "Temperatur, die Jungfische der Bachforelle 7 Tage lang gerade noch zur Hälfte überleben",
+  "spanne": [
+   22,
+   25
+  ],
+  "einheit": "°C",
+  "bezugsjahr": 2010,
+  "geltung": "Forelle (Salmo trutta) allgemein, Literaturübersicht",
+  "quelle": "elliott-elliott-2010-temperatur-salmoniden",
+  "fundstelle": "Tab. I, S. 1796; Definition S. 1795",
+  "status": "belegt",
+  "anmerkung": "Brut mit Dottersack 20–22 °C; 10-Minuten-Grenze der Jungfische 26–30 °C; weicht von zg-fis-bachforelle-letal (19–24 °C, sekundär) ab"
+ },
+ {
+  "id": "zg-fis-bachforelle-eier-max",
+  "groesse": "Obere Überlebensgrenze der Eier der Bachforelle",
+  "wert": 13,
+  "einheit": "°C",
+  "bezugsjahr": 2010,
+  "geltung": "Forelle (Salmo trutta) allgemein, Literaturübersicht",
+  "quelle": "elliott-elliott-2010-temperatur-salmoniden",
+  "fundstelle": "Tab. I, S. 1796",
+  "status": "belegt",
+  "anmerkung": "bester Schlupf bei 1–8 °C (S. 1802); über etwa 7–8 °C überleben nur wenige Eier (S. 1812)"
+ },
+ {
+  "id": "zg-fis-bachforelle-wachstum-optimum",
+  "groesse": "Temperatur mit dem besten Wachstum der Bachforelle bei voller Nahrung (Wirbellose)",
+  "spanne": [
+   13.1,
+   14.1
+  ],
+  "einheit": "°C",
+  "bezugsjahr": 2010,
+  "geltung": "Forelle (Salmo trutta) allgemein, Literaturübersicht",
+  "quelle": "elliott-elliott-2010-temperatur-salmoniden",
+  "fundstelle": "Tab. II, S. 1797",
+  "status": "belegt",
+  "anmerkung": "Wachstum von 2,9–3,6 bis 18,2–19,5 °C"
+ },
+ {
+  "id": "zg-fis-signalkrebs-ausbreitung-flussab",
+  "groesse": "Ausbreitung des Signalkrebses flussab",
+  "wert": 1.8,
+  "spanne": [
+   0.18,
+   2.4
+  ],
+  "einheit": "km/Jahr",
+  "bezugsjahr": 2003,
+  "geltung": "Nordengland, Bergflüsse Wharfe und Ure (20–30 m breit); Übertragung auf Thüringen als Größenordnung",
+  "quelle": "bubb-2005-signalkrebs-einzugsgebiet",
+  "fundstelle": "S. 668–669",
+  "status": "belegt",
+  "anmerkung": "Wert: Wharfe, Mittel 1990–2003; dort 1,27 (1990–1997) und 2,4 (1997–2003); untere Grenze Ure 1996–2003 (Anlaufphase). Portugal 2,8, einmal 6,7 (bernardo-2011-signalkrebs-portugal, S. 28p2)"
+ },
+ {
+  "id": "zg-fis-signalkrebs-ausbreitung-flussauf",
+  "groesse": "Ausbreitung des Signalkrebses flussauf",
+  "wert": 0.35,
+  "spanne": [
+   0.06,
+   0.47
+  ],
+  "einheit": "km/Jahr",
+  "bezugsjahr": 2003,
+  "geltung": "Nordengland, Bergflüsse Wharfe und Ure (20–30 m breit); Übertragung auf Thüringen als Größenordnung",
+  "quelle": "bubb-2005-signalkrebs-einzugsgebiet",
+  "fundstelle": "S. 668–669",
+  "status": "belegt",
+  "anmerkung": "Wert: Wharfe, Mittel 1990–2003; Nebenfluss Skirfare 0,47; Ure 0,06 (Anlaufphase). Portugal 1,7 bei schwacher Sommerströmung (bernardo-2011-signalkrebs-portugal, S. 28p2)"
+ },
+ {
+  "id": "zg-fis-signalkrebs-verdraengung-ohne-krebspest",
+  "groesse": "Zeit vom Eintreffen des Signalkrebses bis zum örtlichen Erlöschen des Dohlenkrebses ohne erkennbare Krebspest",
+  "spanne": [
+   6,
+   7
+  ],
+  "einheit": "Jahre",
+  "bezugsjahr": 2003,
+  "geltung": "Nordengland, Wharfe",
+  "quelle": "bubb-2005-signalkrebs-einzugsgebiet",
+  "fundstelle": "S. 671",
+  "status": "belegt",
+  "anmerkung": "andere heimische Art als in Thüringen; mit Krebspest erlöschen Bestände meist schon vor der Begegnung (S. 670–671), Dauer nicht angegeben"
+ },
+ {
+  "id": "zg-fis-signalkrebs-absturz-sperre",
+  "groesse": "Höhe eines Wasserfalls, den in gut zwei Wochen keiner der 356 wiedergefundenen markierten Signalkrebse flussauf überwand",
+  "wert": 1,
+  "einheit": "m",
+  "bezugsjahr": 2003,
+  "geltung": "Nordengland, Wharfe",
+  "quelle": "bubb-2006-signalkrebs-pit-telemetrie",
+  "fundstelle": "S. 1203, 1206",
+  "status": "belegt",
+  "anmerkung": "etwa 1 m Fallhöhe auf etwa 3 m Länge; Dauerwirkung über Jahre nicht untersucht; keine Mindesthöhe"
  }
 ]

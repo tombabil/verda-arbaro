@@ -2,9 +2,9 @@
 titel: Zeigerarten Fledermäuse an Gewässern, Höhlen, Stollen und Felsen
 thema: arten
 status: belegt
-stand: 2026-12-21
+stand: 2026-12-26
 geltung: Thüringen (Rote Liste 2021, Landesmonitoring); Bewertungsschemata Deutschland; Lebensweise Mitteleuropa
-quellen: [ift-2021-bericht-rote-liste-fledermaeuse, tlubn-2021-rote-listen-thueringen, bfn-blak-2017-bewertungsschemata-ffh-arten, biedermann-2018-fledermausmonitoring-thueringen, eurobats-2017-unterirdische-quartiere, lung-mv-2010-artensteckbrief-wasserfledermaus, hlnug-2003-artgutachten-wasserfledermaus, hlnug-2007-artgutachten-kleine-hufeisennase, spoelstra-2017-fledermaeuse-lichtspektren, dietz-simon-2008-fledermaeuse-kellerwald, sauerbier-petrat-2019-fledermaeuse-kyffhaeuser, koettnitz-heuser-1999-stollenabsicherung, bnatschg-2026, ffh-richtlinie-2013]
+quellen: [ift-2021-bericht-rote-liste-fledermaeuse, tlubn-2021-rote-listen-thueringen, bfn-blak-2017-bewertungsschemata-ffh-arten, biedermann-2018-fledermausmonitoring-thueringen, eurobats-2017-unterirdische-quartiere, lung-mv-2010-artensteckbrief-wasserfledermaus, hlnug-2003-artgutachten-wasserfledermaus, hlnug-2007-artgutachten-kleine-hufeisennase, spoelstra-2017-fledermaeuse-lichtspektren, dietz-simon-2008-fledermaeuse-kellerwald, sauerbier-petrat-2019-fledermaeuse-kyffhaeuser, koettnitz-heuser-1999-stollenabsicherung, bnatschg-2026, ffh-richtlinie-2013, bontadina-2002-hufeisennase-jagdhabitat]
 ---
 
 # Zeigerarten Fledermäuse an Gewässern, Höhlen, Stollen und Felsen
@@ -61,6 +61,7 @@ Nur kurz, weil in Thüringen extrem selten: nur 9 Beobachtungen im Datenspeicher
 
 **Messbare Ansprüche.**
 - Wochenstuben in warmen, zugluftfreien Gebäuden; Bewertung nach dem Anteil von Laub- und Mischwald (oder gut vernetzten Jagdhabitaten) im Umkreis: A mindestens 50 %, B 30–50 %, C unter 30 %; Bezugsraum Wochenstube plus 2 km; Zählung Mitte Juni und drei Wochen später [bfn-blak-2017-bewertungsschemata-ffh-arten, S. 364–365].
+- Jagt vor allem im Laubwald nahe der Wochenstube: Acht telemetrierte Weibchen einer großen walisischen Kolonie hielten sich zur Hälfte der Ortungen innerhalb von 600 m auf, höchstens 4,2 km entfernt. Der Waldanteil stieg von 14,8 % im Umfeld der Kolonie auf 58,7 % in den Kernen der Jagdgebiete [bontadina-2002-hufeisennase-jagdhabitat, S. 284–286]. Die Autoren empfehlen Schutzmaßnahmen im Umkreis von 2,5 km, besonders innerhalb von 600 m [ebd., S. 288]. Das stützt den Bezugsraum von 2 km; der Waldanteil von 30 % ist aber eine Bewertungsstufe und keine Mindestvoraussetzung.
 - Hängt im Winter frei an der Decke und ist deshalb besonders störungsanfällig [hlnug-2007-artgutachten-kleine-hufeisennase, PDF-S. 26]. Eine Temperaturspanne für ihr Winterquartier liegt aus gelesenen Quellen nicht vor (offen); allgemein empfiehlt der europäische Leitfaden für Mitteleuropa etwa 0–9 °C im Januar [eurobats-2017-unterirdische-quartiere, S. 29].
 
 **Bestand und Trend Thüringen.**
@@ -117,6 +118,7 @@ Kennzahlen mit Fundstellen in wissen/zahlen/zeigerarten-fledermaeuse-fische.json
 | Gitter, lichter Stababstand | 150 mm empfohlen, 130 mm Kompromiss | [eurobats-2017-unterirdische-quartiere, S. 13–15] |
 | Betretungsverbot Winterquartier | 1.10.–31.3. | [bnatschg-2026, § 39 Abs. 6] |
 | Laubwaldanteil um Hufeisennasen-Wochenstube, Stufe A | mindestens 50 % | [bfn-blak-2017-bewertungsschemata-ffh-arten, S. 364–365] |
+| Jagdentfernung Kleine Hufeisennase | Hälfte der Ortungen bis 600 m, höchstens 4,2 km (Wales, 8 Weibchen) | [bontadina-2002-hufeisennase-jagdhabitat, S. 285] |
 
 ## Streitpunkte
 
@@ -141,7 +143,7 @@ Flächenarten nach „Überblick Flächenarten“ und „Überblick Gewässer un
   - Verschwinden: Ufergehölz weitgehend entfernt oder Höhlenbäume unter Schwelle, dazu Dauerlicht am Gewässer. Zeitraum: Spielannahme 2–5 Jahre, nicht gemessen.
   - Rückkehr: Spielannahme 3–10 Jahre nach Wiederherstellung, abhängig von Höhlenbaumangebot.
 - **Kleine Hufeisennase:** E4 Höhle/Stollen (Winter), Gebäude außerhalb des Spielraums (Sommer), Jagd in Laub- und Mischwald und C2 Feldhecke.
-  - Vorkommen: ungestörtes Winterquartier und mindestens 30 % Laub- und Mischwald im Umkreis von 2 km um eine Wochenstube (Stufe B) – belegt als Bewertungsschwelle.
+  - Vorkommen: ungestörtes Winterquartier und mindestens 30 % Laub- und Mischwald im Umkreis von 2 km um eine Wochenstube (Stufe B) – belegt als Bewertungsschwelle, nicht als Untergrenze des Vorkommens; Wald innerhalb von 600 m sollte im Spiel stärker zählen als weiter entfernter [bontadina-2002-hufeisennase-jagdhabitat, S. 285–288].
   - Verschwinden: wiederholte Störung im Winter (offener Eingang, Besucher) – belegt als Ursache; Zeitraum Spielannahme 1–3 Winter.
   - Zunahme: gesichertes Quartier, landesweit 13–17 % je Jahr – belegt für 2010–2019.
 - **Großes Mausohr, Fransen-, Bartfledermäuse, Mopsfledermaus im Winter:** E4 Höhle/Stollen, E5 aufgelassener Steinbruch mit Stollen, E1/E2 Felsen mit Spalten.

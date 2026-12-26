@@ -2784,5 +2784,56 @@
     "fundstelle": "S. 55 und 57, eigene Rechnung",
     "status": "schaetzung",
     "anmerkung": "150 kg/ha × 23.000 Samen/kg / 10.000; Hohlkörner enthalten"
+  },
+  {
+    "id": "lw-flora-waldkraut-ausbreitung-krautschicht",
+    "groesse": "Vorrücken einer dem alten Wald gleichwertigen Krautschicht",
+    "spanne": [
+      0.3,
+      0.5
+    ],
+    "einheit": "m/Jahr",
+    "bezugsjahr": 1995,
+    "geltung": "Südschweden, Laubwald auf früherem Acker unmittelbar neben altem Wald",
+    "quelle": "brunet-von-oheimb-1998-waldpflanzen-ausbreitung",
+    "fundstelle": "S. 429",
+    "status": "belegt",
+    "anmerkung": "ungefährer Wert der Autoren; nicht für Wälder ohne Anschluss an alten Wald"
+  },
+  {
+    "id": "lw-flora-waldkraut-ausbreitung-deckung-median",
+    "groesse": "Ausbreitung von Waldbodenpflanzen, Ort der größten Deckung, Median",
+    "wert": 0.3,
+    "einheit": "m/Jahr",
+    "bezugsjahr": 1995,
+    "geltung": "Südschweden, Laubwald auf früherem Acker unmittelbar neben altem Wald",
+    "quelle": "brunet-von-oheimb-1998-waldpflanzen-ausbreitung",
+    "fundstelle": "S. 429, 432, Tab. 2",
+    "status": "belegt",
+    "anmerkung": "49 Arten, 0,00–1,00; Waldmeister 0,20, Goldnessel 0,22, Wald-Bingelkraut 0,36"
+  },
+  {
+    "id": "lw-flora-waldkraut-ausbreitung-fernste-median",
+    "groesse": "Ausbreitung von Waldbodenpflanzen, fernste Pflanze, Median",
+    "wert": 0.53,
+    "einheit": "m/Jahr",
+    "bezugsjahr": 1995,
+    "geltung": "Südschweden, Laubwald auf früherem Acker unmittelbar neben altem Wald",
+    "quelle": "brunet-von-oheimb-1998-waldpflanzen-ausbreitung",
+    "fundstelle": "S. 429, 432, Tab. 2",
+    "status": "belegt",
+    "anmerkung": "49 Arten, 0,00–1,25; Untergrenze, weil viele Arten das Transektende erreicht hatten (S. 434)"
+  },
+  {
+    "id": "lw-flora-waldkraut-angleichung-30m",
+    "groesse": "Dauer bis zur Artenzahl des alten Waldes in 30–35 m Abstand vom Rand",
+    "wert": 70,
+    "einheit": "Jahre",
+    "bezugsjahr": 1995,
+    "geltung": "Südschweden, Laubwald auf früherem Acker unmittelbar neben altem Wald",
+    "quelle": "brunet-von-oheimb-1998-waldpflanzen-ausbreitung",
+    "fundstelle": "S. 433",
+    "status": "belegt",
+    "anmerkung": "ungefährer Wert der Autoren aus zwölf Wäldern von 30–75 Jahren"
   }
 ]

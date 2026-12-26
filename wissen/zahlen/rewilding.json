@@ -621,6 +621,38 @@
     "anmerkung": "Behördenangabe; neue genetische Erhebung für Sommer 2025 geplant"
   },
   {
+    "id": "rewilding-apennin-baeren-2011",
+    "groesse": "Marsischer Braunbär, Bestand 2011 (genetische Erhebung)",
+    "wert": 51,
+    "spanne": [
+      47,
+      66
+    ],
+    "einheit": "Tiere",
+    "bezugsjahr": 2011,
+    "geltung": "Italien, Nationalpark Abruzzen, Latium und Molise mit Umgebung",
+    "quelle": "ciucci-2015-apennin-baer-bestand",
+    "fundstelle": "S. 206",
+    "status": "belegt",
+    "anmerkung": "95-%-Vertrauensbereich, einschließlich Jungtiere; nur Zusammenfassung und S. 206–207 gelesen"
+  },
+  {
+    "id": "rewilding-apennin-baeren-aussterberisiko-100j",
+    "groesse": "Marsischer Braunbär, Aussterberisiko in 100 Jahren (Modell)",
+    "wert": 17,
+    "spanne": [
+      11,
+      21
+    ],
+    "einheit": "%",
+    "bezugsjahr": 2014,
+    "geltung": "Italien, Kernbestand Nationalpark Abruzzen, Latium und Molise",
+    "quelle": "gervasi-2018-apennin-baer-projektion",
+    "fundstelle": "S. 247–248, Tab. III",
+    "status": "belegt",
+    "anmerkung": "Spanne je nach angesetzter Umweltschwankung; ohne Inzucht, daher eher zu niedrig"
+  },
+  {
     "id": "rewilding-hohe-schrecke-kauf-2025",
     "groesse": "Kaufpreis (KlimaWildnis) für 766,7 ha Wald in der Hohen Schrecke",
     "wert": 22050000,

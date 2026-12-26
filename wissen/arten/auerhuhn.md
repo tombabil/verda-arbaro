@@ -2,9 +2,9 @@
 titel: Auerhuhn (Thüringen)
 thema: arten
 status: belegt
-stand: 2026-12-23
+stand: 2026-12-26
 geltung: Thüringen; Habitatschwellen Bayern
-quellen: [tlubn-2021-rote-listen-thueringen, baines-1997-vogelkollision-wildzaeune, lwf-2014-kartieranleitung-auerhuhn, tlt-2023-drs-7-7080-auerwild, thueringenforst-2017-raufusshuhnbericht-mi, thueringenforst-2023-geschaeftsbericht-2022, thueringenforst-2024-geschaeftsbericht-2023, tlt-2026-drs-8-3458-auerwild-antrag, lauterbach-2010-waldnaturschutz-vogelschutzgebiete, bnatschg-2026, thueringenforst-2016-geschaeftsbericht-2015, thueringenforst-2017-geschaeftsbericht-2016, thueringenforst-2018-geschaeftsbericht-2017, djv-2018-wild-bericht-2016, kaemmerle-2019-fuchsbejagung-kunstnester, tlt-2026-plpr-8-45-auerwild]
+quellen: [tlubn-2021-rote-listen-thueringen, baines-1997-vogelkollision-wildzaeune, lwf-2014-kartieranleitung-auerhuhn, tlt-2023-drs-7-7080-auerwild, thueringenforst-2017-raufusshuhnbericht-mi, thueringenforst-2023-geschaeftsbericht-2022, thueringenforst-2024-geschaeftsbericht-2023, tlt-2026-drs-8-3458-auerwild-antrag, lauterbach-2010-waldnaturschutz-vogelschutzgebiete, bnatschg-2026, thueringenforst-2016-geschaeftsbericht-2015, thueringenforst-2017-geschaeftsbericht-2016, thueringenforst-2018-geschaeftsbericht-2017, djv-2018-wild-bericht-2016, kaemmerle-2019-fuchsbejagung-kunstnester, tlt-2026-plpr-8-45-auerwild, baines-2003-zaunmarkierung-raufusshuehner, catt-1994-zaunkollisionen-raufusshuehner]
 ---
 
 # Auerhuhn (Thüringen)
@@ -60,6 +60,7 @@ Die bayerische Anleitung beschreibt als natürliche Lebensräume Nadelmischwäld
 - Lebensraum entsteht durch lichte, alte Nadelmischwälder mit Beersträuchern; dichte junge Fichtenbestände sind ungeeignet.
 - Störungen an Balzplätzen im Frühjahr vermeiden; Zäune, Wanderwege und Loipen gelten als Beeinträchtigung [lwf-2014-kartieranleitung-auerhuhn, S. 5].
 - Wildschutzzäune sind für Auerhühner eine messbare Todesursache: In schottischen Kiefernwäldern prallten im Mittel 1,8 Auerhühner je km Zaun und Jahr an, vor allem wo viel Heidelbeere wuchs und mit Gipfel im September; Maschen- oder Spanndraht machte keinen Unterschied [baines-1997-vogelkollision-wildzaeune, S. 944–946, Tab. 2]. In Auerhuhngebieten ist Verjüngung ohne Zaun (über die Wilddichte) daher vorzuziehen.
+- Bei besenderten Auerhühnern in zwei schottischen Kiefernwäldern gingen 32 % Verlust im Jahr auf Zäune zurück; der Wert stützt sich auf nur sieben Opfer, meist Jungvögel im Herbst, und ist nicht auf Thüringen übertragbar [catt-1994-zaunkollisionen-raufusshuehner, S. 112–117, Tab. 6–7]. Lässt sich ein Zaun nicht vermeiden, hilft Markierung: Ein oranges Netz senkte die Anflüge um 64 %, mit weitem Vertrauensbereich (8–86 %) [baines-2003-zaunmarkierung-raufusshuehner, S. 174, Tab. 4]. Die schottischen Autoren raten außerdem zu mindestens 25 m Abstand vom Waldrand [catt-1994-zaunkollisionen-raufusshuehner, S. 117].
 
 ## Bedeutung für die Simulation
 

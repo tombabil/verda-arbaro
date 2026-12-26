@@ -2,9 +2,9 @@
 titel: Entstehung von Baummikrohabitaten und Dynamik stehenden und liegenden Totholzes
 thema: oekologie
 status: belegt
-stand: 2026-12-23
+stand: 2026-12-26
 geltung: Mitteleuropa und Frankreich (Mikrohabitate); Niedersachsen, Solling und Schweiz (Totholzdynamik); Bezug zum Simulationskern
-quellen: [paillet-2019-mikrohabitate-durchmesser-lebensstatus, grossmann-2018-mikrohabitate-bergmischwald-schwarzwald, spinu-2024-mikrohabitate-zeitliche-entwicklung, vuidot-2011-mikrohabitate-baummerkmale-bewirtschaftung, meyer-2009-managementmodul-totholz, hararuk-2020-totholzzersetzung-schweiz, mueller-using-bartsch-2009-totholzabbau-buche-solling, herrmann-2015-totholzabbau-buche-fichte-kiefer, kahl-2017-zersetzungsraten-13-baumarten, buetler-2020-taschenfuehrer-baummikrohabitate, kraus-2022-trems-datensatz, vandekerkhove-2009-totholzanreicherung-reservate, endres-foerster-2015-dauerbeobachtung-nwr-bayern, albrich-2021-rueckkehr-altwald-rothwald, guenther-hellmann-1995-buntspechthoehlen-harz, guenther-hellmann-2005-buntspechthoehlen-harz-20-jahre, spinu-2023-mikrohabitate-bialowieza-reservate]
+quellen: [paillet-2019-mikrohabitate-durchmesser-lebensstatus, grossmann-2018-mikrohabitate-bergmischwald-schwarzwald, spinu-2024-mikrohabitate-zeitliche-entwicklung, vuidot-2011-mikrohabitate-baummerkmale-bewirtschaftung, meyer-2009-managementmodul-totholz, hararuk-2020-totholzzersetzung-schweiz, mueller-using-bartsch-2009-totholzabbau-buche-solling, herrmann-2015-totholzabbau-buche-fichte-kiefer, kahl-2017-zersetzungsraten-13-baumarten, buetler-2020-taschenfuehrer-baummikrohabitate, kraus-2022-trems-datensatz, vandekerkhove-2009-totholzanreicherung-reservate, endres-foerster-2015-dauerbeobachtung-nwr-bayern, albrich-2021-rueckkehr-altwald-rothwald, guenther-hellmann-1995-buntspechthoehlen-harz, guenther-hellmann-2005-buntspechthoehlen-harz-20-jahre, spinu-2023-mikrohabitate-bialowieza-reservate, courbaud-2017-mikrohabitat-bildungswahrscheinlichkeit]
 ---
 
 # Entstehung von Baummikrohabitaten und Dynamik stehenden und liegenden Totholzes
@@ -66,6 +66,17 @@ Spechthöhlen trugen 9,6 % der Eichen von 50–65 cm und 13,8 % ab 65 cm, also d
 
 Das sind Nettowerte nach Verlust, unter der Annahme, dass dicke Bäume heute zeigen, was dünne später sein werden. Für Spechthöhlen an Buchen ab etwa 50 cm ergibt sich mit Ersatz der Verluste eine Bildungsrate von rund 0,18 % der Bäume je Jahr (0,14–0,35); bei 40 solchen Bäumen je ha wären das etwa 0,07 Höhlen je ha und Jahr, also die Größenordnung der Harzer Untergrenze.
 
+**Modellierte Bildungsraten aus den Pyrenäen (Ergänzung 26.12.2026).** Sechs seit über 100 Jahren ungenutzte Buchen-Tannenwälder, sieben Typen zusammengefasst, nur lebende Bäume [courbaud-2017-mikrohabitat-bildungswahrscheinlichkeit, Manuskript, PDF-S. 7–8, 16–19, 34]:
+
+| Größe | Buche | Weißtanne |
+|---|---|---|
+| neues Mikrohabitat je Baum und Jahr | 0,95 % (0,31–1,69) | 0,52 % (0,15–0,98) |
+| Durchmesser beim ersten Mikrohabitat, Median | 45 cm (41–49) | 74 cm (70–78) |
+
+Je Hektar entstehen 0,82–1,28 Mikrohabitate im Jahr; 0,5–0,9 Bäume je Hektar erhalten ihr erstes [courbaud-2017-mikrohabitat-bildungswahrscheinlichkeit, Manuskript, PDF-S. 18–19]. Den vorhandenen Bestand neu zu bilden dauert demnach 50–96 Jahre [ebd., PDF-S. 19]. Auch diese Raten sind aus einer einmaligen Aufnahme gerechnet und nicht beobachtet. Das Modell nimmt an, dass kein Mikrohabitat verschwindet [ebd., PDF-S. 23]; das widerspricht den hohen Verlusten in Wiederholungsaufnahmen [spinu-2024-mikrohabitate-zeitliche-entwicklung, Results]. Bei Verlusten muss die wahre Bildungsrate höher liegen.
+
+Der Vergleich mit der eigenen Schätzung oben passt in der Größenordnung: Mit 4 mm Zuwachs je Jahr ergibt das Pyrenäen-Modell für den Anteil der Buchen mit mindestens einem Mikrohabitat rund 0,6 Prozentpunkte je Jahr zwischen 42,5 und 57,5 cm und 0,4 zwischen 57,5 und 72,5 cm (eigene Rechnung nach dem Modell mit durchmesserabhängiger Rate) gegen 0,35 und 0,51 oben.
+
 **Wirkung des Nutzungsverzichts.** In je vier rund 100-jährigen Beständen in Białowieża unterschieden sich Zahl und Vielfalt der Mikrohabitate an lebenden Bäumen nach 52 Jahren ohne Nutzung nicht signifikant vom Wirtschaftswald; Birke und Aspe bildeten sie schneller als langlebige Arten [spinu-2023-mikrohabitate-bialowieza-reservate, Abstract]. Junge Bestände stillzulegen bringt also über Jahrzehnte wenig.
 
 ## Abgleich mit dem Simulationskern
@@ -94,10 +105,10 @@ Mikrohabitate sammeln sich an starken Bäumen und an Dürrständern; wer wenige 
 
 ## Bedeutung für die Simulation
 
-Siehe Abgleich oben. Entstehungsraten je Mikrohabitattyp und Jahr wurden in frei zugänglichen Primärquellen nur als Abstract gefunden (siehe Offene Fragen); für das Spiel müssen sie zunächst als Annahme gesetzt und an den Bestandeswerten geeicht werden. Als Zielgröße der Eichung dient jetzt die Tabelle „Häufigkeit an deutschen Bäumen“ nach Art und Durchmesserklasse; der Übergang von Klasse zu Klasse ergibt nur eine Nettozunahme (Bildung abzüglich Verlust und Auswahl durch Nutzung).
+Siehe Abgleich oben. Entstehungsraten je Mikrohabitattyp und Jahr sind nicht belegt (siehe Offene Fragen); für das Spiel müssen sie zunächst als Annahme gesetzt und an den Bestandeswerten geeicht werden. Als Prüfwert für alle Typen zusammen eignen sich rund 1 Mikrohabitat je Hektar und Jahr im alten, ungenutzten Buchen-Tannenwald und eine etwa doppelt so hohe Rate je Baum bei Buche wie bei Tanne [courbaud-2017-mikrohabitat-bildungswahrscheinlichkeit, Manuskript, PDF-S. 18]. Als Zielgröße der Eichung dient jetzt die Tabelle „Häufigkeit an deutschen Bäumen“ nach Art und Durchmesserklasse; der Übergang von Klasse zu Klasse ergibt nur eine Nettozunahme (Bildung abzüglich Verlust und Auswahl durch Nutzung).
 
 ## Offene Fragen
 
-- Gemessene Bildungsraten je Mikrohabitattyp, Durchmesser und Jahr liegen nur in nicht frei zugänglichen Arbeiten vor; die Raten oben sind für Spechthöhlen in Eichen gemessen, sonst geschätzt.
+- Gemessene Bildungsraten je Mikrohabitattyp, Durchmesser und Jahr fehlen; die Raten oben sind für Spechthöhlen in Eichen gemessen, sonst geschätzt oder modelliert. Die Pyrenäen-Arbeit trennt nicht nach Typen, weil einzelne Typen zu selten waren [courbaud-2017-mikrohabitat-bildungswahrscheinlichkeit, Manuskript, PDF-S. 8].
 - Mikrohabitate an starken stehenden toten Bäumen in Deutschland: der Datensatz enthält dafür zu wenige Bäume.
 - Standzeiten toter Buchen für Thüringen fehlen; die niedersächsischen Werte werden übertragen.

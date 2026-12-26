@@ -2,9 +2,9 @@
 titel: Pflanzliche Zeigerarten des Thüringer Offenlands – was sie anzeigen, wann sie kommen und gehen
 thema: arten
 status: belegt
-stand: 2026-12-21
+stand: 2026-12-26
 geltung: Offenland Thüringens (Kalkmagerrasen, Borstgrasrasen und Bergwiesen, Feucht- und Nasswiesen, Moore, Kalkäcker); Gefährdung nach der Roten Liste Thüringen 2021; Zeitspannen überwiegend aus benachbarten Mittelgebirgsräumen (Göttingen, Unstrut, Harzvorland, Rhön, Franken, Fichtelgebirge)
-quellen: [tlubn-2021-rote-listen-thueringen, tlubn-2026-offenlandbiotopkartierung-datensatz, bfn-blak-2017-bewertungsschemata-ffh-arten, bfn-2026-floraweb-pflanzensteckbriefe, dierschke-1986-gentianella-populationsdynamik, koehler-2020-ziegenbeweidung-orchideen, wegener-eberspach-2000-orchideen-huy, teuber-2013-kuechenschelle-hessen, lfu-2017-merkblatt-arnika, hlnug-2008-artensteckbrief-arnika, lemke-2007-trollblume, messlinger-2018-dactylorhiza-ansbach, strobl-2018-phytometer-moor, leuschner-2013-offenlandvegetation-wiederholung, vanelsen-2008-100-aecker-vorprojekt, heinrich-2016-leutratal-dauerflaeche, poschlod-1991-diasporenbank-kalkmagerrasen, lfu-2018-merkblatt-frauenschuh, prach-2021-duengungsende-bergwiese]
+quellen: [tlubn-2021-rote-listen-thueringen, tlubn-2026-offenlandbiotopkartierung-datensatz, bfn-blak-2017-bewertungsschemata-ffh-arten, bfn-2026-floraweb-pflanzensteckbriefe, dierschke-1986-gentianella-populationsdynamik, koehler-2020-ziegenbeweidung-orchideen, wegener-eberspach-2000-orchideen-huy, teuber-2013-kuechenschelle-hessen, lfu-2017-merkblatt-arnika, hlnug-2008-artensteckbrief-arnika, lemke-2007-trollblume, messlinger-2018-dactylorhiza-ansbach, strobl-2018-phytometer-moor, leuschner-2013-offenlandvegetation-wiederholung, vanelsen-2008-100-aecker-vorprojekt, heinrich-2016-leutratal-dauerflaeche, poschlod-1991-diasporenbank-kalkmagerrasen, lfu-2018-merkblatt-frauenschuh, prach-2021-duengungsende-bergwiese, kahmen-2002-kalkmagerrasen-25-jahre, kahmen-poschlod-2000-arnika-rhoen, fischer-matthies-1998-gentianella-populationsgroesse, hensen-2005-pulsatilla-mitteldeutschland]
 ---
 
 # Pflanzliche Zeigerarten des Thüringer Offenlands
@@ -67,6 +67,8 @@ Flächenarten-Kürzel wie im Überblick über die Flächenarten Thüringens; Feu
 
 **Lebensweise und Reaktion.** Keimung März–April, Blüte August–September im zweiten Jahr, danach stirbt die Pflanze [dierschke-1986-gentianella-populationsdynamik, S. 77–78]. Auf zwei Dauerquadraten bei Göttingen schwankte der Bestand zwischen über 100 Pflanzen je m² und fast null: In den Trockenjahren 1982/83 brach er zusammen und erholte sich danach aus dem Samenvorrat im Boden; Höchststände setzen zwei feuchte Jahre in Folge voraus [ebd., S. 74–76, 79]. Verbrachung macht den Rasen dicht und streureich, die Lücken für die Keimlinge fehlen [ebd., S. 78].
 
+**Bestandsgröße.** In 23 Beständen des Jura (40 bis 5.000 blühende Pflanzen) bildeten Pflanzen großer Bestände rund viermal so viele Samen wie Pflanzen kleiner; von 1993 bis 1995 ging die Zahl blühender Pflanzen im Mittel um 23 % zurück, in kleinen Beständen stärker [fischer-matthies-1998-gentianella-populationsgroesse, S. 195, 198–199]. Die Autoren vermuten, dass die kleinen Bestände auf dem Weg zum Erlöschen sein könnten [ebd., S. 203]. Eine Mindestgröße oder Erlöschensschwelle belegt die Arbeit nicht; der Zusammenhang ist stetig.
+
 **Sichtbar:** August bis Oktober (Fransenenzian), Deutscher Kranzenzian Juni bis Oktober, Hauptblüte Spätsommer [bfn-2026-floraweb-pflanzensteckbriefe; dierschke-1986-gentianella-populationsdynamik, S. 78].
 
 **Für die Simulation.** Erscheinen: B1 mit Beweidung oder Spätmahd, Rasen kurz und lückig, im Vorjahr Samen vorhanden; nach zwei feuchten Jahren hoher Bestand [dierschke-1986-gentianella-populationsdynamik, S. 79]. Verschwinden: Brache mit Streu; wegen der Zweijährigkeit sichtbar schon nach 2–3 Jahren ohne Nutzung, endgültig nach Erschöpfen der Samenbank – Samen halten mindestens ein Jahr, vermutlich mehrere [ebd., S. 79]; „endgültig nach etwa 5 Jahren“ ist **Spielannahme**. Dürrejahr: Bestand im Folgejahr nahe null, Erholung in 1–2 feuchten Jahren [ebd., S. 75–76].
@@ -78,6 +80,8 @@ Flächenarten-Kürzel wie im Überblick über die Flächenarten Thüringens; Feu
 **Bestand.** Kategorie 3, mäßig häufig, langfristig starker Rückgang, kurzfristig stark abnehmend [tlubn-2021-rote-listen-thueringen, Gesamttabelle der Gefährdungsanalyse]. In der hessischen Rhön liegt das größte Vorkommen Hessens mit rund 50.000 Pflanzen [teuber-2013-kuechenschelle-hessen, S. 137].
 
 **Reaktion.** Die Pflanzen werden viele Jahrzehnte alt und vermehren sich fast nur über Samen; in dichtem, verfilztem Rasen keimen diese nicht. Darum verläuft der Rückgang nach Aufgabe der Schafweide schleichend über Jahrzehnte – ein historisch dicht besiedelter Hang trug 2002 nur noch fünf Pflanzen [teuber-2013-kuechenschelle-hessen, S. 161]. Empfohlen ist ausreichend intensive Beweidung, am besten mit Schafen, deren Tritt offenen Boden schafft, oft nach einer Entbuschung [ebd., S. 161]. An der Unstrut fraßen Ziegen die Küchenschelle trotz ihrer Giftigkeit bevorzugt [koehler-2020-ziegenbeweidung-orchideen, S. 215]; Ziegenweide ist für sie also nicht ohne Weiteres der Ersatz für Schafe. Unter Pflege und Erhaltungskultur wuchs die sächsische Population in 20 Jahren von 38 auf 2.928 Pflanzen [ebd., S. 162] (dort nur sekundär berichtet).
+
+**Bestandsgröße.** Elf Bestände in Sachsen-Anhalt und Thüringen zählten 2001 zwischen 50 und 7.300 Blütenstängel, am Kyffhäuser 400 und 1.000, bei Jena 460 [hensen-2005-pulsatilla-mitteldeutschland, S. 6, Tab. 1]. Samenzahl, Samengewicht und Samenansatz stiegen mit der Bestandsgröße, von etwa 42 Samen je Stängel bei 210 auf etwa 72 bei 7.300 Stängeln (Ablesung) [ebd., S. 9–10, Abb. 7]. Verjüngung aus Samen sahen die Autoren im Gelände so gut wie nie [ebd., S. 12]. Es begrenzt also eher die Keimung als die Samenmenge den Bestand (eigene Folgerung). Eine Mindestgröße nennt die Arbeit nicht.
 
 **Sichtbar:** April–Mai, Fundkontrollen Ende März bis Anfang Mai [bfn-2026-floraweb-pflanzensteckbriefe; teuber-2013-kuechenschelle-hessen, S. 139]; danach die fedrigen Fruchtstände.
 
@@ -101,6 +105,7 @@ Flächenarten-Kürzel wie im Überblick über die Flächenarten Thüringens; Feu
 
 **Reaktion.**
 - Samen bleiben nur bis ins Folgejahr keimfähig, es gibt keine dauerhafte Samenbank; Keimlinge brauchen offene Stellen ohne Moos- und Grasfilz; sehr kleine Bestände bilden wegen Selbstunverträglichkeit kaum Samen [lfu-2017-merkblatt-arnika, S. 1, 3; hlnug-2008-artensteckbrief-arnika, S. 2].
+- Messung in der hessischen und bayerischen Rhön (elf Bestände, 20 bis 1.500 Blütenstängel): Samenentwicklung, Samengewicht und Keimung steigen zusammen mit der Bestandsgröße (r = 0,82) [kahmen-poschlod-2000-arnika-rhoen, S. 45, 47]. Abgelesen hatten Bestände mit 20–400 Stängeln etwa 21–39 % entwickelte Samen, solche mit 500–1.500 etwa 53–77 %; von den entwickelten Samen keimten überall etwa 78–99 % [ebd., S. 47, Abb. 2]. „Kaum Samen“ in sehr kleinen Beständen bestätigt das nicht: Bei 20 Stängeln waren noch rund 39 % der Samen entwickelt. Selbstunverträglichkeit ist dort nur eine mögliche Erklärung [ebd., S. 50]. Eine Schwelle, unter der ein Bestand erlischt, belegt die Arbeit nicht.
 - In Brachen können Bestände über zehn Jahre stabil bleiben, weil die Rosetten lange leben [hlnug-2008-artensteckbrief-arnika, S. 2] (dort nach älterer Literatur, nur sekundär). Danach überaltern sie.
 - Gefährdet durch Düngung und Stickstoff aus der Luft, Verfilzung, Mahd vor der Samenreife, zu wenig oder zu viel Weide [lfu-2017-merkblatt-arnika, S. 2].
 - Pflege: Heumahd frühestens 1.–15. August, extensive Rinderweide mit etwa 0,7 GV/ha oder Schaf-Nachweide, Striegeln gegen Filz, keine oder nur mäßige Festmistgabe [lfu-2017-merkblatt-arnika, S. 3].
@@ -213,6 +218,9 @@ Kennungen `zg-pfl-…` in `wissen/zahlen/zeigerarten-pflanzen.json`.
 | Anlaufphase der Orchideenentwicklung nach Pflegebeginn | 5–10 Jahre | [ebd., S. 202] |
 | Waldrand zurücknehmen | alle 5–6 Jahre | [ebd., S. 201] |
 | Küchenschelle, größtes Vorkommen Hessens (Rhön) | rund 50.000 Pflanzen | [teuber-2013-kuechenschelle-hessen, S. 137] |
+| Kranzenzian, Bestände im Jura: Größe / mittlere Veränderung 1993–1995 | 40–5.000 blühende Pflanzen / Faktor 0,876 je Jahr | [fischer-matthies-1998-gentianella-populationsgroesse, S. 195, 198] |
+| Küchenschelle, Bestände in Sachsen-Anhalt und Thüringen 2001 | 50–7.300 Blütenstängel | [hensen-2005-pulsatilla-mitteldeutschland, S. 6, Tab. 1] |
+| Arnika Rhön, entwickelte Samen bei 20–400 / 500–1.500 Stängeln | etwa 21–39 % / 53–77 % (Ablesung) | [kahmen-poschlod-2000-arnika-rhoen, S. 47, Abb. 2] |
 | Arnika, Mahd frühestens | 1.–15. August | [lfu-2017-merkblatt-arnika, S. 3] |
 | Arnika, Rinderbesatz | etwa 0,7 GV/ha | [ebd., S. 3] |
 | Arnika in Brache stabil | über 10 Jahre | [hlnug-2008-artensteckbrief-arnika, S. 2] (sekundär) |
@@ -228,10 +236,12 @@ Kennungen `zg-pfl-…` in `wissen/zahlen/zeigerarten-pflanzen.json`.
 
 ## Streitpunkte
 
-- **Fiederzwenke: Stickstoff oder Nutzungsaufgabe?** Der Magerrasen-Eintrag stellt beide Deutungen dar [heinrich-2016-leutratal-dauerflaeche, S. 149–152]; die OBK-Vermerke (29 % Brache, 25 % Verbuschung auf Fiederzwenken-Flächen) passen zu beiden. Für das Spiel ist entscheidend, ob Pflege allein die Fiederzwenke zurückdrängt – das ist nicht belegt (offen).
+- **Fiederzwenke: Stickstoff oder Nutzungsaufgabe?** Der Magerrasen-Eintrag stellt beide Deutungen dar [heinrich-2016-leutratal-dauerflaeche, S. 149–152]; die OBK-Vermerke (29 % Brache, 25 % Verbuschung auf Fiederzwenken-Flächen) passen zu beiden. Für das Spiel ist entscheidend, ob Pflege allein die Fiederzwenke zurückdrängt – das ist nicht belegt (offen). Belegt ist nur das Niedrighalten: Über rund 25 Jahre blieb sie unter Weide, Mahd oder Mulchen bei 3–8 %, auf Brache und bei jährlichem Winterbrand stieg sie auf 50 % [kahmen-2002-kalkmagerrasen-25-jahre, S. 326, Anhang A].
 - **Ziegen und Orchideen.** Die Gehölzbekämpfung gelingt am besten mit Frühjahrsweide, die Orchideen leiden aber gerade dann unter Fraß [koehler-2020-ziegenbeweidung-orchideen, S. 207, 210, 217]. Gute Gehölzwirkung und Orchideenschutz stehen also im Zielkonflikt; die Autoren empfehlen Sommer- und Herbstweide.
 - **Brache ist nicht gleich Verlust.** Arnika und Trollblume halten sich in Brachen oft über zehn Jahre [hlnug-2008-artensteckbrief-arnika, S. 2; lemke-2007-trollblume, S. 15]; Zählungen kurz nach der Aufgabe unterschätzen daher den späteren Verlust. Umgekehrt wurde auf einer Unstrut-Koppel die Spinnen-Ragwurz auch unbeweidet häufiger [koehler-2020-ziegenbeweidung-orchideen, S. 210].
 - **Herbstenzian-Zählungen.** Die Schwankungen von Jahr zu Jahr (über 100 bis nahe 0 je m²) übertreffen jeden Pflegeeffekt [dierschke-1986-gentianella-populationsdynamik, S. 74–76]; ein Einzeljahr sagt über den Zustand wenig.
+
+- **Kleine Bestände: schwächer, aber keine Schwelle.** Bei Kranzenzian, Küchenschelle und Arnika bilden kleine Bestände weniger oder schlechtere Samen [fischer-matthies-1998-gentianella-populationsgroesse, S. 198–199; hensen-2005-pulsatilla-mitteldeutschland, S. 9; kahmen-poschlod-2000-arnika-rhoen, S. 47]. Beim Kranzenzian werden genetische Ursachen angenommen, bei der Arnika fand sich keine genetische Verarmung [kahmen-poschlod-2000-arnika-rhoen, S. 48–50]. Keine der drei Arbeiten misst Erlöschen; eine feste Mindestzahl lässt sich aus ihnen nicht ableiten.
 
 ## Bedeutung für Waldbesitzer
 
@@ -243,6 +253,8 @@ Kennungen `zg-pfl-…` in `wissen/zahlen/zeigerarten-pflanzen.json`.
 ## Bedeutung für die Simulation
 
 **Grundmuster.** Jede Zeigerart hat je Fläche einen Zustand *fehlt – vorhanden – reich*. Sie wechselt nur langsam, mit artspezifischer Verzögerung, und ist im Spieljahr nur in ihren Blühmonaten zu sehen (Wildkamera und Begehung finden sie nur dann). Neue Vorkommen entstehen nur bei einer Samenquelle in Reichweite (gleiche oder Nachbarfläche); diese Regel ist für Arnika, Knabenkraut und Sonnentau belegt, für die übrigen **Spielannahme**. Ein Witterungsfaktor je Jahr lässt Orchideen- und Enzianzahlen schwanken, ohne den Zustand zu ändern.
+
+**Bestandsgröße.** Für das Erlöschen kleiner Bestände gibt es keinen belegten Grenzwert (siehe Streitpunkte). Belegt ist ein stetiger Nachteil: Kleine Bestände verjüngen sich schlechter und schrumpfen beim kurzlebigen Kranzenzian schneller. Eine Zahl, unter der ein Vorkommen verschwindet, wäre **Spielannahme**; besser passt ein Risiko, das mit sinkender Bestandsgröße steigt, beim Kranzenzian rasch, bei Küchenschelle und Arnika über Jahrzehnte.
 
 **Zeigerbedingungen (Kurzliste).**
 
@@ -273,5 +285,6 @@ Kennungen `zg-pfl-…` in `wissen/zahlen/zeigerarten-pflanzen.json`.
 - Lebensdauer der Samenbank einzelner Ackerwildkräuter (Adonisröschen, Frauenspiegel) in Jahren.
 - Demographie des Frühlings-Adonisröschens in Thüringer Steppenrasen; Wirkung von Schafweide und Brand.
 - Verlustzeiten der Trollblume nach Brache in Thüringer Bergwiesen.
+- Gemessenes Erlöschen von Beständen nach Ausgangsgröße (Wiederholungszählung über Jahre) bei Kranzenzian, Küchenschelle und Arnika.
 - Ob Pflege allein die Fiederzwenke zurückdrängt oder ob Stickstoffeintrag sie hält.
 - Ob die OBK-Nennungen (Stand um 2000) den heutigen Bestand widerspiegeln; eine Wiederholungskartierung wurde nicht ausgewertet.

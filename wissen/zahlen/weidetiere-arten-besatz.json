@@ -968,5 +968,152 @@
   "fundstelle": "abgeleitet aus PDF-S. 6, 9",
   "status": "schaetzung",
   "anmerkung": "Halten statt Zurückdrängen"
+ },
+ {
+  "id": "wt-ab-reitgras-bestand-start",
+  "groesse": "Deckung des Land-Reitgrases in Reitgras-Beständen vor Beginn der Ganzjahresweide (1-ha-Flächen)",
+  "wert": 52.9,
+  "einheit": "%",
+  "bezugsjahr": 2008,
+  "geltung": "Sachsen-Anhalt, Oranienbaumer Heide",
+  "quelle": "henning-2017-calamagrostis-ganzjahresweide",
+  "fundstelle": "Ms. Tab. 3, S. 32",
+  "status": "belegt",
+  "anmerkung": "Seite der Manuskriptfassung; 3 Flächen"
+ },
+ {
+  "id": "wt-ab-reitgras-bestand-7j",
+  "groesse": "Deckung des Land-Reitgrases dort nach 7 Jahren Ganzjahresweide mit Rindern und Koniks (0,2 GV/ha)",
+  "wert": 12.6,
+  "einheit": "%",
+  "bezugsjahr": 2015,
+  "geltung": "Sachsen-Anhalt, Oranienbaumer Heide",
+  "quelle": "henning-2017-calamagrostis-ganzjahresweide",
+  "fundstelle": "Ms. Tab. 3, S. 32",
+  "status": "belegt",
+  "anmerkung": "P = 0,029; auf 25 m² 45,8 auf 2,0 %; unbeweidet 46,5 auf 42,6 %"
+ },
+ {
+  "id": "wt-ab-reitgras-rate-mischweide",
+  "groesse": "Änderung der Deckung des Land-Reitgrases unter Mischbeweidung in Reitgras-Beständen",
+  "wert": -5.8,
+  "einheit": "Prozentpunkte/a",
+  "bezugsjahr": 2015,
+  "geltung": "Sachsen-Anhalt, Oranienbaumer Heide",
+  "quelle": "henning-2017-calamagrostis-ganzjahresweide",
+  "fundstelle": "abgeleitet aus Ms. Tab. 3, S. 32",
+  "status": "schaetzung",
+  "anmerkung": "eigene Rechnung über 7 Jahre; Rind und Pferd nicht getrennt"
+ },
+ {
+  "id": "wt-ab-reitgras-rate-heide-brache",
+  "groesse": "Zunahme der Deckung des Land-Reitgrases in unbeweideter Heide",
+  "wert": 3.6,
+  "einheit": "Prozentpunkte/a",
+  "bezugsjahr": 2015,
+  "geltung": "Sachsen-Anhalt, Oranienbaumer Heide",
+  "quelle": "henning-2017-calamagrostis-ganzjahresweide",
+  "fundstelle": "abgeleitet aus Ms. Tab. 3, S. 32",
+  "status": "schaetzung",
+  "anmerkung": "14,6 auf 39,5 % in 7 Jahren (P = 0,038); in Sandrasen und Mosaik auf 1 ha keine Zunahme"
+ },
+ {
+  "id": "wt-ab-oranienbaum-artenzahl",
+  "groesse": "Pflanzenartenzahl je 25 m² nach 7 Jahren Ganzjahresweide auf Sandrasen und Heide (Beginn 24,8)",
+  "wert": 38.3,
+  "einheit": "Arten/25 m²",
+  "bezugsjahr": 2015,
+  "geltung": "Sachsen-Anhalt, Oranienbaumer Heide",
+  "quelle": "henning-2017-calamagrostis-ganzjahresweide",
+  "fundstelle": "Ms. S. 13",
+  "status": "belegt",
+  "anmerkung": "unbeweidet 27,5 auf 28,9, nicht gesichert"
+ },
+ {
+  "id": "wt-ab-oranienbaum-besatz",
+  "groesse": "Besatz der Ganzjahresweide mit Heckrindern und Koniks auf Sandrasen und Heide",
+  "wert": 0.2,
+  "einheit": "GV/ha",
+  "bezugsjahr": 2015,
+  "geltung": "Sachsen-Anhalt, Oranienbaumer Heide",
+  "quelle": "henning-2017-calamagrostis-ganzjahresweide",
+  "fundstelle": "Ms. S. 8",
+  "status": "belegt",
+  "anmerkung": "800 ha; Heu nur bei geschlossener Schneedecke"
+ },
+ {
+  "id": "wt-ab-rind-heide-bewaldung-ohne-entnahme",
+  "groesse": "Anteil offener Heide, der unter Rinder-Ganzjahresweide ohne Handentnahme in rund 10 Jahren bewaldet wäre",
+  "spanne": [
+   10,
+   20
+  ],
+  "einheit": "% der Fläche",
+  "bezugsjahr": 1993,
+  "geltung": "Niederlande, Wolfhezerheide",
+  "quelle": "bokdam-gleichman-2000-rinder-heide-vegetationsdynamik",
+  "fundstelle": "S. 426",
+  "status": "schaetzung",
+  "anmerkung": "mündliche Einschätzung des Gebietsbetreuers, nicht gemessen; Zeitraum aus der Studiendauer geschlossen; 0,2 Tiereinheiten/ha"
+ },
+ {
+  "id": "wt-ab-heide-gehoelz-zaun-10j",
+  "groesse": "Gehölzdeckung in unbeweideter vergraster Heide auf altem Ackerboden, neun Jahre nach der Zäunung",
+  "wert": 20,
+  "einheit": "%",
+  "bezugsjahr": 1993,
+  "geltung": "Niederlande, Wolfhezerheide",
+  "quelle": "bokdam-gleichman-2000-rinder-heide-vegetationsdynamik",
+  "fundstelle": "S. 422",
+  "status": "belegt",
+  "anmerkung": "Zaun seit 1984, zwei Flächen; beweidet unter 1 % (mit Handentnahme)"
+ },
+ {
+  "id": "wt-ab-ziege-elias2016-dicht-7j",
+  "groesse": "Gehölzdeckung stark verbuschter Dauerflächen nach 7 Jahren Ziegenweide (Beginn 69,8 %)",
+  "wert": 37.4,
+  "einheit": "%",
+  "bezugsjahr": 2014,
+  "geltung": "Sachsen-Anhalt, unteres Saaletal",
+  "quelle": "elias-tischew-2016-goat-pasturing-shrub-encroachment",
+  "fundstelle": "Vorab S. 6",
+  "status": "belegt",
+  "anmerkung": "Seite der Vorabfassung; 19 Dauerflächen in 3 Koppeln; Gebiet überschneidet sich mit elias-2018"
+ },
+ {
+  "id": "wt-ab-ziege-elias2016-kontrolle",
+  "groesse": "Gehölzdeckung unbeweideter Vergleichsflächen nach 7 Jahren (Beginn 40,7 %)",
+  "wert": 57.5,
+  "einheit": "%",
+  "bezugsjahr": 2014,
+  "geltung": "Sachsen-Anhalt, unteres Saaletal",
+  "quelle": "elias-tischew-2016-goat-pasturing-shrub-encroachment",
+  "fundstelle": "Vorab S. 6",
+  "status": "belegt",
+  "anmerkung": "nur 3 Flächen"
+ },
+ {
+  "id": "wt-ab-ziege-gehoelz-minuten",
+  "groesse": "Zeit an Gehölzen je Ziege in 480 Beobachtungsminuten",
+  "wert": 165,
+  "einheit": "min/8 h",
+  "bezugsjahr": 2011,
+  "geltung": "Sachsen-Anhalt, unteres Saaletal",
+  "quelle": "elias-tischew-2016-goat-pasturing-shrub-encroachment",
+  "fundstelle": "Tab. 2, Vorab S. 4",
+  "status": "belegt",
+  "anmerkung": "Frühjahr 183, Sommer/Herbst 146 (P = 0,061); Anteil der Beobachtungszeit, nicht der Fresszeit"
+ },
+ {
+  "id": "wt-ab-entbuschung-steilhang-saaletal",
+  "groesse": "Mechanische Entbuschung an steilen Trockenhängen, Höchstwert",
+  "wert": 8000,
+  "einheit": "EUR/ha",
+  "bezugsjahr": 2016,
+  "geltung": "Sachsen-Anhalt, unteres Saaletal",
+  "quelle": "elias-tischew-2016-goat-pasturing-shrub-encroachment",
+  "fundstelle": "Vorab S. 8",
+  "status": "belegt",
+  "anmerkung": "muss nach kurzer Zeit wiederholt werden"
  }
 ]

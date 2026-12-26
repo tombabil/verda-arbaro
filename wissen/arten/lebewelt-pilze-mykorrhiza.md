@@ -2,9 +2,9 @@
 titel: Pilze außerhalb des Totholzes – Mykorrhiza je Baumart, Artenzahlen, Stickstoff, Fruchtungszeit
 thema: arten
 status: belegt
-stand: 2026-12-23
+stand: 2026-12-26
 geltung: Thüringen (Nationalpark Hainich, Rhön); Bayern, Schweiz, Europa
-quellen: [gminder-2021-pilze-nationalpark-hainich, blaschke-2022-pilze-buche, blaschke-helfer-2007-pilze-kiefer, helfer-2000-pilze-birke, peter-treindl-2022-mykorrhizapilze, kutscheidt-martens-2023-pilzwurzeln, van-der-linde-2018-ektomykorrhiza, reif-2014-waldkalkung-naturschutz, bnatschg-2026, halbwachs-2008-pilzphaenologie-kiefernforst, halbwachs-2018-fruchtungszeit-agaricomycetes]
+quellen: [gminder-2021-pilze-nationalpark-hainich, blaschke-2022-pilze-buche, blaschke-helfer-2007-pilze-kiefer, helfer-2000-pilze-birke, peter-treindl-2022-mykorrhizapilze, kutscheidt-martens-2023-pilzwurzeln, van-der-linde-2018-ektomykorrhiza, reif-2014-waldkalkung-naturschutz, bnatschg-2026, halbwachs-2008-pilzphaenologie-kiefernforst, halbwachs-2018-fruchtungszeit-agaricomycetes, andrew-2018-congruency-fungal-phenology]
 ---
 
 # Pilze außerhalb des Totholzes
@@ -62,7 +62,8 @@ Die meisten Waldbäume leben in Symbiose mit Mykorrhizapilzen. Buche, Eiche, Hai
 
 - Die meisten Arten erschienen 2001 und 2002 in der 40. Kalenderwoche, bei den Bodenpilzen im Dürrejahr 2003 erst in der 44.–46.; auslösend war etwa die gleichmäßige Herbstfeuchte des Bodens [ebd., S. 224–225].
 - **Nach Gattung (Nordeuropa, über 2.600 Arten):** Schwerpunkt fast überall im Herbst. Täublinge (*Russula*) und Risspilze (*Inocybe*) früher, Schleierlinge (*Cortinarius*) später; Helmlinge (*Mycena*) bis in den Winter, holzbewohnende Arten bis zum Winterende [halbwachs-2018-fruchtungszeit-agaricomycetes, Abb. 1, Tab. 2].
-- Für Thüringen wurden keine Fruchtungsmonate je Art ausgewertet. Mehrere europäische Langzeitreihen fanden eine breitere und später endende Fruchtungszeit. Diese Arbeiten (Kauserud et al. 2008 und 2012, Gange et al. 2007) sind nur über die Recherche-Zusammenfassung bekannt und haben keinen Steckbrief.
+- **Die Saison wird länger (ergänzt 26.12.2026):** In Großbritannien (1950–2008, 773.645 Funde) und der Schweiz (1975–2006, 119.009 Funde) beginnt sie über alle Arten früher und endet später; am klarsten ist das spätere Ende [andrew-2018-congruency-fungal-phenology, Tab. 1, S. 11; S. 13–14, Abb. 5]. Streu- und Holzzersetzer verschieben sich stärker als Mykorrhizapilze [ebd., S. 14]. Je Art ist das Bild uneinheitlich: In der Schweiz verschiebt sich der Beginn öfter nach hinten, in Großbritannien öfter nach vorn [ebd., S. 13]. Die Arbeit nennt keine Kalenderdaten. Sie bestätigt nach eigener Aussage frühere Reihen (Gange et al. 2007, Kauserud et al. 2012), die hier nicht im Original gelesen sind [ebd., S. 16].
+- Für Thüringen wurden keine Fruchtungsmonate je Art ausgewertet.
 
 ## Zahlen
 
