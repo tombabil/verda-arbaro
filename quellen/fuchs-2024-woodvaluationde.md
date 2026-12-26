@@ -31,3 +31,7 @@ Die Fachartikel von Dieter (2001) und Fuchs u. a. (2022a, 2022b) wurden nicht se
 ## Ergänzung (23.12.2026)
 
 Der begleitende Fachartikel [fuchs-2023-woodvaluationde-afjz] bestätigt die Zuordnung zu den vier Quellen. Der Erstautor nennt 15 % höhere Erntekosten auch in einer späteren Arbeit und verweist dafür auf Fuchs u. a. (2022b) [fuchs-2024-extremwetter-baumarten]; dort steht für Nadelholz aber ein Qualitätsverlust von 5 % statt 10 %.
+
+## Ergänzung (26.12.2026)
+
+Dieter (2001) ist jetzt selbst gelesen [dieter-2001-bodenertragswerte-risiko]. Das Paket gibt ihn richtig wieder: Faktor 0,5 auf den erntekostenfreien Erlös, nur als Ganzes zu verwenden. Es ist eine Annahme, keine Messung.

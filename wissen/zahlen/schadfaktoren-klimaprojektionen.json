@@ -12917,5 +12917,53 @@
     "fundstelle": "S. 6",
     "status": "belegt",
     "anmerkung": "Landesmittel verdoppelt sich 2041–2070"
+  },
+  {
+    "id": "spaetfrost-buche-erholung-ohne-gruen",
+    "groesse": "Zeit ohne neues Grün nach völligem Blattverlust durch Spätfrost, Buche",
+    "wert": 26.3,
+    "spanne": [18, 34],
+    "einheit": "Tage",
+    "bezugsjahr": 2011,
+    "geltung": "Bayerischer Wald, 807 m, 29 Buchen",
+    "quelle": "menzel-2015-spring-frost-beech-photographs",
+    "fundstelle": "S. 6",
+    "status": "belegt",
+    "anmerkung": "alle 29 Buchen belaubten sich wieder"
+  },
+  {
+    "id": "spaetfrost-buche-entlaubungen-alpen-1950-2013",
+    "groesse": "Entlaubungen der Buche durch Spätfrost in 63 Jahren, je Bestand",
+    "wert": 2,
+    "einheit": "Ereignisse je 63 Jahre",
+    "bezugsjahr": 2013,
+    "geltung": "Österreichische Alpen, 903 und 1.266 m",
+    "quelle": "sangueesa-barreda-2021-late-frost-beech",
+    "fundstelle": "S. 10, Abb. 5a",
+    "status": "belegt",
+    "anmerkung": "aus Jahrringen (Zuwachs mindestens 40 % gesunken) und Wetter; keine Zunahme"
+  },
+  {
+    "id": "spaetfrost-buche-wiederkehr-sued-vor-1990",
+    "groesse": "Mittlerer Abstand der Spätfrost-Entlaubungen der Buche, 1950–1989",
+    "wert": 33.1,
+    "einheit": "Jahre",
+    "bezugsjahr": 1989,
+    "geltung": "Spanien, Italien, österreichische Alpen, 23 Bestände",
+    "quelle": "sangueesa-barreda-2021-late-frost-beech",
+    "fundstelle": "S. 6",
+    "status": "belegt"
+  },
+  {
+    "id": "spaetfrost-buche-wiederkehr-sued-ab-1990",
+    "groesse": "Mittlerer Abstand der Spätfrost-Entlaubungen der Buche, ab 1990",
+    "wert": 14.1,
+    "einheit": "Jahre",
+    "bezugsjahr": 2017,
+    "geltung": "Spanien, Italien, österreichische Alpen, 23 Bestände",
+    "quelle": "sangueesa-barreda-2021-late-frost-beech",
+    "fundstelle": "S. 6",
+    "status": "belegt",
+    "anmerkung": "Zunahme nur in Spanien und Mittelitalien"
   }
 ]

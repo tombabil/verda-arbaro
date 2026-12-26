@@ -1174,5 +1174,41 @@
   "fundstelle": "S. 7",
   "status": "belegt",
   "anmerkung": "Menge 36 Fm; unentrindet, gerückt an Lkw-Weg"
+ },
+ {
+  "id": "nhv-schaftkurve-fehler-fichte-1m3",
+  "groesse": "Relativer Fehler des Einzelbaumvolumens aus BHD und Höhe, Fichte, Baum mit 1 m³",
+  "wert": 9,
+  "einheit": "%",
+  "bezugsjahr": 2010,
+  "geltung": "Deutschland, Fichte (387 Probebäume)",
+  "quelle": "kublin-2013-schaftkurve-bspline",
+  "fundstelle": "S. 992, Abb. 6",
+  "status": "belegt",
+  "anmerkung": "aus der Abbildung abgelesen; geprüft an denselben Bäumen, keine unabhängige Prüfung"
+ },
+ {
+  "id": "nhv-schaftkurve-fehler-fichte-2m3",
+  "groesse": "Relativer Fehler des Einzelbaumvolumens aus BHD und Höhe, Fichte, Baum mit 2 m³",
+  "wert": 7,
+  "einheit": "%",
+  "bezugsjahr": 2010,
+  "geltung": "Deutschland, Fichte (387 Probebäume)",
+  "quelle": "kublin-2013-schaftkurve-bspline",
+  "fundstelle": "S. 992, Abb. 6",
+  "status": "belegt",
+  "anmerkung": "aus der Abbildung abgelesen; geprüft an denselben Bäumen, keine unabhängige Prüfung"
+ },
+ {
+  "id": "nhv-schaftkurve-fehler-fichte-8m3",
+  "groesse": "Relativer Fehler des Einzelbaumvolumens aus BHD und Höhe, Fichte, Baum mit 8 m³",
+  "wert": 4,
+  "einheit": "%",
+  "bezugsjahr": 2010,
+  "geltung": "Deutschland, Fichte (387 Probebäume)",
+  "quelle": "kublin-2013-schaftkurve-bspline",
+  "fundstelle": "S. 992, Abb. 6",
+  "status": "belegt",
+  "anmerkung": "aus der Abbildung abgelesen; geprüft an denselben Bäumen, keine unabhängige Prüfung"
  }
 ]

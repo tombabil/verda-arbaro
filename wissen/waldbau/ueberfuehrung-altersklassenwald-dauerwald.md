@@ -4,7 +4,7 @@ thema: waldbau
 status: umstritten
 stand: 2026-12-18
 geltung: Deutschland und Schweiz; Fichte, Buche, Tanne-Fichte-Buche
-quellen: [hessenforst-2021-waldbaufibel, fva-2023-ueberfuehrung-buche-bu241, zingg-2012-ueberall-plentern, hunziker-2015-dauerwald-ueben, sommerfeld-hein-2017-dannecker-plenterbetrieb, knoke-2010-dauerwald-oekonomie, lenk-kenk-2007-sorten-risiken-plenterwald, lenk-kenk-2007-wachstum-plenterwald, kehl-revermann-2024-tab-waldumbau, arenhoevel-2017-fichte-thueringen, hessenmoeller-2018-buchenplenterwald-thueringen, pignatti-2012-baerenthoren, thueringenforst-2015-dienstordnung-waldbau, forstbw-2014-richtlinie-waldentwicklungstypen, schmitt-hartebrodt-2020-waldwissen-mehraufwand]
+quellen: [hessenforst-2021-waldbaufibel, fva-2023-ueberfuehrung-buche-bu241, zingg-2012-ueberall-plentern, hunziker-2015-dauerwald-ueben, sommerfeld-hein-2017-dannecker-plenterbetrieb, knoke-2010-dauerwald-oekonomie, lenk-kenk-2007-sorten-risiken-plenterwald, lenk-kenk-2007-wachstum-plenterwald, kehl-revermann-2024-tab-waldumbau, arenhoevel-2017-fichte-thueringen, hessenmoeller-2018-buchenplenterwald-thueringen, pignatti-2012-baerenthoren, thueringenforst-2015-dienstordnung-waldbau, forstbw-2014-richtlinie-waldentwicklungstypen, schmitt-hartebrodt-2020-waldwissen-mehraufwand, duda-2006-managementstrategien]
 ---
 
 # Überführung von Altersklassenwald in Dauerwald
@@ -66,7 +66,7 @@ quellen: [hessenforst-2021-waldbaufibel, fva-2023-ueberfuehrung-buche-bu241, zin
 
 - **Dauer:** 20–30 Jahre (Fichte, Hessen) gegen über 40 Jahre (Buche, gebremst) gegen 30–60 Jahre (Praxis Schweiz). Die Zahlen beziehen sich auf verschiedene Baumarten und Ziele und sind nicht direkt vergleichbar; eine allgemein gültige Dauer gibt es nicht. Lenk und Kenk halten die Überführung tannenreicher Mischbestände nur über lange Verjüngungszeiträume für möglich [lenk-kenk-2007-wachstum-plenterwald, Zusammenfassung].
 - **Schnell oder langsam?** Die FVA prüft genau diese Frage in Buche und hat noch keine Antwort [fva-2023-ueberfuehrung-buche-bu241, Informationsblatt].
-- **Wirtschaftlichkeit:** Knoke und der TAB-Bericht sehen langfristige Vorteile; Duda (2006) und Berner (2016) laut TAB-Bericht das Gegenteil, vor allem bei Verzinsung [kehl-revermann-2024-tab-waldumbau, S. 192–193].
+- **Wirtschaftlichkeit:** Knoke und der TAB-Bericht sehen langfristige Vorteile; Duda (2006) und Berner (2016) laut TAB-Bericht das Gegenteil, vor allem bei Verzinsung [kehl-revermann-2024-tab-waldumbau, S. 192–193]. Dudas Original stützt das nur bei den Holzerlösen, nicht beim Gesamtmaß [duda-2006-managementstrategien, S. 112–113, 119]; siehe `vertiefung-wirtschaftlichkeit-dauerwald.md`.
 - **Günstige Gelegenheiten:** Einschichtige Naturverjüngungsbestände nach Stürmen gelten als gute Ausgangslage, weil die Risiken auf kürzere Zeiträume beschränkt sind [sommerfeld-hein-2017-dannecker-plenterbetrieb, Abschnitt Folgerungen].
 
 ## Bedeutung für Waldbesitzer

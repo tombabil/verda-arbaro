@@ -2,7 +2,7 @@
 titel: Schneebruch, Duftbruch und Eisanhang – Lagen, gefährdete Bestände, H/D-Wert, Vorbeugung
 thema: klima-schaeden
 status: belegt
-stand: 2026-12-23
+stand: 2026-12-26
 geltung: Mittelgebirge allgemein (Bayern, Baden-Württemberg); Thüringer Ereignisse siehe sturm-schneebruch.md; Vergleich Brandenburg
 quellen: [fva-2019-dufteis-schneebruch, kohnle-2014-hd-wert-schnee, lfe-2024-waldschutzbericht-brandenburg-2023, arenhoevel-2017-fichte-thueringen, tls-2026-schadholz-ursachen, kristek-2014-schneeschaeden-beskiden, suedtirol-2020-agrar-forstbericht-2019, thuenen-2026-bwi-rohdaten-api, veselic-2015-eisbruch-slowenien, urszr-2020-eisanhang-ljubljana, urszr-2023-eisanhang-notranjska, klopcic-2020-eisbruch-baumarten]
 ---
@@ -49,7 +49,16 @@ Kennzahlen: `wissen/zahlen/schadfaktoren-klimaprojektionen.json`, Kennungen `sch
 
 - **Eisdicke und Schaden** (slowenische Skala): bis 5 mm kaum Schäden, 6–20 mm Astbruch, 21–50 mm brechen Bäume bis 30 cm Durchmesser, über 50 mm ganze Bestände [urszr-2023-eisanhang-notranjska, S. 6, Tab. 1].
 - **Größtes Ereignis:** Slowenien, 31.1. bis 10.2.2014, 9,3 Mio. m³, davon zwei Drittel Laubholz; am stärksten 300–900 m, über 1.200 m kein Schaden [veselic-2015-eisbruch-slowenien, S. 188 ff.]. Davor zwischen 1975 und 1997 sechs Ereignisse mit 0,1 bis 0,9 Mio. m³. Starker Eisanhang kehrt dort in gefährdeten Regionen alle 10–30 Jahre wieder [urszr-2020-eisanhang-ljubljana, S. 5–8].
-- **Baumarten:** 31 % der Bäume im Schadgebiet waren geschädigt. Anfälligkeit (0–1): Eiche 0,11, Tanne 0,14, Fichte, Buche und Ahorn 0,23–0,28, Kiefer 0,62 [klopcic-2020-eisbruch-baumarten, Zusammenfassung].
+- **Baumarten:** 31 % der Bäume im Schadgebiet waren geschädigt, 14 % völlig (Krone über drei Viertel verloren, gebrochen, geworfen). Der Anfälligkeitsindex reicht von 0 (kein Schaden) bis 1 (alle Bäume völlig zerstört) [klopcic-2020-eisbruch-baumarten, S. 5–7, Tab. 2]:
+
+| Eisdicke | Tanne | Traubeneiche | Buche | Ahorn | Fichte | Kiefer |
+|---|---|---|---|---|---|---|
+| bis 5 mm | 0,01 | 0,09 | 0,13 | 0,12 | 0,07 | 0,16 |
+| 5–20 mm | 0,19 | 0,09 | 0,27 | 0,17 | 0,28 | 0,13 |
+| über 20 mm | 0,13 | 0,33 | 0,42 | 0,43 | 0,47 | 0,83 |
+| alle Bäume | 0,14 | 0,11 | 0,23 | 0,24 | 0,28 | 0,62 |
+
+- **Weitere Einflüsse:** Die Eisdicke zählt weit mehr als die Baumart. Ab etwa 50 cm Durchmesser sind Bäume deutlich weniger gefährdet, artenreiche Bestände ebenso. Lärche (im Winter ohne Nadeln) und Douglasie lagen bei höchstens 0,10, bei kleiner Stichprobe [klopcic-2020-eisbruch-baumarten, S. 7, 9, 12]. Dieselbe Arbeit nennt 5,76 Mio. m³ Einschlag wegen Eises bis 2017 (S. 3), also weniger als die 9,3 Mio. m³ geschätztes Schadholz; viele geschädigte Bäume blieben stehen.
 
 Kennzahlen: Kennungen `schneebruch-*`, `bwi-kronenbruch-*` und `eisanhang-*`.
 
@@ -72,7 +81,7 @@ In Thüringer Mittelgebirgslagen über 350 m (Thüringer Wald, Schiefergebirge) 
 - Wahrscheinlichkeit nach Höhenlage (350–900 m +), Exposition (Nord, Ost +), Nebelfrostzonen (600–900 m +).
 - Schaden je Bestand abhängig von Baumhöhe (6–15 m +), H/D-Wert (+ bis Plateau), Nadelholzanteil (+), Kronenschluss des Schirms 0,4–0,6 (+).
 - Außerhalb der Hauptlage ist der Schaden kleiner, aber nicht nahe null: Der Kronenbruch an Fichte liegt submontan bei etwa der Hälfte des montanen Werts; hochmontan ist er am höchsten und gehört in die Gefahrenzone (`schaetzung`).
-- Laubholz: Faktor gegen Fichte etwa 0,45 (Eiche) bis 0,8 (Buche) nach der Bundeswaldinventur, 0,2 nur für starke Laubbäume im Winterzustand. Beim Eisanhang ist Laubholz kaum weniger gefährdet als Fichte.
+- Laubholz: Faktor gegen Fichte etwa 0,45 (Eiche) bis 0,8 (Buche) nach der Bundeswaldinventur, 0,2 nur für starke Laubbäume im Winterzustand. Beim Eisanhang sind Buche und Ahorn kaum weniger gefährdet als Fichte, Eiche und Tanne deutlich weniger, Kiefer am stärksten [klopcic-2020-eisbruch-baumarten, Tab. 2].
 - Frühschnee (Oktober, November) als eigener Fall: Schwerpunkt unter etwa 700 m, Laubholz noch belaubt.
 - Großereignisse in Thüringen: 1980/81; danach kleine Jahresmengen (2025: 8.900 m³). Häufigkeit großer Ereignisse (über 1 Mio. fm): 2 in 80 Jahren (1946–2025), also etwa 0,025 je Jahr (`em-grossschnee-haeufigkeit-1946-2025-th`, `schaetzung`); Ablauf beider Ereignisse in `../ereignisse/ereignis-schneebruch-1980-1981.md`.
 

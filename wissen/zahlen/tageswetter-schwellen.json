@@ -2115,5 +2115,54 @@
     "quelle": "sachsenforst-2020-verkehrssicherungspflicht-sturm",
     "fundstelle": "S. 1",
     "status": "belegt"
+  },
+  {
+    "id": "tw-spaetfrost-schadbeginn-buche-stieleiche-esche",
+    "groesse": "Schadbeginn junger Blätter von Rotbuche, Stieleiche und Esche",
+    "spanne": [-2.5, -2.0],
+    "einheit": "°C",
+    "bezugsjahr": 1956,
+    "geltung": "Mitteleuropa",
+    "quelle": "sakai-1987-frost-survival",
+    "fundstelle": "S. 64 (nach Till 1956)",
+    "status": "belegt",
+    "anmerkung": "erste Schäden (LTi), nicht LT50; Gewebetemperatur, nicht Lufttemperatur"
+  },
+  {
+    "id": "tw-spaetfrost-schadbeginn-fruehe-laubbaeume",
+    "groesse": "Schadbeginn junger Blätter von Hainbuche, Feldahorn, Bergahorn, Hasel und Schwarzerle",
+    "wert": -3.8,
+    "spanne": [-5.5, -2.5],
+    "einheit": "°C",
+    "bezugsjahr": 1956,
+    "geltung": "Mitteleuropa",
+    "quelle": "sakai-1987-frost-survival",
+    "fundstelle": "S. 64 (nach Till 1956)",
+    "status": "belegt",
+    "anmerkung": "erste Schäden (LTi), nicht LT50; Gewebetemperatur, nicht Lufttemperatur"
+  },
+  {
+    "id": "tw-spaetfrost-schadbeginn-tanne-triebende",
+    "groesse": "Schadbeginn am Triebende der Weißtanne in der Wachstumszeit",
+    "wert": -3,
+    "einheit": "°C",
+    "bezugsjahr": 1985,
+    "geltung": "Mitteleuropa",
+    "quelle": "sakai-1987-frost-survival",
+    "fundstelle": "S. 157, Abb. 6.12",
+    "status": "belegt",
+    "anmerkung": "erste Schäden (LTi), nicht LT50; Gewebetemperatur, nicht Lufttemperatur"
+  },
+  {
+    "id": "tw-spaetfrost-schadbeginn-tanne-nadeln",
+    "groesse": "Schadbeginn an Nadeln der Weißtanne in der Wachstumszeit",
+    "wert": -4,
+    "einheit": "°C",
+    "bezugsjahr": 1985,
+    "geltung": "Mitteleuropa",
+    "quelle": "sakai-1987-frost-survival",
+    "fundstelle": "S. 157, Abb. 6.12",
+    "status": "belegt",
+    "anmerkung": "erste Schäden (LTi), nicht LT50; Gewebetemperatur, nicht Lufttemperatur"
   }
 ]

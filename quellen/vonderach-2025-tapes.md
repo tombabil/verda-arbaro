@@ -26,7 +26,7 @@ Schaftkurven, Rindenstärke und Derbholzvolumen für die häufigen deutschen Bau
 
 ## Grenzen
 
-Die Güte der Anpassung (Zahl der Probestämme, Fehler je Baumart) ist im Paket nicht beschrieben. Der Fachartikel zum Verfahren (Kublin, Breidenbach, Kändler 2013, https://doi.org/10.1007/s10342-013-0715-0) liegt hinter einer Bezahlschranke; gelesen ist nur der bibliografische Nachweis.
+Die Güte der Anpassung (Zahl der Probestämme, Fehler je Baumart) ist im Paket nicht beschrieben. Der Fachartikel zum Verfahren (Kublin, Breidenbach, Kändler 2013, https://doi.org/10.1007/s10342-013-0715-0) beschreibt Daten und Fehler nur für Fichte [kublin-2013-schaftkurve-bspline] (gelesen 26.12.2026). Für die übrigen Baumarten bleibt die Güte offen.
 
 ## Ergänzung: Streuung (23.12.2026)
 

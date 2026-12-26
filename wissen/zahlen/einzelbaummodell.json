@@ -1496,5 +1496,110 @@
    "c": 5
   },
   "anmerkung": "Lizenz der Quelle laut Repositorium: BSD 2-Clause (alle Dateien einschließlich Dokumente); Namensnennung und Lizenzvermerk erforderlich."
+ },
+ {
+  "id": "ebm-forrester-kh-tanne",
+  "groesse": "Lichtextinktionskoeffizient eines lückenlosen Kronendachs (kH), Weißtanne",
+  "wert": 0.3452,
+  "einheit": "–",
+  "bezugsjahr": 2014,
+  "geltung": "Südwestdeutschland, etwa hundertjährige Mischbestände auf sechs Standorten",
+  "quelle": "forrester-2014-light-absorption-stand-model",
+  "fundstelle": "S. 8, Tab. 4",
+  "status": "belegt",
+  "anmerkung": "Standardabweichung 0,0694; mit dem Einzelbaummodell Maestra gerechnet (Blattwinkel angenommen), nicht im Wald gemessen"
+ },
+ {
+  "id": "ebm-forrester-blattflaechendichte-tanne",
+  "groesse": "Mittlere Blattflächendichte der Krone, Weißtanne",
+  "wert": 1.05,
+  "einheit": "m²/m³",
+  "bezugsjahr": 2014,
+  "geltung": "Südwestdeutschland, etwa hundertjährige Mischbestände auf sechs Standorten",
+  "quelle": "forrester-2014-light-absorption-stand-model",
+  "fundstelle": "S. 4, Tab. 1",
+  "status": "belegt"
+ },
+ {
+  "id": "ebm-forrester-blattflaeche-je-baum-tanne",
+  "groesse": "Mittlere Blattfläche je Baum, Weißtanne",
+  "wert": 209,
+  "einheit": "m²",
+  "bezugsjahr": 2014,
+  "geltung": "Südwestdeutschland, etwa hundertjährige Mischbestände auf sechs Standorten",
+  "quelle": "forrester-2014-light-absorption-stand-model",
+  "fundstelle": "S. 3, Tab. 1",
+  "status": "belegt",
+  "anmerkung": "bei mittlerem BHD 41,7 cm"
+ },
+ {
+  "id": "ebm-forrester-kh-buche",
+  "groesse": "Lichtextinktionskoeffizient eines lückenlosen Kronendachs (kH), Buche",
+  "wert": 0.4504,
+  "einheit": "–",
+  "bezugsjahr": 2014,
+  "geltung": "Südwestdeutschland, etwa hundertjährige Mischbestände auf sechs Standorten",
+  "quelle": "forrester-2014-light-absorption-stand-model",
+  "fundstelle": "S. 8, Tab. 4",
+  "status": "belegt",
+  "anmerkung": "Standardabweichung 0,0676; mit dem Einzelbaummodell Maestra gerechnet (Blattwinkel angenommen), nicht im Wald gemessen"
+ },
+ {
+  "id": "ebm-forrester-blattflaechendichte-buche",
+  "groesse": "Mittlere Blattflächendichte der Krone, Buche",
+  "wert": 0.79,
+  "einheit": "m²/m³",
+  "bezugsjahr": 2014,
+  "geltung": "Südwestdeutschland, etwa hundertjährige Mischbestände auf sechs Standorten",
+  "quelle": "forrester-2014-light-absorption-stand-model",
+  "fundstelle": "S. 4, Tab. 1",
+  "status": "belegt"
+ },
+ {
+  "id": "ebm-forrester-blattflaeche-je-baum-buche",
+  "groesse": "Mittlere Blattfläche je Baum, Buche",
+  "wert": 122,
+  "einheit": "m²",
+  "bezugsjahr": 2014,
+  "geltung": "Südwestdeutschland, etwa hundertjährige Mischbestände auf sechs Standorten",
+  "quelle": "forrester-2014-light-absorption-stand-model",
+  "fundstelle": "S. 3, Tab. 1",
+  "status": "belegt",
+  "anmerkung": "bei mittlerem BHD 25,5 cm"
+ },
+ {
+  "id": "ebm-forrester-kh-fichte",
+  "groesse": "Lichtextinktionskoeffizient eines lückenlosen Kronendachs (kH), Fichte",
+  "wert": 0.4241,
+  "einheit": "–",
+  "bezugsjahr": 2014,
+  "geltung": "Südwestdeutschland, etwa hundertjährige Mischbestände auf sechs Standorten",
+  "quelle": "forrester-2014-light-absorption-stand-model",
+  "fundstelle": "S. 8, Tab. 4",
+  "status": "belegt",
+  "anmerkung": "Standardabweichung 0,056; mit dem Einzelbaummodell Maestra gerechnet (Blattwinkel angenommen), nicht im Wald gemessen"
+ },
+ {
+  "id": "ebm-forrester-blattflaechendichte-fichte",
+  "groesse": "Mittlere Blattflächendichte der Krone, Fichte",
+  "wert": 0.77,
+  "einheit": "m²/m³",
+  "bezugsjahr": 2014,
+  "geltung": "Südwestdeutschland, etwa hundertjährige Mischbestände auf sechs Standorten",
+  "quelle": "forrester-2014-light-absorption-stand-model",
+  "fundstelle": "S. 4, Tab. 1",
+  "status": "belegt"
+ },
+ {
+  "id": "ebm-forrester-blattflaeche-je-baum-fichte",
+  "groesse": "Mittlere Blattfläche je Baum, Fichte",
+  "wert": 231,
+  "einheit": "m²",
+  "bezugsjahr": 2014,
+  "geltung": "Südwestdeutschland, etwa hundertjährige Mischbestände auf sechs Standorten",
+  "quelle": "forrester-2014-light-absorption-stand-model",
+  "fundstelle": "S. 3, Tab. 1",
+  "status": "belegt",
+  "anmerkung": "bei mittlerem BHD 45,9 cm"
  }
 ]

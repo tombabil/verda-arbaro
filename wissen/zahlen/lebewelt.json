@@ -2835,5 +2835,41 @@
     "fundstelle": "S. 433",
     "status": "belegt",
     "anmerkung": "ungefährer Wert der Autoren aus zwölf Wäldern von 30–75 Jahren"
+  },
+  {
+    "id": "lw-landreitgras-licht-dominanz-kiefer",
+    "groesse": "Relative Lichtstärke, ab der Land-Reitgras die Drahtschmiele unter Kiefer verdrängt",
+    "wert": 32,
+    "einheit": "% des Freilandlichts",
+    "bezugsjahr": 1998,
+    "geltung": "Deutschland, Kiefernbestände",
+    "quelle": "wagner-2011-canopy-effects-vegetation",
+    "fundstelle": "S. 30 (nach Bolte und Bilke 1998)",
+    "status": "belegt",
+    "anmerkung": "zitiert; Schwelle des Wettbewerbs, nicht des Vorkommens"
+  },
+  {
+    "id": "lw-wollreitgras-biomasse-schirm",
+    "groesse": "Biomasse des Wolligen Reitgrases unter geschlossener alter Fichte",
+    "wert": 1540,
+    "einheit": "g/m²",
+    "bezugsjahr": 1991,
+    "geltung": "Mitteleuropa, alte Fichtenwälder",
+    "quelle": "wagner-2011-canopy-effects-vegetation",
+    "fundstelle": "S. 23 (nach Pyšek 1991)",
+    "status": "belegt",
+    "anmerkung": "zitiert"
+  },
+  {
+    "id": "lw-wollreitgras-biomasse-lichtung",
+    "groesse": "Biomasse des Wolligen Reitgrases auf Lichtungen",
+    "wert": 3377,
+    "einheit": "g/m²",
+    "bezugsjahr": 1991,
+    "geltung": "Mitteleuropa, alte Fichtenwälder",
+    "quelle": "wagner-2011-canopy-effects-vegetation",
+    "fundstelle": "S. 23 (nach Pyšek 1991)",
+    "status": "belegt",
+    "anmerkung": "zitiert"
   }
 ]
