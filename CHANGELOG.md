@@ -4,6 +4,7 @@ Das Format folgt [Keep a Changelog](https://keepachangelog.com/de/1.1.0/), die V
 
 ## [Unveröffentlicht]
 
+- Gelieferte Literatur der Beschaffungsliste ausgewertet, erste Welle (Wild und Jagd, einzelne Wildarten, Arten und Naturschutz, Boden, Wasser und Wachstum): 126 Werke am Volltext gelesen, 130 neue Quellensteckbriefe, rund 250 neue Kennzahlen; mehrere Aussagen berichtigt (Kochverlust nach Drückjagd, tödliche Temperatur für junge Bachforellen, Ausbreitung des Signalkrebses, Winterbrand auf Magerrasen, Wegedichte und Abfluss); Widersprüche zwischen Quellen sind in den Einträgen benannt. Beschaffungsliste jetzt 746 Werke.
 - Neun frei zugängliche Werke ausgewertet (Sturm, Hochwasser, Luchs, Schäle, Holzernte, Wühlschäden, Stiftungswald): 9 Quellen, 22 Kennzahlen; Angabe zur motormanuellen Holzernte berichtigt; Beschaffungsliste jetzt 872 Werke.
 - Beschaffungsliste aufgeräumt: sechs Dubletten gestrichen (jetzt 881 Werke), Zugangshindernis bei 89 von 153 ungeklärten Einträgen bestimmt, zwölf Werke als frei abrufbar nachgewiesen, bibliografische Angaben ergänzt; bei teilweise gelesenen Werken steht jetzt, welcher Teil fehlt.
 - Sprache vereinheitlicht: Gender-Formen in eigenen Texten der Wissensbasis, der Steckbriefe und der Modulbeschreibungen durch die üblichen Formen ersetzt (Waldbesitzer, Studenten, Mitarbeiter, Teilnehmer, Forscher, Jäger); Originaltitel, Eigennamen und Zitate unverändert. Regel in `wissen/README.md` aufgenommen.
