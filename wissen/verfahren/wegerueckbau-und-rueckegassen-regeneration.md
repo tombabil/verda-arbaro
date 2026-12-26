@@ -2,9 +2,9 @@
 titel: Wegerückbau und Regeneration von Rückegassen
 thema: verfahren
 status: schaetzung
-stand: 2026-12-21
+stand: 2026-12-26
 geltung: Deutschland (Nationalpark Bayerischer Wald, Baden-Württemberg, Bayern); Thüringen für Recht
-quellen: [nlp-bw-2010-anlageband-renaturierung, bmleh-2025-gak-rahmenplan-2025-2028, schaeffer-2022-skid-trail-recovery, dbu-2015-ab-27766-rueckegassen, waas-2019-sanierung-rueckegassen, kellner-jedicke-2025-wasserrueckhalt-forst-rheingau, fva-2025-steckbriefe-wasserrueckhalt, lwf-2004-wissen-44-hochwasserschutz, habel-wilbrand-2025-fva-wasserrueckhalt, thuerwaldg-2026-amtlich, tmuenf-2025-frl-forst, seibert-auerswald-2020-hochwasserminderung, zemke-2015-diss-wege-abfluss-erosion]
+quellen: [nlp-bw-2010-anlageband-renaturierung, bmleh-2025-gak-rahmenplan-2025-2028, schaeffer-2022-skid-trail-recovery, dbu-2015-ab-27766-rueckegassen, waas-2019-sanierung-rueckegassen, kellner-jedicke-2025-wasserrueckhalt-forst-rheingau, fva-2025-steckbriefe-wasserrueckhalt, lwf-2004-wissen-44-hochwasserschutz, habel-wilbrand-2025-fva-wasserrueckhalt, thuerwaldg-2026-amtlich, tmuenf-2025-frl-forst, seibert-auerswald-2020-hochwasserminderung, zemke-2015-diss-wege-abfluss-erosion, ziegler-2007-wegeabfluss-malaysia]
 ---
 
 # Wegerückbau und Regeneration von Rückegassen
@@ -44,7 +44,7 @@ Waldwege schneiden Hangwasser an und leiten es schneller ab [lwf-2004-wissen-44-
 
 ## Streitpunkte
 
-- **Erholungsdauer:** DBU-Bericht „Jahrzehnte bis Jahrhunderte“ [dbu-2015-ab-27766-rueckegassen] gegen FVA „Jahre bis Jahrzehnte“ (FVA-einblick 2017, über ein Abrufwerkzeug gesichtet, kein Steckbrief). Schäffer zeigt Erholung im Oberboden nach 20 Jahren, nicht im Unterboden [schaeffer-2022-skid-trail-recovery].
+- **Erholungsdauer:** DBU-Bericht „Jahrzehnte bis Jahrhunderte“ [dbu-2015-ab-27766-rueckegassen] gegen FVA „Jahre bis Jahrzehnte“ (FVA-einblick 2017, über ein Abrufwerkzeug gesichtet, kein Steckbrief). Schäffer zeigt Erholung im Oberboden nach 20 Jahren, nicht im Unterboden [schaeffer-2022-skid-trail-recovery]. In Malaysia ließ ein seit 40 Jahren aufgelassener Rückeweg noch rund 90 % weniger Wasser durch als der ungestörte Boden (62 gegen 675 mm/h), bei fast normaler Lagerungsdichte [ziegler-2007-wegeabfluss-malaysia, S. 1957]; der Boden ist tropisch, die Richtung passt zu Schäffer.
 - **Mulchen** verdichtet laut DBU nach, wird von der FVA aber empfohlen.
 - **Kosten Totalrückbau** eines Schotterwegs: nicht gefunden.
 

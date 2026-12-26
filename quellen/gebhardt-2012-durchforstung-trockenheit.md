@@ -27,4 +27,4 @@ Durchforstungsversuch mit drei Stärken im jungen Fichtenbestand und gemessener 
 
 ## Grenzen
 
-Ein Standort, zwei Jahre nach dem Eingriff, Praxisbeitrag. Die begutachtete Fassung (Gebhardt et al. 2014, Agricultural and Forest Meteorology 197) wurde nicht gelesen.
+Ein Standort, zwei Jahre nach dem Eingriff, Praxisbeitrag. Die begutachtete Fassung (`gebhardt-2014-durchforstung-fichte-wasser`) nennt als Eingriffsstärke 43 und 67 statt 35 und 70 % der Grundfläche und reicht bis ins dritte Jahr.

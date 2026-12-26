@@ -1429,7 +1429,7 @@
     "quelle": "lehtonen-2019-winterliche-tragfaehigkeit",
     "fundstelle": "S. 1611–1613",
     "status": "schaetzung",
-    "anmerkung": "Fachregel nach Eeronheimo 1991 und Kokkila 2013, in der Arbeit als Modellkriterium verwendet; mindestens 20 cm"
+    "anmerkung": "Fachregel nach Eeronheimo 1991 und Kokkila 2013, in der Arbeit als Modellkriterium verwendet; mindestens 20 cm. Ursprung: Praxisangabe für Moorböden ohne Schnee, Forwarder mit 10–12 t Last (eeronheimo-1991-forest-harvesting-peatlands, S. 9), keine Messung"
   },
   {
     "id": "tw-bef-schnee-tragfaehig",
@@ -1441,7 +1441,7 @@
     "quelle": "lehtonen-2019-winterliche-tragfaehigkeit",
     "fundstelle": "S. 1611–1613",
     "status": "schaetzung",
-    "anmerkung": "mindestens 40 cm; alternativ zur Frosttiefe"
+    "anmerkung": "mindestens 40 cm; alternativ zur Frosttiefe. Ursprung: Praxisangabe für Moorböden ohne Frost (eeronheimo-1991-forest-harvesting-peatlands, S. 9), keine Messung"
   },
   {
     "id": "tw-bef-frostsaison-fi-sued",

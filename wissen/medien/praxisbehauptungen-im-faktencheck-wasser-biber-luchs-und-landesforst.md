@@ -2,7 +2,7 @@
 titel: Praxisbehauptungen im Faktencheck – Wasser, Moor, Biber, Luchs und Thüringer Landesforst
 thema: medien
 status: umstritten
-stand: 2026-12-21
+stand: 2026-12-26
 geltung: Deutschland, Schwerpunkt Thüringen und Bayern; einzelne Vergleiche Schweiz, Ungarn, Schottland, USA
 quellen: [wald-allianz-2026-video-wasserrueckhalt-hachenburg, lwf-2024-forstcast-02-wald-wasser, lwf-2026-forstcast-21-moor-wald, erlebnis-erde-2025-video-rueckkehr-biber, filmstudio-sirius-2026-video-biber-thueringen, wocomo-2019-video-bibersteuer, zabel-2024-jagdcast-132-biber, zabel-2021-jagdcast-70-luchs, rennsteigtv-2023-video-talk-wald-thueringen, brill-2022-video-thueringer-waelder-klimawandel, waldakademie-2022-video-wald-gekauft, wellbrock-2025-waldmoore-thuenen, bundesregierung-2022-moorschutzstrategie, bylt-2026-drs-19-9644-moore, bylt-2026-drs-19-9645-moore, steineck-sieber-2003-biber-todesursachen, nitsche-2009-elbebiber-totfunde, bylt-2024-drs-19-1453-biber, bylt-2018-drs-17-23714-biber-unterfranken, tmuen-2024-lage-der-natur-thueringen, tlt-2024-drs-7-9634-biber, dpa-2026-biber-thueringen, proplanta-2026-biber-thueringen, frosch-2014-biber-genetik-mitteleuropa, bajomi-2011-biber-ungarn, naturescot-2015-tayside-biber-herkunft, fairfax-whittle-2020-biber-waldbrand, bnatschg-2026, vogt-2025-luchs-ueberleben-schweiz, port-2021-luchs-trittstein-hessen, tlt-2022-drs-7-6103-luchs, wwf-2026-luchse-thueringen, von-hoermann-2021-aaskaefer-nlp-bayerischer-wald, dwd-2024-klimareport-mitteldeutschland, lforstag-th-2021, dpa-2024-aktionsplan-wald-thueringen, thueringenforst-geschaeftsberichte-2015-2024, wbw-2021-anpassung-klimawandel, bmel-2023-rl-kwm, tlt-2023-drs-7-8373-saatgut, thueringenforst-2024-zuschrift-7-3504-windenergie, tlt-2023-drs-7-9074-windenergie-thueringenforst, abgeordnetenwatch-2025-gesetz-landesforstanstalt, fa-wind-solar-2025-wind-im-forst, hlt-2015-drs-19-2384-windkraft-hessenforst, thueringenforst-tlda-2024-forstwirtschaft-bodendenkmalpflege, tmuenf-2025-frl-forst, hmlu-2025-extremwetterrichtlinie-wald]
 ---
@@ -137,10 +137,10 @@ Die Spielfolgen sind Gestaltungsvorschläge, keine Tatsachen. Für Werte, die nu
 - **Herkunft:** `praxisstimmen-wasser-moor-biber.md`, Behauptung Nr. 24; [zabel-2024-jagdcast-132-biber, 28:19–29:21]
 - **Lager:** Jagdpodcast mit Bibermanagement
 - **Urteil:** stimmt
-- **Begründung:** An fünf Großbränden im Westen der USA sank das Grün (NDVI) in Uferkorridoren ohne Biber 3,05-mal so stark wie mit Biber [fairfax-whittle-2020-biber-waldbrand, Zusammenfassung]. Die Erholung im Folgejahr hing nicht vom Biber ab. Übertragbarkeit auf Mitteleuropa: offen.
+- **Begründung:** An fünf Großbränden im Westen der USA sank das Grün (NDVI) in Uferkorridoren ohne Biber 3,05-mal so stark wie mit Biber (skalierte Abnahme 0,58 gegen 0,19; 61 Bachabschnitte) [fairfax-whittle-2020-biber-waldbrand, Ergebnisse]. Die Erholung im Folgejahr hing nicht vom Biber ab. Übertragbarkeit auf Mitteleuropa: offen.
 - **Warum plausibel:** Biberteiche halten Wasser und feuchte Vegetation, die schlecht brennt.
 - **Spielfolge (Vorschlag):** Biberflächen dienen im Spiel bei einem Waldbrand als Brandschneise oder Rückzugsraum. Das ist eine Spielannahme ohne mitteleuropäische Zahl.
-- **Prüftiefe:** selbst an der Primärquelle gelesen: [fairfax-whittle-2020-biber-waldbrand (nur Zusammenfassung)]; nur über die Wissensbasis (sekundär): keine
+- **Prüftiefe:** selbst an der Primärquelle gelesen: [fairfax-whittle-2020-biber-waldbrand]; nur über die Wissensbasis (sekundär): keine
 
 ### FC-P12 Getötete Biber: verwerten ja, verkaufen nein
 - **Behauptung:** Rechtmäßig getötete Biber dürften verwertet, aber nicht vermarktet werden.

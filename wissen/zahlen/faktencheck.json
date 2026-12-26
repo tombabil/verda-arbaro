@@ -3335,9 +3335,9 @@
     "bezugsjahr": 2020,
     "geltung": "Westen der USA, fünf Großbrände",
     "quelle": "fairfax-whittle-2020-biber-waldbrand",
-    "fundstelle": "Zusammenfassung",
+    "fundstelle": "Ergebnisse",
     "status": "belegt",
-    "anmerkung": "nur Zusammenfassung gelesen"
+    "anmerkung": "skalierte NDVI-Abnahme 0,58 ohne gegen 0,19 mit Biber; 61 Bachabschnitte, 12 Bäche"
   },
   {
     "id": "fc-p-luchs-ueberleben-erstes-jahr",

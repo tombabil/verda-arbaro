@@ -2,9 +2,9 @@
 titel: Wuchsdaten für Bergahorn und Weißtanne – Höhe, BHD und Krone nach Alter
 thema: waldbau
 status: umstritten
-stand: 2026-12-22
+stand: 2026-12-26
 geltung: Deutschland und Thüringen mit Nachbarländern (BWI 2022); Kronenfunktionen Europa; Kronenansatz Kroatien und Nordwestdeutschland
-quellen: [thuenen-2026-bwi-rohdaten-api, bmel-2021-aufnahmeanweisung-bwi2022, jucker-2022-tallo-datenbank, bozic-2008-kronen-tanne-kroatien, hansen-nagel-2014-treegross, claessens-1999-edellaubholz-wallonie, pinto-2008-tanne-oberhoehe-vogesen, sharma-2017-kronenansatz-fichte-buche, lasch-born-2019-4c-modellbeschreibung, albert-2024-ertragstafeln-datensatz]
+quellen: [thuenen-2026-bwi-rohdaten-api, bmel-2021-aufnahmeanweisung-bwi2022, jucker-2022-tallo-datenbank, bozic-2008-kronen-tanne-kroatien, hansen-nagel-2014-treegross, claessens-1999-edellaubholz-wallonie, pinto-2008-tanne-oberhoehe-vogesen, sharma-2017-kronenansatz-fichte-buche, lasch-born-2019-4c-modellbeschreibung, albert-2024-ertragstafeln-datensatz, pretzsch-2015-kronengroesse-stadt-wald, hemery-2005-kronendurchmesser-laubbaeume, hasenauer-monserud-1996-kronenverhaeltnis-oesterreich]
 ---
 
 # Wuchsdaten für Bergahorn und Weißtanne
@@ -45,6 +45,8 @@ Für Bergahorn und Weißtanne wurde keine frei lizenzierte Ertragstafel gefunden
 - **Tanne, Kroatien.** Nach der linearen Funktion der Gesamtstichprobe hat eine Tanne mit 30 cm BHD einen Kronenradius von 2,33 m, mit 50 cm 3,00 m (eigene Rechnung) [bozic-2008-kronen-tanne-kroatien, Tab. 4, S. 143]. Die Tallo-Potenzfunktion liefert 2,40 bzw. 3,15 m. Auf besseren Bonitäten sind die Kronen bei gleichem BHD breiter [ebd.].
 - **Tanne, TreeGrOSS.** Kronenradius 2,48 m bei 30 cm und 3,51 m bei 50 cm BHD (eigene Rechnung) [hansen-nagel-2014-treegross, Tab. 44, S. 213].
 - **Bergahorn, TreeGrOSS.** Kronenradius 3,19 m bei 30 cm und 4,59 m bei 50 cm BHD (eigene Rechnung) [hansen-nagel-2014-treegross, Tab. 37, S. 206]. Die Tallo-Gesamtfunktion liefert 2,96 bzw. 3,92 m, die Hainich-Funktion 3,14 bzw. 4,77 m.
+- **Bergahorn, Großbritannien.** Der Kronendurchmesser beträgt bei 30 cm BHD das 21,0-Fache, bei 60 cm das 19,8-Fache des Stammdurchmessers [hemery-2005-kronendurchmesser-laubbaeume, S. 288, Tab. 2]. Das sind Kronenradien von 3,15 und 5,94 m (eigene Rechnung), bei 30 cm fast gleich mit TreeGrOSS und der Hainich-Funktion, bei 60 cm deutlich über der Tallo-Gesamtfunktion (4,34 m).
+- **Obergrenze bei freiem Stand.** Mit 25 cm BHD erreichen Bäume mit viel Platz (95-%-Quantil) einen Kronenradius von 3,6 m beim Bergahorn und 3,4 m bei der Tanne; zum Vergleich Buche 4,6 und Fichte 2,6 m [pretzsch-2015-kronengroesse-stadt-wald, S. 473, Tab. 2].
 - **Höhe Bergahorn.** Der Bonitätsfächer nach Nagel (1985) ergibt für H100 = 28 m bis zum Alter 100 fast dieselbe Kurve wie der bundesweite BWI-Median (Abweichung höchstens 0,7 m, eigene Rechnung) [hansen-nagel-2014-treegross, Tab. 37]. Danach flacht die BWI-Kurve stärker ab.
 - **Oberhöhen im Vergleich.** In Wallonien erreicht der Bergahorn im Alter 50 eine Oberhöhe von 20,6 m (Plateau) bis 23,9 m (Hangfuß) [claessens-1999-edellaubholz-wallonie, Tab. 4]. Das liegt zwischen dem BWI-Median (20,9 m) und dem oberen Quartil (23,6 m) für Thüringen mit Nachbarländern. Tannen in den Vogesen haben eine Oberhöhe von 17,9 bis 40,6 m im Alter 100, im Mittel 30,9 m [pinto-2008-tanne-oberhoehe-vogesen, Tab. 2]. Der BWI-Median im Alter 100 liegt bei 30,8 m (Spanne der Quartile 26,4–34,1 m).
 
@@ -53,6 +55,7 @@ Für Bergahorn und Weißtanne wurde keine frei lizenzierte Ertragstafel gefunden
 - **Tanne, Kroatien.** Messwerte aus dinarischen Plenterwäldern: Die Krone nimmt 50 % (schwache Bäume) bis 60 % (starke Bäume) der Baumlänge ein [bozic-2008-kronen-tanne-kroatien, S. 147]. Nach den Michailoff-Funktionen liegt der Kronenansatz bei 30 cm BHD in 9,3 m Höhe (Baumhöhe 20,7 m), bei 50 cm BHD in 11,7 m Höhe (27,6 m) (eigene Rechnung) [ebd., Tab. 5, S. 146]. Diese Funktion erklärt nur 29 % der Streuung.
 - **Tanne, TreeGrOSS.** In Nordwestdeutschland ergibt die Funktion einen Kronenanteil von 0,42–0,44 für Bäume mit 30–50 cm BHD (eigene Rechnung mit der BWI-Höhenkurve) [hansen-nagel-2014-treegross, Tab. 44].
 - **Bergahorn, TreeGrOSS.** Die Funktion nach Döbbeler u. a. 2002 ergibt einen Kronenanteil von 0,41–0,47 für Bäume mit 30–50 cm BHD (eigene Rechnung, H100 27 m) [hansen-nagel-2014-treegross, Tab. 37]. Eine weitere artspezifische Funktion für Bestandesbäume wurde nicht gefunden.
+- **Tanne, Österreich.** Ein Modell aus der Waldinventur (1.814 Tannen) sagt das Kronenverhältnis aus Baumgröße, Konkurrenz und Standort voraus, erklärt bei der Tanne aber nur 27 % der Streuung und überschätzt es an neuen Daten um 0,06 [hasenauer-monserud-1996-kronenverhaeltnis-oesterreich, S. 55, Tab. 5; S. 58, Tab. 6]. Den Bergahorn enthält es nur in einer Sammelgruppe übriger Laubbäume. Die Beiwerte sind geschützt und hier nicht übernommen.
 - **Frei lizenzierter Ersatz.** Kronenansatzmodelle unter CC BY gibt es nur für Fichte und Buche [sharma-2017-kronenansatz-fichte-buche, Tab. 2]. Für eine 30-cm-Tanne ergibt das Fichtenmodell einen Kronenanteil von etwa 0,6. Für einen Bergahorn ergibt das Buchenmodell etwa 0,69 (eigene Rechnung, Grundfläche stärkerer Bäume 15 m²/ha).
 
 ## Zahlen
@@ -124,11 +127,12 @@ Bergahorn wächst in der Jugend schneller als die Tanne, erreicht aber früher s
 | Božić u. a. 2008 | keine Angabe [bozic-2008-kronen-tanne-kroatien] | nur Einzelwerte und eigene Rechnungen |
 | TreeGrOSS-Dokumentation | CC BY-ND 4.0 [hansen-nagel-2014-treegross] | nur Form beschrieben, nachgerechnete Einzelwerte |
 | Sharma u. a. 2017 (Fichte, Buche) | CC BY [sharma-2017-kronenansatz-fichte-buche] | Ersatzmodell, Vergleich |
-| Pretzsch u. a. 2015 (Stadt und Wald) | CC BY-NC-ND (Crossref) | nicht gelesen, nur beschreibbar |
+| Pretzsch u. a. 2015 (Stadt und Wald) | CC BY-NC-ND [pretzsch-2015-kronengroesse-stadt-wald] | nur Einzelwerte, keine Beiwerte |
+| Hemery u. a. 2005; Hasenauer und Monserud 1996 | geschützt [hemery-2005-kronendurchmesser-laubbaeume; hasenauer-monserud-1996-kronenverhaeltnis-oesterreich] | nur Einzelwerte und Beschreibung |
 
 ## Offene Fragen
 
-- Eine frei lizenzierte Kronenansatzfunktion für Bergahorn und Weißtanne fehlt. Kandidaten: der Dryad-Datensatz von Evans u. a. 2015 (CC0, Bergahorn mit Kronenlänge), Hein und Spiecker 2008 (freistehende Esche und Bergahorn) und Hasenauer und Monserud 1996 (Österreich). Alle drei stehen auf der Wunschliste.
+- Eine frei lizenzierte Kronenansatzfunktion für Bergahorn und Weißtanne fehlt. Kandidaten: der Dryad-Datensatz von Evans u. a. 2015 (CC0, Bergahorn mit Kronenlänge) und Hein und Spiecker 2008 (freistehende Esche und Bergahorn). Beide stehen auf der Wunschliste. Das österreichische Modell [hasenauer-monserud-1996-kronenverhaeltnis-oesterreich] füllt die Lücke nicht: geschützt und ohne eigene Gleichung für den Bergahorn.
 - Kronenradien für die Tanne aus Deutschland fehlen. Tallo enthält keine deutschen Tannen; Exploratorien-Daten aus dem Schwarzwald wären zu prüfen.
 - Altersgänge für Thüringer Tannen lassen sich aus der BWI nicht ableiten (22 Probebäume). Offen ist, ob die bundesweiten Kurven für Thüringer Lagen (Frankenwald, Thüringer Wald) zu hoch oder zu niedrig liegen.
 - Gilt die Bonitätsstreuung der Quartilskurven auch für einzelne Standorte? Und wie stark verschiebt sich die BWI-Mediankurve, wenn man nach Standort trennt? Der Wuchsbezirk ist in den Plotdaten vorhanden, wurde aber noch nicht ausgewertet.
