@@ -1057,5 +1057,17 @@
     "fundstelle": "Folie 8",
     "status": "belegt",
     "anmerkung": "20-Jahres-Mittel 56 %; 92 Unfälle 2025/26"
+  },
+  {
+    "id": "ja-flucht-dk-90-prozent",
+    "groesse": "Fluchtstrecke nach Treffer in Herz oder Lunge, 90 % der Stücke darunter",
+    "wert": 100,
+    "einheit": "m",
+    "bezugsjahr": 2014,
+    "geltung": "Dänemark, Reh und Rotwild, normale Jagd",
+    "quelle": "kanstrup-2016-bleifreie-munition-daenemark",
+    "fundstelle": "S. 335, Fig. 2",
+    "status": "belegt",
+    "anmerkung": "Höchstwert 1.500 m; Entfernungen geschätzt"
   }
 ]

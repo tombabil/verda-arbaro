@@ -2,9 +2,9 @@
 titel: Erntejagd und Jagd an der Wald-Feld-Grenze auf Schwarzwild
 thema: verfahren
 status: schaetzung
-stand: 2026-12-20
+stand: 2026-12-26
 geltung: Deutschland (Messwerte Sachsen, Baden-Württemberg, Modellvorhaben mehrerer Länder); Rechtsrahmen Thüringen
-quellen: [nitze-2018-schwarzwildbejagung-sachsen, linderoth-2008-aufwand-schwarzwildjagd, sigmund-2018-schwarzwildbewirtschaftung-bw, hahn-2014-brennpunkt-schwarzwild, svlfg-2019-b44-erntejagd, svlfg-2024-vsg-4-4-jagd, thjg-2025, thuerjzvo-2019, keuling-stier-2009-raumnutzung-schwarzwild-mv]
+quellen: [nitze-2018-schwarzwildbejagung-sachsen, linderoth-2008-aufwand-schwarzwildjagd, sigmund-2018-schwarzwildbewirtschaftung-bw, hahn-2014-brennpunkt-schwarzwild, svlfg-2019-b44-erntejagd, svlfg-2024-vsg-4-4-jagd, thjg-2025, thuerjzvo-2019, keuling-stier-2009-raumnutzung-schwarzwild-mv, keuling-2009-wildschwein-feld-wald-sommer]
 ---
 
 # Erntejagd und Feldkante (Schwarzwild)
@@ -22,6 +22,8 @@ Bei der **Erntejagd** umstellen Schützen ein Mais- oder Getreidefeld, während 
 **Zeit.** Getreideernte Juli/August, Maisernte September/Oktober. Frischlinge und Überläufer haben ganzjährig Jagdzeit, Bachen ab 1.7. [thuerjzvo-2019, § 2].
 
 **Verhalten.** Telemetrie in Mecklenburg zeigt, dass Sauen im Sommer viel Zeit in Feldern verbringen; beim Feldansitz lag die Tagaktivität mit 17,7 % ähnlich hoch wie bei reiner Einzeljagd im Wald [keuling-stier-2009-raumnutzung-schwarzwild-mv, Kap. 3.4].
+
+Drei Sommertypen lassen sich unterscheiden: 45 % der beobachteten Fälle zogen ganz ins Feld, 35 % pendelten nachts dorthin, 20 % blieben im Wald. Der Umzug beginnt im Median am 26. Mai und endet am 5. August, also mit der Getreideernte; einzelne Tiere kehren bis Mitte Oktober in den Mais zurück. In trockenheißen Sommern gab es wenige Feldsauen [keuling-2009-wildschwein-feld-wald-sommer, S. 147–149, 31 Fälle]. An der Feldkante trifft man deshalb vor allem Pendler, bei der Ernte vor allem Feldsauen (eigene Folgerung).
 
 ## Zahlen
 

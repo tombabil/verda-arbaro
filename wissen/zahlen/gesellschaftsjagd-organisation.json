@@ -354,10 +354,10 @@
     "einheit": "Anteil",
     "bezugsjahr": 1992,
     "geltung": "Deutschland",
-    "quelle": "eggersmann-2015-abpraller-jagdgeschosse",
-    "fundstelle": "S. 3, nach Wissmann 1993/94",
-    "status": "schaetzung",
-    "anmerkung": "nur sekundär; Unfälle 1961–1992"
+    "quelle": "karger-1996-jagdunfaelle-deutschland",
+    "fundstelle": "S. 254, Tab. 1",
+    "status": "belegt",
+    "anmerkung": "257 gesammelte Unfälle 1961–1992; am Original geprüft 26.12.2026"
   },
   {
     "id": "go-unfall-schrot-anteil",
@@ -366,10 +366,10 @@
     "einheit": "Anteil",
     "bezugsjahr": 1992,
     "geltung": "Deutschland",
-    "quelle": "eggersmann-2015-abpraller-jagdgeschosse",
-    "fundstelle": "S. 2, nach Wissmann",
-    "status": "schaetzung",
-    "anmerkung": "nur sekundär; tödlich 16,6 % (Schrot) bzw. 43,2 % (Einzelgeschoss)"
+    "quelle": "karger-1996-jagdunfaelle-deutschland",
+    "fundstelle": "S. 252–253",
+    "status": "belegt",
+    "anmerkung": "am Original geprüft 26.12.2026; tödlich 16,6 % (Schrot) bzw. 43,2 % (Einzelgeschoss)"
   },
   {
     "id": "go-abpraller-grenzwinkel-buechse-boden",
@@ -409,5 +409,41 @@
     "fundstelle": "Zusammenfassung S. 192",
     "status": "belegt",
     "anmerkung": "ausreichend für schwerste Verletzungen"
+  },
+  {
+    "id": "go-unfall-gesellschaftsjagd-anteil",
+    "groesse": "Anteil der Schussunfälle auf Treib- und Gesellschaftsjagden",
+    "wert": 0.355,
+    "einheit": "Anteil",
+    "bezugsjahr": 1992,
+    "geltung": "Deutschland, 257 gesammelte Schussunfälle 1961–1992",
+    "quelle": "karger-1996-jagdunfaelle-deutschland",
+    "fundstelle": "S. 253",
+    "status": "belegt",
+    "anmerkung": "unsystematische Sammlung, keine Rate; Einzeljagd 25,5 %, zu Hause oder im Auto 12,8 %"
+  },
+  {
+    "id": "go-unfall-handhabung-anteil",
+    "groesse": "Anteil der Schussunfälle mit falscher Handhabung der Waffe",
+    "wert": 0.37,
+    "einheit": "Anteil",
+    "bezugsjahr": 1992,
+    "geltung": "Deutschland, 257 gesammelte Schussunfälle 1961–1992",
+    "quelle": "karger-1996-jagdunfaelle-deutschland",
+    "fundstelle": "S. 254, Tab. 1",
+    "status": "belegt",
+    "anmerkung": "unsystematische Sammlung, keine Rate; Mehrfachnennung"
+  },
+  {
+    "id": "go-unfall-opfer-uebersehen-anteil",
+    "groesse": "Anteil der Schussunfälle, bei denen das sichtbare Opfer nicht bemerkt wurde",
+    "wert": 0.241,
+    "einheit": "Anteil",
+    "bezugsjahr": 1992,
+    "geltung": "Deutschland, 257 gesammelte Schussunfälle 1961–1992",
+    "quelle": "karger-1996-jagdunfaelle-deutschland",
+    "fundstelle": "S. 254, Tab. 1",
+    "status": "belegt",
+    "anmerkung": "unsystematische Sammlung, keine Rate; Mehrfachnennung"
   }
 ]

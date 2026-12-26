@@ -3996,5 +3996,17 @@
     "fundstelle": "§ 2",
     "status": "belegt",
     "anmerkung": "16.10. bis 15.1.; Tag 15 liegt im Folgejahr. Nach dem vorhandenen Steckbrief, nicht neu am Text geprüft."
+  },
+  {
+    "id": "jv-unfall-wildschwein-nachsuche-anteil",
+    "groesse": "Anteil der Nachsuche an gemeldeten Verletzungen von Jägern durch Wildschweine",
+    "wert": 83,
+    "einheit": "%",
+    "bezugsjahr": 2026,
+    "geltung": "Deutschland, 101 Selbstmeldungen",
+    "quelle": "maier-2026-wildschwein-verletzungen-jaeger",
+    "fundstelle": "Tab. 5",
+    "status": "schaetzung",
+    "anmerkung": "Vorabdruck; Drückjagd 15 %; kein Risiko je Einsatz ableitbar"
   }
 ]

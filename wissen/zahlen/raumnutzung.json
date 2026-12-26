@@ -839,5 +839,93 @@
     "fundstelle": "Abstract, S. 1776",
     "status": "belegt",
     "anmerkung": "Tag 20 %, Dämmerung 9,8 %; Übertragung auf Thüringen ist Annahme"
+  },
+  {
+    "id": "rn-sw-sommertyp-feldsauen",
+    "groesse": "Anteil Feldsauen (ganz ins Feld umgezogen) im Sommer",
+    "wert": 0.45,
+    "einheit": "Anteil",
+    "bezugsjahr": 2006,
+    "geltung": "Südwest-Mecklenburg, 34 % Wald, 40 % Acker",
+    "quelle": "keuling-2009-wildschwein-feld-wald-sommer",
+    "fundstelle": "S. 147, Tab. 1",
+    "status": "belegt",
+    "anmerkung": "31 Sommerfälle von 22 Bachen; gleiches Projekt wie rn-sw-sommer-feld"
+  },
+  {
+    "id": "rn-sw-sommertyp-pendler",
+    "groesse": "Anteil Pendler zwischen Wald und Feld im Sommer",
+    "wert": 0.35,
+    "einheit": "Anteil",
+    "bezugsjahr": 2006,
+    "geltung": "Südwest-Mecklenburg, 34 % Wald, 40 % Acker",
+    "quelle": "keuling-2009-wildschwein-feld-wald-sommer",
+    "fundstelle": "S. 147, Tab. 1",
+    "status": "belegt",
+    "anmerkung": "31 Sommerfälle von 22 Bachen; gleiches Projekt wie rn-sw-sommer-feld"
+  },
+  {
+    "id": "rn-sw-sommertyp-waldsauen",
+    "groesse": "Anteil Waldsauen im Sommer",
+    "wert": 0.2,
+    "einheit": "Anteil",
+    "bezugsjahr": 2006,
+    "geltung": "Südwest-Mecklenburg, 34 % Wald, 40 % Acker",
+    "quelle": "keuling-2009-wildschwein-feld-wald-sommer",
+    "fundstelle": "S. 147, Tab. 1",
+    "status": "belegt",
+    "anmerkung": "31 Sommerfälle von 22 Bachen; gleiches Projekt wie rn-sw-sommer-feld; in waldreichen Gegenden vermutlich mehr"
+  },
+  {
+    "id": "rn-sw-feldumzug-beginn-median",
+    "groesse": "Erster Tag der Feldsauen im Feld, Median",
+    "wert": 146,
+    "einheit": "Tag im Jahr",
+    "bezugsjahr": 2006,
+    "geltung": "Südwest-Mecklenburg, 34 % Wald, 40 % Acker",
+    "quelle": "keuling-2009-wildschwein-feld-wald-sommer",
+    "fundstelle": "S. 147",
+    "status": "belegt",
+    "anmerkung": "26. Mai; frühestens 3. Mai"
+  },
+  {
+    "id": "rn-sw-feldumzug-ende-median",
+    "groesse": "Letzter Tag der Feldsauen im Feld, Median",
+    "wert": 217,
+    "einheit": "Tag im Jahr",
+    "bezugsjahr": 2006,
+    "geltung": "Südwest-Mecklenburg, 34 % Wald, 40 % Acker",
+    "quelle": "keuling-2009-wildschwein-feld-wald-sommer",
+    "fundstelle": "S. 147",
+    "status": "belegt",
+    "anmerkung": "5. August; spätestens 1. September, Rückkehr in den Mais bis 19. Oktober"
+  },
+  {
+    "id": "rn-sw-streifzug-dauer-schweden",
+    "groesse": "Dauer eines nächtlichen Streifzugs, Wildschwein",
+    "wert": 7.2,
+    "einheit": "h",
+    "bezugsjahr": 2003,
+    "geltung": "Mittelschweden, starke Fütterung",
+    "quelle": "lemel-2003-wildschwein-streifgebiet-aktivitaet",
+    "fundstelle": "Ergebnisse, Fig. 1",
+    "status": "belegt",
+    "anmerkung": "77 Streifzüge; am kürzesten April/Mai, am längsten Anfang November"
+  },
+  {
+    "id": "rn-sw-streifzug-strecke-schweden",
+    "groesse": "Strecke eines nächtlichen Streifzugs, Wildschwein",
+    "wert": 7.2,
+    "spanne": [
+      1,
+      16
+    ],
+    "einheit": "km",
+    "bezugsjahr": 2003,
+    "geltung": "Mittelschweden, starke Fütterung",
+    "quelle": "lemel-2003-wildschwein-streifgebiet-aktivitaet",
+    "fundstelle": "Ergebnisse, Fig. 1",
+    "status": "belegt",
+    "anmerkung": "85 Streifzüge, Peilung alle 20 min; Median 6,1"
   }
 ]

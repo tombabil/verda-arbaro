@@ -557,5 +557,56 @@
     "quelle": "reinhardt-2015-bfn-skript-413-monitoring-wolf-luchs-baer",
     "fundstelle": "S. 52",
     "status": "belegt"
+  },
+  {
+    "id": "wk-ste-cv-wapiti",
+    "groesse": "Variationskoeffizient Raum bis zum Ereignis (STE), 80 Kameras",
+    "wert": 0.13,
+    "einheit": "Anteil",
+    "bezugsjahr": 2016,
+    "geltung": "Idaho, offenes Gelände, Wapiti",
+    "quelle": "moeller-2018-ste-tte-kamerafallen",
+    "fundstelle": "S. 10",
+    "status": "belegt",
+    "anmerkung": "eigene Rechnung 225,6 / 1.718; Sichtweite 50 m"
+  },
+  {
+    "id": "wk-is-cv-wapiti",
+    "groesse": "Variationskoeffizient Momentaufnahme (IS), 80 Kameras",
+    "wert": 0.33,
+    "einheit": "Anteil",
+    "bezugsjahr": 2016,
+    "geltung": "Idaho, offenes Gelände, Wapiti",
+    "quelle": "moeller-2018-ste-tte-kamerafallen",
+    "fundstelle": "S. 10",
+    "status": "belegt",
+    "anmerkung": "eigene Rechnung 530 / 1.613"
+  },
+  {
+    "id": "wk-besetzung-mindestdurchgaenge",
+    "groesse": "Durchgänge für ein verlässliches Besetzungsmodell",
+    "wert": 5,
+    "einheit": "Durchgänge",
+    "bezugsjahr": 2002,
+    "geltung": "Simulation",
+    "quelle": "mackenzie-2002-besetzungsmodell",
+    "fundstelle": "Ergebnisse, S. 2251",
+    "status": "belegt",
+    "anmerkung": "bei Nachweiswahrscheinlichkeit ab 0,3 je Durchgang; bei 2 Durchgängen erst ab 0,5"
+  },
+  {
+    "id": "wk-ereignisabstand-ueblich",
+    "groesse": "Üblicher Mindestabstand zwischen zwei unabhängigen Kameraereignissen",
+    "spanne": [
+      10,
+      60
+    ],
+    "einheit": "min",
+    "bezugsjahr": 2014,
+    "geltung": "international",
+    "quelle": "meek-2014-berichtsstandards-kamerafallen",
+    "fundstelle": "Abschnitt „Definition of event“",
+    "status": "belegt",
+    "anmerkung": "Gewohnheit, nie gemessen"
   }
 ]

@@ -2,9 +2,9 @@
 titel: Verbiss nach Baumart – Beliebtheit, Reaktion auf Leittriebverbiss, „tragbare“ Verbissgrenzen und Entwachsen
 thema: wild-jagd
 status: umstritten
-stand: 2026-12-21
+stand: 2026-12-26
 geltung: Mitteleuropa (Belege überwiegend Schweiz, Österreich, Süddeutschland); Übertragung auf Thüringen mit Vorbehalt
-quellen: [bafu-2010-wald-wild-grundlagen, bafu-2010-vollzugshilfe-wald-wild, abegg-2021-lfi4-wildverbiss, angst-kupferschmid-2023-verbiss-buchenwald, ammer-2010-wald-wild-konflikt, schodterer-2013-wem-steiermark, schodterer-2010-wem-interpretation, kudernatsch-2015-verbiss-ausschlussversuch, mueller-2020-abwehr-wildverbiss, lwf-2022-merkblatt-40-wuchshilfen, elkateb-2009-wild-weide-bergmischwald, boedeker-2023-verbiss-abschuss-weisergatter, kupferschmid-2019-gipfeltriebverbiss-einfluss, kupferschmid-2013-tanne-naturverjuengung-lichtgradient]
+quellen: [bafu-2010-wald-wild-grundlagen, bafu-2010-vollzugshilfe-wald-wild, abegg-2021-lfi4-wildverbiss, angst-kupferschmid-2023-verbiss-buchenwald, ammer-2010-wald-wild-konflikt, schodterer-2013-wem-steiermark, schodterer-2010-wem-interpretation, kudernatsch-2015-verbiss-ausschlussversuch, mueller-2020-abwehr-wildverbiss, lwf-2022-merkblatt-40-wuchshilfen, elkateb-2009-wild-weide-bergmischwald, boedeker-2023-verbiss-abschuss-weisergatter, kupferschmid-2019-gipfeltriebverbiss-einfluss, kupferschmid-2013-tanne-naturverjuengung-lichtgradient, kupferschmid-2013-tanne-leittriebverbiss]
 ---
 
 # Verbiss nach Baumart: Beliebtheit, Toleranz, Grenzwerte, Entwachsen
@@ -43,6 +43,7 @@ Bergahorn wird stärker verbissen als Esche [ammer-2010-wald-wild-konflikt, S. 5
 - **Artunterschiede:** Ahorn, Esche und Fichte richten rasch einen neuen Gipfeltrieb auf; Buche, Linde, Hainbuche, Ulme und Tanne neigen zu waagrechtem Wuchs, im Schatten wachsen Tanne und Buche jahrelang in die Breite [bafu-2010-wald-wild-grundlagen, S. 24]. Sympodial wachsende Laubbäume kompensieren eher als monopodiale, Nadelbäume außer Lärche kaum [ammer-2010-wald-wild-konflikt, S. 53–54].
 - **Tannen-Naturverjüngung entlang von Lichtgradienten** (drei Schweizer Orte mit Sturmlücken, 373 verbissene Tannen) [kupferschmid-2013-tanne-naturverjuengung-lichtgradient, S. 400–401]: zuerst nur eine neue Endknospe 158, direkt neuer Trieb 154, Ersatz aus schlafenden Knospen 27, Aufrichten eines Seitentriebs nur 4. Sichere Verzögerung um 1–3 Jahre bei 4,4 % (Bestand 5,1, Übergang 7,4, Lücke 1,3 %), bei 21,3 % nicht bestimmbar. Für einen direkt neuen Trieb braucht die Tanne etwa 20–50 cm Höhe (S. 401).
 - **Messwerte aus Buchenwäldern der Nordostschweiz** [angst-kupferschmid-2023-verbiss-buchenwald, Tab. 3, Abschnitt 3.4]: Nach Winterverbiss hatten bis Ende der folgenden Vegetationszeit noch keinen neuen Leittrieb (leicht/stark verbissen): Tanne 29/40 %, Buche 36/21 %, Bergahorn 23/16 %, Esche 0/18 %, Kirsche 0/28 %. Nach leichtem Verbiss in der Vegetationszeit trieben im selben Jahr nur 10 % der Buchen, aber mindestens 40 % der Bergahorne, 50 % der Kirschen und 67 % der Eschen neu aus.
+- **Schnittversuch an kräftigen Baumschultannen** (80 Stück, 9 Jahre, 75–110 cm): Nach einmaligem Verlust des Leittriebs starb keine. Wüchsige Tannen richteten einen Seitentrieb auf und holten den Rückstand auf, schwachwüchsige trieben im ersten Jahr gar nicht neu und fielen weiter zurück. Nach Schnitt im Mai war die Höhe im zweiten Jahr ausgeglichen, nach Schnitt im Oktober waren die Bäume am kleinsten. Volles Licht oder 30 % Licht machte für die Reaktion keinen Unterschied [kupferschmid-2013-tanne-leittriebverbiss, S. 50–55]. Der scheinbare Widerspruch zwischen den vorigen Befunden kann also an der Wüchsigkeit der Tannen liegen (eigene Folgerung). Er gilt für einmaligen, nicht für wiederholten Verbiss.
 
 ### Sommer- gegen Winterverbiss, einmal gegen mehrmals
 
