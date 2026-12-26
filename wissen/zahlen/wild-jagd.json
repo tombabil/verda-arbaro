@@ -4566,5 +4566,71 @@
     "fundstelle": "Tab. 6",
     "status": "belegt",
     "anmerkung": "n = 16; Pfälzerwald 6,50"
+  },
+  {
+    "id": "wi-flucht-rot-daenemark-anteil",
+    "groesse": "Anteil der Drückjagden, nach denen Alttiere ihr Streifgebiet verließen",
+    "wert": 53,
+    "einheit": "%",
+    "bezugsjahr": 2009,
+    "geltung": "Dänemark, 5 Tiere, 21 Ereignisse",
+    "quelle": "sunde-2009-rotwild-drueckjagd-gps",
+    "fundstelle": "S. 457",
+    "status": "belegt",
+    "anmerkung": "meist erst in der Nacht nach der Jagd"
+  },
+  {
+    "id": "wi-flucht-rot-daenemark-distanz",
+    "groesse": "Entfernung der Alttiere, die nach einer Drückjagd ihr Streifgebiet verließen",
+    "wert": 4,
+    "einheit": "km",
+    "bezugsjahr": 2009,
+    "geltung": "Dänemark, 5 Tiere",
+    "quelle": "sunde-2009-rotwild-drueckjagd-gps",
+    "fundstelle": "S. 457",
+    "status": "belegt",
+    "anmerkung": "höchstens 17 km"
+  },
+  {
+    "id": "wi-flucht-rot-daenemark-dauer",
+    "groesse": "Abwesenheit der Alttiere nach Verlassen des Streifgebiets",
+    "wert": 4.7,
+    "einheit": "Tage",
+    "bezugsjahr": 2009,
+    "geltung": "Dänemark, 5 Tiere",
+    "quelle": "sunde-2009-rotwild-drueckjagd-gps",
+    "fundstelle": "S. 457",
+    "status": "belegt",
+    "anmerkung": "höchstens 9,5; Zusammenfassung nennt sechs Tage"
+  },
+  {
+    "id": "wi-flucht-schwarzwild-schonen-distanz",
+    "groesse": "Entfernung der Bachen, die nach einer Drückjagd ihr Streifgebiet verließen",
+    "spanne": [
+      2,
+      20
+    ],
+    "einheit": "km",
+    "bezugsjahr": 2013,
+    "geltung": "Schonen, Schweden, sechs Fälle",
+    "quelle": "thurfjell-2013-jagd-verhalten-wildschwein",
+    "fundstelle": "S. 90",
+    "status": "belegt",
+    "anmerkung": "Hunde von 20–40 kg"
+  },
+  {
+    "id": "wi-flucht-schwarzwild-schonen-dauer",
+    "groesse": "Abwesenheit der Bachen nach Verlassen des Streifgebiets",
+    "spanne": [
+      6,
+      29
+    ],
+    "einheit": "Tage",
+    "bezugsjahr": 2013,
+    "geltung": "Schonen, Schweden, sechs Fälle",
+    "quelle": "thurfjell-2013-jagd-verhalten-wildschwein",
+    "fundstelle": "S. 90",
+    "status": "belegt",
+    "anmerkung": "Hunde von 20–40 kg"
   }
 ]

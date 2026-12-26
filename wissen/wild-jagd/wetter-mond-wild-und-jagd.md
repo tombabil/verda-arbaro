@@ -4,7 +4,7 @@ thema: wild-jagd
 status: umstritten
 stand: 2026-12-26
 geltung: Mitteleuropa (Bayern, Baden-Württemberg, Tschechien, Niederlande, Österreich, Slowenien, Italien, Südfrankreich, Nordwestspanien, Serbien), Westnorwegen; Übertragung nach Thüringen nicht geprüft
-quellen: [baur-2021-wetter-rehwildstrecke-bayern, johann-2020-aktivitaet-wildschwein, gueldenpfennig-2025-hitze-wildschwein-aktivitaet, mortlock-2024-schlaf-wildschwein-wetter, gordigiani-2021-mondlicht-wildschwein, vajas-2020-diss-jagderfolg-wildschwein, rivrud-2014-wetter-mond-rotwildstrecke, steiner-2021-rehwildunfaelle-mondphase, cerri-2022-mond-bewoelkung-rehwildunfaelle, jevremovic-2026-wildunfaelle-wetterextreme, de-lange-2026-damwild-tagesaktivitaet, piening-2014-kirrjagd-ljv-bayern, sachsenhauser-2014-kirrjagd-bauernverband, hofmeester-2019-erfassung-kamerafallen, bocci-2013-rothirsch-roehren, deboer-2004-fluchtdistanz-reh-damwild, brivio-2017-aktivitaet-wildschwein-faktoren, colino-rabanal-2018-mond-huftier-verkehrsunfaelle]
+quellen: [baur-2021-wetter-rehwildstrecke-bayern, johann-2020-aktivitaet-wildschwein, gueldenpfennig-2025-hitze-wildschwein-aktivitaet, mortlock-2024-schlaf-wildschwein-wetter, gordigiani-2021-mondlicht-wildschwein, vajas-2020-diss-jagderfolg-wildschwein, rivrud-2014-wetter-mond-rotwildstrecke, steiner-2021-rehwildunfaelle-mondphase, cerri-2022-mond-bewoelkung-rehwildunfaelle, jevremovic-2026-wildunfaelle-wetterextreme, de-lange-2026-damwild-tagesaktivitaet, piening-2014-kirrjagd-ljv-bayern, sachsenhauser-2014-kirrjagd-bauernverband, hofmeester-2019-erfassung-kamerafallen, bocci-2013-rothirsch-roehren, deboer-2004-fluchtdistanz-reh-damwild, brivio-2017-aktivitaet-wildschwein-faktoren, colino-rabanal-2018-mond-huftier-verkehrsunfaelle, steiner-2014-wildunfaelle-zeitmuster-review]
 ---
 
 # Wetter und Mond: Wild und Jagd
@@ -53,6 +53,7 @@ Kennzeichnung: Studienwerte mit Fundstelle; **Jägerwissen** = Praxisaussage ohn
 ### Wildunfälle
 
 - **Rehwild, Burgenland:** 52,4 % nachts, 25,4 % am Tag, 22,3 % in der Dämmerung; Gipfel im November (11,0 %), Tiefpunkt im Februar (5,9 %); Freitag 16,2 %; am häufigsten um Vollmond (ohne Prozentangabe) [steiner-2021-rehwildunfaelle-mondphase, Tab. 2, Abb. 4].
+- **Übersicht bis 2013:** Zum Mond gab es nur zwei Arbeiten, beide mit mehr Unfällen bei Vollmond (Elche an der Bahn in Norwegen, Weißwedelhirsche in der Setzzeit), für das Reh keine [steiner-2014-wildunfaelle-zeitmuster-review, S. 173–177]. Eine Spannweite für den Mondfaktor lässt sich daraus nicht ableiten.
 - **Rehwild, Slowenien (49.259 Fälle, Vorabfassung):** Gipfel bei Vollmond und mittlerer bis hoher Bewölkung; der Jahresgang wirkt weit stärker [cerri-2022-mond-bewoelkung-rehwildunfaelle, Ergebnisse].
 - **Nachtunfälle, Kastilien und León 2003–2007:** bei Vollmond gegenüber Neumond Reh +71,3 %, Wildschwein +28,8 %, Rotwild ohne gesicherten Unterschied; Monat und Jahr erklären weit mehr [colino-rabanal-2018-mond-huftier-verkehrsunfaelle, S. 685]. Bewölkung wurde nicht berücksichtigt.
 - **Alle Arten, Serbien:** mäßiger Regen 0,82-fache, starker 0,76-fache Unfallrate; Schneetage 0,78; ab dem siebten Trockentag 0,90; am Tag eines Temperatursturzes 1,15 [jevremovic-2026-wildunfaelle-wetterextreme, Abschn. 3.3–3.4].

@@ -500,5 +500,46 @@
     "fundstelle": "S. 26–27, eigene Rechnung",
     "status": "schaetzung",
     "anmerkung": "21 bzw. 26 Sauen"
+  },
+  {
+    "id": "bjs-chateauvillain-sauen-je-treiben",
+    "groesse": "Sauen je Treiben",
+    "wert": 6.67,
+    "einheit": "Stück/Treiben",
+    "bezugsjahr": 2013,
+    "geltung": "Châteauvillain, Nordostfrankreich, 361 Treiben 2009–2013",
+    "quelle": "vajas-2020-jagdaufwand-wildschwein",
+    "fundstelle": "S. 4",
+    "status": "belegt",
+    "anmerkung": "im Mittel 47 Schützen, 14 Hunde"
+  },
+  {
+    "id": "bjs-chateauvillain-schuetzen-26-auf-57",
+    "groesse": "Mehrstrecke bei 57 statt 26 Schützen je Treiben",
+    "spanne": [
+      125,
+      200
+    ],
+    "einheit": "%",
+    "bezugsjahr": 2013,
+    "geltung": "Châteauvillain, Nordostfrankreich",
+    "quelle": "vajas-2020-jagdaufwand-wildschwein",
+    "fundstelle": "S. 5",
+    "status": "belegt",
+    "anmerkung": "keine Sättigung erkennbar"
+  },
+  {
+    "id": "bjs-chateauvillain-februar",
+    "groesse": "Veränderung der Strecke je Treiben im Februar gegenüber den drei Monaten davor",
+    "spanne": [
+      -40,
+      -28
+    ],
+    "einheit": "%",
+    "bezugsjahr": 2013,
+    "geltung": "Châteauvillain, Nordostfrankreich",
+    "quelle": "vajas-2020-jagdaufwand-wildschwein",
+    "fundstelle": "S. 5",
+    "status": "belegt"
   }
 ]

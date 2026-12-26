@@ -1071,5 +1071,29 @@
   "fundstelle": "S. 10–11",
   "status": "belegt",
   "anmerkung": "Standardabweichung 251 ha"
+ },
+ {
+  "id": "rn-schwarzwild-abwanderung-keiler-schweden",
+  "groesse": "Abwanderung junger Keiler vom Geburtsort, Endwert der Kurve",
+  "wert": 16.6,
+  "einheit": "km",
+  "bezugsjahr": 2000,
+  "geltung": "Schweden, wachsender Bestand",
+  "quelle": "truve-2003-wildschwein-abwanderung",
+  "fundstelle": "S. 51, S. 55",
+  "status": "belegt",
+  "anmerkung": "10. bis 16. Lebensmonat; 55 % kamen über 10 km"
+ },
+ {
+  "id": "rn-schwarzwild-abwanderung-bache-schweden",
+  "groesse": "Abwanderung junger Bachen vom Geburtsort, Endwert der Kurve",
+  "wert": 4.5,
+  "einheit": "km",
+  "bezugsjahr": 2000,
+  "geltung": "Schweden, wachsender Bestand",
+  "quelle": "truve-2003-wildschwein-abwanderung",
+  "fundstelle": "S. 51, S. 55",
+  "status": "belegt",
+  "anmerkung": "7. bis 11. Lebensmonat; 11 % kamen über 10 km"
  }
 ]

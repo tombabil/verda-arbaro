@@ -7146,5 +7146,176 @@
     "fundstelle": "Tab. 1, S. 5",
     "status": "belegt",
     "anmerkung": "Standardfehler 4,6"
+  },
+  {
+    "id": "vb-sc-esche-verfaerbung-laenge",
+    "groesse": "Länge der Holzverfärbung im Stamm nach Schäle, Esche",
+    "wert": 822,
+    "einheit": "cm",
+    "bezugsjahr": 1998,
+    "geltung": "Litauen, 101 Eschen, Wunden 5–18 Jahre alt",
+    "quelle": "vasiliauskas-stenlid-1998-esche-schaelwunden",
+    "fundstelle": "S. 385–386",
+    "status": "belegt",
+    "anmerkung": "± 156 cm; unabhängig vom Wundalter; Verfärbung, nicht nur Fäule"
+  },
+  {
+    "id": "vb-sc-eiche-faeule-laenge",
+    "groesse": "Fäulelänge im Stamm nach Schäle, Stieleiche",
+    "wert": 127.1,
+    "einheit": "cm",
+    "bezugsjahr": 1998,
+    "geltung": "Litauen, 118 Eichen, Wunden 8–25 Jahre alt",
+    "quelle": "vasiliauskas-1998-eiche-schaelwunden",
+    "fundstelle": "S. 438–439",
+    "status": "belegt",
+    "anmerkung": "± 90,5 cm; Wunde im Mittel 114,8 cm lang"
+  },
+  {
+    "id": "vb-sc-sitkafichte-wertverlust-gemessen",
+    "groesse": "Wertverlust durch Schäle, bezogen auf den Bestandswert, Sitkafichte",
+    "spanne": [
+      2.6,
+      3.2
+    ],
+    "einheit": "%",
+    "bezugsjahr": 1999,
+    "geltung": "Schottland, 28–39 Jahre, 20–24 % geschälte Stämme",
+    "quelle": "welch-scott-2008-timber-degrade-sitka",
+    "fundstelle": "S. 493",
+    "status": "belegt",
+    "anmerkung": "Preise von 1999; Untergrenze für Fichte"
+  },
+  {
+    "id": "vb-sm-schaelschutz-wirkung-grueneinband",
+    "groesse": "Minderung der Schäle durch Grüneinband",
+    "wert": 89.2,
+    "einheit": "%",
+    "bezugsjahr": 1987,
+    "geltung": "Rheinland-Pfalz und Nordrhein-Westfalen, Fichte 13–17 Jahre",
+    "quelle": "ueckermann-1988-schaelschutz-jungfichte",
+    "fundstelle": "S. 42, Tab. 9",
+    "status": "belegt",
+    "anmerkung": "n = 4"
+  },
+  {
+    "id": "vb-sm-schaelschutz-wirkung-hobeln",
+    "groesse": "Minderung der Schäle durch Rindenhobeln (Gerstner)",
+    "wert": 71.6,
+    "einheit": "%",
+    "bezugsjahr": 1987,
+    "geltung": "Rheinland-Pfalz und Nordrhein-Westfalen, Fichte 13–17 Jahre",
+    "quelle": "ueckermann-1988-schaelschutz-jungfichte",
+    "fundstelle": "S. 42, Tab. 9",
+    "status": "belegt",
+    "anmerkung": "n = 3"
+  },
+  {
+    "id": "vb-sm-schaelschutz-wirkung-kratzen",
+    "groesse": "Minderung der Schäle durch Rindenkratzen",
+    "spanne": [
+      62.1,
+      71.5
+    ],
+    "einheit": "%",
+    "bezugsjahr": 1987,
+    "geltung": "Rheinland-Pfalz und Nordrhein-Westfalen, Fichte 13–17 Jahre",
+    "quelle": "ueckermann-1988-schaelschutz-jungfichte",
+    "fundstelle": "S. 42, Tab. 9",
+    "status": "belegt",
+    "anmerkung": "Schmidtheimer Striegel (n = 2) und Schwarzwälder Kratzer (n = 4)"
+  },
+  {
+    "id": "vb-sm-schaelschutz-wirkung-chemisch-ss65",
+    "groesse": "Minderung der Schäle durch das chemische Mittel SS 65",
+    "wert": 37.9,
+    "einheit": "%",
+    "bezugsjahr": 1987,
+    "geltung": "Rheinland-Pfalz und Nordrhein-Westfalen, Fichte 13–17 Jahre",
+    "quelle": "ueckermann-1988-schaelschutz-jungfichte",
+    "fundstelle": "S. 42, Tab. 9",
+    "status": "belegt",
+    "anmerkung": "n = 3"
+  },
+  {
+    "id": "vb-sm-schaelschutz-wirkung-langzeit",
+    "groesse": "Minderung der Schäle durch Schälschutz an älterer Fichte",
+    "spanne": [
+      71,
+      100
+    ],
+    "einheit": "%",
+    "bezugsjahr": 1970,
+    "geltung": "Sobernheim, Rheinland-Pfalz, bis 17 Jahre Laufzeit",
+    "quelle": "ueckermann-1971-schaelschutz-gauchsberg",
+    "fundstelle": "S. 244, Tab. 1, eigene Rechnung",
+    "status": "schaetzung",
+    "anmerkung": "acht Verfahren und Varianten ohne Wiederholung"
+  },
+  {
+    "id": "vb-sc-fichte-schaele-alter-11-15",
+    "groesse": "Im Mittel geschälte Stämme, Fichte 11–15 Jahre",
+    "wert": 10.7,
+    "einheit": "%",
+    "bezugsjahr": 1987,
+    "geltung": "Versuchsflächen Rheinland-Pfalz und Nordrhein-Westfalen",
+    "quelle": "ueckermann-1988-schaelschutz-jungfichte",
+    "fundstelle": "S. 44, Tab. 10",
+    "status": "belegt",
+    "anmerkung": "Höchstwert 52 %; 17 Beobachtungen"
+  },
+  {
+    "id": "vb-sc-fichte-schaele-alter-16-25",
+    "groesse": "Im Mittel geschälte Stämme, Fichte 16–25 Jahre",
+    "spanne": [
+      4.1,
+      4.3
+    ],
+    "einheit": "%",
+    "bezugsjahr": 1987,
+    "geltung": "Versuchsflächen Rheinland-Pfalz und Nordrhein-Westfalen",
+    "quelle": "ueckermann-1988-schaelschutz-jungfichte",
+    "fundstelle": "S. 44, Tab. 10",
+    "status": "belegt",
+    "anmerkung": "65 Beobachtungen"
+  },
+  {
+    "id": "vb-sc-fichte-schaele-alter-26-35",
+    "groesse": "Im Mittel geschälte Stämme, Fichte 26–35 Jahre",
+    "spanne": [
+      1.0,
+      1.4
+    ],
+    "einheit": "%",
+    "bezugsjahr": 1987,
+    "geltung": "Versuchsflächen Rheinland-Pfalz und Nordrhein-Westfalen",
+    "quelle": "ueckermann-1988-schaelschutz-jungfichte",
+    "fundstelle": "S. 44, Tab. 10",
+    "status": "belegt",
+    "anmerkung": "94 Beobachtungen"
+  },
+  {
+    "id": "vv-elchfuetterung-kiefer-leittrieb",
+    "groesse": "Verbissene Kiefern-Leittriebe um langjährige Elchfütterungen, bis 1.000 m",
+    "wert": 60,
+    "einheit": "%",
+    "bezugsjahr": 2008,
+    "geltung": "Stor-Elvdal, Norwegen",
+    "quelle": "van-beest-2010-elchfuetterung-verbiss-langzeit",
+    "fundstelle": "S. 1905",
+    "status": "belegt",
+    "anmerkung": "keine Abnahme mit der Entfernung"
+  },
+  {
+    "id": "vv-elchfuetterung-fichte-leittrieb-50m",
+    "groesse": "Verbissene Fichten-Leittriebe 50 m von langjährigen Elchfütterungen",
+    "wert": 50,
+    "einheit": "%",
+    "bezugsjahr": 2008,
+    "geltung": "Stor-Elvdal, Norwegen",
+    "quelle": "van-beest-2010-elchfuetterung-verbiss-langzeit",
+    "fundstelle": "S. 1905",
+    "status": "belegt",
+    "anmerkung": "bei 1.000 m 0 %"
   }
 ]
