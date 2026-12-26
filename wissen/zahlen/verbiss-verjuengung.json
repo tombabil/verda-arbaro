@@ -7317,5 +7317,39 @@
     "fundstelle": "S. 1905",
     "status": "belegt",
     "anmerkung": "bei 1.000 m 0 %"
-  }
+  },
+ {
+  "id": "vb-lf-moser-vegetationshoehe-varianz",
+  "groesse": "Anteil der Schwankung der Verbissspuren, den Vegetation über 40 cm erklärt",
+  "wert": 20.9,
+  "einheit": "%",
+  "bezugsjahr": 2002,
+  "geltung": "zwei Buchenwaldgebiete, Nordschweiz, Lücken 4–20 ha",
+  "quelle": "moser-2008-reh-windwurfluecken-aesung",
+  "fundstelle": "Tab. 1",
+  "status": "belegt",
+  "anmerkung": "Flächentyp (geräumt, belassen, Wald) daneben nicht gesichert, p = 0,096"
+ },
+ {
+  "id": "vb-sc-speidel-verlust-45-entnahme",
+  "groesse": "Verlust am Reinerlös, 45 % geschält mit 25 Jahren, geschälte bevorzugt entnommen",
+  "wert": 7,
+  "einheit": "%",
+  "bezugsjahr": 1980,
+  "geltung": "Modell Fichte, Umtrieb 100 Jahre, Preise der 1970er Jahre",
+  "quelle": "speidel-1980-wildschaeden-beurteilung",
+  "fundstelle": "S. 79–80, Tab. 2",
+  "status": "schaetzung"
+ },
+ {
+  "id": "vb-sc-speidel-verlust-45-ohne-entnahme",
+  "groesse": "Verlust am Reinerlös, 45 % geschält mit 25 Jahren, ohne bevorzugte Entnahme",
+  "wert": 16,
+  "einheit": "%",
+  "bezugsjahr": 1980,
+  "geltung": "Modell Fichte, Umtrieb 100 Jahre, Preise der 1970er Jahre",
+  "quelle": "speidel-1980-wildschaeden-beurteilung",
+  "fundstelle": "S. 79–80, Tab. 2",
+  "status": "schaetzung"
+ }
 ]

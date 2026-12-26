@@ -402,5 +402,38 @@
     "fundstelle": "S. 26",
     "status": "belegt",
     "anmerkung": "25 auf 84 Zellen"
+  },
+  {
+    "id": "wd-reh-wachstumsrate-trois-fontaines-gering",
+    "groesse": "Jährliche Wachstumsrate des Rehbestands",
+    "wert": 1.21,
+    "einheit": "Faktor je Jahr",
+    "bezugsjahr": 2009,
+    "geltung": "Trois Fontaines, geringe Dichte",
+    "quelle": "nilsen-2009-reh-demografie-vergleich",
+    "fundstelle": "Tab. 2",
+    "status": "belegt"
+  },
+  {
+    "id": "wd-reh-wachstumsrate-trois-fontaines-hoch",
+    "groesse": "Jährliche Wachstumsrate des Rehbestands",
+    "wert": 1.03,
+    "einheit": "Faktor je Jahr",
+    "bezugsjahr": 2009,
+    "geltung": "Trois Fontaines, hohe Dichte",
+    "quelle": "nilsen-2009-reh-demografie-vergleich",
+    "fundstelle": "Tab. 2",
+    "status": "belegt"
+  },
+  {
+    "id": "wd-reh-wachstumsrate-suedostnorwegen",
+    "groesse": "Jährliche Wachstumsrate des Rehbestands",
+    "wert": 0.84,
+    "einheit": "Faktor je Jahr",
+    "bezugsjahr": 2009,
+    "geltung": "Akershus/Østfold, mit Luchs und Jagd",
+    "quelle": "nilsen-2009-reh-demografie-vergleich",
+    "fundstelle": "Tab. 2",
+    "status": "belegt"
   }
 ]

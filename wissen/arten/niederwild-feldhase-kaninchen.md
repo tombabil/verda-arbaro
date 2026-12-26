@@ -2,9 +2,9 @@
 titel: Feldhase und Wildkaninchen in Thüringen – Status, Recht, Biologie, Strecken, Bedeutung für den Wald
 thema: arten
 status: belegt
-stand: 2026-12-21
+stand: 2026-12-26
 geltung: Thüringen (Rote Liste, Recht, Strecken); Deutschland (Biologie, Besatzmonitoring, Bundesstrecken)
-quellen: [tlubn-2021-rote-listen-thueringen, bjagdg-2026, jagdzeitv-2018, thuerjzvo-2019, thjg-2025, djv-2025-wild-bericht-2023, djv-2026-jahresstrecken-niederwild-federwild, djv-2026-jahresstrecken-raubwild-feldhase, djv-2026-jahresstrecken-laender, tlt-2022-drs-7-6034-feldhase-waschbaer, tlt-2025-drs-8-550-feldhase-rebhuhn, noesel-1996-feldhase-thueringer-becken, sliwinski-2019-feldhase-habitat-niedersachsen, voigt-2020-junghasen-ueberleben, cukor-2024-junghasen-praedation, bocklisch-2009-hasenerkrankungen-thueringen, nowak-2026-todesursachen-wildsaeuger-sueddeutschland, fischer-2025-myxomatose-feldhase, meister-2025-myxomatose-nrw-umfrage, asin-2024-rhdv2-uebersicht, santoro-2023-rhd-wildkaninchen-spanien]
+quellen: [tlubn-2021-rote-listen-thueringen, bjagdg-2026, jagdzeitv-2018, thuerjzvo-2019, thjg-2025, djv-2025-wild-bericht-2023, djv-2026-jahresstrecken-niederwild-federwild, djv-2026-jahresstrecken-raubwild-feldhase, djv-2026-jahresstrecken-laender, tlt-2022-drs-7-6034-feldhase-waschbaer, tlt-2025-drs-8-550-feldhase-rebhuhn, noesel-1996-feldhase-thueringer-becken, sliwinski-2019-feldhase-habitat-niedersachsen, voigt-2020-junghasen-ueberleben, cukor-2024-junghasen-praedation, bocklisch-2009-hasenerkrankungen-thueringen, nowak-2026-todesursachen-wildsaeuger-sueddeutschland, fischer-2025-myxomatose-feldhase, meister-2025-myxomatose-nrw-umfrage, asin-2024-rhdv2-uebersicht, santoro-2023-rhd-wildkaninchen-spanien, santilli-2025-waermebild-scheinwerfer-feldhase]
 ---
 
 # Feldhase und Wildkaninchen in Thüringen
@@ -60,6 +60,7 @@ Junghasen reagieren in den ersten Lebenswochen empfindlich auf Nässe und Kälte
 | 2024 | 9,85 | 13,53 | +37 % |
 
   Für 2023 widerspricht der Thüringer Wert (+28 %) der negativen Nettozuwachsrate der Großlandschaft; der Großlandschaftswert ist für Thüringen allein also nicht maßgeblich (bis 21.12.2026 wurde Thüringen hier nur über die Großlandschaft beschrieben).
+- **Gerät der Zählung (Ergänzung 26.12.2026):** Mit Wärmebild sieht man auf derselben Strecke mehr Hasen als mit dem Scheinwerfer, in Mittelitalien 60 % mehr [santilli-2025-waermebild-scheinwerfer-feldhase, S. 4]. Reihen mit verschiedenen Geräten dürfen deshalb nicht vermischt werden; siehe `../wild-jagd/bestandsschaetzung-verfahren.md`.
 - Zum Vergleich 1994 im Thüringer Becken (sechs Gebiete): Frühjahr im Mittel 21,0 Hasen je 100 ha (9,9–29,2), Herbst 11,5, Frühjahr 1995 13,4; Junghasenanteil an der Strecke 28 %. Im Kreis Apolda fiel das Verhältnis von Hasen- zu Fuchsstrecke von 15 : 1 (1970er Jahre) auf 1 : 1 (1992–1994) [noesel-1996-feldhase-thueringer-becken, S. 238, 241, Tab. 1].
 
 ### Deutschland

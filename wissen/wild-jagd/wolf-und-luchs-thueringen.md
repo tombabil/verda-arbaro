@@ -2,9 +2,9 @@
 titel: Wolf und Luchs in Thüringen – Vorkommen, Rechtslage, Wirkung auf Schalenwild
 thema: wild-jagd
 status: umstritten
-stand: 2026-12-23
+stand: 2026-12-26
 geltung: Thüringen, Deutschland
-quellen: [dbbw-2026-wolfsterritorien, tlt-2024-drs-7-9668-luchs, uni-goettingen-2026-schalenwildmonitoring-thueringer-wald, kupferschmid-2016-wolf-waldverjuengung, bjagdg-2026, thuerjzvo-2019, dbbw-2026-monitoring-2025-26, kupferschmid-bollmann-2016-szf-wolf, bundestag-2026-drs-21-8879, tlt-2026-drs-8-4025-wolf, tmuenf-2025-managementplan-wolf, dula-2026-luchs-nahrung-westkarpaten, jedrzejewski-1993-luchs-huftiere-bialowieza]
+quellen: [dbbw-2026-wolfsterritorien, tlt-2024-drs-7-9668-luchs, uni-goettingen-2026-schalenwildmonitoring-thueringer-wald, kupferschmid-2016-wolf-waldverjuengung, bjagdg-2026, thuerjzvo-2019, dbbw-2026-monitoring-2025-26, kupferschmid-bollmann-2016-szf-wolf, bundestag-2026-drs-21-8879, tlt-2026-drs-8-4025-wolf, tmuenf-2025-managementplan-wolf, dula-2026-luchs-nahrung-westkarpaten, jedrzejewski-1993-luchs-huftiere-bialowieza, nilsen-2009-luchs-funktionelle-reaktion, nilsen-2009-reh-demografie-vergleich]
 ---
 
 # Wolf und Luchs in Thüringen
@@ -45,6 +45,7 @@ Thüringen hatte im Monitoringjahr 2024/25 sieben bestätigte Wolfsterritorien, 
 Eine deutsche Langzeitstudie zur Nahrung von Wölfen (über 11.000 Losungsproben) ist nur gegen Bezahlung zugänglich und wurde deshalb nicht ausgewertet (siehe Literaturwunsch). Frei lesbare Senckenberg-Werte aus Sachsen stehen in `wolf-schalenwild-und-wald.md`.
 
 - *Beute des Luchses:* In den Westkarpaten waren 65 % der Beutereste Rehe und 28 % Rotwild; in einem Teilgebiet überwog Rotwild [dula-2026-luchs-nahrung-westkarpaten, Ergebnisse]. In Białowieża gingen 37 % der gefundenen, nicht erlegten Rehkadaver auf den Luchs und 25 % auf den Wolf zurück [jedrzejewski-1993-luchs-huftiere-bialowieza, Zusammenfassung]. Das sind Anteile an Funden, keine Wirkung auf den Bestand.
+- *Risse des Luchses und Rehdichte (Ergänzung 26.12.2026):* In Südostnorwegen riss ein einzelner Luchs rund 10, eine Luchsin mit Jungen rund 19 Rehe in 100 Tagen, und zwar schon ab weniger als einem Reh je km² fast mit voller Rate [nilsen-2009-luchs-funktionelle-reaktion, Tab. 3]. Bei Thüringer Rehdichten hinge die Zahl der Risse also kaum an der Dichte, sondern an der Zahl der Luchse (eigene Folgerung). In denselben norwegischen Wäldern mit sehr wenig Rehen, Luchs und Jagd schrumpfte der Rehbestand um 16 bis 17 % im Jahr [nilsen-2009-reh-demografie-vergleich, Tab. 2]; auf dichte Rehbestände lässt sich das nicht übertragen.
 
 ## Bedeutung für Waldbesitzer
 

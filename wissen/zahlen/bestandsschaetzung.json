@@ -1359,5 +1359,41 @@
     "fundstelle": "S. 355–356",
     "status": "belegt",
     "anmerkung": "Bestand nur über die Strecke geschätzt; dritte Region ohne gesicherten Unterschied"
+  },
+  {
+    "id": "bs-waermebild-mehr-feldhase-italien",
+    "groesse": "Mehr gezählte Feldhasen mit Wärmebild als mit Scheinwerfer",
+    "wert": 60.2,
+    "einheit": "%",
+    "bezugsjahr": 2023,
+    "geltung": "Toskana und Umbrien, 20 Gebiete, Winter 2022/23",
+    "quelle": "santilli-2025-waermebild-scheinwerfer-feldhase",
+    "fundstelle": "S. 4",
+    "status": "belegt",
+    "anmerkung": "431 gegen 269 Hasen auf 136,4 km; die Zusammenfassung nennt 37 %"
+  },
+  {
+    "id": "bs-feldhase-streifenbreite-waermebild",
+    "groesse": "Wirksame Streifenbreite, Feldhase, Wärmebild",
+    "wert": 149,
+    "einheit": "m",
+    "bezugsjahr": 2023,
+    "geltung": "Toskana und Umbrien, 20 Gebiete, Winter 2022/23",
+    "quelle": "santilli-2025-waermebild-scheinwerfer-feldhase",
+    "fundstelle": "S. 4",
+    "status": "belegt",
+    "anmerkung": "Scheinwerfer 107,5 m"
+  },
+  {
+    "id": "bs-rot-fruehjahrszaehlung-korrelation-stryn",
+    "groesse": "Zusammenhang Frühjahrszählung mit Rotwildbestand",
+    "wert": 0.564,
+    "einheit": "Korrelation r",
+    "bezugsjahr": 2001,
+    "geltung": "Stryn, Westnorwegen, fünf Jahre",
+    "quelle": "mysterud-2007-rotwild-zensusdaten-norwegen",
+    "fundstelle": "Ergebnisse",
+    "status": "belegt",
+    "anmerkung": "P = 0,322, nicht gesichert"
   }
 ]

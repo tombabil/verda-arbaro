@@ -2,9 +2,9 @@
 titel: Äsungsangebot, Lebensraumkapazität und Verbissdruck – Verdünnung, Winteräsung je Waldzustand, Schnee und Störung
 thema: wild-jagd
 status: schaetzung
-stand: 2026-12-21
+stand: 2026-12-26
 geltung: Mitteleuropa (Lebensraumbewertung Brandenburg und Erzgebirge; Verbissstudien Schwarzwald, europäische Höhengradienten); Vergleich Schweden (Elch/Kiefer); keine Thüringer Messung gefunden
-quellen: [hunger-herzog-2019-rotwild-erzgebirge, ahrens-1998-lebensraumbewertung, franklin-2026-elch-kiefer-verbiss, schwegmann-2023-rehverbiss-schwarzwald, bernard-2024-verbiss-hoehenlage, boedeker-2023-verbiss-abschuss-weisergatter, petrak-2019-verhuetung-wildschaeden, mueller-2020-abwehr-wildverbiss, thuenen-2026-bwi-rohdaten-api, pfeffer-2021-verbiss-praediktoren, reimoser-1996-huftiere-waldbausystem]
+quellen: [hunger-herzog-2019-rotwild-erzgebirge, ahrens-1998-lebensraumbewertung, franklin-2026-elch-kiefer-verbiss, schwegmann-2023-rehverbiss-schwarzwald, bernard-2024-verbiss-hoehenlage, boedeker-2023-verbiss-abschuss-weisergatter, petrak-2019-verhuetung-wildschaeden, mueller-2020-abwehr-wildverbiss, thuenen-2026-bwi-rohdaten-api, pfeffer-2021-verbiss-praediktoren, reimoser-1996-huftiere-waldbausystem, moser-2008-reh-windwurfluecken-aesung]
 ---
 
 # Äsungsangebot, Lebensraumkapazität und Verbissdruck
@@ -26,6 +26,8 @@ Für die **Lebensraumkapazität** gibt es nur ein Schätzverfahren aus Eberswald
 **Lebensraumbewertung nach dem Eberswalder Verfahren.** Jedem Habitattyp (Waldentwicklungsphase × Bodenvegetation) wird ein winterlicher Nutzvorrat an Äsung ohne forstlich relevante Gehölze zugewiesen; nutzt das Wild nur diesen, soll theoretisch kein Schaden an Waldbäumen entstehen. Sommeräsung wird nicht bewertet [hunger-herzog-2019-rotwild-erzgebirge, S. 28–30]. Die Kapazität wird in Schalenwildeinheiten ausgedrückt (1 Rothirsch = 3 Mufflons = 4 Rehe, 840 kg Trockensubstanz Winterbedarf; nur sekundär nach Ahrens et al. 2001) [ebenda, S. 34]. Die Autoren der Erzgebirgsstudie nennen den Bedarf je Einheit selbst die größte Schwäche des Verfahrens und verstehen die Kapazität als Obergrenze [ebenda]. Eine frühe Erprobung in Brandenburg ergab für die Oberförsterei Groß Schönebeck 43,9 kg je ha und 5,2 Schalenwildeinheiten je 100 ha [ahrens-1998-lebensraumbewertung, Kurzfassung].
 
 **Waldzustand und Äsung.** Nach den Verfahrenswerten bieten dunkle, geschlossene Fichtenbestände ohne Bodenvegetation fast keine Winteräsung, Fichtenwälder mit Himbeere oder Drahtschmiele dagegen rund 70 kg/ha. Laubholzdickungen nach Waldumbau liegen mit 30–40 kg/ha deutlich darunter; im Erzgebirge stellen sie rund 18 % der Fläche, aber nur rund 10,5 % der Äsung [hunger-herzog-2019-rotwild-erzgebirge, S. 37]. Licht und Störung erhöhen die Äsung: Schlagfluren 81, Brombeer-Lichtwälder 68–145 kg/ha [ebenda, Tab. 2]. Die Broschüre aus Nordrhein-Westfalen empfiehlt, Brombeere und Himbeere auf Schlagflächen nicht zu bekämpfen, weil das die Äsung wesentlich erhöht [petrak-2019-verhuetung-wildschaeden, S. 22–23].
+
+**Sturmlücken (Ergänzung 26.12.2026).** In zwei Nordschweizer Buchenwäldern boten Sturmlücken zwei bis drei Jahre nach dem Sturm nicht durchweg mehr Äsung als der Bestand. Im Sommer war die Deckung fünf- bis siebenmal so hoch wie im Winter. In den Lücken fraßen Rehe vor allem Brombeere, im Wald Laub von Bäumen [moser-2008-reh-windwurfluecken-aesung, Ergebnisse].
 
 **Mast.** Im Verfahren steigt der Wert eines Laubholz-Dichtwalds unter Laubholz-Überstand von 31 auf 41 kg/ha, wenn alle drei Jahre eine Buchenmast eingerechnet wird [hunger-herzog-2019-rotwild-erzgebirge, S. 32]. Messungen, wie Mast den Verbiss im Folgewinter senkt, wurden nicht gefunden.
 

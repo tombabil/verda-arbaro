@@ -4,7 +4,7 @@ thema: wild-jagd
 status: belegt
 stand: 2026-12-26
 geltung: Thüringen (Landesrecht), Deutschland (Bundesrecht, Förderung), EU (Blei, Drohnenbetrieb)
-quellen: [gvbl-th-2026-nr6-entlastungsgesetz, lra-sm-2021-thjgavo-lesefassung, bjagdg-2026, waffg-2020, thjg-2025, ljv-th-2019-thjg-lesefassung, tlt-2023-drs-7-8219-bleischrot, bundestag-2021-drs-19-26024-bjagdg, eu-2026-2530-reach-blei-schrot, eu-2021-57-reach-blei-feuchtgebiete, storbeck-2014-praktikabilitaet-nachtzieltechnik, hahn-2014-brennpunkt-schwarzwild, bundestag-2023-drs-20-5873-drohnen-kitzrettung, bundestag-2026-drs-21-7614-rehkitzschutz, bmel-2024-richtlinie-drohnen-rehkitzrettung, ble-2025-pm-rehkitzrettung-drohnen, bmleh-2026-pm-18-drohnen-rehkitzrettung, bmdv-2024-allgemeinverfuegung-wildtierrettung, lfl-2020-wildtierrettung-maehtod, lfulg-2025-vortrag-drohnen-wildtierrettung, heise-2025-rehkitzrettung-drohnen, eu-2019-947-uas-betrieb, luftvo-2025, martin-2017-bleifreie-munition-jagd, jarnemo-2002-rehkitze-mahd-mortalitaet, trinogga-2013-bleifrei-wundgroesse]
+quellen: [gvbl-th-2026-nr6-entlastungsgesetz, lra-sm-2021-thjgavo-lesefassung, bjagdg-2026, waffg-2020, thjg-2025, ljv-th-2019-thjg-lesefassung, tlt-2023-drs-7-8219-bleischrot, bundestag-2021-drs-19-26024-bjagdg, eu-2026-2530-reach-blei-schrot, eu-2021-57-reach-blei-feuchtgebiete, storbeck-2014-praktikabilitaet-nachtzieltechnik, hahn-2014-brennpunkt-schwarzwild, bundestag-2023-drs-20-5873-drohnen-kitzrettung, bundestag-2026-drs-21-7614-rehkitzschutz, bmel-2024-richtlinie-drohnen-rehkitzrettung, ble-2025-pm-rehkitzrettung-drohnen, bmleh-2026-pm-18-drohnen-rehkitzrettung, bmdv-2024-allgemeinverfuegung-wildtierrettung, lfl-2020-wildtierrettung-maehtod, lfulg-2025-vortrag-drohnen-wildtierrettung, heise-2025-rehkitzrettung-drohnen, eu-2019-947-uas-betrieb, luftvo-2025, martin-2017-bleifreie-munition-jagd, jarnemo-2002-rehkitze-mahd-mortalitaet, trinogga-2013-bleifrei-wundgroesse, nadjafzadeh-2013-seeadler-nahrung-blei]
 ---
 
 # Jagdtechnik und Munition
@@ -51,6 +51,7 @@ Beschreibung der Normen mit Stand 21.12.2026, keine Rechtsberatung.
 **Wirkung.**
 - **Nachsuchen:** Mit bleifreier Munition mussten 4,2 % der erlegten Rehe nachgesucht werden, mit bleihaltiger 2,5 %. Beim Schwarzwild war es umgekehrt: 6,3 % gegenüber 7,1 %. Die Autoren halten bleifreie Munition für gleich geeignet [martin-2017-bleifreie-munition-jagd, Results, Discussion].
 - **Wunden:** An 34 Stück mit Kammertreffer aus Deutschland unterschieden sich Wundquerschnitt, Ein- und Ausschuss nicht gesichert zwischen bleifrei und Blei; 33 von 34 Geschossen gaben Ausschuss [trinogga-2013-bleifrei-wundgroesse, S. 229–231]. Die Gruppen sind mit 10 bis 13 Stück klein.
+- **Seeadler (Ergänzung 26.12.2026):** In Monaten, in denen Seeadler viel Wild fressen, sterben mehr von ihnen an Blei (Rangkorrelation 0,76 und 0,83, 111 Fälle). Mit Wasservögeln, also Schrot, war der Zusammenhang nicht gesichert [nadjafzadeh-2013-seeadler-nahrung-blei, S. 52]. Das deutet auf Büchsenmunition im Aufbruch, beweist die Herkunft aber nicht. Mehr dazu in `kirrung-fuetterung-luderplatz.md`.
 - **Bleieintrag in der EU:** Die EU-Verordnung nennt dazu Schätzungen der ECHA [eu-2026-2530-reach-blei-schrot, Erwägungsgründe]:
   - ohne Maßnahme 876.000 t Blei in 20 Jahren;
   - Einsparung durch das Schrotverbot 558.000 t;

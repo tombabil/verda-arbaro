@@ -4632,5 +4632,69 @@
     "fundstelle": "S. 90",
     "status": "belegt",
     "anmerkung": "Hunde von 20–40 kg"
+  },
+  {
+    "id": "wi-sw-schwelle-erstrausche-lebend",
+    "groesse": "Lebendgewicht, ab dem Bachen erstmals rauschen",
+    "wert": 30,
+    "spanne": [
+      27,
+      33
+    ],
+    "einheit": "kg",
+    "bezugsjahr": 2005,
+    "geltung": "Châteauvillain-Arc-en-Barrois, Nordostfrankreich, 1983–2005",
+    "quelle": "servanty-2009-mast-fortpflanzung",
+    "fundstelle": "Ergebnisse, Fig. 3",
+    "status": "belegt",
+    "anmerkung": "20–25 kg aufgebrochen; Wert ist die Mitte der Spanne"
+  },
+  {
+    "id": "wi-sw-rausche-ueberlaeufer-januar",
+    "groesse": "Überläuferbachen, die bis Januar an der Fortpflanzung beteiligt sind",
+    "wert": 81.9,
+    "einheit": "%",
+    "bezugsjahr": 2005,
+    "geltung": "Châteauvillain-Arc-en-Barrois, Nordostfrankreich, 1983–2005",
+    "quelle": "servanty-2009-mast-fortpflanzung",
+    "fundstelle": "Ergebnisse",
+    "status": "belegt",
+    "anmerkung": "November 8,0 %, Dezember 30,9 %"
+  },
+  {
+    "id": "wi-sw-futterstellen-spurenindex-estland",
+    "groesse": "Spurenindex Schwarzwild je zusätzlicher Futterstelle auf 1.000 ha Wald",
+    "wert": 1.47,
+    "einheit": "Faktor",
+    "bezugsjahr": 2011,
+    "geltung": "Estland, 15 Landkreise, 2006–2011",
+    "quelle": "oja-2014-winterhaerte-fuetterung",
+    "fundstelle": "Tab. 3",
+    "status": "belegt",
+    "anmerkung": "eigene Umrechnung exp(0,387); Zusammenhang, keine Wirkung"
+  },
+  {
+    "id": "wi-seeadler-saeuger-dezember",
+    "groesse": "Säugeranteil der Seeadlernahrung im Dezember",
+    "wert": 44.1,
+    "einheit": "%",
+    "bezugsjahr": 2008,
+    "geltung": "Nossentiner/Schwinzer Heide, Mecklenburg-Vorpommern",
+    "quelle": "nadjafzadeh-2013-seeadler-nahrung-blei",
+    "fundstelle": "S. 51",
+    "status": "belegt",
+    "anmerkung": "Standardfehler oder -abweichung 14,4; rund 93 % der Säugerreste jagdbares Wild"
+  },
+  {
+    "id": "wi-seeadler-blei-wild-korrelation",
+    "groesse": "Zusammenhang monatlicher Bleivergiftungen mit Wild in der Nahrung (Mageninhalte)",
+    "wert": 0.83,
+    "einheit": "Rangkorrelation",
+    "bezugsjahr": 2008,
+    "geltung": "Deutschland, 111 Vergiftungen, 1996–2008",
+    "quelle": "nadjafzadeh-2013-seeadler-nahrung-blei",
+    "fundstelle": "S. 52, Fig. 5",
+    "status": "belegt",
+    "anmerkung": "bei beobachteten Paaren 0,76; Wasservögel nicht gesichert"
   }
 ]
