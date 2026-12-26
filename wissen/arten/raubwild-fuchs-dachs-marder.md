@@ -2,9 +2,9 @@
 titel: Heimisches Raubwild in Thüringen – Fuchs, Dachs, Stein- und Baummarder, Iltis, Hermelin, Mauswiesel
 thema: arten
 status: belegt
-stand: 2026-12-23
+stand: 2026-12-26
 geltung: Thüringen (Recht, Strecken, Gefährdung); Deutschland (Bundesstrecken, Bundesrecht)
-quellen: [bjagdg-2026, jagdzeitv-2018, thuerjzvo-2019, djv-2026-jahresstrecken-raubwild-feldhase, ffh-richtlinie-2025, tlubn-2021-rote-listen-thueringen, lana-2018-mmb-waschbaer, fuerjes-miko-2025-waldameisen, bund-th-2026-stellungnahme-thuerjzvo, tlt-2025-drs-8-550-feldhase-rebhuhn, djv-2017-wild-bericht-2015, djv-2018-wild-bericht-2016, djv-2021-wild-bericht-2019, djv-2025-wild-bericht-2023, lieury-2015-kompensation-fuchsbejagung, kaemmerle-2019-fuchsbejagung-kunstnester, pepin-2025-fuchsmanagement-jura, kowalczyk-2000-dachsdichte-bialowieza, byrne-2024-dachs-irland, rlz-2026-artensteckbriefe-kleine-marder, lehmann-2009-raubwildfang-roehrenfalle, fellwechsel-2021-annahmestopp, nordkurier-2019-fellwechsel-vorpommern, topagrar-2021-fellwechsel-saison, zvl-jena-2022-trichinenprobenahme, goretzki-2011-rotfuchs-ruegen, stier-1998-baummarder-mecklenburg, stubbe-1970-dachs-hakel, stubbe-stubbe-1977-rotfuchs-hakel]
+quellen: [bjagdg-2026, jagdzeitv-2018, thuerjzvo-2019, djv-2026-jahresstrecken-raubwild-feldhase, ffh-richtlinie-2025, tlubn-2021-rote-listen-thueringen, lana-2018-mmb-waschbaer, fuerjes-miko-2025-waldameisen, bund-th-2026-stellungnahme-thuerjzvo, tlt-2025-drs-8-550-feldhase-rebhuhn, djv-2017-wild-bericht-2015, djv-2018-wild-bericht-2016, djv-2021-wild-bericht-2019, djv-2025-wild-bericht-2023, lieury-2015-kompensation-fuchsbejagung, kaemmerle-2019-fuchsbejagung-kunstnester, pepin-2025-fuchsmanagement-jura, kowalczyk-2000-dachsdichte-bialowieza, byrne-2024-dachs-irland, rlz-2026-artensteckbriefe-kleine-marder, lehmann-2009-raubwildfang-roehrenfalle, fellwechsel-2021-annahmestopp, nordkurier-2019-fellwechsel-vorpommern, topagrar-2021-fellwechsel-saison, zvl-jena-2022-trichinenprobenahme, goretzki-2011-rotfuchs-ruegen, stier-1998-baummarder-mecklenburg, stubbe-1970-dachs-hakel, stubbe-stubbe-1977-rotfuchs-hakel, heydon-reynolds-2000-fuchsdemografie-bejagung]
 ---
 
 # Heimisches Raubwild in Thüringen
@@ -58,6 +58,7 @@ Fuchs, Dachs, Stein- und Baummarder, Iltis, Hermelin und Mauswiesel sind Haarwil
 
 - Primärquellen aus Ostdeutschland: 4,76 Welpen je Wurf im Hakel (108 Würfe, 1962–1976) [stubbe-stubbe-1977-rotfuchs-hakel, S. 167, Tab. 5] und 4,64 auf Rügen (253 Gehecke) [goretzki-2011-rotfuchs-ruegen, S. 237]. Der Faktor 2,5 Altfüchse je Geheck folgt aus einem angenommenen Verhältnis von 1,5 Rüden je Fähe [stubbe-stubbe-1977-rotfuchs-hakel, S. 172].
 - Zuwachs je Jahr: 190 % des Elternbestands im Hakel [stubbe-stubbe-1977-rotfuchs-hakel, S. 165–167], mindestens 200 % auf Rügen [goretzki-2011-rotfuchs-ruegen, S. 243–244]. Bei gleichbleibendem Bestand überlebt damit rechnerisch nur rund ein Drittel aller Füchse das Jahr, Jagd und Abwanderung eingerechnet (eigene Rechnung, Schätzung).
+- Sterblichkeit und Wurfgröße in Großbritannien, 1995–1998, drei Regionen: 61 bis 72 % der Füchse starben im Jahr, bei Altfüchsen allein 58 %; je Wurf kamen 4,9 bis 6,4 Welpen zur Welt [heydon-reynolds-2000-fuchsdemografie-bejagung, Tab. 3–5]. Das passt zu der oben errechneten Überlebensrate von rund einem Drittel. Die Welpenzahlen gelten bei der Geburt und liegen deshalb über den Zahlen vom Bau.
 - Frühjahrsdichte: unter Tollwut 0,69 je 100 ha im Hakel [stubbe-stubbe-1977-rotfuchs-hakel, S. 173] und 1,3–1,5 auf Rügen, nach der Tilgung dort 2,9–3,5 [goretzki-2011-rotfuchs-ruegen, S. 240].
 - Freie Reviere füllten sich im Hakel bis zur nächsten Fortpflanzung durch Zuwanderung wieder auf [stubbe-stubbe-1977-rotfuchs-hakel, S. 173]. Junge Rüden wandern weiter als Fähen: 75 % bis 12,5 km gegen unter 2 km [goretzki-2011-rotfuchs-ruegen, S. 237–238].
 - Zuwachs im Hakel 30–40 % des Bestands zu Jahresbeginn, gemessen 39,5 % im Jahr 1962; 2,36 Welpen je beobachtetem Wurf [stubbe-1970-dachs-hakel, S. 119, 122].
@@ -130,6 +131,6 @@ Kennzahlen in `../zahlen/wildarten-thueringen.json`, Kennungen `wa-fuchs-…`, `
 
 - Thüringer Strecken von Iltis und Hermelin (Jagdbericht des Ministeriums, gesperrt); Steinmarder ab 2019/20 jetzt belegt.
 - Rote-Liste-Kategorien von Iltis, Hermelin und Mauswiesel in Thüringen.
-- Überlebensraten von Fuchs und Dachs aus Primärquellen (Devenish-Nelson, Heydon & Reynolds auf der Wunschliste); Dichten von Mardern, Iltis und Hermelin in mitteleuropäischen Wäldern.
+- Überlebensraten von Fuchs und Dachs aus Primärquellen (für den Fuchs liegt Heydon und Reynolds 2000 vor, Devenish-Nelson steht auf der Wunschliste); Dichten von Mardern, Iltis und Hermelin in mitteleuropäischen Wäldern.
 - Aufwand je erlegtem Fuchs bei Ansitz, Luder-, Lock- und Baujagd (Stunden) und Anteile dieser Methoden an der Strecke: keine Quelle gefunden. Ergänzung 22.12.2026: Anteile der Baujagd aus NRW (1,4–5 %) und ein US-Wert zur Reizjagd stehen in `../verfahren/baujagd.md` und `../verfahren/lockjagd.md`; Stundenaufwand weiter offen.
 - Ob die Balgsammlung des Verbands wieder angelaufen ist, und zu welchen Preisen.

@@ -9476,5 +9476,104 @@
     "fundstelle": "eigene Rechnung: ein Rüde und eine Fähe auf 201 und 136 ha (S. 185, 191)",
     "status": "schaetzung",
     "anmerkung": "Eigene Rechnung, Obergrenze: Aktionsräume reichten über die Waldinsel hinaus. Nicht für geschlossene Mittelgebirgswälder."
+  },
+  {
+    "id": "wa-fuchs-sterblichkeit-jahr-gb",
+    "groesse": "Jährliche Sterblichkeit von Füchsen",
+    "spanne": [
+      61,
+      72
+    ],
+    "einheit": "%",
+    "bezugsjahr": 1998,
+    "geltung": "drei Regionen Großbritanniens",
+    "quelle": "heydon-reynolds-2000-fuchsdemografie-bejagung",
+    "fundstelle": "Tab. 3",
+    "status": "belegt",
+    "anmerkung": "Unterschiede zwischen den Regionen nicht gesichert"
+  },
+  {
+    "id": "wa-fuchs-sterblichkeit-altfuchs-gb",
+    "groesse": "Jährliche Sterblichkeit von Altfüchsen aus dem Altersaufbau",
+    "wert": 58,
+    "einheit": "%",
+    "bezugsjahr": 1998,
+    "geltung": "Großbritannien",
+    "quelle": "heydon-reynolds-2000-fuchsdemografie-bejagung",
+    "fundstelle": "Ergebnisse",
+    "status": "belegt",
+    "anmerkung": "Fähen 54, Rüden 62"
+  },
+  {
+    "id": "wa-fuchs-welpen-geburt-gb",
+    "groesse": "Welpen je Wurf bei der Geburt",
+    "spanne": [
+      4.85,
+      6.38
+    ],
+    "einheit": "Welpen",
+    "bezugsjahr": 1998,
+    "geltung": "drei Regionen Großbritanniens",
+    "quelle": "heydon-reynolds-2000-fuchsdemografie-bejagung",
+    "fundstelle": "Tab. 4",
+    "status": "belegt",
+    "anmerkung": "niedrigster Wert in der Region mit der höchsten Dichte"
+  },
+  {
+    "id": "wa-fuchs-faehen-ohne-wurf-gb",
+    "groesse": "Anteil der Fähen ohne Nachwuchs",
+    "spanne": [
+      0,
+      19.4
+    ],
+    "einheit": "%",
+    "bezugsjahr": 1998,
+    "geltung": "drei Regionen Großbritanniens",
+    "quelle": "heydon-reynolds-2000-fuchsdemografie-bejagung",
+    "fundstelle": "Tab. 4",
+    "status": "belegt",
+    "anmerkung": "19,4 % nur in der Region mit 0,98 Altfüchsen je km²"
+  },
+  {
+    "id": "wa-wildunfall-reh-nacht-chancen-by",
+    "groesse": "Chancenverhältnis Rehwildunfall gegen andere Unfälle, Nacht gegen Montagvormittag",
+    "spanne": [
+      10,
+      14
+    ],
+    "einheit": "Chancenverhältnis",
+    "bezugsjahr": 2011,
+    "geltung": "Bayern, 2002–2011",
+    "quelle": "hothorn-2015-wildunfall-tageszeit-reh",
+    "fundstelle": "Abb. 3B",
+    "status": "schaetzung",
+    "anmerkung": "abgelesen; Maßstab sind andere Unfälle, nicht die Verkehrsmenge"
+  },
+  {
+    "id": "wa-wildunfall-reh-sonnenuntergang-chancen-by",
+    "groesse": "Chancenverhältnis Rehwildunfall gegen andere Unfälle kurz nach Sonnenuntergang gegen Montagvormittag",
+    "spanne": [
+      9,
+      11
+    ],
+    "einheit": "Chancenverhältnis",
+    "bezugsjahr": 2011,
+    "geltung": "Bayern, 2002–2011",
+    "quelle": "hothorn-2015-wildunfall-tageszeit-reh",
+    "fundstelle": "Abb. 3B",
+    "status": "schaetzung",
+    "anmerkung": "abgelesen; kurz vor Sonnenuntergang rund 1–2"
+  },
+  {
+    "id": "wa-wildunfall-reh-blattzeit-gipfel-by",
+    "groesse": "Gipfel der Rehwildunfälle am Tag in der Blattzeit",
+    "wert": 215,
+    "einheit": "Tag im Jahr",
+    "bezugsjahr": 2011,
+    "geltung": "Bayern, 2002–2011",
+    "quelle": "hothorn-2015-wildunfall-tageszeit-reh",
+    "fundstelle": "S. 148",
+    "status": "belegt",
+    "anmerkung": "3. August; Beginn 23. Juli, Ende 16. August"
   }
 ]

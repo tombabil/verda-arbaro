@@ -2,9 +2,9 @@
 titel: Jagdtechnik und Munition – Nachtsicht, Schalldämpfer, Blei, Drohnen zur Kitzrettung
 thema: wild-jagd
 status: belegt
-stand: 2026-12-21
+stand: 2026-12-26
 geltung: Thüringen (Landesrecht), Deutschland (Bundesrecht, Förderung), EU (Blei, Drohnenbetrieb)
-quellen: [gvbl-th-2026-nr6-entlastungsgesetz, lra-sm-2021-thjgavo-lesefassung, bjagdg-2026, waffg-2020, thjg-2025, ljv-th-2019-thjg-lesefassung, tlt-2023-drs-7-8219-bleischrot, bundestag-2021-drs-19-26024-bjagdg, eu-2026-2530-reach-blei-schrot, eu-2021-57-reach-blei-feuchtgebiete, storbeck-2014-praktikabilitaet-nachtzieltechnik, hahn-2014-brennpunkt-schwarzwild, bundestag-2023-drs-20-5873-drohnen-kitzrettung, bundestag-2026-drs-21-7614-rehkitzschutz, bmel-2024-richtlinie-drohnen-rehkitzrettung, ble-2025-pm-rehkitzrettung-drohnen, bmleh-2026-pm-18-drohnen-rehkitzrettung, bmdv-2024-allgemeinverfuegung-wildtierrettung, lfl-2020-wildtierrettung-maehtod, lfulg-2025-vortrag-drohnen-wildtierrettung, heise-2025-rehkitzrettung-drohnen, eu-2019-947-uas-betrieb, luftvo-2025, martin-2017-bleifreie-munition-jagd]
+quellen: [gvbl-th-2026-nr6-entlastungsgesetz, lra-sm-2021-thjgavo-lesefassung, bjagdg-2026, waffg-2020, thjg-2025, ljv-th-2019-thjg-lesefassung, tlt-2023-drs-7-8219-bleischrot, bundestag-2021-drs-19-26024-bjagdg, eu-2026-2530-reach-blei-schrot, eu-2021-57-reach-blei-feuchtgebiete, storbeck-2014-praktikabilitaet-nachtzieltechnik, hahn-2014-brennpunkt-schwarzwild, bundestag-2023-drs-20-5873-drohnen-kitzrettung, bundestag-2026-drs-21-7614-rehkitzschutz, bmel-2024-richtlinie-drohnen-rehkitzrettung, ble-2025-pm-rehkitzrettung-drohnen, bmleh-2026-pm-18-drohnen-rehkitzrettung, bmdv-2024-allgemeinverfuegung-wildtierrettung, lfl-2020-wildtierrettung-maehtod, lfulg-2025-vortrag-drohnen-wildtierrettung, heise-2025-rehkitzrettung-drohnen, eu-2019-947-uas-betrieb, luftvo-2025, martin-2017-bleifreie-munition-jagd, jarnemo-2002-rehkitze-mahd-mortalitaet]
 ---
 
 # Jagdtechnik und Munition
@@ -87,6 +87,8 @@ Die Kosten lagen bei über 100 €/ha auf Flächen unter 1 ha und bei 12–26 �
 **Wie viele Kitze gerettet werden.**
 - **Gerettete Kitze:** Eine Ministeriumssprecherin nannte der Presse rund 2.446 geförderte Drohnen in den Jahren 2021–2024. Damit seien 2024 mindestens rund 22.400 Kitze auf rund 250.500 ha gerettet worden; die Meldungen sind unvollständig [heise-2025-rehkitzrettung-drohnen] (Presse, sekundär).
 - **Vermähte Kitze:** Eine belastbare Jahreszahl für Deutschland gibt es nicht. Die oft genannten „bis 500.000 Wildtiere“ sind eine Schätzung ohne Primärbeleg [bundestag-2023-drs-20-5873-drohnen-kitzrettung, S. 1].
+- **Anteil ohne Gegenmaßnahme (Ergänzung 26.12.2026):** In einem schwedischen Gutsgebiet mit hoher Rehdichte wären in drei Jahren 44, 25 und 25 % der markierten Kitze vermäht worden. Wirklich getötet wurden nur zwei; die anderen trug man vorher hinaus und zählte sie als sonst verloren [jarnemo-2002-rehkitze-mahd-mortalitaet, Ergebnisse]. Der Wert gilt für Flächen mit viel Klee und nicht für den ganzen Jahreszuwachs einer Landschaft.
+- **Scheuchen:** Schwarze Plastiksäcke an 2 m hohen Stangen, etwa eine je Hektar, am späten Nachmittag aufgestellt: Nach einer Nacht waren 18 von 22 Kitzen aus der Fläche, nach zwei Nächten 21. Nach zwei bis drei Tagen gewöhnen sich die Rehe [ebenda, Ergebnisse, Diskussion].
 - **Mähen von innen nach außen:** Es schützt junge Kitze nicht wirksam [bundestag-2023-drs-20-5873-drohnen-kitzrettung, S. 7].
 
 **Preise für Wärmebilddrohnen (Praxisangaben).**
@@ -134,7 +136,7 @@ Maschinenwerte in `../zahlen/jagdablauf.json`, Kennungen `ja-technik-*`, `ja-ble
   - *Dagegen:* mehr Jagddruck in der Nacht, mehr Scheu und die Gefahr, dass die Technik auch bei anderen Arten eingesetzt wird.
   - Gemessen ist keines von beiden.
 - **Blei in Büchsenmunition.** Die EU nimmt Büchsengeschosse aus, FSC und Naturland verlangen trotzdem bleifreie Munition (`zertifizierung-und-jagd.md`). Auf die Nachsuchen wirkt sie uneinheitlich (siehe oben).
-- **Kitzrettung.** Die Zahl der geretteten Kitze stammt aus unvollständigen Meldungen der Geförderten. Wie viele Kitze ohne Suche vermäht würden, ist nicht gemessen.
+- **Kitzrettung.** Die Zahl der geretteten Kitze stammt aus unvollständigen Meldungen der Geförderten. Wie viele Kitze in Deutschland ohne Suche vermäht würden, ist nicht gemessen; die einzige gelesene Messung stammt aus Schweden (54 Kitze) [jarnemo-2002-rehkitze-mahd-mortalitaet].
 
 ## Bedeutung für Waldbesitzer
 

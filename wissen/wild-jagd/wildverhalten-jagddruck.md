@@ -2,9 +2,9 @@
 titel: Wildverhalten unter Jagddruck – Aktivität, Raumnutzung, Flucht, Sichtbarkeit
 thema: wild-jagd
 status: schaetzung
-stand: 2026-12-23
+stand: 2026-12-26
 geltung: Mitteleuropa (Telemetrie aus Deutschland, Frankreich, Tschechien/Schweden; Rehwild aus zwölf europäischen Populationen); keine Thüringer Telemetriestudie gefunden
-quellen: [johann-2020-aktivitaet-wildschwein, johann-2020-tagesstreifgebiete-wildschwein, keuling-stier-2009-raumnutzung-schwarzwild-mv, olejarz-2024-fluchtverhalten-wildschwein-jagd, chassagneux-2020-rotwild-drueckjagd-flucht, coppes-2017-rotwild-wege-erholung, fiederer-heurich-2023-huftiermonitoring-nlp-bw, heute-2022-rehwildprojekt-nrw, hohmann-2018-jagdruhe-pfaelzerwald, franke-ebert-2020-befliegung-reinhardswald, troeger-hohmann-2021-drohne-waermebild, bonnot-2020-fear-of-the-dark, servanty-2011-schwarzwild-jagddruck-demografie, linderoth-2010-schwarzwildprojekt-boeblingen, lvwa-st-2024-pm-jagdstrecke-2023-24, nitze-2018-schwarzwildbejagung-sachsen, ml-ni-2024-landesjagdbericht-2023-24, jarnemo-2014-rotwild-drueckjagd, pegel-2000-rehwildprojekt-borgerhau, fraser-speedy-1997-kaimanawa-jagddruck, sullivan-2016-hochsitz-meidung-weisswedelhirsch]
+quellen: [johann-2020-aktivitaet-wildschwein, johann-2020-tagesstreifgebiete-wildschwein, keuling-stier-2009-raumnutzung-schwarzwild-mv, olejarz-2024-fluchtverhalten-wildschwein-jagd, chassagneux-2020-rotwild-drueckjagd-flucht, coppes-2017-rotwild-wege-erholung, fiederer-heurich-2023-huftiermonitoring-nlp-bw, heute-2022-rehwildprojekt-nrw, hohmann-2018-jagdruhe-pfaelzerwald, franke-ebert-2020-befliegung-reinhardswald, troeger-hohmann-2021-drohne-waermebild, bonnot-2020-fear-of-the-dark, servanty-2011-schwarzwild-jagddruck-demografie, linderoth-2010-schwarzwildprojekt-boeblingen, lvwa-st-2024-pm-jagdstrecke-2023-24, nitze-2018-schwarzwildbejagung-sachsen, ml-ni-2024-landesjagdbericht-2023-24, jarnemo-2014-rotwild-drueckjagd, pegel-2000-rehwildprojekt-borgerhau, fraser-speedy-1997-kaimanawa-jagddruck, sullivan-2016-hochsitz-meidung-weisswedelhirsch, grignolio-2011-hundejagd-reh-schutzgebiet, jayakody-2008-rotwild-wachsamkeit-stoerung]
 ---
 
 # Wildverhalten unter Jagddruck
@@ -35,8 +35,11 @@ Jagd verschiebt die Aktivität von Schalenwild in die Nacht, lässt es nach Bewe
 | Rothirsche (SE) | Flucht in 8 von 16 Ereignissen, Median 5,1 km; Jagdbeginn löste den Zug ins Wintergebiet aus | [jarnemo-2014-rotwild-drueckjagd, S. 80–81] |
 | Rotwild (RLP) | Ansitzaufwand außerhalb einer Jagdruhezone von 38 auf 22 Ansitze je Erlegung gesunken | [hohmann-2018-jagdruhe-pfaelzerwald, S. 84] |
 | Reh (NRW) | Fluchtdistanz zu Projektbeginn oft unter 50 m (Beobachtung) | [heute-2022-rehwildprojekt-nrw, S. 12] |
+| Reh (Toskana, nicht bejagt, Hundejagd auf Sauen und Hasen) | 45-Tage-Streifgebiet außerhalb eines Schutzgebiets 256 ± 130 ha statt 74 ± 27 ha in der Ansitzzeit; Rehe, vor allem Jährlinge, hielten sich dann häufiger im Schutzgebiet auf | [grignolio-2011-hundejagd-reh-schutzgebiet, Ergebnisse] |
 
 **Sichtbarkeit.** Für Wärmebildzählungen aus der Luft nahmen Gutachter für Rotwild Entdeckungswahrscheinlichkeiten von 1,0 (Offenland) bis 0,6 (Nadelwald) an, im Mittel 0,82 [franke-ebert-2020-befliegung-reinhardswald, Tab. 6]. In Versuchen mit versteckten Personen und Hunden sank die Entdeckungsrate von über 90 % (bis 50 % Überschirmung) auf 74 % (76–100 %) [troeger-hohmann-2021-drohne-waermebild, Tab. 2]. Vom Ansitz sah man im NRW-Revier bei 38–47 % der Ansitze mindestens ein Reh [heute-2022-rehwildprojekt-nrw, Abb. 3].
+
+**Sichern unter Wanderern und unter Jagd (Ergänzung 26.12.2026).** In den schottischen Highlands sicherten an viel begangenen Orten 40 % des Rotwilds im Grasland und 36 % in der Heide, im Wald nur 10 % [jayakody-2008-rotwild-wachsamkeit-stoerung, S. 85]. In der Jagdzeit sicherte noch mehr Wild, und zwei Drittel der sichernden Stücke waren dabei in Bewegung, unter Wanderern ein Fünftel (ebd., S. 87). Deckung mindert die Unruhe also deutlich, und Jagd wirkt stärker als Wandern. Die Beobachtungen liegen in verschiedenen Jahreszeiten, und die Brunft spielt mit; Fahrzeuge wurden nicht untersucht.
 
 **Sichtbarkeit im Jahreslauf (Ergänzung 21.12.2026).**
 - **Jahreskurve:** Rehe wurden in Borgerhau im April am häufigsten gesehen, mit einem zweiten Gipfel im August und September, am seltensten im Juni und von Oktober bis Februar (Faktor rund 4).
@@ -59,6 +62,7 @@ Maschinenwerte: `wissen/zahlen/wild-jagd.json`, Kennungen `wi-aktivitaet-*`, `wi
 - **Nachtaktivität durch welche Jagdart?** Baden-Württemberg (Jagdruhe macht tagaktiver) und Mecklenburg (reine Einzeljagd mit höchster Tagaktivität) messen Verschiedenes; der Widerspruch wird nicht aufgelöst. Die europäische Rehstudie trennt nur Jagd- und Schonzeit, nicht Jagdarten; sie zeigt außerdem, dass allgemeine menschliche Störung einen ähnlich großen Effekt hat wie die Jagd [bonnot-2020-fear-of-the-dark, AF S. 26–28].
 - **Fluchtdistanzen.** Gezäuntes Gebiet (Chambord) gegen offene Landschaften (CZ/SE) – die Rückkehrzeiten sind ähnlich (23–34 h), die Anteile nicht zurückgekehrter Tiere nicht vergleichbar. Rotwild floh in Chambord zu 68 %, in Schweden zu 29 %, dort aber mit großem Unterschied zwischen zerschnittener Landschaft (76 %) und geschlossenem Wald (16 %) [chassagneux-2020-rotwild-drueckjagd-flucht, Results; jarnemo-2014-rotwild-drueckjagd, S. 80]. Die schwedische Studie gibt die Spanne der Hirschfluchten in Zusammenfassung und Ergebnisteil verschieden an (2,2–13,3 gegen 1,2–13,3 km).
 - **Jagddruck und Zuwachs.** Servanty vergleicht zwei Populationen mit verschiedener Nahrung und Klima; der Jagdeffekt ist nicht sauber getrennt.
+- **Weit jagende Hunde.** Die toskanischen Werte beruhen auf Jagden mit 30–50 Schützen und vielen hochläufigen Hunden über Wochen [grignolio-2011-hundejagd-reh-schutzgebiet, Methoden]. Auf einzelne Bewegungsjagden mit kurzjagenden Stöberhunden lassen sie sich nicht übertragen. Jagdform und Jahreszeit fallen außerdem zusammen.
 
 ## Bedeutung für Waldbesitzer
 

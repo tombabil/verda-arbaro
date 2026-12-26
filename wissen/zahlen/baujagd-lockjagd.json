@@ -303,5 +303,29 @@
   "fundstelle": "§ 1 Abs. 1 Nr. 17",
   "status": "belegt",
   "anmerkung": "1. November; Jagdzeit 1.11.–20.2."
- }
+ },
+  {
+    "id": "bl-lock-ringeltaube-fluegel-angelegt",
+    "groesse": "Anteil landender Ringeltauben bei Lockbildern mit angelegten Flügeln gegen leere Fläche",
+    "wert": 77,
+    "einheit": "%",
+    "bezugsjahr": 1981,
+    "geltung": "England, 1978–1981",
+    "quelle": "inglis-isaacson-1984-ringeltaube-lockbilder",
+    "fundstelle": "S. 229",
+    "status": "belegt",
+    "anmerkung": "50 % hieße kein Einfluss; präparierte Tauben, kein Jagderfolg"
+  },
+  {
+    "id": "bl-lock-ringeltaube-fluegel-offen",
+    "groesse": "Anteil landender Ringeltauben bei Lockbildern mit ausgebreiteten Flügeln gegen leere Fläche",
+    "wert": 28,
+    "einheit": "%",
+    "bezugsjahr": 1981,
+    "geltung": "England, 1978–1981",
+    "quelle": "inglis-isaacson-1984-ringeltaube-lockbilder",
+    "fundstelle": "S. 230",
+    "status": "belegt",
+    "anmerkung": "doppelt große weiße Flügelbinde 8 % (S. 234)"
+  }
 ]
