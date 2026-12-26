@@ -2,9 +2,9 @@
 titel: Äcker am Waldrand, Wildäcker, Wegsäume und Leitungstrassen – Steckbriefe, Pflege und Übergänge
 thema: offenland
 status: schaetzung
-stand: 2026-12-22
+stand: 2026-12-26
 geltung: Thüringen (Recht, Gefährdung); Brandenburg, Niedersachsen, Baden-Württemberg, Rheinland-Pfalz und NRW als Vergleich für Messwerte und Pflege
-quellen: [schmidt-2019-randklima-wald-acker, tlubn-2021-rote-listen-thueringen, tlubn-2026-offenlandbiotopkartierung-datensatz, thuerwaldg-2026-amtlich, petrak-2019-verhuetung-wildschaeden, kellerhoff-2026-gruenland-im-wald, zabel-2026-jagdcast-195-wildacker, bauer-hochreiter-2020-waldwegsaeume-karlsruhe, gehlken-2016-feldwegraender-goettingen, helbig-2022-pflege-holzabfuhrwege, lwf-2019-merkblatt-41-forstwege, vde-fnn-2024-trassenmanagement, volsdorf-2017-duh-vielfalt-unter-strom, moning-2021-trassenmanagement-freileitungen, gvbl-th-2019-nr9-naturschutzrecht, schmidt-2009-ackerbrache-neophyten-goettingen, schreiber-2009-weinbergsbrachen-offenhaltung, hunger-herzog-2019-rotwild-erzgebirge]
+quellen: [schmidt-2019-randklima-wald-acker, tlubn-2021-rote-listen-thueringen, tlubn-2026-offenlandbiotopkartierung-datensatz, thuerwaldg-2026-amtlich, petrak-2019-verhuetung-wildschaeden, kellerhoff-2026-gruenland-im-wald, zabel-2026-jagdcast-195-wildacker, bauer-hochreiter-2020-waldwegsaeume-karlsruhe, gehlken-2016-feldwegraender-goettingen, helbig-2022-pflege-holzabfuhrwege, lwf-2019-merkblatt-41-forstwege, vde-fnn-2024-trassenmanagement, volsdorf-2017-duh-vielfalt-unter-strom, moning-2021-trassenmanagement-freileitungen, gvbl-th-2019-nr9-naturschutzrecht, schmidt-2009-ackerbrache-neophyten-goettingen, schreiber-2009-weinbergsbrachen-offenhaltung, hunger-herzog-2019-rotwild-erzgebirge, meyer-2013-ackerarten-verluste]
 ---
 
 # Äcker, Wildäcker, Wege und Leitungstrassen
@@ -22,7 +22,7 @@ Linien und Nutzflächen am und im Wald: Äcker am Waldrand, Wildäcker und Äsun
 ### Äcker am Waldrand (OBK 4110; Rote-Liste-Biotoptypen Äcker)
 
 - **Standort und Randeffekt:** Gemessen in Brandenburg an zwei Wald-Acker-Rändern: Übergangszone des Mikroklimas etwa 50–65 m (15–30 m Acker, etwa 35 m Wald), bei Wind 85 m; Biomasse von Gerste, Erbse, Raps und Weizen am Rand am geringsten, Blüte bis 15 m in den Acker verspätet; der Boden im Acker im Sommer 2–5 °C wärmer als im Waldinneren [schmidt-2019-randklima-wald-acker, S. 1, 3, 6]. Die Ursachen (Beschattung, Wurzelkonkurrenz, Wind) trennt die Studie nicht.
-- **Flora:** Äcker mit artenreicher Segetalvegetation auf Kalk, Silikat, Sand, Löss/Lehm und an Nassstellen sind in Thüringen vom Aussterben bedroht (1) und lang- wie kurzfristig stark rückläufig; intensiv bewirtschaftete Äcker ohne Segetalflora sind ungefährdet [tlubn-2021-rote-listen-thueringen, Gesamttabelle der Gefährdungsanalyse, Biotoptypen]. In der OBK 1 sind kaum Äcker erfasst (Ackerland 7 ha, Acker-Dauerbrache unter 0,1 ha) [tlubn-2026-offenlandbiotopkartierung-datensatz, eigene Auswertung, Codes 4110, 4170] – die Kartierung zielte auf geschützte Biotope.
+- **Flora:** Äcker mit artenreicher Segetalvegetation auf Kalk, Silikat, Sand, Löss/Lehm und an Nassstellen sind in Thüringen vom Aussterben bedroht (1) und lang- wie kurzfristig stark rückläufig; intensiv bewirtschaftete Äcker ohne Segetalflora sind ungefährdet [tlubn-2021-rote-listen-thueringen, Gesamttabelle der Gefährdungsanalyse, Biotoptypen]. In der OBK 1 sind kaum Äcker erfasst (Ackerland 7 ha, Acker-Dauerbrache unter 0,1 ha) [tlubn-2026-offenlandbiotopkartierung-datensatz, eigene Auswertung, Codes 4110, 4170] – die Kartierung zielte auf geschützte Biotope. Wie stark die Ackerflora verarmt ist, zeigen Wiederholungsaufnahmen in drei Thüringer Kalkgebieten (Hachelbich, Plaue, Saaletal): Zwischen 1951–1962 und 2009 fiel die Artenzahl im Feldinneren von 29 auf 7 je Aufnahme und die Deckung der Wildkräuter von 40 auf 4 % (Mediane), auch unter gleicher Feldfrucht [meyer-2013-ackerarten-verluste, S. 1179–1180, Tab. 1, Tab. 2].
 - **Wildschäden:** Am Waldrand liegen Äcker im Aktionsraum von Schwarz- und Rotwild; belastbare Thüringer Schadenszahlen je ha Feld wurden nicht gefunden (siehe Offene Fragen und den Eintrag zum Wildschadensersatz).
 - **Sukzession:** Ackerbrache → Wald siehe `hecken-feldgehoelze-saeume-brachen.md` (Pionierwald nach 14–20 Jahren) [schmidt-2009-ackerbrache-neophyten-goettingen, Tab. 2].
 
@@ -60,6 +60,7 @@ Linien und Nutzflächen am und im Wald: Äcker am Waldrand, Wildäcker und Äsun
 |---|---|---|
 | Zone verminderter Ackerbiomasse am Waldrand | etwa 65 m (30 m Acker) | [schmidt-2019-randklima-wald-acker, S. 1, 6] |
 | Blühverzögerung im Acker | bis 15 m | ebenda |
+| Ackerwildkräuter auf Thüringer Kalkäckern, 1951–1962 → 2009: Arten je Aufnahme / Deckung | 29 → 7 / 40 → 4 % | [meyer-2013-ackerarten-verluste, S. 1179–1180, Tab. 2] |
 | Neuanlage Äsungsfläche Forstmulcher / Stockfräse | 2.000–2.500 / 5.000–5.500 €/ha | [petrak-2019-verhuetung-wildschaeden, S. 28] |
 | Arten an Waldwegsäumen (ein Revier) | 329; 69–139 je Abschnitt | [bauer-hochreiter-2020-waldwegsaeume-karlsruhe, S. 1–2] |
 | Arten an Feldwegrändern | Mittel 14 (11–18) | [gehlken-2016-feldwegraender-goettingen, S. 227] |

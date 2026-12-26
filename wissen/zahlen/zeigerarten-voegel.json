@@ -1127,5 +1127,41 @@
   "fundstelle": "S. 33",
   "status": "belegt",
   "anmerkung": ""
+ },
+ {
+  "id": "zg-vog-wachtelkoenig-kuekenverlust-aussen-innen",
+  "groesse": "Wachtelkönig, Kükenverlust bei Mahd von außen nach innen",
+  "wert": 55,
+  "einheit": "%",
+  "bezugsjahr": 1995,
+  "geltung": "Schottland, Irland; 1992–1995",
+  "quelle": "tyler-1998-wachtelkoenig-kueken-mahd",
+  "fundstelle": "S. 35, 42, Tab. 1",
+  "status": "belegt",
+  "anmerkung": "17 von 31 beobachteten Küken; unbemerkt entkommene fehlen"
+ },
+ {
+  "id": "zg-vog-wachtelkoenig-kuekenverlust-innen-aussen",
+  "groesse": "Wachtelkönig, Kükenverlust bei Mahd von innen nach außen",
+  "wert": 32,
+  "einheit": "%",
+  "bezugsjahr": 1995,
+  "geltung": "Schottland, Irland; 1992–1995",
+  "quelle": "tyler-1998-wachtelkoenig-kueken-mahd",
+  "fundstelle": "S. 35, 42, Tab. 1",
+  "status": "belegt",
+  "anmerkung": "24 von 76 beobachteten Küken, Nachbarflächen oft schon gemäht; bei Deckung unter 5 m entkamen alle (7 von 7)"
+ },
+ {
+  "id": "zg-vog-wachtelkoenig-schutzstreifen-verlustfrei",
+  "groesse": "Wachtelkönig, Breite eines Schutzstreifens, ab der keine Kükenverluste mehr beobachtet wurden",
+  "wert": 30,
+  "einheit": "m",
+  "bezugsjahr": 1998,
+  "geltung": "Schottland, Irland",
+  "quelle": "tyler-1998-wachtelkoenig-kueken-mahd",
+  "fundstelle": "S. 47",
+  "status": "schaetzung",
+  "anmerkung": "über 17 Bahnen; aus dem Ort der Todesfälle abgeleitet, nicht im Versuch geprüft. 2–3 Bahnen je Rand vermeiden nach Einschätzung der Autoren schon die meisten Verluste."
  }
 ]

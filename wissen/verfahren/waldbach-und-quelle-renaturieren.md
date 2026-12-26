@@ -2,9 +2,9 @@
 titel: Waldbach und Quelle renaturieren – Totholz, Fichten am Bach, Durchlässe, Quellfassungen
 thema: verfahren
 status: schaetzung
-stand: 2026-12-23
-geltung: Thüringer Wald (Projektkosten Naturstiftung David); Deutschland (Durchlässe, Totholz); Bayern (Quellen)
-quellen: [naturstiftung-david-2020-steckbriefe-waldbach, johst-2020-feuersalamander-thueringer-wald, johst-2020-werra-waldbaeche-enl, wellhaeuser-schmidt-2026-nwfva-pi-3-durchgaengigkeit, seidel-mutz-2012-holzeinbau-tieflandbach, dahm-2014-uba-texte-43-renaturierung, lfu-lbv-2023-quellbroschuere, lbv-2011-quellschutz-staatsforst, lfu-bayern-2025-hygieneprotokoll, whg-2026, bnatschg-2026, tmuenf-2026-frl-aktion-fluss, tmuenf-frl-fliessgewaesserdurchgaengigkeit-dritte, tmuen-2023-frl-enl, bmukn-2026-frl-ank-auen, tmuenf-2025-frl-forst, tlubn-2021-rote-listen-thueringen, johst-2022-wilde-quellbaeche-lauter-erle, thomas-nisbet-2020-verfall-holzbauwerke-pickering]
+stand: 2026-12-26
+geltung: Thüringer Wald (Projektkosten Naturstiftung David); Deutschland (Durchlässe, Totholz); Bayern (Quellen); Schweiz (Groppe)
+quellen: [naturstiftung-david-2020-steckbriefe-waldbach, johst-2020-feuersalamander-thueringer-wald, johst-2020-werra-waldbaeche-enl, wellhaeuser-schmidt-2026-nwfva-pi-3-durchgaengigkeit, seidel-mutz-2012-holzeinbau-tieflandbach, dahm-2014-uba-texte-43-renaturierung, lfu-lbv-2023-quellbroschuere, lbv-2011-quellschutz-staatsforst, lfu-bayern-2025-hygieneprotokoll, whg-2026, bnatschg-2026, tmuenf-2026-frl-aktion-fluss, tmuenf-frl-fliessgewaesserdurchgaengigkeit-dritte, tmuen-2023-frl-enl, bmukn-2026-frl-ank-auen, tmuenf-2025-frl-forst, tlubn-2021-rote-listen-thueringen, johst-2022-wilde-quellbaeche-lauter-erle, thomas-nisbet-2020-verfall-holzbauwerke-pickering, utzinger-1998-groppe-wanderhindernisse]
 ---
 
 # Waldbach und Quelle renaturieren
@@ -19,7 +19,7 @@ Waldbäche im Thüringer Wald sind oft durch Fichten bis ans Ufer, fehlendes Tot
 
 **Fichten am Bach entnehmen, Laubbäume fördern.** Fichtenhiebe am Ufer verursachen keine Zusatzkosten, wenn das Holz verkauft wird; Erlen pflanzen kostet etwa 2.000 € je km, mit Hochstämmen etwa 12.000 € je km; Erlen säen etwa 100 € je ha [naturstiftung-david-2020-steckbriefe-waldbach, Steckbriefe 02–04]. Gehölze im Gewässerrandstreifen dürfen nur im Rahmen ordnungsgemäßer Forstwirtschaft entnommen werden [whg-2026, § 38].
 
-**Durchlässe durchgängig machen.** Rohrdurchlässe sind oft Wanderhindernisse; Furten, Rahmen- und Bogendurchlässe mit natürlicher Sohle sind besser [wellhaeuser-schmidt-2026-nwfva-pi-3-durchgaengigkeit]. Kosten siehe Tabelle. Im Werra-Projekt stimmten Eigentümer auf 19 km nicht zu [johst-2020-werra-waldbaeche-enl].
+**Durchlässe durchgängig machen.** Rohrdurchlässe sind oft Wanderhindernisse; Furten, Rahmen- und Bogendurchlässe mit natürlicher Sohle sind besser [wellhaeuser-schmidt-2026-nwfva-pi-3-durchgaengigkeit]. Kosten siehe Tabelle. Maßstab ist der schwächste Schwimmer: Für die Groppe endet der Weg flussauf schon an Abstürzen von 18–20 cm [utzinger-1998-groppe-wanderhindernisse, S. 890]. An einem 25,7 km langen Schweizer Fluss lagen 48 solche Hindernisse; die Autoren raten, an den Mündungen zu beginnen und flussauf weiterzuarbeiten [ebd., S. 886, 890]. Im Werra-Projekt stimmten Eigentümer auf 19 km nicht zu [johst-2020-werra-waldbaeche-enl].
 
 **Quellen.** Quellwasser hat meist ganzjährig 7–11 °C; in mitteleuropäischen Quellen leben etwa 500 spezialisierte oder typische Arten [lfu-lbv-2023-quellbroschuere]. Im bayerischen Staatswald waren von 1.838 kartierten Quellen etwa 75 % unverändert und etwa 200 verbaut; Wildfütterungen sollen mindestens 10 m Abstand halten [lbv-2011-quellschutz-staatsforst]. Quellbereiche und naturnahe Bachabschnitte sind gesetzlich geschützte Biotope [bnatschg-2026, § 30 Abs. 2 Nr. 1 und 2].
 

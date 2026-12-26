@@ -803,5 +803,59 @@
     "fundstelle": "S. 141, Tab. 4",
     "status": "schaetzung",
     "anmerkung": "Tabelle im Scan schlecht lesbar; etwa die Hälfte der Vorkommen auf extensiven Weiden."
+  },
+  {
+    "id": "zg-ins-arion-ausbreitung-distanz",
+    "groesse": "Überbrückte Distanz des Thymian-Ameisenbläulings",
+    "wert": 250,
+    "einheit": "m",
+    "bezugsjahr": 2008,
+    "geltung": "England",
+    "quelle": "thomas-2009-maculinea-arion-schutz",
+    "fundstelle": "S. 81–83",
+    "status": "belegt",
+    "anmerkung": "keine Eier auf Flächen in 260–400 m; über Trittsteine 4,4 km in 14 Jahren"
+  },
+  {
+    "id": "zg-ins-arion-wirtsameise-mindestanteil",
+    "groesse": "Mindestanteil der Raupen im Bereich der Wirtsameise für wachsenden Bestand",
+    "wert": 68,
+    "einheit": "%",
+    "bezugsjahr": 2009,
+    "geltung": "England",
+    "quelle": "thomas-2009-maculinea-arion-schutz",
+    "fundstelle": "S. 81",
+    "status": "belegt",
+    "anmerkung": "Wirtsameise Myrmica sabuleti; Modell und Feldvergleich"
+  },
+  {
+    "id": "zg-ins-arion-rasenhoehe-wirtsameise-max",
+    "groesse": "Größte Rasenhöhe für die Wirtsameise des Thymian-Ameisenbläulings",
+    "spanne": [
+      1.4,
+      2.1
+    ],
+    "einheit": "cm",
+    "bezugsjahr": 2009,
+    "geltung": "England",
+    "quelle": "thomas-2009-maculinea-arion-schutz",
+    "fundstelle": "S. 82",
+    "status": "umstritten",
+    "anmerkung": "1,4 cm in den 1970er Jahren, 2,1 cm später; für wärmere Lagen Thüringens nicht als Schwelle verwenden"
+  },
+  {
+    "id": "zg-ins-arion-erholung-nach-aussetzung",
+    "groesse": "Dauer bis zum vollen Bestand nach Aussetzung des Thymian-Ameisenbläulings",
+    "spanne": [
+      5,
+      10
+    ],
+    "einheit": "Jahre",
+    "bezugsjahr": 2009,
+    "geltung": "England",
+    "quelle": "thomas-2009-maculinea-arion-schutz",
+    "fundstelle": "S. 82",
+    "status": "belegt",
+    "anmerkung": "nur auf Flächen mit wiederhergestellter Wirtsameise; eine Generation je Jahr"
   }
 ]

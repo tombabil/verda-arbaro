@@ -2,9 +2,9 @@
 titel: Waldfledermäuse – Bechsteinfledermaus und Mopsfledermaus
 thema: arten
 status: belegt
-stand: 2026-12-20
+stand: 2026-12-26
 geltung: Mitteleuropa; Bewertungsschwellen Bayern; Bestand und Gefährdung Thüringen (Rote Liste 2021)
-quellen: [ift-2021-bericht-rote-liste-fledermaeuse, tlubn-2021-rote-listen-thueringen, lwf-lfu-2014-kartieranleitung-bechsteinfledermaus, lwf-lfu-2014-kartieranleitung-mopsfledermaus, weber-2010-fledermausmanagement-ffh, hmluv-2025-naturschutzleitlinie-staatswald, bmel-2021-aufnahmeanweisung-bwi2022, dvl-2001-fledermaeuse-im-wald, dietz-simon-2008-fledermaeuse-kellerwald, wenger-2005-abendsegler-balzquartiere]
+quellen: [ift-2021-bericht-rote-liste-fledermaeuse, tlubn-2021-rote-listen-thueringen, lwf-lfu-2014-kartieranleitung-bechsteinfledermaus, lwf-lfu-2014-kartieranleitung-mopsfledermaus, weber-2010-fledermausmanagement-ffh, hmluv-2025-naturschutzleitlinie-staatswald, bmel-2021-aufnahmeanweisung-bwi2022, dvl-2001-fledermaeuse-im-wald, dietz-simon-2008-fledermaeuse-kellerwald, wenger-2005-abendsegler-balzquartiere, rueegger-2016-bat-boxes-review, zahn-hammer-2017-fledermauskaesten, rivers-2006-schwaermen-fransenfledermaus]
 ---
 
 # Waldfledermäuse – Bechsteinfledermaus und Mopsfledermaus
@@ -107,6 +107,13 @@ Die BWI erfasst an stehendem Totholz, ob Rindentaschen über 500 cm² vorhanden 
 **Großer Abendsegler** (Rote Liste Thüringen 1): Wochenstuben 20–50 Weibchen, Quartierwechsel unter Umständen alle 2–3 Tage, Quartiere oft 10 km und weiter vom Jagdgebiet; Kleiner Abendsegler bis 70 Weibchen [dvl-2001-fledermaeuse-im-wald, S. 7]. Für eine Bestandessimulation zählt beim Abendsegler vor allem das Angebot an Spechthöhlen in starken Bäumen; das Jagdgebiet liegt meist außerhalb.
 
 **Balzrufe des Großen Abendseglers.** Ab August besetzen Männchen Baumhöhlen als Paarungsquartiere und rufen von dort regelmäßig, um Weibchen anzulocken und das Quartier abzugrenzen; Balz und Paarung fallen in die Zeit der beginnenden Rückwanderung in die Winterquartiere [wenger-2005-abendsegler-balzquartiere, S. 181–183]. Anders als die Ortungsrufe reichen Teile des Balzrufs unter etwa 16 kHz und sind als hohes Fiepen ohne Detektor hörbar [wenger-2005-abendsegler-balzquartiere, Abb. 4]. Beobachtet wurde das in einem Würzburger Stadtpark an 14 Stellen im August 2004; Rufhäufigkeiten fehlen. Einbindung in die Klangkulisse im Eintrag `waldlaute-saeuger-amphibien-insekten-umwelt.md`.
+
+**Fledermauskästen (ergänzt 26.12.2026).** Preise und bayerische Besiedlungszahlen stehen in `../betrieb/bauwerke-und-anlagen-im-revier.md`. Eine Übersicht über 109 Arbeiten zeigt, was Kästen leisten und was nicht:
+- **Arten:** Häufig in Kästen und dort auch mit Jungen sind unter anderem Bechstein-, Fransen- und Wasserfledermaus, Großer Abendsegler und Braunes Langohr. Für die Mopsfledermaus gibt es dort nur einen Beleg [rueegger-2016-bat-boxes-review, Tab. 1, S. 282]. In Bayern hatte sie dagegen in einem Drittel der Kastengruppen, in denen sie vorkam, Wochenstuben [zahn-hammer-2017-fledermauskaesten, S. 30].
+- **Ersatz für Höhlenbäume:** Kästen sind ein schlechter Ersatz und rechtfertigen das Fällen von Höhlenbäumen nicht [rueegger-2016-bat-boxes-review, S. 293]. Dass sie Bestände vermehren, ist kaum belegt [ebd., S. 285]; möglich ist, dass sie nur die ohnehin häufigen Arten stärken [ebd., S. 287].
+- **Winter:** Übliche Kästen sind nicht frostsicher. In einem deutschen Fall starben 20 von 80 Abendseglern, die im Kasten überwinterten [ebd., S. 288].
+- **Haltbarkeit:** Holzbeton 25–30 Jahre, Holz oft nur 5–10 [ebd., S. 291]. Empfohlen werden 2–8 Kästen je 10 ha in Gruppen mit verschiedener Besonnung [ebd., S. 290].
+- **Ortstreue:** In 500 südenglischen Kästen wurde keine als Jungtier beringte Fransenfledermaus später an einem anderen Ort gefangen (42 wiedergefangene Tiere) [rivers-2006-schwaermen-fransenfledermaus, Tab. 5, S. 222]. Für das Spiel spricht das für langsame Neubesiedlung entfernter Waldteile (eigene Folgerung).
 
 **Widersprüche.** Koloniegröße der Mopsfledermaus: oft nicht mehr als 10–15 Weibchen [dvl-2001-fledermaeuse-im-wald, S. 10], in totholzreichen Wäldern anderswo deutlich größere Gruppen (Sekundärangabe, hier nicht belegt). Quartierwechsel der Bechsteinfledermaus: alle zwei Tage (DVL) gegenüber 2,7 Tagen (Kellerwald). Fledermausdaten aus dem Hainich selbst wurden in frei zugänglichen Quellen nicht gefunden.
 

@@ -2,9 +2,9 @@
 titel: Röhrichte und Großseggenriede – Typen, Schutz, Thüringer Bestand und Zustände für die Simulation
 thema: wasser-landschaft
 status: schaetzung
-stand: 2026-12-21
+stand: 2026-12-26
 geltung: Thüringen (Biotoptypen, Rote Liste, Flächen, Schutzrecht); Bayern und Norddeutschland für Sukzession und LRT-Abgrenzung; kontinentale Region Deutschlands für den Erhaltungszustand
-quellen: [tlubn-2021-rote-listen-thueringen, tmuen-2024-lage-der-natur-thueringen, bnatschg-2026, thuernatg-2019, lfu-lwf-2022-handbuch-lrt-bayern, bfn-2025-ffh-bericht-lrt-kon, hiekel-2004-naturraeume-thueringens, mueller-1992-feuchtgruenlandbrachen, anl-1995-lpk-streuwiesen-pflege, anl-1994-lpk-feuchtwiesen-pflege, eu-2016-1141-unionsliste]
+quellen: [tlubn-2021-rote-listen-thueringen, tmuen-2024-lage-der-natur-thueringen, bnatschg-2026, thuernatg-2019, lfu-lwf-2022-handbuch-lrt-bayern, bfn-2025-ffh-bericht-lrt-kon, hiekel-2004-naturraeume-thueringens, mueller-1992-feuchtgruenlandbrachen, anl-1995-lpk-streuwiesen-pflege, anl-1994-lpk-feuchtwiesen-pflege, eu-2016-1141-unionsliste, rehounkova-prach-2006-gravel-sand-pits, menard-2002-horses-cattle-wetlands]
 ---
 
 # Röhrichte und Großseggenriede
@@ -64,7 +64,8 @@ Thüringer Biotoptypen-Trends: Schilf-, Rohrkolben-, Rohrglanzgras- und Großseg
 
 - **Entstehung aus Grünland.** Auf nassen, nährstoffreichen Wiesen entstehen nach Nutzungsaufgabe Rohrglanzgras- und Wasserschwadenbestände; sie bestehen nach 30 Jahren Brache noch ohne Gehölze, weil Halme und Streu die Keimlinge beschatten [mueller-1992-feuchtgruenlandbrachen, S. 223]. Überflutete Steifseggen-Streuwiesen sind nach fünf Jahren Brache oft dicht verschilft [anl-1995-lpk-streuwiesen-pflege, S. 220].
 - **Verbuschung bleibt langsam.** In sehr nassen Großseggenriedern sterben gepflanzte Gehölze meist bald ab [anl-1995-lpk-streuwiesen-pflege, S. 225]; Gehölze kommen eher über Wurzelsprosse benachbarter Grau- und Ohrweiden; Endstadium sind feuchte Erlenwälder [anl-1994-lpk-feuchtwiesen-pflege, S. 124].
-- **Verlandungsfolge.** Die übliche Lehrmeinung lautet: offenes Wasser → Röhricht → Großseggenried → Weidengebüsch → Erlen- oder Birkenbruch. Eine belegte Zeitskala für Thüringen wurde nicht gefunden (offen).
+- **Verlandungsfolge.** Die übliche Lehrmeinung lautet: offenes Wasser → Röhricht → Großseggenried → Weidengebüsch → Erlen- oder Birkenbruch. Eine belegte Zeitskala für Thüringen wurde nicht gefunden (offen). Einen Anhalt geben Sand- und Kiesgruben in Tschechien: Flach überstaute Stellen (5–20 cm) trugen auch nach über 40 Jahren Großseggen, Schilf und Rohrkolben ohne Gehölze. Lag das Grundwasser 0–1 m unter Flur, herrschten nach 26–40 Jahren Sträucher und Bäume, danach Erlen- und Weidenbruch [rehounkova-prach-2006-gravel-sand-pits, S. 585, 587, Tab. 4]. Das sind Rohböden ohne Torf; in alten Verlandungsmooren kann es anders laufen.
+- **Pferd und Rind im Röhricht.** In der Camargue hielten beide Schilf und Strandsimse kurz. Schmalblättrigen Rohrkolben fraßen nur die Rinder [menard-2002-horses-cattle-wetlands, S. 126, 131]. Im Winter standen beide überwiegend im Grünland [ebd., S. 125]. Beobachtet wurde das an der Mittelmeerküste, ohne Zaunvergleich.
 - **Neophyten.** Drüsiges Springkraut und Japanischer Staudenknöterich stehen auf der EU-Liste invasiver Arten [eu-2016-1141-unionsliste, Anhang]; Einzelheiten im Eintrag „Feuchtwiesen, Hochstaudenfluren und Neophyten“ dieses Ordners.
 
 ## Eingriffe eines Eigentümers
@@ -88,13 +89,13 @@ Vom Wald umschlossene Teiche und Moore gehören in Thüringen zum Wald (siehe Ei
 - **Objektart:** Fläche. Attribute: Wasserstand (Überstau, flurnah, wechselnass), Nährstoffstufe (arm/reich), Kalk (ja/nein), Nutzung (keine, Winterschnitt), Typ (Schilf, Rohrkolben, Rohrglanzgras, Wasserschwaden, Teichsimse, Schneide, Großseggen).
 - **Zustände:** Wasserröhricht (im Wasser) – Landröhricht – Großseggenried – Weidengebüsch.
 - **Übergänge (belegt):** Nasse Feuchtwiese ohne Nutzung → Röhricht oder Hochstaudenflur in 4–7 Jahren (`gw-fe-brache-feuchtwiese-hochstauden`); überflutete Seggen-Streuwiese → dichtes Schilf in etwa 5 Jahren (`gw-fe-streuwiese-verschilfung`); Röhricht/Hochstaudenbrache bleibt mindestens 30 Jahre gehölzfrei (`gw-fe-brache-dauerstadium`).
-- **Spielannahmen:** Röhricht → Weidengebüsch nur, wenn Weiden in weniger als 50 m stehen, dann in 20–40 Jahren; Wiedervernässung einer nährstoffreichen Brache → Röhricht in 2–5 Jahren; Winterschnitt hält den Zustand, Sommerschnitt ist gesperrt (`gw-fe-roehrichtschnitt-sperrzeit`).
+- **Spielannahmen:** Röhricht → Weidengebüsch nur, wenn Weiden in weniger als 50 m stehen, dann in 20–40 Jahren und nur, wenn die Fläche nicht dauernd überstaut ist (der Zeitraum passt zu den nassen Kiesgrubenflächen bei [rehounkova-prach-2006-gravel-sand-pits, S. 587]); Wiedervernässung einer nährstoffreichen Brache → Röhricht in 2–5 Jahren; Winterschnitt hält den Zustand, Sommerschnitt ist gesperrt (`gw-fe-roehrichtschnitt-sperrzeit`).
 - **Belohnung:** Röhrichtvögel (Rohrammer, Rohrsänger) ab einer Mindestgröße; Rohrdommel nur bei großen, wasserstehenden Röhrichten (Spielannahme: über 5 ha).
 - Kennzahlen: `gw-fe-…` in `../zahlen/gewaesser-feucht.json`.
 
 ## Offene Fragen
 
 - Thüringer Flächen getrennt nach Röhricht und Großseggenried (OBK-Daten beim TLUBN, Landesseite mit Bot-Prüfung).
-- Zeitskala der Verlandung und des Übergangs Großseggenried → Bruchwald in Mittelgebirgen.
+- Zeitskala der Verlandung und des Übergangs Großseggenried → Bruchwald in Mittelgebirgen; belegt sind nur Grubenflächen auf Rohboden.
 - Kosten des Winterschnitts von Schilf je ha.
 - Wirkung von Schalenwild (Suhlen, Wechsel) auf Röhrichte.

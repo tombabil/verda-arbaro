@@ -28,4 +28,4 @@ Wiederholung historischer Vegetationsaufnahmen (1950er/60er Jahre gegenüber 200
 
 ## Grenzen
 
-Mittelwerte über alle Regionen, Thüringer Werte nicht getrennt ausgewiesen; die ausführliche Auswertung der Äcker steht im Fachartikel Meyer et al. 2013 (nicht frei gelesen).
+Mittelwerte über alle Regionen, Thüringer Werte nicht getrennt ausgewiesen; die ausführliche Auswertung derselben Ackeraufnahmen steht in meyer-2013-ackerarten-verluste. Deren Werte für Kalkäcker stammen nur aus den drei Thüringer Gebieten.

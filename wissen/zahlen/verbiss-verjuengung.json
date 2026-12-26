@@ -7146,5 +7146,53 @@
     "fundstelle": "Tab. 1, S. 5",
     "status": "belegt",
     "anmerkung": "Standardfehler 4,6"
+  },
+  {
+    "id": "vb-sm-zaunverlust-auerhuhn-jungvoegel-moss",
+    "groesse": "Verlust junger Auerhühner durch Zaunkollision, September bis Mai",
+    "wert": 24,
+    "spanne": [
+      12,
+      41
+    ],
+    "einheit": "%",
+    "bezugsjahr": 1997,
+    "geltung": "Schottland, besenderte Vögel 1989–1997",
+    "quelle": "moss-2000-auerhuhn-demografie-schottland",
+    "fundstelle": "S. 263, Tab. 2–3",
+    "status": "belegt",
+    "anmerkung": "95-%-Vertrauensbereich; neun Monate, nicht ganzes Jahr; 8 Zaunopfer. Enthält die 29 Vögel aus Catt u. a. 1994. Nicht auf Thüringen übertragbar."
+  },
+  {
+    "id": "vb-sm-zaunverlust-auerhuhn-altvoegel-moss",
+    "groesse": "Jährlicher Verlust erwachsener Auerhühner durch Zaunkollision",
+    "wert": 8,
+    "spanne": [
+      2,
+      14
+    ],
+    "einheit": "%/Jahr",
+    "bezugsjahr": 1997,
+    "geltung": "Schottland, besenderte Vögel 1989–1997",
+    "quelle": "moss-2000-auerhuhn-demografie-schottland",
+    "fundstelle": "S. 263, Tab. 2–3",
+    "status": "belegt",
+    "anmerkung": "95-%-Vertrauensbereich; 4 Zaunopfer, alles Hennen. Nicht auf Thüringen übertragbar."
+  },
+  {
+    "id": "vb-sm-auerhuhn-ueberleben-altvoegel-moss",
+    "groesse": "Jährliches Überleben erwachsener Auerhühner",
+    "wert": 72,
+    "spanne": [
+      60,
+      81
+    ],
+    "einheit": "%/Jahr",
+    "bezugsjahr": 1997,
+    "geltung": "Schottland, besenderte Vögel 1989–1997",
+    "quelle": "moss-2000-auerhuhn-demografie-schottland",
+    "fundstelle": "S. 262–264, Tab. 3",
+    "status": "belegt",
+    "anmerkung": "95-%-Vertrauensbereich; Hennen 63 %, Hähne 81 %; Jungvögel 50 % (32–66 %)"
   }
 ]

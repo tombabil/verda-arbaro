@@ -2,9 +2,9 @@
 titel: Teiche und Teichwirtschaft in Thüringen – Waldteiche, Karpfenteiche, Himmelsteiche, Erträge, Kosten, Förderung
 thema: wasser-landschaft
 status: belegt
-stand: 2026-12-23
-geltung: Thüringen (Statistik, Förderung, Teichgebiete); Sachsen und Bayern (Bewirtschaftung, Ertrag, Kosten)
-quellen: [bundestag-2025-drs-21-613-teichwirtschaft, tls-2026-aquakultur-thueringen-2025, tls-2026-pm-138-speisefisch, destatis-2026-pm-188-aquakultur, tlt-2025-drs-8-1334-fischfauna, tlt-2025-drs-8-2388-emfaf, tmuenf-2026-emfaf-projektbericht-untermassfeld, naturpark-2023-plothen-broschuere, ibis-2014-managementplan-dreba-plothen, fuellner-2007-karpfenteichwirtschaft-gfp, oberle-2022-oekonomik-karpfenteichwirtschaft, oberle-2020-teichboeden, anl-1995-lpk-teiche-pflegekonzept, tlubn-2021-rote-listen-thueringen, lfu-2007-lrt-stillgewaesser-bayern, tlt-2022-drs-7-6322-verschlammung, tlt-2022-drs-7-6725-stauanlagen, thuerfischg-2014, tlt-2025-drs-8-2183-kormoranbericht, tmuen-2023-nalap-richtlinie, beiersdorf-ullmann-2011-kostendatei-landschaftspflege, naturstiftung-david-2020-steckbriefe-waldbach]
+stand: 2026-12-26
+geltung: Thüringen (Statistik, Förderung, Teichgebiete); Sachsen und Bayern (Bewirtschaftung, Ertrag, Kosten); Estland (Fische und Lurche)
+quellen: [bundestag-2025-drs-21-613-teichwirtschaft, tls-2026-aquakultur-thueringen-2025, tls-2026-pm-138-speisefisch, destatis-2026-pm-188-aquakultur, tlt-2025-drs-8-1334-fischfauna, tlt-2025-drs-8-2388-emfaf, tmuenf-2026-emfaf-projektbericht-untermassfeld, naturpark-2023-plothen-broschuere, ibis-2014-managementplan-dreba-plothen, fuellner-2007-karpfenteichwirtschaft-gfp, oberle-2022-oekonomik-karpfenteichwirtschaft, oberle-2020-teichboeden, anl-1995-lpk-teiche-pflegekonzept, tlubn-2021-rote-listen-thueringen, lfu-2007-lrt-stillgewaesser-bayern, tlt-2022-drs-7-6322-verschlammung, tlt-2022-drs-7-6725-stauanlagen, thuerfischg-2014, tlt-2025-drs-8-2183-kormoranbericht, tmuen-2023-nalap-richtlinie, beiersdorf-ullmann-2011-kostendatei-landschaftspflege, naturstiftung-david-2020-steckbriefe-waldbach, rannap-2009-restoring-ponds-amphibians]
 ---
 
 # Teiche und Teichwirtschaft
@@ -41,7 +41,7 @@ Rote-Liste-Status Thüringen 2021 in Klammern [tlubn-2021-rote-listen-thueringen
 
 - **Fische:** Karpfen (*), Schleie (*), Hecht (*), Karausche (2), Moderlieschen (G/*), Bitterling (1); Neozoen Blaubandbärbling, Regenbogenforelle (nicht bewertet).
 - **Pflanzen:** Teichbodenflora mit Tännel-Arten (1–2), Nadel-Sumpfsimse (2), Braunem Zypergras (3), Pillenfarn (1); Schwimmblatt mit Weißer Seerose (*), Großer Teichrose (3), Kleiner Seerose (1).
-- **Lurche:** In einem extensiv genutzten Plothener Karpfenteich laichen zehn Arten, darunter Moorfrosch, Knoblauchkröte, Laubfrosch, Kleiner Wasserfrosch und Kammmolch [tlubn-2021-rote-listen-thueringen, Lurche S. 78].
+- **Lurche:** In einem extensiv genutzten Plothener Karpfenteich laichen zehn Arten, darunter Moorfrosch, Knoblauchkröte, Laubfrosch, Kleiner Wasserfrosch und Kammmolch [tlubn-2021-rote-listen-thueringen, Lurche S. 78]. Das ist der Sonderfall des extensiven Teichs. In Estland, wo meist Giebel in den Gewässern lebten, war der Kammmolch in 14 % der Gewässer mit Fischen und in 32 % der fischfreien, die Knoblauchkröte nur in fischfreien (eigene Rechnung aus Tab. 3) [rannap-2009-restoring-ponds-amphibians, S. 92].
 - **Vögel:** Rohrweihe (*), Zwerg- und Haubentaucher (*), Krickente (1), Knäkente (1), Löffelente (3), Tafelente (V), Rohrdommel (2); Graureiher und Kormoran siehe Eintrag `../arten/graureiher-kormoran.md`.
 - **Muscheln:** Große Teichmuschel (2); kurzes winterliches Ablassen ist für sie problematisch [naturpark-2023-plothen-broschuere, S. 42 ff.].
 - **Säuger:** Fischotter (3), Biber (3), Bisam und Nutria (Neozoen).

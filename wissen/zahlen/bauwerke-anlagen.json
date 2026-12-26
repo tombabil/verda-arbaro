@@ -938,5 +938,35 @@
     "fundstelle": "PDF-S. 4, eigene Rechnung",
     "status": "belegt",
     "anmerkung": "200 Bänke, 55 Tische, 18 Liegen, 221.985 EUR; kein reiner Bankpreis"
+  },
+  {
+    "id": "bw-fledermauskasten-lebensdauer-holz",
+    "groesse": "Lebensdauer Fledermauskasten aus Holz",
+    "spanne": [
+      5,
+      10
+    ],
+    "einheit": "Jahre",
+    "bezugsjahr": 2016,
+    "geltung": "international (Übersicht)",
+    "quelle": "rueegger-2016-bat-boxes-review",
+    "fundstelle": "S. 291",
+    "status": "schaetzung",
+    "anmerkung": "Widerspruch zu huebner-2002 (mindestens 20 Jahre bei Wartung)"
+  },
+  {
+    "id": "bw-fledermauskasten-dichte",
+    "groesse": "Empfohlene Dichte von Fledermauskästen",
+    "spanne": [
+      2,
+      8
+    ],
+    "einheit": "Kästen je 10 ha",
+    "bezugsjahr": 2016,
+    "geltung": "international (Übersicht)",
+    "quelle": "rueegger-2016-bat-boxes-review",
+    "fundstelle": "S. 290",
+    "status": "schaetzung",
+    "anmerkung": "Empfehlungen verschiedener Arbeiten"
   }
 ]

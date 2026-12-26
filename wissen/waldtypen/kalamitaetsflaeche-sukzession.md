@@ -2,9 +2,9 @@
 titel: Kalamitäts- und Kahlfläche mit Sukzession – Pionierwald aus Birke, Aspe, Eberesche und Weide
 thema: waldtypen
 status: umstritten
-stand: 2026-12-22
+stand: 2026-12-26
 geltung: Thüringen (Flächen, Kyrill-Beispiel); Ablauf aus Südniedersachsen (Göttinger Wald) und europäischen Studien
-quellen: [stiegler-2016-sturmwurf-hochgebirge-wiederbewaldung, tlubn-2021-rote-listen-thueringen, huth-2020-wiederbewaldung-kyrill, dierschke-2014-sukzession-kahlschlag, wagner-2022-wiederbewaldung-schadflaechen, schmidt-2019-pionierbaumarten, ffk-gotha-2024-bwi4-thueringen, tlwjf-2003-steckbriefe-wald-lrt-thueringen, thueringenforst-2015-baumartenempfehlung-tabellenwerk, nlp-hainich-2026-website, pefc-thueringen-2025-waldbericht, arenhoevel-2017-fichte-thueringen, thueringenforst-2025-waldschutzinfo-buchdrucker, dengler-2023-eive, schmidt-2011-waldartenliste-gefaesspflanzen, henkel-1989-schneebruchflaechen-thueringer-gebirge, schreiner-2001-brombeeren-nadelwald, gaudio-2011-licht-unterwuchs, boehmer-2010-etablierungsblockaden, graser-2023-stoerung-harz-voegel, tiebel-2017-strukturelemente-voegel, mey-1997-thueringer-wald-offenlandvoegel, mueller-kroehling-2005-reptilien-wald, hartel-2025-gelbbauchunke-fahrspuren, fuerjes-miko-2025-waldameisen, potterf-2026-verjuengung-fehlanpassung, seidl-2024-reorganisation-stoerungsflaechen, jonasova-2004-verjuengung-borkenkaefer, kramer-2014-verjuengung-wind, macek-2017-fichte-saemlinge-nach-borkenkaefer, tiebel-2020-samenbaeume-pionierbaumarten]
+quellen: [stiegler-2016-sturmwurf-hochgebirge-wiederbewaldung, tlubn-2021-rote-listen-thueringen, huth-2020-wiederbewaldung-kyrill, dierschke-2014-sukzession-kahlschlag, wagner-2022-wiederbewaldung-schadflaechen, schmidt-2019-pionierbaumarten, ffk-gotha-2024-bwi4-thueringen, tlwjf-2003-steckbriefe-wald-lrt-thueringen, thueringenforst-2015-baumartenempfehlung-tabellenwerk, nlp-hainich-2026-website, pefc-thueringen-2025-waldbericht, arenhoevel-2017-fichte-thueringen, thueringenforst-2025-waldschutzinfo-buchdrucker, dengler-2023-eive, schmidt-2011-waldartenliste-gefaesspflanzen, henkel-1989-schneebruchflaechen-thueringer-gebirge, schreiner-2001-brombeeren-nadelwald, gaudio-2011-licht-unterwuchs, boehmer-2010-etablierungsblockaden, graser-2023-stoerung-harz-voegel, tiebel-2017-strukturelemente-voegel, mey-1997-thueringer-wald-offenlandvoegel, mueller-kroehling-2005-reptilien-wald, hartel-2025-gelbbauchunke-fahrspuren, fuerjes-miko-2025-waldameisen, potterf-2026-verjuengung-fehlanpassung, seidl-2024-reorganisation-stoerungsflaechen, jonasova-2004-verjuengung-borkenkaefer, kramer-2014-verjuengung-wind, macek-2017-fichte-saemlinge-nach-borkenkaefer, tiebel-2020-samenbaeume-pionierbaumarten, novak-prach-2003-basalt-quarries, rehounkova-prach-2006-gravel-sand-pits]
 ---
 
 # Kalamitätsfläche und Sukzession zum Pionierwald
@@ -117,6 +117,8 @@ Grobes Schema (aus den Quellen oben zusammengesetzt, eigene Synthese):
 3. Jahr 10–30: Pionierwald; darunter Schattbaumarten (Buche, Fichte, Ahorn).
 4. Ab Jahr 20–40: Zwischenwald; auf Fichtenstandorten Fichtendominanz, auf Buchenstandorten Buchen-Unterstand.
 5. Schlusswald: auch nach 43 Jahren nicht erreicht [dierschke-2014-sukzession-kahlschlag, S. 123].
+
+Zum Vergleich: Auf Rohboden in Steinbrüchen und Kiesgruben erscheinen Bäume nach 11–25 Jahren und herrschen erst nach 26–40 [novak-prach-2003-basalt-quarries, S. 114, Abb. 5; rehounkova-prach-2006-gravel-sand-pits, S. 587, Tab. 4]. Auf Waldboden geht es schneller; diese Zeiten sind nicht auf Kalamitätsflächen zu übertragen.
 
 Im Hainich kommen in Lücken zuerst Pionierbäume, später setzt sich die Buche durch [nlp-hainich-2026-website, Seite „Natur“].
 

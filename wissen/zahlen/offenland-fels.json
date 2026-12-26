@@ -546,7 +546,7 @@
     "quelle": "rehounkova-2011-bergbaufolgeflaechen-tschechien",
     "fundstelle": "PDF-S. 28–29",
     "status": "belegt",
-    "anmerkung": "kühl-feucht: trockene Stellen binnen weniger Jahre Wald; warm-trocken: jahrzehntelang Waldsteppe"
+    "anmerkung": "Übersichtsangabe; kühl-feucht: trockene Stellen „binnen weniger Jahre“ Wald, warm-trocken jahrzehntelang Waldsteppe. Die Originalarbeit (rehounkova-prach-2006-gravel-sand-pits, S. 587, Tab. 4) nennt erste Bäume nach 11–25 und Baumherrschaft erst nach 26–40 Jahren"
   },
   {
     "id": "olf-sukzession-halde-gehoelzdeckung-trocken",
@@ -663,5 +663,92 @@
     "quelle": "rehounkova-2011-bergbaufolgeflaechen-tschechien",
     "fundstelle": "PDF-S. 12",
     "status": "schaetzung"
+  },
+  {
+    "id": "olf-sukzession-basalt-feucht-baumdominanz",
+    "groesse": "Alter, in dem Bäume in Basaltbrüchen vorherrschen (kühl-feucht)",
+    "spanne": [
+      26,
+      40
+    ],
+    "einheit": "Jahre",
+    "bezugsjahr": 2003,
+    "geltung": "Tschechien, 601–820 mm, 6,1–7,5 °C",
+    "quelle": "novak-prach-2003-basalt-quarries",
+    "fundstelle": "S. 114, Abb. 5",
+    "status": "belegt",
+    "anmerkung": "Altersklasse, nicht Messung an derselben Fläche; junge Bäume ab 11–25 Jahren; danach Wald"
+  },
+  {
+    "id": "olf-sukzession-basalt-mittel-strauchdominanz",
+    "groesse": "Alter, in dem Sträucher in Basaltbrüchen vorherrschen (mittlere Niederschläge)",
+    "spanne": [
+      26,
+      40
+    ],
+    "einheit": "Jahre",
+    "bezugsjahr": 2003,
+    "geltung": "Tschechien, 501–600 mm, 7,6–9,0 °C",
+    "quelle": "novak-prach-2003-basalt-quarries",
+    "fundstelle": "S. 114, Abb. 5",
+    "status": "belegt",
+    "anmerkung": "Danach verbuschter Wald mit lockerer Baumschicht. Bei 460–500 mm bleibt Grasland, nach über 40 Jahren verbuscht"
+  },
+  {
+    "id": "olf-sukzession-basalt-spenderentfernung-trockenrasen",
+    "groesse": "Größte Entfernung des Trockenrasens, aus dem Arten in Basaltbrüche einwandern",
+    "wert": 30,
+    "einheit": "m",
+    "bezugsjahr": 2003,
+    "geltung": "Tschechien, Basaltbrüche",
+    "quelle": "novak-prach-2003-basalt-quarries",
+    "fundstelle": "S. 114–115",
+    "status": "belegt",
+    "anmerkung": "Untersucht wurde Vorkommen bis 30 m"
+  },
+  {
+    "id": "olf-sukzession-grube-trocken-kuehl-erste-baeume",
+    "groesse": "Alter der ersten Bäume in trockenen Sand- und Kiesgruben (kühl)",
+    "spanne": [
+      11,
+      25
+    ],
+    "einheit": "Jahre",
+    "bezugsjahr": 2004,
+    "geltung": "Tschechien, 551–780 mm, Grundwasser tiefer als 1 m",
+    "quelle": "rehounkova-prach-2006-gravel-sand-pits",
+    "fundstelle": "S. 587, Tab. 4",
+    "status": "belegt",
+    "anmerkung": "Altersklasse"
+  },
+  {
+    "id": "olf-sukzession-grube-trocken-kuehl-baumdominanz",
+    "groesse": "Alter, in dem Bäume in trockenen Sand- und Kiesgruben vorherrschen (kühl)",
+    "spanne": [
+      26,
+      40
+    ],
+    "einheit": "Jahre",
+    "bezugsjahr": 2004,
+    "geltung": "Tschechien, 551–780 mm, Grundwasser tiefer als 1 m",
+    "quelle": "rehounkova-prach-2006-gravel-sand-pits",
+    "fundstelle": "S. 587, Tab. 4",
+    "status": "belegt",
+    "anmerkung": "Zusammen mit Gräsern; danach Laubwald. Warm-trocken (480–550 mm) nur verbuschtes Grasland"
+  },
+  {
+    "id": "olf-sukzession-grube-nass-gehoelzdominanz",
+    "groesse": "Alter, in dem Sträucher und Bäume in nassen Sand- und Kiesgruben vorherrschen",
+    "spanne": [
+      26,
+      40
+    ],
+    "einheit": "Jahre",
+    "bezugsjahr": 2004,
+    "geltung": "Tschechien, Grundwasser 0–1 m unter Flur",
+    "quelle": "rehounkova-prach-2006-gravel-sand-pits",
+    "fundstelle": "S. 587, Tab. 4",
+    "status": "belegt",
+    "anmerkung": "Erste Sträucher nach 4–10 Jahren; danach Erlen- und Weidenbruch"
   }
 ]

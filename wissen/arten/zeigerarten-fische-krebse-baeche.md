@@ -4,14 +4,14 @@ thema: arten
 status: belegt
 stand: 2026-12-26
 geltung: Thüringen (Rote Liste 2021); Bewertungsschemata Deutschland; Orientierungswerte Bundesrecht; Lebensweise Mitteleuropa (vor allem hessische Gutachten)
-quellen: [tlubn-2021-rote-listen-thueringen, bfn-blak-2017-bewertungsschemata-ffh-arten, ogewv-2026, broadmeadow-2011-ufergehoelz-wassertemperatur, hlnug-2005-artgutachten-groppe, hlnug-2020-artensteckbrief-groppe, hlnug-2006-artgutachten-steinkrebs, hlnug-2020-artensteckbrief-steinkrebs, tmuen-2024-lage-der-natur-thueringen, tlt-2022-drs-7-5850-durchgaengigkeit, tlt-2025-drs-8-1334-fischfauna, thuerfischg-2014, eu-2016-1141-unionsliste, ffh-richtlinie-2013, bartschv-2026, waldmann-2019-flusskrebse-deutschland, elliott-elliott-2010-temperatur-salmoniden, bubb-2004-signalkrebs-ausbreitung, bubb-2005-signalkrebs-einzugsgebiet, bubb-2006-signalkrebs-pit-telemetrie, bernardo-2011-signalkrebs-portugal]
+quellen: [tlubn-2021-rote-listen-thueringen, bfn-blak-2017-bewertungsschemata-ffh-arten, ogewv-2026, broadmeadow-2011-ufergehoelz-wassertemperatur, hlnug-2005-artgutachten-groppe, hlnug-2020-artensteckbrief-groppe, hlnug-2006-artgutachten-steinkrebs, hlnug-2020-artensteckbrief-steinkrebs, tmuen-2024-lage-der-natur-thueringen, tlt-2022-drs-7-5850-durchgaengigkeit, tlt-2025-drs-8-1334-fischfauna, thuerfischg-2014, eu-2016-1141-unionsliste, ffh-richtlinie-2013, bartschv-2026, waldmann-2019-flusskrebse-deutschland, elliott-elliott-2010-temperatur-salmoniden, bubb-2004-signalkrebs-ausbreitung, bubb-2005-signalkrebs-einzugsgebiet, bubb-2006-signalkrebs-pit-telemetrie, bernardo-2011-signalkrebs-portugal, utzinger-1998-groppe-wanderhindernisse]
 ---
 
 # Zeigerarten Fische und Krebse kleiner Bäche
 
 ## Kurzfassung
 
-In kleinen Mittelgebirgsbächen zeigen wenige Arten, ob ein Bach kühl, sauerstoffreich, durchgängig und am Grund locker-kiesig ist. **Westgroppe** und **Bachneunauge** sind die empfindlichsten Fischzeiger: Die Groppe kann schon 20 cm hohe Abstürze nicht überwinden und verschwindet oberhalb davon allmählich [hlnug-2005-artgutachten-groppe, S. 76–77, 82]; das Bachneunauge braucht als Larve feinen, sauberen Sand und als Laichtier lockeren Kies. Die **Bachforelle** ist die Leitart der Forellenregion und zeigt Wassertemperatur an: Jungfische sterben, wenn 22–25 °C mehrere Tage anhalten, Eier vertragen höchstens 13 °C [elliott-elliott-2010-temperatur-salmoniden, Tab. I, S. 1796]. Bei den Krebsen ist der heimische **Steinkrebs** in Thüringen vom Aussterben bedroht und lebt hier an seiner nördlichen Arealgrenze [tmuen-2024-lage-der-natur-thueringen, S. 94]. Sein Gegenspieler ist der eingeschleppte **Signalkrebs**, der die Krebspest überträgt und auf der EU-Liste invasiver Arten steht [eu-2016-1141-unionsliste, Ergänzung 21.12.2026]. Groppe und Bachneunauge haben sich in Thüringen erholt (Groppe aus der Roten Liste entlassen, Bachneunauge von 2 auf V); Hauptprobleme bleiben verschlammter Kies, Wehre und Stoffeinträge [tlubn-2021-rote-listen-thueringen, Kapitel Fische S. 89–90].
+In kleinen Mittelgebirgsbächen zeigen wenige Arten, ob ein Bach kühl, sauerstoffreich, durchgängig und am Grund locker-kiesig ist. **Westgroppe** und **Bachneunauge** sind die empfindlichsten Fischzeiger: Die Groppe kann schon 18–20 cm hohe Abstürze nicht überwinden [utzinger-1998-groppe-wanderhindernisse, S. 886, 890] und verschwindet oberhalb davon allmählich [hlnug-2005-artgutachten-groppe, S. 82]; das Bachneunauge braucht als Larve feinen, sauberen Sand und als Laichtier lockeren Kies. Die **Bachforelle** ist die Leitart der Forellenregion und zeigt Wassertemperatur an: Jungfische sterben, wenn 22–25 °C mehrere Tage anhalten, Eier vertragen höchstens 13 °C [elliott-elliott-2010-temperatur-salmoniden, Tab. I, S. 1796]. Bei den Krebsen ist der heimische **Steinkrebs** in Thüringen vom Aussterben bedroht und lebt hier an seiner nördlichen Arealgrenze [tmuen-2024-lage-der-natur-thueringen, S. 94]. Sein Gegenspieler ist der eingeschleppte **Signalkrebs**, der die Krebspest überträgt und auf der EU-Liste invasiver Arten steht [eu-2016-1141-unionsliste, Ergänzung 21.12.2026]. Groppe und Bachneunauge haben sich in Thüringen erholt (Groppe aus der Roten Liste entlassen, Bachneunauge von 2 auf V); Hauptprobleme bleiben verschlammter Kies, Wehre und Stoffeinträge [tlubn-2021-rote-listen-thueringen, Kapitel Fische S. 89–90].
 
 Gewässertypen, Ufergehölz-Wirkung, Fischregionen und Renaturierung stehen in „Waldbäche und kleine Flüsse“ (wissen/wasser-landschaft/waldbaeche-und-kleine-fluesse.md) und werden hier nicht wiederholt.
 
@@ -61,14 +61,15 @@ Gewässertypen, Ufergehölz-Wirkung, Fischregionen und Renaturierung stehen in �
 
 **Messbare Ansprüche.**
 - Bodenfisch ohne Schwimmblase, höchstens etwa 15 cm; laicht im März und April bei Wasser über 12 °C; Larven nach etwa vier Wochen; geschlechtsreif im zweiten Jahr bei 6–9 cm [hlnug-2020-artensteckbrief-groppe, Abschn. 2].
-- Querbauwerke ab 20 cm Absturzhöhe sind in der Regel unpassierbar, mit abgelöstem Strahl auch niedrigere [hlnug-2005-artgutachten-groppe, S. 76–77].
+- Querbauwerke ab 20 cm Absturzhöhe sind in der Regel unpassierbar, mit abgelöstem Strahl auch niedrigere [hlnug-2005-artgutachten-groppe, S. 76–77]. Das bestätigt eine Schweizer Untersuchung (ergänzt 26.12.2026) [utzinger-1998-groppe-wanderhindernisse]: Oberhalb senkrechter Abstürze von 18 und 20 cm fehlten Groppen, unterhalb lebten welche (Tab. 2, S. 887). Von 88 markierten Tieren wurde keines oberhalb eines Absturzes von 20–25 cm gefunden (S. 884–886). Der Wert von 18 cm stützt sich auf einen einzigen Bach; niedrigere Abstürze wurden nicht geprüft.
+- Ein Absturz heißt nicht, dass oberhalb keine Groppen leben: In einem Bach mit 40 cm hohem Hindernis kurz vor der Mündung kamen sie auf rund 4 km vor [ebd., S. 886–887]. Entscheidend ist, ob dort schon ein Bestand lebt; Nachschub von unten bleibt aus.
 - Bundesschema (Tiere älter als ein Jahr): A mindestens 0,3 je m², B 0,1–0,3, C unter 0,1; naturnahe Sohle A auf mindestens 90 %, B 50–90 %, C unter 50 % der Strecke; Befischung Mai bis Mitte Oktober [bfn-blak-2017-bewertungsschemata-ffh-arten, S. 202–203]. Für das Tiefland verlangt das Schema durchgängige Strecken von mindestens 10 km für A, 5–10 km für B [ebd., S. 203]; für das Bergland gilt ein Expertenurteil.
-- Ein sehr dichter Bestand erreichte 1,275 Tiere je m² [hlnug-2005-artgutachten-groppe, S. 77].
+- Ein sehr dichter Bestand erreichte 1,275 Tiere je m² [hlnug-2005-artgutachten-groppe, S. 77]; in der Schweiz wurden 1,2 und 3,3–4,4 Tiere je m² geschätzt [utzinger-1998-groppe-wanderhindernisse, Tab. 4–5, S. 888]. Ein Durchgang der Elektrobefischung fing dort nur 17 und 34 % der Tiere [ebd., Tab. 4]. Befischungswerte aus einem Durchgang liegen also weit unter dem wahren Bestand.
 - Temperatur: tödlich ab 27,5 °C (nach Elliott & Elliott 1995), braucht aber dauerhaft kühles, sauerstoffreiches Wasser [hlnug-2005-artgutachten-groppe, S. 78].
 
 **Bestand und Trend Thüringen.** Ungefährdet (aus der Roten Liste entlassen), sehr häufig; langfristig sehr starker Rückgang, kurzfristig deutliche Zunahme; FFH-Art [tlubn-2021-rote-listen-thueringen, Gesamttabelle der Gefährdungsanalyse; Kapitel Fische S. 89].
 
-**Reaktion auf Nutzung.** Oberhalb eines unpassierbaren Absturzes gleicht nichts die Abdrift bei Hochwasser aus; der Bestand dünnt dort bis zum Erlöschen aus [hlnug-2005-artgutachten-groppe, S. 82; hlnug-2020-artensteckbrief-groppe, Abschn. 6]. Zeitraum nicht gemessen (Spielannahme: 5–15 Jahre je nach Länge der Reststrecke). Kolmation und dadurch Sauerstoffmangel im Lückensystem, Signalkrebse als Fressfeinde und Überbesatz mit Bachforellen schaden zusätzlich [hlnug-2020-artensteckbrief-groppe, Abschn. 6]. Wiederbesiedlungsgeschwindigkeit in km je Jahr: aus gelesenen Quellen nicht belegt (offen; Spielannahme: wenige hundert Meter je Jahr flussaufwärts, nur ohne Absturz).
+**Reaktion auf Nutzung.** Oberhalb eines unpassierbaren Absturzes gleicht nichts die Abdrift bei Hochwasser aus; der Bestand dünnt dort bis zum Erlöschen aus [hlnug-2005-artgutachten-groppe, S. 82; hlnug-2020-artensteckbrief-groppe, Abschn. 6]. Zeitraum nicht gemessen (Spielannahme: 5–15 Jahre je nach Länge der Reststrecke). Kolmation und dadurch Sauerstoffmangel im Lückensystem, Signalkrebse als Fressfeinde und Überbesatz mit Bachforellen schaden zusätzlich [hlnug-2020-artensteckbrief-groppe, Abschn. 6]. Wiederbesiedlungsgeschwindigkeit in km je Jahr: aus gelesenen Quellen nicht belegt, auch nicht bei Utzinger u. a. (offen; Spielannahme: wenige hundert Meter je Jahr flussaufwärts, nur ohne Absturz).
 
 **Maßnahmen-Richtwerte.** Renaturierungsstrecken mindestens 1 km lang und ganz durchgängig, mit Kolken als Winterlager; Gewässergüte II oder besser; kein Besatz mit Händlerware wegen genetischer Eigenständigkeit [hlnug-2005-artgutachten-groppe, S. 86].
 
@@ -144,7 +145,7 @@ Wärmeliebender als der Steinkrebs: Bei Jahresmitteltemperaturen über 10 °C l�
 
 | Art | Laichzeit | Beleg | Kritische Absturzhöhe |
 |---|---|---|---|
-| Westgroppe | März–April, über 12 °C | [hlnug-2020-artensteckbrief-groppe, Abschn. 2] | ab 20 cm meist unpassierbar [hlnug-2005-artgutachten-groppe, S. 76–77] |
+| Westgroppe | März–April, über 12 °C | [hlnug-2020-artensteckbrief-groppe, Abschn. 2] | ab 18–20 cm unpassierbar [utzinger-1998-groppe-wanderhindernisse, S. 890; hlnug-2005-artgutachten-groppe, S. 76–77] |
 | Bachforelle | Spätherbst und Winter (Großbritannien, Irland); Thüringen offen | [elliott-elliott-2010-temperatur-salmoniden, S. 1802] | offen |
 | Bachneunauge | offen (Spielannahme April–Mai) | – | offen |
 | Steinkrebs | Paarung Oktober/November, Eier bis Frühsommer | [hlnug-2020-artensteckbrief-steinkrebs, Abschn. 2] | Wanderhindernisse erwünscht gegen Signalkrebs (siehe Streitpunkte) |
@@ -162,7 +163,7 @@ Kennzahlen mit Fundstellen in wissen/zahlen/zeigerarten-fledermaeuse-fische.json
 | Bachforelle, Eier, Obergrenze | 13 °C | [ebd.] |
 | Signalkrebs, Ausbreitung flussab | 0,18–2,8 km je Jahr | [bubb-2005-signalkrebs-einzugsgebiet, S. 668–669; bernardo-2011-signalkrebs-portugal, S. 28p2] |
 | Signalkrebs, Ausbreitung flussauf | 0,06–1,7 km je Jahr | [ebd.] |
-| Groppe: Absturz unpassierbar ab | 20 cm | [hlnug-2005-artgutachten-groppe, S. 76–77] |
+| Groppe: Absturz unpassierbar ab | 18–20 cm | [utzinger-1998-groppe-wanderhindernisse, S. 886, 890; hlnug-2005-artgutachten-groppe, S. 76–77] |
 | Groppe Dichte Stufe A | mindestens 0,3 je m² | [bfn-blak-2017-bewertungsschemata-ffh-arten, S. 202–203] |
 | Bachneunauge Querder Stufe A | mindestens 5 je m² | [ebd., S. 219–221] |
 | Steinkrebs Stufe A | mindestens 100 je 100 m Ufer | [ebd., S. 373–374] |
@@ -176,12 +177,13 @@ Kennzahlen mit Fundstellen in wissen/zahlen/zeigerarten-fledermaeuse-fische.json
 - **Klima:** Die Rote Liste hält einen Klimaeinfluss auf die Fische noch nicht für sicher ableitbar [tlubn-2021-rote-listen-thueringen, Kapitel Fische S. 90]; die Temperaturgrenzen machen Hitzesommer für Forelle und Steinkrebs aber zum Risiko.
 - **Temperaturgrenze der Bachforelle:** Die Zusammenstellung bei Broadmeadow nennt 19–24 °C und beruft sich auf Elliott 1981; die spätere Übersicht nennt für Jungfische 22–25 °C und für die Brut 20–22 °C [elliott-elliott-2010-temperatur-salmoniden, Tab. I, S. 1796]. Ältere Fische führt sie nicht auf.
 - **Temperaturgrenzen:** Für die Groppe nennt eine Zusammenstellung 24–28 °C [broadmeadow-2011-ufergehoelz-wassertemperatur, PDF-S. 10], das hessische Gutachten 27,5 °C [hlnug-2005-artgutachten-groppe, S. 78]; beide sekundär nach Elliott-Arbeiten.
+- **Kritische Absturzhöhe der Groppe:** Ältere Arbeiten nannten 25–30 cm; Utzinger u. a. halten das für zu hoch und setzen 18–20 cm an [utzinger-1998-groppe-wanderhindernisse, S. 890].
 
 ## Bedeutung für Waldbesitzer
 
 - Ufergehölz erhalten oder pflanzen: Schon 20–40 % Schatten senken das Risiko für Forellen deutlich.
 - Feinsediment vermeiden: Rückegassen und Wege nicht in Bachnähe entwässern, Furten meiden; verschlammter Kies schadet allen Kieslaichern.
-- Durchlässe und Verrohrungen im Wald ohne Absturz bauen (unter 20 cm, besser sohlgleich) – außer an Steinkrebsbächen mit Signalkrebsen unterhalb, wo die Naturschutzbehörde gefragt werden muss.
+- Durchlässe und Verrohrungen im Wald ohne Absturz bauen (deutlich unter 18 cm, besser sohlgleich) – außer an Steinkrebsbächen mit Signalkrebsen unterhalb, wo die Naturschutzbehörde gefragt werden muss.
 - Keine Krebse, Fische oder Wasser zwischen Bächen umsetzen; nasse Stiefel und Geräte trocknen lassen (Krebspest). Dies ist keine Rechtsberatung; Fischereirechte liegen oft nicht beim Waldbesitzer.
 
 ## Bedeutung für die Simulation
@@ -194,7 +196,7 @@ Flächenart für alle: „Quellbach, Waldbach, kleiner Fluss (naturnah)“ und �
   - Besatz durch Fischereiberechtigte kann Bestand künstlich halten (belegt ist nur, dass besetzt wird).
 - **Westgroppe:**
   - Vorkommen: Sommer ≤ 20 °C, naturnahe Sohle auf ≥ 50 % der Strecke (B), keine Abstürze ≥ 20 cm unterhalb bis zum nächsten Bestand – belegt.
-  - Verschwinden oberhalb eines neuen Absturzes ≥ 20 cm: Spielannahme 5–15 Jahre; bei Kolmation oder Hitze schneller.
+  - Verschwinden oberhalb eines neuen Absturzes ≥ 20 cm: Spielannahme 5–15 Jahre; bei Kolmation oder Hitze schneller. In langen Reststrecken kann sich der Bestand halten: In der Schweiz lebte er auf rund 4 km oberhalb eines Hindernisses von 40 cm [utzinger-1998-groppe-wanderhindernisse, S. 886–887]. Vorschlag: ab etwa 4 km guter Strecke kein Erlöschen allein durch den Absturz (Spielannahme).
   - Rückkehr nach Rückbau: nur von unten, Spielannahme einige hundert Meter je Jahr (offen).
 - **Bachneunauge:**
   - Vorkommen: Feinsedimentbänke mit Sauerstoff plus Kiesstellen, Durchgängigkeit – belegt (Bewertungsschema).

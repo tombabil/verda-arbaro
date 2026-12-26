@@ -2,9 +2,9 @@
 titel: Seen, Talsperren und Abbaugewässer in Thüringen – natürliche Seen, Stauseen, Kies- und Steinbruchseen, Dürre und Blaualgen
 thema: wasser-landschaft
 status: belegt
-stand: 2026-12-21
+stand: 2026-12-26
 geltung: Thüringen
-quellen: [tmuen-2022-landesprogramm-gewaesserschutz, fgg-elbe-2021-bewirtschaftungsplan, tfw-2026-daten-fakten, szs-1974-statjb-ddr-talsperren, vattenfall-2026-bleiloch, tlt-2023-drs-7-7079-ohra, tlt-2024-drs-8-239-talsperren, tlt-2023-drs-7-9094-blaualgen, tlt-2025-drs-8-2351-fischsterben, tlt-2023-drs-7-7659-kiesabbau, tlt-2022-drs-7-6322-verschlammung, tls-2025-pm-211-flaechennutzung, planetwissen-2020-erdfaelle-thueringen, uba-2026-badegewaesser, tlubn-2021-rote-listen-thueringen, thuernatg-2019, bnatschg-2026, lfu-2007-lrt-stillgewaesser-bayern, dpa-2026-trockenheit-amphibien-fische]
+quellen: [tmuen-2022-landesprogramm-gewaesserschutz, fgg-elbe-2021-bewirtschaftungsplan, tfw-2026-daten-fakten, szs-1974-statjb-ddr-talsperren, vattenfall-2026-bleiloch, tlt-2023-drs-7-7079-ohra, tlt-2024-drs-8-239-talsperren, tlt-2023-drs-7-9094-blaualgen, tlt-2025-drs-8-2351-fischsterben, tlt-2023-drs-7-7659-kiesabbau, tlt-2022-drs-7-6322-verschlammung, tls-2025-pm-211-flaechennutzung, planetwissen-2020-erdfaelle-thueringen, uba-2026-badegewaesser, tlubn-2021-rote-listen-thueringen, thuernatg-2019, bnatschg-2026, lfu-2007-lrt-stillgewaesser-bayern, dpa-2026-trockenheit-amphibien-fische, rehounkova-prach-2006-gravel-sand-pits]
 ---
 
 # Seen, Talsperren und Abbaugewässer
@@ -20,6 +20,8 @@ Thüringen ist arm an natürlichen Seen. Alle 13 Stillgewässer über 50 ha, die
 **Talsperren und Speicher.** Talsperren gelten als erheblich veränderte Gewässer [tmuen-2022-landesprogramm-gewaesserschutz, S. 25]. Im Koordinierungsraum Saale (Thüringen und Nachbarländer) sind von 35 Seen-Wasserkörpern 1 natürlich, 15 erheblich verändert und 19 künstlich [fgg-elbe-2021-bewirtschaftungsplan, Tab. 1-9/1-10, S. 41]. Die Rote Liste führt Speicherseen mit starken Wasserstandsschwankungen und offene Rückhaltebecken als ungefährdet und nicht geschützt [tlubn-2021-rote-listen-thueringen, Gesamttabelle].
 
 **Abbaugewässer.** Sich selbst überlassene Abbaugewässer gelten je nach Nährstoffstufe als vom Aussterben bedroht (oligotroph, 1), Vorwarnliste (mesotroph, V) oder ungefährdet (eutroph, *); Abbaugewässer in Betrieb sind ungefährdet [tlubn-2021-rote-listen-thueringen, Gesamttabelle]. Aufgelassene Lockergesteinsgruben und Steinbrüche sind in Thüringen geschützte Biotope [thuernatg-2019, § 15 Abs. 1]. Biotope auf unterbrochenen Abbauflächen dürfen binnen fünf Jahren wieder abgebaut werden [bnatschg-2026, § 30 Abs. 6]. Der Flussregenpfeifer weicht auf Kiesgruben aus [tmuen-2022-landesprogramm-gewaesserschutz, S. 151].
+
+**Ufer aufgelassener Kiesgruben.** In 36 tschechischen Sand- und Kiesgruben entschied der Wasserstand über die Ufervegetation. Flach überstaute Stellen (5–20 cm) blieben gehölzfrei und trugen nach über 40 Jahren Großseggen, Schilf und Rohrkolben. Auf nassem Ufer (Grundwasser 0–1 m unter Flur) kamen erste Sträucher nach 4–10 Jahren, Sträucher und Bäume herrschten nach 26–40 Jahren, danach stand Erlen- und Weidenbruch [rehounkova-prach-2006-gravel-sand-pits, S. 585, 587, Tab. 4]. Tiefwasser und Nährstoffstufe wurden nicht untersucht.
 
 **FFH-LRT.** Baggerseen können zu 3150 gehören, wenn Laichkräuter oder Froschbiss wachsen; kalkreiche klare Abbaugewässer mit Armleuchteralgen zu 3140 [lfu-2007-lrt-stillgewaesser-bayern, S. 2]. Thüringer Flächen wurden nicht gefunden.
 
@@ -84,6 +86,7 @@ Waldbesitzer besitzen selten einen See. Möglich sind: ein Erdfall im Wald (gesc
 - Talsperre: Füllstand als Jahresgang (Zufluss zu 68 % im Winterhalbjahr), Dürrejahre senken das Minimum auf etwa 45 % des Höchststands (eigene Rechnung aus 7,72 zu 17,2 Mio. m³) [tlt-2023-drs-7-7079-ohra].
 - Blaualgen: im Sommer in einem großen Teil der Stauanlagen; **Spielannahme:** Wahrscheinlichkeit je warmem Sommer 0,5 für eutrophe Gewässer.
 - Abbaugewässer: oligotroph → mesotroph → eutroph mit dem Alter. **Spielannahme:** je 15–30 Jahre eine Stufe.
+- Ufer von Abbaugewässern: flach überstaut → Röhricht und Großseggen, dauerhaft; nass → Weidengebüsch (4–25 Jahre) → Gehölze herrschen (26–40) → Erlen- und Weidenbruch (über 40) [rehounkova-prach-2006-gravel-sand-pits, S. 587, Tab. 4].
 - Erdfall: neues Gewässer als seltenes Ereignis (5–50 je Jahr landesweit, sekundär).
 
 Kennzahlen in `../zahlen/gewaesser-still.json`.

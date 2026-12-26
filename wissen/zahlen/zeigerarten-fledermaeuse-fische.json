@@ -660,5 +660,134 @@
   "fundstelle": "S. 1203, 1206",
   "status": "belegt",
   "anmerkung": "etwa 1 m Fallhöhe auf etwa 3 m Länge; Dauerwirkung über Jahre nicht untersucht; keine Mindesthöhe"
+ },
+ {
+  "id": "zg-fis-groppe-absturz-feld",
+  "groesse": "Absturzhöhe, die Groppen im Freiland flussauf nicht überwanden",
+  "spanne": [
+   18,
+   20
+  ],
+  "einheit": "cm",
+  "bezugsjahr": 1993,
+  "geltung": "Schweiz, Reppisch",
+  "quelle": "utzinger-1998-groppe-wanderhindernisse",
+  "fundstelle": "S. 886, 890; Tab. 2, S. 887",
+  "status": "belegt",
+  "anmerkung": "18 cm nur an einem Bach; niedrigere Abstürze nicht geprüft; stützt zg-fis-groppe-absturz"
+ },
+ {
+  "id": "zg-fis-groppe-dichte-hoch",
+  "groesse": "Hohe Groppendichte (älter als 0+), zwei Strecken und zwei Verfahren",
+  "spanne": [
+   1.18,
+   4.44
+  ],
+  "einheit": "Tiere/m²",
+  "bezugsjahr": 1993,
+  "geltung": "Schweiz, Reppisch",
+  "quelle": "utzinger-1998-groppe-wanderhindernisse",
+  "fundstelle": "Tab. 4–5, S. 888",
+  "status": "belegt",
+  "anmerkung": "im Original je 100 m²"
+ },
+ {
+  "id": "zg-fis-groppe-fangwahrscheinlichkeit",
+  "groesse": "Fangwahrscheinlichkeit je Durchgang der Elektrobefischung",
+  "spanne": [
+   0.17,
+   0.34
+  ],
+  "einheit": "Anteil",
+  "bezugsjahr": 1993,
+  "geltung": "Schweiz, Reppisch",
+  "quelle": "utzinger-1998-groppe-wanderhindernisse",
+  "fundstelle": "Tab. 4, S. 888",
+  "status": "belegt",
+  "anmerkung": "ein Durchgang unterschätzt den Bestand"
+ },
+ {
+  "id": "zg-fle-fransen-schwaermen-einzug",
+  "groesse": "Entfernung Schwärmquartier–Sommerquartier der Fransenfledermaus",
+  "spanne": [
+   25,
+   63
+  ],
+  "einheit": "km",
+  "bezugsjahr": 2003,
+  "geltung": "Nordostengland",
+  "quelle": "rivers-2006-schwaermen-fransenfledermaus",
+  "fundstelle": "Tab. 4, S. 221",
+  "status": "belegt",
+  "anmerkung": "sieben Wiederfunde; höhlenarme Gegend"
+ },
+ {
+  "id": "zg-fle-schwaermen-tiere-nacht",
+  "groesse": "Fledermäuse je Nacht an einem Schwärmquartier (Mittel)",
+  "spanne": [
+   310,
+   400
+  ],
+  "einheit": "Tiere/Nacht",
+  "bezugsjahr": 2003,
+  "geltung": "Nordostengland",
+  "quelle": "rivers-2006-schwaermen-fransenfledermaus",
+  "fundstelle": "S. 219",
+  "status": "belegt",
+  "anmerkung": "eine Höhle"
+ },
+ {
+  "id": "zg-fle-fransen-schwaermen-bestand",
+  "groesse": "Fransenfledermäuse je Jahr an drei benachbarten Schwärmhöhlen",
+  "spanne": [
+   2000,
+   6000
+  ],
+  "einheit": "Tiere",
+  "bezugsjahr": 2003,
+  "geltung": "Nordostengland",
+  "quelle": "rivers-2006-schwaermen-fransenfledermaus",
+  "fundstelle": "S. 220–222",
+  "status": "schaetzung",
+  "anmerkung": "Hochrechnung aus Männchen einer Höhle; Mittel etwa 4.000"
+ },
+ {
+  "id": "zg-fle-winterquartier-unruhe",
+  "groesse": "Dauer erhöhter Flugaktivität nach einem ruhigen Besuch im Winterquartier",
+  "spanne": [
+   2.5,
+   8.5
+  ],
+  "einheit": "Stunden",
+  "bezugsjahr": 1994,
+  "geltung": "Québec, Kanada",
+  "quelle": "thomas-1995-stoerung-winterschlaf",
+  "fundstelle": "S. 942",
+  "status": "belegt",
+  "anmerkung": "sechs Besuche; andere Arten als in Thüringen; keine Sterblichkeit gemessen"
+ },
+ {
+  "id": "zg-fle-hufeisennase-licht-lux",
+  "groesse": "Beleuchtungsstärke an Hecken, unter der Flugwege der Kleinen Hufeisennase weitgehend aufgegeben wurden",
+  "wert": 53,
+  "einheit": "lx",
+  "bezugsjahr": 2008,
+  "geltung": "Südwestengland und Wales",
+  "quelle": "stone-2009-strassenlicht-fledermaeuse",
+  "fundstelle": "S. 1123",
+  "status": "belegt",
+  "anmerkung": "einzige geprüfte Stärke, keine Schwelle; Rückgang rund 90 % (Abb. 1 abgelesen)"
+ },
+ {
+  "id": "zg-fle-wasserfl-vorbeifluege-baeume-beidseitig",
+  "groesse": "Vorbeiflüge der Wasserfledermaus über glattem Wasser mit Bäumen an beiden Ufern",
+  "wert": 16,
+  "einheit": "je km",
+  "bezugsjahr": 1996,
+  "geltung": "Nordengland, Fluss Wharfe",
+  "quelle": "warren-2000-wasserfledermaus-ufergehoelz",
+  "fundstelle": "S. 89",
+  "status": "belegt",
+  "anmerkung": "ohne Bäume etwa 5 (Abb. 1 abgelesen, S. 87)"
  }
 ]
