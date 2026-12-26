@@ -19,7 +19,7 @@ Diese Liste nennt alle Werke, die für die Wissensbasis gebraucht werden, dem Pr
 
 ## Zählung
 
-**Werke gesamt: 766**, davon 254 mit Vorrang; 272 mit DOI, 84 mit ISBN, 110 mit freier Fassung.
+**Werke gesamt: 746**, davon 244 mit Vorrang; 252 mit DOI, 84 mit ISBN, 106 mit freier Fassung.
 
 | Abschnitt | Werke | davon Vorrang |
 |---|---:|---:|
@@ -28,7 +28,7 @@ Diese Liste nennt alle Werke, die für die Wissensbasis gebraucht werden, dem Pr
 | Boden, Wasser und Kohlenstoff | 24 | 10 |
 | Störungen: Käfer, Sturm, Dürre, Klima | 60 | 22 |
 | Wild, Jagd, Verbiss und Schäle | 190 | 79 |
-| Wolf, Luchs, Muffelwild und weitere Wildarten | 91 | 35 |
+| Wolf, Luchs, Muffelwild und weitere Wildarten | 71 | 25 |
 | Vögel, Klanglandschaft und akustisches Monitoring | 25 | 5 |
 | Arten, Totholz, Naturschutz und Rewilding | 106 | 32 |
 | Recht, Betrieb, Ökonomie und Holzernte | 105 | 17 |
@@ -36,15 +36,15 @@ Diese Liste nennt alle Werke, die für die Wissensbasis gebraucht werden, dem Pr
 
 | Nachweis | Werke |
 |---|---:|
-| verifiziert | 376 |
+| verifiziert | 356 |
 | teilweise bestätigt | 295 |
 | unbestätigt | 95 |
 
 | Hindernis | Werke |
 |---|---:|
-| Bezahlschranke | 206 |
+| Bezahlschranke | 194 |
 | nur gedruckt | 188 |
-| frei, von Hand abrufbar | 248 |
+| frei, von Hand abrufbar | 240 |
 | nicht veröffentlicht | 60 |
 | Zugang ungeklärt | 64 |
 
@@ -57,7 +57,7 @@ Diese Liste nennt alle Werke, die für die Wissensbasis gebraucht werden, dem Pr
 | datensatz | 20 |
 | dissertation | 21 |
 | sonstiges | 49 |
-| zeitschriftenartikel | 367 |
+| zeitschriftenartikel | 347 |
 
 ## Legende
 
@@ -784,7 +784,7 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Suche: `"Ten years on from a predator removal experiment in the English uplands: Changes in numbers of ground-nesting birds and predators" Baines 2025` · Kennung: `baines-2025-otterburn-zehn-jahre`
 - **Bolton, Mark; Tyler, Glen; Smith, Ken; Bamford, Roy (2007):** The impact of predator control on lapwing Vanellus vanellus breeding success on wet grassland nature reserves. *Journal of Applied Ecology* 44(3): 534–544.
   DOI [10.1111/j.1365-2664.2007.01288.x](<https://doi.org/10.1111/j.1365-2664.2007.01288.x>) · ISSN 0021-8901 · freie Fassung <https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/j.1365-2664.2007.01288.x>
-  Hindernis: frei, von Hand abrufbar (Beim Verlag frei lesbar (Bronze-OA laut Semantic Scholar), automatischer Abruf durch Bot-Schutz gesperrt; von Hand im Browser laden). Wofür: Achtjähriger Kreuzversuch auf 11 Feuchtgrünland-Reservaten: Fuchs −40 %, Krähe −56 %, Wirkung auf Nestverluste nur bei hoher Prädatorendichte; Bedingung „wirkt nur, wo viele Prädatoren sind“ für das Spielmodell.
+  Hindernis: frei, von Hand abrufbar (Bisher nur S. 534–535 gelesen (Zusammenfassung, Einleitung); es fehlen S. 536–544 mit Methoden, Ergebnissen und Tabellen, vor allem die Dichte der Beutegreifer, ab der die Kontrolle wirkt. Beim Verlag frei lesbar, automatischer Abruf abgewiesen.). Wofür: Achtjähriger Kreuzversuch auf 11 Feuchtgrünland-Reservaten: Fuchs −40 %, Krähe −56 %, Wirkung auf Nestverluste nur bei hoher Prädatorendichte; Bedingung „wirkt nur, wo viele Prädatoren sind“ für das Spielmodell.
   Nachweis: verifiziert – Crossref-Metadaten, https://api.crossref.org/works/10.1111/j.1365-2664.2007.01288.x.
   Suche: `"The impact of predator control on lapwing Vanellus vanellus breeding success on wet grassland nature reserves" Bolton 2007` · Kennung: `bolton-2007-kiebitz-praedatorenkontrolle`
 - **Borkowski, Jakub; Pudełko, Marta (2007):** Forest habitat use and home-range size in radio-collared fallow deer. *Annales Zoologici Fennici* 44: 107–114.
@@ -793,68 +793,17 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Nachweis: teilweise bestätigt – Suchtreffer mit Titelangaben (Ann. Zool. Fennici 44: 107–114, ISSN 0003-455X, 25. April 2007) zur Verlagsadresse https://www.annzool.net/PDF/anzf44/anzf44-107.pdf; Volltext nicht erreichbar.
   Anmerkung: Vorname der Zweitautorin nicht geprüft.
   Suche: `"Forest habitat use and home-range size in radio-collared fallow deer" Borkowski Pudełko 2007` · Kennung: `borkowski-2007-damwild-streifgebiet-wald`
-- **Bos, Daan; Ydenberg, Ron (2011):** Evaluation of alternative management strategies of muskrat Ondatra zibethicus population control using a population model. *Wildlife Biology* 17(2): 143–155.
-  DOI [10.2981/09-115](<https://doi.org/10.2981/09-115>) · ISSN 1903-220X · Fundort <https://doi.org/10.2981/09-115>
-  Hindernis: frei, von Hand abrufbar (Verlagsplattform BioOne hinter Bot-Schutz (Incapsula); automatischer Abruf nicht möglich). Wofür: Populationsmodell des Bisams mit Zuwachs-, Sterblichkeits- und Fangraten; Grundlage einer Bestandsgleichung Bisam mit Fangaufwand.
-  Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.2981/09-115.
-  Suche: `"Evaluation of alternative management strategies of muskrat" Bos Ydenberg 2011 Wildlife Biology` · Kennung: `bos-2011-bisam-populationsmodell`
-- **Breitenmoser-Würsten, Christine; Zimmermann, Fridolin; Molinari-Jobin, Anja; Molinari, Paolo; Capt, Simon; Vandel, Jean-Michel; Stahl, Philippe; Breitenmoser, Urs (2007):** Spatial and social stability of a Eurasian lynx Lynx lynx population: an assessment of 10 years of observation in the Jura Mountains. *Wildlife Biology* 13(4): 365–380.
-  DOI [10.2981/0909-6396(2007)13\[365:SASSOA\]2.0.CO;2](<https://doi.org/10.2981/0909-6396(2007)13[365:SASSOA]2.0.CO;2>) · ISSN 0909-6396 · Fundort <https://doi.org/10.2981/0909-6396(2007)13[365:SASSOA]2.0.CO;2>
-  Hindernis: frei, von Hand abrufbar (Verlagsplattform beim Prüfabruf hinter Bot-Schutz). Wofür: Streifgebiete, Überlappung von Jahr zu Jahr und Standorttreue des Luchses im Schweizer Jura (Mittelgebirge, Reh und Gämse); westeuropäischer Vergleich zu Böhmerwald und Białowieża.
-  Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.2981/0909-6396(2007)13%5B365:SASSOA%5D2.0.CO;2.
-  Suche: `"Spatial and social stability of a Eurasian lynx" Jura Breitenmoser-Würsten 2007` · Kennung: `breitenmoser-wuersten-2007-luchs-jura-raumstabilitaet`
-- **Cagnacci, Francesca; Focardi, Stefano; Heurich, Marco; Stache, Anja; Hewison, A. J. Mark; Morellet, Nicolas; Kjellander, Petter; Linnell, John D. C.; Mysterud, Atle; Neteler, Markus; Delucchi, Luca; Ossi, Federico (2011):** Partial migration in roe deer: migratory and resident tactics are end points of a behavioural gradient determined by ecological factors. *Oikos* 120(12): 1790-1802.
-  DOI [10.1111/j.1600-0706.2011.19441.x](<https://doi.org/10.1111/j.1600-0706.2011.19441.x>) · ISSN 0030-1299 · Fundort <https://doi.org/10.1111/j.1600-0706.2011.19441.x>
-  Hindernis: Bezahlschranke (Verlagsseite kostenpflichtig; HAL nur Nachweis.). Wofür: Anteil wandernder Rehe, Wanderdistanzen und Zeitpunkte zwischen Sommer- und Wintergebiet in Mitteleuropa (u. a. Bayerischer Wald) und Auslöser (Schnee, Gelände) – für saisonale Ortswechsel im Bewegungsmodell.
-  Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.1111/j.1600-0706.2011.19441.x.
-  Suche: `"Partial migration in roe deer" Cagnacci 2011 Oikos` · Kennung: `cagnacci-2011-reh-teilwanderung`
 - **Cunze, Sarah; Schneider, Gaby; Peter, Norbert; Klimpel, Sven (2025):** Linking patterns to processes: Using hunting bag data to classify raccoon (Procyon lotor) invasion stages. *Ecological Indicators* 175: 113568.
   DOI [10.1016/j.ecolind.2025.113568](<https://doi.org/10.1016/j.ecolind.2025.113568>) · ISSN 1470-160X · Fundort <https://doi.org/10.1016/j.ecolind.2025.113568>
   Hindernis: frei, von Hand abrufbar (Laut Crossref CC BY 4.0; Volltextschnittstelle verlangt Zugangsschlüssel, Verlagsseite nicht automatisch abrufbar). Wofür: Einordnung der Thüringer Landkreise in Invasionsstadien nach Jagdstrecken; Streckenverlauf als Bestandsanzeiger.
   Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.1016/j.ecolind.2025.113568.
   Suche: `"Using hunting bag data to classify raccoon" Cunze 2025` · Kennung: `cunze-2025-waschbaer-strecken-invasionsstadien`
-- **Devenish-Nelson, Eleanor S.; Harris, Stephen; Soulsbury, Carl D.; Richards, Shane A.; Stephens, Philip A. (2013):** Demography of a carnivore, the red fox, Vulpes vulpes: what have we learnt from 70 years of published studies? *Oikos* 122(5): 705–716.
-  DOI [10.1111/j.1600-0706.2012.20706.x](<https://doi.org/10.1111/j.1600-0706.2012.20706.x>) · ISSN 0030-1299
-  Hindernis: Bezahlschranke. Wofür: Zusammenstellung von Wurfgrößen, Fortpflanzungsanteilen und altersabhängigem Überleben aus 70 Jahren Fuchsstudien – Standardwerte für Fortpflanzung und Sterblichkeit in der Bestandsgleichung Fuchs.
-  Nachweis: verifiziert – Crossref-Suche https://api.crossref.org/works?query.bibliographic=Devenish-Nelson+demography+red+fox.
-  Anmerkung: Online erschienen Oktober 2012, Heft Mai 2013.
-  Suche: `"Demography of a carnivore, the red fox" Devenish-Nelson Oikos 2013` · Kennung: `devenish-nelson-2013-fuchsdemografie-uebersicht`
-- **Fletcher, Kathy; Aebischer, Nicholas J.; Baines, David; Foster, Robin; Hoodless, Andrew N. (2010):** Changes in breeding success and abundance of ground-nesting moorland birds in relation to the experimental deployment of legal predator control. *Journal of Applied Ecology* 47(2): 263–272.
-  DOI [10.1111/j.1365-2664.2010.01793.x](<https://doi.org/10.1111/j.1365-2664.2010.01793.x>) · ISSN 0021-8901
-  Hindernis: Bezahlschranke. Wofür: Otterburn-Kreuzversuch (Fuchs und Krähe) mit Bruterfolg und Brutbestandsänderung von Kiebitz, Brachvogel, Goldregenpfeifer, Moorschneehuhn und Wiesenpieper; Effektgröße, Fangaufwand je Fläche und Verzögerung der Wirkung.
-  Nachweis: verifiziert – Crossref-Metadaten, https://api.crossref.org/works/10.1111/j.1365-2664.2010.01793.x.
-  Suche: `"Changes in breeding success and abundance of ground-nesting moorland birds in relation to the experimental deployment of legal predator control" Fletcher 2010` · Kennung: `fletcher-2010-otterburn-praedatorenkontrolle`
-- **Jerosch, Saskia; Götz, Malte; Roth, Mechthild (2017):** Spatial organisation of European wildcats (Felis silvestris silvestris) in an agriculturally dominated landscape in Central Europe. *Mammalian Biology* 82: 8–16.
-  DOI [10.1016/j.mambio.2016.10.003](<https://doi.org/10.1016/j.mambio.2016.10.003>) · ISSN 1616-5047 · Fundort <https://doi.org/10.1016/j.mambio.2016.10.003>
-  Hindernis: Bezahlschranke (keine freie Fassung nachgewiesen (OpenAlex ohne Open-Access-Fundort)). Wofür: Streifgebiete beider Geschlechter, Überlappung und Raumnutzung besenderter Wildkatzen in einer Agrarlandschaft am Harzrand (Mitteldeutschland); fehlende Kätzinnen-Werte und Bewegungsdaten für Thüringen-nahe Verhältnisse.
-  Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.1016/j.mambio.2016.10.003.
-  Suche: `"Spatial organisation of European wildcats" Jerosch Götz Roth 2017` · Kennung: `jerosch-2017-wildkatze-raumorganisation`
-- **Jędrzejewski, Włodzimierz; Schmidt, Krzysztof; Theuerkauf, Jörn; Jędrzejewska, Bogumiła; Okarma, Henryk (2001):** Daily movements and territory use by radio-collared wolves (Canis lupus) in Bialowieza Primeval Forest in Poland. *Canadian Journal of Zoology* 79(11): 1993–2004.
-  DOI [10.1139/z01-147](<https://doi.org/10.1139/z01-147>) · ISSN 0008-4301 · Fundort <https://doi.org/10.1139/z01-147>
-  Hindernis: Bezahlschranke (Verlagsangebot kostenpflichtig; keine freie Fassung beim Institut gefunden). Wofür: Primärquelle der Tagesstrecken von Wölfen in Mitteleuropa (Jahresmittel und Paarungszeit, nach Geschlecht), Rotation durch das Territorium und Anteil des Territoriums je Tag; bisher nur sekundär über schmidt-2008-wolf-fortpflanzung-bialowieza belegt.
-  Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.1139/z01-147.
-  Suche: `"Daily movements and territory use by radio-collared wolves" Jedrzejewski 2001 Canadian Journal of Zoology` · Kennung: `jedrzejewski-2001-wolf-tageswege-bialowieza`
-- **Jędrzejewski, Włodzimierz; Spaedtke, Holger; Kamler, Jan F.; Jędrzejewska, Bogumiła; Stenkewitz, Ute (2006):** Group Size Dynamics of Red Deer in Białowieża Primeval Forest, Poland. *Journal of Wildlife Management* 70(4): 1054–1059.
-  DOI [10.2193/0022-541X(2006)70\[1054:GSDORD\]2.0.CO;2](<https://doi.org/10.2193/0022-541X(2006)70[1054:GSDORD]2.0.CO;2>) · Fundort <https://doi.org/10.2193/0022-541X(2006)70[1054:GSDORD]2.0.CO;2>
-  Hindernis: Bezahlschranke (Bei Wiley/BioOne nur gegen Bezahlung; keine freie Fassung gefunden.). Wofür: Rudelgrößen von Rotwild nach Monat und Geschlecht in einem großen Waldgebiet mit Wolf (1986–2003). Für die Rudelgrößen im Jahreslauf fehlt bisher jede gemessene Zahl; nötig für Gruppenbildung und Sichtbarkeit im Wildmodul.
-  Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.2193/0022-541x(2006)70[1054:gsdord]2.0.co;2 (Titel, Autoren, Band, Heft, Seiten).
-  Suche: `"Group Size Dynamics of Red Deer in Białowieża Primeval Forest" Journal of Wildlife Management 2006` · Kennung: `jedrzejewski-2006-rotwild-rudelgroesse-bialowieza`
 - **Kersting, Anna-Lena; Schönfeld, Fiona; Neumann, Matthias (2022):** Zur Situation der Moderhinke in ausgewählten Thüringer Muffelwildbeständen. *Beiträge zur Jagd- und Wildforschung* 47: 305–314.
   ISSN 1436-3895 · Fundort <https://agris.fao.org/search/en/records/67a0c58520478411b0270fc0>
   Hindernis: frei, von Hand abrufbar (Bände der Reihe als Digitalisat bei ZOBODAT, automatischer Abruf durch Bot-Schutz verhindert; sonst nur gedruckt). Wofür: Einzige Thüringer Quelle zu Häufigkeit und Verlauf der Moderhinke beim Muffelwild.
   Nachweis: verifiziert – AGRIS (FAO) https://agris.fao.org/search/en/records/67a0c58520478411b0270fc0 (Titel, Autoren, Bd. 47, S. 305–314, ISSN).
   Anmerkung: Genauer Titel ermittelt (bisher Arbeitstitel „Moderhinke in Thüringer Muffelbeständen“). ZOBODAT-Digitalisat vermutlich unter dem Muster Beitr-Jagd-Wildforschung_47_0305-0314, nicht geprüft.
   Suche: `"Zur Situation der Moderhinke in ausgewählten Thüringer Muffelwildbeständen" Kersting 2022 "Beiträge zur Jagd- und Wildforschung" 47` · Kennung: `kersting-2022-moderhinke-muffelwild`
-- **Kämmerle, Jim-Lino; Coppes, Joy; Ciuti, Simone; Suchant, Rudi; Storch, Ilse (2017):** Range loss of a threatened grouse species is related to the relative abundance of a mesopredator. *Ecosphere* 8(9): e01934.
-  DOI [10.1002/ecs2.1934](<https://doi.org/10.1002/ecs2.1934>) · ISSN 2150-8925 · freie Fassung <https://doi.org/10.1002/ecs2.1934>
-  Hindernis: frei, von Hand abrufbar (Open Access (CC BY), Wiley-Seiten durch Bot-Schutz gesperrt; von Hand laden). Wofür: Zusammenhang von Fuchshäufigkeit und Arealverlust des Auerhuhns im Schwarzwald; Fuchsdichte als Faktor im Auerhuhnmodul.
-  Nachweis: verifiziert – Crossref-Metadaten, https://api.crossref.org/works/10.1002/ecs2.1934.
-  Suche: `"Range loss of a threatened grouse species is related to the relative abundance of a mesopredator" Kämmerle 2017` · Kennung: `kaemmerle-2017-fuchs-auerhuhn-arealverlust`
-- **Kämmerle, Jim-Lino; Storch, Ilse (2019):** Predation, predator control and grouse populations: a review. *Wildlife Biology* 2019(1).
-  DOI [10.2981/wlb.00464](<https://doi.org/10.2981/wlb.00464>) · ISSN 0909-6396 · freie Fassung <https://doi.org/10.2981/wlb.00464>
-  Hindernis: frei, von Hand abrufbar (Open Access (CC BY), Verlagsseiten (BioOne, Wiley) durch Bot-Schutz gesperrt; von Hand laden). Wofür: Übersicht und Metaanalyse zur Prädatorenkontrolle bei Raufußhühnern (Auerhuhn, Birkhuhn); mittlere Effektgröße (Suchergebnis: 1,43-fach, 95-%-KI 1,22–1,68) und Bedingungen; für Auerhuhnmodul Thüringen.
-  Nachweis: verifiziert – Crossref-Metadaten, https://api.crossref.org/works/10.2981/wlb.00464.
-  Suche: `"Predation, predator control and grouse populations: a review" Kämmerle 2019` · Kennung: `kaemmerle-storch-2019-praedatorenkontrolle-raufusshuehner`
 - **Langgemach, Torsten; Bellebaum, Jochen (2005):** Prädation und der Schutz bodenbrütender Vogelarten in Deutschland. *Vogelwelt* 126: 259–298.
   Hindernis: nur gedruckt. Wofür: Deutsche Standardübersicht zu Prädation und Prädationsmanagement bei Bodenbrütern (Kleinsäugerdichte, Wasserstand, Jagd, Zäune); in fast allen gelesenen deutschen Quellen zitiert.
   Nachweis: teilweise bestätigt – Zitiert in Geertz u. a. 2024 (Corax 25) und Wildtierschutz Deutschland 2025, Literaturlisten; https://www.wildtierschutz-deutschland.de/_files/ugd/173a38_f52d66fdf63b44158a5bdc29ff8f0e54.pdf.
@@ -2291,11 +2240,6 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
 
 ## 7. Wolf, Luchs, Muffelwild und weitere Wildarten
 
-- **Baines, D.; Moss, R.; Dugan, D. (2004):** Capercaillie breeding success in relation to forest habitat and predator abundance. *Journal of Applied Ecology* 41(1): 59–71.
-  DOI [10.1111/j.1365-2664.2004.00875.x](<https://doi.org/10.1111/j.1365-2664.2004.00875.x>) · ISSN 0021-8901
-  Hindernis: Bezahlschranke. Wofür: Bruterfolg des Auerhuhns in Abhängigkeit von Waldstruktur und Fuchs- und Krähenhäufigkeit; Verknüpfung Habitat und Prädation im Auerhuhnmodul.
-  Nachweis: verifiziert – Crossref-Metadaten, https://api.crossref.org/works/10.1111/j.1365-2664.2004.00875.x.
-  Suche: `"Capercaillie breeding success in relation to forest habitat and predator abundance" Baines 2004` · Kennung: `baines-2004-auerhuhn-bruterfolg-praedatoren`
 - **Bellebaum, Jochen; Bock, Christoph (2009):** Influence of ground predators and water levels on Lapwing Vanellus vanellus breeding success in two continental wetlands. *Journal of Ornithology* 150(1): 221–230.
   DOI [10.1007/s10336-008-0341-7](<https://doi.org/10.1007/s10336-008-0341-7>) · ISSN 2193-7192
   Hindernis: Bezahlschranke. Wofür: Ostdeutsche Messung zu Bodenprädatoren und Wasserstand beim Kiebitz; Wasserstand als Stellgröße gegen Prädation im Feuchtwiesenmodul.
@@ -2313,39 +2257,19 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Nachweis: teilweise bestätigt – BUNDmagazin Thüringen 3/2021 https://www.bund-thueringen.de/fileadmin/thueringen/BUND_Magazin/BUND_Thueringen_0321_final.pdf; Thüringer Landtag Drs. 7/6103 und 7/9668.
   Anmerkung: Titel erschlossen; der genaue Titel des Berichts ist unbekannt. Das Video nennt zusätzlich das IZW als Partner.
   Suche: `Luchs Thüringen Ausbreitungsmodell Simulation Universität Freiburg BUND 25 Jahre Wahrscheinlichkeit Besiedlung Thüringer Wald` · Kennung: `bund-th-uni-freiburg-2021-ausbreitungsmodell-luchs-thueringen`
-- **Champagnon, Jocelyn; Guillemain, Matthieu; Elmberg, Johan; Massez, Grégoire; Cavallo, Francois; Gauthier-Clerc, Michel (2011):** Low survival after release into the wild: assessing “the burden of captivity” on Mallard physiology and behaviour. *European Journal of Wildlife Research* 58: 255-267.
-  DOI [10.1007/s10344-011-0573-3](<https://doi.org/10.1007/s10344-011-0573-3>)
-  Hindernis: Bezahlschranke. Wofür: Überlebensrate ausgesetzter Zuchtstockenten gegenüber wilden Stockenten als Parameter für eine Spielregel „Aussetzen von Enten“.
-  Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.1007/s10344-011-0573-3.
-  Suche: `Champagnon "Low survival after release into the wild" Mallard European Journal of Wildlife Research 2012 58 255` · Kennung: `champagnon-2011-stockente-aussetzen-ueberleben`
-- **Côté, Isabelle M.; Sutherland, William J. (1997):** The Effectiveness of Removing Predators to Protect Bird Populations. *Conservation Biology* 11(2): 395–405.
-  DOI [10.1046/j.1523-1739.1997.95410.x](<https://doi.org/10.1046/j.1523-1739.1997.95410.x>) · ISSN 0888-8892
-  Hindernis: Bezahlschranke. Wofür: Erste Metaanalyse: Entnahme erhöht Schlupferfolg und Herbstbestand, Brutbestand weniger; Unterscheidung Bruterfolg gegen Bestand für das Spielmodell.
-  Nachweis: verifiziert – Crossref-Metadaten, https://api.crossref.org/works/10.1046/j.1523-1739.1997.95410.x.
-  Suche: `"The Effectiveness of Removing Predators to Protect Bird Populations" Côté 1997` · Kennung: `cote-sutherland-1997-praedatorenentnahme`
 - **Dobiáš, Kornelia (1990):** Beitrag zur Kenntnis der Ursachen des Schalenauswachsens beim Muffelwild. Dissertation, Akademie der Landwirtschaftswissenschaften der DDR, Berlin.
   DNB <https://d-nb.info/910311722> · Fundort <https://d-nb.info/910311722>
   Hindernis: nur gedruckt (Dissertation A, Maschinenschrift, nicht für den Austausch; nur in wenigen Bibliotheken). Wofür: Ursachen auswachsender Schalen (Schalenerkrankungen) beim Muffelwild.
   Nachweis: verifiziert – DNB https://d-nb.info/910311722.
   Anmerkung: 146, [51], 6 Bl.; Diss. A 1990.
   Suche: `"Beitrag zur Kenntnis der Ursachen des Schalenauswachsens beim Muffelwild" Dobiáš 1990` · Kennung: `dobias-1990-schalenauswachsen-muffelwild`
-- **Dubois, Michel; Gerard, Jean-François; Maublanc, Marie-Line (1992):** Seasonal movements of female Corsican mouflon (Ovis ammon) in a Mediterranean mountain range, southern France. *Behavioural Processes* 26(2-3): 155–165.
-  DOI [10.1016/0376-6357(92)90010-B](<https://doi.org/10.1016/0376-6357(92)90010-B>) · ISSN 0376-6357 · Fundort <https://doi.org/10.1016/0376-6357(92)90010-B>
-  Hindernis: Bezahlschranke (Elsevier, keine freie Fassung geprüft). Wofür: Jahreszeitliche Verlagerungen der Mufflonschafe; Vergleich mit den Wechseln zwischen Sommer- und Wintereinständen.
-  Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.1016/0376-6357(92)90010-B.
-  Suche: `"Seasonal movements of female Corsican mouflon" Dubois 1992` · Kennung: `dubois-1992-mufflon-saisonale-wanderungen`
-- **Gosling, L. M. (1981):** Climatic determinants of spring littering by feral coypus, Myocastor coypus. *Journal of Zoology* 195(3): 281–288.
-  DOI [10.1111/j.1469-7998.1981.tb03465.x](<https://doi.org/10.1111/j.1469-7998.1981.tb03465.x>) · ISSN 0952-8369 · Fundort <https://doi.org/10.1111/j.1469-7998.1981.tb03465.x>
-  Hindernis: Bezahlschranke (Wiley). Wofür: Einfluss kalter Winter auf Würfe und Überleben der Nutria; Kälteereignis in der Bestandsgleichung.
-  Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.1111/j.1469-7998.1981.tb03465.x.
-  Suche: `"Climatic determinants of spring littering by feral coypus"` · Kennung: `gosling-1981-nutria-klima-wurf`
 - **Gottschalk, Eckhard; Beeke, Werner (2014):** Wie ist der drastische Rückgang des Rebhuhns (Perdix perdix) aufzuhalten? Erfahrungen aus zehn Jahren mit dem Rebhuhnschutzprojekt im Landkreis Göttingen. *Berichte zum Vogelschutz* 51: 95-116.
   Hindernis: nur gedruckt (Keine Verlags-Freifassung gefunden; Abschriften auf Drittseiten wurden nicht genutzt). Wofür: Ausführliche Auswertung des Göttinger Projekts: Nestüberleben je Struktur, Kükenüberleben, Wintersterblichkeit und Schwellenwert Blühstreifenanteil für die Bestandsgleichung Rebhuhn (Kurzfassung gottschalk-2013-rebhuhnschutzprojekt-goettingen gelesen).
   Nachweis: teilweise bestätigt – Titelangabe des Aufsatzes im Suchauszug (25.12.2026); an keinem Katalog gesehen.
   Suche: `Gottschalk Beeke 2014 "Berichte zum Vogelschutz" 51 Rebhuhn Göttingen` · Kennung: `gottschalk-2014-rebhuhn-rueckgang-goettingen`
 - **Hohmann, Ulf; Bartussek, Ingo (2018):** Der Waschbär. 4., aktualisierte Auflage. Reutlingen: Oertel + Spörer.
   ISBN 978-3-88627-319-5 · DNB <https://d-nb.info/1160333394> · Fundort <https://d-nb.info/1160333394>
-  Hindernis: nur gedruckt (Buchhandel bzw. antiquarisch). Wofür: Biologie und Management des Waschbären in Deutschland.
+  Hindernis: nur gedruckt (Nur gedruckt: Ulf Hohmann, Ingo Bartussek: Der Waschbär, 4. Auflage, Oertel + Spörer, ISBN 978-3-88627-319-5. Nicht verwechseln mit dem Kriminalroman „Wenn der Waschbär kommt“ (Emons, 2018).). Wofür: Biologie und Management des Waschbären in Deutschland.
   Nachweis: verifiziert – DNB https://d-nb.info/1160333394.
   Anmerkung: Neueste Auflage gewählt (4. Aufl. [2018], 200 S.; mit einem Beitrag von B. Böer). Frühere Auflagen 2001, 2005, 2011.
   Suche: `"Der Waschbär" Hohmann Bartussek 2018 Oertel Spörer` · Kennung: `hohmann-2018-waschbaer`
@@ -2354,12 +2278,6 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Hindernis: nur gedruckt (Buchhandel oder Bibliothek). Wofür: Feldbiologische Darstellung von Brunftverhalten und Lautgebung des Rehs (Fiepen, Sprengfiep) und der Blattjagd; keine Messstudie zur Blattjagd gefunden, daher Fachbuch als nächstbeste Quelle.
   Nachweis: verifiziert – DNB https://d-nb.info/964667363.
   Suche: `"Das Reh in der Kulturlandschaft" Kurt 2002 Kosmos` · Kennung: `kurt-2002-reh-kulturlandschaft`
-- **Kéry, Marc; Gardner, Beth; Stoeckle, Tabea; Weber, Darius; Royle, J. Andrew (2011):** Use of Spatial Capture-Recapture Modeling and DNA Data to Estimate Densities of Elusive Animals. *Conservation Biology* 25(2): 356–364.
-  DOI [10.1111/j.1523-1739.2010.01616.x](<https://doi.org/10.1111/j.1523-1739.2010.01616.x>) · ISSN 0888-8892 · Fundort <https://doi.org/10.1111/j.1523-1739.2010.01616.x>
-  Hindernis: Bezahlschranke. Wofür: Wildkatzendichte aus Lockstock-Genetik mit räumlichem Fang-Wiederfang (Basler Jura, 29 je 100 km² laut Maronde u. a. 2020); Gegenstück zur Kamera-Methode.
-  Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.1111/j.1523-1739.2010.01616.x; USGS-Nachweis https://pubs.usgs.gov/publication/70004016.
-  Anmerkung: Freie Fassung nicht geprüft; ggf. über USGS Publications Warehouse.
-  Suche: `"Use of Spatial Capture-Recapture Modeling and DNA Data to Estimate Densities of Elusive Animals" Kéry` · Kennung: `kery-2011-wildkatze-genetik-scr`
 - **Lippitsch, Paul; Kühl, Hjalmar; Reinhardt, Ilka; Kluth, Gesa; Böcker, Felix; Kruk, Maria; Michler, Frank-Uwe; Schumann, Heiner; Teubner, Jana; Teubner, Jens; Trost, Martin; Weber, Hannah (2024):** Feeding dynamics of the wolf (Canis lupus) in the anthropogenic landscape of Germany: a 20-year survey. *Mammalian Biology* 104(2): 151–163.
   DOI [10.1007/s42991-024-00399-2](<https://doi.org/10.1007/s42991-024-00399-2>) · ISSN 1616-5047 · Fundort <https://doi.org/10.1007/s42991-024-00399-2>
   Hindernis: Bezahlschranke (Springer, nur über Lizenz). Wofür: Wolfsnahrung in Deutschland über 20 Jahre (Beuteanteile Reh, Rothirsch, Wildschwein, Muffel).
@@ -3630,28 +3548,12 @@ Diese Werke und Dokumente sind öffentlich, liegen aber hinter einer Zugangsprü
 
 ### Wolf, Luchs, Muffelwild und weitere Wildarten
 
-- **Bijl, Hanna; Schally, Gergely; Heltai, Miklós; Márton, Mihály; Bőti, Szilvia; Csányi, Sándor (2026):** Spatiotemporal Population Growth Patterns and Interactions Among Sympatric Central European Mesocarnivores. *Life* 16(2): 261.
-  DOI [10.3390/life16020261](<https://doi.org/10.3390/life16020261>) · Fundort <https://doi.org/10.3390/life16020261> · freie Fassung <https://doi.org/10.3390/life16020261>
-  Hindernis: frei, von Hand abrufbar (Es fehlt: der Volltext mit Modellen und Tabellen (Steckbrief bijl-2026-mesokarnivoren-goldschakal-ungarn beruht nur auf der Zusammenfassung). Open Access (CC BY 4.0) bei MDPI.). Wofür: Goldschakal, Fuchs und Dachs: Bestandsentwicklung und Wechselwirkungen.
-  Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.3390/life16020261.
-  Anmerkung: Steckbrief bijl-2026-mesokarnivoren-goldschakal-ungarn beruht nur auf der Zusammenfassung.
-  Suche: `"Spatiotemporal Population Growth Patterns and Interactions Among Sympatric Central European Mesocarnivores" Bijl 2026` · Kennung: `bijl-2026-mesokarnivoren-goldschakal`
 - **Bundesamt für Naturschutz (BfN) (2021):** Luchs – kommentierte Vorkommenskarte Deutschland, Monitoringjahr 2019/20.
   freie Fassung <https://www.bfn.de/sites/default/files/2021-04/2021_02_25_BfN_Luchs_kommentierte_Vorkommenskarte_bf.pdf>
   Hindernis: frei, von Hand abrufbar (Server antwortete beim Abruf nicht (Zeitüberschreitung bei zwei Versuchen)). Wofür: Bundesweite Bestandszahl und Trend der Luchsvorkommen 2019/20 als Vergleich zu 2022/23 (FC-X16); Bestandsangabe für den Harz, die die Genetikstudie zitiert.
   Nachweis: teilweise bestätigt – Suchauszug des PDF auf bfn.de mit Angaben zum Monitoringjahr 2019/2020 (25.12.2026); Datei selbst nicht gesehen.
   Anmerkung: Titel aus dem Dateinamen erschlossen.
   Suche: `BfN Luchs kommentierte Vorkommenskarte 2019/20 2021_02_25` · Kennung: `bfn-2021-luchs-kommentierte-vorkommenskarte`
-- **Cayuela, Hugo; Olgun, Kurtuluş; Angelini, Claudio; Üzüm, Nazan; Peyronel, Olivier; Miaud, Claude; Avcı, Aziz; Lemaitre, Jean-François; Schmidt, Benedikt R. (2019):** Slow life-history strategies are associated with negligible actuarial senescence in western Palaearctic salamanders. *Proceedings of the Royal Society B: Biological Sciences* 286(1909): 20191498.
-  DOI [10.1098/rspb.2019.1498](<https://doi.org/10.1098/rspb.2019.1498>) · Fundort <https://doi.org/10.1098/rspb.2019.1498> · freie Fassung <https://pmc.ncbi.nlm.nih.gov/articles/PMC6732381/>
-  Hindernis: frei, von Hand abrufbar (Frei bei PubMed Central; automatischer Abruf durch reCAPTCHA abgewiesen, Verlagsseite 403.). Wofür: Lebensdauer und Sterblichkeit des Feuersalamanders.
-  Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.1098/rspb.2019.1498.
-  Suche: `Cayuela 2019 salamander negligible senescence` · Kennung: `cayuela-2019-salamander-seneszenz`
-- **Douhard, Mathieu; Bonenfant, Christophe; Gaillard, Jean-Michel; Hamann, Jean-Luc; Garel, Mathieu; Michallet, Jacques; Klein, François (2013):** Roaring counts are not suitable for the monitoring of red deer Cervus elaphus population abundance. *Wildlife Biology* 19(1): 94–101.
-  DOI [10.2981/12-037](<https://doi.org/10.2981/12-037>) · ISSN 1903-220X · Fundort <https://doi.org/10.2981/12-037>
-  Hindernis: frei, von Hand abrufbar (laut OpenAlex frei (bronze), Verlagsseiten (Wiley, BioOne) antworteten beim Prüfabruf mit Zugangsprüfung bzw. 403). Wofür: Röhraktivität im Brunftverlauf und ihre Witterungs- und Dichteabhängigkeit in französischen Beständen; Zeitfenster der Rufjagd.
-  Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.2981/12-037; OpenAlex https://api.openalex.org/works/doi:10.2981/12-037.
-  Suche: `"Roaring counts are not suitable for the monitoring of red deer" Douhard 2013 Wildlife Biology` · Kennung: `douhard-2013-roehrzaehlung-rotwild`
 - **Edelhoff, Hendrik; Zachos, Frank E.; Fickel, Jörns; Epps, Clinton W.; Balkenhol, Niko (2020):** Genetic analysis of red deer (Cervus elaphus) administrative management units in a human-dominated landscape. *Conservation Genetics* 21(2): 261–276.
   DOI [10.1007/s10592-020-01248-8](<https://doi.org/10.1007/s10592-020-01248-8>) · freie Fassung <https://doi.org/10.1007/s10592-020-01248-8>
   Hindernis: frei, von Hand abrufbar (Laut OpenAlex frei beim Verlag (Springer, hybrid); robots.txt des Verlags schließt automatische Abrufe aus.). Wofür: Genfluss und effektive Populationsgröße des Rotwilds in Schleswig-Holstein; Vergleich mit Thüringer Einstandsgebieten.
@@ -3679,11 +3581,6 @@ Diese Werke und Dokumente sind öffentlich, liegen aber hinter einer Zugangsprü
   Hindernis: frei, von Hand abrufbar (Verlagsseite (Wildlife Biology) mit Bot-Schutz (Incapsula), automatisch nicht abrufbar; Zeitschrift ist Open Access). Wofür: Telemetrie-Überleben von Junghasen in der Schweiz (18 % nach einem Monat laut Sekundärzitat) als zweiter Wert neben Voigt & Siebert 2020 für die Junghasen-Sterblichkeit.
   Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.2981/wlb.00645.
   Suche: `"Bad hare day" Karp Gehr Wildlife Biology 2020 wlb.00645` · Kennung: `karp-2020-junghasen-schweiz`
-- **Kauhala, Kaarina; Helle, Eero (1995):** Population ecology of the raccoon dog in Finland – a synthesis. *Wildlife Biology* 1(1): 3–9.
-  DOI [10.2981/wlb.1995.004](<https://doi.org/10.2981/wlb.1995.004>) · ISSN 1903-220X · Fundort <https://doi.org/10.2981/wlb.1995.004>
-  Hindernis: frei, von Hand abrufbar (Verlagsplattform BioOne hinter Bot-Schutz (Incapsula)). Wofür: Wurfgröße, Sterblichkeit und Dichte des Marderhunds als Kennzahlen für eine Bestandsgleichung.
-  Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.2981/wlb.1995.004.
-  Suche: `"Population ecology of the raccoon dog in Finland" Kauhala Helle 1995` · Kennung: `kauhala-1995-marderhund-populationsoekologie`
 - **Kramer-Schadt, Stephanie; Wenzler, Moritz; Gras, Pierre; Knauer, Felix (2020):** Habitatmodellierung und Abschätzung der potenziellen Anzahl von Wolfsterritorien in Deutschland. Bundesamt für Naturschutz (BfN). Bonn: Bundesamt für Naturschutz. (BfN-Skripten 556).
   ISBN 978-3-89624-294-5 · URN urn:nbn:de:101:1-2020080512442018671803 · DNB <https://d-nb.info/1215226128> · Fundort <https://d-nb.info/1215226128> · freie Fassung <https://www.bfn.de/fileadmin/BfN/service/Dokumente/skripten/Skript556.pdf>
   Hindernis: frei, von Hand abrufbar (frei als PDF beim BfN und in der DNB). Wofür: Habitatmodell und mögliche Zahl der Wolfsterritorien in Deutschland (auch Thüringen).

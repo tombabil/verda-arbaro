@@ -2,9 +2,9 @@
 titel: Feuersalamander und Salamanderpest (Bsal)
 thema: arten
 status: umstritten
-stand: 2026-12-23
+stand: 2026-12-26
 geltung: Deutschland (Rote Liste, Verbreitung); Thüringen (Rote Liste 2021); Lebensweise und Waldbau nach bayerischer Fachpresse; Bsal-Daten Niederlande, Belgien, Eifel
-quellen: [tlubn-2021-rote-listen-thueringen, rlz-2020-feuersalamander, franz-2023-feuersalamander-blw, spitzen-van-der-sluijs-2016-bsal, castro-monzon-2022-bsal-wirte, rlz-2026-artenlisten-saeugetiere-amphibien, tmuen-2024-lage-der-natur-thueringen, lfu-lwf-2022-handbuch-lrt-bayern, schmidt-2007-feuersalamander-abwanderung, burgstaller-2021-feuersalamander-wienerwald, dieterich-schrell-2022-gelbbauchunke-wirtschaftswald, kiss-2022-feuersalamander-budapest, seifert-2011-feuersalamander-erzgebirge]
+quellen: [tlubn-2021-rote-listen-thueringen, rlz-2020-feuersalamander, franz-2023-feuersalamander-blw, spitzen-van-der-sluijs-2016-bsal, castro-monzon-2022-bsal-wirte, rlz-2026-artenlisten-saeugetiere-amphibien, tmuen-2024-lage-der-natur-thueringen, lfu-lwf-2022-handbuch-lrt-bayern, schmidt-2007-feuersalamander-abwanderung, burgstaller-2021-feuersalamander-wienerwald, dieterich-schrell-2022-gelbbauchunke-wirtschaftswald, kiss-2022-feuersalamander-budapest, seifert-2011-feuersalamander-erzgebirge, cayuela-2019-salamander-seneszenz]
 ---
 
 # Feuersalamander (*Salamandra salamandra*) und Salamanderpest
@@ -31,6 +31,8 @@ Der Feuersalamander ist unter den heimischen Lurchen am engsten an den Wald gebu
 | Larvenzeit | 3–5 Monate (Bayern: rund 3) | Fachliteratur | [kiss-2022-feuersalamander-budapest, S. 323; franz-2023-feuersalamander-blw, S. 57] |
 | Larvenverlust durch Starkregen | im Mittel 63,3 %, bis 80,6 % | ein Stadtwaldbach bei Budapest, 2011–2014 | [kiss-2022-feuersalamander-budapest, S. 321, 328] |
 | Höchstalter Freiland | 20 Jahre | Bayern | [franz-2023-feuersalamander-blw, S. 57] |
+| Jahresüberleben Erwachsener | 85 % | Nordrhein-Westfalen 1965–1985; Ardèche 2008–2015 | [cayuela-2019-salamander-seneszenz, S. 5] |
+| Alter, das die Hälfte bzw. ein Viertel der Dreijährigen erreicht | 8 bzw. 13 Jahre | Nordrhein-Westfalen | [cayuela-2019-salamander-seneszenz, S. 4] |
 | Anteil Deutschlands am Weltareal | etwas über 10 % | Rote Liste 2020 | [rlz-2020-feuersalamander, S. 1] |
 | Rasterfrequenz (TK25-Viertel) | 17,51 % („mäßig häufig“) | Deutschland 2000–2018 | [rlz-2020-feuersalamander, S. 1] |
 | Rückgang einer Population nach Bsal | 99,9 % in 7 Jahren | Niederlande | [spitzen-van-der-sluijs-2016-bsal, S. 1286] |
@@ -84,6 +86,8 @@ Der Feuersalamander ist unter den heimischen Lurchen am engsten an den Wald gebu
 ## Ergänzung: Raumnutzung und Waldamphibien (Stand 2026-12-20)
 
 **Aktionsraum und Abwanderung.** In einem alten Buchen-Eichen-Wald in Westdeutschland lag der mittlere Aktionsraum adulter Feuersalamander bei 494 m², die mittlere Distanz zwischen Wiederfängen bei 64 m (4–319 m); die niedrige scheinbare Überlebensrate erklärt sich durch Abwanderung (Emigrationswahrscheinlichkeit 49 %) [schmidt-2007-feuersalamander-abwanderung, Abstract; Discussion]. Im Wienerwald waren die Aktionsräume deutlich kleiner (Median 117 bzw. 113 m², Maximum 2.329 m²) [burgstaller-2021-feuersalamander-wienerwald, Results]. Die Werte widersprechen sich teilweise (Mittel gegenüber Median, andere Fangintensität).
+
+**Überleben (Ergänzung 26.12.2026).** Erwachsene Feuersalamander überleben ein Jahr zu 85 %, und die Sterblichkeit steigt mit dem Alter nicht [cayuela-2019-salamander-seneszenz, S. 4–5]. Abwanderung zählt in diesem Verfahren wie Tod; das wahre Überleben liegt also eher höher. Ein Bestand hängt damit an langlebigen Alttieren: Schon wenige zusätzliche Verluste Erwachsener, etwa auf Forstwegen, wiegen schwer (eigene Folgerung). Die Arbeit setzt die Geschlechtsreife mit drei Jahren an, in Ostthüringen wurde die erste Fortpflanzung im 6. Lebensjahr gefunden (siehe oben).
 
 **Dichte nach Gewässertyp.** Im Buchenwald mit Bach lebten 65 Weibchen und 67 Männchen je ha, im Eichen-Hainbuchenwald mit Tümpeln 28 bzw. 31 je ha [burgstaller-2021-feuersalamander-wienerwald, Results]. Für das Spiel taugt ein Bach im Buchenwald daher als stärkster Treiber; Tümpel tragen weniger.
 

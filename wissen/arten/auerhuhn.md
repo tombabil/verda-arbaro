@@ -4,7 +4,7 @@ thema: arten
 status: belegt
 stand: 2026-12-26
 geltung: Thüringen; Habitatschwellen Bayern
-quellen: [tlubn-2021-rote-listen-thueringen, baines-1997-vogelkollision-wildzaeune, lwf-2014-kartieranleitung-auerhuhn, tlt-2023-drs-7-7080-auerwild, thueringenforst-2017-raufusshuhnbericht-mi, thueringenforst-2023-geschaeftsbericht-2022, thueringenforst-2024-geschaeftsbericht-2023, tlt-2026-drs-8-3458-auerwild-antrag, lauterbach-2010-waldnaturschutz-vogelschutzgebiete, bnatschg-2026, thueringenforst-2016-geschaeftsbericht-2015, thueringenforst-2017-geschaeftsbericht-2016, thueringenforst-2018-geschaeftsbericht-2017, djv-2018-wild-bericht-2016, kaemmerle-2019-fuchsbejagung-kunstnester, tlt-2026-plpr-8-45-auerwild, baines-2003-zaunmarkierung-raufusshuehner, catt-1994-zaunkollisionen-raufusshuehner]
+quellen: [tlubn-2021-rote-listen-thueringen, baines-1997-vogelkollision-wildzaeune, lwf-2014-kartieranleitung-auerhuhn, tlt-2023-drs-7-7080-auerwild, thueringenforst-2017-raufusshuhnbericht-mi, thueringenforst-2023-geschaeftsbericht-2022, thueringenforst-2024-geschaeftsbericht-2023, tlt-2026-drs-8-3458-auerwild-antrag, lauterbach-2010-waldnaturschutz-vogelschutzgebiete, bnatschg-2026, thueringenforst-2016-geschaeftsbericht-2015, thueringenforst-2017-geschaeftsbericht-2016, thueringenforst-2018-geschaeftsbericht-2017, djv-2018-wild-bericht-2016, kaemmerle-2019-fuchsbejagung-kunstnester, tlt-2026-plpr-8-45-auerwild, baines-2003-zaunmarkierung-raufusshuehner, catt-1994-zaunkollisionen-raufusshuehner, kaemmerle-storch-2019-praedatorenkontrolle-raufusshuehner, kaemmerle-2017-fuchs-auerhuhn-arealverlust, baines-2004-auerhuhn-bruterfolg-praedatoren]
 ---
 
 # Auerhuhn (Thüringen)
@@ -45,6 +45,13 @@ Nach der bayerischen Kartieranleitung [lwf-2014-kartieranleitung-auerhuhn, S. 3�
 - Fallensysteme: 75 auf rund 1.100 ha Staatswald und 900 ha Privatwald (2015), 77 + 6 auf rund 1.600 + 900 ha (2016), 68 + 8 (2017) [thueringenforst-2016-geschaeftsbericht-2015, PDF-S. 60; thueringenforst-2017-geschaeftsbericht-2016, PDF-S. 34; thueringenforst-2018-geschaeftsbericht-2017, PDF-S. 19]; das sind rund 3–4 Fallen je 100 ha (eigene Rechnung). In den beiden Forstämtern wurden 2015 129 Füchse, 9 Steinmarder und 8 Waschbären erlegt; Jäger erhielten 25 € je erlegtem Stück Raubwild [djv-2018-wild-bericht-2016, S. 10–11].
 - Eine Wirkungsmessung (Gelege- oder Kükenverluste mit und ohne Bejagung) wurde nicht veröffentlicht gefunden. Im Südschwarzwald senkte revierweise Fuchsjagd das Nestraubrisiko nicht [kaemmerle-2019-fuchsbejagung-kunstnester, S. 5–6]; siehe `../wild-jagd/praedatorenbejagung-wirkung.md`.
 
+### Fuchs, Lebensraum und Bruterfolg andernorts (Ergänzung 26.12.2026)
+
+- **Schwarzwald 1993–2013:** Das Areal schrumpfte um rund ein Viertel. Verloren gingen eher Orte mit hohem Fuchsindex, wenig Schnee und großem Abstand zum nächsten Vorkommen. In bestem Lebensraum blieb das Auerhuhn auch bei vielen Füchsen [kaemmerle-2017-fuchs-auerhuhn-arealverlust, S. 4, 9–13, Tab. 2]. Günstig waren rund 70 % Kronenschluss, über 80 % ungünstig [ebd., S. 8]. Das passt zur bayerischen Schwelle.
+- **Schottland 1991–2001:** Eine Henne brachte im Mittel 0,83 Küken hoch. Im Wald Abernethy waren es 0,1 ohne und 1,4 mit Entnahme der meisten Krähen und einiger Füchse. Für einen stabilen Bestand braucht es rund 1,1 Küken je Henne, ohne Verluste an Zäunen nur 0,6 [baines-2004-auerhuhn-bruterfolg-praedatoren, S. 62, 64, 66].
+- **Heidelbeere:** In Schottland stieg der Bruterfolg bis zu einer Deckung von etwa 15–20 % und kaum darüber hinaus; kein Wald hatte mehr als 24 % [baines-2004-auerhuhn-bruterfolg-praedatoren, S. 66–67].
+- **Alle Raufußhühner:** Intensive Kontrolle hebt die Werte im Mittel auf das 1,43-Fache (1,22–1,68), aber nur solange sie läuft [kaemmerle-storch-2019-praedatorenkontrolle-raufusshuehner, S. 7–8].
+
 ## Schutzstatus
 
 - Anhang I der Vogelschutzrichtlinie [lauterbach-2010-waldnaturschutz-vogelschutzgebiete, Tab. 1].
@@ -53,6 +60,8 @@ Nach der bayerischen Kartieranleitung [lwf-2014-kartieranleitung-auerhuhn, S. 3�
 ## Streitpunkte
 
 Die bayerische Anleitung beschreibt als natürliche Lebensräume Nadelmischwälder in Mittelgebirgshochlagen ab etwa 1.000 m [lwf-2014-kartieranleitung-auerhuhn, S. 3]; ob ihre Schwellen in den tiefer liegenden Thüringer Vorkommen passen, ist offen. Ob die Thüringer Population ohne weitere Auswilderung bestehen kann, ist nach Regierungsangabe noch nicht gesichert [tlt-2023-drs-7-7080-auerwild, S. 2].
+
+Bei der Heidelbeere weichen die Schwellen ab: Bayern stuft erst über 50 % Deckung als sehr gut ein [lwf-2014-kartieranleitung-auerhuhn, S. 4], in Schottland reichten für den Bruterfolg 15–20 % [baines-2004-auerhuhn-bruterfolg-praedatoren, S. 66–67]. Die eine Zahl bewertet den Lebensraum insgesamt, die andere nur den Bruterfolg; mehr als 24 % wurden in Schottland nicht gemessen.
 
 ## Bedeutung für Waldbesitzer
 
