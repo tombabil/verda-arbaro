@@ -5785,5 +5785,29 @@
     "quelle": "sachsenforst-2008-pm-emma",
     "fundstelle": "S. 1",
     "status": "belegt"
+  },
+  {
+    "id": "buchdrucker-schadholz-2018-2021-th",
+    "groesse": "Schadholz durch Buchdrucker 2018–2021, Summe",
+    "wert": 9.9,
+    "einheit": "Mio. Fm",
+    "bezugsjahr": 2021,
+    "geltung": "Thüringen, Gesamtwald",
+    "quelle": "tmuen-2023-monitoringbericht-klimawandelfolgen",
+    "fundstelle": "S. 114",
+    "status": "belegt",
+    "anmerkung": "Waldschutzmeldungen, nicht Einschlagsstatistik"
+  },
+  {
+    "id": "zufaellige-nutzung-anteil-1993-2017-th",
+    "groesse": "Anteil zufälliger Nutzung am Gesamteinschlag, Mittel 1993–2017",
+    "wert": 16.4,
+    "einheit": "%",
+    "bezugsjahr": 2017,
+    "geltung": "Thüringen, Gesamtwald",
+    "quelle": "tmuen-2023-monitoringbericht-klimawandelfolgen",
+    "fundstelle": "S. 113",
+    "status": "belegt",
+    "anmerkung": "2007 fast 60 %; 2018–2020 58,3 %"
   }
 ]

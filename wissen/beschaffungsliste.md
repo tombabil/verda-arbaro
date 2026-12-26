@@ -19,7 +19,7 @@ Diese Liste nennt alle Werke, die für die Wissensbasis gebraucht werden, dem Pr
 
 ## Zählung
 
-**Werke gesamt: 746**, davon 244 mit Vorrang; 252 mit DOI, 84 mit ISBN, 106 mit freier Fassung.
+**Werke gesamt: 734**, davon 241 mit Vorrang; 245 mit DOI, 84 mit ISBN, 102 mit freier Fassung.
 
 | Abschnitt | Werke | davon Vorrang |
 |---|---:|---:|
@@ -29,35 +29,35 @@ Diese Liste nennt alle Werke, die für die Wissensbasis gebraucht werden, dem Pr
 | Störungen: Käfer, Sturm, Dürre, Klima | 60 | 22 |
 | Wild, Jagd, Verbiss und Schäle | 190 | 79 |
 | Wolf, Luchs, Muffelwild und weitere Wildarten | 71 | 25 |
-| Vögel, Klanglandschaft und akustisches Monitoring | 25 | 5 |
+| Vögel, Klanglandschaft und akustisches Monitoring | 21 | 5 |
 | Arten, Totholz, Naturschutz und Rewilding | 106 | 32 |
-| Recht, Betrieb, Ökonomie und Holzernte | 105 | 17 |
-| Amtliche Dokumente, Daten und Landesrecht | 78 | 33 |
+| Recht, Betrieb, Ökonomie und Holzernte | 98 | 15 |
+| Amtliche Dokumente, Daten und Landesrecht | 77 | 32 |
 
 | Nachweis | Werke |
 |---|---:|
-| verifiziert | 356 |
-| teilweise bestätigt | 295 |
+| verifiziert | 349 |
+| teilweise bestätigt | 290 |
 | unbestätigt | 95 |
 
 | Hindernis | Werke |
 |---|---:|
-| Bezahlschranke | 194 |
+| Bezahlschranke | 188 |
 | nur gedruckt | 188 |
-| frei, von Hand abrufbar | 240 |
+| frei, von Hand abrufbar | 234 |
 | nicht veröffentlicht | 60 |
 | Zugang ungeklärt | 64 |
 
 | Typ | Werke |
 |---|---:|
-| amtlich | 121 |
+| amtlich | 118 |
 | bericht | 79 |
 | buch | 88 |
 | buchkapitel | 21 |
 | datensatz | 20 |
 | dissertation | 21 |
 | sonstiges | 49 |
-| zeitschriftenartikel | 347 |
+| zeitschriftenartikel | 338 |
 
 ## Legende
 
@@ -1126,7 +1126,7 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Suche: `KTBL Datensammlung "Weihnachtsbaumanbau" Betriebswirtschaftliche und produktionstechnische Kalkulationen 2019` · Kennung: `belau-2019-ktbl-weihnachtsbaumanbau`
 - **Dietz, Peter; Knigge, Wolfgang; Löffler, Hans (2011):** Walderschließung: Ein Lehrbuch für Studium und Praxis unter besonderer Berücksichtigung des Waldwegebaus. Remagen: Kessel.
   ISBN 978-3-941300-39-2 · DNB <https://d-nb.info/1009937146>
-  Hindernis: Bezahlschranke (Lehrbuch im Handel; Bibliothek oder Kauf). Wofür: Standardwerk zu Bauweisen, Leistungs- und Kostengrößen des Waldwegebaus (Erdbau, Oberbau, Durchlässe, Brücken, Unterhaltung) und zur optimalen Wegedichte; Grundlage für Bauzeit- und Aufwandsgrößen je Laufmeter.
+  Hindernis: Bezahlschranke (Lehrbuch im Handel; Bibliothek oder Kauf. Verwechslungsgefahr: Leibundgut, Integrale Walderschließung, Forstwissenschaftliches Centralblatt 90 (1971), S. 135–142, ist ein anderer Text). Wofür: Standardwerk zu Bauweisen, Leistungs- und Kostengrößen des Waldwegebaus (Erdbau, Oberbau, Durchlässe, Brücken, Unterhaltung) und zur optimalen Wegedichte; Grundlage für Bauzeit- und Aufwandsgrößen je Laufmeter.
   Nachweis: verifiziert – DNB-Katalog, IDN 1009937146 (https://d-nb.info/1009937146).
   Anmerkung: Erstausgabe Parey, Hamburg/Berlin 1984 (DNB 840758936).
   Suche: `Dietz Knigge Löffler Walderschließung Kessel 2011 ISBN 978-3-941300-39-2` · Kennung: `dietz-2011-walderschliessung`
@@ -1157,28 +1157,16 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Suche: `"Holzrücken mit Forwarder" Lüthy "Wald und Holz" 1997` · Kennung: `luethy-1997-holzruecken-forwarder`
 - **Reinhardt, Michael; Czychowski, Manfred (2023):** Wasserhaushaltsgesetz unter Berücksichtigung der Landeswassergesetze: Kommentar. München: C.H. Beck.
   ISBN 978-3-406-80457-1 · DNB <https://d-nb.info/1286612829>
-  Hindernis: Bezahlschranke. Wofür: Auslegung von Gewässerausbau (§ 67), Benutzung durch Grundwasserstau (§ 9 Abs. 2 Nr. 1), § 37 WHG und Ausnahmen kleiner Gräben (§ 2 Abs. 2) – die offenen Streitpunkte beim Grabenverschluss.
+  Hindernis: Bezahlschranke (Kommentar im Handel (C.H.Beck); gebraucht wird die Ausgabe 2023. Verwechslungsgefahr: Unter dem Titel findet sich leicht nur die einseitige Buchbesprechung der 11. Auflage in Natur und Recht 36 (2014), S. 816). Wofür: Auslegung von Gewässerausbau (§ 67), Benutzung durch Grundwasserstau (§ 9 Abs. 2 Nr. 1), § 37 WHG und Ausnahmen kleiner Gräben (§ 2 Abs. 2) – die offenen Streitpunkte beim Grabenverschluss.
   Nachweis: verifiziert – DNB https://d-nb.info/1286612829.
   Anmerkung: Neueste bei der DNB gefundene Ausgabe (XXXI, 1582 S.); begründet von Paul Gieseke und Werner Wiedemann.
   Suche: `Czychowski Reinhardt Wasserhaushaltsgesetz Kommentar C.H.Beck neueste Auflage` · Kennung: `czychowski-reinhardt-whg-kommentar`
-- **Sauter, Philipp A.; Möllmann, Torsten B.; Anastassiadis, Friederike; Mußhoff, Oliver; Möhring, Bernhard (2016):** To insure or not to insure? Analysis of foresters' willingness-to-pay for fire and storm insurance. *Forest Policy and Economics* 73: 78–89.
-  DOI [10.1016/j.forpol.2016.08.005](<https://doi.org/10.1016/j.forpol.2016.08.005>) · ISSN 1389-9341 · Fundort <https://www.sciencedirect.com/science/article/pii/S1389934116302532>
-  Hindernis: Bezahlschranke (Elsevier-Abonnement; keine freie Fassung bei IDEAS/RePEc verzeichnet). Wofür: Einzige deutsche Studie zur Zahlungsbereitschaft von Forstbetrieben (137 Befragte) für Brand- und Sturmversicherung; Wirkung von Prämienzuschüssen und Katastrophenhilfen auf die Abschlussbereitschaft; möglicherweise Angaben zur Versicherungsdichte in Deutschland (alltag/versicherungen.md).
-  Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.1016/j.forpol.2016.08.005; IDEAS https://ideas.repec.org/a/eee/forpol/v73y2016icp78-89.html.
-  Anmerkung: Zusammenfassung gelesen: geringe Zahlungsbereitschaft, Brand höher als Sturm, bedingungslose Hilfen senken, Prämienzuschüsse erhöhen die Bereitschaft.
-  Suche: `"To insure or not to insure" Sauter Möhring 2016 Forest Policy and Economics` · Kennung: `sauter-2016-insure-or-not`
 - **Schütte, Johan (2023):** Typology of German sheep farms – Differences in structure, characteristics, challenges and the provision of goods and services. *Small Ruminant Research* 226: 107022.
   DOI [10.1016/j.smallrumres.2023.107022](<https://doi.org/10.1016/j.smallrumres.2023.107022>) · ISSN 0921-4488 · freie Fassung <https://www.sciencedirect.com/science/article/pii/S0921448823001189/pdf>
   Hindernis: frei, von Hand abrufbar (Offen zugänglich (CC BY-NC-ND), Verlagsseite weist automatischen Abruf mit HTTP 403 ab; Repositorium OpenAgrar beim Abruf nicht erreichbar). Wofür: Bundesweite Typologie der Schafbetriebe (359 Betriebe, Clusteranalyse): Anteile Hüte-/Koppelhaltung, Landschaftspflege als Leistung, wirtschaftliche Lage – Grundlage für die Weideverfahren Hüteschaf und Koppelschaf.
   Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.1016/j.smallrumres.2023.107022.
   Anmerkung: Wegen ND-Lizenz nur zusammenfassen, keine Tabellen übernehmen.
   Suche: `"Typology of German sheep farms" Schütte Small Ruminant Research 2023` · Kennung: `schuette-2023-typologie-schafbetriebe`
-- **Stadt Schwäbisch Hall (2025):** Forstbetrieb Stiftung Hospital – 10-Jahres-Planung, Forsteinrichtungserneuerung 2025–2034.
-  freie Fassung <https://ratsinfo.schwaebischhall.de/img_auth.php/5/5e/56-25_A1-Forstbetrieb-Stiftung-Hospital_10-Jahres-Planung_Forsteinrichtungserneuerung-2025-2034.pdf>
-  Hindernis: frei, von Hand abrufbar (Server antwortete am 23.12.2026 nicht rechtzeitig). Wofür: Fläche, Hiebssatz und Planung eines kommunalen Stiftungswaldes.
-  Nachweis: teilweise bestätigt – Suchtreffer mit Titel und Adresse; Dokument nicht gelesen.
-  Anmerkung: Titel aus dem Dateinamen; Herausgeber angenommen.
-  Suche: `"Stiftung Hospital" Schwäbisch Hall Forsteinrichtungserneuerung 2025-2034` · Kennung: `hospital-schwaebisch-hall-2025-forsteinrichtung`
 - **Säglitz (1991):** Perspektiven für die künftige Entwicklung der Forstwirtschaft in den neuen Bundesländern. Holz-Zentralblatt Nr. 92/1991, S. 1446.
   Hindernis: nur gedruckt. Wofür: Ende der staatlichen Bewirtschaftung zum Jahresende 1990 und Rückgabe an die Eigentümer.
   Nachweis: teilweise bestätigt – Literaturangabe bei Schurr 2006 (Dissertation Freiburg), Kapitel DDR.
@@ -1293,7 +1281,7 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Suche: `Thüringer Landtag Drucksache 5/2871 Reform der Forstverwaltung ThüringenForst` · Kennung: `tlt-2011-drs-5-2871-forstreform`
 - **Thüringer Landtag (2025):** Antwort der Landesregierung auf die Kleine Anfrage 8/1575 (Förderrichtlinie 2025 und Holzvermarktung durch ThüringenForst).
   Fundort <https://parldok.thueringer-landtag.de/>
-  Hindernis: frei, von Hand abrufbar (Drucksachennummer der Antwort nicht gefunden (23.12.2026); über die Suche im Dokumentenportal). Wofür: Amtlicher Beleg für Zeitpunkt, Zahl und Größe der beendeten Verträge über 100 ha.
+  Hindernis: frei, von Hand abrufbar (Drucksachennummer der Antwort nicht gefunden (23.12.2026); über die Suche im Dokumentenportal. Gebraucht wird die Antwort als Drucksache, nicht die Statistik der parlamentarischen Initiativen). Wofür: Amtlicher Beleg für Zeitpunkt, Zahl und Größe der beendeten Verträge über 100 ha.
   Nachweis: teilweise bestätigt – Anfrage im Dokumentenportal, Dokument 104258.
   Suche: `Kleine Anfrage 8/1575` · Kennung: `tlt-2025-antwort-ka-8-1575`
 - **Thüringer Ministerium für Infrastruktur und Landwirtschaft (o. J.):** Richtlinie zur Förderung von Agrarumwelt- und Klimamaßnahmen, Maßnahmen des ökologischen Landbaus sowie Tierschutzmaßnahmen (KULAP 2022) samt Maßnahmenübersicht und Fördersätzen.
@@ -1336,12 +1324,6 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Nachweis: teilweise bestätigt – Mehrfach in Presse- und Vereinsmitteilungen erwähnt; Jahr der aktuellen Fassung nicht ermittelt.
   Anmerkung: Fassungsjahr offen (vermutlich 2020 mit Fortschreibung).
   Suche: `Handlungskonzept Streuobst Thüringen Streuobstwiesen Bilanz Umweltministerium` · Kennung: `tmuen-laufend-handlungskonzept-streuobst-thueringen`
-- **Thüringer Ministerium für Umwelt, Energie und Naturschutz (TMUEN) mit Thüringer Landesamt für Umwelt, Bergbau und Naturschutz (TLUBN) (2023):** Zweiter Monitoringbericht zu den Folgen des Klimawandels in Thüringen (Monitoringbericht 2023 Klimawandelfolgen).
-  ISSN 2941-4024 · freie Fassung <https://umwelt.thueringen.de/fileadmin/001_TMUEN/Unsere_Themen/Klima/Klimaanpassung/Monitoringbericht_2023_Klimawandelfolgen.pdf>
-  Hindernis: frei, von Hand abrufbar (Landesportal umwelt.thueringen.de mit Captcha (Link11); nicht umgangen; im DNB-Katalog die Reihe (ISSN 2941-4024, ab 2022) nachgewiesen). Wofür: Thüringer Indikatoren für Wald und Klima: beobachtete Tage hoher Waldbrandgefahr (I-FW-6), Bodenwasservorrat unter Wald (I-BO-1+2), Waldklima/Wasserbilanz, Buchdruckerentwicklung – bisher nur über sächsische Nachbarindikatoren abgedeckt.
-  Nachweis: teilweise bestätigt – Verweis und Link im sächsischen Indikator I-Bo-2 Bodenwasser (LfULG 2025) https://klima.sachsen.de/download/I-Bo-2_Bodenwasser_2025.pdf.
-  Anmerkung: Titelangabe im sächsischen Dokument: „Zweiter Monitoringbericht Thüringen LUBN“; genaue Herausgeberschaft und Erscheinungsjahr am Original prüfen.
-  Suche: `"Monitoringbericht 2023 Klimawandelfolgen" Thüringen TMUEN` · Kennung: `tmuen-2023-monitoringbericht-klimawandelfolgen`
 - **Thüringer Ministerium für Umwelt, Energie, Naturschutz und Forsten (2024):** Richtlinie über die Gewährung von Zuwendungen zur Förderung der Aquakultur und Fischwirtschaft in Thüringen (ThürFRL-EMFAF) vom 11. September 2024. Thüringer Staatsanzeiger(42/2024). S. 1499.
   Hindernis: nur gedruckt (Staatsanzeiger nicht frei online gefunden; Förderdatenbank des Bundes mit Bot-Prüfung (nicht umgangen)). Wofür: Fördersätze je ha für Teichpflege und extensive Karpfenteichwirtschaft (Nr. 4.2) für das Teichmodul der Simulation.
   Nachweis: verifiziert – Thüringer Landtag Drs. 8/2388, S. 1 (https://parldok.thueringer-landtag.de/ParlDok/dokument/104742) und Drs. 8/1334, S. 1.
@@ -2424,11 +2406,6 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Nachweis: teilweise bestätigt – DNB https://d-nb.info/964389959.
   Anmerkung: Bisheriger Kurztitel „Die Heuschrecken Thüringens“. Titel, Jahr, Reihe und Umfang (378 S.) laut DNB; der DNB-Datensatz nennt nur die Redaktion (A. Nöllert u. a.), die Verfasserschaft von G. Köhler ist nicht am Datensatz bestätigt.
   Suche: `"Fauna der Heuschrecken (Ensifera et Caelifera) des Freistaates Thüringen" Naturschutzreport 17` · Kennung: `koehler-2001-heuschrecken-thueringen`
-- **Köhler, Martina; Hiller, Georg; Tischew, Sabine (2016):** Year-round horse grazing supports typical vascular plant species, orchids and rare bird communities in a dry calcareous grassland. *Agriculture, Ecosystems & Environment* 234: 48–57.
-  DOI [10.1016/j.agee.2016.03.020](<https://doi.org/10.1016/j.agee.2016.03.020>) · ISSN 0167-8809
-  Hindernis: Bezahlschranke. Wofür: Brutvogelgemeinschaften unter Konik-Ganzjahresweide; Belege für Vogelwirkungen der Pferdeweide, die im Eintrag noch nur sekundär belegt sind.
-  Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.1016/j.agee.2016.03.020.
-  Suche: `Köhler Hiller Tischew 2016 "Year-round horse grazing" rare bird communities Agriculture Ecosystems Environment` · Kennung: `koehler-2016-horse-grazing-orchids-birds`
 - **Prange, H. (1984):** Der Kranichzug in Thüringen und seine Einordnung in die mitteleuropäische Flugroute. *Thüringer Ornithologische Mitteilungen* 32: 1–16.
   Hindernis: nur gedruckt (Kein freier Volltext gefunden; Bibliothek oder Fernleihe (Verein Thüringer Ornithologen).). Wofür: Zeiten (Monate, Gipfel) und Mengen des Kranich-Herbst- und Frühjahrszugs über Thüringen, Nord-Süd-Gefälle im Land; für den Jahreskalender Vogelzug.
   Nachweis: teilweise bestätigt – Zitiert in Grimm 1994, Thüringer Faunistische Abhandlungen 1, S. 24 (Literatur), https://www.zobodat.at/pdf/Thueringer-faun-Abh_1_0023-0024.pdf.
@@ -2440,11 +2417,6 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Nachweis: verifiziert – DNB https://d-nb.info/454318510.
   Anmerkung: 68 S. Die Angabe „Scheer (1951/52)“ umfasst vermutlich auch die vorläufige Mitteilung Scheer, G. (1951), Die Vogelwarte 16: 13–15, zur Zeitdifferenz zwischen Erwachen und Gesangsbeginn (frei bei Zobodat: https://www.zobodat.at/pdf/Vogelwarte_16_1951_0013-0015.pdf) und die zugrunde liegende Darmstädter Dissertation „Der Frühgesang der Vögel in seiner Abhängigkeit von äusseren und inneren Faktoren“ (1952, Maschinenschrift, DNB https://d-nb.info/480269351).
   Suche: `Scheer "Abhängigkeit des Frühgesanges der Vögel" Biologische Abhandlungen 1952` · Kennung: `scheer-1952-fruehgesang`
-- **Thiel, Dominik; Jenni-Eiermann, Susanne; Braunisch, Veronika; Palme, Rupert; Jenni, Lukas (2008):** Ski tourism affects habitat use and evokes a physiological stress response in capercaillie Tetrao urogallus: a new methodological approach. *Journal of Applied Ecology* 45(3): 845–853.
-  DOI [10.1111/j.1365-2664.2008.01465.x](<https://doi.org/10.1111/j.1365-2664.2008.01465.x>) · Fundort <https://doi.org/10.1111/j.1365-2664.2008.01465.x>
-  Hindernis: Bezahlschranke (Wiley, Abonnement). Wofür: Meidungsabstände und Stresshormone des Auerhuhns gegenüber Wintersport im Schwarzwald; Primärquelle für Werte, die Coppes 2018 aufgreift.
-  Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.1111/j.1365-2664.2008.01465.x.
-  Suche: `"Ski tourism affects habitat use and evokes a physiological stress response in capercaillie"` · Kennung: `thiel-2008-skitourismus-auerhuhn`
 - **Vellinga, Willem-Pier; Planqué, Robert; Pieterse, S.; Jongsma, J. (2017):** www.xeno-canto.org: a decade on. *Neotropical Birding* 21: 40–47.
   Hindernis: nur gedruckt (Mitgliederzeitschrift des Neotropical Bird Club; freie Fassung nicht gefunden.). Wofür: Geschichte, Umfang und Nutzungsbedingungen der Tonsammlung xeno-canto.
   Nachweis: teilweise bestätigt – Literaturangabe im GBIF-Datensatz „Xeno-canto – Bird sounds from around the world“ https://api.gbif.org/v1/dataset/b1047888-ae52-4179-9dd5-5448ea342a24.
@@ -2732,11 +2704,6 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Hindernis: Bezahlschranke (Kaufwerk (Listenpreis laut DNB 109 €)). Wofür: Abgerechnete Kosten für Bänke, Sitzgruppen, Schutzdächer, Beschilderung, Poller und Parkplatzflächen; bislang keine frei lesbaren deutschen Stückkosten für Erholungsausstattung gefunden.
   Nachweis: verifiziert – DNB https://d-nb.info/1316944409.
   Suche: `"BKI Objektdaten Freianlagen F10"` · Kennung: `bki-2025-objektdaten-freianlagen-f10`
-- **Brunette, M.; Holecy, J.; Sedliak, M.; Tucek, J.; Hanewinkel, M. (2015):** An actuarial model of forest insurance against multiple natural hazards in fir (Abies Alba Mill.) stands in Slovakia. *Forest Policy and Economics* 55: 46–57.
-  DOI [10.1016/j.forpol.2015.03.001](<https://doi.org/10.1016/j.forpol.2015.03.001>) · ISSN 1389-9341
-  Hindernis: Bezahlschranke. Wofür: Primärbeleg für die Aussage, in Deutschland sei der versicherte Waldanteil ähnlich gering wie in Frankreich (< 4 %); versicherungsmathematisches Prämienmodell für mehrere Naturgefahren (alltag/versicherungen.md, Kennzahl vr-versicherte-privatwaldflaeche-de).
-  Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.1016/j.forpol.2015.03.001.
-  Suche: `Brunette Holecy Hanewinkel 2015 actuarial model forest insurance Slovakia` · Kennung: `brunette-2015-actuarial-forest-insurance`
 - **Bundesministerium der Finanzen (BMF) (2000):** Richtlinien für die Ermittlung und Prüfung des Verkehrswertes von Waldflächen und für Nebenentschädigungen (Waldwertermittlungsrichtlinien 2000 – WaldR 2000).
   Hindernis: Bezahlschranke (Beilage zum Bundesanzeiger Nr. 168; nur Bundesanzeiger-Archiv bzw. Datenbanken). Wofür: Bundesfassung der Waldwertermittlung (Verkehrswert, Nebenentschädigungen).
   Nachweis: teilweise bestätigt – NWB-Datenbank https://datenbank.nwb.de/Dokument/1344/.
@@ -2771,13 +2738,13 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Suche: `"DIN 1076" 2026-01 Ingenieurbauwerke Straßen Wege Prüfung Überwachung` · Kennung: `din-2026-1076-ingenieurbauwerke`
 - **DIN; DKE Deutsche Kommission Elektrotechnik Elektronik Informationstechnik (2015):** DIN VDE 0105-100 (VDE 0105-100):2015-10 Betrieb von elektrischen Anlagen – Teil 100: Allgemeine Festlegungen.
   Fundort <https://www.dinmedia.de/de/norm/din-vde-0105-100/238330555>
-  Hindernis: Bezahlschranke (kostenpflichtige Norm (DIN Media / VDE Verlag)). Wofür: Schutzabstände an Freileitungen bei Arbeiten im Wald.
+  Hindernis: Bezahlschranke (kostenpflichtige Norm (DIN Media / VDE Verlag). Gebraucht wird der Normtext; Zertifikate und Produktseiten des Verlags genügen nicht). Wofür: Schutzabstände an Freileitungen bei Arbeiten im Wald.
   Nachweis: teilweise bestätigt – DIN Media https://www.dinmedia.de/de/norm/din-vde-0105-100/238330555.
   Anmerkung: Gültig mit Änderung A1:2017-06 (Wiederkehrende Prüfungen) und Berichtigung 1; Entwurf einer Neuausgabe 2026-10 im Einspruchsverfahren (laut DIN-Seite).
   Suche: `"DIN VDE 0105-100" 2015-10 "Betrieb von elektrischen Anlagen" Teil 100` · Kennung: `din-vde-2015-0105-100`
 - **Dreier, Thomas; Raue, Benjamin; Mantz, Reto; Specht-Riemenschneider, Louisa (2025):** Urheberrechtsgesetz: Urheberrechts-Diensteanbieter-Gesetz, Verwertungsgesellschaftengesetz, Nebenurheberrecht, Portabilitätsverordnung, Marrakeschverordnung, Kunsturhebergesetz. Kommentar. 8. Auflage. München: C.H. Beck.
   ISBN 978-3-406-79302-8 · DNB <https://d-nb.info/1328703169>
-  Hindernis: Bezahlschranke (gedruckt oder über beck-online (Lizenz)). Wofür: Tonträgerherstellerrecht (§ 85 UrhG) an Tier- und Naturaufnahmen.
+  Hindernis: Bezahlschranke (gedruckt oder über beck-online (Lizenz). Verwechslungsgefahr: Buchbesprechung eines älteren Kommentars in der JuristenZeitung 26 (1971), S. 397–399). Wofür: Tonträgerherstellerrecht (§ 85 UrhG) an Tier- und Naturaufnahmen.
   Nachweis: verifiziert – DNB https://d-nb.info/1328703169.
   Anmerkung: „Dreier/Schulze“, begründet von Thomas Dreier und Gernot Schulze; XXXVII, 2961 S. Alternative zum Schricker/Loewenheim – eines der beiden genügt.
   Suche: `Dreier/Schulze Urheberrechtsgesetz Kommentar 8. Auflage 2025 § 85` · Kennung: `dreier-2025-urheberrechtsgesetz-kommentar`
@@ -2824,17 +2791,6 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Nachweis: teilweise bestätigt – Literaturangaben [6] und [7] in Hein u. a. 2021, AFZ-DerWald 17/2021 https://theforestcleanup.de/wp-content/uploads/2021/09/AFZ_Graf_Wuchshuellen_05_2021.pdf; Band, Heft und Seiten nur aus Suchmaschinenauszug.
   Anmerkung: In Crossref nicht gefunden; Autorenliste von Teil II möglicherweise kürzer.
   Suche: `"Zur rechtlichen Situation von Wuchshüllen in der Waldbewirtschaftung" Allgemeine Forst- und Jagdzeitung 191` · Kennung: `hein-2020-rechtliche-situation-wuchshuellen`
-- **Holecy, Jan; Hanewinkel, Marc (2006):** A forest management risk insurance model and its application to coniferous stands in southwest Germany. *Forest Policy and Economics* 8(2): 161–174.
-  DOI [10.1016/j.forpol.2004.05.009](<https://doi.org/10.1016/j.forpol.2004.05.009>) · ISSN 1389-9341 · Fundort <https://ideas.repec.org/a/eee/forpol/v8y2006i2p161-174.html>
-  Hindernis: Bezahlschranke. Wofür: Risikogerechte Versicherungsprämien für Nadelholzbestände in Südwestdeutschland nach Alter und Baumart; Grundlage für eine Prämienkalkulation in der Simulation (alltag/versicherungen.md).
-  Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.1016/j.forpol.2004.05.009.
-  Suche: `Holecy Hanewinkel 2006 forest management risk insurance model southwest Germany` · Kennung: `holecy-2006-forest-risk-insurance-model`
-- **Holzfeind, Thomas; Stampfer, Karl; Holzleitner, Franz (2018):** Productivity, setup time and costs of a winch-assisted forwarder. *Journal of Forest Research* 23(4): 196–203.
-  DOI [10.1080/13416979.2018.1483131](<https://doi.org/10.1080/13416979.2018.1483131>) · ISSN 1341-6979 · Fundort <https://doi.org/10.1080/13416979.2018.1483131>
-  Hindernis: Bezahlschranke (Taylor & Francis, Lizenz). Wofür: Kosten je Fm und Rüstzeit eines Forwarders mit Traktionshilfswinde im Steilhang; Grundlage für einen belegten Windenzuschlag gegenüber dem Verfahren in der Ebene (verfahren/traktionshilfswinde.md).
-  Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.1080/13416979.2018.1483131.
-  Anmerkung: Österreichische Zeitstudie; eine deutsche Kostenstudie zur Windenunterstützung wurde frei nicht gefunden.
-  Suche: `"Productivity, setup time and costs of a winch-assisted forwarder" Holzfeind Stampfer Holzleitner 2018` · Kennung: `holzfeind-2018-winch-assisted-forwarder`
 - **Job, Hubert; Woltering, Manuel; Harrer, Bernhard (2009):** Regionalökonomische Effekte des Tourismus in deutschen Nationalparken. Münster: BfN-Schriftenvertrieb im Landwirtschaftsverlag. (Naturschutz und Biologische Vielfalt 76).
   ISBN 978-3-7843-3976-4 · DNB <https://d-nb.info/999172530>
   Hindernis: nur gedruckt (Verkaufsband (DNB: kart., 18 EUR); kein freier Volltext gefunden). Wofür: Ausführliche Ergebnisse der Zählung und Befragung 2007 im Nationalpark Hainich (Standorte, Tagesgang, Wochenende, Hochrechnung auf 290.000 Besuchstage), die BfN-Skripten 431 nur zusammengefasst wiedergibt.
@@ -2856,7 +2812,7 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Suche: `Literaturverzeichnis der Dissertation Schurr 2006 unter Kienitz 1958` · Kennung: `kienitz-1958-privatwald-ddr`
 - **Klose, Franz; Günther-Dieng, Klaus (2026):** Forstrecht: Kommentar zum Waldrecht des Bundes und der Länder. 3. Auflage. Berlin: Agricola-Verlag.
   ISBN 978-3-948248-14-7 · DNB <https://d-nb.info/1417080779>
-  Hindernis: nur gedruckt (Buchhandel/Bibliothek). Wofür: Verkehrssicherung und waldtypische Gefahren im Waldrecht.
+  Hindernis: nur gedruckt (Buchhandel/Bibliothek. Verwechslungsgefahr: Buchbesprechung eines älteren Werks in der JuristenZeitung 19 (1964), S. 784). Wofür: Verkehrssicherung und waldtypische Gefahren im Waldrecht.
   Nachweis: verifiziert – DNB https://d-nb.info/1417080779.
   Anmerkung: Begründet von Franz Klose und Siegfried Orf, 3. Auflage bearbeitet von Klaus Günther-Dieng. Bisher genannt war die 2., neubearb. und erw. Auflage 1998 (Aschendorff, Münster / O. Schmidt, Köln; Reihe Aschendorffs juristische Handbücher; ISBN 978-3-920009-16-2; DNB https://d-nb.info/953817555); die aktuelle Auflage wurde gewählt, die 2. Auflage genügt ersatzweise. Titel lautet „Waldrecht“, nicht „Waldgesetz“.
   Suche: `"Forstrecht" Kommentar Waldrecht Bund Länder Klose Günther-Dieng 2026 ISBN 978-3-948248-14-7` · Kennung: `klose-2026-forstrecht`
@@ -2874,7 +2830,7 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Suche: `"Belastungen der Forstwirtschaft aus der Schutz- und Erholungsfunktion" Kroth Fischer Bartelheimer 1984 Angewandte Wissenschaft 298` · Kennung: `kroth-1984-belastungen-schutz-erholung`
 - **Kuratorium für Technik und Bauwesen in der Landwirtschaft e. V. (KTBL) (2018):** Faustzahlen für die Landwirtschaft. Darmstadt: KTBL.
   ISBN 978-3-945088-59-3 · DNB <https://d-nb.info/1168921643>
-  Hindernis: Bezahlschranke (Kaufwerk (Listenpreis laut DNB 30 €); XIV, 1385 Seiten). Wofür: Investitionsbedarf und Nutzungsdauer landwirtschaftlicher Betriebsgebäude (Maschinenhalle, Lagerhalle, Unterstand) als deutsche Vergleichswerte zu NHK 2010 und den österreichischen Pauschalkostensätzen.
+  Hindernis: Bezahlschranke (Kaufwerk (Listenpreis laut DNB 30 €); XIV, 1385 Seiten. Verwechslungsgefahr: Besprechung der Faustzahlen von Scheel, 5. Auflage 1963). Wofür: Investitionsbedarf und Nutzungsdauer landwirtschaftlicher Betriebsgebäude (Maschinenhalle, Lagerhalle, Unterstand) als deutsche Vergleichswerte zu NHK 2010 und den österreichischen Pauschalkostensätzen.
   Nachweis: verifiziert – DNB https://d-nb.info/1168921643.
   Anmerkung: Ob das Werk einen Baukostenteil enthält, wurde nicht am Inhaltsverzeichnis geprüft.
   Suche: `"Faustzahlen für die Landwirtschaft" KTBL 2018` · Kennung: `ktbl-2018-faustzahlen-landwirtschaft`
@@ -2925,7 +2881,7 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Suche: `"Holzmarktbericht der LK Österreich" Oktober 2022 Preistabelle Kiefer 2a+` · Kennung: `lk-oesterreich-2022-holzmarktbericht-oktober`
 - **Loewenheim, Ulrich; Leistner, Matthias; Ohly, Ansgar (Hrsg.) (2026):** Urheberrecht: Kommentar. Band 1: UrhG. 7., neu bearbeitete Auflage. München: C.H. Beck.
   ISBN 978-3-406-81251-4 · DNB <https://d-nb.info/1371734593>
-  Hindernis: Bezahlschranke (gedruckt oder über beck-online (Lizenz)). Wofür: Tonträgerherstellerrecht (§ 85 UrhG) an Tier- und Naturaufnahmen.
+  Hindernis: Bezahlschranke (gedruckt oder über beck-online (Lizenz); gebraucht wird der Kommentar zu § 85 UrhG. Verwechslungsgefahr: Gerlach/Evers (Hg.), 50 Jahre GVL (De Gruyter 2011), behandelt Tonträgerhersteller, aber keine Naturaufnahmen). Wofür: Tonträgerherstellerrecht (§ 85 UrhG) an Tier- und Naturaufnahmen.
   Nachweis: verifiziert – DNB https://d-nb.info/1371734593.
   Anmerkung: „Schricker/Loewenheim“; 7. Auflage des von Gerhard Schricker bis zur 3. Auflage herausgegebenen Werkes, XXVI, 3209 S. Benötigt wird die Kommentierung zu § 85 (Bearbeiter am Werk prüfen).
   Suche: `Schricker/Loewenheim Urheberrecht Kommentar 7. Auflage 2026 § 85 UrhG` · Kennung: `loewenheim-2026-urheberrecht-kommentar`
@@ -2977,7 +2933,7 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Suche: `"Gutachten zum potenziellen Nationalpark im Nordschwarzwald" PricewaterhouseCoopers ö:konzept 2013 Langfassung` · Kennung: `pwc-oekonzept-2013-gutachten-nationalpark-gesamt`
 - **Sagl, Wolfgang (1995):** Bewertung in Forstbetrieben: mit 52 Tabellen. Berlin; Wien: Blackwell Wissenschafts-Verlag. (Pareys Studientexte 80).
   ISBN 978-3-8263-3060-5 · DNB <https://d-nb.info/944846688>
-  Hindernis: nur gedruckt (vergriffen, antiquarisch/Bibliothek). Wofür: Methoden der Bewertung im Forstbetrieb.
+  Hindernis: nur gedruckt (vergriffen, antiquarisch/Bibliothek. Verwechslungsgefahr: ein alter Zeitschriftenbeitrag zur Bewertung von Forstbetrieben nach der Standortsklasse). Wofür: Methoden der Bewertung im Forstbetrieb.
   Nachweis: verifiziert – DNB https://d-nb.info/944846688.
   Suche: `"Bewertung in Forstbetrieben" Sagl 1995 Pareys Studientexte 80` · Kennung: `sagl-1995-bewertung-forstbetriebe`
 - **Schmid, M. (2015):** Wirtschaftlichkeit des Stadtwald Lübeck.
@@ -3644,21 +3600,11 @@ Diese Werke und Dokumente sind öffentlich, liegen aber hinter einer Zugangsprü
 
 ### Vögel, Klanglandschaft und akustisches Monitoring
 
-- **Abrahams, C. (2019):** Comparison between lek counts and bioacoustic recording for monitoring Western Capercaillie.
-  Hindernis: frei, von Hand abrufbar (Verlag und Hochschulrepositorium für den automatischen Abruf gesperrt). Wofür: Rufzeiten des Auerhahns aus Dauertonaufnahmen.
-  Nachweis: teilweise bestätigt – Literaturverzeichnis in Ludwig u. a. 2023; Titel dort getrennt gesetzt, Ende nicht geprüft.
-  Suche: `Abrahams 2019 lek counts bioacoustic recording capercaillie` · Kennung: `abrahams-2019-auerhuhn-bioakustik`
 - **Bayerische Landesanstalt für Wald und Forstwirtschaft (2007):** Vogelmonitoring im bayerischen Staatswald (LWF Wissen 56), Ergebniskapitel. Freising. (LWF Wissen 56).
   Fundort <https://www.lwf.bayern.de/mam/cms04/service/dateien/w56-ergebnisse.pdf>
   Hindernis: frei, von Hand abrufbar (Kapitel-PDF lieferte beim Abruf 404; Zusammenfassungskapitel abrufbar). Wofür: Belegungsprozente von Vogelnistkästen im Wald nach Höhenlage und Bestandstyp.
   Nachweis: teilweise bestätigt – Zusammenfassungskapitel https://www.lwf.bayern.de/mam/cms04/service/dateien/w56-zusammenfassung.pdf.
   Suche: `"LWF Wissen 56" Vogelmonitoring Staatswald Nistkästen` · Kennung: `lwf-2007-wissen-56-ergebnisse`
-- **Klaus, Siegfried; Hoffmann, Hartmuth; Reuß, Heinrich XII. Prinz (2009):** Haselhuhn Bonasa bonasia – Wiederansiedlung im Thüringer Frankenwald. *Ornithologischer Anzeiger* 48(1): 83–87.
-  freie Fassung <https://www.zobodat.at/pdf/Anzeiger-Ornith-Ges-Bayerns_48_1_0083-0087.pdf>
-  Hindernis: frei, von Hand abrufbar (frei bei Zobodat, automatischer Abruf mit 403 gesperrt). Wofür: Haselhuhn in Thüringen: Wiederansiedlung im Frankenwald, Lebensraum und Stimme.
-  Nachweis: teilweise bestätigt – Zobodat-PDF https://www.zobodat.at/pdf/Anzeiger-Ornith-Ges-Bayerns_48_1_0083-0087.pdf (Kopfzeile „Ornithol. Anz., 48: 83-87“, über Suchmaschinen-Auszug); englischer Titel „Hazel Grouse Bonasa bonasia – reintroduction in the Thuringian Frankenwald (Germany)“.
-  Anmerkung: Bisherige Angabe „Klaus (2009): Haselhuhn“ war unsicher; gewählt wurde die Thüringer Arbeit von 2009 mit S. Klaus als Erstautor. Deutscher Titel ist ein Arbeitstitel nach dem englischen Titel, am Original prüfen. Alternative: Wiesner, J. & Klaus, S. (2009): „Das Waldhuhn mit dem Goldhähnchengesang – Ost-West-Kooperation bei der Erforschung des Haselhuhns“, Osnabrücker Naturwissenschaftliche Mitteilungen 35: 171–178, frei: https://publikationen.ub.uni-frankfurt.de/files/22026/ONM_2009_Klaus_Haselhuhn.pdf (Autorenreihenfolge unbestätigt). Für Gesang und Habitat ferner Bergmann u. a. (1996): Die Haselhühner, Neue Brehm-Bücherei 77, 4. Aufl., ISBN 978-3-89432-499-5 (DNB 946147388).
-  Suche: `Klaus Hoffmann Reuß 2009 Haselhuhn Frankenwald "Ornithologischer Anzeiger" 48: 83-87` · Kennung: `klaus-2009-haselhuhn-frankenwald`
 - **Manzano-Rubio, Robert; Bota, Gerard; Brotons, Lluís; Soto-Largo, Eduardo; Pérez-Granados, Cristian (2022):** Low-cost open-source recorders and ready-to-use machine learning approaches provide effective monitoring of threatened species. *Ecological Informatics* 72: 101910.
   DOI [10.1016/j.ecoinf.2022.101910](<https://doi.org/10.1016/j.ecoinf.2022.101910>) · ISSN 1574-9541 · Fundort <https://doi.org/10.1016/j.ecoinf.2022.101910> · freie Fassung <https://www.sciencedirect.com/science/article/pii/S1574954122003600>
   Hindernis: frei, von Hand abrufbar (Open Access bei Elsevier). Wofür: Akustische Indizes und passives akustisches Monitoring: Aussagekraft (kostengünstige Rekorder und BirdNET).
@@ -3914,25 +3860,14 @@ Diese Werke und Dokumente sind öffentlich, liegen aber hinter einer Zugangsprü
   Suche: `Zweite Verwaltungsvorschrift Änderung Kennzeichnung Erholungswege Thüringen 08.12.2021 Staatsanzeiger` · Kennung: `tm-2021-zweite-aenderung-vwv-erholungswege`
 - **Thüringer Ministerium für Landwirtschaft, Forsten, Umwelt und Naturschutz (oberste Forstbehörde) (2012):** Verwaltungsvorschrift „Landeseinheitliche Kennzeichnung von Erholungswegen im Wald und in der freien Landschaft“.
   Fundort <https://dinmedia.de/en/administrative-provision/erholungswegkennzvv-th/154670786>
-  Hindernis: frei, von Hand abrufbar (Thüringer Staatsanzeiger Nr. 22/2012, S. 701 ff.; Auszug im Praxisleitfaden des Wirtschaftsministeriums). Wofür: Kennzeichnung von Erholungswegen im Wald.
+  Hindernis: frei, von Hand abrufbar (Thüringer Staatsanzeiger Nr. 22/2012, S. 701 ff.; Auszug im Praxisleitfaden des Wirtschaftsministeriums. Gebraucht wird der vollständige Text der Verwaltungsvorschrift). Wofür: Kennzeichnung von Erholungswegen im Wald.
   Nachweis: teilweise bestätigt – DIN Media (ErholungswegKennzVV TH:2012-04-17) https://dinmedia.de/en/administrative-provision/erholungswegkennzvv-th/154670786; Praxisleitfaden https://wirtschaft.thueringen.de/fileadmin/user_upload/Publikationen/Pub-Praxisleitfaden-Touristische-Wanderwegekonzeption-022018.pdf.
   Anmerkung: Datum 17.04.2012; Rechtsgrundlage 1. DVO ThürWaldG. Ministeriumsbezeichnung nach Ressortzuschnitt 2012. Änderung siehe tm-2021-zweite-aenderung-vwv-erholungswege. Benötigt wird der Wortlaut der Verwaltungsvorschrift (Staatsanzeiger oder Fassung des Ministeriums).
   Suche: `"Landeseinheitliche Kennzeichnung von Erholungswegen" Thüringer Staatsanzeiger 22/2012 S. 701` · Kennung: `tmlfun-2012-vwv-erholungswege`
-- **Unabhängiges Landeszentrum für Datenschutz Schleswig-Holstein (ULD) (o. J.):** Hinweise Wildkameras.
-  freie Fassung <https://www.datenschutzzentrum.de/uploads/video/Hinweise_Wildkameras.pdf>
-  Hindernis: frei, von Hand abrufbar (PDF frei verlinkt, automatischer Abruf am 21.12.2026 mit HTTP 403 abgewiesen; von Hand im Browser abrufen). Wofür: Vierte Aufsichtsbehörde (neben Thüringen, Hessen, Niedersachsen, Mecklenburg-Vorpommern) zu Wildkameras im Wald; Vergleich der Auflagen und Speicherfristen im Eintrag alltag/wildkameras-datenschutz.
-  Nachweis: teilweise bestätigt – Suchergebnis mit Titel und Adresse https://www.datenschutzzentrum.de/uploads/video/Hinweise_Wildkameras.pdf (Inhalt und Jahr nicht geprüft).
-  Anmerkung: Erscheinungsjahr unbekannt.
-  Suche: `"Hinweise Wildkameras" datenschutzzentrum.de ULD` · Kennung: `uld-sh-laufend-hinweise-wildkameras`
 - **Zentrale Geschäftsstelle der Gutachterausschüsse für Immobilienwerte des Landes Hessen (2026):** Immobilienmarktbericht Hessen 2026 (Abschnitt forstwirtschaftliche Flächen).
   Hindernis: frei, von Hand abrufbar (Downloadcenter skriptgesteuert; direkter PDF-Link liefert HTTP 404). Wofür: Waldpreise je m² in Hessen und im Odenwald, um die Angebotspreise 1–3 €/m² (FC-AA10) mit Kaufpreisen zu vergleichen.
   Nachweis: teilweise bestätigt – Downloadcenter https://gds.hessen.de (Eintrag sichtbar, Datei nicht abrufbar).
   Suche: `"Immobilienmarktbericht Hessen 2026" forstwirtschaftliche Flächen` · Kennung: `gutachterausschuss-he-2026-immobilienmarktbericht`
-- **Zhang, Daowei; Stenger, Anne (2014):** Timber insurance: perspectives from a legal case and a preliminary review of practices throughout the world. *New Zealand Journal of Forestry Science* 44(Suppl 1): S9.
-  DOI [10.1186/1179-5395-44-S1-S9](<https://doi.org/10.1186/1179-5395-44-S1-S9>) · ISSN 1179-5395
-  Hindernis: frei, von Hand abrufbar (Zeitschrift ist frei zugänglich, die Verlagsseite leitet automatische Abrufe aber auf eine Anmeldeseite um). Wofür: Länderübersicht zum versicherten Waldanteil und zu Versicherungsmodellen weltweit; prüfen, ob Deutschland mit einer Zahl vorkommt (alltag/versicherungen.md).
-  Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.1186/1179-5395-44-S1-S9.
-  Suche: `Zhang Stenger 2014 Timber insurance preliminary review of practices throughout the world` · Kennung: `zhang-2014-timber-insurance-review`
 
 ### Amtliche Dokumente, Daten und Landesrecht
 
@@ -3961,7 +3896,7 @@ Diese Werke und Dokumente sind öffentlich, liegen aber hinter einer Zugangsprü
   Suche: `Gesetz- und Verordnungsblatt für den Freistaat Thüringen, Ausgabe vom 30.12.2016; auch über das Landesrechtsportal` · Kennung: `thuerapoj-2016`
 - **Freistaat Thüringen (2026):** Gesetz- und Verordnungsblatt für den Freistaat Thüringen 2026, ab Nr. 12.
   Fundort <https://parldok.thueringer-landtag.de/>
-  Hindernis: frei, von Hand abrufbar (Ausgaben bei der Suche am 23.12.2026 nicht gefunden). Wofür: Ob die Vierte Änderung der Thüringer Jagdzeitenverordnung verkündet ist.
+  Hindernis: frei, von Hand abrufbar (Ausgaben bei der Suche am 23.12.2026 nicht gefunden. Gebraucht werden die Hefte selbst; die Statistik der parlamentarischen Initiativen des Landtags enthält keine Verordnungstexte). Wofür: Ob die Vierte Änderung der Thüringer Jagdzeitenverordnung verkündet ist.
   Nachweis: unbestätigt – Nr. 11 (ausgegeben 27.11.2026) ist die letzte belegte Ausgabe.
   Anmerkung: Die Nummern 7 bis 10 stehen als eigene Einträge in dieser Liste. Ob 2026 weitere Ausgaben erschienen sind, ist nicht belegt.
   Suche: `Gesetz- und Verordnungsblatt Thüringen 2026 Jagdzeitenverordnung` · Kennung: `th-gvbl-2026-ab-nr12`
@@ -3981,7 +3916,7 @@ Diese Werke und Dokumente sind öffentlich, liegen aber hinter einer Zugangsprü
   Anmerkung: Genaues Datum der geltenden Fassung nicht ermittelt; jahr nach Ablageordner 2024-12 geschätzt.
   Suche: `Jena Hundesteuersatzung b02.pdf Jagdhund ThürJHVO Brauchbarkeit` · Kennung: `jena-2024-hundesteuersatzung`
 - **ThüringenForst – Anstalt öffentlichen Rechts (2014):** Geschäftsbericht 2013.
-  Hindernis: frei, von Hand abrufbar (Kein Original online gefunden; Herausgeber oder Landesbibliothek anfragen). Wofür: Rückgang von 299 auf 282 Reviere, neue Forstamtsstruktur ab 2014, Beamte und Tarifbeschäftigte 2012–2014.
+  Hindernis: frei, von Hand abrufbar (Kein Original online gefunden; Herausgeber oder Landesbibliothek anfragen. Gebraucht wird der Bericht der ThüringenForst-AöR; gleichnamige Geschäftsberichte von Zeitschriften sind nicht gemeint). Wofür: Rückgang von 299 auf 282 Reviere, neue Forstamtsstruktur ab 2014, Beamte und Tarifbeschäftigte 2012–2014.
   Nachweis: unbestätigt.
   Anmerkung: Titelsuche am 25.12.2026 in Crossref, DNB ohne passenden Treffer.
   Suche: `ThüringenForst Geschäftsbericht 2013 Reviere 299 282` · Kennung: `thueringenforst-2014-geschaeftsbericht-2013`

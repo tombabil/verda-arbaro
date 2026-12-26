@@ -2423,5 +2423,53 @@
   "fundstelle": "S. 40, Tab. 5.3",
   "status": "belegt",
   "anmerkung": "Schätzwerte der Revierleiter; 14 Hiebe; Kosten 6,27 €/Efm ohne Lohnnebenkosten"
+ },
+ {
+  "id": "ve-thw-forwarder-leistung",
+  "groesse": "Leistung Forwarder mit Traktionshilfswinde",
+  "wert": 13.7,
+  "einheit": "m³/PSH15",
+  "bezugsjahr": 2018,
+  "geltung": "Österreich, Schwachholz 0,10 m³, im Mittel 50,6 % Neigung",
+  "quelle": "holzfeind-2018-winch-assisted-forwarder",
+  "fundstelle": "S. 200",
+  "status": "belegt",
+  "anmerkung": "PSH15: produktive Maschinenstunde mit Unterbrechungen bis 15 Minuten"
+ },
+ {
+  "id": "ve-thw-forwarder-kosten",
+  "groesse": "Rückekosten Forwarder mit Traktionshilfswinde einschließlich Seilrüsten",
+  "wert": 9.1,
+  "einheit": "EUR/m³",
+  "bezugsjahr": 2018,
+  "geltung": "Österreich, Schwachholz, Rückeentfernung 111 m",
+  "quelle": "holzfeind-2018-winch-assisted-forwarder",
+  "fundstelle": "S. 200",
+  "status": "belegt",
+  "anmerkung": "8,06 + 1,03; ohne Gemeinkosten, Risiko, Gewinn und Umsetzen"
+ },
+ {
+  "id": "ve-thw-ruestzeit-gasse",
+  "groesse": "Seil einrichten und abbauen je Rückegasse",
+  "wert": 21.6,
+  "einheit": "min",
+  "bezugsjahr": 2018,
+  "geltung": "Österreich, Rücken bergab",
+  "quelle": "holzfeind-2018-winch-assisted-forwarder",
+  "fundstelle": "Ergebnisse, Rüstzeit",
+  "status": "belegt",
+  "anmerkung": "n = 10"
+ },
+ {
+  "id": "ve-thw-mehrkosten-winde",
+  "groesse": "Mehrkosten der Winde beim Rücken",
+  "wert": 2.1,
+  "einheit": "EUR/m³",
+  "bezugsjahr": 2018,
+  "geltung": "Österreich, Schwachholz",
+  "quelle": "holzfeind-2018-winch-assisted-forwarder",
+  "fundstelle": "S. 200",
+  "status": "schaetzung",
+  "anmerkung": "eigene Rechnung: (110,68 − 95,73) / 13,7 + 1,03; gleiche Leistung ohne Winde angenommen"
  }
 ]

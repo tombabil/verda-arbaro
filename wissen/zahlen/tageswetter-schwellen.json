@@ -2115,5 +2115,29 @@
     "quelle": "sachsenforst-2020-verkehrssicherungspflicht-sturm",
     "fundstelle": "S. 1",
     "status": "belegt"
+  },
+  {
+    "id": "tw-fwi-hoch-tage-th-1961-1990",
+    "groesse": "Tage mit hoher oder sehr hoher Waldbrandgefahr (FWI-Stufen 4+5, März bis Mitte Oktober), Mittel 1961–1990",
+    "wert": 18.2,
+    "einheit": "Tage/Jahr",
+    "bezugsjahr": 1990,
+    "geltung": "Thüringen, Landesmittel",
+    "quelle": "tmuen-2023-monitoringbericht-klimawandelfolgen",
+    "fundstelle": "S. 116",
+    "status": "belegt",
+    "anmerkung": "kanadischer Index, nicht WBI"
+  },
+  {
+    "id": "tw-fwi-hoch-tage-th-trend",
+    "groesse": "Zunahme der Tage mit hoher oder sehr hoher Waldbrandgefahr (FWI-Stufen 4+5)",
+    "wert": 4.9,
+    "einheit": "Tage je Jahrzehnt",
+    "bezugsjahr": 2020,
+    "geltung": "Thüringen, Landesmittel, 1961–2020",
+    "quelle": "tmuen-2023-monitoringbericht-klimawandelfolgen",
+    "fundstelle": "S. 116",
+    "status": "belegt",
+    "anmerkung": "2011–2020 um 9,3 Tage über dem Jahrzehnt davor"
   }
 ]

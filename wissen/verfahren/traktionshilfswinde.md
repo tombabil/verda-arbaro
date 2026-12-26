@@ -2,9 +2,9 @@
 titel: Traktionshilfswinde – Harvester und Forwarder am Hang
 thema: verfahren
 status: belegt
-stand: 2026-12-22
-geltung: Deutschland, Hangübergangsgelände etwa 30–55 % (Bayern, Baden-Württemberg)
-quellen: [lwf-2019-merkblatt-13-steilhang, lwf-2017-merkblatt-38-feinerschliessung, fva-2025-bewertungsmatrix-holzernte, pefc-2020-d-1002-1-standards, bml-2024-standardkosten-waldfonds]
+stand: 2026-12-26
+geltung: Deutschland, Hangübergangsgelände etwa 30–55 % (Bayern, Baden-Württemberg); Kosten der Winde Österreich
+quellen: [lwf-2019-merkblatt-13-steilhang, lwf-2017-merkblatt-38-feinerschliessung, fva-2025-bewertungsmatrix-holzernte, pefc-2020-d-1002-1-standards, bml-2024-standardkosten-waldfonds, holzfeind-2018-winch-assisted-forwarder, holzfeind-2019-traktionswinde-steilhang]
 ---
 
 # Traktionshilfswinde
@@ -35,6 +35,9 @@ Eine Traktionshilfswinde ist eine Seilwinde, die synchron zum Fahrantrieb läuft
 | Kosten motormanuelle Starkholzernte mit traktionswindenunterstütztem Forstspezial- und Tragschlepper, bis 50 % (Sauter et al. 2012) | 26 €/Fm; 2,2 Fm/MAS je Person; Investition 587 Tsd. € | [fva-2025-bewertungsmatrix-holzernte, Zeile 7] |
 | Hangvollernter mit Hangtragschlepper (Schmitt et al. 2008) | 21 €/Fm; 3,7 Fm/MAS je Person | [fva-2025-bewertungsmatrix-holzernte, Zeile 18] |
 | Ergänzung 22.12.2026: Österreich, Förder-Standardkosten Aufarbeitung von Käferbäumen im Seilgelände (Mehrkosten) | 17,50 €/Efm (ab 17.07.2023) | [bml-2024-standardkosten-waldfonds, S. 4 von 12] |
+| Rücken mit Forwarder und Winde, Schwachholz 0,10 m³, 111 m, im Mittel 50,6 % Neigung (Österreich 2018) | 13,7 m³/PSH15; 110,68 €/PSH15; 8,06 €/m³ und 1,03 €/m³ für das Seilrüsten | [holzfeind-2018-winch-assisted-forwarder, S. 200] |
+| Seil einrichten und abbauen | im Mittel 21,6 Minuten je Gasse | [holzfeind-2018-winch-assisted-forwarder] |
+| Mehrkosten der Winde beim Rücken | rund 2 €/m³ (eigene Rechnung: 15 €/PSH15 mehr bei 13,7 m³/PSH15, dazu 1,03 €/m³ Rüsten) | aus [holzfeind-2018-winch-assisted-forwarder] |
 
 ## Streitpunkte
 
@@ -48,9 +51,10 @@ Am Mittelgebirgshang (wie in Teilen des Thüringer Waldes) erweitert die Winde d
 ## Bedeutung für die Simulation
 
 - Option für Hangneigung 30–50 %: Kosten etwa wie Harvesterverfahren plus Zuschlag (Kennzahlen `ve-thw-*`); bei Nässe nicht einsetzbar.
-- Ergänzung 22.12.2026, Rechenvorschlag: Harvester mit Traktionshilfswinde = Harvesterverfahren in der Ebene plus Hangzuschlag +10 €/Fm (Spanne +6 bis +14; aus `holzerntekosten-heute.md`, Hangvollernter gegen Mittelblock); als Gegenprobe Starkholz mit Windenunterstützung 26 €/Fm (Kostenstand 2012, fortgeschrieben rund 34 €/Fm). Güte niedrig: Eine deutsche Studie mit Zuschlag je Fm für Windenunterstützung wurde weiterhin nicht gefunden. Eine österreichische Zeitstudie zum Forwarder mit Winde ist als Wunschwerk vermerkt.
+- Ergänzung 22.12.2026, Rechenvorschlag: Harvester mit Traktionshilfswinde = Harvesterverfahren in der Ebene plus Hangzuschlag +10 €/Fm (Spanne +6 bis +14; aus `holzerntekosten-heute.md`, Hangvollernter gegen Mittelblock); als Gegenprobe Starkholz mit Windenunterstützung 26 €/Fm (Kostenstand 2012, fortgeschrieben rund 34 €/Fm). Güte niedrig: Eine deutsche Studie mit Zuschlag je Fm für Windenunterstützung wurde weiterhin nicht gefunden.
+- Ergänzung 26.12.2026: Die österreichische Zeitstudie ist gelesen. Dort kostet die Winde am Forwarder nur rund 2 €/m³ (eigene Rechnung, ohne Gemeinkosten, Gewinn und Umsetzen). Der Hangzuschlag von +10 €/Fm bleibt trotzdem stehen: Er umfasst auch das Fällen und Aufarbeiten am Hang und die geringere Leistung gegenüber der Ebene. Die Winde selbst erklärt davon nur einen kleinen Teil.
 
 ## Offene Fragen
 
-- Eigene Kostenstudien zur Traktionshilfswinde (Zuschlag gegenüber Ebene) wurden nicht gefunden (erneut gesucht am 22.12.2026; frei zugänglich nur Förder-Mehrkostensätze aus Österreich).
+- Eigene Kostenstudien zur Traktionshilfswinde (Zuschlag gegenüber Ebene) wurden für Deutschland nicht gefunden (gesucht am 22.12.2026); aus Österreich liegt eine Zeitstudie zum Rücken vor, zum Harvester mit Winde fehlt sie.
 - Bodenwirkung mit und ohne Winde nicht quantifiziert.

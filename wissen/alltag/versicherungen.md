@@ -2,9 +2,9 @@
 titel: Versicherungen für Waldbesitzer – Haftpflicht, Waldbrand, Sturm, Rechtsschutz, Unfall, Rücklage
 thema: alltag
 status: belegt
-stand: 2026-12-23
+stand: 2026-12-26
 geltung: Deutschland (Produkte, Steuerrecht), Thüringen (Waldbrandbeihilfe, FBG-Gruppentarif), Bayern (Testbetriebsnetz)
-quellen: [fbg-vogtland-2024-beitraege-versicherung, vsdw-2026-sammelversicherung-fvn-2027, vsdw-2017-versicherungsinformationen, sachsenforst-2019-waldpost-versicherung, spellmann-2020-folien-risikovorsorge, wbw-2019-risikovorsorge, hastreiter-2024-tbn-kleinprivatwald-bayern, thuerwaldg-2026-amtlich, forstschausglg-2026, svlfg-2026-merkblatt-selbstwerber, wbw-2021-anpassung-klimawandel, wbv-thueringen-2023-beitragsordnung, bjagdg-2026, bgb-2026, svlfg-2025-versichert-bei-der-jagd, bsg-2018-b-2-u-18-17-r-stoeberhundefuehrer, gdv-2020-avb-phv, wuerttembergische-2026-avb-phv-premium, wuerttembergische-2026-avb-phv-kompakt, gev-2025-avb-phv-premium, oevb-2024-avb-privat, bvv-2015-entschaedigungstabelle-wald-bayern, brunette-2023-forest-insurance-overview, nwaldlg-2022, moehring-2021-schadenssumme-hz, gdv-2025-arb-2021, tmil-2024-landesprogramm-extremwetter]
+quellen: [fbg-vogtland-2024-beitraege-versicherung, vsdw-2026-sammelversicherung-fvn-2027, vsdw-2017-versicherungsinformationen, sachsenforst-2019-waldpost-versicherung, spellmann-2020-folien-risikovorsorge, wbw-2019-risikovorsorge, hastreiter-2024-tbn-kleinprivatwald-bayern, thuerwaldg-2026-amtlich, forstschausglg-2026, svlfg-2026-merkblatt-selbstwerber, wbw-2021-anpassung-klimawandel, wbv-thueringen-2023-beitragsordnung, bjagdg-2026, bgb-2026, svlfg-2025-versichert-bei-der-jagd, bsg-2018-b-2-u-18-17-r-stoeberhundefuehrer, gdv-2020-avb-phv, wuerttembergische-2026-avb-phv-premium, wuerttembergische-2026-avb-phv-kompakt, gev-2025-avb-phv-premium, oevb-2024-avb-privat, bvv-2015-entschaedigungstabelle-wald-bayern, brunette-2023-forest-insurance-overview, nwaldlg-2022, moehring-2021-schadenssumme-hz, gdv-2025-arb-2021, tmil-2024-landesprogramm-extremwetter, sauter-2016-insure-or-not, brunette-2015-actuarial-forest-insurance, holecy-2006-forest-risk-insurance-model, zhang-2014-timber-insurance-review]
 ---
 
 # Versicherungen für Waldbesitzer
@@ -41,6 +41,7 @@ Für Waldbesitzer gibt es vier Arten von Absicherung. Die **Waldbesitzer-Haftpfl
 ### Verbreitung und staatliche Hilfen statt Versicherung
 
 - Eine Primärzahl zum versicherten Anteil des deutschen Waldes habe ich nicht gefunden. Ein Übersichtsartikel nennt für Frankreich weniger als 4 % versicherte Privatwaldfläche und für Deutschland eine „ähnliche“ Lage, für Schweden dagegen rund 95 % (beides nach zitierten Studien, also nur sekundär) [brunette-2023-forest-insurance-overview, Abschnitt 1]. Schadenquoten (Leistungen zu Beiträgen) der Waldversicherung sind nicht veröffentlicht gefunden worden.
+- **Ergänzung 26.12.2026, Primärwerke:** Auch die Arbeiten hinter diesem Übersichtsartikel nennen für Deutschland keine Zahl. Die Waldversicherung stehe erst ganz am Anfang [brunette-2015-actuarial-forest-insurance, S. 47; holecy-2006-forest-risk-insurance-model, S. 162]; Sauter u. a. sprechen von einem kleinen Anteil, vor allem bei Sturm [sauter-2016-insure-or-not, S. 79]. Für andere Länder: Frankreich 4 % (rund 400.000 ha), Spanien 1,25 %, Slowakei unter 0,5 % [brunette-2015-actuarial-forest-insurance, S. 47]; Schweden 95 %, Dänemark 50 %, Finnland 40 %, Norwegen 35 % und Frankreich 6 % (Stand 2000) [zhang-2014-timber-insurance-review, Tab. 1].
 - Statt Versicherungsleistungen tragen bei Großschäden vor allem staatliche Hilfen: Für 2018–2020 schätzte eine Arbeitsgruppe des Forstwirtschaftsrats die Schäden auf über 12,7 Mrd. €, von denen Soforthilfen von Bund und Ländern nur etwa 10–15 % deckten; genannt werden die Nachhaltigkeitsprämie Wald (500 Mio. €) und die GAK-Aufstockung [moehring-2021-schadenssumme-hz, S. 155, 158]. Im Thüringer Landesprogramm Extremwetter mindern Versicherungsleistungen die förderfähigen Ausgaben [tmil-2024-landesprogramm-extremwetter, Nr. 5–6, PDF-S. 10–11]; die Thüringer Hilfen stehen in `../oekonomie/foerderung-thueringen-und-bund.md`.
 - Niedersachsen zahlt Privatwaldbesitzern 50 % der Kosten einer angemessenen Waldbrandversicherung; die Versicherungssumme darf den Bestandswert nicht übersteigen [nwaldlg-2022, § 22]. Thüringen hat stattdessen die Brandbeihilfe nach § 29 ThürWaldG (oben).
 
@@ -81,12 +82,16 @@ Wer einen Jagdschein löst, muss eine Jagdhaftpflicht über mindestens 500.000 �
 | ebd., Höchstwert bei Umtriebszeit, Ertragsklasse II | 20.500 (Kiefer) bis 34.000 €/ha (Fichte, Eiche) | ebd. |
 | ebd., Kulturkosten als Mindestwert | 3.500 (Fichte) bis 9.000 €/ha (Eiche) | ebd. |
 | Versicherte Privatwaldfläche Deutschland | „ähnlich“ wie Frankreich (< 4 %), nur sekundär | [brunette-2023-forest-insurance-overview, Abschnitt 1] |
+| Faire Prämie ohne Zuschlag, Brand / Sturm (Rechenwerte, 500-ha-Betrieb) | Fichte 0,1 / 13,0; Kiefer 0,5 / 2,5; Buche 0,1 / 2,0 €/ha·a (2016) | [sauter-2016-insure-or-not, Tab. 1] |
+| Zahlungsbereitschaft gegenüber der fairen Prämie | Brand −34,4, Sturm −50,4 Prozentpunkte, beides zusammen etwa 0 | [sauter-2016-insure-or-not, Tab. 4] |
 | Landesbeihilfe Waldbrandversicherung Niedersachsen | 50 % der Kosten | [nwaldlg-2022, § 22] |
 | Schadenhäufigkeit, Schadenquoten | **nicht belegt** | – |
 
 ## Streitpunkte
 
 - Ob sich eine Sturm- oder Brandversicherung für kleine Privatwälder lohnt, lässt sich ohne Prämien- und Schadensdaten nicht beurteilen. Die Anbieterunterlagen werben, unabhängige Auswertungen habe ich nicht gefunden. Der Wissenschaftliche Beirat hielt 2019 eine anteilige Förderung von Waldschadensversicherungen für grundsätzlich sinnvoll, vor allem gegen Brand und Schäden an Jungbeständen (Trocknis, Kupferstecher), weil dort keine Holzerlöse die Kosten decken. Als Vorbild nennt er Niedersachsen, das Privatwaldbesitzern nach § 22 NWaldLG 50 % einer angemessenen Waldbrandversicherung bezuschusst [wbw-2019-risikovorsorge, PDF-S. 5; nwaldlg-2022, § 22]. Der Beirat bekräftigt die Förderempfehlung 2021 [wbw-2021-anpassung-klimawandel, S. 135–136]. Belege, dass Versicherungen für kleine Betriebe wirtschaftlich sind, liefert er nicht.
+- **Zuschuss oder Hilfe im Schadensfall? (Ergänzung 26.12.2026)** Eine Befragung von 137 deutschen Forstleuten stützt die Förderempfehlung des Beirats. Ein Prämienzuschuss von 50 % hebt die Zahlungsbereitschaft um 22 (Brand), 28 (Sturm) und 54 Prozentpunkte (beides zusammen). Eine Hilfe von 1.000 €/ha ohne Bedingung senkt sie um 22, 11 (nur schwach gesichert) und 21 Prozentpunkte [sauter-2016-insure-or-not, Tab. 5, S. 86]. Die Entscheidungen waren hypothetisch und die Betriebe mit im Mittel 545 ha groß.
+- **Ist Sturm in Deutschland versicherbar?** Die Länderübersicht von Zhang und Stenger nennt nur Brand [zhang-2014-timber-insurance-review, S. 6]. Angeboten werden aber auch Sturmversicherungen [sauter-2016-insure-or-not, S. 79; vsdw-2026-sammelversicherung-fvn-2027, S. 2].
 
 ## Bedeutung für Waldbesitzer
 
@@ -100,13 +105,16 @@ Wer einen Jagdschein löst, muss eine Jagdhaftpflicht über mindestens 500.000 �
 - Belegt ist außerdem der Sockel aus SVLFG- und FBG-Beitrag (Ø 50 €/ha·a, Bayern 2023).
 - Ereignis Waldbrand in Thüringen: 75 % des Schadens werden ersetzt, soweit kein Schädiger zahlt (Bedingungen nach § 29 Abs. 1 und 3 ThürWaldG). Ereignis Sturm mit Versicherung: Entschädigung je Fm oder je ha, wenn der Bestockungsgrad unter 0,4 fällt, abzüglich Selbstbehalt.
 - Rücklage nach ForstSchAusglG als Puffer für bilanzierende Betriebe.
+- Ergänzung 26.12.2026: Der Sturmtarif von 5,77 €/ha·a ist für alle Baumarten gleich. Die Rechenwerte von Sauter u. a. unterscheiden dagegen stark: Fichte 13,0, Kiefer 2,5, Buche 2,0 €/ha·a [sauter-2016-insure-or-not, Tab. 1]. Der Einheitstarif lohnt sich demnach eher für Fichtenbetriebe (eigene Folgerung; Leistung und Selbstbehalt sind nicht gleich).
+- Die Modellprämien aus dem Südschwarzwald (rund 90 bis über 4.000 €/ha·a im Alter 70, je nach versicherter Fläche) sind keine Marktpreise; davor warnen die Autoren selbst [holecy-2006-forest-risk-insurance-model, Tab. 7, S. 171–172]. Brauchbar ist die Richtung: Je größer die Versichertengemeinschaft, desto kleiner der Zuschlag.
+- Staatliche Hilfe ohne Bedingung kann im Spiel die Abschlussquote der Nachbarbetriebe senken, ein Prämienzuschuss sie heben (Richtung belegt, Höhe Spielannahme).
 - Ergänzung 21.12.2026: Brandleistung je ha besser altersabhängig statt pauschal: Kulturkosten im Alter 0, Abtriebswert bei Umtriebszeit, dazwischen Alterswertfaktor (Formel und Grundwerte nach Bayerischen Summen 2015, `vr-waldbrand-*` in `wissen/zahlen/versicherung-rechtsschutz.json`). Der FBG-Gruppentarif deckelt bei 5.000 €/ha. Käfer- und Dürreschäden sind nicht versichert; dafür nur staatliche Hilfen (nach Großereignissen, ohne Rechtsanspruch) und die Kalamitätsbesteuerung nach § 34b EStG. Versicherungsdichte als Startwert für Nicht-Spieler-Betriebe: wenige Prozent (Schätzung, nur sekundär belegt).
 
 ## Offene Fragen
 
 - Prämien für Einzelverträge (außerhalb von Gruppentarifen) und eine unabhängige Auswertung; die Waldbrand-Versicherungssummenstaffel der VSDW nach Baumart und Alter.
 - Welche weiteren Thüringer FBG Gruppentarife anbieten; die Beitragsordnung des Waldbesitzerverbands für Thüringen nennt keine Versicherung [wbv-thueringen-2023-beitragsordnung].
-- Versicherungsdichte im deutschen Privatwald: nur sekundär unter 4 % (`vr-versicherte-privatwaldflaeche-de`), keine deutsche Primärzahl; Schadensstatistik.
+- Versicherungsdichte im deutschen Privatwald: nur sekundär unter 4 % (`vr-versicherte-privatwaldflaeche-de`), auch in den am 26.12.2026 gelesenen Primärwerken keine deutsche Zahl; Schadensstatistik.
 - Rechtsschutz: Bausteine geklärt (`rechtsschutz-und-streitkosten.md`), Beiträge offen.
 - Ist die bayerische Summenstaffel von 2015 noch in Gebrauch, und wie hoch sind die Beitragssätze (Promille der Versicherungssumme) für Brand?
 - Deutsche Primärzahl zum versicherten Waldanteil; Schadenquoten der Waldversicherer (GDV veröffentlicht keine Waldsparte).

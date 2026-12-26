@@ -4,7 +4,7 @@ thema: arten
 status: belegt
 stand: 2026-12-26
 geltung: Thüringen; Habitatschwellen Bayern
-quellen: [tlubn-2021-rote-listen-thueringen, baines-1997-vogelkollision-wildzaeune, lwf-2014-kartieranleitung-auerhuhn, tlt-2023-drs-7-7080-auerwild, thueringenforst-2017-raufusshuhnbericht-mi, thueringenforst-2023-geschaeftsbericht-2022, thueringenforst-2024-geschaeftsbericht-2023, tlt-2026-drs-8-3458-auerwild-antrag, lauterbach-2010-waldnaturschutz-vogelschutzgebiete, bnatschg-2026, thueringenforst-2016-geschaeftsbericht-2015, thueringenforst-2017-geschaeftsbericht-2016, thueringenforst-2018-geschaeftsbericht-2017, djv-2018-wild-bericht-2016, kaemmerle-2019-fuchsbejagung-kunstnester, tlt-2026-plpr-8-45-auerwild, baines-2003-zaunmarkierung-raufusshuehner, catt-1994-zaunkollisionen-raufusshuehner, kaemmerle-storch-2019-praedatorenkontrolle-raufusshuehner, kaemmerle-2017-fuchs-auerhuhn-arealverlust, baines-2004-auerhuhn-bruterfolg-praedatoren]
+quellen: [tlubn-2021-rote-listen-thueringen, baines-1997-vogelkollision-wildzaeune, lwf-2014-kartieranleitung-auerhuhn, tlt-2023-drs-7-7080-auerwild, thueringenforst-2017-raufusshuhnbericht-mi, thueringenforst-2023-geschaeftsbericht-2022, thueringenforst-2024-geschaeftsbericht-2023, tlt-2026-drs-8-3458-auerwild-antrag, lauterbach-2010-waldnaturschutz-vogelschutzgebiete, bnatschg-2026, thueringenforst-2016-geschaeftsbericht-2015, thueringenforst-2017-geschaeftsbericht-2016, thueringenforst-2018-geschaeftsbericht-2017, djv-2018-wild-bericht-2016, kaemmerle-2019-fuchsbejagung-kunstnester, tlt-2026-plpr-8-45-auerwild, baines-2003-zaunmarkierung-raufusshuehner, catt-1994-zaunkollisionen-raufusshuehner, kaemmerle-storch-2019-praedatorenkontrolle-raufusshuehner, kaemmerle-2017-fuchs-auerhuhn-arealverlust, baines-2004-auerhuhn-bruterfolg-praedatoren, thiel-2008-skitourismus-auerhuhn, abrahams-2019-auerhuhn-bioakustik]
 ---
 
 # Auerhuhn (Thüringen)
@@ -52,6 +52,12 @@ Nach der bayerischen Kartieranleitung [lwf-2014-kartieranleitung-auerhuhn, S. 3�
 - **Heidelbeere:** In Schottland stieg der Bruterfolg bis zu einer Deckung von etwa 15–20 % und kaum darüber hinaus; kein Wald hatte mehr als 24 % [baines-2004-auerhuhn-bruterfolg-praedatoren, S. 66–67].
 - **Alle Raufußhühner:** Intensive Kontrolle hebt die Werte im Mittel auf das 1,43-Fache (1,22–1,68), aber nur solange sie läuft [kaemmerle-storch-2019-praedatorenkontrolle-raufusshuehner, S. 7–8].
 
+### Störung und Balz (Ergänzung 26.12.2026)
+
+- **Skibetrieb, Südschwarzwald 2003–2006:** In der Skisaison stiegen die Abbauprodukte des Stresshormons im Kot von 34,6 auf 48,6 ng/g; bei mittlerem und starkem Betrieb lagen sie rund 9–10 ng/g höher als bei geringem. Die Tiere blieben in ihrem Streifgebiet, mieden darin aber die stark genutzten Bereiche. Ob das Überleben oder Bruterfolg kostet, wurde nicht gemessen [thiel-2008-skitourismus-auerhuhn, S. 849–850].
+- **Zählen stört:** An schottischen Balzplätzen sank der Median der Rufe an Tagen mit Zählern von 62 auf 23 Rufabschnitte. Tonaufnahmen geben die Zahl der Hähne gut wieder (Rangkorrelation 0,804) [abrahams-2019-auerhuhn-bioakustik, S. 8–9].
+- **Rufgipfel:** 0,5–1 Stunde vor Sonnenaufgang; aufgenommen wurde nur von 1,5 Stunden davor bis 1,5 Stunden danach [abrahams-2019-auerhuhn-bioakustik, S. 10].
+
 ## Schutzstatus
 
 - Anhang I der Vogelschutzrichtlinie [lauterbach-2010-waldnaturschutz-vogelschutzgebiete, Tab. 1].
@@ -74,6 +80,7 @@ Bei der Heidelbeere weichen die Schwellen ab: Bayern stuft erst über 50 % Decku
 ## Bedeutung für die Simulation
 
 - Habitateignung aus Überschirmung (unter 70 %), Beerstrauchdeckung (über 20 %, gut über 50 %) und Anteil alter Nadelbestände (über 20 %, gut über 30 %).
+- Störung als Abwertung der Fläche: 50 m Streifen beiderseits stark genutzter Wege, Loipen und Pisten; das ist der Abstand, bei dem 90 % der Tiere flohen [thiel-2008-skitourismus-auerhuhn]. Weiter reichende Meidung (bis rund 145 und 320 m) steht in `../alltag/besucher-zahlen-und-wirkung.md`.
 - Population im Spiel abhängig von Auswilderung (Thüringen 2014: 4–5 Tiere, heute 20–30 bei rechnerisch rund 33 ausgewilderten Vögeln je Jahr; ohne Auswilderung Rückgang) und Fressfeinddruck; Überlebensdauer ausgewilderter Tiere im Mittel rund 22 Monate. Fressfeinddruck als Nestraubrate im Bergwald rund 40 % in drei Wochen (Kunstnester Schwarzwald, davon Fuchs 43 %, Marder rund 38 %); intensives Prädatorenmanagement mit 3–4 Fallen je 100 ha kostet Personal und Fallen, seine Wirkung bleibt im Spiel unsicher (Spielannahme, siehe `../wild-jagd/praedatorenbejagung-wirkung.md`).
 
 ## Offene Fragen

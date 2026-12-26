@@ -3492,5 +3492,29 @@
     "fundstelle": "Anlage 1, PDF-S. 35",
     "status": "belegt",
     "anmerkung": "Richtlinie vom 29.07.2025, gültig bis 31.12.2029. Aus dem vorhandenen Quellenblatt übernommen."
+  },
+  {
+    "id": "kwb-jahr-th-1991-2020",
+    "groesse": "Klimatische Wasserbilanz, Jahresmittel",
+    "wert": 133.8,
+    "einheit": "mm/a",
+    "bezugsjahr": 2020,
+    "geltung": "Thüringen, Landesmittel 1991–2020",
+    "quelle": "tmuen-2023-monitoringbericht-klimawandelfolgen",
+    "fundstelle": "S. 40",
+    "status": "belegt",
+    "anmerkung": "2002: +395,7; 2018: −278,2"
+  },
+  {
+    "id": "kwb-sommer-th-letzte-zehn-jahre",
+    "groesse": "Klimatische Wasserbilanz im Sommer, Mittel der letzten zehn Jahre der Reihe",
+    "wert": -112.0,
+    "einheit": "mm",
+    "bezugsjahr": 2021,
+    "geltung": "Thüringen, Landesmittel",
+    "quelle": "tmuen-2023-monitoringbericht-klimawandelfolgen",
+    "fundstelle": "S. 40",
+    "status": "belegt",
+    "anmerkung": "ganze Reihe −76,7; Frühling −57,0 gegenüber −23,8"
   }
 ]

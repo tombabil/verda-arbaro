@@ -2,9 +2,9 @@
 titel: Schadholz und Kahlflächen nach Dürre und Borkenkäfer 2018–2025
 thema: klima-schaeden
 status: belegt
-stand: 2026-12-23
+stand: 2026-12-26
 geltung: Deutschland und Thüringen
-quellen: [destatis-2026-schadholz-zeitreihe, destatis-2026-pm-holzeinschlag-2025, destatis-2025-pm-holzeinschlag-2024, destatis-2021-pm-holzeinschlag-2020, tls-2026-schadholz-ursachen, tls-2020-pm-holzeinschlag-2019, tls-2024-pm-holzeinschlag-2023, tls-2025-pm-holzeinschlag-2024, thueringenforst-2025-waldschutzinfo-buchdrucker, thueringenforst-2026-waldschutzinfo-buchdrucker, thueringenforst-2020-geschaeftsbericht-2019, thonfeld-2022-kronendachverlust, arenhoevel-2017-fichte-thueringen, thuerwaldg-2026-amtlich, ffk-gotha-2024-bwi4-thueringen, thueringenforst-2026-forstliche-geodaten, wbw-2021-anpassung-klimawandel, baier-2006-forstschutzmeldedienst]
+quellen: [destatis-2026-schadholz-zeitreihe, destatis-2026-pm-holzeinschlag-2025, destatis-2025-pm-holzeinschlag-2024, destatis-2021-pm-holzeinschlag-2020, tls-2026-schadholz-ursachen, tls-2020-pm-holzeinschlag-2019, tls-2024-pm-holzeinschlag-2023, tls-2025-pm-holzeinschlag-2024, thueringenforst-2025-waldschutzinfo-buchdrucker, thueringenforst-2026-waldschutzinfo-buchdrucker, thueringenforst-2020-geschaeftsbericht-2019, thonfeld-2022-kronendachverlust, arenhoevel-2017-fichte-thueringen, thuerwaldg-2026-amtlich, ffk-gotha-2024-bwi4-thueringen, thueringenforst-2026-forstliche-geodaten, wbw-2021-anpassung-klimawandel, baier-2006-forstschutzmeldedienst, tmuen-2023-monitoringbericht-klimawandelfolgen]
 ---
 
 # Schadholz und Kahlflächen nach Dürre und Borkenkäfer 2018–2025
@@ -60,6 +60,8 @@ Einschlag und Schadholz stammen aus der Datentabelle [destatis-2026-schadholz-ze
 
 Die Werte 2020–2025 stammen aus [tls-2026-schadholz-ursachen, Tabelle NT000542]. 2019 und der errechnete Wert für 2018 stammen aus [tls-2020-pm-holzeinschlag-2019, Pressemitteilung]: Schadholz 2019 2,6 Mio. m³, 1,0 Mio. m³ mehr als 2018.
 
+- **Widerspruch zur Landesmeldung (Ergänzung 26.12.2026).** Der Thüringer Monitoringbericht nennt 16,8 Mio. Fm Schadholz, auf S. 111 für 2018 bis Ende 2021, auf S. 113 für 2018–2020 [tmuen-2023-monitoringbericht-klimawandelfolgen]. Die amtliche Einschlagsstatistik kommt 2018–2021 auf rund 12,3 Mio. m³ und 2018–2020 auf rund 8,5 Mio. m³ (Summe der Tafel oben). Die Landesforstanstalt meldet Befall und Schäden, die Statistik nur eingeschlagenes Holz ohne Rinde; das erklärt die Lücke wahrscheinlich nur zum Teil. Für die Simulation gilt weiter die Einschlagsstatistik.
+- Vor der Kalamität waren in Thüringen im Mittel 16,4 % des Einschlags zufällige Nutzung (1993–2017), 2007 nach Kyrill fast 60 %, 2018–2020 58,3 % [tmuen-2023-monitoringbericht-klimawandelfolgen, S. 113].
 - 2023: Einschlag 6,8 Mio. m³, davon 86 % Schadholz, 96 % des Schadholzes Nadelholz [tls-2024-pm-holzeinschlag-2023, Pressemitteilung].
 - 2024: Einschlag 5,6 Mio. m³, davon 82 % Schadholz, 97 % Nadelholz [tls-2025-pm-holzeinschlag-2024, Pressemitteilung].
 - Außer der Fichte litt die Buche: 2019 starben in Thüringen rund 1 Mio. Fm Altbuchen an der Trockenheit [thueringenforst-2020-geschaeftsbericht-2019, Vorwort] (siehe Eintrag `laubbaum-krankheiten`).

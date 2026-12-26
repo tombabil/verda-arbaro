@@ -2,9 +2,9 @@
 titel: Regionale Klimaprojektionen für Thüringen – Datensätze, Modellgeneration (CMIP5/CMIP6), Zugang und Lizenz
 thema: geodaten-standort
 status: belegt
-stand: 2026-12-21
+stand: 2026-12-26
 geltung: Thüringen und Deutschland; Stand der Veröffentlichungen am 21.12.2026
-quellen: [dwd-2026-referenzensemble-v2026, dwd-2026-csys-esgf-klimaprojektionen, dwd-2026-basisinformationen-klimaprojektionen, dwd-2026-klimaatlas, dwd-2026-klimaausblick-de2026, dwd-2026-rechtliche-hinweise, dwd-2026-udag-endbericht, rybka-2025-klimatische-naturraeume, wcrp-cordex-2026-cordex-cmip6-stand-lizenzen, c3s-2026-cds-cordex-einzelebenen, braun-2026-nukleus-historisch, rekis-2026-modellgrundlagen, uba-2021-kwra-teilbericht1-grundlagen, tmuen-2026-klimaleitfaden-trockenstress, gerics-2026-klimaausblick-landkreise, struve-2020-mitteldeutsches-kernensemble, tlubn-2025-rekis-klimasteckbriefe, dwd-cdc-2026-vieljaehrige-raster-kenntage]
+quellen: [dwd-2026-referenzensemble-v2026, dwd-2026-csys-esgf-klimaprojektionen, dwd-2026-basisinformationen-klimaprojektionen, dwd-2026-klimaatlas, dwd-2026-klimaausblick-de2026, dwd-2026-rechtliche-hinweise, dwd-2026-udag-endbericht, rybka-2025-klimatische-naturraeume, wcrp-cordex-2026-cordex-cmip6-stand-lizenzen, c3s-2026-cds-cordex-einzelebenen, braun-2026-nukleus-historisch, rekis-2026-modellgrundlagen, uba-2021-kwra-teilbericht1-grundlagen, tmuen-2026-klimaleitfaden-trockenstress, gerics-2026-klimaausblick-landkreise, struve-2020-mitteldeutsches-kernensemble, tlubn-2025-rekis-klimasteckbriefe, dwd-cdc-2026-vieljaehrige-raster-kenntage, tmuen-2023-monitoringbericht-klimawandelfolgen]
 ---
 
 # Regionale Klimaprojektionen für Thüringen: Datensätze und Lizenzen
@@ -89,5 +89,5 @@ Für Planungen in Thüringen sind die DWD-Naturraumwerte (CMIP6) die aktuellste 
 - Erscheinungstermin von SSP1-2.6 (DWD v2026); im Januar 2027 erneut prüfen.
 - Datenlizenz von NUKLEUS und ob das angekündigte offene Portal online ist [braun-2026-nukleus-historisch].
 - Ensemble und Szenariodefinition („schwacher“ bzw. „starker Klimawandel“) der Thüringer Klimaleitfaden-Karten [tmuen-2026-klimaleitfaden-trockenstress].
-- KlimaZukunft Thüringen (TLUBN) und der Monitoringbericht Klimawandelfolgen sind wegen Captcha nicht gelesen.
+- KlimaZukunft Thüringen (TLUBN) ist wegen Captcha nicht gelesen. Der Monitoringbericht Klimawandelfolgen ist ausgewertet; er enthält Beobachtungen bis 2021, keine Projektionen [tmuen-2023-monitoringbericht-klimawandelfolgen].
 - Die KWRA 2021 des UBA nutzt CMIP5 (DWD v2018) und wertet Thüringen nicht eigens aus [uba-2021-kwra-teilbericht1-grundlagen, S. 26–29].

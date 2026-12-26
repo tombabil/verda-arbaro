@@ -4,7 +4,7 @@ thema: betrieb
 status: belegt
 stand: 2026-12-26
 geltung: Deutschland (Einzelbeispiele), Schwerpunkt Thüringen und Nachbarländer; Bundesrecht
-quellen: [lwv-hessen-2025-haina-jahresabschluss-2024, klosterkammer-2018-jahresbericht-2017, klosterkammer-2019-jahresbericht-2018, klosterkammer-2020-jahresbericht-2019, klosterkammer-2021-flyer-klosterforsten, snlb-2025-jahresbericht-2024, dbu-naturerbe-2025-jahresbericht-2024, naturstiftung-david-2025-jahresbericht-2024, nabu-stiftung-2026-jahresbericht-2025, pefc-2014-pm-pflege-schoenau, stift-neuzelle-2022-pm-weihnachtsbaum, lwf-2022-aktuell-137-testbetriebe, spandau-2007-stadtwaldstiftung-laubach, tfm-2026-haushaltsplan-ep09, tmuen-2024-lage-der-natur-thueringen, bmleh-2026-tbn-forst-2024, destatis-2022-strukturerhebung-forstbetriebe, tls-2017-agrarstruktur-betriebe-wald-2016, tlt-2022-drs-7-6807-flaechennutzung, kstg-2026, gewstg-2026, grstg-2026, ao-2026, bgb-2026, klosterkammer-2021-jahresbericht-2020, klosterkammer-2022-jahresbericht-2021, klosterkammer-2023-jahresbericht-2022, klosterkammer-2024-jahresbericht-2023, klosterkammer-2025-jahresbericht-2024, klosterkammer-2026-jahresbericht-2025, nds-landesforsten-2026-tabellen-waldbewertung, thuer-5-dvo-waldg-2014, dbu-naturerbe-2024-pm-114-uebertragung, dbu-naturerbe-2026-pm-jahresbericht-2025, pflege-schoenau-geschaeftsbericht-aktuell]
+quellen: [lwv-hessen-2025-haina-jahresabschluss-2024, klosterkammer-2018-jahresbericht-2017, klosterkammer-2019-jahresbericht-2018, klosterkammer-2020-jahresbericht-2019, klosterkammer-2021-flyer-klosterforsten, snlb-2025-jahresbericht-2024, dbu-naturerbe-2025-jahresbericht-2024, naturstiftung-david-2025-jahresbericht-2024, nabu-stiftung-2026-jahresbericht-2025, pefc-2014-pm-pflege-schoenau, stift-neuzelle-2022-pm-weihnachtsbaum, lwf-2022-aktuell-137-testbetriebe, spandau-2007-stadtwaldstiftung-laubach, tfm-2026-haushaltsplan-ep09, tmuen-2024-lage-der-natur-thueringen, bmleh-2026-tbn-forst-2024, destatis-2022-strukturerhebung-forstbetriebe, tls-2017-agrarstruktur-betriebe-wald-2016, tlt-2022-drs-7-6807-flaechennutzung, kstg-2026, gewstg-2026, grstg-2026, ao-2026, bgb-2026, klosterkammer-2021-jahresbericht-2020, klosterkammer-2022-jahresbericht-2021, klosterkammer-2023-jahresbericht-2022, klosterkammer-2024-jahresbericht-2023, klosterkammer-2025-jahresbericht-2024, klosterkammer-2026-jahresbericht-2025, nds-landesforsten-2026-tabellen-waldbewertung, thuer-5-dvo-waldg-2014, dbu-naturerbe-2024-pm-114-uebertragung, dbu-naturerbe-2026-pm-jahresbericht-2025, pflege-schoenau-geschaeftsbericht-aktuell, hospital-schwaebisch-hall-2025-forsteinrichtung]
 ---
 
 # Stiftungswald – Größe, Personal und Finanzen
@@ -23,6 +23,7 @@ Stiftungswald reicht von einigen hundert bis über 25.000 ha. Betriebe um 1.600 
 |---|---|---|---|
 | Stiftsforstbetrieb Ilfeld, Thüringen | rund 1.700 ha (Faltblatt: 1.600 ha) | 3 Vollzeitkräfte 2021 und 2022, 4 seit 2023; Bewirtschaftung durch eine Tochtergesellschaft | [klosterkammer-2022-jahresbericht-2021, S. 57; klosterkammer-2026-jahresbericht-2025, PDF-S. 65; klosterkammer-2021-flyer-klosterforsten] |
 | Stadtwaldstiftung Laubach, Hessen (kommunal) | 1.881 ha Holzboden | privates Management, städtische Waldarbeiter, Unternehmer | [spandau-2007-stadtwaldstiftung-laubach, Folien 2–6] |
+| Stiftung Hospital zum Heiligen Geist, Schwäbisch Hall (kommunal) | 2.272,7 ha, davon 2.107,6 ha Holzboden | keine Angabe | [hospital-schwaebisch-hall-2025-forsteinrichtung, S. 5–6] |
 | Familienstiftung in Franken | rund 1.900 ha | 2 Revierleitungen, 3 Forstwirte | [lwf-2022-aktuell-137-testbetriebe, S. 9] |
 | Evangelische Stiftung Pflege Schönau | rund 7.600 ha (2025) | 17 Beschäftigte (2014, bei 7.500 ha); neuere Forstzahl nicht ausgewiesen | [pflege-schoenau-geschaeftsbericht-aktuell, S. 18, 67]; [pefc-2014-pm-pflege-schoenau, S. 1–2] |
 | Stiftungsforsten Kloster Haina, Hessen | 7.588 ha | 25 Vollzeitstellen | [lwv-hessen-2025-haina-jahresabschluss-2024, PDF-S. 34; Lagebericht S. 22] |
@@ -62,6 +63,7 @@ Werte je Hektar sind eigene Rechnungen aus den Berichtszahlen (`wissen/zahlen/st
 | Ergebnis | 41 €/ha (Ilfeld 2017); 17 bis 294 €/ha (Haina 2022–2024) | −18 €/ha vor Finanzergebnis (Brandenburg 2024) |
 | Laufender Flächenunterhalt | – | 20 €/ha (NABU) |
 
+- **Zehnjahresplan Schwäbisch Hall (Ergänzung 26.12.2026):** Vorrat 262 Vfm/ha, Zuwachs 10,3 und Hiebssatz 5,7 Efm je ha und Jahr für 2025–2034, zusammen 120.680 Efm. Genutzt wird also gut die Hälfte des Zuwachses. Im Jahrzehnt davor stieg der Einschlag von geplant 4,8 auf 5,6 Efm je ha und Jahr, 32 % davon ungeplant; das Ergebnis war außer 2018 und 2019 fast immer positiv. Geplant sind 438,5 ha Jungbestandspflege, 46,7 ha Naturverjüngung und 17,5 ha Anbau [hospital-schwaebisch-hall-2025-forsteinrichtung, S. 4–6].
 - **Ilfeld, Normaljahr und Kalamität:** 2017 brachten 10.134 fm rund 631.000 € Umsatz bei 10,4 % Umsatzrendite [klosterkammer-2018-jahresbericht-2017, S. 57]. 2018 fielen 22.617 fm Schadholz an [klosterkammer-2019-jahresbericht-2018], 2019 rund 25.000 fm zu im Mittel 45 €/fm [klosterkammer-2020-jahresbericht-2019, S. 60–61].
 - **Ilfeld nach der Kalamität** (Betriebsergebnis je ha eigene Rechnung mit 1.700 ha; Kennzahlen `nhb-ilfeld-*` in `wissen/zahlen/nachrecherche-holz-bewertung.json`):
 
@@ -97,6 +99,7 @@ Werte je Hektar sind eigene Rechnungen aus den Berichtszahlen (`wissen/zahlen/st
 ## Bedeutung für die Simulation
 
 - 1.600 bis 1.700 ha sind als Fläche der Stiftungsstufe belegt (Ilfeld).
+- Zehnjahresplan als Muster (Schwäbisch Hall): Hiebssatz rund 55 % des Zuwachses, Pflege auf rund 2 % der Holzbodenfläche im Jahr, Änderung des Hiebssatzes zur Halbzeit möglich [hospital-schwaebisch-hall-2025-forsteinrichtung, S. 4–6; Anteile eigene Rechnung].
 - Bewirtschaftend: 1,8 bis 3,3 Kräfte je 1.000 ha. Der Betrieb in passender Größe, Ilfeld, kommt mit 3 bis 4 Vollzeitkräften aus, bei viel Unternehmereinsatz sind auch 4 bis 5 mit eigenen Waldarbeitern plausibel. Nur diese verkürzen Waldarbeiten.
 - Naturschutzstiftung: rund 1 Stelle je 1.000 ha, Personalaufwand 64 bis 73 €/ha.
 - Regeln, die der Privatbetrieb nicht hat: Grundstock erhalten, Überschuss in Zweck oder Rücklage, Jahresbericht an die Aufsicht. Die Dreijahresrechnung (Zuflussjahr plus zwei) gilt nur für die gemeinnützige Stiftung.

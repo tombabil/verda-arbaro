@@ -2,9 +2,9 @@
 titel: Birkhuhn und Haselhuhn in Thüringen – Status, Recht, Bestandsstützung
 thema: arten
 status: belegt
-stand: 2026-12-20
+stand: 2026-12-26
 geltung: Thüringen (Rote Liste, Projekte); Deutschland (Bestand, Bundesrecht); EU (Vogelschutzrichtlinie)
-quellen: [tlubn-2021-rote-listen-thueringen, bmu-2020-bestand-brutvoegel, vogelschutzrichtlinie-2019, bjagdg-2026, jagdzeitv-2018, thueringenforst-2017-raufusshuehner-jahresbericht-2016, thueringenforst-2017-raufusshuhnbericht-mi]
+quellen: [tlubn-2021-rote-listen-thueringen, bmu-2020-bestand-brutvoegel, vogelschutzrichtlinie-2019, bjagdg-2026, jagdzeitv-2018, thueringenforst-2017-raufusshuehner-jahresbericht-2016, thueringenforst-2017-raufusshuhnbericht-mi, klaus-2009-haselhuhn-frankenwald]
 ---
 
 # Birkhuhn und Haselhuhn in Thüringen
@@ -32,6 +32,7 @@ Die Markierung in Anhang II B würde dem Bund theoretisch eine Bejagung des Birk
 ### Haselhuhn: Bestandsstützung in Thüringen
 
 - Projekt seit 2001, angeschoben von Landesstiftung und Landesumweltbehörde, laufend unterstützt von der World Pheasant Association, ThüringenForst beteiligt seit 2012/13 [thueringenforst-2017-raufusshuehner-jahresbericht-2016, S. 17–18].
+- **Erste Jahre (Ergänzung 26.12.2026):** 2001–2008 wurden im Thüringer Frankenwald 107 Vögel ausgesetzt, 17 Wildfänge aus Österreich und 90 aus Zucht. Dort war die Art vermutlich schon vor 1900 verschwunden. Zuchtvögel lebten deutlich kürzer als Wildfänge, gestützt auf wenige Sendertiere [klaus-2009-haselhuhn-frankenwald, S. 83–87].
 - Auswilderung von Vögeln aus naturnaher Aufzucht Ende August; 2016: 8 Vögel (3 Hähne, 5 Hennen); zusätzlich insgesamt 26 Wildfänge aus Österreich, der Fangversuch 2016 scheiterte [thueringenforst-2017-raufusshuehner-jahresbericht-2016, S. 17].
 - Projektfläche ist ein privater Forstbetrieb; 2016 wurde ein benachbartes Staatswaldrevier am Grünen Band einbezogen und die Haselhuhn-Habitate in die Forsteinrichtung übernommen; der Träger erwartet, dass sich die Population beiderseits der Landesgrenze zu Bayern ausdehnt [thueringenforst-2017-raufusshuehner-jahresbericht-2016, S. 18–19].
 - Die einzige Thüringer Population liegt in einem Vogelschutzgebiet [thueringenforst-2017-raufusshuehner-jahresbericht-2016, S. 19].
@@ -40,7 +41,10 @@ Die Markierung in Anhang II B würde dem Bund theoretisch eine Bejagung des Birk
 
 ### Lebensraum (allgemein)
 
-Für den Lebensraum des Haselhuhns (deckungsreiche, unterholzreiche Mischwälder mit Weichhölzern wie Hasel, Birke, Erle, Eberesche) und des Birkhuhns (offene Moore, Heiden, Bergwiesen mit lichtem Gehölz) wurde keine frei zugängliche, selbst gelesene Primärquelle gefunden; die Angaben sind fachliches Allgemeinwissen und hier mit Status `offen` geführt.
+**Haselhuhn:** Günstig sind Weichlaubhölzer (Erle, Weide, Birke, Hasel) an Bächen, Eberesche und Birke an Forstwegen und gemischte Bestände von 10–50 Jahren. Wildfänge zogen nach dem Aussetzen weniger als 3 km um. Die Projektträger stufen die Art als wenig störungsempfindlich ein [klaus-2009-haselhuhn-frankenwald, S. 83–87].
+
+
+**Birkhuhn:** Für den Lebensraum (offene Moore, Heiden, Bergwiesen mit lichtem Gehölz) wurde keine frei zugängliche, selbst gelesene Primärquelle gefunden; die Angaben sind fachliches Allgemeinwissen und hier mit Status `offen` geführt.
 
 ## Zahlen
 
@@ -52,6 +56,7 @@ Kennzahlen in `../zahlen/wildarten-thueringen.json` (Kennungen `wa-haselhuhn-…
 ## Streitpunkte
 
 - **Auswilderungszahl Haselhuhn:** Der Jahresbericht nennt „221 Jungvögel“, aufgeschlüsselt als 103 Hähne und 92 Hennen – das ergibt 195 [thueringenforst-2017-raufusshuehner-jahresbericht-2016, S. 17]. Die Differenz von 26 entspricht zufällig der Zahl der Wildfänge aus Österreich; ob diese mitgezählt sind, sagt der Bericht nicht.
+- **Störung:** Der Bericht der Projektträger von 2009 nennt das Haselhuhn wenig störungsempfindlich [klaus-2009-haselhuhn-frankenwald]; der Jahresbericht 2016 führt Störungen durch Tourismus als Hauptgefahr für alle Raufußhühner [thueringenforst-2017-raufusshuehner-jahresbericht-2016, S. 5].
 - **Sinn der Bestandsstützung:** Die EU lehnte Förderung ab, weil das Haselhuhn europaweit nicht stark gefährdet sei; der Träger sieht dagegen eine Landesverantwortung [thueringenforst-2017-raufusshuehner-jahresbericht-2016, S. 19–20].
 - **Prädatorenbejagung** als Schutzmaßnahme ist Teil des Programms [thueringenforst-2017-raufusshuhnbericht-mi, S. 1]; ihre Wirksamkeit wird in den gelesenen Quellen nicht gemessen.
 - **Stand:** Neuere Zahlen als 2016 wurden für das Haselhuhn nicht gefunden.
@@ -72,5 +77,5 @@ Kennzahlen in `../zahlen/wildarten-thueringen.json` (Kennungen `wa-haselhuhn-…
 
 - Aktueller Bestand und Stand des Haselhuhn-Projekts nach 2016 (Jahresberichte ab 2017 nicht gefunden).
 - Thüringer Brutvogelatlas 2022 (nicht frei).
-- Frei zugängliche Primärquelle zu Habitatansprüchen und Raumbedarf des Haselhuhns in Mitteleuropa.
+- Raumbedarf des Haselhuhns in Mitteleuropa (Reviergröße); zum Lebensraum liegt der Projektbericht von 2009 vor.
 - Ob das Birkhuhn in der thüringischen Rhön nach 1995 noch als Gast auftrat.

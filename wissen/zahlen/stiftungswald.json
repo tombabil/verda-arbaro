@@ -487,5 +487,41 @@
     "fundstelle": "S. 63–64, 68–69",
     "status": "belegt",
     "anmerkung": "Ziel 4 Mio. €; 2025 keine Zuführung"
+  },
+  {
+    "id": "stw-hospital-sha-holzboden",
+    "groesse": "Holzbodenfläche",
+    "wert": 2107.6,
+    "einheit": "ha",
+    "bezugsjahr": 2025,
+    "geltung": "Hospital zum Heiligen Geist, Schwäbisch Hall",
+    "quelle": "hospital-schwaebisch-hall-2025-forsteinrichtung",
+    "fundstelle": "S. 5–6",
+    "status": "belegt",
+    "anmerkung": "Betriebsfläche 2.272,7 ha"
+  },
+  {
+    "id": "stw-hospital-sha-hiebssatz",
+    "groesse": "Hiebssatz 2025–2034",
+    "wert": 5.7,
+    "einheit": "Efm/ha/a",
+    "bezugsjahr": 2025,
+    "geltung": "Hospital zum Heiligen Geist, Schwäbisch Hall",
+    "quelle": "hospital-schwaebisch-hall-2025-forsteinrichtung",
+    "fundstelle": "S. 5–6",
+    "status": "belegt",
+    "anmerkung": "120.680 Efm im Jahrzehnt; Zuwachs 10,3 Efm/ha/a"
+  },
+  {
+    "id": "stw-hospital-sha-zufaellige-nutzung",
+    "groesse": "Anteil zufälliger Nutzung am Einschlag des Vorjahrzehnts",
+    "wert": 32,
+    "einheit": "%",
+    "bezugsjahr": 2024,
+    "geltung": "Hospital zum Heiligen Geist, Schwäbisch Hall",
+    "quelle": "hospital-schwaebisch-hall-2025-forsteinrichtung",
+    "fundstelle": "S. 4",
+    "status": "belegt",
+    "anmerkung": "Einschlag knapp 118.000 Efm gegenüber geplant 102.000"
   }
 ]

@@ -342,5 +342,113 @@
     "fundstelle": "§ 34 GKG, KV Nr. 1210; § 13 RVG, VV Nr. 3100, 3104, 7002, 7008 (rvg-2026)",
     "status": "schaetzung",
     "anmerkung": "eigene Rechnung aus den Gebührentabellen: Gericht 1215,00 €, je Anwalt 2618,00 € brutto (19 % USt); ohne Gutachter, Zeugen, Vermessung; trägt nach § 91 ZPO die unterliegende Partei"
+  },
+  {
+    "id": "vr-faire-praemie-brand-fichte",
+    "groesse": "Faire Prämie ohne Zuschlag, Brandversicherung, Fichte",
+    "wert": 0.1,
+    "einheit": "EUR/ha/a",
+    "bezugsjahr": 2016,
+    "geltung": "Deutschland, gedachter 500-ha-Betrieb",
+    "quelle": "sauter-2016-insure-or-not",
+    "fundstelle": "Tab. 1, S. 82",
+    "status": "belegt",
+    "anmerkung": "Rechenwert des Versuchs, kein Marktpreis"
+  },
+  {
+    "id": "vr-faire-praemie-sturm-fichte",
+    "groesse": "Faire Prämie ohne Zuschlag, Sturmversicherung, Fichte",
+    "wert": 13.0,
+    "einheit": "EUR/ha/a",
+    "bezugsjahr": 2016,
+    "geltung": "Deutschland, gedachter 500-ha-Betrieb",
+    "quelle": "sauter-2016-insure-or-not",
+    "fundstelle": "Tab. 1, S. 82",
+    "status": "belegt",
+    "anmerkung": "Rechenwert des Versuchs, kein Marktpreis"
+  },
+  {
+    "id": "vr-faire-praemie-brand-kiefer",
+    "groesse": "Faire Prämie ohne Zuschlag, Brandversicherung, Kiefer",
+    "wert": 0.5,
+    "einheit": "EUR/ha/a",
+    "bezugsjahr": 2016,
+    "geltung": "Deutschland, gedachter 500-ha-Betrieb",
+    "quelle": "sauter-2016-insure-or-not",
+    "fundstelle": "Tab. 1, S. 82",
+    "status": "belegt",
+    "anmerkung": "Rechenwert des Versuchs, kein Marktpreis"
+  },
+  {
+    "id": "vr-faire-praemie-sturm-kiefer",
+    "groesse": "Faire Prämie ohne Zuschlag, Sturmversicherung, Kiefer",
+    "wert": 2.5,
+    "einheit": "EUR/ha/a",
+    "bezugsjahr": 2016,
+    "geltung": "Deutschland, gedachter 500-ha-Betrieb",
+    "quelle": "sauter-2016-insure-or-not",
+    "fundstelle": "Tab. 1, S. 82",
+    "status": "belegt",
+    "anmerkung": "Rechenwert des Versuchs, kein Marktpreis"
+  },
+  {
+    "id": "vr-faire-praemie-brand-buche",
+    "groesse": "Faire Prämie ohne Zuschlag, Brandversicherung, Buche",
+    "wert": 0.1,
+    "einheit": "EUR/ha/a",
+    "bezugsjahr": 2016,
+    "geltung": "Deutschland, gedachter 500-ha-Betrieb",
+    "quelle": "sauter-2016-insure-or-not",
+    "fundstelle": "Tab. 1, S. 82",
+    "status": "belegt",
+    "anmerkung": "Rechenwert des Versuchs, kein Marktpreis"
+  },
+  {
+    "id": "vr-faire-praemie-sturm-buche",
+    "groesse": "Faire Prämie ohne Zuschlag, Sturmversicherung, Buche",
+    "wert": 2.0,
+    "einheit": "EUR/ha/a",
+    "bezugsjahr": 2016,
+    "geltung": "Deutschland, gedachter 500-ha-Betrieb",
+    "quelle": "sauter-2016-insure-or-not",
+    "fundstelle": "Tab. 1, S. 82",
+    "status": "belegt",
+    "anmerkung": "Rechenwert des Versuchs, kein Marktpreis"
+  },
+  {
+    "id": "vr-wtp-praemienzuschuss-50-kombi",
+    "groesse": "Wirkung eines Prämienzuschusses von 50 % auf die Zahlungsbereitschaft, Brand und Sturm kombiniert",
+    "wert": 53.5,
+    "einheit": "Prozentpunkte der fairen Prämie",
+    "bezugsjahr": 2015,
+    "geltung": "Deutschland, 137 Forstleute",
+    "quelle": "sauter-2016-insure-or-not",
+    "fundstelle": "Tab. 5, S. 86",
+    "status": "belegt",
+    "anmerkung": "hypothetische Entscheidungen; Brand allein 22,3, Sturm allein 27,8"
+  },
+  {
+    "id": "vr-wtp-hilfe-1000-kombi",
+    "groesse": "Wirkung einer bedingungslosen Hilfe von 1.000 EUR/ha auf die Zahlungsbereitschaft, Brand und Sturm kombiniert",
+    "wert": -21.2,
+    "einheit": "Prozentpunkte der fairen Prämie",
+    "bezugsjahr": 2015,
+    "geltung": "Deutschland, 137 Forstleute",
+    "quelle": "sauter-2016-insure-or-not",
+    "fundstelle": "Tab. 5, S. 86",
+    "status": "belegt",
+    "anmerkung": "hypothetische Entscheidungen; Brand allein −22,4, Sturm allein −10,9 (p = 0,074)"
+  },
+  {
+    "id": "vr-versicherte-privatwaldflaeche-fr-2015",
+    "groesse": "Anteil der versicherten Privatwaldfläche, Frankreich",
+    "wert": 4,
+    "einheit": "%",
+    "bezugsjahr": 2015,
+    "geltung": "Frankreich, rund 400.000 ha",
+    "quelle": "brunette-2015-actuarial-forest-insurance",
+    "fundstelle": "S. 47",
+    "status": "belegt",
+    "anmerkung": "Primärwerk zu vr-versicherte-privatwaldflaeche-fr; Zhang und Stenger 2014 nennen 6 % (Stand 2000)"
   }
 ]

@@ -2,9 +2,9 @@
 titel: Wildkameras und Kameras gegen Diebstahl – Grenzen des Datenschutzes im Wald
 thema: alltag
 status: umstritten
-stand: 2026-12-21
-geltung: Deutschland (DS-GVO, BDSG); Behördenauffassungen Thüringen, Niedersachsen, Hessen, Mecklenburg-Vorpommern, Datenschutzkonferenz; Rechtsprechung Saarland, Baden-Württemberg
-quellen: [tlfdi-2025-7-tb-wildkameras, tlfdi-2024-6-tb-waldspaziergang, tlfdi-2018-12-tb-wildwuchs-wildkameras, dsk-2020-oh-videoueberwachung, hbdi-2023-51-tb-tierbeobachtungskameras, lfdi-mv-2023-tb-wildkameras, edpb-2020-leitlinien-3-2019-video, ovg-saarland-2017-2-a-213-16, vg-stuttgart-2022-5-k-5323-21, lfd-ni-2019-wildkameras, bdsg-2026, thuerwaldg-2026-amtlich, bwaldg-2021, topagrar-2025-holzdieb-zierenberg, dienstbuehl-2012-wildkameras]
+stand: 2026-12-26
+geltung: Deutschland (DS-GVO, BDSG); Behördenauffassungen Thüringen, Niedersachsen, Hessen, Mecklenburg-Vorpommern, Schleswig-Holstein, Datenschutzkonferenz; Rechtsprechung Saarland, Baden-Württemberg
+quellen: [tlfdi-2025-7-tb-wildkameras, tlfdi-2024-6-tb-waldspaziergang, tlfdi-2018-12-tb-wildwuchs-wildkameras, dsk-2020-oh-videoueberwachung, hbdi-2023-51-tb-tierbeobachtungskameras, lfdi-mv-2023-tb-wildkameras, edpb-2020-leitlinien-3-2019-video, ovg-saarland-2017-2-a-213-16, vg-stuttgart-2022-5-k-5323-21, lfd-ni-2019-wildkameras, bdsg-2026, thuerwaldg-2026-amtlich, bwaldg-2021, topagrar-2025-holzdieb-zierenberg, dienstbuehl-2012-wildkameras, uld-sh-laufend-hinweise-wildkameras]
 ---
 
 # Wildkameras und Kameras gegen Diebstahl – Grenzen des Datenschutzes im Wald
@@ -66,6 +66,7 @@ Kennzahlen: `../zahlen/alltag.json` (Kennungen `alltag-wildkamera-*`).
 ## Streitpunkte
 
 - **Reicht die Jagd als berechtigtes Interesse?** Thüringen: Bei der Jagdausübung können die Betreiberinteressen überwiegen; Jagd ist auch öffentliches Interesse [tlfdi-2025-7-tb-wildkameras, S. 96; tlfdi-2024-6-tb-waldspaziergang, S. 162]. Hessen: für Jagd und Kirrung überwiegend nicht [hbdi-2023-51-tb-tierbeobachtungskameras, Nr. 13.1]. Niedersachsen: im öffentlich zugänglichen Wald grundsätzlich unzulässig, vor allem Forschung zulässig [lfd-ni-2019-wildkameras, S. 1–2].
+- **Schleswig-Holstein (Stand Mai 2021, Ergänzung 26.12.2026):** Mittlere Linie. In regelmäßig begangenen Bereichen sind private Jagdkameras grundsätzlich unzulässig. An einer Kirrung sind sie möglich, wenn die Fläche klein und abgegrenzt ist, keine Personen erkennbar sind, keine Wanderwege oder Sitzgelegenheiten in der Nähe liegen und die Kamera zwingend nötig ist. Schilder müssen an allen Zuwegungen stehen; eine Anzeige ist nicht nötig, eine feste Löschfrist nennt das Blatt nicht [uld-sh-laufend-hinweise-wildkameras, S. 1–3].
 - **Ältere Literaturmeinung (2012, vor der DS-GVO):** An erkennbaren jagdlichen Einrichtungen und in Wildruhezonen zulässig; Vorschlag einer Landesregel mit einer Kamera je Jagdbezirk bis 300 ha und einer weiteren je angefangene 250 ha [dienstbuehl-2012-wildkameras, S. 397–400]. Spätere Rechtsprechung und Aufsicht stellen darauf ab, ob das Betretungsverbot für Besucher tatsächlich erkennbar ist [ovg-saarland-2017-2-a-213-16, Rd. 6–8; tlfdi-2024-6-tb-waldspaziergang, S. 161–162].
 - **Speicherfrist:** 48 Stunden (Niedersachsen) gegen 72 Stunden (Thüringen, Hessen); die europäische Leitlinie nennt 72 Stunden nur als Schwelle für eine stärkere Begründung [edpb-2020-leitlinien-3-2019-video, Rn. 121].
 - **Kameras Dritter im eigenen Wald.** Wer die Kamera betreibt, ist Verantwortlicher im Sinne der DS-GVO; in den gelesenen Fällen war das der Jäger oder Pächter [tlfdi-2024-6-tb-waldspaziergang, S. 161; vg-stuttgart-2022-5-k-5323-21, Rn. 64]. Welche Rechte ein Waldeigentümer gegenüber Kameras des Jagdpächters oder Fremder auf seiner Fläche hat, ist in keiner gelesenen Quelle behandelt.
@@ -86,5 +87,4 @@ Kennzahlen: `../zahlen/alltag.json` (Kennungen `alltag-wildkamera-*`).
 - Tatsächliche Bußgeldhöhen in Thüringer Wildkamerafällen; Aktenzeichen des bestätigenden amtsgerichtlichen Urteils.
 - Rechte des Waldeigentümers gegenüber Kameras des Jagdpächters oder Dritter (Zivilrecht, Jagdpachtvertrag).
 - Einordnung von Wildkameras der Landesforstanstalt ThüringenForst nach heutigem ThürDSG.
-- Hinweise der Datenschutzaufsicht Schleswig-Holstein (ULD) waren erneut nicht abrufbar (Antwort 403).
 - Hessisches Merkblatt von 2022 selbst nicht gelesen (nur über den Tätigkeitsbericht).

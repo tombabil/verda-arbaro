@@ -4,7 +4,7 @@ thema: boden
 status: belegt
 stand: 2026-12-26
 geltung: Deutschland (BZE-II-Modellierung, Intensivmonitoring Nordwestdeutschland, Lysimeter Brandenburg); Thüringer Messnetz und Hainich im Detail
-quellen: [wellbrock-2016-bze2-thuenen-report-43, ffk-gotha-2026-bodenfeuchte-august, ahrends-2013-interzeption-bestandesstruktur, loesch-2024-kiefernumbau-sickerwasser, natkhin-2022-tiefenversickerung-britz, klinck-2012-stoffaustraege-sickerwasser, weis-2023-standortsfaktor-wasserhaushalt-ffb224, weis-2022-wasserversorgung-klimawandel, albert-schmidt-2010-standort-leistung, kraemer-2010-hainich-bodenwasser, kohlhepp-2017-hainich-grundwasser, herbst-2014-bewirtschaftung-buche-egu, pohl-2026-duerre-2018-2022-jahrringe, brandl-2014-standortsindex-fichte-bayern, schadauer-1999-oberhoehenbonitaet-fichte, meissner-2012-soil-water-partitioning, walthert-2021-buche-stressschwellen, ilek-2015-humusauflage-wasserspeicher, seynave-2005-fichte-standortsindex-frankreich, berges-2005-traubeneiche-standortsindex, minasny-2018-humus-wasserkapazitaet, cisneros-vaca-2018-douglasie-interzeption, mueller-2009-britz-wasserhaushalt-baumarten, prietzel-bachmann-2011-douglasie-sickerwasser, tmuenf-2025-waldzustandsbericht-thueringen, niessner-2024-douglasie-bodenwasserschwelle, zolles-2025-fichte-bodenfeuchte-zuwachs, schwaerzel-2009-buche-fichte-tharandt]
+quellen: [wellbrock-2016-bze2-thuenen-report-43, ffk-gotha-2026-bodenfeuchte-august, ahrends-2013-interzeption-bestandesstruktur, loesch-2024-kiefernumbau-sickerwasser, natkhin-2022-tiefenversickerung-britz, klinck-2012-stoffaustraege-sickerwasser, weis-2023-standortsfaktor-wasserhaushalt-ffb224, weis-2022-wasserversorgung-klimawandel, albert-schmidt-2010-standort-leistung, kraemer-2010-hainich-bodenwasser, kohlhepp-2017-hainich-grundwasser, herbst-2014-bewirtschaftung-buche-egu, pohl-2026-duerre-2018-2022-jahrringe, brandl-2014-standortsindex-fichte-bayern, schadauer-1999-oberhoehenbonitaet-fichte, meissner-2012-soil-water-partitioning, walthert-2021-buche-stressschwellen, ilek-2015-humusauflage-wasserspeicher, seynave-2005-fichte-standortsindex-frankreich, berges-2005-traubeneiche-standortsindex, minasny-2018-humus-wasserkapazitaet, cisneros-vaca-2018-douglasie-interzeption, mueller-2009-britz-wasserhaushalt-baumarten, prietzel-bachmann-2011-douglasie-sickerwasser, tmuenf-2025-waldzustandsbericht-thueringen, niessner-2024-douglasie-bodenwasserschwelle, zolles-2025-fichte-bodenfeuchte-zuwachs, schwaerzel-2009-buche-fichte-tharandt, tmuen-2023-monitoringbericht-klimawandelfolgen]
 ---
 
 # Wasserhaushalt von Waldstandorten
@@ -48,6 +48,10 @@ Tage von April bis September mit weniger als 40 % der nFK an vier Punkten der Bo
 | Gompertshausen | 129 (30) | 122 (27) | 29 (60) | 146 (19) |
 
 Der Unterschied zwischen den Orten ist so groß wie der zwischen den Jahren: In Gompertshausen herrschte in drei der vier Jahre rund vier Monate lang Trockenstress, in Illfeld nur 2022.
+
+**Lange Reihe im Juli (Ergänzung 26.12.2026).** An vier Thüringer Waldmessstellen wird der Bodenwasservorrat im Julimittel erfasst, am Possen seit 1999, am Steiger und im Holzland seit 2001, am Großen Eisenberg seit 2011. Am Possen (Buche) und am Steiger (Eiche) fällt er mit der Zeit, am Großen Eisenberg (Fichte) und im Holzland (Kiefer-Fichte) ist kein Trend gesichert. Aus der Grafik abgelesen (± 2 Prozentpunkte) lagen 2018 der Possen bei etwa 8, das Holzland bei 4, der Steiger bei 0 und der Große Eisenberg bei 43 % der nFK; 2020 waren es etwa 36, 9, 0 und 30 %. Der Bericht stuft unter 30 % als hohe, unter 20 % als sehr hohe bis extreme Trockenstressgefahr ein [tmuen-2023-monitoringbericht-klimawandelfolgen, S. 97].
+
+Die klimatische Wasserbilanz (Niederschlag minus mögliche Verdunstung) lag im Landesmittel 1991–2020 bei +134 mm im Jahr, 2018 bei −278 mm. In den letzten zehn Jahren der Reihe (bis 2021) wuchs das Defizit im Frühling auf −57 und im Sommer auf −112 mm, gegenüber −24 und −77 mm im Mittel der ganzen Reihe [ebd., S. 40].
 
 ### Interzeption und Sickerung je Baumart
 
@@ -126,6 +130,6 @@ Der Relief-Eintrag konnte in der Thüringer Inventurauswertung Relief und Gründ
 
 ## Offene Fragen
 
-- Messreihen der Thüringer Messstationen in Tabellenform (Bodenwasser, Sickerung) sind frei nicht gefunden; für vier BZE-Punkte liegen aus einer Grafik abgeleitete Trockenstresstage vor (siehe oben).
+- Messreihen der Thüringer Messstationen in Tabellenform (Bodenwasser, Sickerung) sind frei nicht gefunden, nur Grafiken der Juliwerte 1999–2020; für vier BZE-Punkte liegen aus einer Grafik abgeleitete Trockenstresstage vor (siehe oben).
 - Interzeption der Douglasie: Ein Jahreswert liegt nur aus den Niederlanden vor (37–39 %); in Deutschland gibt es nur den Vergleich in Britz (zwischen Buche und Kiefer). Ein absoluter deutscher Messwert fehlt weiterhin.
 - Gemessene REW-Schwellen des Zuwachses für Fichte (für Douglasie 22–30 %; für die Transpiration der Fichte 40 % [schwaerzel-2009-buche-fichte-tharandt, S. 2004]); für Buche liegen Schwellen nur als Bodenwasserpotenzial vor.

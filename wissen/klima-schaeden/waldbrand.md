@@ -2,9 +2,9 @@
 titel: Waldbrand – Statistik, Risikofaktoren, Thüringen
 thema: klima-schaeden
 status: umstritten
-stand: 2026-12-23
+stand: 2026-12-26
 geltung: Deutschland, Thüringen, Brandenburg, Sachsen
-quellen: [ble-2026-waldbrandstatistik-2025, ble-2026-pm-waldbrandstatistik-2025, ble-2023-waldbrandstatistik-2022, ble-2019-waldbrandstatistik-2018, thueringenforst-2026-waldschutzinfo-waldbrand, mik-bb-2023-waldbrandbericht-2022, sachsen-2023-expertenkommission-waldbraende, mueller-2023-gutachten-waldbrand-totholz, thuerwaldg-2026-amtlich, ble-2011-2025-waldbrandstatistik-reihe, tmuenf-2025-waldzustandsbericht-thueringen, tlt-2022-drs-7-6142-waldbraende, dwd-2026-wbi-nachberechnung, tls-2022-kreiszahlen, foerderdatenbank-2026-forstwirtschaftliche-massnahmen-thueringen]
+quellen: [ble-2026-waldbrandstatistik-2025, ble-2026-pm-waldbrandstatistik-2025, ble-2023-waldbrandstatistik-2022, ble-2019-waldbrandstatistik-2018, thueringenforst-2026-waldschutzinfo-waldbrand, mik-bb-2023-waldbrandbericht-2022, sachsen-2023-expertenkommission-waldbraende, mueller-2023-gutachten-waldbrand-totholz, thuerwaldg-2026-amtlich, ble-2011-2025-waldbrandstatistik-reihe, tmuenf-2025-waldzustandsbericht-thueringen, tlt-2022-drs-7-6142-waldbraende, dwd-2026-wbi-nachberechnung, tls-2022-kreiszahlen, foerderdatenbank-2026-forstwirtschaftliche-massnahmen-thueringen, tmuen-2023-monitoringbericht-klimawandelfolgen]
 ---
 
 # Waldbrand
@@ -27,6 +27,13 @@ In Deutschland brennt es im Mittel gut 1.100-mal im Jahr auf zusammen knapp 900 
 ### Rechtsrahmen Thüringen
 
 Im Wald und bis 100 m Abstand ist es verboten, offenes Feuer oder Licht anzuzünden (außer an genehmigten Feuerstellen), Bodendecken abzubrennen oder glimmende Gegenstände wegzuwerfen [thuerwaldg-2026-amtlich, § 12 Abs. 2]. Waldbesitzer müssen den Wald nach besten Kräften auch gegen Feuer schützen [thuerwaldg-2026-amtlich, § 11 Abs. 1]. Seit 2024 nennt § 12 Abs. 7 neben Eisenbahnlinien auch Windkraftanlagen als besondere Gefahrenquellen; Eigentümer oder Betreiber müssen dort auf eigene Kosten Schutzstreifen anlegen [gvbl-th-2024-nr2-thuerwaldg; thuerwaldg-2026-amtlich, § 12 Abs. 7]. Beschreibung der Normen, keine Rechtsberatung.
+
+### Gefahr und Brände in Thüringen seit 1961 (Ergänzung 26.12.2026)
+
+- Tage mit hoher oder sehr hoher Gefahr (kanadischer Feuerwetterindex, Stufen 4 und 5, März bis Mitte Oktober, Landesmittel): 18,2 im Mittel 1961–1990. Seitdem kamen je Jahrzehnt 4,9 Tage dazu; 2011–2020 waren es 9,3 Tage mehr als im Jahrzehnt davor [tmuen-2023-monitoringbericht-klimawandelfolgen, S. 116]. Mit den Zählungen nach dem Waldbrandgefahrenindex des DWD nicht mischen.
+- Zahl und Fläche der Brände zeigen seit 1993 keinen gesicherten Trend [ebd., S. 117]. Die Gefahr stieg also, die Brände bis 2020 nicht.
+- 2004 fielen drei Brandstiftungen im Raum Mühlhausen in elf Tagen zwölf Hektar zum Opfer; 2019 brannten 13 ha am Bleilochstausee [ebd., S. 117].
+- Kleine Abweichung: Der Bericht zählt 2019 44 Brände auf 21,5 ha und 2021 zehn auf 1,73 ha [ebd., S. 117], die Bundesstatistik 46 auf 21,63 ha und zwölf auf 1,78 ha [ble-2011-2025-waldbrandstatistik-reihe, Übersicht 1B]. Die Bundesstatistik schließt den Bundeswald ein.
 
 ## Zahlen
 
