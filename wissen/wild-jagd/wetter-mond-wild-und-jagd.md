@@ -4,7 +4,7 @@ thema: wild-jagd
 status: umstritten
 stand: 2026-12-26
 geltung: Mitteleuropa (Bayern, Baden-Württemberg, Tschechien, Niederlande, Österreich, Slowenien, Italien, Südfrankreich, Nordwestspanien, Serbien), Westnorwegen; Übertragung nach Thüringen nicht geprüft
-quellen: [baur-2021-wetter-rehwildstrecke-bayern, johann-2020-aktivitaet-wildschwein, gueldenpfennig-2025-hitze-wildschwein-aktivitaet, mortlock-2024-schlaf-wildschwein-wetter, gordigiani-2021-mondlicht-wildschwein, vajas-2020-diss-jagderfolg-wildschwein, rivrud-2014-wetter-mond-rotwildstrecke, steiner-2021-rehwildunfaelle-mondphase, cerri-2022-mond-bewoelkung-rehwildunfaelle, jevremovic-2026-wildunfaelle-wetterextreme, de-lange-2026-damwild-tagesaktivitaet, piening-2014-kirrjagd-ljv-bayern, sachsenhauser-2014-kirrjagd-bauernverband, hofmeester-2019-erfassung-kamerafallen, bocci-2013-rothirsch-roehren, deboer-2004-fluchtdistanz-reh-damwild, brivio-2017-aktivitaet-wildschwein-faktoren, colino-rabanal-2018-mond-huftier-verkehrsunfaelle]
+quellen: [baur-2021-wetter-rehwildstrecke-bayern, johann-2020-aktivitaet-wildschwein, gueldenpfennig-2025-hitze-wildschwein-aktivitaet, mortlock-2024-schlaf-wildschwein-wetter, gordigiani-2021-mondlicht-wildschwein, vajas-2020-diss-jagderfolg-wildschwein, rivrud-2014-wetter-mond-rotwildstrecke, steiner-2021-rehwildunfaelle-mondphase, cerri-2022-mond-bewoelkung-rehwildunfaelle, jevremovic-2026-wildunfaelle-wetterextreme, de-lange-2026-damwild-tagesaktivitaet, piening-2014-kirrjagd-ljv-bayern, sachsenhauser-2014-kirrjagd-bauernverband, hofmeester-2019-erfassung-kamerafallen, bocci-2013-rothirsch-roehren, deboer-2004-fluchtdistanz-reh-damwild, brivio-2017-aktivitaet-wildschwein-faktoren, colino-rabanal-2018-mond-huftier-verkehrsunfaelle, pagon-2013-reh-aktivitaet-jahreszeit, stache-2013-reh-aktivitaet-nlp-bw, mysterud-1997-reh-schneehoehe, pipia-2008-mufflon-aktivitaet-temperatur]
 ---
 
 # Wetter und Mond: Wild und Jagd
@@ -21,6 +21,8 @@ Kennzeichnung: Studienwerte mit Fundstelle; **Jägerwissen** = Praxisaussage ohn
 
 - **Reh, Ansitz (Bayern, sieben Staatsforstbetriebe, rund 65.000 Erlegungen 2008–2017):** relatives Erlegungsrisiko je +1 °C Tagesmittel im Sommer 0,94 (Betriebe 0,91–0,98), Herbst 0,96, Winter 0,93 [baur-2021-wetter-rehwildstrecke-bayern, Abschn. 3.1, 3.4, Tab. 2]. Bewegungsjagd im Winter 0,92 je °C (ebd., Abschn. 3.3, Tab. 3).
 - **Wildschwein, Aktivität (Baden-Württemberg, 34 besenderte Tiere):** hoch zwischen 0 und 17 °C, darüber starke Abnahme; Lufttemperatur stand in den drei Gebieten auf Rang 1, 2 und 6 der Einflüsse [johann-2020-aktivitaet-wildschwein, Tab. 1, Abb. 5].
+- **Reh, gemessene Aktivität (Ergänzung 26.12.2026):** Im Apennin waren 31 besenderte Rehe bei höherer Temperatur nur schwach aktiver, und das nur im Frühling, nachts und morgens [pagon-2013-reh-aktivitaet-jahreszeit, Tab. 3, S. 781]. Im Bayerischen Wald spielten Temperatur, Niederschlag und Schneehöhe neben Tageszeit, Datum und Einzeltier kaum eine Rolle [stache-2013-reh-aktivitaet-nlp-bw, S. 67–75]. Die klare Temperaturwirkung auf die Strecke in Bayern hat also vermutlich noch andere Gründe als die Gesamtaktivität der Rehe (eigene Folgerung).
+- **Muffelwild (Sardinien, 26 Tiere):** Im Sommer sinkt die Aktivität mit der Temperatur bei Widdern und Schafen ohne Lamm (r rund −0,3); im Winter sind Widder bei Kälte weniger aktiv. Eine Schwelle in °C nennt die Arbeit nicht [pipia-2008-mufflon-aktivitaet-temperatur, S. 1732–1733].
 - **Wildschwein, Sommerhitze (Mittelböhmen, 24 Tiere):** ohne Regen sinkt die Bewegung mit steigender Temperatur; der Anstieg vom Nachmittag zum späten Abend beträgt bei 15 °C +37 %, bei 30 °C +70 %; Hitzewellen (Tagesmittel über 24 °C) wirken nicht zusätzlich [gueldenpfennig-2025-hitze-wildschwein-aktivitaet, Abschn. 3.2–3.4, Tab. 1, 3]. Im Sommer schlafen Wildschweine rund 17 % kürzer (10,1 gegenüber 12,2 Stunden) [mortlock-2024-schlaf-wildschwein-wetter, Ergebnisse].
 - **Rotwild (Westnorwegen):** in der Mitte und am Ende der Jagdzeit weniger Strecke bei höherer Temperatur, zu Beginn keine Wirkung [rivrud-2014-wetter-mond-rotwildstrecke, Tab. 3–4].
 
@@ -40,6 +42,7 @@ Kennzeichnung: Studienwerte mit Fundstelle; **Jägerwissen** = Praxisaussage ohn
 
 - **Reh:** Schneehöhe am Ansitz im Gesamtmodell ohne Wirkung (1,00 je cm; einzelne Betriebe 0,98 bis 1,04); bei Bewegungsjagden 0,92 je cm [baur-2021-wetter-rehwildstrecke-bayern, Abschn. 3.1, 3.3].
 - **Wildschwein, Drückjagd:** Schnee und Frost ohne Wirkung (Südfrankreich, wenig Schnee) [vajas-2020-diss-jagderfolg-wildschwein, Kap. 5.3]; eine spätere, größere Auswertung desselben Autors meldet laut Zusammenfassung mehr Erfolg bei Frost und Schneefall (nur Zusammenfassung gelesen, Werk auf der Beschaffungsliste).
+- **Reh, Südnorwegen:** Mit fortschreitendem Winter mieden Rehe höhere Lagen und zogen Altholz den Freiflächen vor [mysterud-1997-reh-schneehoehe, S. 27]. Schneehöhen in cm stehen im ungelesenen Teil.
 - **Jägerwissen:** Kirrjagd sei bei Nahrungsknappheit, Schnee oder Frost am erfolgreichsten [piening-2014-kirrjagd-ljv-bayern, S. 1]; bei Schnee lasse sich besser ansprechen [sachsenhauser-2014-kirrjagd-bauernverband, S. 1]. Eine Messung für die Kirrjagd wurde nicht gefunden.
 - Eine Schneehöhe, ab der Reh oder Rotwild ihre Bewegung einschränken, wurde in frei lesbaren Quellen nicht gefunden.
 
@@ -47,6 +50,7 @@ Kennzeichnung: Studienwerte mit Fundstelle; **Jägerwissen** = Praxisaussage ohn
 
 - **Wildschwein, Fotofallen (Toskana, Gebiet mit Wolf und Drückjagd):** Die Nachtaktivität folgt der tatsächlichen Himmelshelligkeit (Mondphase mal Sichtbarkeit), nicht der Mondphase allein; über einem Helligkeitsindex von 2,5 (Skala 0,1–4) fällt sie stark ab, bei 4 fast auf null [gordigiani-2021-mondlicht-wildschwein, Ergebnisse, Abb. 3C].
 - **Gegenbefunde:** In Baden-Württemberg gehörte die Mondsichtbarkeit in keinem Gebiet zu den acht stärksten Einflüssen [johann-2020-aktivitaet-wildschwein, Tab. 1–2]; der Schlaf hing nicht vom Mondlicht ab [mortlock-2024-schlaf-wildschwein-wetter, Diskussion]; neun besenderte Sauen in der Toskana waren bei vollem Mondlicht nachts um rund 7 % aktiver als ohne (abgelesen), in der Jagdzeit war kein klarer Einfluss erkennbar [brivio-2017-aktivitaet-wildschwein-faktoren, Abb. 3D, Ms. S. 14].
+- **Reh (Toskana):** Zwischen Voll- und Neumond unterschied sich die Aktivität nicht; die Bewölkung wurde nicht erfasst [pagon-2013-reh-aktivitaet-jahreszeit, S. 777–781].
 - **Jägerwissen:** Vollmond gilt als Hauptzeit für den Ansitz an Kirrung und Feldkante [sachsenhauser-2014-kirrjagd-bauernverband, S. 1]. Das betrifft vor allem die Sicht des Jägers, nicht sicher die Aktivität der Sauen.
 - **Rotwild (Norwegen):** spät in der Jagdzeit bei Vollmond 44,1 % mehr Strecke und 79,7 % mehr Jagdaufwand als bei Neumond; zu Beginn keine Mondwirkung [rivrud-2014-wetter-mond-rotwildstrecke, Tab. 3–4].
 
@@ -84,7 +88,7 @@ Alle Werte mit Fundstelle in `wissen/zahlen/wetter-wild-jagd.json` (Präfix `tw-
 1. **Mondlicht und Sauen:** Meidung heller, klarer Nächte (Toskana, mit Wolf) gegen keinen starken Effekt (Baden-Württemberg) und leicht höhere Aktivität bei neun besenderten Sauen, ebenfalls in der Toskana [brivio-2017-aktivitaet-wildschwein-faktoren, Abb. 3D]. Die eine Studie zählt Tiere vor Kameras, die andere misst Bewegung am Halsband; das kann den Unterschied erklären. Jägerwissen setzt auf den Vollmond, misst aber die eigene Sicht.
 2. **Schnee und Frost bei der Sauenjagd:** kein Effekt bei Drückjagden in einer Auswertung, positiver Effekt in einer späteren (nur Zusammenfassung); für die Kirrjagd nur Jägerwissen.
 3. **Regen beim Rotwild und Reh:** mehr Strecke beim Rotwild in Norwegen, weniger beim Reh in Bayern – andere Art, Landschaft und Jagdweise.
-4. **Strecke ist nicht Aktivität:** Die Streckenstudien enthalten das Verhalten der Jäger (wer geht bei Regen hinaus?); Baur deutet die Temperaturwirkung bei festgelegten Bewegungsjagden aber auch als Verhalten der Rehe [baur-2021-wetter-rehwildstrecke-bayern, Abschn. 3.3].
+4. **Strecke ist nicht Aktivität:** Die Streckenstudien enthalten das Verhalten der Jäger (wer geht bei Regen hinaus?); Baur deutet die Temperaturwirkung bei festgelegten Bewegungsjagden aber auch als Verhalten der Rehe [baur-2021-wetter-rehwildstrecke-bayern, Abschn. 3.3]. Zwei Messungen mit Sendern finden dagegen kaum eine Wirkung des Wetters auf die Gesamtaktivität [pagon-2013-reh-aktivitaet-jahreszeit; stache-2013-reh-aktivitaet-nlp-bw].
 
 ## Bedeutung für Waldbesitzer
 
@@ -98,14 +102,14 @@ Vorschlag für den Tagesschritt, Faktoren multiplikativ (Annahmen gekennzeichnet
 - **Schwarzwild, Aktivität:** 1 zwischen 0 und 17 °C, darüber linear auf 0,6 bei 28 °C (Schätzung nach Form der Abbildungen), an Regentagen keine Hitzedämpfung; Abendanteil bei 30 °C etwa 1,24-fach (abgeleitet aus +70 % gegen +37 %, Annahme). Mondfaktor als Regler: Nachtaktivität × (1 − k) bei sehr heller, klarer Nacht, Standard k = 0,3 (Schätzung; Spanne 0 bis fast 1 je nach Studie), in Wolfsgebieten höher. Sicht des Jägers an der Kirrung ohne Nachtzieltechnik 0,5 + 0,5 × Mondanteil × (1 − Bewölkung) (Jägerwissen, nicht gemessen).
 - **Rotwild:** spät in der Jagdzeit × (1 + 0,44 × Mondanteil) (übertragen aus Norwegen).
 - **Wildunfälle:** Grundrate aus `wildunfaelle-thueringen.md` × Monatsanteil × Wochentag × Wetterfaktor (Regen 0,76–0,82, Schnee 0,78, Trockenperiode 0,90, Temperatursturz 1,15; Übertragung aus Serbien als Annahme); Mondzuschlag nur für Nachtunfälle: Vollmond gegen Neumond Reh 1,7, Wildschwein 1,3 (Übertragung aus Spanien als Annahme). Beim Reh, mit gut der Hälfte der Unfälle bei Nacht, sind das über alle Stunden rund 1,3 (eigene Rechnung).
-- **Damwild, Muffel, Fuchs:** keine Wetterfaktoren belegt, Faktor 1.
+- **Damwild, Fuchs:** keine Wetterfaktoren belegt, Faktor 1. **Muffel:** Richtung belegt (im Sommer weniger aktiv bei Hitze), Größe nicht; Faktor vorerst 1.
 - Die Wetterwerte liefert der Generator in `klima-schaeden/tageswetter-thueringen.md`; die Mondphase ist astronomisch zu berechnen.
 
 ## Offene Fragen
 
-- Gemessene Rehaktivität (nicht Strecke) gegen Wetter und Mond in Mitteleuropa.
+- Gemessene Rehaktivität gegen Mond und Bewölkung in Mitteleuropa; Zahlenwerte zur schwachen Wetterwirkung im Bayerischen Wald.
 - Schneehöhe, ab der Reh und Rotwild ihre Bewegung einschränken; Wirkung von Neuschnee und Abfährten auf den Jagderfolg.
 - Mond und Schwarzwildstrecke an der Kirrung, auch mit Nachtzieltechnik in Thüringen.
-- Windrichtung als gemessene Größe; Wetterwirkung bei Muffel und Fuchs.
+- Windrichtung als gemessene Größe; Wetterwirkung beim Fuchs; Hitzeschwelle beim Muffel.
 - Mondeffekt auf Wildunfälle in Mitteleuropa mit Bewölkung; Thüringer Unfalldaten nach Tag und Wetter.
 - Wetterwirkung auf Fotofallen-Nachweise in Zahlen.

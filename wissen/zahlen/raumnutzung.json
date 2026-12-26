@@ -1071,5 +1071,197 @@
   "fundstelle": "S. 10–11",
   "status": "belegt",
   "anmerkung": "Standardabweichung 251 ha"
+ },
+ {
+  "id": "rn-reh-aktive-zeit-abend",
+  "groesse": "Aktiver Anteil der Zeit beim Reh, Abenddämmerung",
+  "wert": 0.472,
+  "einheit": "Anteil",
+  "bezugsjahr": 2010,
+  "geltung": "Apennin (Toskana), 31 Rehe",
+  "quelle": "pagon-2013-reh-aktivitaet-jahreszeit",
+  "fundstelle": "S. 777",
+  "status": "belegt",
+  "anmerkung": "Jahresmittel, Sensor am Halsband"
+ },
+ {
+  "id": "rn-reh-aktive-zeit-morgen",
+  "groesse": "Aktiver Anteil der Zeit beim Reh, Morgendämmerung",
+  "wert": 0.392,
+  "einheit": "Anteil",
+  "bezugsjahr": 2010,
+  "geltung": "Apennin (Toskana), 31 Rehe",
+  "quelle": "pagon-2013-reh-aktivitaet-jahreszeit",
+  "fundstelle": "S. 777",
+  "status": "belegt",
+  "anmerkung": "Jahresmittel, Sensor am Halsband"
+ },
+ {
+  "id": "rn-reh-aktive-zeit-tag",
+  "groesse": "Aktiver Anteil der Zeit beim Reh, Tag",
+  "wert": 0.328,
+  "einheit": "Anteil",
+  "bezugsjahr": 2010,
+  "geltung": "Apennin (Toskana), 31 Rehe",
+  "quelle": "pagon-2013-reh-aktivitaet-jahreszeit",
+  "fundstelle": "S. 777",
+  "status": "belegt",
+  "anmerkung": "Jahresmittel, Sensor am Halsband"
+ },
+ {
+  "id": "rn-reh-aktive-zeit-nacht",
+  "groesse": "Aktiver Anteil der Zeit beim Reh, Nacht",
+  "wert": 0.308,
+  "einheit": "Anteil",
+  "bezugsjahr": 2010,
+  "geltung": "Apennin (Toskana), 31 Rehe",
+  "quelle": "pagon-2013-reh-aktivitaet-jahreszeit",
+  "fundstelle": "S. 777",
+  "status": "belegt",
+  "anmerkung": "Jahresmittel, Sensor am Halsband"
+ },
+ {
+  "id": "rn-muffel-aktive-zeit-abend",
+  "groesse": "Aktiver Anteil der Zeit beim Muffelwild, Abenddämmerung",
+  "wert": 0.776,
+  "einheit": "Anteil",
+  "bezugsjahr": 2007,
+  "geltung": "Sardinien, 26 Mufflons, unbejagt",
+  "quelle": "pipia-2008-mufflon-aktivitaet-temperatur",
+  "fundstelle": "S. 1730",
+  "status": "belegt",
+  "anmerkung": "Jahresmittel"
+ },
+ {
+  "id": "rn-muffel-aktive-zeit-morgen",
+  "groesse": "Aktiver Anteil der Zeit beim Muffelwild, Morgendämmerung",
+  "wert": 0.688,
+  "einheit": "Anteil",
+  "bezugsjahr": 2007,
+  "geltung": "Sardinien, 26 Mufflons, unbejagt",
+  "quelle": "pipia-2008-mufflon-aktivitaet-temperatur",
+  "fundstelle": "S. 1730",
+  "status": "belegt",
+  "anmerkung": "Jahresmittel"
+ },
+ {
+  "id": "rn-muffel-aktive-zeit-tag",
+  "groesse": "Aktiver Anteil der Zeit beim Muffelwild, Tag",
+  "wert": 0.509,
+  "einheit": "Anteil",
+  "bezugsjahr": 2007,
+  "geltung": "Sardinien, 26 Mufflons, unbejagt",
+  "quelle": "pipia-2008-mufflon-aktivitaet-temperatur",
+  "fundstelle": "S. 1730",
+  "status": "belegt",
+  "anmerkung": "Jahresmittel"
+ },
+ {
+  "id": "rn-muffel-aktive-zeit-nacht",
+  "groesse": "Aktiver Anteil der Zeit beim Muffelwild, Nacht",
+  "wert": 0.504,
+  "einheit": "Anteil",
+  "bezugsjahr": 2007,
+  "geltung": "Sardinien, 26 Mufflons, unbejagt",
+  "quelle": "pipia-2008-mufflon-aktivitaet-temperatur",
+  "fundstelle": "S. 1730",
+  "status": "belegt",
+  "anmerkung": "Jahresmittel"
+ },
+ {
+  "id": "rn-reh-abwanderung-anteil-bock-se",
+  "groesse": "Anteil abwandernder Böcke",
+  "wert": 0.62,
+  "spanne": [
+   0.53,
+   0.73
+  ],
+  "einheit": "Anteil",
+  "bezugsjahr": 1995,
+  "geltung": "Schweden (Ekenäs, Bogesund), unbejagt",
+  "quelle": "wahlstroem-liberg-1995-reh-abwanderung-wanderung",
+  "fundstelle": "S. 458–459 (eigene Rechnung: 16 von 26)",
+  "status": "belegt",
+  "anmerkung": "Ekenäs 0,73, Bogesund 0,53"
+ },
+ {
+  "id": "rn-reh-abwanderung-anteil-geiss-se",
+  "groesse": "Anteil abwandernder Geißen",
+  "wert": 0.48,
+  "spanne": [
+   0.44,
+   0.54
+  ],
+  "einheit": "Anteil",
+  "bezugsjahr": 1995,
+  "geltung": "Schweden (Ekenäs, Bogesund), unbejagt",
+  "quelle": "wahlstroem-liberg-1995-reh-abwanderung-wanderung",
+  "fundstelle": "S. 458–459 (eigene Rechnung: 14 von 29)",
+  "status": "belegt",
+  "anmerkung": "Ekenäs 0,54, Bogesund 0,44"
+ },
+ {
+  "id": "rn-reh-abwanderung-distanz-bock-se",
+  "groesse": "Abwanderungsstrecke Böcke, Median",
+  "wert": 2.9,
+  "einheit": "km",
+  "bezugsjahr": 1995,
+  "geltung": "Schweden (Ekenäs), unbejagt",
+  "quelle": "wahlstroem-liberg-1995-reh-abwanderung-wanderung",
+  "fundstelle": "S. 460",
+  "status": "belegt",
+  "anmerkung": "Einzelwerte 0,8–40,0; Bogesund 1,4 km"
+ },
+ {
+  "id": "rn-muffel-anteil-widder-niederfinow",
+  "groesse": "Anteil der Widder ab dem Jährlingsalter im Bestand",
+  "wert": 0.299,
+  "einheit": "Anteil",
+  "bezugsjahr": 1995,
+  "geltung": "Niederfinow (Brandenburg), 127 Tiere",
+  "quelle": "le-pendu-1996-mufflon-gruppen-aktivitaet",
+  "fundstelle": "Tab. 1, S. 205",
+  "status": "belegt",
+  "anmerkung": "Jährlingswidder 15,5 %, Altwidder 14,4 %; Lämmer 29,8 %, Schafe 40,3 %"
+ },
+ {
+  "id": "rn-luchs-rissintervall-familie-jura",
+  "groesse": "Abstand zwischen zwei Huftierrissen, Luchsin mit Jungen",
+  "wert": 5.0,
+  "einheit": "Tage",
+  "bezugsjahr": 1998,
+  "geltung": "Schweizer Jura, 1988–1998",
+  "quelle": "molinari-jobin-2002-luchs-reh-gams-jura",
+  "fundstelle": "Tab. 2, S. 112",
+  "status": "belegt",
+  "anmerkung": "72 Huftiere im Jahr"
+ },
+ {
+  "id": "rn-luchs-rissintervall-einzeltier-jura",
+  "groesse": "Abstand zwischen zwei Huftierrissen, einzelne Luchse",
+  "wert": 6.4,
+  "spanne": [
+   6.2,
+   6.6
+  ],
+  "einheit": "Tage",
+  "bezugsjahr": 1998,
+  "geltung": "Schweizer Jura, 1988–1998",
+  "quelle": "molinari-jobin-2002-luchs-reh-gams-jura",
+  "fundstelle": "Tab. 2, S. 112",
+  "status": "belegt",
+  "anmerkung": "Kuder 6,6, einzelne Kätzin 6,2, Jungluchs 6,4 Tage"
+ },
+ {
+  "id": "rn-luchs-anteil-rehbestand-jura",
+  "groesse": "Höchster Anteil des Rehbestands, den der Luchs im Jahr reißt",
+  "wert": 0.09,
+  "einheit": "Anteil des Frühjahrsbestands",
+  "bezugsjahr": 1998,
+  "geltung": "Schweizer Jura, rund 1 selbständiger Luchs je 100 km²",
+  "quelle": "molinari-jobin-2002-luchs-reh-gams-jura",
+  "fundstelle": "S. 114",
+  "status": "belegt",
+  "anmerkung": "Höchstwert, weil der Bestand als Mindestzahl geschätzt ist; Gämse 0,11"
  }
 ]

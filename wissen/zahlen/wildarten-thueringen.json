@@ -9713,5 +9713,265 @@
     "fundstelle": "S. 261",
     "status": "belegt",
     "anmerkung": "aus dem Monatswert 0,76 hochgerechnet"
+  },
+  {
+    "id": "wa-rebhuhn-praedatorenkontrolle-herbst-faktor",
+    "groesse": "Zuwachsfaktor des Herbstbesatzes je Jahr durch Entnahme von Beutegreifern in der Brutzeit",
+    "wert": 1.75,
+    "einheit": "Faktor je Jahr",
+    "bezugsjahr": 1990,
+    "geltung": "Salisbury Plain, Südengland, 1985–1990",
+    "quelle": "tapper-1996-rebhuhn-praedationsversuch",
+    "fundstelle": "S. 971",
+    "status": "belegt",
+    "anmerkung": "um Fläche und Jahr bereinigt; ein Berufsjäger auf rund 500 ha"
+  },
+  {
+    "id": "wa-rebhuhn-praedatorenkontrolle-paare-faktor",
+    "groesse": "Zuwachsfaktor der Brutpaare je Jahr durch Entnahme von Beutegreifern in der Brutzeit",
+    "wert": 1.36,
+    "spanne": [
+      1.36,
+      1.42
+    ],
+    "einheit": "Faktor je Jahr",
+    "bezugsjahr": 1990,
+    "geltung": "Salisbury Plain, Südengland, 1985–1990",
+    "quelle": "tapper-1996-rebhuhn-praedationsversuch",
+    "fundstelle": "S. 971",
+    "status": "belegt",
+    "anmerkung": "aus den Frühjahrszählungen 1,42 (S. 974)"
+  },
+  {
+    "id": "wa-rebhuhn-praedatorenkontrolle-paare-drei-jahre",
+    "groesse": "Verhältnis der Brutpaare mit gegen ohne Entnahme nach drei Jahren",
+    "wert": 2.6,
+    "spanne": [
+      1.7,
+      3.63
+    ],
+    "einheit": "Faktor",
+    "bezugsjahr": 1990,
+    "geltung": "Salisbury Plain, Südengland, 1985–1990",
+    "quelle": "tapper-1996-rebhuhn-praedationsversuch",
+    "fundstelle": "S. 971",
+    "status": "belegt",
+    "anmerkung": "Mittel aus zwei Phasen"
+  },
+  {
+    "id": "wa-rebhuhn-kuekenueberleben-gb-vor-herbizid",
+    "groesse": "Kükenüberleben Rebhuhn bis sechs Wochen vor Einführung der Herbizide",
+    "wert": 0.49,
+    "einheit": "Anteil",
+    "bezugsjahr": 1952,
+    "geltung": "Großbritannien",
+    "quelle": "potts-1995-rebhuhn-populationsdynamik",
+    "fundstelle": "S. S31",
+    "status": "belegt",
+    "anmerkung": "± 0,03"
+  },
+  {
+    "id": "wa-rebhuhn-kuekenueberleben-gb-nach-herbizid",
+    "groesse": "Kükenüberleben Rebhuhn bis sechs Wochen nach Einführung der Herbizide",
+    "wert": 0.32,
+    "einheit": "Anteil",
+    "bezugsjahr": 1993,
+    "geltung": "Großbritannien, nach 1962",
+    "quelle": "potts-1995-rebhuhn-populationsdynamik",
+    "fundstelle": "S. S31",
+    "status": "belegt",
+    "anmerkung": "± 0,01; Sussex 1968–1993 0,283"
+  },
+  {
+    "id": "wa-baummarder-dichte-bialowieza",
+    "groesse": "Baummarderdichte im Winter",
+    "wert": 0.54,
+    "spanne": [
+      0.363,
+      0.757
+    ],
+    "einheit": "Tiere je 100 ha Wald",
+    "bezugsjahr": 1996,
+    "geltung": "Białowieża (Polen), Winter 1985/86–1995/96",
+    "quelle": "zalewski-jedrzejewski-2006-baummarder-bialowieza",
+    "fundstelle": "S. 35",
+    "status": "belegt",
+    "anmerkung": "Quelle: 5,4 je 10 km²; unbejagter Altwald"
+  },
+  {
+    "id": "wa-baummarder-sterblichkeit-bialowieza",
+    "groesse": "Jährliche Sterblichkeit Baummarder",
+    "wert": 0.384,
+    "spanne": [
+      0.138,
+      0.56
+    ],
+    "einheit": "Anteil je Jahr",
+    "bezugsjahr": 1996,
+    "geltung": "Białowieża (Polen)",
+    "quelle": "zalewski-jedrzejewski-2006-baummarder-bialowieza",
+    "fundstelle": "S. 35",
+    "status": "belegt",
+    "anmerkung": "unbejagt"
+  },
+  {
+    "id": "wa-baummarder-streifgebiet-ruede-bialowieza",
+    "groesse": "Jahresstreifgebiet Baummarder, Rüde",
+    "wert": 258,
+    "einheit": "ha",
+    "bezugsjahr": 1996,
+    "geltung": "Białowieża (Polen)",
+    "quelle": "zalewski-jedrzejewski-2006-baummarder-bialowieza",
+    "fundstelle": "Tab. 1, S. 36",
+    "status": "belegt",
+    "anmerkung": "Quelle: 2,58 km²"
+  },
+  {
+    "id": "wa-baummarder-streifgebiet-faehe-bialowieza",
+    "groesse": "Jahresstreifgebiet Baummarder, Fähe",
+    "wert": 141,
+    "einheit": "ha",
+    "bezugsjahr": 1996,
+    "geltung": "Białowieża (Polen)",
+    "quelle": "zalewski-jedrzejewski-2006-baummarder-bialowieza",
+    "fundstelle": "Tab. 1, S. 36",
+    "status": "belegt",
+    "anmerkung": "Quelle: 1,41 km²"
+  },
+  {
+    "id": "wa-nutria-kosten-falle-it",
+    "groesse": "Kosten je mit der Falle entnommener Nutria",
+    "wert": 13.25,
+    "einheit": "€/Tier",
+    "bezugsjahr": 2000,
+    "geltung": "Italien, 1995–2000",
+    "quelle": "panzacchi-2007-nutria-kosten-nutzen",
+    "fundstelle": "S. 166",
+    "status": "belegt",
+    "anmerkung": "Preise 2000, ohne Verbrennung des Kadavers"
+  },
+  {
+    "id": "wa-nutria-kosten-abschuss-it",
+    "groesse": "Kosten je erlegter Nutria",
+    "wert": 8.21,
+    "einheit": "€/Tier",
+    "bezugsjahr": 2000,
+    "geltung": "Italien, 1995–2000",
+    "quelle": "panzacchi-2007-nutria-kosten-nutzen",
+    "fundstelle": "S. 166",
+    "status": "belegt",
+    "anmerkung": "Preise 2000"
+  },
+  {
+    "id": "wa-nutria-kosten-ausrottung-gb",
+    "groesse": "Kosten je Nutria bei der Ausrottung in Ostengland",
+    "wert": 144,
+    "einheit": "€/Tier",
+    "bezugsjahr": 2000,
+    "geltung": "Ostengland, elf Jahre",
+    "quelle": "panzacchi-2007-nutria-kosten-nutzen",
+    "fundstelle": "Tab. 4, S. 166–167 (eigene Rechnung: 5 Mio. € / 34.822 Tiere)",
+    "status": "schaetzung",
+    "anmerkung": "24 hauptamtliche Fänger, Preise 2000"
+  },
+  {
+    "id": "wa-bisam-aufwand-schwelle-nl",
+    "groesse": "Fangaufwand, ab dem die Bisamfänge zurückgehen",
+    "wert": 1.4,
+    "einheit": "Feldstunden je km Gewässer und Jahr",
+    "bezugsjahr": 2013,
+    "geltung": "Niederlande, zwölf Provinzen, 1941–2013",
+    "quelle": "vanloon-2017-bisam-fang-historisch",
+    "fundstelle": "Abschn. 3.3, Abb. 4",
+    "status": "belegt",
+    "anmerkung": "Beobachtungsdaten; Zusammenhang erklärt 29 % der Schwankung"
+  },
+  {
+    "id": "wa-rabenvoegel-entnahme-allein-wirkung",
+    "groesse": "Anteil der Versuche mit besserem Bruterfolg, wenn nur Rabenvögel entnommen werden",
+    "wert": 0.16,
+    "spanne": [
+      0.04,
+      0.46
+    ],
+    "einheit": "Anteil der Fälle",
+    "bezugsjahr": 2014,
+    "geltung": "Übersicht, vor allem Großbritannien",
+    "quelle": "madden-2015-rabenvoegel-review",
+    "fundstelle": "S. 8",
+    "status": "belegt",
+    "anmerkung": "Häufigkeit gesicherter Befunde, keine Wirkungsgröße"
+  },
+  {
+    "id": "wa-rabenvoegel-entnahme-mit-anderen-wirkung",
+    "groesse": "Anteil der Versuche mit besserem Bruterfolg, wenn Rabenvögel und andere Beutegreifer entnommen werden",
+    "wert": 0.6,
+    "spanne": [
+      0.41,
+      0.77
+    ],
+    "einheit": "Anteil der Fälle",
+    "bezugsjahr": 2014,
+    "geltung": "Übersicht, vor allem Großbritannien",
+    "quelle": "madden-2015-rabenvoegel-review",
+    "fundstelle": "S. 8",
+    "status": "belegt",
+    "anmerkung": "Häufigkeit gesicherter Befunde, keine Wirkungsgröße"
+  },
+  {
+    "id": "wa-huehnervoegel-praedation-begrenzend-gb",
+    "groesse": "Anteil der Fälle, in denen Beutegreifer den Bestand von Hühnervögeln begrenzen",
+    "wert": 0.433,
+    "einheit": "Anteil der Fälle",
+    "bezugsjahr": 2016,
+    "geltung": "Großbritannien",
+    "quelle": "roos-2018-praedation-review-uk",
+    "fundstelle": "Tab. 5 (Vorabfassung S. 10)",
+    "status": "belegt",
+    "anmerkung": "Watvögel 0,254, Singvögel 0,090"
+  },
+  {
+    "id": "wa-praedatorenentnahme-brutbestand-faktor",
+    "groesse": "Verhältnis des Brutbestands von Vögeln mit gegen ohne Entnahme von Beutegreifern",
+    "wert": 1.4,
+    "einheit": "Faktor",
+    "bezugsjahr": 2008,
+    "geltung": "weltweit, 83 Studien",
+    "quelle": "smith-2010-praedatorenentnahme-metaanalyse",
+    "fundstelle": "Abb. 1, S. 824 (abgelesen, eigene Rechnung)",
+    "status": "schaetzung",
+    "anmerkung": "aus dem Logarithmus des Verhältnisses von rund 0,33; die 71 % im Text sind kein Zuwachs"
+  },
+  {
+    "id": "wa-auerhuhn-kueken-abernethy",
+    "groesse": "Küken je Auerhenne",
+    "wert": 0.71,
+    "spanne": [
+      0,
+      2.9
+    ],
+    "einheit": "Küken je Henne",
+    "bezugsjahr": 1999,
+    "geltung": "Abernethy (Schottland), 1989–1999",
+    "quelle": "summers-2004-auerhuhn-praedationsversuch",
+    "fundstelle": "S. 517",
+    "status": "belegt",
+    "anmerkung": "mit und ohne Krähenentnahme gemittelt"
+  },
+  {
+    "id": "wa-birkhuhn-kueken-abernethy",
+    "groesse": "Küken je Birkhenne",
+    "wert": 2.17,
+    "spanne": [
+      0.4,
+      4.7
+    ],
+    "einheit": "Küken je Henne",
+    "bezugsjahr": 1999,
+    "geltung": "Abernethy (Schottland), 1989–1999",
+    "quelle": "summers-2004-auerhuhn-praedationsversuch",
+    "fundstelle": "S. 517",
+    "status": "belegt",
+    "anmerkung": "mit und ohne Krähenentnahme gemittelt"
   }
 ]

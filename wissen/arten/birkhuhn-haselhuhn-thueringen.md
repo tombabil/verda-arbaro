@@ -2,9 +2,9 @@
 titel: Birkhuhn und Haselhuhn in Thüringen – Status, Recht, Bestandsstützung
 thema: arten
 status: belegt
-stand: 2026-12-20
+stand: 2026-12-26
 geltung: Thüringen (Rote Liste, Projekte); Deutschland (Bestand, Bundesrecht); EU (Vogelschutzrichtlinie)
-quellen: [tlubn-2021-rote-listen-thueringen, bmu-2020-bestand-brutvoegel, vogelschutzrichtlinie-2019, bjagdg-2026, jagdzeitv-2018, thueringenforst-2017-raufusshuehner-jahresbericht-2016, thueringenforst-2017-raufusshuhnbericht-mi]
+quellen: [tlubn-2021-rote-listen-thueringen, bmu-2020-bestand-brutvoegel, vogelschutzrichtlinie-2019, bjagdg-2026, jagdzeitv-2018, thueringenforst-2017-raufusshuehner-jahresbericht-2016, thueringenforst-2017-raufusshuhnbericht-mi, summers-2004-auerhuhn-praedationsversuch]
 ---
 
 # Birkhuhn und Haselhuhn in Thüringen
@@ -53,7 +53,7 @@ Kennzahlen in `../zahlen/wildarten-thueringen.json` (Kennungen `wa-haselhuhn-…
 
 - **Auswilderungszahl Haselhuhn:** Der Jahresbericht nennt „221 Jungvögel“, aufgeschlüsselt als 103 Hähne und 92 Hennen – das ergibt 195 [thueringenforst-2017-raufusshuehner-jahresbericht-2016, S. 17]. Die Differenz von 26 entspricht zufällig der Zahl der Wildfänge aus Österreich; ob diese mitgezählt sind, sagt der Bericht nicht.
 - **Sinn der Bestandsstützung:** Die EU lehnte Förderung ab, weil das Haselhuhn europaweit nicht stark gefährdet sei; der Träger sieht dagegen eine Landesverantwortung [thueringenforst-2017-raufusshuehner-jahresbericht-2016, S. 19–20].
-- **Prädatorenbejagung** als Schutzmaßnahme ist Teil des Programms [thueringenforst-2017-raufusshuhnbericht-mi, S. 1]; ihre Wirksamkeit wird in den gelesenen Quellen nicht gemessen.
+- **Prädatorenbejagung** als Schutzmaßnahme ist Teil des Programms [thueringenforst-2017-raufusshuhnbericht-mi, S. 1]; ihre Wirksamkeit wird in den gelesenen Quellen nicht gemessen. In Schottland brachte die Birkhenne im Mittel 2,17 Küken hoch, mehr in trockenen Junimonaten mit wenig Nestraub durch Krähen [summers-2004-auerhuhn-praedationsversuch, S. 517, 520]. Wetter und Krähenentnahme fielen dort zusammen.
 - **Stand:** Neuere Zahlen als 2016 wurden für das Haselhuhn nicht gefunden.
 
 ## Bedeutung für Waldbesitzer

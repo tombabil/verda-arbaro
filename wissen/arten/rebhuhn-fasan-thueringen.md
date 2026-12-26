@@ -2,9 +2,9 @@
 titel: Rebhuhn und Fasan in Thüringen – Recht, Bestand, Strecken, Lebensraum, Aussetzen
 thema: arten
 status: belegt
-stand: 2026-12-21
+stand: 2026-12-26
 geltung: Thüringen (Recht, Strecken, Bestand, Förderflächen); Deutschland (Bundesrecht, WILD-Monitoring); Südniedersachsen, Großbritannien (Lebensraum- und Aussetzungsstudien)
-quellen: [jagdzeitv-2018, thuerjzvo-2019, bjagdg-2026, tierschg-2026, bnatschg-2026, thjg-2025, tlubn-2021-rote-listen-thueringen, djv-2026-jahresstrecken-rebhuhn-fasan, djv-2025-wild-bericht-2023, tlt-2025-drs-8-550-feldhase-rebhuhn, gottschalk-beeke-2013-rebhuhnschutzprojekt-goettingen, rakowski-2022-rebhuhn-lebensraum-ackerland, ronnenberg-2016-rebhuhn-fasan-niedersachsen, madden-2018-fasanen-aussetzen-sterblichkeit, madden-2026-fasanen-aussetzen-wald]
+quellen: [jagdzeitv-2018, thuerjzvo-2019, bjagdg-2026, tierschg-2026, bnatschg-2026, thjg-2025, tlubn-2021-rote-listen-thueringen, djv-2026-jahresstrecken-rebhuhn-fasan, djv-2025-wild-bericht-2023, tlt-2025-drs-8-550-feldhase-rebhuhn, gottschalk-beeke-2013-rebhuhnschutzprojekt-goettingen, rakowski-2022-rebhuhn-lebensraum-ackerland, ronnenberg-2016-rebhuhn-fasan-niedersachsen, madden-2018-fasanen-aussetzen-sterblichkeit, madden-2026-fasanen-aussetzen-wald, tapper-1996-rebhuhn-praedationsversuch, potts-1995-rebhuhn-populationsdynamik]
 ---
 
 # Rebhuhn und Fasan in Thüringen
@@ -39,6 +39,7 @@ Die Thüringer Daten wurden an einer älteren amtlichen Gesamtfassung der ThürJ
 
 - Ein Rebhuhnpaar braucht im Sommer rund 1 ha geeignete Fläche. Strukturen sollten mindestens 20 m breit sein und 50 m Abstand zu Wald und hohen Gehölzen halten; auf Maßnahmenflächen gilt Bewirtschaftungsruhe vom 15.4. bis 15.8. [rakowski-2022-rebhuhn-lebensraum-ackerland, S. 4, 6]. Blühstreifen in der Schlagmitte sind die sichersten Brutplätze. Hohe Gehölze dienen Greifvögeln als Warte, niedrige, lückige Hecken mit breitem Saum sind günstig [djv-2025-wild-bericht-2023, S. 18].
 - **Göttinger Rebhuhnprojekt (2007–2013):** Im Landkreis lebten im Mittel 0,8 Paare je km², örtlich bis 4. Auf einer Fläche mit 7 % Blühstreifen an der Ackerfläche stieg der Bestand in drei Jahren von 4 auf 39 rufende Hähne. Kreisweit 0,8 % Blühstreifen reichten nur zur Stabilisierung; für einen deutlich dichteren Bestand halten die Autoren 3–5 % für nötig. 139 besenderte Vögel starben fast nur durch Prädation, vor allem durch den Fuchs. Von den verlorenen Bruten ging die Hälfte mit dem Tod der Henne verloren, je ein Viertel als Gelege (davon die Hälfte durch Mahd) und als Küken. In breiten Blühflächen überlebten 50 % der Nester, in Hecken und Feldrainen nur 25 % [gottschalk-beeke-2013-rebhuhnschutzprojekt-goettingen, S. 104, 107–110].
+- **Britische Werte (Ergänzung 26.12.2026):** Bis zur sechsten Woche überlebten vor 1952 im Mittel 49 % der Küken, nach 1962 noch 32 %; Ursache waren Herbizide, die den Insekten auf dem Acker die Nahrung nehmen [potts-1995-rebhuhn-populationsdynamik, S. S31]. Auf der Salisbury Plain standen im August nach drei Jahren gezielter Entnahme von Fuchs, Krähe, Elster und Hermelin 80 Vögel je km², auf der Vergleichsfläche 23 [tapper-1996-rebhuhn-praedationsversuch, Tab. 3, S. 974].
 - Niedersachsen: Rebhuhndichte in Ackerbaugebieten 0,3–0,9 Paare je km²; Fasanenhennen in Hauptgebieten 8–12 je km², in Waldgebieten unter 5 [ronnenberg-2016-rebhuhn-fasan-niedersachsen, Einleitung].
 
 ## Zahlen
@@ -106,5 +107,5 @@ Kennzahlen in `../zahlen/wildarten-thueringen.json`, Kennungen `wa-rebhuhn-…`,
 - Aktueller Wortlaut der ThürJZVO für Federwild (Änderung 2013; Landesrechtsportal gesperrt).
 - Rote-Liste-Bewertung des Fasans in Thüringen.
 - Ergebnisse des Thüringer Projekts „Wilde Feldflur“ (Lebensraum und Prädatorenmanagement); sie lagen im Februar 2025 nicht vor.
-- Kükenüberleben und Herbstbesatz des Rebhuhns aus Primärquellen (Potts, Aebischer; auf der Wunschliste).
+- Kükenüberleben des Rebhuhns in Deutschland; britische Werte liegen vor (siehe oben).
 - Aussetzen von Fasanen und Stockenten in Thüringen.

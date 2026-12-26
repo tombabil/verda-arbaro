@@ -386,5 +386,33 @@
   "fundstelle": "S. 230",
   "status": "belegt",
   "anmerkung": "doppelt große weiße Flügelbinde 8 % (S. 234)"
+ },
+ {
+  "id": "bl-lock-rotwild-roehrrate-anziehend",
+  "groesse": "Rufzahl, der sich Alttiere eher zuwenden als 1,5 Rufen je Minute",
+  "wert": 11.7,
+  "spanne": [
+   10.5,
+   12.8
+  ],
+  "einheit": "Rufe je Minute",
+  "bezugsjahr": 1986,
+  "geltung": "Rotwildfarm in Neuseeland, vor der Brunft",
+  "quelle": "mccomb-1991-roehrrate-partnerwahl",
+  "fundstelle": "S. 82–84",
+  "status": "belegt",
+  "anmerkung": "Mitte der Spanne; betrifft Alttiere, nicht Hirsche"
+ },
+ {
+  "id": "bl-lock-rotwild-brunft-verfruehung-roehren",
+  "groesse": "Frühere Empfängnis der Alttiere nach 14 Tagen Röhren vom Band",
+  "wert": 6,
+  "einheit": "Tage",
+  "bezugsjahr": 1987,
+  "geltung": "Rotwildfarm in Neuseeland",
+  "quelle": "mccomb-1987-roehren-oestrus",
+  "fundstelle": "S. 649",
+  "status": "belegt",
+  "anmerkung": "betrifft den Brunftzeitpunkt, nicht das Zustehen"
  }
 ]
