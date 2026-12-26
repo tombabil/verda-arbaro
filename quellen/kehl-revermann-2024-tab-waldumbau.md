@@ -29,4 +29,4 @@ Bericht für den Bundestag (262 Seiten), der die Literatur und eigens beauftragt
 
 ## Grenzen
 
-Sekundärbericht; Wirtschaftlichkeitsaussagen beruhen auf Simulationen mit fiktiven Betrieben und ohne Verzinsung. Keine Lizenzangabe gefunden.
+Sekundärbericht; Wirtschaftlichkeitsaussagen beruhen auf Simulationen mit fiktiven Betrieben und ohne Verzinsung. Keine Lizenzangabe gefunden. Die Aussage zu Duda (2006) ist am Original geprüft (26.12.2026): Sie stimmt für die erntekostenfreien Erlöse gegenüber der Zielstärkennutzung, nicht für den Holzproduktionswert [duda-2006-managementstrategien, S. 119].

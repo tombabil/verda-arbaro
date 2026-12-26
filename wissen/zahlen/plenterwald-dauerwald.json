@@ -1534,5 +1534,53 @@
     "fundstelle": "S. 31",
     "status": "schaetzung",
     "anmerkung": "Möllers eigener Ansatz: 3350 gegenüber 1765 Mark je ha. Preise 1912/13: Schleifholz 8,57, Grubenholz 6,90, Stammholz 13–22 Mark/fm."
+  },
+  {
+    "id": "holzproduktionswert-duda-loewe",
+    "groesse": "Holzproduktionswert über 40 Jahre, Strategie LÖWE, Zielstärkennutzung",
+    "wert": 67,
+    "einheit": "€/ha/Jahr",
+    "bezugsjahr": 2006,
+    "geltung": "Lüneburger Heide, rund 12.000 ha, Kiefer 60,9 %",
+    "quelle": "duda-2006-managementstrategien",
+    "fundstelle": "S. 119, Tab. 4.3.a",
+    "status": "belegt",
+    "anmerkung": "Simulation BWINPro, Zins 2 %, ohne Sturm, Käfer und Klimawandel; 40 Jahre nach der Verfasserin zu kurz für ein Urteil"
+  },
+  {
+    "id": "holzproduktionswert-duda-pnv",
+    "groesse": "Holzproduktionswert über 40 Jahre, Strategie PNV, Umbau zur natürlichen Waldgesellschaft",
+    "wert": 1,
+    "einheit": "€/ha/Jahr",
+    "bezugsjahr": 2006,
+    "geltung": "Lüneburger Heide, rund 12.000 ha, Kiefer 60,9 %",
+    "quelle": "duda-2006-managementstrategien",
+    "fundstelle": "S. 119, Tab. 4.3.a",
+    "status": "belegt",
+    "anmerkung": "Simulation BWINPro, Zins 2 %, ohne Sturm, Käfer und Klimawandel; 40 Jahre nach der Verfasserin zu kurz für ein Urteil"
+  },
+  {
+    "id": "holzproduktionswert-duda-ertrag",
+    "groesse": "Holzproduktionswert über 40 Jahre, Strategie ERTRAG, ertragsorientiert",
+    "wert": 59,
+    "einheit": "€/ha/Jahr",
+    "bezugsjahr": 2006,
+    "geltung": "Lüneburger Heide, rund 12.000 ha, Kiefer 60,9 %",
+    "quelle": "duda-2006-managementstrategien",
+    "fundstelle": "S. 119, Tab. 4.3.a",
+    "status": "belegt",
+    "anmerkung": "Simulation BWINPro, Zins 2 %, ohne Sturm, Käfer und Klimawandel; 40 Jahre nach der Verfasserin zu kurz für ein Urteil"
+  },
+  {
+    "id": "holzproduktionswert-duda-prozess",
+    "groesse": "Holzproduktionswert über 40 Jahre, Strategie PROZESS, eingriffsarm ohne Pflanzung",
+    "wert": 90,
+    "einheit": "€/ha/Jahr",
+    "bezugsjahr": 2006,
+    "geltung": "Lüneburger Heide, rund 12.000 ha, Kiefer 60,9 %",
+    "quelle": "duda-2006-managementstrategien",
+    "fundstelle": "S. 119, Tab. 4.3.a",
+    "status": "belegt",
+    "anmerkung": "Simulation BWINPro, Zins 2 %, ohne Sturm, Käfer und Klimawandel; 40 Jahre nach der Verfasserin zu kurz für ein Urteil"
   }
 ]

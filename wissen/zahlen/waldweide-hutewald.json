@@ -601,5 +601,41 @@
     "fundstelle": "S. 577",
     "status": "belegt",
     "anmerkung": "aus Losungszählung; Standardfehler 2,9; keine Schwelle, nur ein Flächenvergleich mit 0,8 Tieren/ha"
+  },
+  {
+    "id": "wt-ww-fichte-verbiss-weidesommer",
+    "groesse": "Anteil von Rindern verbissener Jungbäume je Weidesommer",
+    "wert": 13,
+    "einheit": "%",
+    "bezugsjahr": 2000,
+    "geltung": "Dischmatal bei Davos, sieben Weidewälder, 1.560–2.000 m, Jungbäume 0,3–2,5 m, meist Fichte",
+    "quelle": "mayer-2006-besatz-fichtenverbiss-weidewald",
+    "fundstelle": "S. 146, Tab. 2",
+    "status": "belegt",
+    "anmerkung": "je Weide 3–23 %; Leittrieb 4 %; 0,4–2,8 GV/ha, 10–114 Weidetage"
+  },
+  {
+    "id": "wt-ww-fichte-schaden-besatz-steigung",
+    "groesse": "Zunahme des Anteils verbissener oder sonst geschädigter Jungbäume je GV/ha",
+    "wert": 16.9,
+    "einheit": "Prozentpunkte je GV/ha",
+    "bezugsjahr": 2000,
+    "geltung": "Dischmatal bei Davos, sieben Weidewälder, 1.560–2.000 m, Jungbäume 0,3–2,5 m, meist Fichte",
+    "quelle": "mayer-2006-besatz-fichtenverbiss-weidewald",
+    "fundstelle": "Abb. 1",
+    "status": "belegt",
+    "anmerkung": "Gerade mit Achsenabschnitt 9,1 und R² 0,97 aus nur sieben Weiden; Zusammenhang, kein Versuch; Bezug des Besatzes auf die Weidezeit unklar"
+  },
+  {
+    "id": "wt-ww-besatz-empfehlung-subalpin",
+    "groesse": "Empfohlener Höchstbesatz mit Rindern zum Schutz junger Fichten",
+    "wert": 1,
+    "einheit": "GV/ha",
+    "bezugsjahr": 2006,
+    "geltung": "Dischmatal bei Davos, sieben Weidewälder, 1.560–2.000 m, Jungbäume 0,3–2,5 m, meist Fichte",
+    "quelle": "mayer-2006-besatz-fichtenverbiss-weidewald",
+    "fundstelle": "S. 148",
+    "status": "belegt",
+    "anmerkung": "Empfehlung der Autoren für subalpine Weidewälder; nicht auf Laubholz tieferer Lagen übertragbar"
   }
 ]

@@ -2,9 +2,9 @@
 titel: Immissionsschäden und „Waldsterben“ in den Thüringer Bezirken (1980er Jahre bis Mitte der 1990er Jahre)
 thema: ereignisse
 status: umstritten
-stand: 2026-12-21
-geltung: DDR-Bezirke Erfurt, Gera, Suhl (1987–1989); Land Thüringen (ab 1990)
-quellen: [sjb-ddr-1988-waldschaeden-1987, sjb-ddr-1990-geschaedigte-waldflaeche-1989, bt-1992-drs-12-3845-waldzustandsbericht, tmuenf-2025-waldzustandsbericht-thueringen, pefc-thueringen-2015-waldbericht]
+stand: 2026-12-26
+geltung: DDR-Bezirke Erfurt, Gera, Suhl (1981–1989); Land Thüringen (ab 1990)
+quellen: [sjb-ddr-1988-waldschaeden-1987, sjb-ddr-1990-geschaedigte-waldflaeche-1989, bt-1992-drs-12-3845-waldzustandsbericht, tmuenf-2025-waldzustandsbericht-thueringen, pefc-thueringen-2015-waldbericht, huff-2015-natur-industrie-sozialismus]
 ---
 
 # Immissionsschäden und „Waldsterben“ in Thüringen (1980er bis Mitte der 1990er Jahre)
@@ -17,9 +17,12 @@ Anders als Sturm oder Käfer war das „Waldsterben“ kein Einzelereignis, sond
 
 ## Ablauf und Datum
 
-- **Bis 1987:** In den gelesenen Quellen keine Thüringer Zahlen. Die Bundesregierung stellt 1992 fest, dass für die ostdeutschen Länder vor 1990 keine mit der Waldschadenserhebung vergleichbaren Angaben vorliegen [bt-1992-drs-12-3845-waldzustandsbericht, PDF-S. 18].
+- **1981:** Interne Schadzonenkartierung: Bezirk Erfurt 2.000 ha (1 % der Waldfläche), Gera 7.300 ha (5 %), Suhl 7.400 ha (4 %); DDR 326.400 ha (11 %) [huff-2015-natur-industrie-sozialismus, S. 280, Tab. 1; Anteil Suhl eigene Rechnung].
+- **1982–1987:** Kurz nach der Aufnahme von 1981 meldete der Bezirk Suhl vergilbte Fichten auf rund 5.000 ha. 1985 waren 25.000 ha von diesen „neuartigen“ Schäden betroffen, davon 20.000 ha am Rennsteig, 1987 schon 69.000 ha und 29 % des Thüringer Waldes [huff-2015-natur-industrie-sozialismus, S. 292–294].
+- **Geheimhaltung:** Nach 1972 durften Forstwissenschaftler keine Zahlen zu Waldschäden mehr veröffentlichen. Ein selbst geheimer Beschluss des Ministerrats vom 16.11.1982 verschloss die Umweltdaten. Erst im Oktober 1987 gab das Politbüro die Waldschadenszahlen frei [huff-2015-natur-industrie-sozialismus, S. 241–242, 301–302, 305].
+- **Vergleich mit später:** Die Bundesregierung stellt 1992 fest, dass für die ostdeutschen Länder vor 1990 keine mit der Waldschadenserhebung vergleichbaren Angaben vorliegen [bt-1992-drs-12-3845-waldzustandsbericht, PDF-S. 18].
 - **1987:** Erste veröffentlichte DDR-Zahl: 980.500 ha geschädigte Waldfläche, 37 % der Waldfläche; Fichte 42,5 %, Kiefer 40,4 %, Eiche 14,3 %, Buche 12,2 % der jeweils bestockten Fläche [sjb-ddr-1988-waldschaeden-1987, S. 209]. Das Jahrbuch 1990 nennt für dasselbe Jahr 842.000 ha und 31,7 % der Holzbodenfläche [sjb-ddr-1990-geschaedigte-waldflaeche-1989, S. 149].
-- **1988–1989:** DDR 1.178.000 ha (44,4 %) und 1.441.000 ha (54,3 %) [sjb-ddr-1990-geschaedigte-waldflaeche-1989, S. 149].
+- **1988–1989:** DDR 1.178.000 ha (44,4 %) und 1.441.000 ha (54,3 %) [sjb-ddr-1990-geschaedigte-waldflaeche-1989, S. 149]. Für Ende 1988 nennt die Ökologische Waldzustandskontrolle im Bezirk Gera 51,1 % und in Suhl 46,0 % [huff-2015-natur-industrie-sozialismus, S. 302].
 - **1990–1992:** Waldschadenserhebung in Thüringen: deutliche Schäden 1990 34 % (16×16-km-Raster, nur eingeschränkt aussagekräftig), 1991 50 %, 1992 54 % [bt-1992-drs-12-3845-waldzustandsbericht, Tab. 1c, PDF-S. 54; PDF-S. 18].
 - **Ab Mitte der 1990er Jahre:** Die SO2-Belastung sank, u. a. durch Rauchgasentschwefelung bei der Braunkohleverbrennung und andere Energieträger; die Bodenversauerung wirkt nach [tmuenf-2025-waldzustandsbericht-thueringen, PDF-S. 38]. 2014 lag der Anteil deutlich geschädigter Bäume in Thüringen bei 33 % [pefc-thueringen-2015-waldbericht, S. 35]. Ein Endpunkt des „Ereignisses“ lässt sich nicht festlegen.
 
@@ -28,6 +31,8 @@ Anders als Sturm oder Käfer war das „Waldsterben“ kein Einzelereignis, sond
 - Bis Mitte der 1990er Jahre war SO2 aus Industrie, Hausbrand und Verkehr hauptverantwortlich für die Vitalitätsverluste, besonders bei den immergrünen Nadelbäumen der Hoch- und Kammlagen [tmuenf-2025-waldzustandsbericht-thueringen, PDF-S. 37–38].
 - Die Vergilbung vieler Fichten- und Kiefernbestände der Mittelgebirgslagen zu Beginn der Erhebung wurde vor allem auf Nährstoffmangel infolge erhöhter Säureeinträge zurückgeführt [tmuenf-2025-waldzustandsbericht-thueringen, PDF-S. 10].
 - Die höchsten SO2-Konzentrationen der Thüringer Messstationen wurden in den 1990er Jahren am Großen Eisenberg gemessen; seither sanken die Werte an allen Stationen um mehr als 60 % [tmuenf-2025-waldzustandsbericht-thueringen, PDF-S. 38].
+- Schon 1983 führten Untersuchungen im Bezirk Suhl die Vergilbung auf Magnesiummangel zurück. Schwefeldioxid galt dort als weitgehend ausgeschlossen: Auf der Schmücke lag das Jahresmittel 1982 bei 30 µg/m³, in Zinnwald im Erzgebirge bei 75 µg/m³ [huff-2015-natur-industrie-sozialismus, S. 292, 295]. Das betrifft die direkte Wirkung des Gases; saure Einträge, die Magnesium auswaschen, schließt es nicht aus (eigene Einordnung).
+- Amtlich galten in der DDR Ozon und Stickoxide aus dem Westen als Ursache der Thüringer Schäden. Diese Deutung war politisch erwünscht, messen konnte die DDR beide Stoffe im Wald kaum [huff-2015-natur-industrie-sozialismus, S. 293, 295–297, 299].
 - Einzelne Emittenten (Kraftwerke, Industriestandorte in Ostthüringen oder jenseits der Grenze) nennen die gelesenen Quellen nicht.
 
 ## Schadumfang mit Bezugsgebiet
@@ -69,7 +74,7 @@ Nach den amtlichen Darstellungen vor allem Nadelbäume der Mittelgebirgslagen, b
 
 ## Folgeschäden
 
-Die Bodenversauerung aus dieser Zeit wirkt nach [tmuenf-2025-waldzustandsbericht-thueringen, PDF-S. 38]. Stickstoffeinträge überschreiten an manchen Standorten, vor allem in Nadelwäldern höherer Lagen, noch kritische Grenzen [tmuenf-2025-waldzustandsbericht-thueringen, PDF-S. 6]. Ob die Immissionsschäden Holzverluste (Schadholz, Zuwachsverlust) in messbarer Menge verursachten, belegen die gelesenen Quellen nicht.
+Die Bodenversauerung aus dieser Zeit wirkt nach [tmuenf-2025-waldzustandsbericht-thueringen, PDF-S. 38]. Stickstoffeinträge überschreiten an manchen Standorten, vor allem in Nadelwäldern höherer Lagen, noch kritische Grenzen [tmuenf-2025-waldzustandsbericht-thueringen, PDF-S. 6]. Ob die Immissionsschäden Holzverluste (Schadholz, Zuwachsverlust) in messbarer Menge verursachten, belegen die gelesenen Quellen für Thüringen nicht. Für DDR-Rauchschadgebiete nennt Huff einen Zuwachs von 6,3 Vfm/ha und Jahr ohne Schaden, 4,7 in Schadzone III und 2,7 in Schadzone I; dort gingen in zehn Jahren zudem 10 % der Bäume verloren [huff-2015-natur-industrie-sozialismus, S. 215, zitiert nach Lux 1976]. Die Vorlage behandelt die Niederlausitz, nicht den Thüringer Wald; dort wurde höchstens Schadzone II vergeben [ebd., S. 295].
 
 ## Lehren
 
@@ -78,7 +83,8 @@ Die Bodenversauerung aus dieser Zeit wirkt nach [tmuenf-2025-waldzustandsbericht
 
 ## Streitpunkte
 
-- **1987: 980.500 oder 842.000 ha?** Das Jahrbuch 1988 nennt 980.500 ha und 37 % der Waldfläche [sjb-ddr-1988-waldschaeden-1987, S. 209], das Jahrbuch 1990 für dasselbe Jahr 842.000 ha und 31,7 % der Holzbodenfläche [sjb-ddr-1990-geschaedigte-waldflaeche-1989, S. 149]. Die Bezugsfläche (Wald- statt Holzbodenfläche) erklärt nur einen Teil; vermutlich wurde die Erhebung umgestellt. Nicht geklärt.
+- **1987: 980.500 oder 842.000 ha?** Das Jahrbuch 1988 nennt 980.500 ha und 37 % der Waldfläche [sjb-ddr-1988-waldschaeden-1987, S. 209], das Jahrbuch 1990 für dasselbe Jahr 842.000 ha und 31,7 % der Holzbodenfläche [sjb-ddr-1990-geschaedigte-waldflaeche-1989, S. 149]. Die Bezugsfläche (Wald- statt Holzbodenfläche) erklärt nur einen Teil; vermutlich wurde die Erhebung umgestellt. Dazu passt, dass die neue Waldzustandskontrolle 1986 begann und erst Ende 1988 vollständig vorlag [huff-2015-natur-industrie-sozialismus, S. 301–302]; die beiden Zahlen selbst erklärt auch Huff nicht. Nicht geklärt.
+- **Sprung von 1981 auf 1988:** Der Anstieg von 4 auf 46 % im Bezirk Suhl ist kein reiner Schadverlauf. Der Bericht von 1989 führt die Zunahme vor allem auf das neue Verfahren zurück [huff-2015-natur-industrie-sozialismus, S. 302]. Huff nennt dort für 1981 irrtümlich 7,4 % (Suhl) und 7,3 % (Gera); nach seiner Tab. 1 sind das Flächen in 1.000 ha.
 - **Vergleichbarkeit:** DDR-Werte bezeichnen geschädigte Fläche (Stufen 1–4), die Waldschadenserhebung Anteile von Bäumen; laut Bundesregierung gibt es für die Zeit vor 1990 keine vergleichbaren Angaben [bt-1992-drs-12-3845-waldzustandsbericht, PDF-S. 18]. Der scheinbare Sprung von 13–19 % „mittelstark bis stark“ (1989) zu 50 % „deutlich“ (1991) ist deshalb kein Beleg für eine Verschlechterung.
 - **Ursachen:** Die amtliche Thüringer Darstellung nennt Schwefel als Hauptursache [tmuenf-2025-waldzustandsbericht-thueringen, PDF-S. 6]. Die Thüringer Baumartenwerte 1992 (Buche 63 %, +13 Punkte gegenüber 1991) zeigen, dass auch Witterung und andere Faktoren mitwirkten; der Bericht von 1992 wurde zu den Ursachen nicht ausgewertet. Die allgemeine Debatte, wie weit die Waldsterbens-Prognosen der 1980er Jahre zutrafen, wurde hier nicht aufgearbeitet (Literatur siehe Offene Fragen).
 
@@ -95,7 +101,6 @@ Saure, nährstoffarme Böden in den Fichtengebieten der Mittelgebirge sind auch 
 
 ## Offene Fragen
 
-- Thüringer Daten der DDR-Waldschadenserhebung vor 1987 (Ökologische Waldzustandskontrolle) und Karten der Rauchschadzonen wurden nicht gefunden.
-- Die Dissertation von Tobias Huff (Freiburg 2012, als Buch 2015) zur Wald- und Umweltdebatte in der DDR ist nicht frei zugänglich.
+- Karten der Schadzonen im Thüringer Wald und Bezirkswerte zwischen 1981 und 1988 fehlen; Werte für 1981 und 1988 stehen oben. Einen Weg zu den Karten könnte Schwanecke (Der Wald 40, 1990, S. 359–361) bieten, zitiert bei Huff [huff-2015-natur-industrie-sozialismus, S. 295].
 - Erste Thüringer Waldzustandsberichte (ab 1991) wurden nicht online gefunden; der Bericht 2025 enthält die Reihen ab 1991 nur als Grafik.
 - Emittenten in Thüringen und Nachbarregionen und ihr Beitrag zu den Einträgen im Thüringer Wald.

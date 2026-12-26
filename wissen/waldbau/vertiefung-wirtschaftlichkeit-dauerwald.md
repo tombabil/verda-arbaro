@@ -2,9 +2,9 @@
 titel: Wirtschaftlichkeit von Dauerwald und Plenterwald im Vergleich zum Altersklassenwald
 thema: waldbau
 status: umstritten
-stand: 2026-12-21
+stand: 2026-12-26
 geltung: Mitteleuropa (Deutschland, Schweiz)
-quellen: [hessenmoeller-2018-buchenplenterwald-thueringen, knoke-2010-dauerwald-oekonomie, lenk-kenk-2007-sorten-risiken-plenterwald, lenk-kenk-2007-wachstum-plenterwald, zingg-2011-warum-plentern, hanewinkel-2002-comparative-economic, rautio-2025-continuous-cover-boreal, brang-2014-close-to-nature-climate, moeller-1921-dauerwaldwirtschaft]
+quellen: [duda-2006-managementstrategien, hessenmoeller-2018-buchenplenterwald-thueringen, knoke-2010-dauerwald-oekonomie, lenk-kenk-2007-sorten-risiken-plenterwald, lenk-kenk-2007-wachstum-plenterwald, zingg-2011-warum-plentern, hanewinkel-2002-comparative-economic, rautio-2025-continuous-cover-boreal, brang-2014-close-to-nature-climate, moeller-1921-dauerwaldwirtschaft]
 ---
 
 # Wirtschaftlichkeit von Dauerwald und Plenterwald im Vergleich zum Altersklassenwald
@@ -52,6 +52,21 @@ Dauerwald (Wald ohne Kahlschlag, mit stets geschlossener Bestockung und Einzelba
 
 - Betriebsergebnis (Deckungsbeitrag III) je ha und Jahr: Plenterwald 424,4 € (obere Variante, 400 m³/ha) bzw. 173,3 € (untere Variante, 340 m³/ha); Normalwald 408,5 €, Normalwald mit Risikoannahmen 53,2 €. Nach 2 % Zinsansatz: 47,5 / −33,2 / 20,2 / −140 €/ha [hanewinkel-2002-comparative-economic, Tab. 2, S. 477].
 - Die beiden günstigsten Varianten unterscheiden sich um weniger als 5 %; die Ausgangshypothese höherer Reinerträge im Plenterwald lässt sich nicht halten. Holzqualität und Risiko wiegen schwerer als das Betriebssystem [ebd., S. 478].
+
+### Vier Strategien in der Lüneburger Heide (Duda 2006)
+
+Simulation über 40 Jahre auf denselben, von Kiefer geprägten und vorratsarmen Beständen, Zins 2 %, ohne Sturm und Käfer [duda-2006-managementstrategien, S. 119, Tab. 4.3.a; Summen eigene Rechnung]:
+
+| Strategie | Holzerlöse ohne Erntekosten, €/ha in 40 Jahren | Vorrat am Ende, Vfm/ha | Holzproduktionswert, €/ha und Jahr |
+|---|---|---|---|
+| Umbau zur natürlichen Waldgesellschaft (PNV) | 4.039 | 259 | 1 |
+| ertragsorientiert, altersklassenähnlich (ERTRAG) | 3.243 | 337 | 59 |
+| eingriffsarm, ohne Pflanzung (PROZESS) | 3.199 | 346 | 90 |
+| niedersächsisches Programm mit Zielstärkennutzung (LÖWE) | 2.906 | 344 | 67 |
+
+- Die Reihenfolge hängt am Maßstab. Der Holzproduktionswert rechnet Kulturkosten, Wertzuwachs und Zins ein, die reinen Erlöse nicht.
+- Ohne Pflanzkosten liegen alle vier bei 90 bis 97 €/ha und Jahr [ebd., S. 124]. Den Unterschied machen also die Kulturkosten.
+- 40 Jahre reichen nach der Verfasserin nicht für ein Urteil: Kürzere Umtriebe und Douglasie der ertragsorientierten Variante wirken erst später, und die eingriffsarme zehrt von früheren Pflanzungen [ebd., S. 125, 131–134].
 
 ### Nordeuropa: Zins als Schlüsselgröße
 

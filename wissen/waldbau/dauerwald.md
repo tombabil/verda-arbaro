@@ -4,7 +4,7 @@ thema: waldbau
 status: umstritten
 stand: 2026-12-23
 geltung: Deutschland und Schweiz; Leitbild von ThüringenForst für Thüringen
-quellen: [engel-2026-dauerwald-mythos, pignatti-2012-baerenthoren, anw-2024-grundsaetze, hessenforst-2021-waldbaufibel, arenhoevel-2017-fichte-thueringen, fva-2023-ueberfuehrung-buche-bu241, allgaier-2017-naturnaher-waldbau-klimawandel, knoke-2010-dauerwald-oekonomie, kehl-revermann-2024-tab-waldumbau, lenk-kenk-2007-sorten-risiken-plenterwald, hunziker-2015-dauerwald-ueben, zingg-2012-ueberall-plentern, moeller-1922-dauerwaldgedanke, moeller-1921-dauerwaldwirtschaft, weber-1924-dauerwaldgedanke-erwiderung, mason-2022-ccf-europa, thueringenforst-2015-dienstordnung-waldbau, forstbw-2014-richtlinie-waldentwicklungstypen]
+quellen: [engel-2026-dauerwald-mythos, pignatti-2012-baerenthoren, anw-2024-grundsaetze, hessenforst-2021-waldbaufibel, arenhoevel-2017-fichte-thueringen, fva-2023-ueberfuehrung-buche-bu241, allgaier-2017-naturnaher-waldbau-klimawandel, knoke-2010-dauerwald-oekonomie, kehl-revermann-2024-tab-waldumbau, lenk-kenk-2007-sorten-risiken-plenterwald, hunziker-2015-dauerwald-ueben, zingg-2012-ueberall-plentern, moeller-1922-dauerwaldgedanke, moeller-1921-dauerwaldwirtschaft, weber-1924-dauerwaldgedanke-erwiderung, mason-2022-ccf-europa, thueringenforst-2015-dienstordnung-waldbau, forstbw-2014-richtlinie-waldentwicklungstypen, duda-2006-managementstrategien]
 ---
 
 # Dauerwald
@@ -102,7 +102,7 @@ Dauerwald ist ein bewirtschafteter Wald, der nie kahl geschlagen wird: Geerntet 
 
 **Ökonomisch**
 - Pro: Unter zwölf deutschsprachigen Betriebsvergleichen fand Knoke keinen mit finanziellem Nachteil des Dauerwalds; Einnahmen fallen früher und gleichmäßiger an; die einzelstammweise Ernte nach Hiebsreife gleicht höhere Erntekosten aus [knoke-2010-dauerwald-oekonomie, S. 31–32]. Der TAB-Bericht hält Dauerwald langfristig eher für finanziell vorteilhaft [kehl-revermann-2024-tab-waldumbau, S. 193].
-- Contra: Duda (2006) und Berner (2016) kommen nach dem TAB-Bericht zu höheren erntekostenfreien Erlösen im Altersklassenwald, Berner vor allem wegen der Verzinsung [kehl-revermann-2024-tab-waldumbau, S. 192–193]. Verwaltungskosten des Dauerwalds sind kaum untersucht [knoke-2010-dauerwald-oekonomie, S. 32]. Ausführlich: `vertiefung-wirtschaftlichkeit-dauerwald.md`.
+- Contra: Duda (2006) und Berner (2016) kommen nach dem TAB-Bericht zu höheren erntekostenfreien Erlösen im Altersklassenwald, Berner vor allem wegen der Verzinsung [kehl-revermann-2024-tab-waldumbau, S. 192–193]. Bei Duda trägt das Original dies nur zum Teil: Beim Gesamtmaß liegt die altersklassenähnliche Variante hinter zwei naturnäheren [duda-2006-managementstrategien, S. 119]. Verwaltungskosten des Dauerwalds sind kaum untersucht [knoke-2010-dauerwald-oekonomie, S. 32]. Ausführlich: `vertiefung-wirtschaftlichkeit-dauerwald.md`.
 
 **Ökologisch**
 - Stetige Pflege ohne Kahlflächen soll das Waldinnenklima erhalten, schonende Verfahren den Boden [anw-2024-grundsaetze, B.5, B.8]; Totholz- und Habitatbaumziele sind Teil des ANW-Konzepts [anw-2024-grundsaetze, B.11].

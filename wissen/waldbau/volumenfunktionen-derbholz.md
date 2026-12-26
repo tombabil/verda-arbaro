@@ -2,9 +2,9 @@
 titel: Volumenfunktionen für Derbholz – freie Quellen, BWI-Volumen als Prüfstein, Grundlagen für eine Neueinstellung des Wachstumsmodells
 thema: waldbau
 status: belegt
-stand: 2026-12-23
+stand: 2026-12-26
 geltung: Deutschland (Volumenfunktionen), Thüringen (BWI-Vergleich)
-quellen: [riedel-2017-bwi2012-methoden, thuenen-2026-bwi-rohdaten-api, thuenen-2026-bwi-ergebnisdatenbank, nwfva-2019-treegross-modelleinstellungen, albert-2024-ertragstafeln-datensatz, albert-2024-ertragstafeln-nwfva, vonderach-2025-tapes, vonderach-2025-rbdat]
+quellen: [riedel-2017-bwi2012-methoden, thuenen-2026-bwi-rohdaten-api, thuenen-2026-bwi-ergebnisdatenbank, nwfva-2019-treegross-modelleinstellungen, albert-2024-ertragstafeln-datensatz, albert-2024-ertragstafeln-nwfva, vonderach-2025-tapes, vonderach-2025-rbdat, kublin-2013-schaftkurve-bspline]
 ---
 
 # Volumenfunktionen für Derbholz
@@ -47,6 +47,7 @@ Eigene Rechnung mit 15.754 Probebäumen ab 10 cm BHD. Abweichung der Vorratssumm
 
 - Der frühere Kern lag bei starken Kiefern zu hoch: +8,0 % bei 30–50 cm und +16,2 % ab 50 cm. Bei der Lärche, die mit der Kieferngleichung rechnete, waren es +4,8 und +13,2 %, bei der Birke ebenso +17,6 und +47,2 % (nur 12 Bäume ab 50 cm).
 - TapeS liegt mit dem oberen Durchmesser der BWI viel näher am BWI-Volumen. In einer Stichprobe von 80 Bäumen je Art sinkt die Abweichung im Mittel bei Fichte von +4,7 auf +0,3 %, bei Buche von +5,2 auf −0,2 % und bei Birke von +21,0 auf +4,4 %. Der Unterschied kommt also vor allem aus der angenommenen Stammform, nicht aus der Schaftkurve.
+- Für den einzelnen Baum streut das Volumen viel stärker als für die Summe. Bei Fichte beträgt der Fehler aus BHD und Höhe rund 21 % bei den kleinsten Bäumen, 9 % bei 1 m³ und 4 % bei 8 m³; ein Durchmesser in 7 m Höhe senkt ihn um rund 1,5 bis 3 Prozentpunkte (abgelesen) [kublin-2013-schaftkurve-bspline, S. 992, Abb. 6].
 
 ### Dieselben Funktionen gegen die Ertragstafeln
 
@@ -84,5 +85,5 @@ Für den Vorrat im Kern passen die TreeGrOSS-Funktionen am besten zu Tafel und B
 
 ## Offene Fragen
 
-- Anpassungsgüte und Zahl der Probestämme von TapeS (Kublin u. a. 2013) und der Bergel-Funktionen; die Ursprungsarbeiten sind nicht gelesen.
+- Anpassungsgüte und Zahl der Probestämme von TapeS außer bei Fichte: Der Grundlagenartikel beschreibt nur 387 Fichten und prüft an denselben Bäumen [kublin-2013-schaftkurve-bspline, S. 985]. Ob das TapeS-Modell für Fichte genau auf diesen Bäumen beruht, sagt das Paket nicht. Die Ursprungsarbeiten der Bergel-Funktionen sind nicht gelesen.
 - Mittlere Formquotienten der BWI 2022 je Art. Mit ihnen ließe sich TapeS ohne gemessenen oberen Durchmesser auf die BWI-Form bringen.

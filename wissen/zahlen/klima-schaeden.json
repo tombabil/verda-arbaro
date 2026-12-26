@@ -1030,11 +1030,11 @@
     "wert": 70,
     "einheit": "%",
     "bezugsjahr": null,
-    "geltung": "allgemein",
+    "geltung": "Bayern, Angabe der Verwaltung",
     "quelle": "lwf-2025-merkblatt-14-borkenkaefer",
     "fundstelle": "S. 2",
     "status": "belegt",
-    "anmerkung": "„über 70 %“"
+    "anmerkung": "„über 70 %“; Schweden 22–34 % (1998) und gut die Hälfte (2006), siehe hedgren-2004-reproduktion-stehend-gefaellt, S. 245, und komonen-2011-populationsentwicklung-sturm, S. 137, 139"
   },
   {
     "id": "pheromonfalle-fanganteil",
@@ -5273,12 +5273,12 @@
     "groesse": "Töchter je Mutterkäfer in stehenden, vom Käfer getöteten Fichten",
     "wert": 3.4,
     "einheit": "Töchter je Mutter",
-    "bezugsjahr": null,
-    "geltung": "Schweden",
+    "bezugsjahr": 1998,
+    "geltung": "Schweden, sechs besonnte Bestandesränder, keine Massenvermehrung",
     "quelle": "hedgren-2004-reproduktion-stehend-gefaellt",
-    "fundstelle": "Kurzfassung",
+    "fundstelle": "Tab. 1, S. 244",
     "status": "belegt",
-    "anmerkung": "Nur Kurzfassung gelesen. Töchter je Mutterkäfer, nicht befallene Bäume je Baum. In gefällten Bäumen 1,7."
+    "anmerkung": "Spanne der sechs Orte 2,8–4,3. Töchter je Mutterkäfer, nicht befallene Bäume je Baum. In gefällten Bäumen 1,7."
   },
   {
     "id": "buchdrucker-toechter-je-mutter-sumava-1150m",
@@ -5694,7 +5694,7 @@
     "bezugsjahr": 2014,
     "geltung": "Slowenien, 960 Dauerflächen",
     "quelle": "klopcic-2020-eisbruch-baumarten",
-    "fundstelle": "Zusammenfassung",
+    "fundstelle": "S. 6 (Online-Fassung)",
     "status": "belegt"
   },
   {
@@ -5705,9 +5705,9 @@
     "bezugsjahr": 2014,
     "geltung": "Slowenien",
     "quelle": "klopcic-2020-eisbruch-baumarten",
-    "fundstelle": "Zusammenfassung",
+    "fundstelle": "S. 7, Tab. 2 (Online-Fassung)",
     "status": "belegt",
-    "anmerkung": "nur Zusammenfassung gelesen"
+    "anmerkung": "über alle Eisstärken; 0 = kein Schaden, 1 = alle Bäume völlig zerstört"
   },
   {
     "id": "eisanhang-anfaelligkeit-tanne",
@@ -5717,9 +5717,9 @@
     "bezugsjahr": 2014,
     "geltung": "Slowenien",
     "quelle": "klopcic-2020-eisbruch-baumarten",
-    "fundstelle": "Zusammenfassung",
+    "fundstelle": "S. 7, Tab. 2 (Online-Fassung)",
     "status": "belegt",
-    "anmerkung": "nur Zusammenfassung gelesen"
+    "anmerkung": "über alle Eisstärken; 0 = kein Schaden, 1 = alle Bäume völlig zerstört"
   },
   {
     "id": "eisanhang-anfaelligkeit-fichte-buche-ahorn",
@@ -5732,9 +5732,9 @@
     "bezugsjahr": 2014,
     "geltung": "Slowenien",
     "quelle": "klopcic-2020-eisbruch-baumarten",
-    "fundstelle": "Zusammenfassung",
+    "fundstelle": "S. 7, Tab. 2 (Online-Fassung)",
     "status": "belegt",
-    "anmerkung": "nur Zusammenfassung gelesen"
+    "anmerkung": "über alle Eisstärken; 0 = kein Schaden, 1 = alle Bäume völlig zerstört"
   },
   {
     "id": "eisanhang-anfaelligkeit-kiefer",
@@ -5744,9 +5744,9 @@
     "bezugsjahr": 2014,
     "geltung": "Slowenien",
     "quelle": "klopcic-2020-eisbruch-baumarten",
-    "fundstelle": "Zusammenfassung",
+    "fundstelle": "S. 7, Tab. 2 (Online-Fassung)",
     "status": "belegt",
-    "anmerkung": "nur Zusammenfassung gelesen"
+    "anmerkung": "über alle Eisstärken; 0 = kein Schaden, 1 = alle Bäume völlig zerstört"
   },
   {
     "id": "waldbrand-anzahl-1976-ddr",
@@ -5809,5 +5809,291 @@
     "fundstelle": "S. 113",
     "status": "belegt",
     "anmerkung": "2007 fast 60 %; 2018–2020 58,3 %"
+  },
+  {
+    "id": "eisanhang-anfaelligkeit-ueber-20mm-tanne",
+    "groesse": "Anfälligkeitsindex gegen Eisanhang bei mehr als 20 mm Eis, Weißtanne",
+    "wert": 0.13,
+    "einheit": "Index 0–1",
+    "bezugsjahr": 2014,
+    "geltung": "Slowenien, 960 Dauerflächen",
+    "quelle": "klopcic-2020-eisbruch-baumarten",
+    "fundstelle": "S. 7, Tab. 2 (Online-Fassung)",
+    "status": "belegt",
+    "anmerkung": "0 = kein Schaden, 1 = alle Bäume völlig zerstört"
+  },
+  {
+    "id": "eisanhang-anfaelligkeit-ueber-20mm-eiche",
+    "groesse": "Anfälligkeitsindex gegen Eisanhang bei mehr als 20 mm Eis, Traubeneiche",
+    "wert": 0.33,
+    "einheit": "Index 0–1",
+    "bezugsjahr": 2014,
+    "geltung": "Slowenien, 960 Dauerflächen",
+    "quelle": "klopcic-2020-eisbruch-baumarten",
+    "fundstelle": "S. 7, Tab. 2 (Online-Fassung)",
+    "status": "belegt",
+    "anmerkung": "0 = kein Schaden, 1 = alle Bäume völlig zerstört"
+  },
+  {
+    "id": "eisanhang-anfaelligkeit-ueber-20mm-buche",
+    "groesse": "Anfälligkeitsindex gegen Eisanhang bei mehr als 20 mm Eis, Buche",
+    "wert": 0.42,
+    "einheit": "Index 0–1",
+    "bezugsjahr": 2014,
+    "geltung": "Slowenien, 960 Dauerflächen",
+    "quelle": "klopcic-2020-eisbruch-baumarten",
+    "fundstelle": "S. 7, Tab. 2 (Online-Fassung)",
+    "status": "belegt",
+    "anmerkung": "0 = kein Schaden, 1 = alle Bäume völlig zerstört"
+  },
+  {
+    "id": "eisanhang-anfaelligkeit-ueber-20mm-ahorn",
+    "groesse": "Anfälligkeitsindex gegen Eisanhang bei mehr als 20 mm Eis, Berg- und Spitzahorn",
+    "wert": 0.43,
+    "einheit": "Index 0–1",
+    "bezugsjahr": 2014,
+    "geltung": "Slowenien, 960 Dauerflächen",
+    "quelle": "klopcic-2020-eisbruch-baumarten",
+    "fundstelle": "S. 7, Tab. 2 (Online-Fassung)",
+    "status": "belegt",
+    "anmerkung": "0 = kein Schaden, 1 = alle Bäume völlig zerstört"
+  },
+  {
+    "id": "eisanhang-anfaelligkeit-ueber-20mm-fichte",
+    "groesse": "Anfälligkeitsindex gegen Eisanhang bei mehr als 20 mm Eis, Fichte",
+    "wert": 0.47,
+    "einheit": "Index 0–1",
+    "bezugsjahr": 2014,
+    "geltung": "Slowenien, 960 Dauerflächen",
+    "quelle": "klopcic-2020-eisbruch-baumarten",
+    "fundstelle": "S. 7, Tab. 2 (Online-Fassung)",
+    "status": "belegt",
+    "anmerkung": "0 = kein Schaden, 1 = alle Bäume völlig zerstört"
+  },
+  {
+    "id": "eisanhang-anfaelligkeit-ueber-20mm-kiefer",
+    "groesse": "Anfälligkeitsindex gegen Eisanhang bei mehr als 20 mm Eis, Wald- und Schwarzkiefer",
+    "wert": 0.83,
+    "einheit": "Index 0–1",
+    "bezugsjahr": 2014,
+    "geltung": "Slowenien, 960 Dauerflächen",
+    "quelle": "klopcic-2020-eisbruch-baumarten",
+    "fundstelle": "S. 7, Tab. 2 (Online-Fassung)",
+    "status": "belegt",
+    "anmerkung": "0 = kein Schaden, 1 = alle Bäume völlig zerstört"
+  },
+  {
+    "id": "eisanhang-slowenien-2014-einschlag",
+    "groesse": "Einschlag wegen Eisschäden 2014–2017",
+    "wert": 5.76,
+    "einheit": "Mio. m³",
+    "bezugsjahr": 2014,
+    "geltung": "Slowenien",
+    "quelle": "klopcic-2020-eisbruch-baumarten",
+    "fundstelle": "S. 3 (Online-Fassung)",
+    "status": "belegt",
+    "anmerkung": "kleiner als das geschätzte Schadholz (eisanhang-slowenien-2014-schadholz), viele Bäume blieben stehen"
+  },
+  {
+    "id": "buchdrucker-angriffsschwelle-grundwert",
+    "groesse": "Angriffsschwelle: erfolgreiche Einbohrungen je Baum bei Wuchskraft 0 (Vorfaktor der Trennlinie)",
+    "wert": 90,
+    "einheit": "Einbohrungen je Baum (20 cm BHD)",
+    "bezugsjahr": 1984,
+    "geltung": "Südostnorwegen, 56 beköderte oder stark befallene Fichten, Normbaum 20 cm BHD",
+    "quelle": "mulock-1986-angriffsschwelle-buchdrucker",
+    "fundstelle": "S. 129",
+    "status": "belegt",
+    "anmerkung": "Schwelle = 90 · exp(0,24 · w). Einbohrungen, nicht Käfer. Andere Durchmesser: mal BHD/20. Nach den Autoren eher zu tief. Kein Wert je m² Rinde."
+  },
+  {
+    "id": "buchdrucker-angriffsschwelle-wuchskraft",
+    "groesse": "Anstieg der Angriffsschwelle mit der Wuchskraft (Exponent der Trennlinie)",
+    "wert": 0.24,
+    "einheit": "1 je Prozentpunkt Wuchskraft",
+    "bezugsjahr": 1984,
+    "geltung": "Südostnorwegen, 56 beköderte oder stark befallene Fichten, Normbaum 20 cm BHD",
+    "quelle": "mulock-1986-angriffsschwelle-buchdrucker",
+    "fundstelle": "S. 129",
+    "status": "belegt",
+    "anmerkung": "Wuchskraft w = Grundflächenzuwachs des letzten Jahres in % der Splintfläche. Kurve in Fig. 1 nur bis rund 9 % gezeichnet."
+  },
+  {
+    "id": "buchdrucker-angriffsschwelle-w2-w5",
+    "groesse": "Angriffsschwelle bei 2 % und bei 5 % Wuchskraft",
+    "spanne": [
+      145,
+      300
+    ],
+    "einheit": "Einbohrungen je Baum (20 cm BHD)",
+    "bezugsjahr": 1984,
+    "geltung": "Südostnorwegen, 56 beköderte oder stark befallene Fichten, Normbaum 20 cm BHD",
+    "quelle": "mulock-1986-angriffsschwelle-buchdrucker",
+    "fundstelle": "S. 129, eigene Rechnung aus der Formel",
+    "status": "schaetzung",
+    "anmerkung": "Für 35 cm BHD das 1,75-Fache (Umrechnung der Autoren)."
+  },
+  {
+    "id": "buchdrucker-einbohrungen-sterbend-minimum",
+    "groesse": "Kleinste Zahl erfolgreicher Einbohrungen an einer als sterbend eingestuften Fichte",
+    "wert": 230,
+    "einheit": "Einbohrungen je Baum (20 cm BHD)",
+    "bezugsjahr": 1984,
+    "geltung": "Südostnorwegen, 56 beköderte oder stark befallene Fichten, Normbaum 20 cm BHD",
+    "quelle": "mulock-1986-angriffsschwelle-buchdrucker",
+    "fundstelle": "Fig. 1, S. 128",
+    "status": "schaetzung",
+    "anmerkung": "aus Grafik abgelesen (± 20). Sechs Bäume mit mittlerer Verblauung sind nicht enthalten."
+  },
+  {
+    "id": "buchdrucker-toechter-je-mutter-gefaellt-hedgren",
+    "groesse": "Töchter je Mutterkäfer in gefällten Fichten",
+    "wert": 1.7,
+    "spanne": [
+      0.6,
+      2.6
+    ],
+    "einheit": "Töchter je Mutter",
+    "bezugsjahr": 1998,
+    "geltung": "Schweden, sechs besonnte Bestandesränder, keine Massenvermehrung",
+    "quelle": "hedgren-2004-reproduktion-stehend-gefaellt",
+    "fundstelle": "Tab. 1, S. 244",
+    "status": "belegt",
+    "anmerkung": "Spanne der sechs Orte. Stehend am selben Ort 3,4."
+  },
+  {
+    "id": "buchdrucker-toechter-je-mutter-stehend-komonen",
+    "groesse": "Töchter je Mutterkäfer in stehenden Käferfichten, zweiter Sommer nach Sturm",
+    "wert": 1.82,
+    "einheit": "Töchter je Mutter",
+    "bezugsjahr": 2006,
+    "geltung": "Südschweden, Schutzgebiet nach Sturm Gudrun, 51 Proben",
+    "quelle": "komonen-2011-populationsentwicklung-sturm",
+    "fundstelle": "S. 136",
+    "status": "belegt",
+    "anmerkung": "Standardabweichung 1,18."
+  },
+  {
+    "id": "buchdrucker-toechter-je-mutter-sturmholz-komonen",
+    "groesse": "Töchter je Mutterkäfer in geworfenen Fichten, zweiter Sommer nach Sturm",
+    "wert": 8.0,
+    "einheit": "Töchter je Mutter",
+    "bezugsjahr": 2006,
+    "geltung": "Südschweden, Schutzgebiet nach Sturm Gudrun, 113 Proben",
+    "quelle": "komonen-2011-populationsentwicklung-sturm",
+    "fundstelle": "S. 136",
+    "status": "belegt",
+    "anmerkung": "Standardabweichung 7,5."
+  },
+  {
+    "id": "buchdrucker-muttergaenge-stehend-komonen",
+    "groesse": "Muttergänge je m² Rinde in stehenden Käferfichten",
+    "wert": 446,
+    "einheit": "Muttergänge je m²",
+    "bezugsjahr": 2006,
+    "geltung": "Südschweden, nach Sturm Gudrun, 82 Proben",
+    "quelle": "komonen-2011-populationsentwicklung-sturm",
+    "fundstelle": "S. 136",
+    "status": "belegt",
+    "anmerkung": "Standardabweichung 207. Muttergänge = Weibchen, nicht Einbohrungen."
+  },
+  {
+    "id": "buchdrucker-muttergaenge-sturmholz-komonen",
+    "groesse": "Muttergänge je m² Rinde in geworfenen Fichten, zweiter Sommer",
+    "wert": 162,
+    "einheit": "Muttergänge je m²",
+    "bezugsjahr": 2006,
+    "geltung": "Südschweden, nach Sturm Gudrun, 257 Proben",
+    "quelle": "komonen-2011-populationsentwicklung-sturm",
+    "fundstelle": "S. 136",
+    "status": "belegt",
+    "anmerkung": "Standardabweichung 126; im ersten Sommer 124."
+  },
+  {
+    "id": "buchdrucker-welle-dauer-wermelinger",
+    "groesse": "Übliche Dauer einer Buchdrucker-Welle unter gewöhnlichen Bedingungen",
+    "spanne": [
+      3,
+      6
+    ],
+    "einheit": "Jahre",
+    "bezugsjahr": 2004,
+    "geltung": "Mitteleuropa, Übersicht der Literatur 1990–2002",
+    "quelle": "wermelinger-2004-buchdrucker-review",
+    "fundstelle": "S. 77",
+    "status": "belegt",
+    "anmerkung": "ohne Einzelbeleg genannt. Eigene Auswertung der Wissensbasis: 5–9 Jahre (em-kaefer-wellen-dauer-mitteleuropa), dort bis zur Rückkehr auf das Zwei- bis Dreifache des Vorniveaus."
+  },
+  {
+    "id": "gx-ddr-schadflaeche-bez-erfurt-1981",
+    "groesse": "Durch Immissionen geschädigte Waldfläche 1981, Bezirk Erfurt",
+    "wert": 2000,
+    "einheit": "ha",
+    "bezugsjahr": 1981,
+    "geltung": "DDR-Bezirk Erfurt",
+    "quelle": "huff-2015-natur-industrie-sozialismus",
+    "fundstelle": "S. 280, Tab. 1",
+    "status": "belegt",
+    "anmerkung": "1 % von 165.000 ha; Schadzonenkartierung, mit den Werten ab 1986 nicht vergleichbar"
+  },
+  {
+    "id": "gx-ddr-schadflaeche-bez-gera-1981",
+    "groesse": "Durch Immissionen geschädigte Waldfläche 1981, Bezirk Gera",
+    "wert": 7300,
+    "einheit": "ha",
+    "bezugsjahr": 1981,
+    "geltung": "DDR-Bezirk Gera",
+    "quelle": "huff-2015-natur-industrie-sozialismus",
+    "fundstelle": "S. 280, Tab. 1",
+    "status": "belegt",
+    "anmerkung": "5 % von 147.400 ha; Schadzonenkartierung, mit den Werten ab 1986 nicht vergleichbar"
+  },
+  {
+    "id": "gx-ddr-schadflaeche-bez-suhl-1981",
+    "groesse": "Durch Immissionen geschädigte Waldfläche 1981, Bezirk Suhl",
+    "wert": 7400,
+    "einheit": "ha",
+    "bezugsjahr": 1981,
+    "geltung": "DDR-Bezirk Suhl",
+    "quelle": "huff-2015-natur-industrie-sozialismus",
+    "fundstelle": "S. 280, Tab. 1",
+    "status": "belegt",
+    "anmerkung": "4 % von 190.200 ha (eigene Division); Schadzonenkartierung, mit den Werten ab 1986 nicht vergleichbar"
+  },
+  {
+    "id": "gx-ddr-schadanteil-bez-gera-1988",
+    "groesse": "Anteil geschwächter oder geschädigter Bestände an der Waldfläche Ende 1988, Bezirk Gera",
+    "wert": 51.1,
+    "einheit": "%",
+    "bezugsjahr": 1988,
+    "geltung": "DDR-Bezirk Gera",
+    "quelle": "huff-2015-natur-industrie-sozialismus",
+    "fundstelle": "S. 302",
+    "status": "belegt",
+    "anmerkung": "Ökologische Waldzustandskontrolle, neues Verfahren seit 1986"
+  },
+  {
+    "id": "gx-ddr-schadanteil-bez-suhl-1988",
+    "groesse": "Anteil geschwächter oder geschädigter Bestände an der Waldfläche Ende 1988, Bezirk Suhl",
+    "wert": 46.0,
+    "einheit": "%",
+    "bezugsjahr": 1988,
+    "geltung": "DDR-Bezirk Suhl",
+    "quelle": "huff-2015-natur-industrie-sozialismus",
+    "fundstelle": "S. 302",
+    "status": "belegt",
+    "anmerkung": "Ökologische Waldzustandskontrolle, neues Verfahren seit 1986"
+  },
+  {
+    "id": "gx-so2-schmuecke-1982",
+    "groesse": "Schwefeldioxid im Jahresmittel, Station Schmücke",
+    "wert": 30,
+    "einheit": "µg/m³",
+    "bezugsjahr": 1982,
+    "geltung": "Thüringer Wald, Schmücke",
+    "quelle": "huff-2015-natur-industrie-sozialismus",
+    "fundstelle": "S. 295",
+    "status": "belegt",
+    "anmerkung": "45 Tage über 65 µg/m³; Zinnwald (Erzgebirge) 75 µg/m³ und 155 Tage"
   }
 ]

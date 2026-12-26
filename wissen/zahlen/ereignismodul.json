@@ -1801,7 +1801,7 @@
   "quelle": "hrosso-2020-sturmholz-besiedlung",
   "fundstelle": "Abschnitt 4.1 (164 von 225); Abschnitt 3.1, Abb. 4",
   "status": "belegt",
-  "anmerkung": "Gebrochene Fichten trocknen schneller aus und sind nach einem Jahr kaum noch bruttauglich. Volltext (CC BY) gelesen. geprüft am 20.12.2026: Erhebungszeitraum laut Quelle 2014–2016."
+  "anmerkung": "Gebrochene Fichten trocknen schneller aus und sind nach einem Jahr kaum noch bruttauglich. Volltext (CC BY) gelesen. geprüft am 20.12.2026: Erhebungszeitraum laut Quelle 2014–2016. In Südschweden 74 % in zwei Sommern (komonen-2011-populationsentwicklung-sturm)."
  },
  {
   "id": "em-buchdrucker-brutueberleben-gipfel",
@@ -2603,5 +2603,101 @@
     "fundstelle": "Abb. 4, S. 784; ab 2006 tmuenf-2025-waldzustandsbericht-thueringen, Abb. 39",
     "status": "schaetzung",
     "anmerkung": "eigene Rechnung: 1976 rund 1–2, 1982–84 3, 1991–96 6, 2003–09 7, ab 2018 8 Jahre. Kleine Wellen sind kürzer als große."
+  },
+  {
+    "id": "em-buchdrucker-jungkaefer-je-m2-sturmholz",
+    "groesse": "Neue Buchdrucker je m² besiedelter Rinde, Sturmholz",
+    "wert": 1508,
+    "einheit": "Käfer je m²",
+    "bezugsjahr": 2006,
+    "geltung": "Südschweden, nach Sturm Gudrun, 118 Proben",
+    "quelle": "komonen-2011-populationsentwicklung-sturm",
+    "fundstelle": "S. 137",
+    "status": "belegt",
+    "anmerkung": "Standardabweichung 1.179. Unterschied zu stehenden Bäumen nicht gesichert."
+  },
+  {
+    "id": "em-buchdrucker-jungkaefer-je-m2-stehend",
+    "groesse": "Neue Buchdrucker je m² besiedelter Rinde, stehende Käferfichten",
+    "wert": 1385,
+    "einheit": "Käfer je m²",
+    "bezugsjahr": 2006,
+    "geltung": "Südschweden, nach Sturm Gudrun, 51 Proben",
+    "quelle": "komonen-2011-populationsentwicklung-sturm",
+    "fundstelle": "S. 137",
+    "status": "belegt",
+    "anmerkung": "Standardabweichung 875. Außerhalb einer Massenvermehrung 2.880 stehend, 1.584 gefällt (hedgren-2004-reproduktion-stehend-gefaellt, Tab. 2)."
+  },
+  {
+    "id": "em-buchdrucker-sturmholz-besiedelt-sommer1",
+    "groesse": "Anteil geworfener Fichten, die im ersten Sommer nach dem Sturm besiedelt werden",
+    "wert": 10,
+    "einheit": "% der geworfenen Fichten",
+    "bezugsjahr": 2005,
+    "geltung": "Südschweden, Schutzgebiet mit 10.000 m³ Sturmholz",
+    "quelle": "komonen-2011-populationsentwicklung-sturm",
+    "fundstelle": "S. 136",
+    "status": "belegt",
+    "anmerkung": "Andere Lücken der Region im Mittel 5 % (dort zitiert, S. 139)."
+  },
+  {
+    "id": "em-buchdrucker-sturmholz-besiedelt-sommer2",
+    "groesse": "Anteil geworfener Fichten, die im zweiten Sommer neu besiedelt werden",
+    "wert": 64,
+    "einheit": "% der geworfenen Fichten",
+    "bezugsjahr": 2006,
+    "geltung": "Südschweden, Schutzgebiet mit 10.000 m³ Sturmholz",
+    "quelle": "komonen-2011-populationsentwicklung-sturm",
+    "fundstelle": "S. 136",
+    "status": "belegt",
+    "anmerkung": "Mit dem ersten Sommer zusammen 74 % (Kurzfassung)."
+  },
+  {
+    "id": "em-buchdrucker-tote-je-besiedelter-sturmfichte",
+    "groesse": "Stehende Fichten, die in fünf Jahren je besiedelter geworfener Fichte sterben, Holz liegen gelassen",
+    "wert": 6.3,
+    "einheit": "Bäume je Baum",
+    "bezugsjahr": "2006-2010",
+    "geltung": "Südschweden nach Sturm Gudrun, Mittel aus 34 Sturmlücken ohne die größte",
+    "quelle": "kaervemo-2014-nester-nach-sturm",
+    "fundstelle": "S. 237",
+    "status": "belegt",
+    "anmerkung": "Mit der größten Lücke 6,4. Enthält Zuflug von außen und Folgejahre; kein Vermehrungsfaktor je Jahr. Warmer, trockener Sommer 2006."
+  },
+  {
+    "id": "em-buchdrucker-tote-je-besiedelter-sturmfichte-1995",
+    "groesse": "Stehende Fichten je besiedelter geworfener Fichte nach einem Sturm, dessen Holz meist geräumt wurde",
+    "wert": 0.9,
+    "einheit": "Bäume je Baum",
+    "bezugsjahr": "1996-1999",
+    "geltung": "Südschweden nach Sturm November 1995, fünf Lücken",
+    "quelle": "kaervemo-2014-nester-nach-sturm",
+    "fundstelle": "Fig. 5, S. 238 (Daten: Schroeder und Lindelöw 2002)",
+    "status": "schaetzung",
+    "anmerkung": "aus Grafik abgelesen (± 0,1); zitierte Daten. Die Räumung ist nicht als Ursache belegt."
+  },
+  {
+    "id": "em-buchdrucker-stehendbefall-zeitgang-nach-sturm",
+    "groesse": "Anteil der Käferbäume im 1. bis 6. Sommer nach dem Sturm",
+    "spanne": [0, 51],
+    "einheit": "% der Käferbäume",
+    "bezugsjahr": "2005-2010",
+    "geltung": "Südschweden, 35 Sturmlücken nach Gudrun (Januar 2005)",
+    "quelle": "kaervemo-2014-nester-nach-sturm",
+    "fundstelle": "S. 236, eigene Rechnung",
+    "status": "belegt",
+    "anmerkung": "Reihe: 0 / 16 / 51 / 26 / 5 / 2 % (3.357, 10.873, 5.634, 1.101 und 521 Bäume ab dem 2. Sommer). Die Null im ersten Sommer steht im Text als Beginn im zweiten Sommer."
+  },
+  {
+    "id": "em-buchdrucker-neubefall-je-vorjahresbaum-schweden",
+    "groesse": "Neu befallene stehende Fichten je Käferbaum des Vorjahrs, ohne Bekämpfung",
+    "spanne": [0.2, 3.2],
+    "einheit": "Bäume je Baum und Jahr",
+    "bezugsjahr": "2007-2010",
+    "geltung": "Südschweden, 35 Sturmlücken nach Gudrun, Summe aller Lücken",
+    "quelle": "kaervemo-2014-nester-nach-sturm",
+    "fundstelle": "S. 236, eigene Rechnung aus den Jahressummen",
+    "status": "schaetzung",
+    "anmerkung": "2007 3,2 / 2008 0,52 / 2009 0,20 / 2010 0,47. 2007 überschätzt, weil Käfer aus Sturmholz beteiligt waren. Zu- und Abflug nicht getrennt; meist eine Generation im Jahr."
   }
 ]
