@@ -5972,31 +5972,6 @@
     "nachweis_quelle": "Crossref https://api.crossref.org/works/10.1016/j.foreco.2004.07.018"
   },
   {
-    "id": "hofmann-1989-aesungstypen-wiederkaeuer",
-    "abschnitt": "wild-jagd",
-    "vorrang": false,
-    "autoren": [
-      "Hofmann, R. R."
-    ],
-    "jahr": 1989,
-    "titel": "Evolutionary steps of ecophysiological adaptation and diversification of ruminants: a comparative view of their digestive system",
-    "typ": "zeitschriftenartikel",
-    "zeitschrift": "Oecologia",
-    "band": "78",
-    "heft": "4",
-    "seiten": "443–457",
-    "doi": "10.1007/BF00378733",
-    "issn": "0029-8549",
-    "url_verlag": "https://doi.org/10.1007/BF00378733",
-    "sprache": "en",
-    "hindernis": "bezahlschranke",
-    "hindernis_detail": "Springer, kein freier Volltext gefunden",
-    "wofuer": "Primärquelle der Äsungstypen (Konzentratselektierer, Mischäser, Grasfresser) für Reh und Rothirsch; Prüfung der Behauptung, beide seien ursprünglich Offenlandtiere (FC-Y21).",
-    "suchhilfe": "Hofmann 1989 Oecologia ruminants concentrate selectors intermediate feeders",
-    "nachweis": "verifiziert",
-    "nachweis_quelle": "Crossref https://api.crossref.org/works/10.1007/BF00378733"
-  },
-  {
     "id": "nlp-harz-2021-nationalparkplan",
     "abschnitt": "stoerungen",
     "vorrang": true,
@@ -7549,35 +7524,6 @@
     "nachweis_quelle": "Crossref https://api.crossref.org/works/10.2981/09-012"
   },
   {
-    "id": "grignolio-2011-hundejagd-reh-schutzgebiet",
-    "abschnitt": "wild-jagd",
-    "vorrang": true,
-    "autoren": [
-      "Grignolio, Stefano",
-      "Merli, Enrico",
-      "Bongi, Paolo",
-      "Ciuti, Simone",
-      "Apollonio, Marco"
-    ],
-    "jahr": 2011,
-    "titel": "Effects of hunting with hounds on a non-target species living on the edge of a protected area",
-    "typ": "zeitschriftenartikel",
-    "zeitschrift": "Biological Conservation",
-    "band": "144",
-    "heft": "1",
-    "seiten": "641–649",
-    "doi": "10.1016/j.biocon.2010.10.022",
-    "issn": "0006-3207",
-    "url_verlag": "https://doi.org/10.1016/j.biocon.2010.10.022",
-    "sprache": "en",
-    "hindernis": "bezahlschranke",
-    "hindernis_detail": "Elsevier; Repositorium Sassari ohne Datei; Kopie auf einer Parlamentsseite bewusst nicht genutzt",
-    "wofuer": "Wirkung der Hundejagd auf Sauen und Hasen auf Rehe (62 besenderte Tiere): Streifgebietsvergrößerung, Schutzgebiet als Refugium, Jährlinge empfindlicher",
-    "suchhilfe": "\"Effects of hunting with hounds on a non-target species\" Grignolio 2011",
-    "nachweis": "verifiziert",
-    "nachweis_quelle": "Crossref https://api.crossref.org/works/10.1016/j.biocon.2010.10.022"
-  },
-  {
     "id": "vajas-2020-jagdaufwand-wildschwein",
     "abschnitt": "wild-jagd",
     "vorrang": true,
@@ -8323,67 +8269,12 @@
     "url_verlag": "https://www.forstbuch.de/wp-content/uploads/2022/06/VWJD_2022_Leseprobe.pdf",
     "sprache": "de",
     "hindernis": "nur-gedruckt",
-    "hindernis_detail": "Es fehlt: der Ergebnisteil S. 21–26 (Konfidenzintervall, Erfolgsquote der Genotypisierung, Kosten) (Steckbrief ebert-klamm-2022-kotgenotypisierung-hainich beruht nur auf der Leseprobe S. 19–20). Tagungsband nur gedruckt.",
+    "hindernis_detail": "Es fehlt der Beitragsteil S. 21–26 (Vertrauensbereich, Erfolgsquote der Genotypisierung, Kosten, etwaiger Vergleich mit der Strecke). Frei verfügbar ist nur die Verlags-Leseprobe; sie endet mit S. 20. Nötig ist der gedruckte Band oder ein Sonderdruck. (Stand 26.12.2026)",
     "wofuer": "Ergebnisteil (S. 21–26) der einzigen gefundenen genetischen Rot-/Damwild-Bestandsschätzung in Thüringen: Konfidenzintervall, Genotypisierungserfolg, Vergleich mit Strecke. Der Anfang (S. 19–20) ist über die Verlags-Leseprobe gelesen und im Steckbrief ebert-klamm-2022-kotgenotypisierung-hainich ausgewertet.",
     "suchhilfe": "Ebert Klamm Kotgenotypisierung Nationalpark Hainich VWJD 2022",
     "nachweis": "verifiziert",
     "nachweis_quelle": "Inhaltsverzeichnis der Verlags-Leseprobe https://www.forstbuch.de/wp-content/uploads/2022/06/VWJD_2022_Leseprobe.pdf",
     "anmerkung": "Titel, Autoren, Seiten und ISBN nach Inhaltsverzeichnis und Beitragsbeginn der Leseprobe."
-  },
-  {
-    "id": "garel-2010-scheinwerfer-indizes-rotwild",
-    "abschnitt": "wild-jagd",
-    "vorrang": true,
-    "autoren": [
-      "Garel, Mathieu",
-      "Bonenfant, Christophe",
-      "Hamann, Jean-Luc",
-      "Klein, François",
-      "Gaillard, Jean-Michel"
-    ],
-    "jahr": 2010,
-    "titel": "Are abundance indices derived from spotlight counts reliable to monitor red deer Cervus elaphus populations?",
-    "typ": "zeitschriftenartikel",
-    "zeitschrift": "Wildlife Biology",
-    "band": "16",
-    "heft": "1",
-    "seiten": "77–84",
-    "issn": "1903-220X",
-    "doi": "10.2981/09-022",
-    "openalex": "W2128001438",
-    "sprache": "en",
-    "hindernis": "frei-von-hand",
-    "hindernis_detail": "Laut OpenAlex frei (Wiley pdfdirect, HAL hal-00428308, hal-00539468, hal-02303683); am 21.12.2026 lieferten Wiley eine Cloudflare-Prüfung und HAL eine Bot-Sperre (Anubis). Nicht umgangen; im Browser von Hand abrufbar.",
-    "wofuer": "Prüft, ob Scheinwerferindizes Rotwild-Bestandsänderungen (gegen bekannte Bestände/Fang-Wiederfang) korrekt anzeigen; Beleg für Fehlerspanne und Trendtauglichkeit der Scheinwerfertaxation im Spiel.",
-    "suchhilfe": "\"Are abundance indices derived from spotlight counts reliable to monitor red deer\" Garel 2010 Wildlife Biology",
-    "nachweis": "verifiziert",
-    "nachweis_quelle": "Crossref https://api.crossref.org/works/10.2981/09-022; OpenAlex https://api.openalex.org/works/doi:10.2981/09-022"
-  },
-  {
-    "id": "focardi-2001-waermebild-scheinwerfer",
-    "abschnitt": "wild-jagd",
-    "vorrang": true,
-    "autoren": [
-      "Focardi, S.",
-      "De Marinis, A. M.",
-      "Rizzotto, M.",
-      "Pucci, A."
-    ],
-    "jahr": 2001,
-    "titel": "Comparative evaluation of thermal infrared imaging and spotlighting to survey wildlife",
-    "typ": "zeitschriftenartikel",
-    "zeitschrift": "Wildlife Society Bulletin",
-    "band": "29",
-    "heft": "1",
-    "seiten": "133–139",
-    "sprache": "en",
-    "hindernis": "bezahlschranke",
-    "hindernis_detail": "Wildlife Society Bulletin 2001, nicht frei gefunden (JSTOR); keine DOI über Crossref-Suche ermittelt.",
-    "wofuer": "Direkter Vergleich Wärmebild gegen Scheinwerfer bei Damwild/Huftieren (Entdeckungsraten, Distanzschätzung); Grundlage für das Verhältnis der Erfassbarkeit beider Bodenverfahren im Spiel.",
-    "suchhilfe": "\"Comparative evaluation of thermal infrared imaging and spotlighting to survey wildlife\" Focardi 2001",
-    "nachweis": "teilweise",
-    "nachweis_quelle": "Literaturverzeichnis von Franke et al. 2012, Animal Biodiversity and Conservation 35.2, S. 293 (https://doi.org/10.32800/abc.2012.35.0285); Vornamen-Initialen von De Marinis nicht geprüft",
-    "anmerkung": "Nur sekundär belegt; Crossref-Suche am 21.12.2026 ohne Treffer."
   },
   {
     "id": "santilli-2025-waermebild-scheinwerfer-feldhase",
@@ -9235,32 +9126,6 @@
     "url_frei": "https://parldok.thueringer-landtag.de/ParlDok/dokument/53420/gesetz_und_verordnungsblatt_nr_8_2014.pdf"
   },
   {
-    "id": "geisser-2004-schwarzwildschaeden-schweiz",
-    "abschnitt": "wild-jagd",
-    "vorrang": true,
-    "autoren": [
-      "Geisser, Hannes",
-      "Reyer, Heinz-Ulrich"
-    ],
-    "jahr": 2004,
-    "titel": "Efficacy of hunting, feeding, and fencing to reduce crop damage by wild boars",
-    "typ": "zeitschriftenartikel",
-    "zeitschrift": "Journal of Wildlife Management",
-    "band": "68",
-    "heft": "4",
-    "seiten": "939–946",
-    "doi": "10.2193/0022-541X(2004)068[0939:EOHFAF]2.0.CO;2",
-    "openalex": "W2175316078",
-    "sprache": "en",
-    "hindernis": "bezahlschranke",
-    "hindernis_detail": "OpenAlex oa_status closed; kein freier Volltext gefunden",
-    "wofuer": "Einzige Feldstudie (44 Reviere Thurgau, 1994–96), die Ablenk-/Kirrfütterung, Zäune und Abschuss gegen Feldschäden vergleicht; Effektgrößen für Ablenkfütterung im Wildschadensmodul.",
-    "suchhilfe": "\"Efficacy of hunting, feeding, and fencing to reduce crop damage by wild boars\" Geisser Reyer 2004",
-    "nachweis": "verifiziert",
-    "nachweis_quelle": "https://api.openalex.org/works/W2175316078",
-    "anmerkung": "Abstract gelesen: nur Abschuss senkte Schäden. Zaun-Ergebnis (+27 % Gesamtschaden) sekundär über EFSA 2018 Tab. A.4."
-  },
-  {
     "id": "cellina-2008-zufuetterung-luxemburg",
     "abschnitt": "wild-jagd",
     "vorrang": true,
@@ -9325,33 +9190,6 @@
     "suchhilfe": "Oja 2017 \"Consequences of supplementary feeding of wild boar\" Tartu",
     "nachweis": "teilweise",
     "nachweis_quelle": "OpenAlex-Suche (Landing page http://hdl.handle.net/10062/57026)"
-  },
-  {
-    "id": "jezek-2016-mageninhalt-zufuetterung-tschechien",
-    "abschnitt": "wild-jagd",
-    "vorrang": false,
-    "autoren": [
-      "Ježek, Miloš",
-      "Holá, Michaela",
-      "Kušta, Tomáš",
-      "Červený, Jaroslav"
-    ],
-    "jahr": 2016,
-    "titel": "Creeping into a wild boar stomach to find traces of supplementary feeding",
-    "typ": "zeitschriftenartikel",
-    "zeitschrift": "Wildlife Research",
-    "band": "43",
-    "heft": "7",
-    "seiten": "590–598",
-    "doi": "10.1071/WR16065",
-    "openalex": "W2552667547",
-    "sprache": "en",
-    "hindernis": "bezahlschranke",
-    "hindernis_detail": "OpenAlex closed; Abstract gelesen",
-    "wofuer": "Anteil von Futter aus Kirrung/Fütterung in 345 Mägen (Tschechien, nach Jahreszeit, Alter, Geschlecht).",
-    "suchhilfe": "\"Creeping into a wild boar stomach\" Ježek 2016",
-    "nachweis": "verifiziert",
-    "nachweis_quelle": "https://api.openalex.org/works/W2552667547"
   },
   {
     "id": "servanty-2009-mast-fortpflanzung",
@@ -9479,33 +9317,6 @@
     "nachweis_quelle": "Crossref https://api.crossref.org/works/10.1016/j.foreco.2010.02.002"
   },
   {
-    "id": "gundersen-2004-elchfuetterung-waldschaeden",
-    "abschnitt": "wild-jagd",
-    "vorrang": true,
-    "autoren": [
-      "Gundersen, Hege",
-      "Andreassen, Harry P.",
-      "Storaas, Torstein"
-    ],
-    "jahr": 2004,
-    "titel": "Supplemental feeding of migratory moose Alces alces: forest damage at two spatial scales",
-    "typ": "zeitschriftenartikel",
-    "zeitschrift": "Wildlife Biology",
-    "band": "10",
-    "heft": "3",
-    "seiten": "213–223",
-    "doi": "10.2981/wlb.2004.027",
-    "issn": "1903-220X",
-    "url_verlag": "https://doi.org/10.2981/wlb.2004.027",
-    "sprache": "en",
-    "hindernis": "frei-von-hand",
-    "hindernis_detail": "bei BioOne als Open Access ausgewiesen; automatischer Abruf durch Bot-Schutz (Incapsula) gesperrt, nicht umgangen",
-    "wofuer": "Waldschäden um Elchfütterungen in zwei Maßstäben (Nahbereich unter 200 m, 1–2 km, 3–7 km); Entfernungsparameter für Fütterungswirkung in der Simulation.",
-    "suchhilfe": "\"Supplemental feeding of migratory moose\" Gundersen 2004 Wildlife Biology",
-    "nachweis": "verifiziert",
-    "nachweis_quelle": "Crossref https://api.crossref.org/works/10.2981/wlb.2004.027"
-  },
-  {
     "id": "nadjafzadeh-2013-seeadler-nahrung-blei",
     "abschnitt": "wild-jagd",
     "vorrang": true,
@@ -9619,36 +9430,6 @@
     "suchhilfe": "\"scavenging at wolf- and hunter-killed carcasses\" Wilmers 2003",
     "nachweis": "verifiziert",
     "nachweis_quelle": "Crossref https://api.crossref.org/works/10.1046/j.1461-0248.2003.00522.x"
-  },
-  {
-    "id": "isomursu-2018-seeadler-blei-todesursachen",
-    "abschnitt": "wild-jagd",
-    "vorrang": false,
-    "autoren": [
-      "Isomursu, Marja",
-      "Koivusaari, Juhani",
-      "Stjernberg, Torsten",
-      "Hirvelä-Koski, Varpu",
-      "Venäläinen, Eija-Riitta"
-    ],
-    "jahr": 2018,
-    "titel": "Lead poisoning and other human-related factors cause significant mortality in white-tailed eagles",
-    "typ": "zeitschriftenartikel",
-    "zeitschrift": "Ambio",
-    "band": "47",
-    "heft": "8",
-    "seiten": "858–868",
-    "doi": "10.1007/s13280-018-1052-9",
-    "issn": "0044-7447",
-    "url_verlag": "https://doi.org/10.1007/s13280-018-1052-9",
-    "url_frei": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6230332/",
-    "sprache": "en",
-    "hindernis": "frei-von-hand",
-    "hindernis_detail": "frei in PMC; automatischer Abruf durch reCAPTCHA gesperrt, Europe-PMC-Volltext nicht verfügbar; nicht umgangen",
-    "wofuer": "Neuere Vergleichszahl (Finnland) zum Anteil der Bleivergiftung an den Todesursachen des Seeadlers; Abgleich mit 23 % aus krone-2009.",
-    "suchhilfe": "\"Lead poisoning and other human-related factors cause significant mortality in white-tailed eagles\"",
-    "nachweis": "verifiziert",
-    "nachweis_quelle": "Crossref https://api.crossref.org/works/10.1007/s13280-018-1052-9"
   },
   {
     "id": "widen-2022-schaele-naehrstoffbalance-fruehjahr",
@@ -9905,35 +9686,6 @@
     "anmerkung": "Gebiet in Schweden, nicht Mitteleuropa."
   },
   {
-    "id": "hofmeester-2017-wirksame-erfassungsdistanz",
-    "abschnitt": "wild-jagd",
-    "vorrang": false,
-    "autoren": [
-      "Hofmeester, Tim R.",
-      "Rowcliffe, J. Marcus",
-      "Jansen, Patrick A."
-    ],
-    "jahr": 2017,
-    "titel": "A simple method for estimating the effective detection distance of camera traps",
-    "typ": "zeitschriftenartikel",
-    "zeitschrift": "Remote Sensing in Ecology and Conservation",
-    "band": "3",
-    "heft": "2",
-    "seiten": "81–89",
-    "doi": "10.1002/rse2.25",
-    "issn": "2056-3485",
-    "url_verlag": "https://doi.org/10.1002/rse2.25",
-    "url_frei": "https://zslpublications.onlinelibrary.wiley.com/doi/pdfdirect/10.1002/rse2.25",
-    "sprache": "en",
-    "hindernis": "frei-von-hand",
-    "hindernis_detail": "Verlagsseite (Wiley) und Repositorien mit Cloudflare-Prüfung („Just a moment“); nicht umgangen; Fassung bei WUR ebenfalls hinter Cloudflare",
-    "wofuer": "Wirksame Erfassungsdistanz je Art in Abhängigkeit von Körpergröße und Lebensraum (Zahlenwerte für Auslöseweite), für die Spielregel Kameraradius je Wildart.",
-    "suchhilfe": "\"A simple method for estimating the effective detection distance of camera traps\" Hofmeester",
-    "nachweis": "verifiziert",
-    "nachweis_quelle": "Crossref https://api.crossref.org/works/10.1002/rse2.25",
-    "anmerkung": "Crossref nennt als Erscheinungsdatum 2016 (online), Band 3 von 2017."
-  },
-  {
     "id": "rowcliffe-2014-aktivitaet-kamerafallen",
     "abschnitt": "wild-jagd",
     "vorrang": false,
@@ -9962,72 +9714,6 @@
     "suchhilfe": "\"Quantifying levels of animal activity using camera trap data\" Rowcliffe",
     "nachweis": "verifiziert",
     "nachweis_quelle": "Crossref https://api.crossref.org/works/10.1111/2041-210X.12278"
-  },
-  {
-    "id": "henrich-2020-blitztyp-rotwild-reh",
-    "abschnitt": "wild-jagd",
-    "vorrang": true,
-    "autoren": [
-      "Henrich, Maik",
-      "Niederlechner, Sandra",
-      "Kröschel, Max",
-      "Thoma, Stefanie",
-      "Dormann, Carsten F.",
-      "Hartig, Florian",
-      "Heurich, Marco"
-    ],
-    "jahr": 2020,
-    "titel": "The influence of camera trap flash type on the behavioural reactions and trapping rates of red deer and roe deer",
-    "typ": "zeitschriftenartikel",
-    "zeitschrift": "Remote Sensing in Ecology and Conservation",
-    "band": "6",
-    "heft": "3",
-    "seiten": "399–410",
-    "doi": "10.1002/rse2.150",
-    "issn": "2056-3485",
-    "url_verlag": "https://doi.org/10.1002/rse2.150",
-    "url_frei": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/rse2.150",
-    "sprache": "en",
-    "hindernis": "frei-von-hand",
-    "hindernis_detail": "Verlagsseite (Wiley) und Repositorien mit Cloudflare-Prüfung („Just a moment“); nicht umgangen",
-    "wofuer": "Ob Infrarot- oder Weißlicht-Blitz Rotwild und Reh vergrämt und die Fangraten verändert (Bayerischer Wald); Beleg für Kamera-Scheu als Verzerrung. Zusätzlich: Einzige gefundene Messung, wie Rothirsch und Reh auf Weißlicht-, Infrarot- und No-Glow-Blitz reagieren und ob sich die Erfassungsrate ändert; Grundlage für die Spielregel zur Störung durch Wildkameras.",
-    "suchhilfe": "\"The influence of camera trap flash type on the behavioural reactions and trapping rates of red deer and roe deer\"",
-    "nachweis": "verifiziert",
-    "nachweis_quelle": "Crossref https://api.crossref.org/works/10.1002/rse2.150"
-  },
-  {
-    "id": "enetwild-2018-leitfaden-wildschweindichte",
-    "abschnitt": "wild-jagd",
-    "vorrang": true,
-    "koerperschaft": "ENETWILD consortium",
-    "autoren": [
-      "Keuling, Oliver",
-      "Sange, Marie",
-      "Acevedo, Pelayo",
-      "Podgorski, Tomasz",
-      "Smith, Graham",
-      "Scandura, Massimo",
-      "Apollonio, Marco",
-      "Ferroglio, Ezio",
-      "Vicente, Joaquín"
-    ],
-    "jahr": 2018,
-    "titel": "Guidance on estimation of wild boar population abundance and density: methods, challenges, possibilities",
-    "typ": "bericht",
-    "zeitschrift": "EFSA Supporting Publications",
-    "band": "15",
-    "heft": "7",
-    "seiten": "EN-1449",
-    "doi": "10.2903/sp.efsa.2018.EN-1449",
-    "issn": "2397-8325",
-    "url_verlag": "https://doi.org/10.2903/sp.efsa.2018.EN-1449",
-    "sprache": "en",
-    "hindernis": "frei-von-hand",
-    "hindernis_detail": "EFSA-Seiten und Wiley (EFSA Supporting Publications) hinter Cloudflare; Zweitfassungen bei IRIS Torino ebenfalls Cloudflare",
-    "wofuer": "Europäischer Methodenleitfaden zur Wildschweindichte (Kamerafallen, Drückjagdzählung, Genetik, Strecke) mit Bewertung von Aufwand und Genauigkeit; Referenz für die Standards.",
-    "suchhilfe": "\"Guidance on estimation of wild boar population abundance and density\" ENETWILD 2018",
-    "nachweis": "verifiziert",
-    "nachweis_quelle": "Crossref https://api.crossref.org/works/10.2903/sp.efsa.2018.en-1449"
   },
   {
     "id": "enetwild-2023-huftierdichten-37-gebiete",
@@ -10165,32 +9851,6 @@
     "nachweis": "teilweise",
     "nachweis_quelle": "Open Library https://openlibrary.org/works/OL26744145W",
     "anmerkung": "Verlagsort und Zuordnung der ISBN zur Ausgabe (gebunden/broschiert) nicht geprüft."
-  },
-  {
-    "id": "jacobs-2018-kamerafallen-leistung-hoehe",
-    "abschnitt": "wild-jagd",
-    "vorrang": false,
-    "autoren": [
-      "Jacobs, Caitlin E.",
-      "Ausband, David E."
-    ],
-    "jahr": 2018,
-    "titel": "An evaluation of camera trap performance – What are we missing and does deployment height matter?",
-    "typ": "zeitschriftenartikel",
-    "zeitschrift": "Remote Sensing in Ecology and Conservation",
-    "band": "4",
-    "heft": "4",
-    "seiten": "352–360",
-    "doi": "10.1002/rse2.81",
-    "issn": "2056-3485",
-    "url_verlag": "https://doi.org/10.1002/rse2.81",
-    "sprache": "en",
-    "hindernis": "frei-von-hand",
-    "hindernis_detail": "Open Access (CC BY-NC-ND 4.0), Verlagsseite beim automatischen Abruf hinter einer Browserprüfung",
-    "wofuer": "Anteil der vorbeiziehenden Tiere, die eine Kamera tatsächlich auslösen, und Einfluss der Montagehöhe; für eine Fehlerquote 'Tier da, aber kein Bild'.",
-    "suchhilfe": "\"An evaluation of camera trap performance\" Jacobs Ausband 2018",
-    "nachweis": "verifiziert",
-    "nachweis_quelle": "Crossref https://api.crossref.org/works/10.1002/rse2.81"
   },
   {
     "id": "gadot-2024-speciesnet-crop-classification",
@@ -12673,30 +12333,6 @@
     "nachweis_quelle": "Crossref-Metadaten, https://api.crossref.org/works/10.1111/j.1365-2664.2004.00875.x"
   },
   {
-    "id": "heydon-reynolds-2000-fuchsdemografie-bejagung",
-    "abschnitt": "wild-jagd",
-    "vorrang": false,
-    "autoren": [
-      "Heydon, Matthew J.",
-      "Reynolds, Jonathan C."
-    ],
-    "jahr": 2000,
-    "titel": "Demography of rural foxes (Vulpes vulpes) in relation to cull intensity in three contrasting regions of Britain",
-    "typ": "zeitschriftenartikel",
-    "zeitschrift": "Journal of Zoology",
-    "band": "251",
-    "heft": "2",
-    "seiten": "265–276",
-    "issn": "0952-8369",
-    "doi": "10.1111/j.1469-7998.2000.tb00609.x",
-    "sprache": "en",
-    "hindernis": "bezahlschranke",
-    "wofuer": "Wurfgröße, Anteil fortpflanzender Fähen, Altersaufbau und Sterblichkeit von Landfüchsen bei unterschiedlicher Bejagungsintensität – Parameter für Fortpflanzung und Überleben in der Bestandsgleichung Fuchs.",
-    "suchhilfe": "\"Demography of rural foxes\" Heydon Reynolds 2000 Journal of Zoology cull intensity",
-    "nachweis": "verifiziert",
-    "nachweis_quelle": "Crossref-Suche https://api.crossref.org/works?query.bibliographic=Heydon+Reynolds+demography+rural+foxes"
-  },
-  {
     "id": "devenish-nelson-2013-fuchsdemografie-uebersicht",
     "abschnitt": "wildarten",
     "vorrang": true,
@@ -13753,33 +13389,6 @@
     "nachweis_quelle": "Crossref https://api.crossref.org/works/10.1002/wlb3.01660"
   },
   {
-    "id": "fukasawa-2020-strecke-als-abundanzmass",
-    "abschnitt": "wild-jagd",
-    "vorrang": false,
-    "autoren": [
-      "Fukasawa, Keita",
-      "Osada, Yutaka",
-      "Iijima, Hayato"
-    ],
-    "jahr": 2020,
-    "titel": "Is harvest size a valid indirect measure of abundance for evaluating the population size of game animals using harvest-based estimation?",
-    "typ": "zeitschriftenartikel",
-    "zeitschrift": "Wildlife Biology",
-    "band": "2020",
-    "heft": "4",
-    "seiten": "1-7",
-    "doi": "10.2981/wlb.00708",
-    "issn": "1903-220X",
-    "url_verlag": "https://doi.org/10.2981/wlb.00708",
-    "sprache": "en",
-    "hindernis": "frei-von-hand",
-    "hindernis_detail": "CC BY 4.0, BioOne-Seite verlangt eine Browserprüfung",
-    "wofuer": "Prüfung, ob Strecke bzw. Strecke je Aufwand proportional zur Abundanz ist (Sikahirsch/Wildschwein, Japan); Form der Fangbarkeitsfunktion für das Jagdmodell",
-    "suchhilfe": "\"Is harvest size a valid indirect measure of abundance\" Fukasawa 2020",
-    "nachweis": "verifiziert",
-    "nachweis_quelle": "Crossref https://api.crossref.org/works/10.2981/wlb.00708"
-  },
-  {
     "id": "brodowski-beutling-1998-exogene-faktoren-wildbretqualitaet",
     "abschnitt": "wild-jagd",
     "vorrang": true,
@@ -13995,30 +13604,6 @@
     "suchhilfe": "\"Deriving birth timing of roe deer fawns from body measurements\"",
     "nachweis": "verifiziert",
     "nachweis_quelle": "Crossref https://api.crossref.org/works/10.1002/wlb3.01268"
-  },
-  {
-    "id": "jarnemo-2002-rehkitze-mahd-mortalitaet",
-    "abschnitt": "wild-jagd",
-    "vorrang": true,
-    "autoren": [
-      "Jarnemo, Anders"
-    ],
-    "jahr": 2002,
-    "titel": "Roe deer Capreolus capreolus fawns and mowing - mortality rates and countermeasures",
-    "typ": "zeitschriftenartikel",
-    "zeitschrift": "Wildlife Biology",
-    "band": "8",
-    "heft": "3",
-    "seiten": "211–218",
-    "doi": "10.2981/wlb.2002.035",
-    "url_verlag": "https://doi.org/10.2981/wlb.2002.035",
-    "sprache": "en",
-    "hindernis": "frei-von-hand",
-    "hindernis_detail": "Zeitschrift frei zugänglich; Verlagsseite beim automatischen Abruf durch Zugangsprüfung gesperrt, nicht umgangen",
-    "wofuer": "Primärbeleg für den Anteil vermähter Kitze (25–44 % des Jahreszuwachses, bisher nur sekundär über lfl-2020-wildtierrettung-maehtod) und die Wirkung von Plastiksack-Scheuchen.",
-    "suchhilfe": "Jarnemo 2002 \"fawns and mowing\" Wildlife Biology 8 211",
-    "nachweis": "verifiziert",
-    "nachweis_quelle": "Crossref https://api.crossref.org/works/10.2981/wlb.2002.035"
   },
   {
     "id": "elsasser-weller-2013-erholungsleistung",
@@ -14440,34 +14025,6 @@
     "url_verlag": "https://doi.org/10.25225/fozo.v62.i1.a10.2013"
   },
   {
-    "id": "hothorn-2015-wildunfall-tageszeit-reh",
-    "abschnitt": "wild-jagd",
-    "vorrang": false,
-    "autoren": [
-      "Hothorn, Torsten",
-      "Müller, Jörg",
-      "Held, Leonhard",
-      "Möst, Lisa",
-      "Mysterud, Atle"
-    ],
-    "jahr": 2015,
-    "titel": "Temporal patterns of deer–vehicle collisions consistent with deer activity pattern and density increase but not general accident risk",
-    "typ": "zeitschriftenartikel",
-    "zeitschrift": "Accident Analysis & Prevention",
-    "band": "81",
-    "seiten": "143-152",
-    "issn": "0001-4575",
-    "doi": "10.1016/j.aap.2015.04.037",
-    "sprache": "en",
-    "hindernis": "bezahlschranke",
-    "wofuer": "Rehwildunfälle in Bayern nach Uhrzeit, Wochentag und Jahreszeit im Vergleich zur Aktivität – für die stündliche Unfallwahrscheinlichkeit bei Straßenquerung.",
-    "suchhilfe": "\"Temporal patterns of deer-vehicle collisions consistent with deer activity pattern\" Hothorn 2015",
-    "nachweis": "verifiziert",
-    "nachweis_quelle": "Crossref https://api.crossref.org/works/10.1016/j.aap.2015.04.037",
-    "url_verlag": "https://doi.org/10.1016/j.aap.2015.04.037",
-    "anmerkung": "Ergänzend: Steiner, Leisch, Hackländer 2014, Accident Analysis & Prevention 66:168–181, doi 10.1016/j.aap.2014.01.020 (Übersicht zu Monat, Tageszeit, Mond)."
-  },
-  {
     "id": "bastianelli-2024-strassen-risiko-huftiere",
     "abschnitt": "wild-jagd",
     "vorrang": true,
@@ -14559,34 +14116,6 @@
     "suchhilfe": "\"Group Size Dynamics of Red Deer in Białowieża Primeval Forest\" Journal of Wildlife Management 2006",
     "nachweis": "verifiziert",
     "nachweis_quelle": "Crossref https://api.crossref.org/works/10.2193/0022-541x(2006)70[1054:gsdord]2.0.co;2 (Titel, Autoren, Band, Heft, Seiten)"
-  },
-  {
-    "id": "jayakody-2008-rotwild-wachsamkeit-stoerung",
-    "abschnitt": "wild-jagd",
-    "vorrang": false,
-    "autoren": [
-      "Jayakody, Sevvandi",
-      "Sibbald, Angela M.",
-      "Gordon, Iain J.",
-      "Lambin, Xavier"
-    ],
-    "jahr": 2008,
-    "titel": "Red deer Cervus elephus vigilance behaviour differs with habitat and type of human disturbance",
-    "typ": "zeitschriftenartikel",
-    "zeitschrift": "Wildlife Biology",
-    "band": "14",
-    "heft": "1",
-    "seiten": "81–91",
-    "doi": "10.2981/0909-6396(2008)14[81:RDCEVB]2.0.CO;2",
-    "url_verlag": "https://doi.org/10.2981/0909-6396(2008)14[81:RDCEVB]2.0.CO;2",
-    "sprache": "en",
-    "hindernis": "frei-von-hand",
-    "hindernis_detail": "Wildlife Biology ist seit Langem frei zugänglich; die Plattform BioOne verweigert aber den automatischen Abruf (Bot-Schutz). Lizenz in Crossref nicht angegeben.",
-    "wofuer": "Wachsamkeit und Reaktion von Rotwild auf Wanderer, Fahrzeuge und andere Störquellen nach Habitattyp (Schottland). Ergänzt meisingset-2022 und sibbald-2011 um Werte für unterschiedliche Störungsarten, besonders Fahrzeuge.",
-    "suchhilfe": "\"Red deer Cervus elephus vigilance behaviour differs with habitat and type of human disturbance\" Jayakody 2008",
-    "nachweis": "verifiziert",
-    "nachweis_quelle": "Crossref-Suche https://api.crossref.org/works/10.2981/0909-6396(2008)14[81:rdcevb]2.0.co;2 (Titel, Autoren, Band, Heft, Seiten)",
-    "anmerkung": "Schreibfehler „elephus“ steht so im Originaltitel."
   },
   {
     "id": "cerne-2015-rotwild-rudelgroesse-slowenien",
@@ -15374,31 +14903,6 @@
     "nachweis": "verifiziert",
     "nachweis_quelle": "Crossref https://api.crossref.org/works/10.2307/2402005",
     "anmerkung": "Startseite 61; Endseite uneinheitlich angegeben (OpenAlex 65), nicht geprüft."
-  },
-  {
-    "id": "inglis-isaacson-1984-ringeltaube-lockbilder",
-    "abschnitt": "wild-jagd",
-    "vorrang": false,
-    "autoren": [
-      "Inglis, I. R.",
-      "Isaacson, A. J."
-    ],
-    "jahr": 1984,
-    "titel": "The Responses of Woodpigeons (Columba Palumbus) To Pigeon Decoys in Various Postures: a Quest for a Super-Normal Alarm Stimulus",
-    "typ": "zeitschriftenartikel",
-    "zeitschrift": "Behaviour",
-    "band": "90",
-    "heft": "4",
-    "seiten": "224–240",
-    "doi": "10.1163/156853984X00155",
-    "issn": "0005-7959",
-    "sprache": "en",
-    "hindernis": "bezahlschranke",
-    "hindernis_detail": "Brill",
-    "wofuer": "Wirkung von Haltung und Anordnung der Lockbilder auf anfliegende Ringeltauben (Lock- gegen Warnwirkung).",
-    "suchhilfe": "\"responses of woodpigeons\" \"pigeon decoys in various postures\" Inglis Isaacson 1984",
-    "nachweis": "verifiziert",
-    "nachweis_quelle": "Crossref https://api.crossref.org/works/10.1163/156853984x00155"
   },
   {
     "id": "naef-daenzer-1984-rabenkraehe-maisfelder",
@@ -16841,31 +16345,6 @@
     "issn": "1612-4642"
   },
   {
-    "id": "jarnemo-liberg-2005-fuchs-rehkitz-ueberleben",
-    "abschnitt": "wild-jagd",
-    "vorrang": true,
-    "autoren": [
-      "Jarnemo, Anders",
-      "Liberg, Olof"
-    ],
-    "jahr": 2005,
-    "titel": "Red fox removal and roe deer fawn survival – a 14-year study",
-    "typ": "zeitschriftenartikel",
-    "zeitschrift": "Journal of Wildlife Management",
-    "band": "69",
-    "heft": "3",
-    "seiten": "1090–1098",
-    "doi": "10.2193/0022-541x(2005)069[1090:rfrard]2.0.co;2",
-    "url_verlag": "https://doi.org/10.2193/0022-541x(2005)069[1090:rfrard]2.0.co;2",
-    "sprache": "en",
-    "hindernis": "bezahlschranke",
-    "hindernis_detail": "Verlag Wiley, Abruf gesperrt (23.12.2026).",
-    "wofuer": "Längste Reihe zum Kitzüberleben mit und ohne Fuchs; Streuung zwischen den Jahren für das Rehmodell.",
-    "suchhilfe": "\"Red fox removal and roe deer fawn survival – a 14-year study\" Jarnemo 2005",
-    "nachweis": "verifiziert",
-    "nachweis_quelle": "Crossref https://api.crossref.org/works/10.2193/0022-541x(2005)069[1090:rfrard]2.0.co;2"
-  },
-  {
     "id": "stankowich-coss-2007-schwarzwedelhirsch-flucht",
     "abschnitt": "wild-jagd",
     "vorrang": true,
@@ -17536,29 +17015,6 @@
     "hindernis_detail": "Habilitationsschrift; Crossref, DNB ohne Treffer, daher nur Hochschulbibliothek (vermutet)."
   },
   {
-    "id": "gethoeffer-2007-reproduktion-wildschwein-drei-gebiete",
-    "abschnitt": "wild-jagd",
-    "vorrang": false,
-    "autoren": [
-      "Gethöffer, F.",
-      "Sodeikat, G.",
-      "Pohlmeyer, K."
-    ],
-    "jahr": 2007,
-    "titel": "Reproductive parameters of wild boar (Sus scrofa) in three different parts of Germany",
-    "typ": "zeitschriftenartikel",
-    "sprache": "en",
-    "hindernis": "bezahlschranke",
-    "wofuer": "Trächtigkeit und Fetenzahl in drei deutschen Gebieten, darunter die Eifel.",
-    "suchhilfe": "\"Reproductive parameters of wild boar (Sus scrofa) in three different parts of Germany\" Gethöffer 2007",
-    "nachweis": "teilweise",
-    "nachweis_quelle": "Literaturverzeichnis von Keuling u. a. 2014, https://www.biologie.uni-bonn.de/biob/de/biob/biob-ii/forschung/dr-joerg-bruen/medien/swmn_ab_final.pdf",
-    "zeitschrift": "European Journal of Wildlife Research",
-    "band": "53",
-    "seiten": "287–297",
-    "hindernis_detail": "Verlagsseite sperrt automatische Abrufe."
-  },
-  {
     "id": "gethoeffer-2005-diss-reproduktion-wildschwein",
     "abschnitt": "wild-jagd",
     "vorrang": false,
@@ -17930,31 +17386,6 @@
     "suchhilfe": "\"Baiting improves wild boar population size estimates by camera trapping\"",
     "nachweis": "verifiziert",
     "nachweis_quelle": "Crossref https://api.crossref.org/works/10.1016/j.mambio.2019.07.005"
-  },
-  {
-    "id": "ferreira-rodriguez-2019-koeder-kamerafallen",
-    "abschnitt": "wild-jagd",
-    "vorrang": false,
-    "autoren": [
-      "Ferreira-Rodríguez, Noé",
-      "Pombal, Manuel A."
-    ],
-    "jahr": 2019,
-    "titel": "Bait effectiveness in camera trap studies in the Iberian Peninsula",
-    "typ": "zeitschriftenartikel",
-    "zeitschrift": "Mammal Research",
-    "band": "64",
-    "heft": "2",
-    "seiten": "155–164",
-    "doi": "10.1007/s13364-018-00414-1",
-    "url_verlag": "https://doi.org/10.1007/s13364-018-00414-1",
-    "sprache": "en",
-    "hindernis": "bezahlschranke",
-    "hindernis_detail": "Springer, für automatischen Abruf gesperrt",
-    "wofuer": "Wirkung von Ködern auf die Ereignisrate je Tierart; Vergleichswert für Kirrungen und Lockmittel",
-    "suchhilfe": "\"Bait effectiveness in camera trap studies in the Iberian Peninsula\"",
-    "nachweis": "verifiziert",
-    "nachweis_quelle": "Crossref https://api.crossref.org/works/10.1007/s13364-018-00414-1"
   },
   {
     "id": "comte-2023-sambar-abschuss-aufwand",

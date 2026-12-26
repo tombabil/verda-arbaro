@@ -4,7 +4,7 @@ thema: verfahren
 status: umstritten
 stand: 2026-12-26
 geltung: Thüringen; Messungen aus Polen, Frankreich, Großbritannien, Österreich und den USA; Rechtsvergleich mit anderen Ländern und der Schweiz
-quellen: [bjagdg-2026, vogelschutzrichtlinie-2019, bartschv-2026, thjg-2025, lra-sm-2021-thjgavo-lesefassung, gvbl-th-2026-nr6-entlastungsgesetz, thuerjzvo-2019, thuervsrvo-2022, jagdzeitv-2018, bayjg-2026, jwmg-bw-2024-gesamtausgabe-faolex, ljg-rp-2025, ljg-nrw-2025, jsv-ch-2026, kamieniarz-2024-reh-spaetbrunft-polen, culioli-2026-reh-brunftexkursionen-geissen, reby-1999-reh-bellen, garcia-2013-rothirsch-playback-grundfrequenz, reby-2005-rothirsch-formanten-playback, charlton-2007-rotwild-tiere-roehren-vorliebe, csanyi-2022-rothirsch-brunft-aktivitaet, bocci-2013-rothirsch-roehren, rusin-2021-roehrdynamik-rothirsch, sumner-hill-1980-praedatorenruf-duftstationen-alabama, njdfw-2006-kojote-fuchs-jaegerumfrage, weissmair-uhl-2009-corviden-monitoring-ooe, jiguet-gantin-2025-rabenkraehe-jungvoegel-bekaempfung, djv-2014-hintergrundpapier-rabenvoegel, morse-balser-1961-fuchs-reizjagd, lavelle-2017-lockmittel-wildschwein]
+quellen: [bjagdg-2026, vogelschutzrichtlinie-2019, bartschv-2026, thjg-2025, lra-sm-2021-thjgavo-lesefassung, gvbl-th-2026-nr6-entlastungsgesetz, thuerjzvo-2019, thuervsrvo-2022, jagdzeitv-2018, bayjg-2026, jwmg-bw-2024-gesamtausgabe-faolex, ljg-rp-2025, ljg-nrw-2025, jsv-ch-2026, kamieniarz-2024-reh-spaetbrunft-polen, culioli-2026-reh-brunftexkursionen-geissen, reby-1999-reh-bellen, garcia-2013-rothirsch-playback-grundfrequenz, reby-2005-rothirsch-formanten-playback, charlton-2007-rotwild-tiere-roehren-vorliebe, csanyi-2022-rothirsch-brunft-aktivitaet, bocci-2013-rothirsch-roehren, rusin-2021-roehrdynamik-rothirsch, sumner-hill-1980-praedatorenruf-duftstationen-alabama, njdfw-2006-kojote-fuchs-jaegerumfrage, weissmair-uhl-2009-corviden-monitoring-ooe, jiguet-gantin-2025-rabenkraehe-jungvoegel-bekaempfung, djv-2014-hintergrundpapier-rabenvoegel, morse-balser-1961-fuchs-reizjagd, lavelle-2017-lockmittel-wildschwein, inglis-isaacson-1984-ringeltaube-lockbilder]
 ---
 
 # Lockjagd
@@ -20,7 +20,7 @@ Bei der **Lockjagd** bringt der Jäger das Wild mit Lauten, Attrappen oder Gerü
 
 Das Bundesrecht verbietet Tonbandgeräte beim Fang oder Erlegen von Wild aller Art. Bei Federwild verbietet es außerdem geblendete oder verstümmelte Lockvögel. In Thüringen wurde dazu keine abweichende Landesregel gefunden. Bayern nimmt Haarraubwild vom Verbot akustisch-elektronischer Geräte aus. Lockstoffe gelten in Thüringen als Kirrung.
 
-Gemessen ist vor allem die Biologie, an die die Lockjagd anknüpft: die Brunftzeiten von Reh und Rothirsch und die Antwort von Hirschen auf vorgespielte Röhrlaute. In einem Versuch röhrten Platzhirsche in 94 % der Fälle zurück, und in 50 % gingen sie auf den Lautsprecher zu. Den jagdlichen Erfolg misst kaum eine Studie. Zur Blattjagd, zu Lockbildern auf Tauben und zu Schwarzwild-Lockstoffen wurde keine Messung gefunden; dort gibt es nur Praxiserfahrung. Daraus folgt der Status `umstritten`: Die Praxis hält die Methoden für wirksam, Belege dafür fehlen weitgehend.
+Gemessen ist vor allem die Biologie, an die die Lockjagd anknüpft: die Brunftzeiten von Reh und Rothirsch und die Antwort von Hirschen auf vorgespielte Röhrlaute. In einem Versuch röhrten Platzhirsche in 94 % der Fälle zurück, und in 50 % gingen sie auf den Lautsprecher zu. Den jagdlichen Erfolg misst kaum eine Studie. Zur Blattjagd und zu Schwarzwild-Lockstoffen wurde keine Messung gefunden; dort gibt es nur Praxiserfahrung. Bei Lockbildern auf Tauben ist gemessen, wohin die Vögel einfallen, nicht aber der Jagderfolg. Daraus folgt der Status `umstritten`: Die Praxis hält die Methoden für wirksam, Belege dafür fehlen weitgehend.
 
 ## Grundlagen
 
@@ -79,7 +79,7 @@ Das sind Verhaltensversuche, keine Streckenmessungen. Eine Studie, wie oft ein g
 
 **Ablauf.** Auf Feldern mit Saat oder Lagergetreide werden Attrappen (Lockbild) aufgestellt, der Jäger sitzt getarnt und schießt anstreichende Vögel mit Schrot. Bei Krähen dienen oft auch Uhu-Attrappen oder Krähenrufe als Lockmittel (Praxisbeschreibung).
 
-**Was gemessen ist.** Zur Wirkung von Lockbildern wurde keine gelesene Studie gefunden. Gemessen sind die Bestände und das Verhalten der Krähen:
+**Was gemessen ist.** Zur Wirkung von Lockbildern auf Krähen wurde keine gelesene Studie gefunden. Gemessen sind ihre Bestände und ihr Verhalten:
 - In Oberösterreich lagen 2009 im Mittel 2,9 Brutpaare Rabenkrähen je km² (2,0–4,3). Hinzu kamen 5,3–6,7 Nichtbrüter je km²; auf ein Brutpaar kamen also etwa 1,2 Nichtbrüter [weissmair-uhl-2009-corviden-monitoring-ooe, S. 3, 19–20, Tab. 5].
 - Eine über frischer Maissaat aufgehängte geschossene Krähe hielt einzelne Krähen nicht einmal am selben Tag fern. Das ist eine Einzelbeobachtung der Autoren [weissmair-uhl-2009-corviden-monitoring-ooe, S. 25].
 - Abschuss Einzelner vertreibt einen Schwarm nur kurz [weissmair-uhl-2009-corviden-monitoring-ooe, S. 28].
@@ -87,7 +87,12 @@ Das sind Verhaltensversuche, keine Streckenmessungen. Eine Studie, wie oft ein g
 
 **Wirkung auf den Bestand (sekundär).** In Oberösterreich wurden 2007/08 12.548 Rabenkrähen erlegt, grob geschätzt 12–42 % des Bestands [weissmair-uhl-2009-corviden-monitoring-ooe, S. 21]. Für Nordrhein-Westfalen werden rund 39 % des Bestands je Jahr ohne Bestandsrückgang genannt (dort nach anderer Literatur) [weissmair-uhl-2009-corviden-monitoring-ooe, S. 21]. Der Jagdverband räumt ein, dass der Einfluss von Krähe und Elster auf Bodenbrüter nicht abschließend beurteilt werden kann [djv-2014-hintergrundpapier-rabenvoegel, PDF-S. 4].
 
-**Ringeltaube.** Weder zur Lockbildjagd noch zur Wirkung auf Fraßschäden wurde eine gelesene Messung gefunden.
+**Ringeltaube (Ergänzung 26.12.2026).** In England wählten anfliegende Tauben zwischen zwei Flächen mit und ohne Lockbild [inglis-isaacson-1984-ringeltaube-lockbilder, S. 226–234]:
+- Präparierte Tauben mit angelegten Flügeln zogen an: 77 % der landenden Tauben fielen dort ein.
+- Mit ausgebreiteten Flügeln schreckten sie ab: Nur 28 % landeten dort, bei doppelt großer weißer Flügelbinde 8 %. Entscheidend ist die weiße Binde; übermalt war die Abneigung nicht mehr gesichert.
+- Eine ungewöhnliche Lage schadete nicht, solange die Flügel anlagen.
+
+Für die Praxis folgt daraus: Lockbilder mit angelegten Flügeln und ohne sichtbare Binde aufstellen. Zahl und Anordnung der Lockbilder und der Jagderfolg wurden nicht geprüft, zur Wirkung auf Fraßschäden wurde weiter keine Messung gelesen.
 
 **Recht Thüringen.** Rabenkrähen und Elstern dürfen vom 1.8. bis 15.2. bejagt werden [thuerjzvo-2019, § 1], Ringeltauben vom 1.11. bis 20.2. [jagdzeitv-2018, § 1 Abs. 1 Nr. 17]. Die Hauptschadenszeit der Krähen an Mais im April und Mai liegt damit in der Schonzeit. Beide Arten sind Federwild, daher gelten die Verbote für Federwild (siehe Rechtsrahmen).
 
@@ -166,7 +171,7 @@ Für den Waldbesitzer sind vor allem Blattjagd und Hirschruf von Belang. Sie erg
 - Reaktionsrate von Rehböcken auf Blattrufe, Anteil der Blattjagd an der Bockstrecke, Einfluss von Wetter und Tageszeit.
 - Jagdliche Erfolgsquote des Hirschrufs (Zustehen und Erlegung je Rufversuch).
 - Europäische Messungen zur Reizjagd auf den Fuchs; Aufwand je erlegtem Fuchs bei Mund- und Reizrufen.
-- Wirkung von Lockbildern auf Rabenkrähen und Ringeltauben und Wirkung der Bejagung auf Fraßschäden.
+- Wirkung von Lockbildern auf Rabenkrähen, Jagderfolg am Lockbild bei Ringeltauben und Wirkung der Bejagung auf Fraßschäden.
 - Wirkung von Buchenholzteer und anderen Lockstoffen auf Schwarzwild.
 - Ob Thüringen oder andere Länder neben Bayern elektronische Lockrufe für Raubwild oder invasive Arten zugelassen haben, etwa in Durchführungsverordnungen.
 - Thüringer Landesrecht am amtlichen Portal gegenlesen, sobald es erreichbar ist.

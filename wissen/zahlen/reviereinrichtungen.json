@@ -615,7 +615,7 @@
     "quelle": "cellina-2014-kirrung-brennpunkt",
     "fundstelle": "S. 1",
     "status": "umstritten",
-    "anmerkung": "nur sekundär (nach Vassant u. a.); dazu ≥ 500 m vom Waldrand, kurz zur Milchreife, Futter attraktiver als Kultur; Thurgau-Studie (Geisser & Reyer 2004, nur Abstract): Fütterung senkte Feldschäden nicht"
+    "anmerkung": "nur sekundär (nach Vassant u. a.); dazu ≥ 500 m vom Waldrand, kurz zur Milchreife, Futter attraktiver als Kultur; Thurgau-Studie (geisser-2004-schwarzwildschaeden-schweiz, Tab. 1): mehr Futterstellen brachten keine Entlastung"
   },
   {
     "id": "re-kirr-nestraub-grosse-futterstelle",
@@ -1220,5 +1220,80 @@
     "fundstelle": "Datenblatt",
     "status": "schaetzung",
     "anmerkung": "Herstellerangabe"
+  },
+  {
+    "id": "re-fuett-ablenk-futterstellen-dichte-thurgau",
+    "groesse": "Futterstellen für Schwarzwild je 100 ha Wald",
+    "wert": 1.05,
+    "einheit": "Stück je 100 ha Wald",
+    "bezugsjahr": 1996,
+    "geltung": "Kanton Thurgau, 44 Reviere",
+    "quelle": "geisser-2004-schwarzwildschaeden-schweiz",
+    "fundstelle": "S. 943",
+    "status": "belegt",
+    "anmerkung": "empfohlen waren dort 0,67; Abstand zum Feld im Mittel 300 m statt 500–1.000 m; keine Minderung der Feldschäden"
+  },
+  {
+    "id": "re-zaun-schadensfaelle-aenderung-thurgau",
+    "groesse": "Änderung der Schwarzwild-Schadensfälle bei fast vervierfachten Zaunkosten",
+    "wert": 27,
+    "einheit": "%",
+    "bezugsjahr": 1996,
+    "geltung": "Kanton Thurgau, 1993–1996",
+    "quelle": "geisser-2004-schwarzwildschaeden-schweiz",
+    "fundstelle": "Tab. 2",
+    "status": "belegt",
+    "anmerkung": "255 auf 324 Fälle; Zaunkosten 7.294 auf 28.546 US-Dollar; Strecke zugleich +21 %"
+  },
+  {
+    "id": "re-kirr-getreide-magen-biomasse-winter-cz",
+    "groesse": "Getreideanteil am Mageninhalt von Frischlingen und Überläufern im Winter",
+    "wert": 42,
+    "einheit": "% der Biomasse",
+    "bezugsjahr": 2012,
+    "geltung": "Tschechien, vier Gebiete, 2010–2012",
+    "quelle": "jezek-2016-mageninhalt-zufuetterung-tschechien",
+    "fundstelle": "Ergebnisse",
+    "status": "umstritten",
+    "anmerkung": "Frühjahr 28, Sommer 35; Zusammenfassung der Quelle nennt über 50 % (innerer Widerspruch)"
+  },
+  {
+    "id": "re-kirr-getreide-magen-haeufigkeit-winter-cz",
+    "groesse": "Anteil der Mägen von Frischlingen und Überläufern mit Getreide im Winter",
+    "wert": 76,
+    "einheit": "%",
+    "bezugsjahr": 2012,
+    "geltung": "Tschechien, vier Gebiete, 2010–2012",
+    "quelle": "jezek-2016-mageninhalt-zufuetterung-tschechien",
+    "fundstelle": "Ergebnisse",
+    "status": "belegt",
+    "anmerkung": "Frühjahr 55, Sommer 59"
+  },
+  {
+    "id": "re-fuett-verbiss-minimum-abstand-elch",
+    "groesse": "Entfernung mit dem geringsten Verbiss um Elchfütterungen",
+    "spanne": [
+      1,
+      2
+    ],
+    "einheit": "km",
+    "bezugsjahr": 1998,
+    "geltung": "Stor-Elvdal, Norwegen",
+    "quelle": "gundersen-2004-elchfuetterung-waldschaeden",
+    "fundstelle": "Zusammenfassung, Ergebnisse",
+    "status": "belegt",
+    "anmerkung": "stark unter 200 m; leichter Wiederanstieg bei 3–7 km"
+  },
+  {
+    "id": "re-luder-seeadler-tod-blei-anteil-finnland",
+    "groesse": "Anteil Bleivergiftung an den Todesursachen des Seeadlers",
+    "wert": 31,
+    "einheit": "%",
+    "bezugsjahr": 2014,
+    "geltung": "Finnland, 2000–2014, 123 Totfunde",
+    "quelle": "isomursu-2018-seeadler-blei-todesursachen",
+    "fundstelle": "Tab. 1",
+    "status": "belegt",
+    "anmerkung": "Deutschland 23 % (re-luder-seeadler-tod-blei-anteil); Totfunde, keine Zufallsstichprobe"
   }
 ]

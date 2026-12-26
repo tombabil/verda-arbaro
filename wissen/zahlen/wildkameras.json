@@ -608,5 +608,163 @@
     "fundstelle": "Abschnitt „Definition of event“",
     "status": "belegt",
     "anmerkung": "Gewohnheit, nie gemessen"
+  },
+  {
+    "id": "wk-weite-fuchs-nl",
+    "groesse": "Wirksame Erfassungsweite Fuchs, dichter bis offener Unterwuchs",
+    "spanne": [
+      3.84,
+      4.63
+    ],
+    "einheit": "m",
+    "bezugsjahr": 2017,
+    "geltung": "Niederlande, Wald, Kamera 40 cm hoch",
+    "quelle": "hofmeester-2017-wirksame-erfassungsdistanz",
+    "fundstelle": "Tab. 3",
+    "status": "belegt",
+    "anmerkung": "gemeinsames Modell über die Körpermasse"
+  },
+  {
+    "id": "wk-weite-dachs-nl",
+    "groesse": "Wirksame Erfassungsweite Dachs, dichter bis offener Unterwuchs",
+    "spanne": [
+      4.5,
+      5.43
+    ],
+    "einheit": "m",
+    "bezugsjahr": 2017,
+    "geltung": "Niederlande, Wald, Kamera 40 cm hoch",
+    "quelle": "hofmeester-2017-wirksame-erfassungsdistanz",
+    "fundstelle": "Tab. 3",
+    "status": "belegt",
+    "anmerkung": "gemeinsames Modell über die Körpermasse"
+  },
+  {
+    "id": "wk-weite-reh-nl",
+    "groesse": "Wirksame Erfassungsweite Reh, dichter bis offener Unterwuchs",
+    "spanne": [
+      5.03,
+      6.07
+    ],
+    "einheit": "m",
+    "bezugsjahr": 2017,
+    "geltung": "Niederlande, Wald, Kamera 40 cm hoch",
+    "quelle": "hofmeester-2017-wirksame-erfassungsdistanz",
+    "fundstelle": "Tab. 3",
+    "status": "belegt",
+    "anmerkung": "gemeinsames Modell über die Körpermasse"
+  },
+  {
+    "id": "wk-weite-damwild-nl",
+    "groesse": "Wirksame Erfassungsweite Damwild, dichter bis offener Unterwuchs",
+    "spanne": [
+      5.92,
+      7.11
+    ],
+    "einheit": "m",
+    "bezugsjahr": 2017,
+    "geltung": "Niederlande, Wald, Kamera 40 cm hoch",
+    "quelle": "hofmeester-2017-wirksame-erfassungsdistanz",
+    "fundstelle": "Tab. 3",
+    "status": "belegt",
+    "anmerkung": "gemeinsames Modell über die Körpermasse"
+  },
+  {
+    "id": "wk-weite-schwarzwild-nl",
+    "groesse": "Wirksame Erfassungsweite Schwarzwild, dichter bis offener Unterwuchs",
+    "spanne": [
+      6.34,
+      7.58
+    ],
+    "einheit": "m",
+    "bezugsjahr": 2017,
+    "geltung": "Niederlande, Wald, Kamera 40 cm hoch",
+    "quelle": "hofmeester-2017-wirksame-erfassungsdistanz",
+    "fundstelle": "Tab. 3",
+    "status": "belegt",
+    "anmerkung": "gemeinsames Modell über die Körpermasse; Einzelmodell dichter Unterwuchs 5,4 m (Tab. 2)"
+  },
+  {
+    "id": "wk-weite-rotwild-nl",
+    "groesse": "Wirksame Erfassungsweite Rotwild, dichter bis offener Unterwuchs",
+    "spanne": [
+      7.55,
+      8.88
+    ],
+    "einheit": "m",
+    "bezugsjahr": 2017,
+    "geltung": "Niederlande, Wald, Kamera 40 cm hoch",
+    "quelle": "hofmeester-2017-wirksame-erfassungsdistanz",
+    "fundstelle": "Tab. 3",
+    "status": "belegt",
+    "anmerkung": "gemeinsames Modell über die Körpermasse; Spanien 4,5–4,6 m (wk-radius-rothirsch)"
+  },
+  {
+    "id": "wk-verpasst-anteil-min",
+    "groesse": "Anteil der Ereignisse, die nur eine von zwei gleich gerichteten Kameras aufnahm",
+    "wert": 20,
+    "einheit": "%",
+    "bezugsjahr": 2018,
+    "geltung": "Idaho, Kameras in 3 m Höhe",
+    "quelle": "jacobs-2018-kamerafallen-leistung-hoehe",
+    "fundstelle": "Ergebnisse",
+    "status": "schaetzung",
+    "anmerkung": "eigene Rechnung 432 von 2.210; Untergrenze, weil beidseitig verpasste Tiere fehlen; kleine Tiere häufiger verpasst"
+  },
+  {
+    "id": "wk-hoch-diebstahl-idaho",
+    "groesse": "Gestohlene Kameras bei Aufhängung in mindestens 2,5 m Höhe",
+    "wert": 1,
+    "einheit": "von 207 Kameras",
+    "bezugsjahr": 2018,
+    "geltung": "Idaho",
+    "quelle": "jacobs-2018-kamerafallen-leistung-hoehe",
+    "fundstelle": "Diskussion",
+    "status": "belegt",
+    "anmerkung": "Zeitraum nicht als Jahresquote angegeben"
+  },
+  {
+    "id": "wk-blitz-ir850-flucht-chancen",
+    "groesse": "Fluchtreaktion beim Infrarotblitz (850 nm) gegenüber Aufnahmen ohne Blitz, Rotwild und Reh",
+    "wert": 4.1,
+    "spanne": [
+      2.5,
+      7.4
+    ],
+    "einheit": "Chancenverhältnis",
+    "bezugsjahr": 2020,
+    "geltung": "Bayerischer Wald und Nordschwarzwald",
+    "quelle": "henrich-2020-blitztyp-rotwild-reh",
+    "fundstelle": "Tab. 2a",
+    "status": "belegt",
+    "anmerkung": "umgerechnet aus Logit 1,422 (0,913–1,996); Schwarzblitz (940 nm) ohne Unterschied"
+  },
+  {
+    "id": "wk-blitz-ir850-hinsehen-chancen",
+    "groesse": "Hinsehen zur Kamera beim Infrarotblitz (850 nm) gegenüber Aufnahmen ohne Blitz, Rotwild und Reh",
+    "wert": 2.4,
+    "spanne": [
+      1.9,
+      3.0
+    ],
+    "einheit": "Chancenverhältnis",
+    "bezugsjahr": 2020,
+    "geltung": "Bayerischer Wald und Nordschwarzwald",
+    "quelle": "henrich-2020-blitztyp-rotwild-reh",
+    "fundstelle": "Tab. 2a",
+    "status": "belegt",
+    "anmerkung": "umgerechnet aus Logit 0,875 (0,658–1,097)"
+  },
+  {
+    "id": "wk-rotwild-index-nordschwarzwald",
+    "groesse": "Aufgenommene Rothirsche je Standort und Woche",
+    "wert": 0.45,
+    "einheit": "Stück je Woche",
+    "bezugsjahr": 2022,
+    "geltung": "Rotwildgebiet Nordschwarzwald, 1.054 Standorte",
+    "quelle": "kroeschel-2022-rotwild-fotofallen-nordschwarzwald",
+    "fundstelle": "S. 15",
+    "status": "belegt",
+    "anmerkung": "Standardabweichung 0,94; Schwerpunkte 2,9; Kameras bevorzugt an Wechseln und Rückegassen"
   }
 ]

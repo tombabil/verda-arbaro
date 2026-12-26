@@ -1069,5 +1069,45 @@
     "fundstelle": "S. 335, Fig. 2",
     "status": "belegt",
     "anmerkung": "Höchstwert 1.500 m; Entfernungen geschätzt"
-  }
+  },
+ {
+  "id": "ja-kitz-mahdverlust-ohne-schutz-schweden",
+  "groesse": "Anteil markierter Kitze, die ohne Gegenmaßnahme vermäht würden",
+  "wert": 31,
+  "spanne": [
+   25,
+   44
+  ],
+  "einheit": "%",
+  "bezugsjahr": 1999,
+  "geltung": "Ekenäs, Schweden, 1997–1999",
+  "quelle": "jarnemo-2002-rehkitze-mahd-mortalitaet",
+  "fundstelle": "Ergebnisse",
+  "status": "belegt",
+  "anmerkung": "54 Kitze; 15 der 17 Fälle vorher entfernt und als verloren gerechnet; viel Klee, 23 Rehe je km²"
+ },
+ {
+  "id": "ja-kitz-scheuche-wirkung-eine-nacht",
+  "groesse": "Kitze, die nach einer Nacht mit Plastiksack-Scheuchen die Fläche verlassen haben",
+  "wert": 82,
+  "einheit": "%",
+  "bezugsjahr": 1999,
+  "geltung": "Ekenäs, Schweden",
+  "quelle": "jarnemo-2002-rehkitze-mahd-mortalitaet",
+  "fundstelle": "Tab. 1",
+  "status": "belegt",
+  "anmerkung": "18 von 22; ohne Scheuchen wechselten 30 von 51 den Platz"
+ },
+ {
+  "id": "ja-kitz-scheuche-wirkung-zwei-naechte",
+  "groesse": "Kitze, die nach zwei Nächten mit Plastiksack-Scheuchen die Fläche verlassen haben",
+  "wert": 95,
+  "einheit": "%",
+  "bezugsjahr": 1999,
+  "geltung": "Ekenäs, Schweden",
+  "quelle": "jarnemo-2002-rehkitze-mahd-mortalitaet",
+  "fundstelle": "Tab. 1",
+  "status": "belegt",
+  "anmerkung": "21 von 22; Gewöhnung nach zwei bis drei Tagen"
+ }
 ]

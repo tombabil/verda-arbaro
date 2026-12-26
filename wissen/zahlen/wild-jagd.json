@@ -4403,5 +4403,168 @@
     "fundstelle": "Tab. 5",
     "status": "schaetzung",
     "anmerkung": "Vorabdruck; Drückjagd 15 %; kein Risiko je Einsatz ableitbar"
+  },
+  {
+    "id": "wi-streifgebiet-reh-hundejagd-toskana",
+    "groesse": "45-Tage-Streifgebiet von Rehen in der Zeit der Hundejagd auf andere Arten",
+    "wert": 256,
+    "einheit": "ha",
+    "bezugsjahr": 2005,
+    "geltung": "Alpe di Catenaia, außerhalb des Schutzgebiets",
+    "quelle": "grignolio-2011-hundejagd-reh-schutzgebiet",
+    "fundstelle": "Ergebnisse",
+    "status": "belegt",
+    "anmerkung": "Standardfehler 130; viele weit jagende Hunde; Jagdform und Jahreszeit vermengt"
+  },
+  {
+    "id": "wi-streifgebiet-reh-ansitzzeit-toskana",
+    "groesse": "45-Tage-Streifgebiet von Rehen in der Ansitzzeit",
+    "wert": 74,
+    "einheit": "ha",
+    "bezugsjahr": 2005,
+    "geltung": "Alpe di Catenaia, außerhalb des Schutzgebiets",
+    "quelle": "grignolio-2011-hundejagd-reh-schutzgebiet",
+    "fundstelle": "Ergebnisse",
+    "status": "belegt",
+    "anmerkung": "Standardfehler 27"
+  },
+  {
+    "id": "wi-sichern-rot-gestoert-offen",
+    "groesse": "Anteil sichernder Rothirsche an viel begangenen Orten im Offenland",
+    "spanne": [
+      36,
+      40
+    ],
+    "einheit": "%",
+    "bezugsjahr": 2008,
+    "geltung": "Schottische Highlands, Frühjahr und Sommer",
+    "quelle": "jayakody-2008-rotwild-wachsamkeit-stoerung",
+    "fundstelle": "S. 85",
+    "status": "belegt",
+    "anmerkung": "Heide 36, Grasland 40"
+  },
+  {
+    "id": "wi-sichern-rot-gestoert-wald",
+    "groesse": "Anteil sichernder Rothirsche an viel begangenen Orten im Wald",
+    "wert": 10,
+    "einheit": "%",
+    "bezugsjahr": 2008,
+    "geltung": "Schottische Highlands, Frühjahr und Sommer",
+    "quelle": "jayakody-2008-rotwild-wachsamkeit-stoerung",
+    "fundstelle": "S. 85",
+    "status": "belegt",
+    "anmerkung": "nur sechs Beobachtungsstunden"
+  },
+  {
+    "id": "wi-sichern-rot-jagdzeit-in-bewegung",
+    "groesse": "Anteil der sichernden Rothirsche, die sich dabei bewegen, in der Jagdzeit",
+    "wert": 66.6,
+    "einheit": "%",
+    "bezugsjahr": 2008,
+    "geltung": "Schottische Highlands, Oktober bis Dezember",
+    "quelle": "jayakody-2008-rotwild-wachsamkeit-stoerung",
+    "fundstelle": "S. 87",
+    "status": "belegt",
+    "anmerkung": "unter Wanderern 21,4, an ruhigen Orten 3,7"
+  },
+  {
+    "id": "wi-kitz-ueberleben-8-wochen-ekenaes",
+    "groesse": "Anteil Rehkitze, die acht Wochen überleben",
+    "wert": 48,
+    "spanne": [
+      6,
+      100
+    ],
+    "einheit": "%",
+    "bezugsjahr": 1999,
+    "geltung": "Ekenäs, Schweden, 1986–1999, Offenland mit Fuchs",
+    "quelle": "jarnemo-liberg-2005-fuchs-rehkitz-ueberleben",
+    "fundstelle": "Tab. 1",
+    "status": "belegt",
+    "anmerkung": "103 von 216; Spanne der Einzeljahre, 1995 und 1988"
+  },
+  {
+    "id": "wi-kitz-fuchsanteil-ekenaes",
+    "groesse": "Anteil markierter Rehkitze, die der Fuchs reißt",
+    "wert": 42,
+    "einheit": "%",
+    "bezugsjahr": 1999,
+    "geltung": "Ekenäs, Schweden, 1986–1999",
+    "quelle": "jarnemo-liberg-2005-fuchs-rehkitz-ueberleben",
+    "fundstelle": "Ergebnisse",
+    "status": "belegt",
+    "anmerkung": "91 von 216"
+  },
+  {
+    "id": "wi-sw-feten-frischling-ost-ni",
+    "groesse": "Mittlere Fetenzahl von Frischlingsbachen",
+    "wert": 6.29,
+    "einheit": "Feten je trächtigem Stück",
+    "bezugsjahr": 2005,
+    "geltung": "Ost-Niedersachsen, 2003–2005",
+    "quelle": "gethoeffer-2007-reproduktion-wildschwein-drei-gebiete",
+    "fundstelle": "Tab. 6",
+    "status": "belegt",
+    "anmerkung": "n = 7"
+  },
+  {
+    "id": "wi-sw-feten-frischling-westeifel",
+    "groesse": "Mittlere Fetenzahl von Frischlingsbachen",
+    "wert": 4.58,
+    "einheit": "Feten je trächtigem Stück",
+    "bezugsjahr": 2005,
+    "geltung": "Westeifel, 2003–2005",
+    "quelle": "gethoeffer-2007-reproduktion-wildschwein-drei-gebiete",
+    "fundstelle": "Tab. 6",
+    "status": "belegt",
+    "anmerkung": "n = 20"
+  },
+  {
+    "id": "wi-sw-feten-ueberlaeufer-ost-ni",
+    "groesse": "Mittlere Fetenzahl von Überläuferbachen",
+    "wert": 6.67,
+    "einheit": "Feten je trächtigem Stück",
+    "bezugsjahr": 2005,
+    "geltung": "Ost-Niedersachsen, 2003–2005",
+    "quelle": "gethoeffer-2007-reproduktion-wildschwein-drei-gebiete",
+    "fundstelle": "Tab. 6",
+    "status": "belegt",
+    "anmerkung": "n = 15"
+  },
+  {
+    "id": "wi-sw-feten-ueberlaeufer-westeifel",
+    "groesse": "Mittlere Fetenzahl von Überläuferbachen",
+    "wert": 4.63,
+    "einheit": "Feten je trächtigem Stück",
+    "bezugsjahr": 2005,
+    "geltung": "Westeifel, 2003–2005",
+    "quelle": "gethoeffer-2007-reproduktion-wildschwein-drei-gebiete",
+    "fundstelle": "Tab. 6",
+    "status": "belegt",
+    "anmerkung": "n = 41; Pfälzerwald 4,77"
+  },
+  {
+    "id": "wi-sw-feten-bache-ost-ni",
+    "groesse": "Mittlere Fetenzahl von älteren Bachen",
+    "wert": 7.64,
+    "einheit": "Feten je trächtigem Stück",
+    "bezugsjahr": 2005,
+    "geltung": "Ost-Niedersachsen, 2003–2005",
+    "quelle": "gethoeffer-2007-reproduktion-wildschwein-drei-gebiete",
+    "fundstelle": "Tab. 6",
+    "status": "belegt",
+    "anmerkung": "n = 11"
+  },
+  {
+    "id": "wi-sw-feten-bache-westeifel",
+    "groesse": "Mittlere Fetenzahl von älteren Bachen",
+    "wert": 6.56,
+    "einheit": "Feten je trächtigem Stück",
+    "bezugsjahr": 2005,
+    "geltung": "Westeifel, 2003–2005",
+    "quelle": "gethoeffer-2007-reproduktion-wildschwein-drei-gebiete",
+    "fundstelle": "Tab. 6",
+    "status": "belegt",
+    "anmerkung": "n = 16; Pfälzerwald 6,50"
   }
 ]

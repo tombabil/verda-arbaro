@@ -1153,5 +1153,140 @@
     "fundstelle": "S. 638",
     "status": "belegt",
     "anmerkung": "unveröffentlichte Daten der Autoren"
+  },
+  {
+    "id": "bs-scheinwerfer-je-waermebild-rotwild",
+    "groesse": "Gezähltes Rotwild Scheinwerfer je Wärmebild, gleiche Strecke",
+    "wert": 0.57,
+    "einheit": "Verhältnis",
+    "bezugsjahr": 1997,
+    "geltung": "Park bei Turin, 1.345 ha",
+    "quelle": "focardi-2001-waermebild-scheinwerfer",
+    "fundstelle": "Tab. 2",
+    "status": "schaetzung",
+    "anmerkung": "563 gegen 983; ein Verhältnis zweier Verfahren, keine Erfassungsrate; eigene Division"
+  },
+  {
+    "id": "bs-scheinwerfer-je-waermebild-schwarzwild",
+    "groesse": "Gezähltes Schwarzwild Scheinwerfer je Wärmebild, gleiche Strecke",
+    "wert": 0.08,
+    "einheit": "Verhältnis",
+    "bezugsjahr": 1997,
+    "geltung": "Park bei Turin, 1.345 ha",
+    "quelle": "focardi-2001-waermebild-scheinwerfer",
+    "fundstelle": "Tab. 2",
+    "status": "schaetzung",
+    "anmerkung": "38 gegen 481; mit Kontrollnächten rund 0,33; ein Verhältnis zweier Verfahren, keine Erfassungsrate; eigene Division"
+  },
+  {
+    "id": "bs-scheinwerfer-je-waermebild-hase",
+    "groesse": "Gezählte Feldhasen Scheinwerfer je Wärmebild, gleiche Strecke",
+    "wert": 0.33,
+    "einheit": "Verhältnis",
+    "bezugsjahr": 1997,
+    "geltung": "Park bei Turin, 1.345 ha",
+    "quelle": "focardi-2001-waermebild-scheinwerfer",
+    "fundstelle": "Tab. 2",
+    "status": "schaetzung",
+    "anmerkung": "29 gegen 89; ein Verhältnis zweier Verfahren, keine Erfassungsrate; eigene Division"
+  },
+  {
+    "id": "bs-scheinwerfer-je-waermebild-damwild",
+    "groesse": "Gezähltes Damwild Scheinwerfer je Wärmebild, gleiche Strecke",
+    "wert": 0.91,
+    "einheit": "Verhältnis",
+    "bezugsjahr": 1997,
+    "geltung": "Park bei Turin, 1.345 ha",
+    "quelle": "focardi-2001-waermebild-scheinwerfer",
+    "fundstelle": "Tab. 2",
+    "status": "schaetzung",
+    "anmerkung": "49 gegen 54, Unterschied nicht gesichert; ein Verhältnis zweier Verfahren, keine Erfassungsrate; eigene Division"
+  },
+  {
+    "id": "bs-scheinwerfer-index-exponent-rotwild",
+    "groesse": "Steigung des Scheinwerferindex (Stück je km) gegen den Bestand, doppelt logarithmisch",
+    "wert": 0.266,
+    "einheit": "dimensionslos",
+    "bezugsjahr": 2008,
+    "geltung": "La Petite Pierre (Vogesen), 1985–2008",
+    "quelle": "garel-2010-scheinwerfer-indizes-rotwild",
+    "fundstelle": "Ergebnisse",
+    "status": "belegt",
+    "anmerkung": "1 hieße proportional; Rudelindex 0,285; Vergleichsbestände selbst unsicher"
+  },
+  {
+    "id": "bs-scheinwerfer-index-korrelation-rotwild",
+    "groesse": "Korrelation Scheinwerferindex (Stück) mit dem Bestand aus Fang-Wiederfang",
+    "wert": 0.68,
+    "einheit": "r",
+    "bezugsjahr": 2008,
+    "geltung": "La Petite Pierre (Vogesen), 16 Jahre",
+    "quelle": "garel-2010-scheinwerfer-indizes-rotwild",
+    "fundstelle": "Ergebnisse",
+    "status": "belegt",
+    "anmerkung": "Rudel 0,75"
+  },
+  {
+    "id": "bs-scheinwerfer-wetter-schlecht-rotwild",
+    "groesse": "Minderung gezählter Rotwildstücke bei schlechtem Wetter",
+    "wert": 24.4,
+    "einheit": "%",
+    "bezugsjahr": 2008,
+    "geltung": "La Petite Pierre (Vogesen)",
+    "quelle": "garel-2010-scheinwerfer-indizes-rotwild",
+    "fundstelle": "S. 81",
+    "status": "belegt",
+    "anmerkung": "Rudel 31,6 %"
+  },
+  {
+    "id": "bs-strecke-bestand-korrelation-aufwand-konstant",
+    "groesse": "Korrelation Strecke mit Bestand bei gleichbleibendem Jagdaufwand",
+    "wert": 0.974,
+    "einheit": "r",
+    "bezugsjahr": 2020,
+    "geltung": "Simulation über 20 Jahre",
+    "quelle": "fukasawa-2020-strecke-als-abundanzmass",
+    "fundstelle": "Tab. 1",
+    "status": "belegt",
+    "anmerkung": "Rechenversuch, keine Felddaten"
+  },
+  {
+    "id": "bs-strecke-bestand-korrelation-aufwand-steigend",
+    "groesse": "Korrelation Strecke mit Bestand bei steigendem Jagdaufwand",
+    "spanne": [
+      0.455,
+      0.924
+    ],
+    "einheit": "r",
+    "bezugsjahr": 2020,
+    "geltung": "Simulation über 20 Jahre",
+    "quelle": "fukasawa-2020-strecke-als-abundanzmass",
+    "fundstelle": "Tab. 1",
+    "status": "belegt",
+    "anmerkung": "Rechenversuch mit drei Verläufen; je steiler der Anstieg, desto schwächer"
+  },
+  {
+    "id": "bs-schwarzwild-kameraraster-min",
+    "groesse": "Mindestzahl Kameras je Raster für Schwarzwilddichte (5 × 5)",
+    "wert": 25,
+    "einheit": "Kameras",
+    "bezugsjahr": 2018,
+    "geltung": "Europa (Empfehlung)",
+    "quelle": "enetwild-2018-leitfaden-wildschweindichte",
+    "fundstelle": "Abschn. 5.2",
+    "status": "belegt",
+    "anmerkung": "Abstand 1,5 km (REM), mindestens ein Monat, ein Raster je 5.000 ha, ohne Köder"
+  },
+  {
+    "id": "bs-schwarzwild-jagdzaehlung-flaeche-min",
+    "groesse": "Mindestanteil der Fläche bei Schwarzwildzählung auf Bewegungsjagden",
+    "wert": 10,
+    "einheit": "%",
+    "bezugsjahr": 2018,
+    "geltung": "Europa (Empfehlung)",
+    "quelle": "enetwild-2018-leitfaden-wildschweindichte",
+    "fundstelle": "Abschn. 5.3",
+    "status": "belegt",
+    "anmerkung": "zufällig gewählte Treiben"
   }
 ]

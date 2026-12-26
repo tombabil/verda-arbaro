@@ -4,7 +4,7 @@ thema: wild-jagd
 status: belegt
 stand: 2026-12-26
 geltung: Thüringen
-quellen: [tls-2026-strassenverkehrsunfaelle-2025, djv-2026-wildunfallstatistik, gdv-2026-wildunfaelle-2025, proplanta-2026-wildunfaelle-thueringen, djv-2025-wild-bericht-2023, djv-2026-jahresstrecken-laender, steiner-2021-rehwildunfaelle-mondphase, jevremovic-2026-wildunfaelle-wetterextreme, colino-rabanal-2018-mond-huftier-verkehrsunfaelle]
+quellen: [tls-2026-strassenverkehrsunfaelle-2025, djv-2026-wildunfallstatistik, gdv-2026-wildunfaelle-2025, proplanta-2026-wildunfaelle-thueringen, djv-2025-wild-bericht-2023, djv-2026-jahresstrecken-laender, steiner-2021-rehwildunfaelle-mondphase, jevremovic-2026-wildunfaelle-wetterextreme, colino-rabanal-2018-mond-huftier-verkehrsunfaelle, hothorn-2015-wildunfall-tageszeit-reh]
 ---
 
 # Wildunfälle in Thüringen
@@ -51,6 +51,21 @@ Kennzahlen: `../zahlen/wildarten-thueringen.json`, Kennungen `wa-wildunfall-*`.
 
 **Zeit, Wetter und Mond (Ergänzung 22.12.2026; keine Thüringer Daten).** Für Rehwildunfälle im Burgenland entfielen 52,4 % auf die Nacht, 25,4 % auf den Tag und 22,3 % auf die Dämmerung; am häufigsten waren sie im November (11,0 %), am seltensten im Februar (5,9 %), unter den Wochentagen am Freitag (16,2 %); um Vollmond waren sie häufiger [steiner-2021-rehwildunfaelle-mondphase, Tab. 2]. In Nordwestspanien gab es bei Vollmond nachts 71 % mehr Unfälle mit Rehen und 29 % mehr mit Wildschweinen als bei Neumond [colino-rabanal-2018-mond-huftier-verkehrsunfaelle, S. 685]. In Serbien (alle Arten) senkte mäßiger Regen die gemeldeten Unfälle auf das 0,82-Fache, starker Regen auf 0,76, Schneetage auf 0,78, Trockenperioden ab sieben Tagen um rund 10 %; am Tag eines Temperatursturzes stiegen sie auf das 1,15-Fache, Tagesmitteltemperatur und Luftdruck wirkten nicht für sich [jevremovic-2026-wildunfaelle-wetterextreme, Ergebnisse]. Die Übertragung auf Thüringen ist eine Annahme; Einzelheiten und Kennzahlen in `wetter-mond-wild-und-jagd.md`.
 
+**Tagesgang in Bayern (Ergänzung 26.12.2026).** Ausgewertet sind 341.655 Rehwildunfälle der Jahre 2002–2011, verglichen mit 854.659 anderen Unfällen [hothorn-2015-wildunfall-tageszeit-reh, S. 148, Abb. 3B, 5]. Die Zahlen der Tafel sind aus der Abbildung abgelesen; Bezug ist der Montagvormittag.
+
+| Tageszeit | Chancenverhältnis Rehwildunfall gegen andere Unfälle |
+|---|---|
+| Tag und kurz vor Sonnenuntergang | rund 1–2 |
+| kurz nach Sonnenuntergang | rund 9–11 |
+| Nacht | rund 10–14 |
+| kurz vor Sonnenaufgang | rund 9–14 |
+| kurz nach Sonnenaufgang | rund 9–11 |
+
+- Am Tag steigt das Risiko nur um die Blattzeit deutlich an (23. Juli bis 16. August, Gipfel am 3. und 4. August).
+- Im April und Mai nimmt es nachts und am frühen Morgen steil zu.
+- Die Wochentage unterscheiden sich wenig.
+- Der Maßstab sind andere Unfälle, nicht die Zahl der Fahrzeuge. Nachts geschehen weniger andere Unfälle; auch das hebt das Verhältnis.
+
 ## Streitpunkte
 
 - **„Jeder zehnte Unfall mit Verletzten“ gegen 83 amtliche Personenschadensunfälle.** Bei rund 9.000 Wildunfällen wären das etwa 900 Unfälle mit Verletzten. Die amtliche Statistik nennt 2025 aber nur 83 Personenschadensunfälle mit der Ursache Wild [tls-2026-strassenverkehrsunfaelle-2025, Tab. 4.3; proplanta-2026-wildunfaelle-thueringen]. Mögliche Erklärungen: Die Presseangabe ist ungenau, oder die Ursachenzuordnung der amtlichen Statistik ist enger, etwa wenn Ausweichunfälle anders verschlüsselt werden. Der Widerspruch ist nicht aufgelöst.
@@ -65,7 +80,7 @@ Kennzahlen: `../zahlen/wildarten-thueringen.json`, Kennungen `wa-wildunfall-*`.
 
 - **Fallwildverlust als Abgang** vom Wildbestand je Jahr. Spielwerte nach Thüringer Verhältnis Fallwild zu Strecke: Reh etwa 10 %, Rotwild etwa 2,5 %, Damwild etwa 4,6 %, Schwarzwild etwa 1,5 % der Jahresstrecke. Anpassbar nach Straßendichte des Reviers (Spielannahme).
 - **Ereignis „Wildunfall im Revier“** mit Aufwand für Bergung und Beseitigung; Wildbreterlös null.
-- **Verteilung im Jahr und nach Wetter:** Monatsanteile (Gipfel Oktober/November und Mai, Tief Januar/Februar) und Wetterfaktoren (Regen 0,76–0,82, Schnee 0,78, Temperatursturz 1,15) als übertragene Annahme aus Österreich und Serbien.
+- **Verteilung im Jahr und nach Wetter:** Monatsanteile (Gipfel Oktober/November und Mai, Tief Januar/Februar) und Wetterfaktoren (Regen 0,76–0,82, Schnee 0,78, Temperatursturz 1,15) als übertragene Annahme aus Österreich und Serbien. Für die Tageszeit bietet sich der bayerische Sprung an: Er liegt bei Sonnenuntergang und Sonnenaufgang, nicht bei festen Uhrzeiten [hothorn-2015-wildunfall-tageszeit-reh, Abb. 3B].
 - Bundesweiter Durchschnittsschaden von 4.400 € als Hintergrundgröße, nicht als Betriebskosten des Waldbesitzers.
 
 ## Offene Fragen

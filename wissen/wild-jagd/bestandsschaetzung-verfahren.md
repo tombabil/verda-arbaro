@@ -4,7 +4,7 @@ thema: wild-jagd
 status: belegt
 stand: 2026-12-26
 geltung: Deutschland, Mitteleuropa; Thüringen-Bezug ausgewiesen
-quellen: [graeber-2016-dbu-methodenvergleich-huftiere, ehrhart-2016-wildmanagement-nationalparke, mayle-1999-how-many-deer, buesching-2014-freiwillige-losungszaehlung, voth-meyer-2015-losungszaehlung-mv, krueger-2010-losungszaehlung-mueritz, stubbe-1996-losungsunterschiede-schalenwild, tottewitz-1996-losungszaehlung-thueringen, tottewitz-1996-rasterflaechennetz-losungszaehlung, tottewitz-1999-losungszaehlung-thueringen-landesweit, ebert-2021-rotwild-kot-dna-dichte, ebert-2012-wildschwein-kot-dna-pfaelzerwald, ebert-2007-wildschwein-haar-kot-pfaelzerwald, kolodziej-2012-wildschwein-genotypisierung-diss, ebert-klamm-2022-kotgenotypisierung-hainich, fechter-2023-rotwildkonzeption-nordschwarzwald, hohmann-2015-vortrag-schalenwild-hunsrueck, schneider-2021-wildtiermonitoring-hunsrueck-hochwald, strauss-2020-scheinwerfertaxation-feldhase, franke-2012-ir-vis-befliegung-huftiere, franke-ebert-2020-befliegung-reinhardswald, franke-2025-befliegung-krofdorfer-forst, franke-2025-befliegung-burgwald-kellerwald, troeger-hohmann-2021-drohne-waermebild, harrower-2025-drohnenzaehlung-hamburg, wohlfahrt-2025-drohne-reh-dichte, borkowski-2011-zaehltreiben-simulation, marcon-2019-reh-zaehlmethoden-vergleich, jedrzejewska-1997-bialowieza-huftiere-dichte, luke-2026-wildlife-triangle-schneespur, vincent-1991-reh-kilometerindex, chevrier-2015-ice-fiches-techniques, petrak-2022-beobachtungen-im-revier, donini-2021-rotwild-kohortenanalyse, jfk-2022-jagdplanung-rothirsch-schweiz, ajf-gr-2026-jagdplanung-rothirsch, hmlu-2025-erlass-abschussplanung, hmlu-2025-richtlinie-schalenwild, hunger-herzog-2019-rotwild-erzgebirge, andersen-1953-reh-kaloe-totalabschuss, graeber-strauss-2021-unterschaetztes-reh, pettorelli-2002-reh-koerpermasse-dichte, thjgavo-2026, lra-sm-2021-thjgavo-lesefassung, tlt-2023-drs-7-8215-muffelwild, tlt-2025-drs-8-2194-muffelwild, bjagdg-2026, waffg-2020, eu-2019-947-uas-betrieb, luftvo-2025, djv-2025-nachtsichttechnik-laender, bmdv-2024-allgemeinverfuegung-wildtierrettung, nlp-hainich-2026-losung-schwarzwild, wuh-2019-schwarzwild-hainich, feuereisel-2008-rotwild-erzgebirge, campbell-2004-pellet-count-precision-cost, daniels-2006-rotwild-zaehlmethoden-kosten, bonenfant-2002-rotwild-dichte-lebenslauf, laing-2003-dung-decay-rates, marques-2001-sika-dung-line-transect, mitchell-1985-defecation-roe-deer, morellet-2007-indicators-ecological-change]
+quellen: [graeber-2016-dbu-methodenvergleich-huftiere, ehrhart-2016-wildmanagement-nationalparke, mayle-1999-how-many-deer, buesching-2014-freiwillige-losungszaehlung, voth-meyer-2015-losungszaehlung-mv, krueger-2010-losungszaehlung-mueritz, stubbe-1996-losungsunterschiede-schalenwild, tottewitz-1996-losungszaehlung-thueringen, tottewitz-1996-rasterflaechennetz-losungszaehlung, tottewitz-1999-losungszaehlung-thueringen-landesweit, ebert-2021-rotwild-kot-dna-dichte, ebert-2012-wildschwein-kot-dna-pfaelzerwald, ebert-2007-wildschwein-haar-kot-pfaelzerwald, kolodziej-2012-wildschwein-genotypisierung-diss, ebert-klamm-2022-kotgenotypisierung-hainich, fechter-2023-rotwildkonzeption-nordschwarzwald, hohmann-2015-vortrag-schalenwild-hunsrueck, schneider-2021-wildtiermonitoring-hunsrueck-hochwald, strauss-2020-scheinwerfertaxation-feldhase, franke-2012-ir-vis-befliegung-huftiere, franke-ebert-2020-befliegung-reinhardswald, franke-2025-befliegung-krofdorfer-forst, franke-2025-befliegung-burgwald-kellerwald, troeger-hohmann-2021-drohne-waermebild, harrower-2025-drohnenzaehlung-hamburg, wohlfahrt-2025-drohne-reh-dichte, borkowski-2011-zaehltreiben-simulation, marcon-2019-reh-zaehlmethoden-vergleich, jedrzejewska-1997-bialowieza-huftiere-dichte, luke-2026-wildlife-triangle-schneespur, vincent-1991-reh-kilometerindex, chevrier-2015-ice-fiches-techniques, petrak-2022-beobachtungen-im-revier, donini-2021-rotwild-kohortenanalyse, jfk-2022-jagdplanung-rothirsch-schweiz, ajf-gr-2026-jagdplanung-rothirsch, hmlu-2025-erlass-abschussplanung, hmlu-2025-richtlinie-schalenwild, hunger-herzog-2019-rotwild-erzgebirge, andersen-1953-reh-kaloe-totalabschuss, graeber-strauss-2021-unterschaetztes-reh, pettorelli-2002-reh-koerpermasse-dichte, thjgavo-2026, lra-sm-2021-thjgavo-lesefassung, tlt-2023-drs-7-8215-muffelwild, tlt-2025-drs-8-2194-muffelwild, bjagdg-2026, waffg-2020, eu-2019-947-uas-betrieb, luftvo-2025, djv-2025-nachtsichttechnik-laender, bmdv-2024-allgemeinverfuegung-wildtierrettung, nlp-hainich-2026-losung-schwarzwild, wuh-2019-schwarzwild-hainich, feuereisel-2008-rotwild-erzgebirge, campbell-2004-pellet-count-precision-cost, daniels-2006-rotwild-zaehlmethoden-kosten, bonenfant-2002-rotwild-dichte-lebenslauf, laing-2003-dung-decay-rates, marques-2001-sika-dung-line-transect, mitchell-1985-defecation-roe-deer, morellet-2007-indicators-ecological-change, enetwild-2018-leitfaden-wildschweindichte, focardi-2001-waermebild-scheinwerfer, garel-2010-scheinwerfer-indizes-rotwild, fukasawa-2020-strecke-als-abundanzmass]
 ---
 
 # Schalenwildbestand schätzen – Verfahren ohne Wildkameras
@@ -155,6 +155,10 @@ Eine Vorstudie ergab: Je nach Modell lagen die Schätzungen zwischen 215 und 1.6
   - Gegen die Kotgenetik lag die Erfassung beim Kahlwild knapp unter 0,6 (Soonwald rund 0,7), bei Hirschen bei etwa 0,3. Das Geschlechterverhältnis war gezählt 1 : 2,2, genetisch 1 : 1,3. Die Erfassungsrate schwankt von Jahr zu Jahr um 0,1–0,2 (ebd., S. 86–89).
   - Im Hunsrück ergab die dritte Zählnacht nur 73 % der ersten (ebd., S. 39). Dort wurden 2012 insgesamt 45 % des genetischen Bestands gesehen [hohmann-2015-vortrag-schalenwild-hunsrueck, Folie Frischkot vs. Scheinwerfer].
 - **Kosten:** 0,5–1,3 €/ha, Ergebnis am Folgetag [graeber-2016-dbu-methodenvergleich-huftiere, S. 91]. Eine andere Übersicht nennt 0,50–1,00 €/ha [ehrhart-2016-wildmanagement-nationalparke, S. 45–47].
+- **Als Trendweiser zu flach (Ergänzung 26.12.2026).** In den Vogesen wurden Scheinwerferzählungen 16 Jahre lang mit Beständen aus Fang-Wiederfang verglichen [garel-2010-scheinwerfer-indizes-rotwild, S. 77–84]:
+  - Der Index folgte dem Bestand (r = 0,68 für Stücke, 0,75 für Rudel), stieg aber viel langsamer. Verdoppelte sich der Bestand, wuchs er nur um rund 20 % (eigene Rechnung aus der Steigung 0,266).
+  - Schlechtes Wetter senkte die Zahl gezählter Stücke um 24 % (S. 81).
+  - Eine feste Erfassungsrate wie 0,6 gilt deshalb nur in der Nähe des Bestands, an dem sie gemessen wurde. Die Vergleichsbestände waren selbst unsicher; das kann einen Teil der flachen Steigung erklären.
 - **Grenzen:** Für Reh und Schwarzwild ungeeignet [troeger-hohmann-2021-drohne-waermebild, Tab. 5]. Im Nationalpark Jasmund stand zur Zählzeit nur etwa ein Fünftel des Damwilds im Offenland [ehrhart-2016-wildmanagement-nationalparke, S. 45–47].
 
 ### 4. Wärmebild vom Boden
@@ -168,6 +172,18 @@ Nachts vom Fahrzeug auf Waldwegen, im Wald im Mittel rund 5 km/h. Ausgewertet wi
 | Bienwald 2015 | 0,71 | 5,9 (4,2–8,3) | 10,2 (2012) |
 
 Beleg: [graeber-2016-dbu-methodenvergleich-huftiere, S. 35–36, 46–47, 56, 68–69]. Die Wärmebildwerte lagen also 12–40 % unter der Genetik (eigene Rechnung). Die Autoren erklären das mit Transekten, die Dichteschwerpunkte und Waldränder nicht trafen. Bei repräsentativer Lage halten sie das Verfahren für etwa so zuverlässig wie die Genetik. Kosten 1–3 €/ha. Die Dichte gilt nur für die Nachtverteilung (ebd., S. 80–84, 93).
+
+**Wärmebild gegen Scheinwerfer (Ergänzung 26.12.2026).** In einem Park bei Turin wurde dieselbe Strecke in sechs Nächten mit beiden Geräten abgefahren [focardi-2001-waermebild-scheinwerfer, Tab. 2]:
+
+| Art | Scheinwerfer | Wärmebild | Scheinwerfer je Wärmebild (eigene Division) |
+|---|---|---|---|
+| Rotwild | 563 | 983 | 0,57 |
+| Schwarzwild | 38 | 481 | 0,08 |
+| Feldhase | 29 | 89 | 0,33 |
+| Damwild | 49 | 54 | 0,91 (nicht gesichert) |
+| Fuchs | 116 | 105 | 1,10 (nicht gesichert) |
+
+Das ist ein Verhältnis zweier Verfahren, keine Erfassungsrate; der wahre Bestand war unbekannt. Beim Rotwild galt der Vorteil des Wärmebilds im Sommer und Herbst, nicht im Winter. Das Wild war dort an Fahrzeuge gewöhnt. Die Zusammenfassung der Studie gibt 53,8 % als erfassten Anteil an; nach ihrer Tab. 2 ist das der Fehlbetrag.
 
 ### 5. Wärmebild aus der Luft
 
@@ -199,6 +215,7 @@ Treiber und Zähler gehen eine Fläche durch und zählen alle herausgedrückten 
 - **Apennin (Reh):** 15 Flächen mit zusammen 524 ha, 70–90 Personen, 3.564 Arbeitsstunden. Der Variationskoeffizient lag bei 58 % [marcon-2019-reh-zaehlmethoden-vergleich, Tab. 3].
 - **Übersehrate:** In Italien wurden mit markierten Tieren im Mittel 20–25 % übersehen; Frankreich gab Zähltreiben auf, weil sie mit steigender Dichte zunehmend unterschätzten. Beides nur sekundär [ehrhart-2016-wildmanagement-nationalparke, S. 43–44].
 - **Deutschland:** Im Nationalpark Jasmund wird jährlich vor allem Damwild so gezählt (ebd.).
+- **Schwarzwild:** Der europäische Leitfaden stellt die Zählung auf Bewegungsjagden an die zweite Stelle hinter Kamerafallen, wenn sie eigens geplant ist: zufällig gewählte Treiben auf mindestens 10 % der Fläche, etwa so viele Beobachter wie Treiber. Zählen nebenbei bei der Jagd gilt als nicht verlässlich [enetwild-2018-leitfaden-wildschweindichte, Tab. 1, Abschn. 5.3].
 
 ### 7. Fährten- und Schneespurzählung
 
@@ -225,6 +242,7 @@ Treiber und Zähler gehen eine Fläche durch und zählen alle herausgedrückten 
 - **Graubünden:** Seit 1991 wird jedes tote Stück gealtert; daraus entsteht ein „bestätigter Mindestbestand“ bis rund 15 Jahre rückwirkend [ajf-gr-2026-jagdplanung-rothirsch, S. 6]. Im Prättigau wurden 2021 385 Rothirsche gezählt, die Kohortenrechnung ergab 600 [jfk-2022-jagdplanung-rothirsch-schweiz, Anhang 1, S. 10].
 - **Hessen:** schreibt die Rückrechnung für alle Rotwildgebiete vor. Sachkundige altern jedes Stück binnen drei Tagen nach der Erlegung [hmlu-2025-erlass-abschussplanung, Abschnitt 1.3; hmlu-2025-richtlinie-schalenwild, Abschnitt 1].
 - **Einfache Streckenrechnung ohne Alter (Erzgebirge):** Bestand = Strecke ÷ 0,7 × 2. Sie setzt voraus, dass die Strecke dem Zuwachs entspricht [hunger-herzog-2019-rotwild-erzgebirge, Ergänzung, S. 23–25].
+- **Strecke als Weiser (Ergänzung 26.12.2026).** Der europäische Leitfaden zum Schwarzwild lässt die Strecke je km² nur als relatives Maß gelten; für eine Dichte muss sie an örtlichen Zählungen geeicht werden [enetwild-2018-leitfaden-wildschweindichte, Tab. 1, Kap. 5–6]. In Rechenversuchen hing die Strecke bei gleichbleibendem Jagdaufwand eng am Bestand (Korrelation 0,97), bei stark steigendem Aufwand kaum noch (0,46). Aus der Strecke allein wurden dann statt 1.000 Tieren höchstens 442 geschätzt [fukasawa-2020-strecke-als-abundanzmass, Tab. 1–2]. Wer die Strecke deutet, muss also den Aufwand kennen.
 
 ### 10. Körperliche Weiser
 
@@ -293,6 +311,7 @@ Kennzahlen: `../zahlen/bestandsschaetzung.json`, Kennungen `bs-*`.
 - **Drohne über oder unter anderen Verfahren?** In Österreich lag die Drohne über der Fotofallenschätzung [wohlfahrt-2025-drohne-reh-dichte]. Im Pfälzerwald schwankten Wiederholungen um den Faktor 3 [troeger-hohmann-2021-drohne-waermebild, Tab. 4]. Die Verfahren unterscheiden sich (Tag oder Nacht, 60 oder 100 m Höhe).
 - **Feste Zuwachsraten.** Thüringen rechnet beim Rotwild pauschal mit 75 % des weiblichen Frühjahrsbestands, das Erzgebirgsgutachten mit 70 %. Graubünden misst regionale Raten aus der Kohortenanalyse, im Prättigau 39 % bezogen auf den Gesamtbestand [jfk-2022-jagdplanung-rothirsch-schweiz, S. 10; hunger-herzog-2019-rotwild-erzgebirge, S. 23–25; thjgavo-2026, § 18]. Die Bezugsgrößen sind verschieden, die Pauschalsätze aber nicht gebietsweise geprüft.
 - **Kalø-Vorabschätzung.** Das Original nennt etwa 70 Rehe [andersen-1953-reh-kaloe-totalabschuss, S. 133]; eine Verbandszeitschrift nennt rund 60 [graeber-strauss-2021-unterschaetztes-reh, S. 13]. Maßgeblich ist das Original.
+- **Feste Erfassungsrate oder abnehmende?** Die Messungen aus Rheinland-Pfalz geben für den Scheinwerfer eine feste Rate an (Kahlwild rund 0,6) [graeber-2016-dbu-methodenvergleich-huftiere, S. 86–89]. In den Vogesen sank der gezählte Anteil mit steigendem Bestand deutlich [garel-2010-scheinwerfer-indizes-rotwild, S. 77–84]. Offen ist, ob das auch in deutschen Rotwildgebieten gilt.
 
 ## Bedeutung für Waldbesitzer
 
@@ -320,6 +339,8 @@ Kennzahlen: `../zahlen/bestandsschaetzung.json`, Kennungen `bs-*`.
 | Körperweiser | Reh, Rot | 1 Personentag je 30 Tiere; Gerät 70–270 € | Trend nach 4–5 Jahren | nur Richtung: −0,2 kg je Reh/km² | ±1 kg (Witterung, Mast; Schätzung) | ≥ 30 Jungtiere je Einheit |
 
 Die Faktoren der Schneefährten sind die Kehrwerte der Białowieża-Faktoren. Fehlerspannen und Faktoren ohne Vermerk stammen aus den Belegen oben; „Schätzung“ heißt Spielannahme. Kosten sind auf etwa 2015 bezogen. Für 2026 wäre ein Aufschlag nötig, dessen Höhe offen ist.
+
+Die Scheinwerferzeile rechnet mit einer festen Rate. Nach [garel-2010-scheinwerfer-indizes-rotwild] würde der Spieler eine Zunahme des Rotwilds im Zählergebnis nur stark gedämpft sehen; das ist noch nicht umgesetzt.
 
 **Spielerlebnis.**
 - Die Beraterfigur „Wissenschaftlerin“ kann vorschlagen, die billigen Verfahren alle 5–10 Jahre mit Genetik zu eichen [ebert-2021-rotwild-kot-dna-dichte, S. 11].
