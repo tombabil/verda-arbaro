@@ -390,7 +390,7 @@ Kennzahlen mit Status „offen“ (Stand 23.12.2026): 44 von 13.742, davon 17 in
 - **Erledigt:** Ausbreitungsdistanz (65,7 % innerhalb 100 m, 96,4 % innerhalb 500 m).
 - **Buche:** Hainich 2018–2022 weiter ohne veröffentlichte Sterberate. Ersatz Hessen: Reservat rund 1,1, bewirtschaftet rund 2,3 % je Jahr.
 - **Widersprüche bei Dürre** zu Gründigkeit und Bestandesrand bestehen fort.
-- **Teilweise geklärt, Schneebruch:** Kronenbruch der Fichte ist hochmontan rund dreimal, montan anderthalbmal so häufig wie submontan, an Osthängen 1,4-mal so häufig wie in der Ebene (Bundeswaldinventur, Ursache nicht erfasst). Dobbertin 2002 ist nicht frei.
+- **Teilweise geklärt, Schneebruch:** Kronenbruch der Fichte ist hochmontan rund dreimal, montan anderthalbmal so häufig wie submontan, an Osthängen 1,4-mal so häufig wie in der Ebene (Bundeswaldinventur, Ursache nicht erfasst). Dobbertin 2002 ist gelesen, behandelt aber nur Sturm; Schneebruch nach Exposition bleibt ohne eigene Messung.
 - **Teilweise geklärt, Spätfrost:** Häufigkeit je Höhenlage an acht Stationen gerechnet; je Geländeform offen.
 - **Ernte am Hang:** Erosionsraten auf Gassen in der Falllinie, Thüringer Vorgaben. **Lizenz von Schmidt u. a. 2009:** nicht geklärt.
 - Hauptwindrichtung der Schadstürme: siehe Abschnitt „Nach der Auswertung von Schäden nach Relief“ (in dieser Runde an anderer Stelle bearbeitet).
@@ -465,7 +465,7 @@ Stand nach der dritten Nachrecherche vom 23.12.2026.
 Stand nach der dritten Nachrecherche vom 23.12.2026.
 
 - **Geklärt:** Emissionsfaktoren entwässerter Waldmoore; Fördersätze NALAP im Wortlaut (Richtlinie am 31.05.2026 ausgelaufen); künstliche Biberdämme (eigener Verfahrenseintrag); Kosten von Totholz im Bach (siehe Wasserrückhalt).
-- **Teilweise:** Grundwasseranhebung nach Grabenverschluss (gemessen auf Torf in Nordschweden: 12, 6 und 9 cm in 10, 50 und 100 m Abstand); Kosten je Stau bzw. Plombe (Richtwerte, keine aktuellen deutschen Projektkosten); Überstau (junge Buchen überlebten 18 Tage Staunässe; Dauer bis zum Absterben fehlt für Buche, für Fichte mit 1–2 Wochen nur sekundär belegt); Langzeitwirkung im Moor (ein Fall aus dem Schwarzwald nach rund 30 Jahren); Sturmschäden am Waldrand (auf Versuchsflächen in Baden-Württemberg erklärte der Abstand zum westlichen Rand die Schäden nicht; der Widerspruch zweier Landesanstalten zu gestuften Rändern bleibt).
+- **Teilweise:** Grundwasseranhebung nach Grabenverschluss (gemessen auf Torf in Nordschweden: 12, 6 und 9 cm in 10, 50 und 100 m Abstand); Kosten je Stau bzw. Plombe (Richtwerte, keine aktuellen deutschen Projektkosten); Überstau (junge Buchen überlebten 18 Tage Staunässe; nach mehr als zwei Wochen Hochwasser blieben in einer bayerischen Befragung 6 % der Fichten und 17 % der Buchen ohne Schaden; die Dauer bis zum Absterben fehlt für Buche, für Fichte ist sie mit 1–2 Wochen nur sekundär belegt); Langzeitwirkung im Moor (ein Fall aus dem Schwarzwald nach rund 30 Jahren); Sturmschäden am Waldrand (auf Versuchsflächen in Baden-Württemberg erklärte der Abstand zum westlichen Rand die Schäden nicht; der Widerspruch zweier Landesanstalten zu gestuften Rändern bleibt).
 - **Offen:** Grundwasseranhebung auf Mineralboden; Kosten für den Totalrückbau von Schotterwegen; Wegerückbau im Nationalpark Hainich mit Zahlen.
 - **Förderung:** KULAP-Sätze 2022 nach Vortragsfolien des Umweltministeriums vom Juni 2022, durch zwei weitere Quellen gestützt; die Richtlinie selbst und spätere Änderungen sind nicht gelesen. Eine Nachfolge der NALAP-Richtlinie wurde nicht gefunden.
 - **Nicht bearbeitet:** Definition der Bergwiese in der Biotopverordnung; Länge der Entwässerungsgräben im Thüringer Wald; Genehmigungsdauer künstlicher Biberdämme.
@@ -515,7 +515,7 @@ Stand nach der dritten Nachrecherche vom 23.12.2026.
 - Sterblichkeit nach Dauerverbiss für Eiche, Ahorn und Buche; Ausfall nach Fegen; Verbiss und Äserhöhe des Muffelwilds.
 - Undichtigkeit von Zäunen und Wirksamkeit des Einzelschutzes gegen Verbiss.
 - Kreisgutachten 2016–2025 je Baumart und Arbeitsanleitung zum forstlichen Gutachten: nicht öffentlich gefunden.
-- Schäle: Wertverlust in Prozent nur für Fichte belegt; Fäule und Wertverlust an Edellaub und Douglasie, Mengen für Dam- und Muffelwild fehlen. Edellaub: Thüringer Gutachten 2,4 % (2022) gegen 0,06 % in der Bundeswaldinventur, Abstand nicht erklärt.
+- Schäle: Wertverlust in Prozent nur für Fichte belegt (zusätzlich 21–26 % des Bestandeswerts bei starker Schäle, Altvatergebirge); Fäule und Wertverlust an Edellaub und Douglasie, Mengen für Dam- und Muffelwild fehlen. Edellaub: Thüringer Gutachten 2,4 % (2022) gegen 0,06 % in der Bundeswaldinventur, Abstand nicht erklärt.
 - Form der Dichtewirkung auf den Verbiss: umstritten (stetig flach, Stufe oder kein Zusammenhang).
 
 ## Aus der Recherche zu den übrigen Wildarten (20.12.2026)
@@ -671,7 +671,7 @@ Offenland: sieben Einträge unter `offenland/` (Überblick mit 37 Flächenarten 
 - **Erledigt (Offenland):** Entbuschungskosten nach Dichte des Gehölzes; Bergwiesenfläche des Naturschutzgroßprojekts; Bundeswerte 2025 der Fels- und Schutthalden-Lebensraumtypen (8150, 8160 und 8230 neu ungünstig, 8210 und 8220 günstig); doppelter Steckbrief zu Weinbergsbrachen; NALAP-Sätze im Original (bis 31.05.2026); Kosten für Plaggen, Schoppern, Heidemahd und Brennen (Niedersachsen, um 2003 und heute; keine Thüringer Werte).
 - **Nur sekundär belegt:** KULAP-Sätze 2022 nach Vortragsfolien des Umweltministeriums vom Juni 2022, durch zwei weitere Quellen gestützt; die Richtlinie selbst und spätere Änderungen sind nicht gelesen; Hundegeld im Landeswald; Trefferlage bei Bewegungsjagden.
 - **Streitpunkte:** gesetzlicher Schutz von Hecken in Thüringen (Kartierdaten gegen Gesetzeswortlaut); Unfallversicherungsschutz von Hundeführern.
-- **Offen:** Thüringer Erhaltungszustände je Offenland-Lebensraumtyp (nicht veröffentlicht gefunden); Nachfolge der NALAP-Richtlinie (nicht gefunden); Kosten der Trassenpflege je ha; Wildschäden auf Wiesen und Äckern am Waldrand; Thüringer Sukzessionsmessungen außer einem Gebiet; Thüringer Nachsuchenzahlen und Erfolgsquoten; deutsche Verletzungsraten von Jagdhunden; Wirkung von Schutzwesten.
+- **Offen:** Thüringer Erhaltungszustände je Offenland-Lebensraumtyp (nicht veröffentlicht gefunden); Nachfolge der NALAP-Richtlinie (nicht gefunden); Kosten der Trassenpflege je ha; Wildschäden auf Wiesen und Äckern am Waldrand (Wiesen: 0,16–1,47 Wühlschäden je ha und Jahr in drei Gebieten Baden-Württembergs; Jahreszeit, Waldabstand und Thüringer Werte fehlen); Thüringer Sukzessionsmessungen außer einem Gebiet; Thüringer Nachsuchenzahlen und Erfolgsquoten; deutsche Verletzungsraten von Jagdhunden; Wirkung von Schutzwesten.
 - **Nicht bearbeitet (Offenland):** Thüringer Flächen je Offenland-Lebensraumtyp; Flächenverluste seit 2000.
 - **Jagdhunde, Nachtrag:** Verletzungsraten sind nur für Tschechien belegt; die Suche nach Thüringer Nachsuchenzahlen und Erfolgsquoten blieb ohne Fund.
 
@@ -1002,7 +1002,7 @@ Verjüngung in Lücken und Betriebsmodul: Erledigt sind die Höhe auf Freifläch
 ## Nach der Berichtigung des Wirtschaftsmoduls (24.12.2026), offen
 
 - Unternehmerpreise der Holzernte in Thüringen nach Durchmesser. Im schwachen Nadelholz (20 cm) rechnet das Modell mit 42 €/Fm. Vergaben und Richtpreise aus anderen Ländern liegen bei 19–30 €/Fm und stützen den niedersächsischen Wert (23). Vorschlag bis etwa 0,3 Fm Stückmasse: 28 €/Fm, Spanne 19–40. Für kleine Privathiebe fehlt ein Beleg.
-- Arbeitszeit für motormanuelle Ernte von Laubholz bis 35 cm Brusthöhendurchmesser: Belege zwischen 0,12 und 1,0 h/Efm, Mittel aus 86 Hieben 0,43 (zweite Hand). Es fehlt die Trennung nach Baumart und Durchmesser.
+- Arbeitszeit für motormanuelle Ernte von Laubholz bis 35 cm Brusthöhendurchmesser: Belege zwischen 0,12 und 0,91 h/Efm. Der früher hier genannte Wert 0,43 gilt für Nadel-Langholz im Altersklassenwald (24 Hiebe, Schätzwerte der Revierleiter) und gehört nicht hierher. Es fehlt die Trennung nach Baumart und Durchmesser.
 - Üblicher Hiebsatz je ha, den Thüringer Privatwaldbetriebe über 100 ha der Berufsgenossenschaft melden.
 - Ausgebrachte Kirrmengen in Thüringen (bisher eine Befragung aus Bayern und eine Schätzung aus Rheinland-Pfalz).
 - Grundsteuer: Käfer-Kahlflächen bleiben Forstfläche (geklärt). Offen sind nur dauerhafte Lichtungen.
