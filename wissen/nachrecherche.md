@@ -2,21 +2,7 @@
 
 Diese Liste sammelt nach der zweiten Recherche-Runde (Stand 2026-12-19) alle offenen Fragen, unbelegten Aussagen, Widersprüche und Themenlücken der Wissensbasis, gegliedert nach Themenblock; jede Zeile sagt, was zu tun ist und wohin das Ergebnis gehört.
 
-Abkürzungen: „Eintrag“ meint eine Datei unter `wissen/`, „Steckbrief“ eine Datei unter `quellen/`, „Kennzahl“ eine `id` in `wissen/zahlen/*.json`. Erledigtes wird gestrichen (~~so~~) und im betroffenen Eintrag vermerkt; die in Runde 2 erledigten Punkte aus Runde 1 stehen gesammelt in Abschnitt 0. Wie die Widersprüche aus Runde 1 aufgelöst wurden, beschreibt `widersprueche-aufgeloest.md`.
-
-## 0. In Runde 2 erledigt (gestrichen)
-
-- ~~ThürWaldG amtlich prüfen, Zitate vereinheitlichen, 1. DVO 2024 statt 1995~~ – Steckbriefe `thuerwaldg-2026-amtlich`, `thuer-1-dvo-waldg-2024`; Abschnitt 6 „gesamtes Thüringer Waldrecht nur Verlässlichkeit mittel“ damit ebenfalls erledigt.
-- ~~ThürNatG §§ 15, 18, 20–22, 31, 36; ThürWG §§ 1, 26, 28, 29; ThürVermGeoG §§ 10, 13, 14, 25, 33; 5. DVO; WaldEAbgV; ThürNPHG § 2; ThürNRG §§ 44, 49, 51~~ – am amtlichen Portal gelesen (Block recht-thueringen-amtlich).
-- ~~Widersprüche Nationalparkfläche Hainich, Schadfläche Thüringen nach 2018, Schall-et-al.-Dubletten, Gamma-Diversität, Kyrill-Kahlfläche-Dublette, Erntekosten Plenterwald, Pferdekosten, FBG-Paragraf~~ – aufgelöst in `widersprueche-aufgeloest.md` (Abschnitte 1, 5, 6, 8, 10, 13).
-- ~~Fehlende Themen: Nieder- und Mittelwald, Versicherungen, Windenergie, Ökokonto, Vertragsnaturschutz, CO2-Projekte, Bestattungswald, Brennholz-Selbstwerbung, Wildbret, Jagdpacht-Erlöse, Schlucht-, Auen-, Moor- und Eichen-Trockenwälder, Kiefern- und Eichenschädlinge, Mäuse, Spätfrost, Schneebruch, Pflanzenschutzrecht, Feuersalamander, Hainich-Käfer und -Pilze, Leitungsrechte, Baulasten, Widmung von Wirtschaftswegen, CMIP6/SSP, Waldrecht aller 16 Länder~~ – Einträge angelegt (Status teils „offen“, siehe Abschnitt 5).
-- ~~Möller (1922): Der Dauerwaldgedanke~~ – Steckbrief `moeller-1922-dauerwaldgedanke` (gelesen im Springer-Neudruck 1935).
-- ~~Zahl der FBG in Thüringen~~ – Zeitreihe 2018–2024 in `alltag/betreuung-thueringenforst-fbg.md`.
-- ~~Eigenjagd-Mindestgrößen Berlin, Brandenburg, Hamburg, Hessen, Bayern, Baden-Württemberg, Niedersachsen, NRW, Rheinland-Pfalz, Sachsen, Sachsen-Anhalt, Schleswig-Holstein~~ – in `wild-jagd/eigenjagdbezirk-mindestgroessen.md` bestätigt (Brandenburg amtlich bei BRAVORS; Niedersachsen in den Länderblöcken; Vorbehalte zu Portalausfällen siehe 1.1).
-- ~~Thüringer Waldbauvorgaben ganz unbekannt~~ – teilweise: Anlage 6 der DO Waldbau ausgewertet (`oekonomie/waldbauvorgaben-thueringenforst.md`); Rest siehe 4.1. Nachtrag 19.12.2026: Hauptteil und Anlagen 7–9 der DO über das Internet Archive gefunden und ausgewertet (Steckbrief `thueringenforst-2015-dienstordnung-waldbau`, Kennzahlen `zahlen/waldbauvorgaben-thueringen.json`).
-- ~~Thüringer Holzerlöse und Kostensätze ganz unbekannt~~ – teilweise: Staatswald-Mittelwerte 2014–2024 (`oekonomie/holzpreise-thueringen.md`, `oekonomie/kostensaetze-thueringen.md`); Rest siehe 4.7.
-- ~~Ordner `wissen/arten/` leer~~ – enthält jetzt drei Einträge (Verlagerung der Artenporträts siehe 1.4).
-- ~~Freigrenze Niedersachsen im Kauf-Eintrag (1 ha nach DNotI 2019)~~ – bei der Vollständigkeitsprüfung am 19.12.2026 korrigiert: `kauf/grundstueckverkehr-genehmigung.md` nennt jetzt unter 0,5 ha seit 01.09.2022 [ngrdstlwg-2022, § 1 Abs. 1]; Kennzahl `kauf-freigrenze-grdstvg-ni` trägt `verweis` auf `rlnord-ni-freigrenze-grdstvg`.
+Abkürzungen: „Eintrag“ meint eine Datei unter `wissen/`, „Steckbrief“ eine Datei unter `quellen/`, „Kennzahl“ eine `id` in `wissen/zahlen/*.json`. Geklärtes wird hier entfernt und steht im betroffenen Eintrag; zuletzt nachgeführt am 26.12.2026. Wie die Widersprüche aus Runde 1 aufgelöst wurden, beschreibt `widersprueche-aufgeloest.md`.
 
 ## 1. Blockübergreifende Aufgaben
 
@@ -38,13 +24,13 @@ Die Landesrechtsportale von Thüringen und Sachsen-Anhalt (juris) untersagen in 
 ### 1.2 Gesperrte oder nicht erreichbare Quellen (von Hand im Browser abrufen)
 
 - **Thüringer Behörden hinter Captcha:** Liste der Wald-Lebensraumtypen mit Flächen, Vergleich der Erhaltungszustände 2013/2019, Hinweisschreiben zum Landesprogramm Extremwetter vom 05.02.2026.
-- **Geoportal Thüringen und TLBG-Shop** (zuletzt Ausfallseite, 403 oder Wartung): README Höhendaten 2020–2025 mit Rasterweite, Kachelgröße und Höhengenauigkeit; amtliche Ankündigung des Lizenzwechsels. Dass das DGM1 aus Laserscanning stammt und 2020–2025 beflogen werden sollte, belegen Vergabebekanntmachungen.
+- **Geoportal Thüringen und TLBG-Shop** (zuletzt Ausfallseite, 403 oder Wartung): Höhengenauigkeit und Flugjahr des DGM1 (die amtliche Beschreibung nennt beides nicht); amtliche Ankündigung des Lizenzwechsels. Dass das DGM1 aus Laserscanning stammt und 2020–2025 beflogen werden sollte, belegen Vergabebekanntmachungen.
 - **bfn.de (Zeitüberschreitung, zuletzt 23.12.2026):** Tabelle zum FFH-Bericht 2025 für 91D0, 91E0, 91F0 und 9410; BfN-Skript 352.
 - **ThüringenForst:** Der Ordner `/fileadmin/user_upload/` ist für automatische Abrufe gesperrt; neue Broschüren von Hand laden.
 - **Fachzeitschriften mit Bot-Schutz:** Knoke 2009 und Zingg bzw. Bachofen 2009 (SZF); Rezension der Hainich-Käfermonografie bei Zobodat.
 - **Lizenzseiten:** DWD (Klimaatlas) und CDC (Spitzen-van der Sluijs 2016).
-- **Fachartikel zu Rewilding und Feuersalamander** (Zugang gesperrt): Sinsch 2024, Cayuela 2019, Ciucci 2015, Dunn-Capper 2024 und weitere, siehe Beschaffungsliste.
-- **Weitere:** Hinweise des ULD zu Wildkameras, Bremer Förderrichtlinie Forst (gefunden, nicht gelesen).
+- **Fachartikel zu Rewilding und Feuersalamander** (Zugang gesperrt): Sinsch 2024, Dunn-Capper 2024 und weitere, siehe Beschaffungsliste.
+- **Weitere:** Bremer Förderrichtlinie Forst (gefunden, nicht gelesen).
 
 ### 1.3 Literaturwünsche (nicht frei zugänglich, kein Steckbrief)
 
@@ -112,7 +98,7 @@ Neu gefasst am 23.12.2026: Beantwortetes ist gestrichen. Was hier steht, war am 
 - **Anfrage Forstamt:** ein Waldbaukonzept mit Zieldurchmessern, Mindestvorräten und Überführungszeiträumen. Es würde bayerische und niedersächsische Ersatzwerte im Parametersatz ersetzen (Zielstärken, Umtriebszeiten).
 - Dauerwald: Flächenanteil in Thüringen; für Deutschland eine Inventurzahl statt der Expertenschätzung von 30 %.
 - Altersklassen: Die Landessumme liegt vor (`bwi-th-flaeche-alter-*`); die Aufteilung je Baumart fehlt.
-- Nieder- und Mittelwald: Flächen nach BWI 2022; Kosten und Erlöse nach 2006; Ergebnisse von MaLiWa (bis 2029).
+- Nieder- und Mittelwald: Flächen nach BWI 2022; deutsche Kosten und Erlöse nach 2006 (eine französische Modellrechnung liegt vor [bessaad-2021-mittelwald-bodenertragswert]); Ergebnisse von MaLiWa (bis 2029).
 - Kosten von Femel- und Saumschlag; Mehraufwand der Holzernte bei der Überführung.
 - Verjüngung: Ausfall von Tanne und Douglasie nach Pflanzung und aller Kulturen in den Dürrejahren ab 2018 in Thüringen; Saatmengen und Saaterfolg für Eiche und Tanne; Ausfallunterschiede zwischen Herkünften.
 - Nachrangig, nur durch Anfrage: Zielstärken Lärche und Douglasie in der Hessischen Waldbaufibel; Versuch Bu 241 (65 oder 60 cm); Zielvorrat bei Hessenmöller et al. 2018 (388 oder 377 m³/ha).
@@ -142,7 +128,7 @@ Neu gefasst am 23.12.2026: Beantwortetes ist gestrichen. Was hier steht, war am 
 
 - **Anfrage Ministerium und ThüringenForst:** Habitatbaum- und Totholzkonzept 2009, Geltung nach 2015, Verhältnis zum „Hochstuppenerlass“ 2024. Drei Vorgaben im Parametersatz hängen davon ab.
 - Totholz Thüringen: Zunahme 2012–2022 (8,95 oder 8,1 m³/ha) und Eichentotholz (1,1 oder 1,2 m³/ha); an der BWI-Ergebnisdatenbank nachrechnen.
-- Bildungsraten von Mikrohabitaten je Baumart und Durchmesser (Zustände sind belegt).
+- Bildungsraten von Mikrohabitaten je Typ und beobachtet statt gerechnet; für Buche und Tanne liegt eine Modellrate über alle Typen vor (0,95 und 0,52 % je Baum und Jahr) [courbaud-2017-mikrohabitat-bildungswahrscheinlichkeit].
 - Nutzungsfreie Waldfläche: Reihe ab 15.632 ha (2013) mit gleicher Abgrenzung.
 - **Anfrage TLUBN:** Status von Kurzhornschröter, Kopfhornschröter, Eremit, *Cucujus cinnaberinus*, *Limoniscus violaceus*, *Rhysodes sulcatus* und *Carabus menetriesi*; heutige Meldung von 91F0; Holzkäfer-Monitoring; Feuersalamander und Bsal nach 2021. Artenliste der Hohen Schrecke beim Projektträger.
 - Rote-Liste-Kategorien Deutschlands für Brutvögel und Holzkäfer.
@@ -157,7 +143,7 @@ Neu gefasst am 23.12.2026: Beantwortetes ist gestrichen. Was hier steht, war am 
 - **Anfrage untere Jagdbehörden oder Landesjagdverband:** erzielte Pachtpreise in Gemeinschaftsjagdbezirken. Belegt sind nur Untergrenzen von 6 und 10 €/ha und Jahr.
 - Wildbret: Thüringer Durchschnittsgewichte aufgebrochener Stücke; Ankaufspreise des Wildhandels und Thüringer Preislisten.
 - Wilddichte und Zuwachs: Messungen in Thüringen außerhalb des Hainichs; Nettozuwachs von Schwarzwild an einem deutschen Bestand.
-- Jagdmethoden: Zeitaufwand der Pirsch; Wirkung von Bewegungs- und Schwerpunktjagd auf den Verbiss. Eine Aufschlüsselung der Jagdunfälle nach Jagdart gibt es nicht.
+- Jagdmethoden: Zeitaufwand der Pirsch; Wirkung von Bewegungs- und Schwerpunktjagd auf den Verbiss. Jagdunfälle nach Jagdart: nur eine unsystematische Sammlung von 1961–1992 (35,5 % auf Treib- und Gesellschaftsjagden) [karger-1996-jagdunfaelle-deutschland], keine Raten.
 - Luchs und Wolf: amtliche Zahl der seit 2024 ausgewilderten Luchse; Göttinger Schalenwildmonitoring; deutsche Studie zur Wirkung auf den Verbiss; Managementplan nach § 22d BJagdG.
 - Fallwildanteil der Rotwildstrecke aus Drs. 7/7755.
 - Eigenjagd: § 5 SJG amtlich; Ländervergleich zur Unterbrechung durch Wege und Gewässer; Brandenburger 100-m-Regel im Eintrag prüfen.
@@ -166,9 +152,9 @@ Neu gefasst am 23.12.2026: Beantwortetes ist gestrichen. Was hier steht, war am 
 ### 4.6 Klima, Baumarteneignung, Schäden, Großereignisse
 
 - **Anfrage ThüringenForst (Waldschutz):** Winterbodensuche und Forleulen-Schwelle; Schwammspinner 2020; Fraßflächen 2005–2020; Mäuseschäden seit 1981; Spätfrost-Schadflächen; Erhebungsweise der Befallsmeldungen.
-- H/D-Schwellen für Schneebruch je Baumart; Anfälligkeit der Laubbäume; Schnee- und Duftbruch in Thüringen 1990–2005; Eisanhang.
+- H/D-Schwellen für Schneebruch je Baumart; Anfälligkeit der Laubbäume gegen Schnee; Schnee- und Duftbruch in Thüringen 1990–2005. Eisanhang: Anfälligkeit je Baumart ist belegt [klopcic-2020-eisbruch-baumarten], Eislasten in Mitteldeutschland fehlen.
 - Befallsrisiko der Fichte nach Alter und Trockenheit für Thüringen (Alter bisher Harz; nach Relief gerechnet, `rs-bwi-*`); beobachtete Buchdrucker-Phänologie.
-- Spätfrost: Temperaturschwellen für Nadelbäume und Stieleiche.
+- Spätfrost: Schwellen für Fichte und Douglasie nach dem Austrieb. Der Schadbeginn ist für Stieleiche und Tanne belegt [sakai-1987-frost-survival].
 - Kyrill: Schadfläche in Thüringen (2,1 % ist eigene Rechnung); Schadholz nach Ursache vor 2006.
 - Thüringer Mengen oder Flächen: Eschentriebsterben, Rußrindenkrankheit, Buchenkomplex nach 2019, Prachtkäfer, Diplodia.
 - Thüringer Kosten für Monitoring, Käfersanierung und Bekämpfung des Eichenprozessionsspinners.
@@ -258,7 +244,7 @@ Andere Länder:
 
 ### 4.10 Alltag (Wegerechte, Betreten, Versicherungen, Holzdiebstahl)
 
-- Versicherungen: Prämien für Einzelverträge aus unabhängiger Quelle; weitere FBG mit Gruppentarif; Schadenquoten; Rechtsschutz.
+- Versicherungen: Prämien für Einzelverträge aus unabhängiger Quelle; versicherter Anteil im deutschen Privatwald (drei weitere Arbeiten nennen keine deutsche Zahl); weitere FBG mit Gruppentarif; Schadenquoten; Rechtsschutz.
 - Leitungsrechte: Schutzstreifen für Stromfreileitungen aus einer Quelle außerhalb der Netzbetreiber; Regelwerke DVGW G 463 und W 400-1 im Original; Altleitungen nach DDR-Norm; Entschädigung im Wald (LG Magdeburg 9 O 593/10, BGH V ZR 273/20); Eigentum am Trassenholz.
 - Baulasten: Gebühren für Auskünfte; Häufigkeit auf Waldgrundstücken.
 - Wirtschaftswege: Anteil gewidmeter Wege; Wegesatzungen und Wegebeiträge; Thüringer Urteile zur Verkehrssicherung.
@@ -285,7 +271,7 @@ Andere Länder:
 ### 4.12 Ernte- und Arbeitsverfahren
 
 - **Anfrage ThüringenForst:** Anweisung zu Bodenschutz und Spurtiefe (60-cm-Grenze nur aus einer Medieninformation); Merkblatt „Grundsätze der Walderschließung“.
-- Wegebau: eine abgerechnete Neubaumaßnahme nach 2020 mit Summe und Länge; Anteil von Neubau und Ausbau in den Staatswaldzahlen. Traktionshilfswinde: Thüringer Kostensatz.
+- Wegebau: eine abgerechnete Neubaumaßnahme nach 2020 mit Summe und Länge; Anteil von Neubau und Ausbau in den Staatswaldzahlen. Traktionshilfswinde: Kosten des Harvesters mit Winde und Thüringer Kostensatz; für den Forwarder liegt eine österreichische Zeitstudie vor (rund 9,1 €/m³) [holzfeind-2018-winch-assisted-forwarder].
 - Bestandesschäden je Hieb nach Verfahren: Primärstudie; Harrer 2016, Forbrig 2004 und Wirth 2007 (Pferd) lesen.
 - Regeneration befahrener Böden auf Thüringer Standorten.
 - Wegepflege: Sind die 0,50–1,00 €/lfm bei Helbig 2022 Jahreswerte?
@@ -295,7 +281,7 @@ Andere Länder:
 
 - CMIP6: SSP1-2.6 des DWD (im Januar 2027 erneut prüfen); Wasserbilanz je Naturraum; Kreiswerte.
 - **Anfrage TLUBN:** Titelzahl und gleiche Beobachtungswerte der Kreissteckbriefe; Lizenz der naturräumlichen Gliederung; Fläche des Naturraums 1.3.6; Lebensraumtypenkarte und BÜK200 als Datei; Flächen der Schutzgebiete.
-- DGM1: Rasterweite, Höhengenauigkeit und Stichtag des Lizenzwechsels an amtlicher Stelle (`geo-aufloesung-dgm1`, schaetzung); Gipfelhöhen aus dem DGM.
+- DGM1: Höhengenauigkeit, Flugjahr je Kachel und Stichtag des Lizenzwechsels (Rasterweite 1 m ist amtlich belegt); Gipfelhöhen aus dem DGM.
 - Hainich: Abgrenzung der Flächenangaben 130 km², 15.000 ha und 22.000 ha.
 - Eigene Verschneidungen: Waldanteil der neun Naturräume ohne Angabe; Naturräume mit Wuchsbezirken; FFH-Flächen der Szenarioräume außer Hainich.
 - Forstliche Klimabereiche als Geodaten (Anfrage FFK Gotha, sonst aus DWD-Rastern rechnen).
@@ -342,7 +328,7 @@ Kennzahlen mit Status „offen“ (Stand 23.12.2026): 44 von 13.742, davon 17 in
 - **Schutzkosten** (`verfahren/zaun-und-einzelschutz.md`, `wild-jagd/wildeinfluss-verjuengung.md`): Preisstand 2012.
 - **Wildkatze Hainich:** Webseite ohne Methode (siehe 2.2).
 - **Selbstdarstellungen der Träger:** `rewilding/hohe-schrecke.md` (Flächen, Kosten), `dbu-naturerbe.md` (Artenvielfalt), `rewilding-europe-gebiete.md` (Südkarpaten und übrige Gebiete außer Apennin). `knepp-estate.md` (Besatz und Kritik), `oder-delta.md` und `oekonomie/co2-klimaschutzprojekte.md` stützen sich seit 23.12.2026 zusätzlich auf unabhängige Quellen; beim Wald-Klimastandard fehlt weiter eine wissenschaftliche Bewertung.
-- **Einzelne Quellen:** `oekonomie/windenergie-im-wald.md` (Flächenbedarf: Fachagentur, dazu Erfahrungswert der Staatsregierung Bayerns; unabhängige Messung fehlt), `waldbau/niederwald-mittelwald.md` (Überschüsse 2006 nur aus Vortragsfolien), `arten/feuersalamander.md` (Larvenzahl und Höchstalter nur sekundär), `geodaten/hoehenmodelle-dgm-dom-thueringen.md` (Rasterweite, Lizenzwechsel), `alltag/leitungsrechte-schutzstreifen.md` (Strom: Netzbetreiber; Gas und Wasser: Angaben aus zweiter Hand zum Regelwerk).
+- **Einzelne Quellen:** `oekonomie/windenergie-im-wald.md` (Flächenbedarf: Fachagentur, dazu Erfahrungswert der Staatsregierung Bayerns; unabhängige Messung fehlt), `waldbau/niederwald-mittelwald.md` (Überschüsse 2006 nur aus Vortragsfolien), `arten/feuersalamander.md` (Larvenzahl und Höchstalter nur sekundär), `geodaten/hoehenmodelle-dgm-dom-thueringen.md` (Lizenzwechsel), `alltag/leitungsrechte-schutzstreifen.md` (Strom: Netzbetreiber; Gas und Wasser: Angaben aus zweiter Hand zum Regelwerk).
 - **Wegebaukosten Thüringen:** `th-wegeneubau-lkw-weg-kalkulation` ist ein undatierter grober Anhalt der Landesforstanstalt.
 - `medien/medien-uebersicht.md` bleibt Wegweiser ohne Belegfunktion.
 
@@ -350,22 +336,19 @@ Kennzahlen mit Status „offen“ (Stand 23.12.2026): 44 von 13.742, davon 17 in
 
 - Schelhaas u. a. 2018: Einheiten der Klimagrößen weiter ungeklärt. Klären lässt es sich an den Referenzkurven der Zusatzdatei 3; sie ist frei, muss aber von Hand geladen werden. Der Kern braucht das Modell nicht.
 - Bessere Standortgröße für den Zuwachs: mehrere Höhenmessbäume je Probepunkt oder Standortsdaten.
-- Lichtkoeffizienten: Fichte, Douglasie und Lärche sind belegt und im Kern. Offen bleiben Koeffizienten für Tanne, Edellaubholz und Weichlaubholz. Belegt sind nur Lichtwerte: 4,6–6,2 % unter Tanne, höchstens 1,6 % in Mischbeständen mit Hainbuche.
-- Erledigt: Abgangskennziffern der Bundeswaldinventur (Steckbrief `thuenen-2026-bwi-rohdaten-api`).
-- Neu, bei der nächsten Eichung zu prüfen: Frisch abgestorbene Bäume (Merkmal `damage_dead`) galten in den bisherigen Auswertungen als lebend. In Thüringen sind das 2022 277 Probebäume gegen 897 mit der Kennziffer für tote Bäume.
+- Lichtkoeffizienten: Fichte, Douglasie und Lärche sind belegt und im Kern. Für Tanne gibt es nur einen gerechneten Wert (0,345, Südwestdeutschland) [forrester-2014-light-absorption-stand-model]; Edellaubholz und Weichlaubholz fehlen. Belegt sind nur Lichtwerte: 4,6–6,2 % unter Tanne, höchstens 1,6 % in Mischbeständen mit Hainbuche.
 
 ## Aus dem Betriebsjahr und der Auswertung zu Sterblichkeit und Licht (19.12.2026)
 
 - Teilweise geklärt: Sterberaten je Baumart, Land, Höhenstufe und Durchmesser 2012–2022 sind aus der Bundeswaldinventur gerechnet (`bwi-sterberate-*`). Es sind Untergrenzen, weil geräumte tote Bäume als entnommen zählen. Offen bleibt der Käferbefall je Höhenstufe und Jahr.
 - Sollwert für den Einwuchs im Buchen-Plenterwald: belegbar etwa 4 bis 17 je ha und Jahr; die Herkunft des Werts 60 ist weiter ungeklärt.
-- Widerspruch beim Sterben dünner Buchen (Holzwarth 1999–2007 gegen Exploratorien 2009–2016): keine neue Quelle. In der Inventur sterben Bäume unter 15 cm am häufigsten.
+- Widerspruch beim Sterben dünner Buchen (Holzwarth 1999–2007 gegen Exploratorien 2009–2016): Die Inventur 2023 derselben Hainich-Fläche ist als offener Datensatz beschrieben [schorn-2026-hainich-wiederholungsinventur]; Sterberaten daraus sind noch zu rechnen. In der Inventur sterben Bäume unter 15 cm am häufigsten.
 - Lichtdurchlass unter Edellaubholz; Anhang S1 zu Hülsmann 2018; Zusatzmaterial zu Holzwarth 2013.
 
 ## Aus der Reparaturrunde 1 (20.12.2026)
 
 - Datensatz, der Verbiss, Pflanzenzahl und Überleben je Baumart zusammen enthält; Thüringer Verbiss- und Schälgutachten nach 2013 mit Werten.
 - Abstand zwischen Leittriebverbiss der Bundeswaldinventur 2022 und der Thüringer Inventur 2013: echter Rückgang oder geänderter Aufnahmeschlüssel?
-- Erledigt: Höhenwachstum der Tanne im Schatten (`kk-hoehe-licht-tanne-*`).
 - Nachwachsen des Fichtenvorrats nach der Kalamität; Klumpung des Befalls zwischen bewirtschafteten Beständen.
 - Methodenunterschied Meldewesen gegen Einschlagsstatistik; Bezugszeitraum der 51.000 Fm Sturmholz 2025.
 
@@ -386,21 +369,17 @@ Kennzahlen mit Status „offen“ (Stand 23.12.2026): 44 von 13.742, davon 17 in
 - **Teilweise geklärt:** Sturm- und Käferschäden 2012–2022 nach Relief (`rs-bwi-*`). Offen bleiben Kyrill und Friederike als Einzelereignisse; Clasen u. a. 2008 ist nicht frei.
 - **Topex:** Quantile des Lothar-Modells sind nicht veröffentlicht gefunden. Der Widerspruch zwischen Schmidt 2009 und Albrecht 2009 bleibt; die Inventur zeigt keinen Zuschlag am Westhang.
 - **Flachgründigkeit und Sturm** auf Muschelkalk-Rendzinen: offen.
-- **Erledigt, besonnte Ränder:** Ränder geräumter Käferflächen wurden je Jahr zu 12 % befallen, belassene zu 7 %, das Bestandesinnere zu 1–4 %; Südränder im zweiten Jahr doppelt so oft wie Nordränder (Bayerischer Wald).
-- **Erledigt:** Ausbreitungsdistanz (65,7 % innerhalb 100 m, 96,4 % innerhalb 500 m).
-- **Buche:** Hainich 2018–2022 weiter ohne veröffentlichte Sterberate. Ersatz Hessen: Reservat rund 1,1, bewirtschaftet rund 2,3 % je Jahr.
+- **Buche:** Hainich 2018–2022 weiter ohne veröffentlichte Sterberate (Stammzahl 505 je ha 2013, 439 im Jahr 2023; Rate aus dem Datensatz zu rechnen). Ersatz Hessen: Reservat rund 1,1, bewirtschaftet rund 2,3 % je Jahr.
 - **Widersprüche bei Dürre** zu Gründigkeit und Bestandesrand bestehen fort.
 - **Teilweise geklärt, Schneebruch:** Kronenbruch der Fichte ist hochmontan rund dreimal, montan anderthalbmal so häufig wie submontan, an Osthängen 1,4-mal so häufig wie in der Ebene (Bundeswaldinventur, Ursache nicht erfasst). Dobbertin 2002 ist gelesen, behandelt aber nur Sturm; Schneebruch nach Exposition bleibt ohne eigene Messung.
 - **Teilweise geklärt, Spätfrost:** Häufigkeit je Höhenlage an acht Stationen gerechnet; je Geländeform offen.
 - **Ernte am Hang:** Erosionsraten auf Gassen in der Falllinie, Thüringer Vorgaben. **Lizenz von Schmidt u. a. 2009:** nicht geklärt.
-- Hauptwindrichtung der Schadstürme: siehe Abschnitt „Nach der Auswertung von Schäden nach Relief“ (in dieser Runde an anderer Stelle bearbeitet).
 
 ## Aus der Recherche Rewilding in Thüringen (20.12.2026)
 
 Stand nach der dritten Nachrecherche vom 23.12.2026.
 
-- **Geklärt:** Auerhuhn (20–30 Tiere seit Jahren, 520 Auswilderungen 2010–2025; der Antrag 8/3458 wurde im Landtag beraten); Erstattung für den Possen (seit 2026 dauerhaft); Wildkatzenkorridor am Hainich (1,2 km lang, 50 m breit, Pflanzung ab 2007, erster genetischer Nachweis 2012).
-- **Teilweise:** Luchs (bundesweiter Bericht für 2024/25 gelesen: erste Fortpflanzung im Thüringer Wald seit 150 Jahren; Thüringer Zahlen für 2026 nur aus Mitteilungen des NABU); Totholz und Absterben im Nationalpark Hainich nach der Dürre (rund 75 m³/ha liegend auf einer Fläche von 28 ha; die Wiederholungsaufnahmen dieser Fläche sind 2026 als Datenaufsatz erschienen, aber noch nicht gelesen); Sicherung in der Hohen Schrecke (rund 370 Habitatbäume im Grundbuch gesichert).
+- **Teilweise:** Luchs (bundesweiter Bericht für 2024/25 gelesen: erste Fortpflanzung im Thüringer Wald seit 150 Jahren; Thüringer Zahlen für 2026 nur aus Mitteilungen des NABU); Totholz und Absterben im Nationalpark Hainich nach der Dürre (rund 75 m³/ha liegend auf einer Fläche von 28 ha); Sicherung in der Hohen Schrecke (rund 370 Habitatbäume im Grundbuch gesichert).
 - **Offen:** amtliche Gebietsliste der 5-%-Kulisse mit Flächen; Förderrichtlinie Biber (keine Veröffentlichung gefunden); amtlicher Luchs-Monitoringbericht 2025/26; parkweite zweite Wiederholungsinventur im Hainich (nicht gefunden); Inventurband „Erforschen“ Bd. 3 (2012) nur käuflich; rechtliche Sicherung der 766,7 ha in der Hohen Schrecke, Art und Dauer der Sicherung bei Kommunen und Privaten (1.285 ha) und Entschädigung für Private; aktuelle Thüringer Zahlen zu Schwarzstorch, Uhu und Habichtskauz; Lachs in der Werra; Auenrenaturierung an Werra, Saale und Unstrut (nur kurz gesucht).
 - **Nicht bearbeitet:** weitere Ganzjahresweiden mit Fläche und Besatz.
 - **Widersprüche in den Quellen, in den Einträgen vermerkt:** Datum des Kabinettsbeschlusses (23.11. oder 04.12.2018); Biberbestand 800 (2024) gegen 1.300 (2026); Moorprojekt Thüringer Wald 42 Moore/6.100 ha gegen 75 Moorkörper/6.500 ha; Flächenangaben zur Hohen Schrecke.
@@ -410,7 +389,7 @@ Stand nach der dritten Nachrecherche vom 23.12.2026.
 - Thüringen: Änderung der Jagdzeitenverordnung (Wolf 1.7.–31.10.) und Managementplan nach § 22d BJagdG am 23.12.2026 nicht verkündet gefunden; weiter verfolgen.
 - Hauptsacheentscheidungen zu § 22d BJagdG; Entscheidungen zur Rudelentnahme (Abs. 4). Drei Eilbeschlüsse sind gelesen.
 - Strecken und Muffelwild in Thüringer Wolfsgebieten vor und nach der Rudelbildung; Nahrungs- und Rissdaten aus Thüringen.
-- Amtliche Zahl der selbständigen Luchse in Thüringen; Wirkung des Luchses auf den Rehbestand in Mitteleuropa.
+- Amtliche Zahl der selbständigen Luchse in Thüringen; Wirkung des Luchses auf den Rehbestand in Deutschland (Schweizer Jura: höchstens 9 % des Bestands je Jahr, die Strecke stieg trotzdem) [molinari-jobin-2002-luchs-reh-gams-jura].
 - Nicht frei zugänglich: Lippitsch u. a. 2024.
 
 ## Aus dem Wirtschaftsmodul Stand 4 (20.12.2026)
@@ -425,11 +404,10 @@ Stand nach der dritten Nachrecherche vom 23.12.2026.
 
 Stand nach der dritten Nachrecherche vom 23.12.2026.
 
-- **Geklärt:** Häufigkeit der Mikrohabitate nach Baumart und Durchmesser; Rückkehr der Totholzkäfer nach Anreicherung (Steigerwald); Neubaurate von Schwarzspechthöhlen (auch Thüringen); Zugang und Haltbarkeit von Buntspechthöhlen in alten Eichen (Harz); Brutpaare der Spechte im Nationalpark Hainich (Stand 2009).
-- **Teilweise:** Bildungsraten der übrigen Mikrohabitate (nur eigene Schätzung; Courbaud u. a. 2017 und 2022 nicht frei); Rückkehrzeiten von Totholzkäfern, Pilzen, Höhlenbrütern, Fledermäusen und Laufkäfern nach Nutzungsaufgabe (wenige Flächen, Klima nicht getrennt); Totholzanreicherung (Nettoraten, nicht je Baumart als Zeitreihe); Ausbreitung von Waldkräutern (Brunet & von Oheimb 1998 nur sekundär); Zunderschwamm nach Durchmesser (nur Verteilung der Funde); Altwaldzeiger (Liste aus dem Alvensleber Hügelland, keine Thüringer Liste).
+- **Teilweise:** Rückkehrzeiten von Totholzkäfern, Pilzen, Höhlenbrütern, Fledermäusen und Laufkäfern nach Nutzungsaufgabe (wenige Flächen, Klima nicht getrennt); Totholzanreicherung (Nettoraten, nicht je Baumart als Zeitreihe); Ausbreitung von Waldkräutern (Südschweden, 0,3–0,5 m je Jahr am Original belegt [brunet-von-oheimb-1998-waldpflanzen-ausbreitung], Thüringer Messung fehlt); Zunderschwamm nach Durchmesser (nur Verteilung der Funde); Altwaldzeiger (Liste aus dem Alvensleber Hügelland, keine Thüringer Liste).
 - **Offen:** Rückkehrzeiten von Flechten und Moosen; Artengruppen nach Umbau von Nadel- zu Laubwald als Zeitreihe; Fledermäuse nach Totholzanreicherung; Dichten von Fledermäusen und Höhlenfolgern im Hainich; warum Spechthöhlen je nach Untersuchung sehr verschieden lange halten; Totholz- und Altersschwellen für Thüringer Kalkbuchenwälder; Wirkungskontrollen für die Thüringer Stilllegungsflächen; Mikrohabitate an starken toten Bäumen; Thüringer Habitatbaum- und Totholzkonzept 2009 im Wortlaut (nicht gefunden).
 - **Nicht bearbeitet:** Anweisung von 2024 im Wortlaut; Auslegung von „Großvögel“ in § 20 ThürNatG.
-- **Nicht frei zugänglich:** Meschede & Heller 2000, Courbaud u. a. 2017 und 2022, Christensen u. a. 2004, Gassner u. a. 2010, Flade 1994, Pakkala u. a. 2024.
+- **Nicht frei zugänglich:** Meschede & Heller 2000, Courbaud u. a. 2022, Christensen u. a. 2004, Gassner u. a. 2010, Flade 1994, Pakkala u. a. 2024.
 - Hinweis zur Güte: Die meisten Quellen wurden arbeitsteilig gelesen; vor Verwendung einer Schwelle im Artenmodell die Fundstelle nachprüfen.
 - Kernmodell: Trennung stehendes/liegendes Totholz, Durchmesser- und Zersetzungsklassen und Mikrohabitate je Baum fehlen noch; Zielgrößen und erste Ratenansätze liegen vor (`oekologie/mikrohabitate-entstehung-totholzdynamik.md`).
 
@@ -464,9 +442,8 @@ Stand nach der dritten Nachrecherche vom 23.12.2026.
 
 Stand nach der dritten Nachrecherche vom 23.12.2026.
 
-- **Geklärt:** Emissionsfaktoren entwässerter Waldmoore; Fördersätze NALAP im Wortlaut (Richtlinie am 31.05.2026 ausgelaufen); künstliche Biberdämme (eigener Verfahrenseintrag); Kosten von Totholz im Bach (siehe Wasserrückhalt).
-- **Teilweise:** Grundwasseranhebung nach Grabenverschluss (gemessen auf Torf in Nordschweden: 12, 6 und 9 cm in 10, 50 und 100 m Abstand); Kosten je Stau bzw. Plombe (Richtwerte, keine aktuellen deutschen Projektkosten); Überstau (junge Buchen überlebten 18 Tage Staunässe; nach mehr als zwei Wochen Hochwasser blieben in einer bayerischen Befragung 6 % der Fichten und 17 % der Buchen ohne Schaden; die Dauer bis zum Absterben fehlt für Buche, für Fichte ist sie mit 1–2 Wochen nur sekundär belegt); Langzeitwirkung im Moor (ein Fall aus dem Schwarzwald nach rund 30 Jahren); Sturmschäden am Waldrand (auf Versuchsflächen in Baden-Württemberg erklärte der Abstand zum westlichen Rand die Schäden nicht; der Widerspruch zweier Landesanstalten zu gestuften Rändern bleibt).
-- **Offen:** Grundwasseranhebung auf Mineralboden; Kosten für den Totalrückbau von Schotterwegen; Wegerückbau im Nationalpark Hainich mit Zahlen.
+- **Teilweise:** Grundwasseranhebung nach Grabenverschluss (gemessen auf Torf in Nordschweden: 12, 6 und 9 cm in 10, 50 und 100 m Abstand); Kosten je Stau bzw. Plombe (Richtwerte, keine aktuellen deutschen Projektkosten); Überstau (junge Buchen überlebten 18 Tage Staunässe; nach mehr als zwei Wochen Hochwasser blieben in einer bayerischen Befragung 6 % der Fichten und 17 % der Buchen ohne Schaden; an der Oder starben Buchen nach mehr als vier Wochen [glenz-2006-ueberflutungstoleranz-baeume], für Fichte sind 1–2 Wochen nur sekundär belegt); Langzeitwirkung im Moor (ein Fall aus dem Schwarzwald nach rund 30 Jahren); Sturmschäden am Waldrand (auf Versuchsflächen in Baden-Württemberg erklärte der Abstand zum westlichen Rand die Schäden nicht; der Widerspruch zweier Landesanstalten zu gestuften Rändern bleibt).
+- **Offen:** Grundwasseranhebung auf Mineralboden (gemessen ist nur der umgekehrte Eingriff: Grabenräumung senkte den Stand um 12 cm [tong-2022-grabenraeumung-kahlflaeche]); Kosten für den Totalrückbau von Schotterwegen; Wegerückbau im Nationalpark Hainich mit Zahlen.
 - **Förderung:** KULAP-Sätze 2022 nach Vortragsfolien des Umweltministeriums vom Juni 2022, durch zwei weitere Quellen gestützt; die Richtlinie selbst und spätere Änderungen sind nicht gelesen. Eine Nachfolge der NALAP-Richtlinie wurde nicht gefunden.
 - **Nicht bearbeitet:** Definition der Bergwiese in der Biotopverordnung; Länge der Entwässerungsgräben im Thüringer Wald; Genehmigungsdauer künstlicher Biberdämme.
 
@@ -474,9 +451,8 @@ Stand nach der dritten Nachrecherche vom 23.12.2026.
 
 Stand nach der dritten Nachrecherche vom 23.12.2026.
 
-- **Geklärt:** Verbreitung und Erhaltungszustand der Haselmaus in Thüringen; Waschbärstrecke 2023/24 (15.364, die Landtagszahl war vorläufig); Verjüngungsausfall je Deckung für Brombeere (Eiche) und Adlerfarn.
-- **Teilweise:** Gelbhalsmaus und Eichenmast (Dichten und Folge auf die Mast aus Ostpolen übertragen); Fruktifikation der Buche in Thüringen (nur eine Aussage für 2025, keine Zeitreihe); Siedlungsdichten in Kiefern-Fichten-Beständen (Pöllwitzer Wald, nur wertgebende Arten); Brutvögel im Hainich (nur Spechtbestände); Land-Reitgras (Lichtgrenzen aus zweiter Hand, Verarmung der Krautschicht über 50 % Deckung); Fruchtungszeit der Pilze (hessischer Kiefernforst, Nordeuropa).
-- **Offen:** Dichten von Gelbhalsmaus, Haselmaus, Baummarder und Eichhörnchen in Thüringen; Brutvogeldichten im Hainich je Waldtyp; gemessene Lichtschwelle des Land-Reitgrases (Bolte 1999) und jede Angabe zum Wolligen Reitgras; Pflanzenzahl je Deckungsstufe von Reitgras; Thüringer Liste der Altwaldzeiger; Fruchtungsmonate der Pilze in Thüringen.
+- **Teilweise:** Gelbhalsmaus und Eichenmast (Dichten und Folge auf die Mast aus Ostpolen übertragen); Fruktifikation der Buche in Thüringen (nur eine Aussage für 2025, keine Zeitreihe); Siedlungsdichten in Kiefern-Fichten-Beständen (Pöllwitzer Wald, nur wertgebende Arten); Brutvögel im Hainich (nur Spechtbestände); Land-Reitgras (Lichtgrenzen aus zweiter Hand: verdrängt Drahtschmiele unter Kiefer ab 32 % Licht; Verarmung der Krautschicht über 50 % Deckung); Fruchtungszeit der Pilze (hessischer Kiefernforst, Nordeuropa).
+- **Offen:** Dichten von Gelbhalsmaus, Haselmaus, Baummarder (Vergleich Białowieża 0,54 je 100 ha) und Eichhörnchen in Thüringen; Brutvogeldichten im Hainich je Waldtyp; gemessene Lichtschwelle des Land-Reitgrases (Bolte 1999); Wolliges Reitgras (Biomasse und Halmzahl nur aus zweiter Hand [wagner-2011-canopy-effects-vegetation]); Pflanzenzahl je Deckungsstufe von Reitgras; Thüringer Liste der Altwaldzeiger; Fruchtungsmonate der Pilze in Thüringen.
 - **Nicht bearbeitet:** Waldameisen, Laufkäfer, Schnecken, Tagfalter lichter Wälder in Thüringen; Amphibienphänologie (Naturschutzreport 31/2025, gesperrte Landesseite); Partnerpilze von Eiche, Hainbuche und Douglasie; Schutzgebietsverordnungen mit Sperrzeiten für die Holzernte; Mast und Hitze; Ursache des Insektenrückgangs im Wald; Erscheinungsjahr von LWF Wissen 86.
 - **Nicht frei zugänglich:** Flade 1994, Atlas der Brutvögel Thüringens 2022, Müller u. a. 2023, Südbeck u. a. 2005/2025.
 
@@ -484,9 +460,9 @@ Stand nach der dritten Nachrecherche vom 23.12.2026.
 
 - Grenzwerte der Thüringer Nährkraftstufen und nutzbarer Wasserspeicher je Lokalbodenform: nur gedruckt. Die Bodendatenbank im Thünen-Atlas ist von Hand zu prüfen.
 - Ergebnisse der dritten Bodenzustandserhebung für Thüringen: nicht veröffentlicht gefunden.
-- Bodenwasserschwelle: Buche belegt; Douglasie 22–30 % des pflanzenverfügbaren Wassers. Offen bleiben die Schwelle der Fichte und eine Funktion Basensättigung zu Zuwachs.
+- Bodenwasserschwelle: Buche belegt; Douglasie 22–30 % des pflanzenverfügbaren Wassers. Fichte drosselt unter 40 % des nutzbaren Bodenwassers (ein Bestand bei Tharandt, ein Sommer) [schwaerzel-2009-buche-fichte-tharandt]. Offen bleibt eine Funktion Basensättigung zu Zuwachs.
 - Erledigt: Bodenschutzkalkung wird in Thüringen bis 100 % gefördert; Stickstoffeintrag 8,7–17,6 kg je ha und Jahr. Trockenstresstage liegen für vier Thüringer Messpunkte und vier Jahre vor, die Wochenberichte fehlen.
-- Erledigt: Kohlenstoff der lebenden Bäume je Baumart und Alter für Thüringen (`bo-c-lebende-baeume-*`): im Mittel 103 t je ha, Buche 136, Fichte 103. Offen bleiben Boden und Streu je Waldtyp.
+- Kohlenstoff in Boden und Streu je Waldtyp (lebende Bäume sind belegt, `bo-c-lebende-baeume-*`).
 - Offen: Auenböden und Pelosole; Erholung verdichteter Böden auf Muschelkalk.
 - Widersprüche: Wasserspeicher an der Messstation Hainich (67 mm) gegen Entzug (85–179 mm); Kohlenstoffsenke alter Wälder; Substitutionsfaktoren.
 - Aufräumen: Interzeption und Sickerung mit dem Bereich Wasser und Landschaft abgleichen; Verweise in `co2-klimaschutzprojekte.md` und `energieholz-hackschnitzel.md`.
@@ -500,8 +476,7 @@ Stand nach der dritten Nachrecherche vom 23.12.2026.
 
 Stand nach der dritten Nachrecherche vom 23.12.2026.
 
-- **Geklärt:** Rufzeit des Moorfroschs; Tagesgang von Heupferd, Zwitscherschrecke, Strauchschrecke und Waldgrille; Erfassungszeiten aus den LWF-Kartieranleitungen; Überführung von Bearbeitungen aus BY-SA 3.0 nach 4.0 (nicht portierte Fassung). Ein Hörkalender je Waldgesellschaft liegt als eigene Folgerung vor.
-- **Teilweise:** Tageszeit der Auerhahnbalz (Aktivitätsspanne aus Bayern); Herbstbalz des Waldkauzes (Burgenlandkreis, ohne Rufzeiten); Dichten im Eichen-Hainbuchen- und Auwald (nicht aus Thüringen); Wetter und Röhren (nur Alpen); Temperatur und Heuschreckengesang (Einzelwerte); Außenpegel der Motorsäge (eine Messung in der Türkei); Apache 2.0 mit AGPL-3.0 (über die GPLv3 gefolgert).
+- **Teilweise:** Tageszeit der Auerhahnbalz (Rufgipfel 0,5–1 Stunde vor Sonnenaufgang in Schottland [abrahams-2019-auerhuhn-bioakustik], Aktivitätsspanne aus Bayern); Herbstbalz des Waldkauzes (Burgenlandkreis, ohne Rufzeiten); Dichten im Eichen-Hainbuchen- und Auwald (nicht aus Thüringen); Wetter und Röhren (nur Alpen); Temperatur und Heuschreckengesang (Einzelwerte); Außenpegel der Motorsäge (eine Messung in der Türkei); Apache 2.0 mit AGPL-3.0 (über die GPLv3 gefolgert).
 - **Offen, Vögel:** gemessener Tagesgang der Waldvögel (Singer u. a. 2025, von Hand zu laden); Verspätung der Zugvögel in den Kammlagen; Dichten im Plenterwald.
 - **Offen, weitere Laute:** Rufzeiten von Wildschwein und Eichhörnchen; Außenpegel von Harvester und Forwarder (Suva 86291 von Hand); freie Aufnahmen für Wolf (Belege möglicherweise Haushunde), Harvester und Regen im Wald.
 - **Offen, Lizenzen:** Nutzungsbedingungen von xeno-canto und Liste der gesperrten empfindlichen Arten am Wortlaut (Bot-Schutz); Widerspruch bei BirdNET 2.4 (Zenodo CC BY-NC, Projektseite CC BY-NC-SA); deutsche Portierung von BY-SA 3.0; jeder Tonbeleg vor Verwendung am Original prüfen (Lizenz, Bestimmung, Qualität).
@@ -515,7 +490,7 @@ Stand nach der dritten Nachrecherche vom 23.12.2026.
 - Sterblichkeit nach Dauerverbiss für Eiche, Ahorn und Buche; Ausfall nach Fegen; Verbiss und Äserhöhe des Muffelwilds.
 - Undichtigkeit von Zäunen und Wirksamkeit des Einzelschutzes gegen Verbiss.
 - Kreisgutachten 2016–2025 je Baumart und Arbeitsanleitung zum forstlichen Gutachten: nicht öffentlich gefunden.
-- Schäle: Wertverlust in Prozent nur für Fichte belegt (zusätzlich 21–26 % des Bestandeswerts bei starker Schäle, Altvatergebirge); Fäule und Wertverlust an Edellaub und Douglasie, Mengen für Dam- und Muffelwild fehlen. Edellaub: Thüringer Gutachten 2,4 % (2022) gegen 0,06 % in der Bundeswaldinventur, Abstand nicht erklärt.
+- Schäle: Wertverlust in Prozent nur für Fichte belegt (zusätzlich 21–26 % des Bestandeswerts bei starker Schäle, Altvatergebirge); Fäule ist auch für Esche (rund 8 m Verfärbung) und Eiche (auf die Wunde begrenzt) gemessen [vasiliauskas-stenlid-1998-esche-schaelwunden] [vasiliauskas-1998-eiche-schaelwunden]. Es fehlen Geldwert bei Edellaub, Ahorn und Douglasie, Mengen für Dam- und Muffelwild. Edellaub: Thüringer Gutachten 2,4 % (2022) gegen 0,06 % in der Bundeswaldinventur, Abstand nicht erklärt.
 - Form der Dichtewirkung auf den Verbiss: umstritten (stetig flach, Stufe oder kein Zusammenhang).
 
 ## Aus der Recherche zu den übrigen Wildarten (20.12.2026)
@@ -548,10 +523,6 @@ Stand nach der dritten Nachrecherche vom 23.12.2026.
 
 - Thüringer Datenlücken: Wirkung der Bekämpfungspflicht 2018–2024, Befall an den Rändern von Nutzungsverzichtsflächen, Brandverhalten auf Käferflächen, gemessene Rehdichten.
 - Mindestmengen beim Harvester und Umsetzkosten eines gewöhnlichen Radharvesters je Fahrt (belegt nur 2.000–3.000 € für Raupenharvester).
-
-## Stand der Nachführung (20.12.2026)
-
-Erledigt (geprüft 23.12.2026): Die Abgleichzeilen der Praxisstimmen verweisen auf die Faktencheck-Urteile; nicht jede Zeile wurde einzeln nachgelesen. Der Schwärmbeginn des Buchdruckers hängt im Ereignismodul an der Wärmesumme, die Tageslänge steuert nur die Winterruhe.
 
 ## Nach der Nachführung der Module (20.12.2026)
 
@@ -629,18 +600,17 @@ Erledigt (geprüft 23.12.2026): Die Abgleichzeilen der Praxisstimmen verweisen a
 ## Nach der vierten Runde des Faktenchecks (21.12.2026)
 
 - Amtliche Auswertung der Waldpreise nach Flächengröße.
-- Schwelle des Buchdruckerangriffs unter Trockenstress.
+- Senkung der Angriffsschwelle des Buchdruckers durch Trockenstress; der Originalversuch misst nur die Wuchskraft [mulock-1986-angriffsschwelle-buchdrucker].
 - Monatswerte des Kiefernindex; Holzverkauf als privates Risiko in der Haftpflicht.
 
 ## Nach der Recherche zum Wasserrückhalt im Wald (21.12.2026)
 
 Stand nach der dritten Nachrecherche vom 23.12.2026. Neue Werte in `zahlen/nr3-wasser.json`.
 
-- **Geklärt:** Totholz im Bach kostet rund 780–1.000 Euro je Bachkilometer; die 406 Euro des Gera-Projekts gelten je Uferkilometer. Früher berichtigt: bayerische Auswertung zum Hochwasserschutz (S. 18), Zuständigkeit für Gewässer zweiter Ordnung (Landkreis).
 - **Teilweise:** Lebensdauer von Holzbarrieren (rund 10 Jahre bis zur Verfallsgrenze, ein englischer Standort mit Nadelholz; Ausfall je Hochwasser aus fünf britischen Gebieten); Wirkung von Bachholz auf die Verweilzeit (Tieflandbach, nicht gesichert); Kosten je Stau (bayerische Kalkulation von 2010, Spundwand aus Österreich).
 - **Offen:** gemessene Wirkung von Mulden, Querabschlägen und Grabenverschluss auf Mineralboden; Wasserhaushalt von Dauer- und Plenterwald gegenüber Altersklassenwald; Bremswirkung liegenden Totholzes am Hang. Gesucht, aber nichts Lesbares gefunden; die wichtigsten Titel stehen auf der Wunschliste.
 - **Nicht bearbeitet:** Wirkung von Keylines; für Thüringen Grundwasserneubildung unter Wald nach Region, Länge der Waldgräben, Verfahrensdauern und Gebühren.
-- **Streitstände:** Erholung des Wasserhaushalts nach Kahlfläche (4 Jahre gegen 15–25 Jahre); Abflussspitzen nach Kalamität; Wirkung der Rückegassen auf Parzelle und im Gebiet; Rigolen; Kombination der Förderprogramme für dieselbe Maßnahme.
+- **Streitstände:** Erholung des Wasserhaushalts nach Kahlfläche (4 Jahre gegen 15–25 Jahre; eine Übersicht nennt meist 3–10 [brown-2005-paired-catchments-review]); Abflussspitzen nach Kalamität; Wirkung der Rückegassen auf Parzelle und im Gebiet; Rigolen; Kombination der Förderprogramme für dieselbe Maßnahme.
 - **Rechtlich offen:** Begriff der „untergeordneten Bedeutung“ eines Grabens; Einordnung eines Grundwasserstaus in einem ausgenommenen Graben; Nachfolge der Bundesprogramme nach 2026.
 - **Für die Module (Code unverändert):** Interzeption und Sickerung nach Baumart, Abflussbeiwerte, Versickerung auf Wegen und Fahrspuren, Mindestvolumen für wirksamen Rückhalt, Stückkosten und Lebensdauer der Maßnahmen, Genehmigungswege.
 
@@ -655,7 +625,7 @@ Stand nach der dritten Nachrecherche vom 23.12.2026. Neue Werte in `zahlen/nr3-w
 
 Stand nach der dritten Nachrecherche vom 23.12.2026.
 
-- **Geklärt:** bundesweite Erhaltungszustände 2025 für 3130, 3150, 3160, 3260, 3270 und 7220 (nur 3270 stabil, alle ungünstig); Fördersatz je Hektar für Stillgewässer und Feuchtwiesen (NALAP, ausgelaufen am 31.05.2026; Nachfolge: nicht gefunden); Verlandungszeit von Tümpeln einheitlich 10–20 Jahre (weiter Spielannahme).
+- **Geklärt:** bundesweite Erhaltungszustände 2025 für 3130, 3140, 3150, 3160, 3190, 3260, 3270 und 7220 (alle ungünstig) sowie 3180 (günstig); Fördersatz je Hektar für Stillgewässer und Feuchtwiesen (NALAP, ausgelaufen am 31.05.2026; Nachfolge: nicht gefunden); Verlandungszeit von Tümpeln einheitlich 10–20 Jahre (weiter Spielannahme).
 - **Teilweise:** Austrocknen in Dürrejahren (Kartierung aus Freiberg in Sachsen: je rund 30 % von 77 Waldgewässern bis Ende Mai und bis Ende Juni 2018 trocken; Thüringer Zahlen zu Tümpeln, Quellen und Mooren fehlen); Teichbaukosten (Thüringer Eigenangaben: rund 2.000 Euro für 50–100 m², 25.000 Euro für 300 m²; Entlandung nach bayerischer Kalkulation von 2010; Mönch und größere Teiche fehlen).
 - **Offen:** Thüringer Erhaltungszustände der Gewässer-, Moor- und Feuchtwiesen-Lebensraumtypen (Monitoring unveröffentlicht).
 - **Nicht bearbeitet:** Fläche je Biotoptyp in Thüringen; Vorkommen des Lebensraumtyps 3270; Fließgewässer-Typenkarte; Zahl der Quellen, Erdfall- und Abbaugewässer; aktueller Wortlaut der Jagdzeitenverordnung und Änderungen des Fischereigesetzes nach 2014.
@@ -667,8 +637,6 @@ Stand nach der dritten Nachrecherche vom 23.12.2026.
 
 Offenland: sieben Einträge unter `offenland/` (Überblick mit 37 Flächenarten und Übergangstabelle; Pflege, Förderung und Recht; Grünland; Weiden und Streuobst; Trockenrasen und Heiden; Fels und Abbau; Hecken, Säume, Brachen; Äcker, Wege, Trassen), 266 Kennzahlen. Jagdhunde: ein Eintrag, 35 Kennzahlen, Ergänzungen in sieben vorhandenen Einträgen. Der Teil Offenland ist auf dem Stand der dritten Nachrecherche vom 23.12.2026.
 
-- **Berichtigt:** Jagdhunde werden in Thüringen bei Wolfsübergriffen seit 2020 nicht mehr ausgeglichen; genetisch bestätigt ist bundesweit nur ein Übergriff auf einen Jagdhund (2021); „4–15 Hunde je 100 ha“ bei Bewegungsjagden ist eine Spielannahme, gemessen sind unter 2 bis 16.
-- **Erledigt (Offenland):** Entbuschungskosten nach Dichte des Gehölzes; Bergwiesenfläche des Naturschutzgroßprojekts; Bundeswerte 2025 der Fels- und Schutthalden-Lebensraumtypen (8150, 8160 und 8230 neu ungünstig, 8210 und 8220 günstig); doppelter Steckbrief zu Weinbergsbrachen; NALAP-Sätze im Original (bis 31.05.2026); Kosten für Plaggen, Schoppern, Heidemahd und Brennen (Niedersachsen, um 2003 und heute; keine Thüringer Werte).
 - **Nur sekundär belegt:** KULAP-Sätze 2022 nach Vortragsfolien des Umweltministeriums vom Juni 2022, durch zwei weitere Quellen gestützt; die Richtlinie selbst und spätere Änderungen sind nicht gelesen; Hundegeld im Landeswald; Trefferlage bei Bewegungsjagden.
 - **Streitpunkte:** gesetzlicher Schutz von Hecken in Thüringen (Kartierdaten gegen Gesetzeswortlaut); Unfallversicherungsschutz von Hundeführern.
 - **Offen:** Thüringer Erhaltungszustände je Offenland-Lebensraumtyp (nicht veröffentlicht gefunden); Nachfolge der NALAP-Richtlinie (nicht gefunden); Kosten der Trassenpflege je ha; Wildschäden auf Wiesen und Äckern am Waldrand (Wiesen: 0,16–1,47 Wühlschäden je ha und Jahr in drei Gebieten Baden-Württembergs; Jahreszeit, Waldabstand und Thüringer Werte fehlen); Thüringer Sukzessionsmessungen außer einem Gebiet; Thüringer Nachsuchenzahlen und Erfolgsquoten; deutsche Verletzungsraten von Jagdhunden; Wirkung von Schutzwesten.
@@ -677,7 +645,8 @@ Offenland: sieben Einträge unter `offenland/` (Überblick mit 37 Flächenarten 
 
 ## Nach den Recherchen zu Bestandsschätzung, Wildschutz und jagdlichen Einrichtungen (21.12.2026)
 
-- Rotwild im Thüringer Wald um 1998: Die Losungszählung (dort 3,9 bis 4,2 je 100 ha) lag wahrscheinlich zu niedrig, denn die Strecke hätte sonst 0,9 bis 1,25 Kälber je weibliches Stück gebraucht. Gesucht: Defäkationsrate und Fehlerbereich der Zählung, Fortsetzung nach 1998.
+- Rotwild im Thüringer Wald um 1998: Die Losungszählung (dort 3,9 bis 4,2 je 100 ha) lag wahrscheinlich zu niedrig, denn die Strecke hätte sonst 0,9 bis 1,25 Kälber je weibliches Stück gebraucht. Gesucht: Fehlerbereich der Zählung, Fortsetzung nach 1998.
+- Defäkationsrate: Damwild geklärt (22–24 Haufen je Tag) [stubbe-goretzki-1991-defaekationsrate-damwild]. Beim Reh sind 16,5 und 23,4 gemessen [mitchell-1985-defecation-roe-deer]; die Herkunft der Eberswalder 14 (Reh) und der 19 (Rotwild) bleibt offen.
 - Lebensdauer von Kanzeln und Drückjagdböcken; deutsche Werte zu Schussschneisen und Pirschwegen; Jagderfolg an Luderplätzen.
 - Gemessener Verbiss um Kirrungen (Suche ohne Fund); Wirkung von Äsungsflächen und Salzlecken auf Verbiss und Schäle.
 - Undichtigkeit von Zäunen, Verlagerung des Verbisses; Verbissschutzmittel: nur Herstellerangaben ohne Prozentwerte.
@@ -687,13 +656,15 @@ Offenland: sieben Einträge unter `offenland/` (Überblick mit 37 Flächenarten 
 ## Nach der Recherche zu Wildkameras (21.12.2026)
 
 - Streuung der Dichteschätzung nach Kamerazahl: Formel nur an zwei Eichpunkten belegt.
-- Faktor der Kirrung auf die Ereignisrate: Peris u. a. 2019 und Ferreira-Rodríguez und Pombal 2019 beschaffen. Offen auch Diebstahlquote und Wirkung der Höhenauflage.
+- Faktor der Kirrung auf die Ereignisrate: 2,4 bei Mais, je Durchgang 1,0 bis 5,3, nur ein Gebiet in Katalonien [peris-2019-koeder-wildschwein-kamera]; Messung an deutschen Kirrungen fehlt.
+- Aufhängehöhe: Eine Studie fand oben weniger Tiere [meek-2016-kamerahoehe-erfassung], eine keinen gesicherten Unterschied [jacobs-2018-kamerafallen-leistung-hoehe]. Diebstahlquote in Deutschland offen.
+- Dichtemodelle ohne Wiedererkennung (REM, REST, Raum-Zeit-Modelle): Test im mitteleuropäischen Wald fehlt; vom Vergleich Palencia u. a. 2021 fehlt der Ergebnisteil. Erfassungsweite beim Rotwild 4,5 gegen 7,6–8,9 m.
+- Unmittelbare Reaktion von Schalenwild auf Weißblitz: nicht gemessen.
 - Schalenwildmonitoring im Thüringer Wald (Universität Göttingen): am 23.12.2026 nur Projektziele, keine Ergebnisse.
 - Recht: Rechte des Waldeigentümers gegenüber Kameras des Pächters oder Dritter; Kameras des Landesforstbetriebs.
 
 ## Nach der Recherche zu vier Betriebsthemen (21.12.2026)
 
-- Prämien für Einzelverträge der Waldversicherung und Versicherungsdichte.
 - Fallzahlen zum Holzdiebstahl (die Kriminalstatistik hat keinen Schlüssel dafür); Wirkung von Ortungsgeräten im Holzpolter.
 - Vollständige Deckungsbeitragsrechnung für Weihnachtsbäume.
 - Für Thüringen ungeregelt: Gassenbreite, Spurtiefe und Bodenschutz nach Substrat.
@@ -702,7 +673,7 @@ Offenland: sieben Einträge unter `offenland/` (Überblick mit 37 Flächenarten 
 
 - Reiner Neubaupreis eines Forstwegs in Thüringen (30 €/m enthält Ausbau). Widersprüche: Mindestmaße des Drahtschutzes gegen Biber; Annahme von Horstplattformen durch den Schwarzstorch.
 - Wegenetz: 5.000 km gelten für den Landeswald, 11.100 km sehr wahrscheinlich für alle Besitzarten; Bestätigung der Landesforstanstalt fehlt.
-- Nicht belegt: Bauzeiten fast aller Objekte; Lebensdauer der Erholungsausstattung und Preise für Tafeln, Wegweiser und Türme (Bank und Schutzhütte sind belegt); Brücken und Durchlässe nach Größe; Biber-Dammdrainage; Schussschneisen und Pirschwege; Kühlzelle.
+- Nicht belegt: Bauzeiten fast aller Objekte; Lebensdauer der Erholungsausstattung und Preise für Tafeln, Wegweiser und Türme (Bank und Schutzhütte sind belegt); Brücken und Durchlässe nach Größe; deutsche Kosten der Biber-Dammdrainage (kanadische sind belegt [hood-2018-beaver-flooding-cost-benefit]); Schussschneisen und Pirschwege; Kühlzelle.
 - Abgleich von § 36 ThJG (Einwilligung für Hochsitze) mit der amtlichen Fassung.
 
 ## Nach der Recherche zum Jahreslauf (21.12.2026)
@@ -714,8 +685,6 @@ Offenland: sieben Einträge unter `offenland/` (Überblick mit 37 Flächenarten 
 
 Vier Einträge (Arten und Besatz; Ganzjahresweide und Waldweide; Pflichten und Kosten der Weidehaltung; Wirtschaftlichkeit). Stand nach der dritten Nachrecherche vom 23.12.2026.
 
-- **Berichtigt:** Förderquoten und Ausgleichsregeln beim Herdenschutz im Eintrag zum Wolf in Thüringen; die Schwelle für Unterbeweidung ist nach Flächenart gestaffelt; Waldweide in Thüringen ist seit 2013 mit Genehmigung der unteren Forstbehörde möglich (§ 15 Abs. 6 ThürWaldG), die Bußgeldvorschrift verweist noch auf das alte Verbot.
-- **Erledigt:** Tierprämien im Steckbrief zur Direktzahlungen-Verordnung; Laufzeit des KULAP 2022 in beiden Steckbriefen.
 - **Teilweise:** Ausgleichszulage (Spanne und Staffelung nach Betriebsgröße belegt, Sätze je Ertragsmesszahl nicht); Kosten der Schafhaltung (Brandenburg 2018/19 und Modellrechnung Schwäbische Alb 2020/21, kein Thüringer Wert); Rinderweide (nur variable Kosten aus Sachsen); Robustpferde (Minusgeschäft und Verkaufspreise belegt, Kosten nicht); Waldweide (Projektkosten und Genehmigungsweg der Uhlstädter Heide, laufende Kosten nicht); Pflegeentgelte (nur ein Satz aus Baden-Württemberg); Lebensdauer von Weidezäunen (Abschreibung 15 Jahre fest, 8 Jahre mobil nach einer bayerischen Kalkulation von 2017; keine gemessene Haltbarkeit).
 - **Streitig:** ob Robustrassen einen Unterstand brauchen; Kontrolle täglich (Tierschutzrecht) gegenüber alle zwei Tage (Haftungsmaßstab eines Oberlandesgerichts); ob die Entlastung des Nutztierhalters nach § 833 BGB ohne Erwerbszweck greift (eigene Lesart); Kosten der Hüteschäferei mit und ohne vollen Lohn (rund 450 gegen 1.900 €/ha).
 - **Offen:** heutige Kosten der Ziegenbeweidung mit Lohn; Thüringer Pflegeentgelte und Musterverträge; Kosten des Weideschusses; Häufigkeit von Ausbrüchen; Zahl der Waldweide-Genehmigungen in Thüringen.
@@ -726,15 +695,14 @@ Sieben Einträge (Gesamtübersicht je Flächenart; Amphibien und Reptilien; Libe
 
 - **Zu beachten:** Die Schwellen für das Vorkommen sind überwiegend belegt; die Zeiträume bis zum Verschwinden und die Besiedlungswahrscheinlichkeiten sind fast überall Annahmen für die Simulation und so gekennzeichnet.
 - **Bereinigt:** Mahdtermin für den Wachtelkönig; Wasserführung für die Gelbbauchunke; Schutzstatus des Goldenen Scheckenfalters; Ziegen und Küchenschelle; Fortpflanzungsnachweis der Großen Moosjungfer (als Stand von 2004 gekennzeichnet).
-- **Erledigt:** Verbreitung der Flusskrebse in Thüringen nach Rasterzellen (Stand 2018: Edelkrebs in 39, Signalkrebs in 15, Kamberkrebs in 56 von 154 Zellen).
-- **Teilweise:** Erstbesiedlung neuer Tümpel (Pionieramphibien im 1.–2. Jahr, 16 Libellenarten nach fünf Jahren in einem Thüringer Einzelfall; dazu eine Thüringer Amphibien-Zeitreihe 2008–2018 bei Wölfis).
-- **Offen:** Erhaltungszustände in Thüringen; landesweites Amphibienmonitoring 2016–2018; Uhu-Bestand nach 2005; Paarzahlen der Wiesenbrüter; Brachetoleranz der Arten; Ausbreitungsgeschwindigkeit des Signalkrebses.
+- **Teilweise:** Erstbesiedlung neuer Tümpel (Pionieramphibien im 1.–2. Jahr, 16 Libellenarten nach fünf Jahren in einem Thüringer Einzelfall; dazu eine Thüringer Amphibien-Zeitreihe 2008–2018 bei Wölfis; Kammmolch in Estland nach drei Jahren in 71 % der neuen Tümpel [rannap-2009-restoring-ponds-amphibians]). Offen: Entfernungen über 500 m, Gelbbauchunke, Laubfrosch.
+- **Offen:** Erhaltungszustände in Thüringen; landesweites Amphibienmonitoring 2016–2018; Uhu-Bestand nach 2005; Paarzahlen der Wiesenbrüter; Brachetoleranz der Arten; Ausbreitung des Signalkrebses in kleinen Bächen und in Thüringen (Nordengland flussab 0,18–2,4, flussauf 0,06–0,47 km je Jahr [bubb-2005-signalkrebs-einzugsgebiet]).
 
 ## Nach der Lückenprüfung zu Niederwild und Raubwild (21.12.2026)
 
-- Fuchsbejagung und Bodenbrüter: Wirkung umstritten; britische Kontrollversuche nur sekundär belegt.
-- Wirkung des Prädatorenmanagements beim Auerhuhn: in Thüringen keine Messung gefunden, im Schwarzwald läuft sie bis 2028.
-- Gemessene Überlebensraten von Fuchs und Dachs (belegt ist nur der Zuwachs); Dichten von Mardern in geschlossenen Bergwäldern, von Iltis und Hermelin.
+- Fuchsbejagung und Bodenbrüter: Wirkung im Moor und beim Rebhuhn an den britischen Originalversuchen belegt, im Feuchtgrünland im Mittel nicht (dort nur Zusammenfassung gelesen). Offen: ab welcher Dichte der Beutegreifer und ab welcher koordinierten Fläche Bejagung wirkt; deutsche Messung an Bodenbrütern; Kükenüberleben des Rebhuhns in Deutschland; Zahl zu Luderplatz und Bodenbrütern.
+- Wirkung des Prädatorenmanagements beim Auerhuhn: in Thüringen keine Messung gefunden, im Schwarzwald läuft sie bis 2028. Vergleichswerte aus Schottland und eine Metaanalyse liegen vor.
+- Gemessene Überlebensraten von Fuchs und Dachs in Deutschland (Fuchs im Ausland: Jungfüchse 30–48 %, jährliche Sterblichkeit in Großbritannien 61–72 % [devenish-nelson-2013-fuchsdemografie-uebersicht] [heydon-reynolds-2000-fuchsdemografie-bejagung]); Dichten von Mardern in geschlossenen Bergwäldern, von Iltis und Hermelin.
 - Myxomatose, Räude und Staupe in Thüringen; Zuständigkeit für die Bisambekämpfung.
 
 ## Nach dem Nachtrag zu den Praxisstimmen (21.12.2026, abends)
@@ -748,7 +716,7 @@ Sieben Einträge (Gesamtübersicht je Flächenart; Amphibien und Reptilien; Libe
 - Neu: Schadenswetter je Höhenlage aus den Tageswerten (`tw-*-nassschnee-40mm`, `tw-*-frost-mai-*`). Die Obergrenze von +0,6 °C für Nassschnee verfehlt den April 1980; +1,0 °C trifft ihn.
 - Teilweise geklärt: Fassung der Unfallverhütungsvorschrift Forsten (Januar 1997, in Nordrhein-Westfalen seit 1.2.2013 außer Kraft); Stand in Thüringen offen.
 - Teilweise geklärt, Wind: In den Niederlanden ruht Höhenarbeit im Wald über Windstärke 6. Eine deutsche Schwelle für alle Waldarbeit wurde nicht gefunden.
-- Nicht belegt: Frosthärte der Nadelbäume nach Austrieb; Rehaktivität gegen Wetter; Wirkung des Mondes beim Schwarzwild (umstritten).
+- Nicht belegt: Frosthärte von Fichte und Douglasie nach dem Austrieb; Wirkung von Bewölkung und Regen auf die Rehaktivität in Zahlen (Temperatur wirkt nur schwach [pagon-2013-reh-aktivitaet-jahreszeit]); Schneehöhe, ab der Rehe wandern (Mysterud 1997 nur mit S. 27 geliefert). Mond beim Schwarzwild umstritten: zwei Arbeiten aus der Toskana widersprechen sich.
 
 ## Nach der Lückenprüfung zum Jagdablauf (21.12.2026)
 
@@ -761,12 +729,12 @@ Sieben Einträge (Gesamtübersicht je Flächenart; Amphibien und Reptilien; Libe
 ## Nach der Recherche zu Besuchern im Wald (21.12.2026)
 
 - Thüringer Zählungen fehlen weitgehend (Hainich nur 2007 und 2008); die Abnahme der Besucher mit der Entfernung zum Parkplatz ist eine Annahme.
-- Nicht belegt: Fluchtdistanz des Rehs in Mitteleuropa; Nachweis, dass Erholung den Verbiss erhöht; Zahl wilder Trails und Sanierungskosten; Müll je km Weg; Wirkung von Parkgebühren; Thüringer Gebühren für Veranstaltungen und Entgelte für Mountainbike-Strecken.
+- Nicht belegt: Fluchtdistanz des Rehs in Deutschland (Niederlande 39–85 m je Gebiet [deboer-2004-fluchtdistanz-reh-damwild], Südwestfrankreich im offenen Feld im Median 125 m [bonnot-2017-reh-fluchtverhalten]); Nachweis, dass Erholung den Verbiss erhöht; Zahl wilder Trails und Sanierungskosten; Müll je km Weg; Wirkung von Parkgebühren; Thüringer Gebühren für Veranstaltungen und Entgelte für Mountainbike-Strecken.
 
 ## Nach der Recherche zu Raumnutzung und Bewegung des Wilds (21.12.2026)
 
 - Form des Bewegungsmodells (vier Zustände, Zug zur Gebietsmitte, Abstand Einstand–Äsung) bleibt Annahme.
-- Fluchtdistanz von Reh und Damwild (de Boer u. a. 2004) und Rudelgröße des Rotwilds nach Monat (Jędrzejewski u. a. 2006, Černe und Hafner 2015) von Hand beschaffen.
+- Rudelgröße des Rotwilds je Monat: Zweimonatswerte aus Białowieża liegen vor; Černe und Hafner 2015 von Hand beschaffen.
 - Uhrzeit des Wechsels zwischen Einstand und Äsung; Telemetrie in Thüringen außer Rotwild; Nutzung von Suhle, Salzlecke und Wildacker.
 
 ## Nach dem Umbau der Module Wirtschaft und Wild (22.12.2026)
@@ -779,12 +747,12 @@ Sieben Einträge (Gesamtübersicht je Flächenart; Amphibien und Reptilien; Libe
 ## Nach dem Umbau der Module Kern, Betrieb, Gelände und Ereignisse (22.12.2026)
 
 - Teilweise geklärt: Anwuchs der Eichensaat (1,4–18,8 %, mit Bodenbearbeitung und Schutz bis rund 90 % der Pflanzen nach drei Jahren); Tannenmast alle drei Jahre mit rund 150 kg je ha; Spätfrost an Buche (getroffene Bestände verlieren fast das ganze Laub, Zuwachs 45–70 %); Eisanhang (Baumbruch ab 21–50 mm Eis, Slowenien); Sanierung (siehe Buchdrucker).
-- Offen: Zuwachsausgleich der Randbäume in Thüringen und Erholungszeiten; Hähersaat; Mast und Samenmengen bei Lärche und Douglasie; Ausschlag alter Stöcke (Alterskurve je Baumart, Aufsätze gesperrt); wie oft eine Tageswetterlage zu einem Landesereignis führt; getroffener Flächenanteil bei Spätfrost und Schneebruch; Eislasten in Mitteldeutschland.
+- Offen: Zuwachsausgleich der Randbäume in Thüringen und Erholungszeiten; Hähersaat; Mast und Samenmengen bei Lärche und Douglasie; Ausschlag alter Stöcke von Buche, Ahorn, Esche und Birke nach Kahlhieb und Überleben nach dem ersten Jahr (Kurven für Traubeneiche nach Alter [splichalova-2012-stump-sprouting-oak], für Hainbuche und Linde nach Durchmesser [matula-2012-stockausschlag-niederwaldarten]); wie oft eine Tageswetterlage zu einem Landesereignis führt; getroffener Flächenanteil bei Spätfrost und Schneebruch; Eislasten in Mitteldeutschland.
 - Lichtmodell: Blattflächen-Datensatz Forrester 2017 (CC BY 4.0) von Hand laden.
 
 ## Nach dem Nachtrag zu offenen Lücken (22.12.2026)
 
-- Am 23.12.2026 nicht bearbeitet, weiter offen: Große Moosjungfer; Richtlinie zur Pflanzgutförderung zum 1.8.2023; Privatwaldanteil 43 gegen 45 %; Urteil zu FC-Z15; Stockverkauf nach Hiebsart und Thüringer Stockpreise; Kostenstudie für Harvester mit Traktionswinde.
+- Am 23.12.2026 nicht bearbeitet, weiter offen: Große Moosjungfer; Richtlinie zur Pflanzgutförderung zum 1.8.2023; Privatwaldanteil 43 gegen 45 %; Urteil zu FC-Z15; Stockverkauf nach Hiebsart und Thüringer Stockpreise.
 - Wuchsdaten Bergahorn und Weißtanne: frei lizenzierte Kronenansatzfunktion fehlt; der Kronenanteil bleibt Spielannahme.
 - Sonstige Erträge im Kleinprivatwald: Thüringer Wert fehlt (Bayern etwa 5 €/ha).
 
@@ -796,18 +764,9 @@ Sieben Einträge (Gesamtübersicht je Flächenart; Amphibien und Reptilien; Libe
 
 ## Nach der Recherche zu Jagdarten (22.12.2026)
 
-- Entgelte für Jagdgäste im Landeswald; Treiberentschädigung; Unfälle nach Jagdart (veröffentlicht sind nur Gesamtzahlen).
-- Stundenaufwand für Bau- und Reizjagd; Annahme und Strecke je Kunstbau; Thüringer Baujagdanteil; Gefährdungszone von Schrot ohne Primärbeleg.
+- Entgelte für Jagdgäste im Landeswald; Treiberentschädigung; Unfälle nach Jagdart seit 1993.
+- Stundenaufwand für Baujagd; europäische Messung zur Reizjagd auf den Fuchs (Minnesota: 14,4 % der Rufversuche [morse-balser-1961-fuchs-reizjagd]); Annahme und Strecke je Kunstbau; Thüringer Baujagdanteil; Gefährdungszone von Schrot ohne Primärbeleg.
 - Unterschätzung des Hasenbesatzes um 45 %: Steckbrief nennt S. 10, Eintrag S. 11 des WILD-Berichts 2023; am Bericht angleichen.
-
-## Nach dem Schließen der Preislücke im Wirtschaftsmodul (22.12.2026)
-
-- **Erledigt:** Schadholz der Kernart ALN (Erle, Birke) in den Güten C und D bricht den Jahresabschluss nicht mehr ab. Weil die Birkentabelle Sachsen-Anhalt (`wm-holzverkauf-st-birke`) nur Güte B mit Preisen ausweist, gehen C und D als Raumholz (Spielannahme `sa-guete-ohne-stammholzabsatz`). Güte A ohne Preis (Fichte/Tanne, Buche, Birke) entsteht in der Sortierung nicht.
-- **Offen, Holzpreise:** Erlöse für Stammholz von Birke und Erle der Güten C und D (Thüringen oder Nachbarländer). Die Roterle hat in Sachsen-Anhalt C-Preise (58–69 €/Fm 2022–2024), aber keine für D; bei Birke wurde 2022–2024 nur B verkauft. Gesucht: ob Weichlaubholz C/D als Stammholz abgesetzt wird und zu welchem Preis, sonst ein Beleg, dass es üblich als Industrie- oder Energieholz geht.
-- **Offen, Artenzuordnung:** Die Kernart ALN rechnet mit der Birkentabelle (Spielannahme `sa-artzuordnung`). Gesucht: Anteile von Birke, Erle, Pappel, Weide am ALN-Vorrat und -Einschlag in Thüringen (BWI), damit eine gewichtete Preistabelle möglich wird.
-- **Offen, RVR:** Die baumartenspezifischen Sortiermerkmale (Anlagen III-a bis III-f) für Birke und Erle auswerten, auch die Frage, ab welchem Schaden Weichlaubholz nicht mehr stammholzfähig ist.
-- **Reinertrag:** Ein 30-Jahres-Lauf auf einem 93-ha-Revier mit fast nur Schadholznutzung (1,2 Fm/ha·a, Zuwachs rund 7,5 m³/ha·a) endet bei −0,5 €/ha·a. Das liegt genau an der Schwelle, ab der Fixkosten von 42,7 €/ha·a (davon 57 % Berufsgenossenschaft) gedeckt sind. Für die Lücke zur Spanne 50–130 €/ha taugt er nicht als Befund, weil die Nutzung weit unter dem Einschlag der Vergleichsbetriebe (TBN Privatwald 2024: 4,9–9,7 m³/ha) liegt. Offen bleibt: wie hoch der SVLFG-Beitrag eines 100-ha-Forstbetriebs in Thüringen tatsächlich ist (Gegenprüfung des Bescheids oder Beitragsrechners), und welcher Einschlag für einen Thüringer Privatbetrieb dieser Größe typisch ist.
-
 
 ## Nach den Jagdmodellen des Wildmoduls (22.12.2026)
 
@@ -841,17 +800,8 @@ Sieben Einträge (Gesamtübersicht je Flächenart; Amphibien und Reptilien; Libe
 
 - Die Rechnung erwartet die Frühjahrsdichte je 100 ha Treibfläche (Wald); die Referenzdichten gelten je 100 ha Jagdfläche einschließlich Feld. Aufrufer müssen umrechnen.
 - Bekannte Abweichungen: einzelnes Treiben in Polen (Modell höher), Jagden mit unbekannter Dichte (Berlin, Schönbuch) weiter deutlich zu niedrig; Stöberjagd auf Flächen unter 550 ha eher zu hoch, weil ein Abschlag für abwanderndes Wild nicht beziffert ist.
-- Offen im Wirtschaftsmodul: Beitrag zur landwirtschaftlichen Berufsgenossenschaft über 5 ha nach der Satzungsformel rechnen; Grundsteuer auch für Offenland.
-
-## Nach der Berichtigung der Fixkosten im Wirtschaftsmodul (23.12.2026)
-
-- Offen: Beitrag zur Berufsgenossenschaft über 100 ha (betriebsindividueller Nutzungssatz; Formel liegt nicht vor, das Modul setzt die belegte Formel als Annahme fort); Behandlung stillgelegter Flächen im Beitrag.
-- Offen: Grundsteuer für Grünland, Geringst- und Unland und Wasserflächen im Revier (Bewertungsfaktoren fehlen).
-- Offen: Jahresarbeitsstunden je Vollarbeitskraft und Kopfzahlen für große Betriebe; Sachkosten der Verwaltung (Büro, Fahrzeuge).
 
 ## Wald erben und die ersten Jahre (23.12.2026)
-
-Eingearbeitet: Ablauf vom Erbfall bis zum Grundbuch, Kleinprivatwald in Thüringen, Kauf eines Hektars durch den Nachbarn, Erkennungsrate der Käferkontrolle, dazu Ergänzungen zu Grenzen, Notweg und Jagdpacht.
 
 Offen:
 
@@ -864,8 +814,6 @@ Offen:
 
 ## Stiftungswald (23.12.2026)
 
-Eingearbeitet: Größe, Personal und Finanzen von Wald im Eigentum von Stiftungen; steuerliche Einordnung des selbst bewirtschafteten Forstbetriebs.
-
 Offen:
 
 - Personalausstattung der Thüringer Beispielstiftung und eine Statistik zum Stiftungswald in Deutschland.
@@ -875,8 +823,6 @@ Offen:
 - Fläche des DBU Naturerbes: 70.000 oder 63.058 ha.
 
 ## Verjüngung in Lücken und auf Freiflächen (23.12.2026)
-
-Eingearbeitet: Verjüngungsdichten, Höhenzuwachs und Pionieranteile nach Sturm- und Käferflächen-Inventuren; im Kern als zuschaltbare Verjüngung am Ort umgesetzt.
 
 Offen:
 
@@ -890,8 +836,6 @@ Offen:
 - Samenbaumabstand wird nicht aus Nachbarbeständen abgeleitet (Birke und Eberesche in einer Artengruppe).
 
 ## Forst- und jagdnahe Berufe (23.12.2026)
-
-Eingearbeitet: 28 Einträge zu Berufen und Rollen rund um Wald und Jagd; acht Berufseinträge sind am Original geprüft.
 
 Offen:
 
@@ -925,13 +869,12 @@ Offen:
 Wetter und Käfer:
 
 - Die Wärmesummen für Schwärmen (60,5) und Befall (140,3 Gradtage) des Buchdruckers zählen Tageshöchstwerte, nicht Tagesmittel [baier-2007-phenips]; mit Tagesmitteln kam der Befall in Thüringen 23–31 Tage zu spät.
-- Erledigt: Brände je Stufe des Waldbrandgefahrenindex (`wbg-brandrate-*`); Ostthüringer Kreise mit eigener Gefährdungsregion (aus Daten erschlossen).
 - Die Käfergenerationen aus dem Tageswetter rechnen mit zu viel Sonne; siehe Abschnitt „Nach der Neueichung von Käfer und Brandzahl“.
 - Offen: gemessener Flächenanteil besonnter Fichten je Höhenstufe; amtliche Karte der Regionen des Waldbrandgefahrenindex; Grund der Zeitdrift in Artern; Brandfläche je Gefahrenstufe; amtliche Zeit für das Büchsenlicht.
 
 Holz:
 
-- Kublin u. a. 2013, Dieter 2001 und Fuchs u. a. 2022 am Original lesen (gesperrt oder nur gedruckt); der Kostenfaktor 1,15 bei Schadholz ist auch beim Erstautor nur eine Annahme.
+- Fuchs u. a. 2022 am Original lesen. Der Kostenfaktor 1,15 bei Schadholz und der Faktor 0,5 von Dieter 2001 sind bei den Verfassern selbst nur Annahmen. Volumenfehler von TapeS sind nur für Fichte belegt [kublin-2013-schaftkurve-bspline].
 - Erntezeiten je Stückmasse aus Thüringen; Buche bis 35 cm Brusthöhendurchmesser, wo Betriebsdaten und Zeitstudien sich widersprechen.
 - Marktabschlag auf den Sachwert von Wald in Prozent; Thüringer Gutachterpraxis; Nachfolge der niedersächsischen Waldbewertungsrichtlinie 2020; Geltung der ThürGemBV.
 - Der Kern ist an der eigenen Volumenformel eingestellt. Grundlagen für die Neu-Eichung stehen in `waldbau/volumenfunktionen-derbholz.md`; offen sind gemessene Volumen und die Entscheidung zwischen TapeS und den TreeGrOSS-Funktionen.
@@ -940,19 +883,19 @@ Wild:
 
 - Schwarzwilddichte Thüringen: Rückrechnung 2,31 Stück/100 ha (Spanne 1,3–4,7) mit einem polnischen Zuwachswert. Offen: gemessener Nettozuwachs in Deutschland, Dichte in bejagten Thüringer Revieren, Ergebnis der zweiten Losungszählung im Hainich.
 - Jagdfläche Thüringen: 1,43 Mio. ha, geklärt; die Verbandsreihe enthält die Landesjagdbezirke. Offen: warum die amtliche Liste der Jagdbezirke mit 1,40 Mio. ha 2 bis 3 % darunter liegt.
-- Kitzüberleben beim Reh: gemessen 76–78 % (Schwäbische Alb), das Modell braucht 95 %. Offen: Messung bei üblicher Dichte im Mittelgebirge und ob der Rehbestand höher liegt als zurückgerechnet.
-- Fluchtdistanz nach Windrichtung: Volltext de Boer u. a. 2004 (Windstärke, Werte je Gebiet).
-- Reaktion auf sitzende und pirschende Menschen, Wirkung des Hochsitzes, Reichweite menschlicher Witterung, Lautstärke von Schritten, Sehen in der Dämmerung: keine Messung gefunden.
+- Kitzüberleben beim Reh: gemessen 76–78 % (Schwäbische Alb), das Modell braucht 95 %. Schweden: 48 % bis acht Wochen, je Jahr 6–100 % [jarnemo-liberg-2005-fuchs-rehkitz-ueberleben]; keine Quelle stützt 95 %. Offen: Messung bei üblicher Dichte im Mittelgebirge und ob der Rehbestand höher liegt als zurückgerechnet.
+- Fluchtdistanz nach Windgeschwindigkeit in m/s: keine Messung (de Boer u. a. 2004 nennen nur Stufen).
+- Reaktion auf sitzende und pirschende Menschen: gemessen ist nur, dass Sikawild öfter flieht, wenn ein bemerkter Mensch stehenbleibt (rund 77 gegen 45 %) [borkowski-2001-sikahirsch-fluchtverhalten]; Fluchtdistanz nach Tempo und Richtung der Annäherung fehlt. Dauer der Meidung am Hochsitz, Reichweite menschlicher Witterung, Lautstärke von Schritten, Sehen in der Dämmerung: keine Messung in Tagen, Metern oder Dezibel gefunden.
 - Bewegungsjagden: Thüringer Messreihe je Jagd (bekannt sind nur Summen: rund 300 Jagden, rund die Hälfte der Strecke); Anlaufquote besenderter Tiere; Strecke einer zweiten Jagd im selben Winter; Strecke auf Flächen unter 200 ha und Verlust an Nachbarreviere.
 
 Verjüngung und Verbiss:
 
-- Verbiss in Lücken: Zaunpaare nur mit Rehwild über zehn Jahre auf Freiflächen, mit Höhe und Zahl je Baumart, weiter nicht gefunden. Die Bundeswaldinventur zeigt keinen allgemeinen Aufschlag auf offenen Punkten (0,88 und 1,09); der Aufschlag im Modell ist zu prüfen. Moser u. a. 2008 weiter nur als Vorfassung gelesen.
+- Verbiss in Lücken: Zaunpaare nur mit Rehwild über zehn Jahre auf Freiflächen, mit Höhe und Zahl je Baumart, weiter nicht gefunden. Die Bundeswaldinventur zeigt keinen allgemeinen Aufschlag auf offenen Punkten (0,88 und 1,09); auch Moser u. a. 2008 stützen ihn nicht (geräumte Lücken wie im Wald, belassene seltener verbissen) [moser-2008-reh-windwurfluecken-aesung]. Der Aufschlag im Modell ist zu prüfen.
 - Höhenverlust beim Bergahorn: Der Widerspruch ist durch leittrieblose Pflanzen, abgebissenes Stück und Folgejahre erklärbar (Schätzung 0,8 bis 1 Jahr). Offen bleibt eine Messreihe an denselben Pflanzen, auch für die Tanne.
 - Buche: Höhe ohne zu mit Zaun belegt 0,76 und 0,84, im Modell 0,94.
 - Verjüngungsdichte in Lücken: Thüringer Werte aus der Bundeswaldinventur liegen vor. Zur Streuung teilweise geklärt: In Thüringen trugen 2022 49 % der offenen Inventurpunkte keine Pflanze ab 50 cm (2012: 19 %); der Median liegt weit unter dem Mittel (796 gegen 5.451 je ha). Offen bleiben Lückengröße, Jahr der Öffnung und Mastjahr.
-- Brombeere: Wirkung je Deckung nur für Traubeneiche belegt; am 24.12.2026 nichts Neues gefunden.
-- Reitgras: Wirkung einer dichten Decke belegt (siehe „Verjüngung in Lücken“). Trockenjahre: gepflanzte Eichen von 2019 überlebten zu 10–85 %; ein Vergleich mit feuchten Jahren und Werte aus Thüringen fehlen.
+- Brombeere: Wirkung je Deckung für Trauben- und Stieleiche belegt [harmer-morgan-2007-eiche-vorausverjuengung]; für andere Baumarten offen.
+- Reitgras: Wirkung einer dichten Decke belegt (siehe „Verjüngung in Lücken“). Trockenjahre: gepflanzte Eichen von 2019 überlebten zu 10–85 %; in einem Freiburger Versuch starben nach 2018 34 % der jungen Bäume, in den vier Jahren davor zusammen 9 % (Vorabdruck) [hajek-2022-drought-mortality-ident]. Werte aus Thüringen, für Buche und für Tanne fehlen.
 - Dichten von 20 bis 50 cm aus der Bundeswaldinventur neu rechnen (Kreisradius 1 m ab vier Pflanzen); das Kalibrierwerkzeug rechnet diese Klasse bisher immer mit 2 m.
 
 Tageswetter im Spielablauf (23.12.2026), offen:
@@ -961,7 +904,7 @@ Tageswetter im Spielablauf (23.12.2026), offen:
 - Büchsenlicht: Helligkeit oder Sonnenstand, bis zu dem sicheres Ansprechen möglich ist, mit Mondphase und Schneelage.
 - Arbeitszeit für Fällen und Aufarbeiten unter 15 cm Brusthöhendurchmesser.
 
-Nachtrag zu älteren Abschnitten (23.12.2026): Erledigt sind die Umrechnung von Brandtagen in Brände und die Zahl der Offenlandarten. Teilweise geklärt: Zuwachsausgleich der Randbäume neben Rückegassen (Ausland belegt: 58 % bei Fichte; offen bleiben Thüringen und die Erholungszeiten); Mast beim Nadelholz (Fichte und Kiefer belegt; offen bleiben Tanne, Lärche, Douglasie und Samenmengen); Ausschlag alter Stöcke (offen bleibt die Alterskurve je Baumart). Für das Lichtmodell liegt ein frei lizenzierter Blattflächen-Datensatz vor (Forrester 2017), der nur von Hand zu laden ist.
+Nachtrag zu älteren Abschnitten (23.12.2026): Erledigt sind die Umrechnung von Brandtagen in Brände und die Zahl der Offenlandarten. Teilweise geklärt: Zuwachsausgleich der Randbäume neben Rückegassen (Ausland belegt: 58 % bei Fichte; offen bleiben Thüringen und die Erholungszeiten); Mast beim Nadelholz (Fichte und Kiefer belegt; offen bleiben Tanne, Lärche, Douglasie und Samenmengen). Für das Lichtmodell liegt ein frei lizenzierter Blattflächen-Datensatz vor (Forrester 2017), der nur von Hand zu laden ist.
 
 ## Stand älterer Abschnitte nach der Nachrecherche Holz, Verjüngung und Betrieb (23.12.2026)
 
@@ -1014,7 +957,7 @@ Verjüngung in Lücken und Betriebsmodul: Erledigt sind die Höhe auf Freifläch
 
 - Anteil besonnter Fichten je Höhenstufe: weiter offen. Grober Ersatz: 2022 standen in Thüringen 3,4 % der Fichten ab 25 cm auf Punkten mit höchstens 12 m²/ha, 10,4 % auf Punkten mit höchstens 20 m²/ha, in unterer und oberer Berglage fast gleich. Ränder fehlen darin; die Tabelle `edges` der Bundeswaldinventur ist von Hand zu laden.
 - Geklärt für Bayern und Sachsen, beobachtete dritte Generation: 2018 auch in Hochlagen des Bayerischen Waldes, 2021 in Bayern keine, 2022 bis 800 m (Bayern) und 600 m (Sachsen), 2023 in Bayern auch darüber. Für Thüringen je Höhenlage weiter offen.
-- Geklärt der Richtung nach, Vermehrung im Freiland: an stehenden Bäumen 0,4–5,7 Töchter je Mutter, an geworfenen 9,4–9,6 (Schweden, nur Kurzfassung), an gefällten Fangbäumen in Kroatien 0,5–4,2. Der Deckel 12 im Modell ist für stehende Bäume zu hoch; Prüflauf mit etwa 6 (stehend) und 10 (Sturmholz) steht aus.
+- Geklärt der Richtung nach, Vermehrung im Freiland: an stehenden Bäumen 0,4–5,7 Töchter je Mutter, an geworfenen 8,0–9,6, an gefällten 0,5–4,2. Widerspruch: Hedgren 2004 fand stehend doppelt so viele wie an gefällten, Komonen u. a. 2011 an Sturmholz ein Mehrfaches der stehenden. Der Deckel 12 im Modell ist für stehende Bäume zu hoch; Prüflauf mit etwa 6 (stehend) und 10 (Sturmholz) steht aus.
 - Amtliche Karte der Waldbrand-Gefährdungsregionen in Thüringen; Nadelholzanteil in Ostthüringen und im übrigen Land.
 - Tageswetter-Erzeugung: Extremsommer fallen zu mild aus (2022: 55 statt 72 Brände).
 - Die Käfergenerationen aus dem Tageswetter bleiben ein Versuch; der Vorteil gegenüber der Sommertemperatur ist nicht robust.
@@ -1026,14 +969,13 @@ Verjüngung in Lücken und Betriebsmodul: Erledigt sind die Höhe auf Freifläch
 - Tanne und Lärche in Öffnungen: Faktoren gesetzt; die Inventur hat zu wenige Pflanzen.
 - Leere Lücken: 15 bis 49 % der Thüringer Punkte nach Öffnung tragen keine Pflanze ab 20 cm. Die Streuung zwischen Inventurpunkten ist gerechnet (`vlf-bwi-*-median`, `-leer`; Variationskoeffizient 2,2 in sechs Ländern). Das Modell sollte Lücken stark streuen lassen, statt den Mittelwert zu setzen. Offen: Streuung nach Größe und Alter der Lücke.
 - Brombeere: Wirkung auf Buche übertragen, nicht gemessen; Deckung nach Standort und Licht fehlt.
-- Erledigt: Kreisradius der Klasse 20–50 cm, Aufschlag in Öffnungen, Birkenabstand aus Umrissen.
 - Betriebsmodul: Beschreibung des Verbisses in Öffnungen und der Samenbäume in README und Annahmen nachführen.
 
 ## Zuwachs, Sterblichkeit und Zaunwirkung beim Wild (24.12.2026), offen
 
 - Rehwild: Alle gefundenen Messungen des Zuwachses (45 bis 95 % der weiblichen Tiere) liegen unter der Verordnung (120 %). Gesucht: Messung bei 4 bis 8 Rehen je 100 ha im Mittelgebirgswald.
 - Unbemerkte Verluste: Nur etwa die Hälfte der gestorbenen markierten Rehe und Rothirsche lag auf der Strecke; das Wildmodul setzt solche Verluste auf null. Entscheidung und neue Eichung stehen aus.
-- Rotwild: In Deutschland keine Messung lebender Kälber gefunden. Ersatzwert aus Dänemark 0,60 bis 0,63 Kälber je weibliches Stück am 1. September (Verordnung 0,75). Verluste ohne Jagd sind nirgends getrennt.
+- Rotwild: In Deutschland keine Messung lebender Kälber gefunden. Ersatzwert aus Dänemark 0,60 bis 0,63 Kälber je weibliches Stück am 1. September (Verordnung 0,75). Nordostpolen: 0,52 Kälber je weibliches Tier [borowik-2016-rotwild-fertilitaet-ueberleben-polen]. Verluste ohne Jagd sind nirgends getrennt.
 - Schwarzwild: gemessener Nettozuwachs in Deutschland fehlt weiter; Rechenwerte 117 und 204 %. Keuling u. a. 2013, Bauling u. a. 2013 und Stubbe u. a. 1989 beschaffen.
 - Zaunversuche gegen Leittriebverbiss: teilweise geklärt. Unter 20 cm fanden drei Arbeiten wenig Verbiss oder keinen gesicherten Zauneffekt; Winterverluste von Keimlingen bleiben offen, vor allem bei der Eiche. Thüringer Zaunpaare gibt es (12, 48 % weniger Bäumchen über 1,3 m, nicht gesichert). Schulze u. a. 2014 weiter von Hand laden.
 
@@ -1041,7 +983,6 @@ Verjüngung in Lücken und Betriebsmodul: Erledigt sind die Höhe auf Freifläch
 
 - Fichtenanteil je Höhenstufe für den Käfer: Die Vorratsverteilung ist gerechnet; dazu die Sterberate der Fichte je Höhenstufe (planar bis kollin 4,1, submontan 0,98, montan 0,76 % je Jahr, 2012–2022).
 - Zusatzdateien zu Schelhaas u. a. 2018 von Hand laden.
-- **Erledigt:** Hauptwindrichtung von Kyrill und Friederike in Thüringen (254° und 257°, `dwd-2026-stundenwind-thueringen`); Eichung der Sturm- und Dürrefaktoren (Laubholzbeimischung 1, Auflichtung 1,35, Buche nach Hangneigung).
 - **Offen:** Sturmschaden an Bestandesrändern gegen das Innere, als Zahl (heute ×1,35 ohne eigenen Beleg).
 - **Offen:** Sturmgefährdung nach Durchforstung mit bekanntem Jahr und bekannter Stärke des Eingriffs.
 - **Offen:** Absterben der Buche nach Hangneigung in Dürrejahren getrennt von anderen Jahren, möglichst Thüringen.
@@ -1051,10 +992,44 @@ Verjüngung in Lücken und Betriebsmodul: Erledigt sind die Höhe auf Freifläch
 
 ## Nach der zweiten Eichung von Wald und Ereignissen (24.12.2026), offen
 
-Erledigt: frisch abgestorbene Bäume (`damage_dead`) in den Auswertewerkzeugen, Nassschnee-Obergrenze +1,0 °C, Spätfrostschwelle der Buche in 2 m Höhe, Fichtenvorrat 2022, Weitergabe der Hangneigung. Offen:
-
-- Vermehrung des Buchdruckers je Generation im Freiland als neu befallene Bäume je befallenem Baum; Töchter je Mutter sind nicht dieselbe Größe.
+- Vermehrung des Buchdruckers je Generation im Freiland als neu befallene Bäume je befallenem Baum; Töchter je Mutter sind nicht dieselbe Größe. Teilweise: Südschweden ohne Räumung 3,2, 0,5, 0,2 und 0,5 neue je Käferbaum des Vorjahrs (2007–2010, eigene Rechnung aus [kaervemo-2014-nester-nach-sturm]); Mitteleuropa fehlt.
 - Käferanteil unter den stehen gebliebenen toten Fichten der Bundeswaldinventur; ohne ihn lässt sich das Grundsterben der Fichte nicht prüfen.
 - Sterben und Totholzzugang in Buchenbeständen, die mehr als 50 Jahre ungenutzt sind; das Modell liefert dort 8 bis 14 m³/ha und Jahr.
 - Volumenverlust stehenden Buchentotholzes (Schweiz messbar, Niedersachsen nicht).
 - Austrieb der Buche nach Höhenlage für die Frosthäufigkeit am Kamm.
+
+## Nach der Auswertung der Lieferung vom 26.12.2026, offen
+
+Die Lieferung ergab 252 neue Steckbriefe. Was ältere Abschnitte betrifft, ist dort eingearbeitet; hier steht nur Neues. Falsch oder unvollständig gelieferte Werke bleiben auf der Beschaffungsliste.
+
+Wild und Jagd:
+
+- Luchs: Risse je Jahr nach Familienstand. Schweizer Jura 72 Huftiere je Luchsin mit Jungen, 56–59 je Einzeltier; Norwegen rund 70 und 37 Rehe (hochgerechnet). Welcher Wert für Thüringen passt, ist offen.
+- Scheinwerferzählung: Der gezählte Anteil sank in einem französischen Rotwildgebiet mit steigendem Bestand [garel-2010-scheinwerfer-indizes-rotwild]. Gilt das auch in Deutschland?
+- Zerfall der Losung: Der Lebensraum ändert die Dauer um das Doppelte (Marques u. a. 2001) oder gar nicht gesichert (Laing u. a. 2003).
+- Schwarzwild: Strecke je Nacht 3,6–5,9 km (Deutschland) gegen 7,2 km (Schweden); Abwanderung der Keiler 3,8 km (Mecklenburg) gegen 16,6 km (Schweden).
+- Fütterung und Schwarzwildbestand: kein Effekt auf die Fortpflanzung (Böblingen, Luxemburg), aber mehr Sauen bei mehr Futterstellen (Estland); Ursache ungeklärt.
+- Verzehranteile an Aufbrüchen: gemessen sind nur Besuche. Heutige Schälschutzmittel: keine Wirkungszahlen nach 1988. Mähverluste beim Reh in Deutschland: Kittler 1979 beschaffen.
+- Luchsinnen, Überlappung der Streifgebiete in Białowieża: unser Steckbrief nennt 6 %, eine spätere Arbeit zitiert 8–29 %; am Original klären.
+
+Wald und Störungen:
+
+- Stockausschlag der Traubeneiche: 50 % bei rund 60 cm oder schon bei 35 cm Stockdurchmesser, zwei Arbeiten aus demselben Lehrforst.
+- Buchdrucker: Überwinterung in der Rinde über 70 % (bisher) gegen 22–34 % (Schweden).
+- Mittlere Höhe der Verjüngung auf ungeräumten Käferflächen.
+- Schadholz in Thüringen: Der Monitoringbericht nennt 16,8 Mio. Fm, einmal für 2018–2020, einmal bis Ende 2021; die Einschlagsstatistik 8,5 und 12,3 Mio. m³.
+- Wege: Ab welcher Wegelänge bilden sich Rinnen am Auslauf? Australien rund 25 m, Oregon ohne Zusammenhang.
+
+Arten und Offenland:
+
+- Braunkehlchen: Bruterfolg nach Mahdtermin in Zahlen (Müller u. a. 2005 beschaffen). Wachtelkönig: Kükenverlust bei heutigen Mähwerken; gemessen sind nur 1,5–1,8 m Breite.
+- Arnika, Kranzenzian und Küchenschelle: Drei Arbeiten belegen schwächere Samenbildung kleiner Bestände, keine nennt eine Schwelle zum Erlöschen. Offen auch die Dauer der Samenbank des Kranzenzians und die jährliche Abgangsrate der Küchenschelle nach Weideende.
+- Trollblume und Thymian-Ameisenbläuling: Zeit bis zum Erlöschen nach Brache. Adonisröschen und Frauenspiegel: Verlust je Thüringer Gebiet.
+- Fiederzwenke: Zehn Jahre Mahd drängten sie nicht zurück [stampfli-zeiter-1999-meadow-abandonment]; welche Pflege es schafft, ist offen.
+- Weide: Anteil von Rind und Pferd am Rückgang des Land-Reitgrases; Eichen über Äserhöhe im Dornschutz bei mitteldeutschem Wildbestand; Absterberaten je Strauchart unter Ziegen; gemessene Dauer der Mosaikphasen.
+- Abbauflächen: Deckung der Gehölze je Alter, Thüringer Messreihen, Einfluss des Rehverbisses.
+- Groppe: Ausbreitung in km je Jahr und Dauer bis zum Erlöschen oberhalb eines Absturzes.
+- Fledermäuse: Lichtwerte zwischen 7,6 und 53 lx; Schwärmquartiere in Thüringen; Haltbarkeit von Holzkästen (5–10 oder mindestens 20 Jahre).
+- Raufußhühner: Zaunkollisionen je km in Mitteleuropa; Stand des Haselhuhn-Projekts im Frankenwald nach 2016.
+- Feuersalamander: erste Fortpflanzung im 6. Lebensjahr (Ostthüringen) oder Reife mit drei Jahren (Annahme bei Cayuela u. a. 2019).
+- Knepp: Fleischmenge und Erlös je Jahr; Besatz im mittleren und nördlichen Block nach 2010.
