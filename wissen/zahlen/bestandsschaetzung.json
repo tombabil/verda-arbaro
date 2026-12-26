@@ -941,5 +941,17 @@
     "fundstelle": "PDF-S. 4–8",
     "status": "belegt",
     "anmerkung": "30–40 Flächen je Hegegemeinschaft."
+  },
+  {
+    "id": "bs-rot-brunftzaehlung-korrelation",
+    "groesse": "Zusammenhang Brunftzählung mit Scheinwerferzählung, Rotwild",
+    "wert": -0.01,
+    "einheit": "Korrelation r",
+    "bezugsjahr": 2008,
+    "geltung": "La Petite Pierre, Nordvogesen, 1978–2008",
+    "quelle": "douhard-2013-roehrzaehlung-rotwild",
+    "fundstelle": "S. 97–98",
+    "status": "belegt",
+    "anmerkung": "95 % −0,36 bis 0,34; nicht gesichert"
   }
 ]

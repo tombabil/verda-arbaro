@@ -557,5 +557,17 @@
     "quelle": "reinhardt-2015-bfn-skript-413-monitoring-wolf-luchs-baer",
     "fundstelle": "S. 52",
     "status": "belegt"
+  },
+  {
+    "id": "wk-wildkatze-dichte-blauen-lockstock",
+    "groesse": "Dichte Wildkatze aus Haarproben an Lockstöcken",
+    "wert": 29,
+    "einheit": "Tiere je 100 km²",
+    "bezugsjahr": 2007,
+    "geltung": "Blauen, Schweizer Jura",
+    "quelle": "kery-2011-wildkatze-genetik-scr",
+    "fundstelle": "Tab. 1, S. 360",
+    "status": "belegt",
+    "anmerkung": "95 % 19–42; Mischlinge mit Hauskatzen möglich"
   }
 ]

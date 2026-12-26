@@ -2,9 +2,9 @@
 titel: Wildkatze (Hainich und Thüringen)
 thema: arten
 status: umstritten
-stand: 2026-12-23
+stand: 2026-12-26
 geltung: Thüringen (Hainich); Raumnutzung Mittelhessen
-quellen: [tlubn-2021-rote-listen-thueringen, lierz-2022-wildkatze-hoerre, nlp-hainich-2026-wildkatze, moelich-2010-rettungsnetz-wildkatze, gvbl-th-2019-nr9-naturschutzrecht, goetz-roth-2006-wildkatze-reproduktion-suedharz, klar-2009-habitatmodell-wildkatze-bayern, westekemper-2021-wildkatze-strassen-genfluss, ebert-2021-wildkatzenmonitoring-hunsrueck-hochwald, bund-2019-korridore-wildkatzen-vortrag, argelandentwicklung-heft24-wildkatzenkorridor]
+quellen: [tlubn-2021-rote-listen-thueringen, lierz-2022-wildkatze-hoerre, nlp-hainich-2026-wildkatze, moelich-2010-rettungsnetz-wildkatze, gvbl-th-2019-nr9-naturschutzrecht, goetz-roth-2006-wildkatze-reproduktion-suedharz, klar-2009-habitatmodell-wildkatze-bayern, westekemper-2021-wildkatze-strassen-genfluss, ebert-2021-wildkatzenmonitoring-hunsrueck-hochwald, bund-2019-korridore-wildkatzen-vortrag, argelandentwicklung-heft24-wildkatzenkorridor, jerosch-2017-wildkatze-raumorganisation, kery-2011-wildkatze-genetik-scr]
 ---
 
 # Wildkatze (Hainich und Thüringen)
@@ -43,6 +43,9 @@ Der Hainich gehört mit dem nordosthessischen Bergland, Solling, Harz und weiter
 
 - **Reviergröße:** Die Angaben zur Reviergröße unterscheiden sich stark: Die Hainich-Website nennt für Katzen 2–11 km² (200–1.100 ha) und für Kater bis 40 km² [nlp-hainich-2026-wildkatze], die hessische Telemetrie für Kater im Mittel rund 19 km² mit Höchstwert 58 km² [lierz-2022-wildkatze-hoerre, S. 30]. Die Werte stammen aus verschiedenen Gebieten und Methoden; die Website nennt keine Methode.
 
+- **Meidet die Wildkatze das Offenland?** Im Hainich mieden 1996 besenderte Tiere das Umland [moelich-2010-rettungsnetz-wildkatze, S. 3]. In der Goldenen Aue lebten Wildkatzen dagegen dauerhaft in der Agrarlandschaft, zwei junge Tiere zu 98 % der Ortungen, 3,5–5 km vom nächsten großen Wald [jerosch-2017-wildkatze-raumorganisation, S. 10–14]. Dort gab es viele Wühlmäuse und Gehölzstreifen als Deckung. Offenland ist also kein fester Riegel; es kommt auf Deckung und Nahrung an.
+- **Kätzinnen mit 276 oder 720 ha?** Die Goldene Aue misst mit Kernel 95 %, die Hörre [lierz-2022-wildkatze-hoerre, S. 30] mit dem umschließenden Polygon, das größer ausfällt. Dazu kommen Nahrung und Lebensraum.
+
 ## Bedeutung für Waldbesitzer
 
 - Wildkatzen profitieren von Totholz, Wurzeltellern, Reisighaufen und Höhlenbäumen als Verstecke sowie von ruhigen Waldteilen.
@@ -50,7 +53,7 @@ Der Hainich gehört mit dem nordosthessischen Bergland, Solling, Harz und weiter
 
 ## Bedeutung für die Simulation
 
-- Mindestens mehrere hundert Hektar zusammenhängender, strukturreicher Wald je Weibchen (Mittel rund 720 ha), Kater rund 1.900 ha; Offenland wirkt als Barriere, Straßen als Sterblichkeitsquelle.
+- Mindestens mehrere hundert Hektar zusammenhängender, strukturreicher Wald je Weibchen (Mittel rund 720 ha), Kater rund 1.900 ha; Offenland ohne Deckung wirkt als Barriere, mit Gehölzstreifen und vielen Mäusen aber als Lebensraum (Goldene Aue, dort Kätzinnen rund 280 ha); Straßen als Sterblichkeitsquelle.
 - Dichte im Hainich als Referenz: 40–60 Tiere (deutsche Seite: im Nationalpark; englische Seite: „here“, also im Hainich ohne genaue Abgrenzung), bezogen auf den Nationalpark (etwa 7.500 ha), also rund 0,5–0,8 Tiere je 100 ha; Rechenwert 50 Tiere (Mitte der Spanne, Kennzahl `wildkatze-bestand-hainich`), als unsichere Schätzung behandeln. Plausibel ist die Größenordnung: Im Nationalpark Hunsrück-Hochwald ergab ein genetisches Lockstockverfahren 2017 zusammen 0,65 Tiere je km² [ebert-2021-wildkatzenmonitoring-hunsrueck-hochwald, S. 113].
 
 
@@ -61,6 +64,10 @@ Der Hainich gehört mit dem nordosthessischen Bergland, Solling, Harz und weiter
 Folgerung für die Simulation (Annahme): liegendes Kronenholz, Wurzelteller und Holzpolter im Frühjahr sind Wurfplatzangebot; das Abfahren von Poltern zwischen März und Juli ist ein Risiko. Die Stichprobe ist sehr klein (3 besenderte Kätzinnen); Anteile daraus sind nicht belastbar.
 
 **Streifgebiete und Habitatmodell.** Streifgebiete 200–5.000 ha, Weibchen im Mittel rund 700 ha, Männchen etwa doppelt so groß, Dichte in Kernräumen 0,3–0,5 Tiere je km² [klar-2009-habitatmodell-wildkatze-bayern, Kap. 2.2]. Ein Habitatmodell wertet eine Fläche als geeignet, wenn in einem 700-ha-Kreis mindestens 26 % geeignetes und 13 % optimales Habitat liegen und keine Siedlung [klar-2009-habitatmodell-wildkatze-bayern, Kap. 3.5]. Damit ist die Wildkatze eine Art der Landschaftsebene: Ein einzelner Bestand kann Wurfplatz und Versteck bieten, das Vorkommen entscheidet sich auf mehreren hundert Hektar.
+
+**Goldene Aue: Wildkatzen fast ohne Wald (Ergänzung 26.12.2026).** Zwischen Südharz und Kyffhäuser, an der Thüringer Grenze, wurden 2010–2013 elf Wildkatzen besendert. Das Gebiet besteht zu 70 % aus Acker und nur zu 2 % aus Wald. Das Streifgebiet lag bei Kudern im Mittel bei 1.027 ha, bei Kätzinnen bei 276 ha (Kernel 95 %, starke Streuung) [jerosch-2017-wildkatze-raumorganisation, S. 10–11]. Über ein ganzes Jahr waren es 1.189 ha (zwei Kuder) und 285 ha (zwei Kätzinnen, 104–623 ha) [ebd., Tab. 3, S. 12]. Nachbarkätzinnen überlappten im Median nur um 13 % [ebd., S. 10–14].
+
+**Dichte im Schweizer Jura.** Haarproben an 132 Lockstöcken auf 66 km² ergaben 2006/07 0,29 Tiere je km² (0,19–0,42); Mischlinge mit Hauskatzen können darin sein [kery-2011-wildkatze-genetik-scr, S. 358, Tab. 1, S. 360]. Verfahren siehe `../wild-jagd/wildkameras.md`.
 
 **Straßen.** Landschaftsgenetisch bremst vor allem die Dichte von Landesstraßen den Genfluss (975 Tiere) [westekemper-2021-wildkatze-strassen-genfluss, Abstract].
 

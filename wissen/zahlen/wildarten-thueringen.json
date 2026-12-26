@@ -9476,5 +9476,143 @@
     "fundstelle": "eigene Rechnung: ein Rüde und eine Fähe auf 201 und 136 ha (S. 185, 191)",
     "status": "schaetzung",
     "anmerkung": "Eigene Rechnung, Obergrenze: Aktionsräume reichten über die Waldinsel hinaus. Nicht für geschlossene Mittelgebirgswälder."
+  },
+  {
+    "id": "wa-kiebitz-bruterfolg-mit-kontrolle",
+    "groesse": "Anteil Kiebitzpaare mit flüggen Jungen bei ganzjähriger Kontrolle der Beutegreifer",
+    "wert": 0.57,
+    "einheit": "Anteil",
+    "bezugsjahr": 2008,
+    "geltung": "Otterburn, Northumberland, Moor, 2000–2008",
+    "quelle": "fletcher-2010-otterburn-praedatorenkontrolle",
+    "fundstelle": "S. 268",
+    "status": "belegt",
+    "anmerkung": "zwei Vollzeit-Berufsjäger, Flächen 9,3–14,4 km² mit 2 km Puffer"
+  },
+  {
+    "id": "wa-kiebitz-bruterfolg-ohne-kontrolle",
+    "groesse": "Anteil Kiebitzpaare mit flüggen Jungen ohne Kontrolle der Beutegreifer",
+    "wert": 0.19,
+    "einheit": "Anteil",
+    "bezugsjahr": 2008,
+    "geltung": "Otterburn, Northumberland, Moor, 2000–2008",
+    "quelle": "fletcher-2010-otterburn-praedatorenkontrolle",
+    "fundstelle": "S. 268",
+    "status": "belegt"
+  },
+  {
+    "id": "wa-fuchsindex-aenderung-otterburn",
+    "groesse": "Änderung des Fuchsindex durch ganzjährige Kontrolle",
+    "wert": -43,
+    "einheit": "%",
+    "bezugsjahr": 2008,
+    "geltung": "Otterburn, Northumberland, Moor, 2000–2008",
+    "quelle": "fletcher-2010-otterburn-praedatorenkontrolle",
+    "fundstelle": "S. 267",
+    "status": "belegt",
+    "anmerkung": "Losung je km; Rabenkrähen −78 %"
+  },
+  {
+    "id": "wa-raufusshuhn-kontrolle-effekt",
+    "groesse": "Gesamteffekt der Beutegreiferkontrolle auf Raufußhühner",
+    "wert": 1.43,
+    "einheit": "Faktor",
+    "bezugsjahr": 2019,
+    "geltung": "Metaanalyse, zwölf Studien, vor allem Europa",
+    "quelle": "kaemmerle-storch-2019-praedatorenkontrolle-raufusshuehner",
+    "fundstelle": "S. 7",
+    "status": "belegt",
+    "anmerkung": "95 % 1,22–1,68; Wirkung nur, solange die Kontrolle läuft"
+  },
+  {
+    "id": "wa-auerhuhn-bruterfolg-schottland",
+    "groesse": "Bruterfolg Auerhuhn, Küken je Henne",
+    "wert": 0.83,
+    "einheit": "Küken je Henne",
+    "bezugsjahr": 2001,
+    "geltung": "14 Wälder in Schottland, 1991–2001",
+    "quelle": "baines-2004-auerhuhn-bruterfolg-praedatoren",
+    "fundstelle": "S. 62",
+    "status": "belegt",
+    "anmerkung": "95 % 0,77–0,89; für stabilen Bestand rund 1,1 nötig (S. 66)"
+  },
+  {
+    "id": "wa-fuchs-ueberleben-jungfuchs",
+    "groesse": "Überleben des Fuchses im ersten Jahr",
+    "spanne": [
+      0.3,
+      0.48
+    ],
+    "einheit": "Anteil",
+    "bezugsjahr": 2013,
+    "geltung": "acht Bestände in Europa, Nordamerika, Australien",
+    "quelle": "devenish-nelson-2013-fuchsdemografie-uebersicht",
+    "fundstelle": "Tab. 1, S. 708",
+    "status": "belegt",
+    "anmerkung": "kein deutscher Bestand; meist bejagt"
+  },
+  {
+    "id": "wa-marderhund-sterblichkeit-welpen",
+    "groesse": "Sterblichkeit des Marderhunds von der Geburt bis zu einem Jahr",
+    "wert": 0.884,
+    "einheit": "Anteil",
+    "bezugsjahr": 1992,
+    "geltung": "Südfinnland",
+    "quelle": "kauhala-1995-marderhund-populationsoekologie",
+    "fundstelle": "Tab. 3, S. 8",
+    "status": "belegt",
+    "anmerkung": "einschließlich Jagd; Einjährige 0,629"
+  },
+  {
+    "id": "wa-nutria-fruehjahrswurf-je-frosttag",
+    "groesse": "Rückgang des Anteils frühjahrswerfender Nutriaweibchen je Tag der längsten Frostperiode",
+    "wert": -2.02,
+    "einheit": "Prozentpunkte je Tag",
+    "bezugsjahr": 1979,
+    "geltung": "Ostengland, neun Winter",
+    "quelle": "gosling-1981-nutria-klima-wurf",
+    "fundstelle": "Tab. II, S. 285",
+    "status": "belegt",
+    "anmerkung": "Frosttag: Minimum höchstens 0 °C, Maximum höchstens 5 °C; Ausgangswert 50,05 %; r² 0,73"
+  },
+  {
+    "id": "wa-bisam-kapazitaet-modell-nl",
+    "groesse": "Kapazität Bisam je km Ufer (Modellannahme)",
+    "wert": 11,
+    "spanne": [
+      4,
+      48
+    ],
+    "einheit": "Tiere je km Ufer",
+    "bezugsjahr": 2011,
+    "geltung": "Niederlande, Marschland",
+    "quelle": "bos-2011-bisam-populationsmodell",
+    "fundstelle": "Tab. 1, S. 145",
+    "status": "schaetzung",
+    "anmerkung": "Annahme der Autoren; nicht mit der gemessenen Dichte drei Jahre nach Fangende gleichsetzen"
+  },
+  {
+    "id": "wa-feuersalamander-jahresueberleben",
+    "groesse": "Jahresüberleben erwachsener Feuersalamander",
+    "wert": 0.85,
+    "einheit": "Anteil",
+    "bezugsjahr": 1985,
+    "geltung": "Nordrhein-Westfalen 1965–1985",
+    "quelle": "cayuela-2019-salamander-seneszenz",
+    "fundstelle": "S. 5",
+    "status": "belegt",
+    "anmerkung": "scheinbares Überleben; Ardèche gleich hoch"
+  },
+  {
+    "id": "wa-stockente-zucht-ueberleben-jahr",
+    "groesse": "Überleben ausgesetzter Zuchtstockenten im ersten Jahr ohne Jagd",
+    "wert": 0.037,
+    "einheit": "Anteil",
+    "bezugsjahr": 2010,
+    "geltung": "Camargue, Schutzgebiet",
+    "quelle": "champagnon-2011-stockente-aussetzen-ueberleben",
+    "fundstelle": "S. 261",
+    "status": "belegt",
+    "anmerkung": "aus dem Monatswert 0,76 hochgerechnet"
   }
 ]
