@@ -1115,5 +1115,44 @@
   "fundstelle": "Vorab S. 8",
   "status": "belegt",
   "anmerkung": "muss nach kurzer Zeit wiederholt werden"
+ },
+ {
+  "id": "wt-ab-pferd-aufnahme-feuchtweide",
+  "groesse": "Futteraufnahme von Pferden auf Feuchtweide",
+  "wert": 144,
+  "einheit": "g Trockenmasse je kg W^0,75 und Tag",
+  "bezugsjahr": 1999,
+  "geltung": "Westfrankreich, Marais Poitevin",
+  "quelle": "menard-2002-horses-cattle-wetlands",
+  "fundstelle": "S. 120",
+  "status": "belegt",
+  "anmerkung": "Rind 88, also 63 % mehr beim Pferd"
+ },
+ {
+  "id": "wt-ab-rind-aufnahme-feuchtweide",
+  "groesse": "Futteraufnahme von Rindern auf Feuchtweide",
+  "wert": 88,
+  "einheit": "g Trockenmasse je kg W^0,75 und Tag",
+  "bezugsjahr": 1999,
+  "geltung": "Westfrankreich, Marais Poitevin",
+  "quelle": "menard-2002-horses-cattle-wetlands",
+  "fundstelle": "S. 120",
+  "status": "belegt",
+  "anmerkung": "Pferd 144"
+ },
+ {
+  "id": "wt-ab-rind-grashoehe-bevorzugt",
+  "groesse": "Von Rindern bevorzugte Grashöhe auf Feuchtweide",
+  "spanne": [
+   9,
+   16
+  ],
+  "einheit": "cm",
+  "bezugsjahr": 1999,
+  "geltung": "Westfrankreich, Marais Poitevin",
+  "quelle": "menard-2002-horses-cattle-wetlands",
+  "fundstelle": "S. 127–129",
+  "status": "belegt",
+  "anmerkung": "Pferd unter 5 cm; beide meiden über 25 cm"
  }
 ]

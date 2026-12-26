@@ -2,9 +2,9 @@
 titel: Tümpel und Kleingewässer im Wald anlegen und pflegen
 thema: verfahren
 status: schaetzung
-stand: 2026-12-23
-geltung: Deutschland (Sachsen, Bayern, Rheinland-Pfalz, Baden-Württemberg); Schweiz (Maße, Preise); Thüringen für Förderung
-quellen: [krueger-2024-amphibien-privatwald-sachsen, idelberger-hopf-2014-life-soonwald-stillgewaesser, ag-pioniergewaesser-merkblatt-4410, franz-2021-gelbbauchunke-lwf, pellet-2014-temporaere-gewaesser-karch, schrell-2023-gelbbauchunke-wirtschaftswald, bilan-2024-lwf-merkblatt-49-amphibien, ullrich-kleingewaesser-im-wald-sachsenforst, bergonzoli-2016-amphibien-muecken, kellner-jedicke-2025-wasserrueckhalt-forst-rheingau, tmuen-2023-frl-enl, stmuv-2022-lnpr, tmuenf-2025-frl-forst, lfu-bayern-2025-hygieneprotokoll, karch-2011-praxismerkblatt-gelbbauchunke, tmuen-2023-nalap-richtlinie, naturstiftung-david-2020-steckbriefe-waldbach, beiersdorf-ullmann-2011-kostendatei-landschaftspflege]
+stand: 2026-12-26
+geltung: Deutschland (Sachsen, Bayern, Rheinland-Pfalz, Baden-Württemberg); Schweiz (Maße, Preise); Estland (Besiedlung); Thüringen für Förderung
+quellen: [krueger-2024-amphibien-privatwald-sachsen, idelberger-hopf-2014-life-soonwald-stillgewaesser, ag-pioniergewaesser-merkblatt-4410, franz-2021-gelbbauchunke-lwf, pellet-2014-temporaere-gewaesser-karch, schrell-2023-gelbbauchunke-wirtschaftswald, bilan-2024-lwf-merkblatt-49-amphibien, ullrich-kleingewaesser-im-wald-sachsenforst, bergonzoli-2016-amphibien-muecken, kellner-jedicke-2025-wasserrueckhalt-forst-rheingau, tmuen-2023-frl-enl, stmuv-2022-lnpr, tmuenf-2025-frl-forst, lfu-bayern-2025-hygieneprotokoll, karch-2011-praxismerkblatt-gelbbauchunke, tmuen-2023-nalap-richtlinie, naturstiftung-david-2020-steckbriefe-waldbach, beiersdorf-ullmann-2011-kostendatei-landschaftspflege, rannap-2009-restoring-ponds-amphibians]
 ---
 
 # Tümpel und Kleingewässer im Wald
@@ -22,7 +22,9 @@ Kleine, besonnte und fischfreie Gewässer sind Laichplätze für Molche, Frösch
 4. Bauzeit außerhalb der Laichzeit; Bagger und Stiefel desinfizieren, wenn sie von anderen Gewässern kommen, wegen des Salamanderfresserpilzes: Ethanol 70 % oder Virkon S 1 % mindestens 2 Minuten, oder 48 Stunden trocknen [lfu-bayern-2025-hygieneprotokoll].
 5. Pflege: alle 3–5 Jahre zwischen Oktober und Januar teilweise entschlammen oder freistellen [pellet-2014-temporaere-gewaesser-karch]; oder neue Tümpel daneben anlegen, weil Kleingewässer kurzlebig sind [ullrich-kleingewaesser-im-wald-sachsenforst].
 
-**Besiedlung.** Im Hunsrück kamen zuerst Grasfrosch, Bergmolch und Plattbauch-Libelle; Moorlibellen erst nach Jahren [idelberger-hopf-2014-life-soonwald-stillgewaesser; Eigenangabe]. Eine Zeitreihe der Artenzahl je Jahr fand sich nicht.
+**Besiedlung.** Im Hunsrück kamen zuerst Grasfrosch, Bergmolch und Plattbauch-Libelle; Moorlibellen erst nach Jahren [idelberger-hopf-2014-life-soonwald-stillgewaesser; Eigenangabe]. Eine Zeitreihe der Artenzahl je Jahr fand sich nicht, wohl aber der Anteil besetzter Tümpel je Art (ergänzt 26.12.2026): Von 230 in Estland gebauten Tümpeln hatten im ersten Juni nach dem Bau 26 % Grasfrösche, 24 % Erdkröten, 36 % Teichmolche und 16 % Kammmolche; im dritten Jahr waren es 44, 41, 82 und 71 % [rannap-2009-restoring-ponds-amphibians, Tab. 2, S. 92]. Ein neuer Tümpel hatte 2008 im Mittel 3,1 Lurcharten, ein altes Gewässer 1,8 [ebd., S. 92].
+
+**Bauweise des estnischen Projekts.** Gebaut wurde in Gruppen von 4–26 Tümpeln, im Mittel 116 m und höchstens 500 m auseinander, mindestens einer höchstens 200 m von einem besetzten Laichgewässer. Die Tümpel waren verschieden tief (0,4–2,5 m) und hatten keine Verbindung zu Bach oder Graben, damit keine Fische einwandern [ebd., S. 90–91]. Nahe Tümpel wurden schneller besiedelt [ebd., S. 92]. Ausgesucht wurden Gebiete mit starken Restbeständen; anderswo ist der Erfolg vermutlich kleiner.
 
 **Mücken.** In der Schweiz hatten 39 von 79 Gewässern Stechmückenlarven; Spitzen gab es in sehr jungen, etwa 2 m² großen Gewässern ohne Räuber; einen Beleg für eine Plage durch solche Gewässer gab es nicht [bergonzoli-2016-amphibien-muecken].
 
@@ -46,6 +48,8 @@ Kleine, besonnte und fischfreie Gewässer sind Laichplätze für Molche, Frösch
 | Gelbbauchunke: Larvenentwicklung | 6–11 Wochen, zum Teil nur 4–6 | [karch-2011-praxismerkblatt-gelbbauchunke, S. 5; franz-2021-gelbbauchunke-lwf, S. 2] |
 | Pflegeintervall | alle 3–5 Jahre, Oktober bis Januar | [pellet-2014-temporaere-gewaesser-karch] |
 | Neuanlagen / gepflegte Gewässer LIFE Soonwald | 35 / über 50 | [idelberger-hopf-2014-life-soonwald-stillgewaesser] |
+| Tümpel in Gruppen: Abstand im Mittel / höchstens | 116 / 500 m (Estland) | [rannap-2009-restoring-ponds-amphibians, S. 90] |
+| Lurcharten je neuem / altem Gewässer nach bis zu 3 Jahren | 3,1 / 1,8 (Estland) | [ebd., S. 92] |
 
 Eigene Rechnung: 5–10 Baggerstunden zu 90–120 € ergeben 450–1.200 € für einen größeren Tümpel ohne Anfahrt.
 
@@ -57,6 +61,7 @@ Eigene Rechnung: 5–10 Baggerstunden zu 90–120 € ergeben 450–1.200 € f�
 ## Bedeutung für Waldbesitzer
 
 - Kleine Tümpel sind billig, aber die Hälfte hält kein Wasser. Vorher mit einer Probegrube prüfen, ob der Boden staut.
+- Neue Tümpel in der Nähe eines besetzten Laichgewässers und zu mehreren anlegen; einzelne, weit entfernte bleiben eher leer [rannap-2009-restoring-ponds-amphibians, S. 92–94].
 - Wasserbehörde fragen, wenn Grundwasser angeschnitten wird oder ein Zulauf besteht.
 
 **Suhlen (Ergänzung 21.12.2026).** Suhlen von Rot- und Schwarzwild und Malbäume als jagdliche Einrichtung: siehe `../wild-jagd/aesungsflaechen-salzlecken-suhlen.md`.
@@ -64,7 +69,7 @@ Eigene Rechnung: 5–10 Baggerstunden zu 90–120 € ergeben 450–1.200 € f�
 ## Bedeutung für die Simulation
 
 - **Belegt:** Kosten 240 € (effektiv 480 €), Erfolgsquote etwa 50 %; Fahrspuren knapp 60 %; Erstbesiedlung im ersten Jahr; Pflege alle 3–5 Jahre.
-- **Spielannahme:** Ohne Pflege verlandet ein Tümpel in 10–20 Jahren (vereinheitlicht 23.12.2026, `gw-st-tuempel-verlandung-spiel`); Amphibien-Index steigt im 1. Jahr auf 50 % und im 3. Jahr auf 100 %; Mückenplage tritt nicht auf.
+- **Spielannahme:** Ohne Pflege verlandet ein Tümpel in 10–20 Jahren (vereinheitlicht 23.12.2026, `gw-st-tuempel-verlandung-spiel`); Amphibien-Index steigt im 1. Jahr auf 50 % und im 3. Jahr auf 100 %; Mückenplage tritt nicht auf. Zum Index (26.12.2026): In Estland erreichten Grasfrosch und Erdkröte im ersten Jahr knapp 60 % ihres Werts aus dem dritten Jahr, Teichmolch 44 %, Kammmolch 23 % (eigene Rechnung) [rannap-2009-restoring-ponds-amphibians, Tab. 2, S. 92]. Der Index passt also für häufige Arten, für den Kammmolch ist er im ersten Jahr zu hoch; ein Quellgewässer in der Nähe ist vorausgesetzt.
 - Kennzahlen: `wl-tuempel-…` in `wasser-landschaft.json`.
 
 ## Offene Fragen

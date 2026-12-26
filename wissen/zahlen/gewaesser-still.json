@@ -850,5 +850,20 @@
     "fundstelle": "PDF-S. 56; eigene Umrechnung aus ha",
     "status": "belegt",
     "anmerkung": "Zustand der übrigen Fläche gut oder unbekannt"
+  },
+  {
+    "id": "gw-st-grubenufer-ueberstau-gehoelzfrei",
+    "groesse": "Wassertiefe, bei der Grubenufer auch nach über 40 Jahren gehölzfrei bleiben",
+    "spanne": [
+      0.05,
+      0.2
+    ],
+    "einheit": "m",
+    "bezugsjahr": 2004,
+    "geltung": "Tschechien, Sand- und Kiesgruben",
+    "quelle": "rehounkova-prach-2006-gravel-sand-pits",
+    "fundstelle": "S. 585, 587, Tab. 4",
+    "status": "belegt",
+    "anmerkung": "Großseggen, Schilf, Rohrkolben"
   }
 ]

@@ -2,9 +2,9 @@
 titel: Amphibien, Reptilien, Insekten und Weichtiere im Wald – Lebensräume, Rückgangsbefunde, Waldameisen, Falter
 thema: arten
 status: belegt
-stand: 2026-12-21
-geltung: Deutschland, Exploratorien (darunter Hainich-Dün in Thüringen); einzelne Befunde aus Bayern, Mitteleuropa und Rumänien
-quellen: [seibold-2019-arthropodenrueckgang, staab-2023-insektenrueckgang-wald, pollierer-2025-bodenfauna-exploratorien, mueller-kroehling-2005-reptilien-wald, hartel-2025-gelbbauchunke-fahrspuren, fuerjes-miko-2025-waldameisen, tlt-2024-drs-7-10467-waschbaer, tlubn-2021-rote-listen-thueringen, rlz-2026-artenlisten-saeugetiere-amphibien, bobbe-2003-artensteckbrief-springfrosch, hlnug-2019-artensteckbrief-grasfrosch, karch-2003-erdkroete, tlug-2009-artensteckbrief-laubfrosch]
+stand: 2026-12-26
+geltung: Deutschland, Exploratorien (darunter Hainich-Dün in Thüringen); einzelne Befunde aus Bayern, Mitteleuropa, Rumänien und Estland
+quellen: [seibold-2019-arthropodenrueckgang, staab-2023-insektenrueckgang-wald, pollierer-2025-bodenfauna-exploratorien, mueller-kroehling-2005-reptilien-wald, hartel-2025-gelbbauchunke-fahrspuren, fuerjes-miko-2025-waldameisen, tlt-2024-drs-7-10467-waschbaer, tlubn-2021-rote-listen-thueringen, rlz-2026-artenlisten-saeugetiere-amphibien, bobbe-2003-artensteckbrief-springfrosch, hlnug-2019-artensteckbrief-grasfrosch, karch-2003-erdkroete, tlug-2009-artensteckbrief-laubfrosch, rannap-2009-restoring-ponds-amphibians]
 ---
 
 # Amphibien, Reptilien, Insekten und Weichtiere im Wald
@@ -19,6 +19,7 @@ Für die Wirbellosen des Waldes gibt es aus Thüringen vor allem die Messreihen 
 
 - Typische Waldamphibien in Thüringen und ihr Status nach der Thüringer Roten Liste 2021: Feuersalamander (*Salamandra salamandra*) gefährdet, Bergmolch (*Ichthyosaura alpestris*) gefährdet, Grasfrosch (*Rana temporaria*) ungefährdet, Gelbbauchunke (*Bombina variegata*) vom Aussterben bedroht [tlubn-2021-rote-listen-thueringen, Gesamttabelle; Übersicht in `rote-liste-thueringen-waldarten.md`]. Erdkröte (*Bufo bufo*) und Fadenmolch (*Lissotriton helveticus*) sind bundesweit ungefährdet [rlz-2026-artenlisten-saeugetiere-amphibien, Amphibien].
 - Gelbbauchunke: In einem rumänischen Waldgebiet trugen allein 157 Wegpfützen und Fahrspuren die Population (etwa 25 Gewässer/km² in feuchten Jahren); im Dürrejahr 2022 entstanden rund 90 % weniger Gewässer [hartel-2025-gelbbauchunke-fahrspuren, Abstract]. Waschbär-Prädation gilt lokal als Gefahr [tlt-2024-drs-7-10467-waschbaer, Anlage S. 1].
+- Häufige Arten besiedeln neue Tümpel von selbst: In Estland war der Grasfrosch im ersten Jahr in 26 % und im dritten in 44 % der neuen Gewässer, die Erdkröte in 24 und 41 %, der Teichmolch in 36 und 82 % [rannap-2009-restoring-ponds-amphibians, Tab. 2, S. 92]. Fische schaden nicht allen gleich: Die Erdkröte war in Fischgewässern häufiger als in fischfreien, Grasfrosch und Teichmolch seltener (eigene Rechnung aus den Anzahlen in Tab. 3) [ebd., S. 92].
 - Feuersalamander siehe den eigenen Eintrag `feuersalamander.md`.
 
 ### Reptilien

@@ -993,5 +993,41 @@
     "fundstelle": "S. 128–129, Tab. 6.14, Abb. 6.47",
     "status": "belegt",
     "anmerkung": "Eigene Rechnung: offener Boden / Fläche / 34 Monate × 12; Wurzacher Ried 37"
+  },
+  {
+    "id": "olg-fiederzwenkenbrache-mahd-erste-zunahme",
+    "groesse": "Jahre Mahd bis andere Arten auf einer Fiederzwenken-Brache zunehmen",
+    "wert": 6,
+    "einheit": "Jahre",
+    "bezugsjahr": 1997,
+    "geltung": "Monte Generoso (Tessin), 990 m, bodensauer; eine Fläche ohne Wiederholung",
+    "quelle": "stampfli-zeiter-1999-meadow-abandonment",
+    "fundstelle": "S. 160",
+    "status": "belegt",
+    "anmerkung": "Brache seit 1968, Mahd ab 1988"
+  },
+  {
+    "id": "olg-einwanderung-wiesenarten-distanz-max",
+    "groesse": "Distanz, über die Wiesenarten kaum noch einwandern",
+    "wert": 25,
+    "einheit": "m",
+    "bezugsjahr": 1997,
+    "geltung": "Monte Generoso (Tessin), 990 m, bodensauer; eine Fläche ohne Wiederholung",
+    "quelle": "stampfli-zeiter-1999-meadow-abandonment",
+    "fundstelle": "S. 151, 156",
+    "status": "schaetzung",
+    "anmerkung": "Einschätzung der Autoren aus Kartierung und Saatversuch"
+  },
+  {
+    "id": "olg-brache-glatthaferwiese-waldhoehe-25a",
+    "groesse": "Höhe des Waldes auf einer 25 Jahre alten Brache einer Glatthaferwiese",
+    "wert": 15,
+    "einheit": "m",
+    "bezugsjahr": 2000,
+    "geltung": "Hepsisau (Baden-Württemberg), 560 m",
+    "quelle": "moog-2002-grassland-management-25-years",
+    "fundstelle": "S. 101",
+    "status": "belegt",
+    "anmerkung": "Esche, Berg- und Spitzahorn; Angabe rund"
   }
 ]

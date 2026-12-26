@@ -2,9 +2,9 @@
 titel: Felsen, Schutthalden, Höhlen, Steinbrüche und Kleinstrukturen (Lesesteinwälle, Hohlwege, Trockenmauern) in Thüringen
 thema: offenland
 status: belegt
-stand: 2026-12-23
+stand: 2026-12-26
 geltung: Thüringen; FFH-Lebensraumtypen EU-weit; Sukzessionsstudien Mitteleuropa (v. a. Tschechien); Kostenansätze Bayern 2010 und Sachsen 2017
-quellen: [ffh-richtlinie-2013, bnatschg-2026, thuernatg-2019, tlubn-2026-offenlandbiotopkartierung-datensatz, tlubn-2021-rote-listen-thueringen, hiekel-2004-naturraeume-thueringens, beiersdorf-ullmann-2011-kostendatei-landschaftspflege, haefner-2017-standardkosten-entbuschung-sachsen, dav-2023-klettern-thueringer-wald, tlt-2025-drs-8-279-felssicherung-hirschberg, bgh-2012-vi-zr-311-11, bmu-2020-ffh-bericht-2019-lrt, thv-2023-hoehlenkataster-thueringen, kempe-2024-gipskarst-deutschland, hubrich-kempe-2020-gipskarst-suedharz, katzschmann-2015-erdfaelle-thueringen, ift-2021-bericht-rote-liste-fledermaeuse, biedermann-2018-fledermausmonitoring-thueringen, sauerbier-petrat-2019-fledermaeuse-kyffhaeuser, koettnitz-heuser-1999-stollenabsicherung, trnkova-2010-sukzession-steinbrueche-silikat, tichy-2020-sukzessionsoptima-vegetationstypen, rehounkova-2011-bergbaufolgeflaechen-tschechien, gilcher-1995-lpk-steinbrueche, baumbach-2007-schwermetallrasen-weinberg-hettstedt, tls-2023-flaechenerhebung-2022, tlt-2023-drs-7-7659-kiesabbau, bt-2018-drs-19-2678-sand-kies, bmwk-2023-wismut-bergbausanierung, wismut-2025-umweltbericht-2024, hlnug-2025-lrt-vergleich-he-de]
+quellen: [ffh-richtlinie-2013, bnatschg-2026, thuernatg-2019, tlubn-2026-offenlandbiotopkartierung-datensatz, tlubn-2021-rote-listen-thueringen, hiekel-2004-naturraeume-thueringens, beiersdorf-ullmann-2011-kostendatei-landschaftspflege, haefner-2017-standardkosten-entbuschung-sachsen, dav-2023-klettern-thueringer-wald, tlt-2025-drs-8-279-felssicherung-hirschberg, bgh-2012-vi-zr-311-11, bmu-2020-ffh-bericht-2019-lrt, thv-2023-hoehlenkataster-thueringen, kempe-2024-gipskarst-deutschland, hubrich-kempe-2020-gipskarst-suedharz, katzschmann-2015-erdfaelle-thueringen, ift-2021-bericht-rote-liste-fledermaeuse, biedermann-2018-fledermausmonitoring-thueringen, sauerbier-petrat-2019-fledermaeuse-kyffhaeuser, koettnitz-heuser-1999-stollenabsicherung, trnkova-2010-sukzession-steinbrueche-silikat, tichy-2020-sukzessionsoptima-vegetationstypen, rehounkova-2011-bergbaufolgeflaechen-tschechien, gilcher-1995-lpk-steinbrueche, baumbach-2007-schwermetallrasen-weinberg-hettstedt, tls-2023-flaechenerhebung-2022, tlt-2023-drs-7-7659-kiesabbau, bt-2018-drs-19-2678-sand-kies, bmwk-2023-wismut-bergbausanierung, wismut-2025-umweltbericht-2024, hlnug-2025-lrt-vergleich-he-de, novak-prach-2003-basalt-quarries, prach-2013-mining-sites-seres, rehounkova-prach-2006-gravel-sand-pits, tropek-2010-limestone-quarries-restoration]
 ---
 
 # Felsen, Schutthalden, Höhlen, Steinbrüche und Kleinstrukturen
@@ -21,7 +21,7 @@ Die Offenlandbiotopkartierung (Stand um 2000, ohne Wald) zählt [tlubn-2026-offe
 
 Der Höhlenkataster führt 593 natürliche Höhlen [thv-2023-hoehlenkataster-thueringen]. Im Subrosionskataster stehen rund 10.000 Erdfälle und verwandte Objekte; etwa 60 % der Landesfläche haben auslaugbares Gestein im Untergrund [katzschmann-2015-erdfaelle-thueringen, S. 3].
 
-Natürliche Felsen und Halden bleiben dauerhaft weitgehend offen. Steinbrüche und Gruben dagegen bewalden sich: Nach etwa 4–10 Jahren wachsen die ersten Bäume, nach 25–40 Jahren herrschen Gebüsch und Vorwald. In der Simulation sind es überwiegend **statische, geschützte Flächenarten** mit wenigen Übergängen und seltenen Ereignissen (Felssturz, Erdfall).
+Natürliche Felsen und Halden bleiben dauerhaft weitgehend offen. Steinbrüche und Gruben dagegen bewalden sich: Nach etwa 4–10 Jahren wachsen die ersten Bäume, nach 25–40 Jahren herrschen Gebüsch und Vorwald. Ausnahmen sind trocken-warme Lagen, die auch nach über 40 Jahren verbuschtes Grasland bleiben, und flach überstaute Stellen mit Röhricht und Seggen [novak-prach-2003-basalt-quarries, S. 114, Abb. 5; rehounkova-prach-2006-gravel-sand-pits, S. 587, Tab. 4]. In der Simulation sind es überwiegend **statische, geschützte Flächenarten** mit wenigen Übergängen und seltenen Ereignissen (Felssturz, Erdfall).
 
 ## Grundlagen
 
@@ -286,6 +286,17 @@ Natürliche Felsen sind demnach nicht gefährdet. Gefährdet sind die Kleinstruk
     - geschlossene Pflanzendecke nach 10–15 Jahren;
     - nach rund 25 Jahren herrschen Bäume und Sträucher vor;
     - knapp 75 % der Waldarten aus dem Umkreis von 100 m wandern in den Bruch ein.
+  - **Basaltbrüche, Tschechien** (56 Brüche im Böhmischen Mittelgebirge, 1–78 Jahre alt) [novak-prach-2003-basalt-quarries, S. 111–115, Abb. 5]:
+    - 460–500 mm Niederschlag: nach 26–40 Jahren Grasland, danach verbuschtes Grasland;
+    - 501–600 mm: nach 26–40 Jahren Sträucher, danach verbuschter Wald mit lockerer Baumschicht;
+    - 601–820 mm: junge Bäume nach 11–25 Jahren, Bäume herrschen nach 26–40 Jahren, danach Wald;
+    - Halden entwickeln sich am schnellsten, Wände am langsamsten; Trockenrasenarten kommen nur, wenn Trockenrasen bis 30 m entfernt liegt.
+  - **Sand- und Kiesgruben, Tschechien** (36 Gruben, 1–75 Jahre alt) [rehounkova-prach-2006-gravel-sand-pits, S. 584–587, Tab. 4]:
+    - trocken und warm (480–550 mm): erste Sträucher nach 26–40 Jahren, danach verbuschtes Grasland;
+    - trocken und kühl (551–780 mm): erste Bäume nach 11–25 Jahren, Bäume und Gräser nach 26–40 Jahren, danach Laubwald;
+    - nass (Grundwasser 0–1 m unter Flur): erste Sträucher nach 4–10 Jahren, Sträucher und Bäume nach 26–40 Jahren, danach Erlen- und Weidenbruch;
+    - flach überstaut: durchgehend ohne Gehölze, nach über 40 Jahren Großseggen, Schilf und Rohrkolben.
+  - **„Wald nach rund 20 Jahren“:** So fasst eine Übersicht über sieben tschechische Reihen den Ablauf zusammen. Sie stützt sich dabei auf eine ältere Arbeit und nennt keine Werte je Reihe [prach-2013-mining-sites-seres, S. 7680, 7684]. Nach den Einzelstudien sind 20 Jahre eher der Beginn der Bewaldung; vorherrschend werden Bäume und Sträucher nach rund 25–40 Jahren (eigene Einordnung). Als Ausnahmen nennt die Übersicht sehr trockene und sehr nasse Stellen, flachgründigen Fels und trockene Sande [ebd., S. 7682].
   - **Mitteleuropäische Sukzessionsreihen nach allen Arten von Störung** (Datenbankauswertung) [tichy-2020-sukzessionsoptima-vegetationstypen, S. 345, 348]:
     - Ruderalfluren sind im Mittel nach 12,2 Jahren am stärksten vertreten; das Ruderalstadium dauert bis etwa 30 Jahre.
     - Grasland nach 24,3 Jahren.
@@ -293,13 +304,15 @@ Natürliche Felsen sind demnach nicht gefährdet. Gefährdet sind die Kleinstruk
   - **Bergbaufolgeflächen, Tschechien** (Übersicht) [rehounkova-2011-bergbaufolgeflaechen-tschechien, PDF-S. 13, 28–29, 44]:
     - geschlossene Pflanzendecke meist nach 10–20 Jahren;
     - Sand- und Kiesgruben erreichen die Zielvegetation nach rund 25 Jahren;
-    - in kühl-feuchtem Klima werden trockene Stellen binnen weniger Jahre Wald, in warm-trockenem Klima bleibt jahrzehntelang eine Waldsteppe;
+    - in kühl-feuchtem Klima werden trockene Stellen binnen weniger Jahre Wald, in warm-trockenem Klima bleibt jahrzehntelang eine Waldsteppe. Das „binnen weniger Jahre“ passt nicht zur Originalarbeit derselben Arbeitsgruppe: Dort erscheinen erste Bäume nach 11–25 und herrschen Bäume erst nach 26–40 Jahren [rehounkova-prach-2006-gravel-sand-pits, S. 587, Tab. 4];
     - trockene Kohlehalden tragen auch nach über 50 Jahren nur bis rund 30 % Gehölze.
   - **Kalksteinbrüche, Deutschland:** Grenzt ein artenreicher Bestand an, aus dem Samen einwandern können, bildet sich ein typischer Trockenrasen in 25–30 Jahren [gilcher-1995-lpk-steinbrueche, S. 26]. Das ist nur sekundär belegt: Die Quelle zitiert eine ältere Studie.
   - **Schwermetallbelastete Flächen im Mansfelder Land:** Nach dem Ende der Emissionen 1990 entstand auf schwächer belasteten Teilen binnen rund 16 Jahren ein Birken-Pionierwald. Auf stark belasteten Teilen bleibt die Entwicklung im Pionierstadium stehen [baumbach-2007-schwermetallrasen-weinberg-hettstedt, S. 93, 100].
   - **Eigene Einordnung für Thüringen:**
     - Trockene, nährstoffarme Brüche auf Kalk brauchen 25–40 Jahre bis Gebüsch und Vorwald.
-    - Frische Silikat- und Lockergesteinsflächen brauchen 15–25 Jahre.
+    - Trocken-warme Lagen unter rund 550 mm Niederschlag bleiben auch danach verbuschtes Grasland.
+    - Frische Silikat- und Lockergesteinsflächen tragen nach 11–25 Jahren erste Bäume; Gehölze herrschen nach rund 25–40 Jahren. Der frühere Ansatz dieses Eintrags (15–25 Jahre) war zu kurz.
+    - Die Basaltbrüche der Rhön liegen klimatisch nahe am kühl-feuchten Fall, also Richtung Wald.
     - Senkrechte Wände bleiben dauerhaft offen.
 - **Pflege und Kosten:**
   - Maßnahmen: periodisch entbuschen, beweiden, Rohboden freilegen, Tümpel anlegen.
@@ -357,6 +370,9 @@ Natürliche Felsen sind demnach nicht gefährdet. Gefährdet sind die Kleinstruk
 | Fledermaus-Winterquartiere im Monitoring | rund 180 | Thüringen, 2018 | [biedermann-2018-fledermausmonitoring-thueringen, S. 45] |
 | Erste Bäume im aufgelassenen Silikatbruch | 4–10 Jahre | Tschechien | [trnkova-2010-sukzession-steinbrueche-silikat, S. 336] |
 | Gehölzherrschaft im Silikatbruch | rund 25 Jahre | Tschechien | [ebd., S. 341] |
+| Bäume herrschen im Basaltbruch, 601–820 mm Niederschlag | 26–40 Jahre | Tschechien | [novak-prach-2003-basalt-quarries, S. 114, Abb. 5] |
+| Bäume und Gräser in trockenen Sand- und Kiesgruben, 551–780 mm | 26–40 Jahre | Tschechien | [rehounkova-prach-2006-gravel-sand-pits, S. 587, Tab. 4] |
+| Sträucher und Bäume in nassen Sand- und Kiesgruben | 26–40 Jahre | Tschechien | [ebd.] |
 | Gebüsch und Wald am häufigsten (Sukzessionsreihen) | im Mittel nach 38,3 Jahren | Mitteleuropa | [tichy-2020-sukzessionsoptima-vegetationstypen, S. 345] |
 | Entbuschen mit Freischneider, 40 % Gehölzdeckung | 595–801 €/ha | Bayern, 2010 | [beiersdorf-ullmann-2011-kostendatei-landschaftspflege, S. 168–169] |
 | Entbuschung, Standardkosten | 0,36–4,35 €/m² | Sachsen, 2017 | [haefner-2017-standardkosten-entbuschung-sachsen, Tab. 1, S. 4] |
@@ -371,6 +387,8 @@ Kennzahlen mit dem Kürzel `olf-…` stehen in `../zahlen/offenland-fels.json`.
   - Naturschutzfachlich besonders wertvoll sind junge, offene Abbaustellen (Kreuzkröte, Gelbbauchunke, Pionierfluren).
   - Werden sie im Zuge der Rekultivierung aufgeforstet oder verfüllt, gehen diese Lebensräume verloren. Ungelenkte Sukzession dagegen führt in Jahrzehnten zum Wald.
   - Die tschechischen Studien sprechen sich für spontane Sukzession statt technischer Rekultivierung aus: Rund 60 % der Bergbaufolgeflächen hält die Übersicht dafür für geeignet [rehounkova-2011-bergbaufolgeflaechen-tschechien, PDF-S. 44]. Andere Positionen setzen auf gezieltes Offenhalten. Beides konkurriert um dieselben Flächen.
+  - In Kalkbrüchen des Böhmischen Karsts hatten sich selbst überlassene Flächen bei fünf von sieben Artengruppen einen höheren Naturschutzwert als rekultivierte (Pflanzen, Heuschreckenartige, Wanzen, Tagfalter, Spinnen); bei keiner Gruppe war es umgekehrt. Verglichen wurden fünf Flächenpaare in einem Jahr [tropek-2010-limestone-quarries-restoration, S. 140–142, Abb. 1].
+  - Die beiden Positionen schließen sich nicht aus: Dieselbe Studie rät, auf Oberboden und Pflanzung zu verzichten und nur einzugreifen, um frühe Stadien zu erhalten [ebd., S. 146]. Auch die Übersicht über die Reihen hält offene Stadien oft für wertvoller als Wald und nennt Beweidung und Fällen als Bremse [prach-2013-mining-sites-seres, S. 7684].
 - **Klettern und Felsschutz:** Die Verbände regeln das Klettern über Zonen und Sperrzeiten während der Brut [dav-2023-klettern-thueringer-wald]. Die gesetzliche Grenze setzt der Horstschutz [thuernatg-2019, § 20]. Wie viele Kletterfelsen in FFH-Gebieten liegen, ist nicht ermittelt.
 - **Verkehrssicherung an Felsen:** Die Landesregierung sieht an einem Felsen über einem Wanderweg keine besondere Verkehrssicherungspflicht [tlt-2025-drs-8-279-felssicherung-hirschberg, Antwort zu 3 und 4]. Das ist die Auffassung der Verwaltung, kein Urteil.
 
@@ -393,8 +411,9 @@ Kennzahlen mit dem Kürzel `olf-…` stehen in `../zahlen/offenland-fels.json`.
   - Linienobjekte: `lesesteinwall`, `hohlweg`, `trockenmauer`.
   - Alle tragen das Merkmal „gesetzlich geschützt“: kein Umbau, keine Aufforstung, Eingriffe nur mit Genehmigung.
 - **Übergänge** (Zeiträume aus den belegten Studien, für Thüringen übertragen; die Übertragung ist eine Schätzung):
-  - Steinbruch oder Grube: Pionierflur (Jahre 0–5) → erste Bäume (4–10) → geschlossene Pflanzendecke (10–15) → Gehölzherrschaft und Vorwald (rund 25) → Wald (Gebüsch und Wald am häufigsten im Mittel nach 38 Jahren).
-  - Trockene Kalkbrüche entwickeln sich langsamer (Trockenrasen in 25–30 Jahren, Gehölze lückig); feuchte Silikat- oder Kiesflächen schneller (15–25 Jahre bis Wald).
+  - Steinbruch oder Grube: Pionierflur (Jahre 0–5) → erste Bäume (4–10) → geschlossene Pflanzendecke (10–15) → Gehölzherrschaft und Vorwald (25–40) → Wald (Gebüsch und Wald am häufigsten im Mittel nach 38 Jahren).
+  - Trockene Kalkbrüche entwickeln sich langsamer (Trockenrasen in 25–30 Jahren, Gehölze lückig).
+  - Niederschlag und Nässe entscheiden über das Ziel, nicht nur über das Tempo: unter rund 550 mm verbuschtes Grasland; darüber Wald nach über 40 Jahren; Grundwasser bis 1 m unter Flur Weiden- und Erlengebüsch, später Bruchwald; 5–20 cm Überstau Röhricht und Großseggen ohne Gehölze [novak-prach-2003-basalt-quarries, S. 114; rehounkova-prach-2006-gravel-sand-pits, S. 585, 587]. Die Schwelle 550 mm ist aus den Klimaspannen beider Studien gesetzt (Spielannahme).
   - Felswand: kein Übergang. Ein Schalter „Felsfuß beschattet“ mindert den Wert für Felsarten.
   - Ruhende Schutthalde → Blockhaldenwald (9180): Dauer nicht belegt; Platzhalter mehrere Jahrzehnte (offen).
   - Lesesteinwall → Hecke auf Lesesteinriegel.

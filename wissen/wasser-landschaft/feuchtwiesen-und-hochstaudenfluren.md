@@ -2,9 +2,9 @@
 titel: Feucht- und Nasswiesen, Pfeifengras- und Brenndoldenwiesen, feuchte Hochstaudenfluren und Neophyten an Bächen
 thema: wasser-landschaft
 status: belegt
-stand: 2026-12-23
+stand: 2026-12-26
 geltung: Thüringen (Biotoptypen, Rote Liste, Flächen, Schutz, Förderstand); Bayern und Norddeutschland für Pflege und Sukzession; kontinentale Region Deutschlands für den Erhaltungszustand
-quellen: [tlubn-2021-rote-listen-thueringen, tmuen-2024-lage-der-natur-thueringen, bnatschg-2026, thuernatg-2019, lfu-lwf-2022-handbuch-lrt-bayern, bfn-2025-ffh-bericht-lrt-kon, hiekel-2004-naturraeume-thueringens, mueller-1992-feuchtgruenlandbrachen, anl-1994-lpk-feuchtwiesen-pflege, anl-1995-lpk-streuwiesen-pflege, bohner-starlinger-2012-nutzungsaufgabe-gruenland, beiersdorf-ullmann-2011-kostendatei-landschaftspflege, tlt-2023-drs-7-7997-kulap-ganzjahresweide, tlt-2024-drs-7-10508-kulap-biotopgruenland, eu-2016-1141-unionsliste, thuerwaldg-2026-amtlich, tmuen-2023-nalap-richtlinie]
+quellen: [tlubn-2021-rote-listen-thueringen, tmuen-2024-lage-der-natur-thueringen, bnatschg-2026, thuernatg-2019, lfu-lwf-2022-handbuch-lrt-bayern, bfn-2025-ffh-bericht-lrt-kon, hiekel-2004-naturraeume-thueringens, mueller-1992-feuchtgruenlandbrachen, anl-1994-lpk-feuchtwiesen-pflege, anl-1995-lpk-streuwiesen-pflege, bohner-starlinger-2012-nutzungsaufgabe-gruenland, beiersdorf-ullmann-2011-kostendatei-landschaftspflege, tlt-2023-drs-7-7997-kulap-ganzjahresweide, tlt-2024-drs-7-10508-kulap-biotopgruenland, eu-2016-1141-unionsliste, thuerwaldg-2026-amtlich, tmuen-2023-nalap-richtlinie, lemke-2011-trollius-mitteleuropa]
 ---
 
 # Feuchtwiesen und feuchte Hochstaudenfluren
@@ -71,6 +71,7 @@ Thüringen: extensive Feuchtwiesen stark gefährdet mit starker kurzfristiger Ab
 
 - **Verbrachung.** Kohldistelwiesen erreichen etwa drei Jahre nach Aufgabe der zweischürigen Mahd ein Mädesüß-Stadium [anl-1994-lpk-feuchtwiesen-pflege, S. 125]. Im Ostetal entstanden aus Sumpfdotterblumenwiesen in 4–7 Jahren Hochstauden- und Röhrichtbrachen, die über 30 Jahre stabil blieben [mueller-1992-feuchtgruenlandbrachen, S. 223, Abb. S. 239]. Auf nährstoffreichen Wiesen fiel die Artenzahl in 9 Jahren von 48 auf 22 [bohner-starlinger-2012-nutzungsaufgabe-gruenland].
 - **Verbuschung.** Produktive Feucht- und Nasswiesen bleiben nach Nutzungsaufgabe oft Jahrzehnte waldfrei; schneller verbuschen beweidete Flächen mit Trittlücken und nährstoffarme Standorte; Gehölze kommen meist über Wurzelsprosse von Grau- und Ohrweide [anl-1994-lpk-feuchtwiesen-pflege, S. 124]. Saure Pfeifengraswiesen können in 10–20 Jahren mit Moorbirke zuwachsen [anl-1995-lpk-streuwiesen-pflege, S. 217].
+- **Verlust der Trollblume.** In Mecklenburg-Vorpommern erloschen von 44 Vorkommen mindestens 30 in 45 Jahren, durch Entwässerung und Intensivierung ebenso wie durch Brache; von 32 Restbeständen lag 2006 gut die Hälfte brach [lemke-2011-trollius-mitteleuropa, S. 223–225, Abb. 2]. Schutzgebiete allein verhinderten das Erlöschen nicht [ebd., S. 225].
 - **Beschattung durch den Waldrand** fördert Hochstauden statt Wiesenarten (Spielannahme; keine Messung gefunden).
 - **Aufforstung.** Viele Feuchtwiesen in Wiesentälern wurden mit Fichte aufgeforstet; ob alte Aufforstungen nach Rodung wieder Feuchtwiese werden, ist kaum untersucht; ein Versuch im Roten Moor (hessische Rhön) fällte 15–20 Jahre alte Fichten auf früheren Feuchtwiesen [anl-1994-lpk-feuchtwiesen-pflege, S. 139].
 - **Wildäsung.** Waldwiesen und Wildäsungsflächen gehören in Thüringen zum Wald [thuerwaldg-2026-amtlich, § 2 Abs. 2]. Eine Nasswiese in einen Wildacker umzubrechen, wäre ein Eingriff in ein geschütztes Biotop (eigene Lesart von [bnatschg-2026, § 30 Abs. 2 Nr. 2]).

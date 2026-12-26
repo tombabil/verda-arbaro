@@ -671,7 +671,7 @@
   "quelle": "lemke-2007-trollblume",
   "fundstelle": "S. 16",
   "status": "schaetzung",
-  "anmerkung": "„bis zu 90 %“, Schätzung"
+  "anmerkung": "„bis zu 90 %“, Hochrechnung von 1984 auf geeignete Standorte, keine Zählung (lemke-2011-trollius-mitteleuropa, S. 222); gezählt sind mindestens 68 % in 45 Jahren"
  },
  {
   "id": "zg-pfl-trollblume-populationsgroesse",
@@ -682,7 +682,7 @@
   "quelle": "lemke-2007-trollblume",
   "fundstelle": "S. 16",
   "status": "belegt",
-  "anmerkung": "die meisten unter 50"
+  "anmerkung": "die meisten unter 50; nach lemke-2011-trollius-mitteleuropa, Abb. 1 genau die Hälfte (16 von 32)"
  },
  {
   "id": "zg-pfl-dactylorhiza-verlust-10a",
@@ -1267,5 +1267,233 @@
   "fundstelle": "S. 10, Abb. 7e",
   "status": "belegt",
   "anmerkung": "Ablesung; neun Bestände mit 210–7.300 Stängeln, steigend mit der Bestandsgröße"
+ },
+ {
+  "id": "zg-pfl-acker-kalk-th-artenzahl-frueher",
+  "groesse": "Artenzahl je Aufnahme auf Kalkäckern, Median, 1951–1962",
+  "wert": 29,
+  "einheit": "Arten",
+  "bezugsjahr": 1957,
+  "geltung": "Thüringer Kalkäcker (Hachelbich, Plaue, Saaletal), Feldinneres",
+  "quelle": "meyer-2013-ackerarten-verluste",
+  "fundstelle": "S. 1179",
+  "status": "belegt",
+  "anmerkung": "n = 116; Bezugsjahr ist die Mitte des Zeitraums; dieselben Aufnahmen wie leuschner-2013"
+ },
+ {
+  "id": "zg-pfl-acker-kalk-th-artenzahl-heute",
+  "groesse": "Artenzahl je Aufnahme auf Kalkäckern, Median, 2009",
+  "wert": 7,
+  "einheit": "Arten",
+  "bezugsjahr": 2009,
+  "geltung": "Thüringer Kalkäcker (Hachelbich, Plaue, Saaletal), Feldinneres",
+  "quelle": "meyer-2013-ackerarten-verluste",
+  "fundstelle": "S. 1179",
+  "status": "belegt",
+  "anmerkung": "n = 116; Feld wiedergefunden, nicht die genaue Aufnahmefläche"
+ },
+ {
+  "id": "zg-pfl-acker-kalk-th-deckung-frueher",
+  "groesse": "Deckung der Ackerwildkräuter auf Kalkäckern, Median, 1951–1962",
+  "wert": 40,
+  "einheit": "%",
+  "bezugsjahr": 1957,
+  "geltung": "Thüringer Kalkäcker (Hachelbich, Plaue, Saaletal), Feldinneres",
+  "quelle": "meyer-2013-ackerarten-verluste",
+  "fundstelle": "S. 1180, Tab. 2",
+  "status": "belegt",
+  "anmerkung": "Quartile 20–50 %"
+ },
+ {
+  "id": "zg-pfl-acker-kalk-th-deckung-heute",
+  "groesse": "Deckung der Ackerwildkräuter auf Kalkäckern, Median, 2009",
+  "wert": 4,
+  "einheit": "%",
+  "bezugsjahr": 2009,
+  "geltung": "Thüringer Kalkäcker (Hachelbich, Plaue, Saaletal), Feldinneres",
+  "quelle": "meyer-2013-ackerarten-verluste",
+  "fundstelle": "S. 1180, Tab. 2",
+  "status": "belegt",
+  "anmerkung": "Quartile 1–8 %"
+ },
+ {
+  "id": "zg-pfl-pulsatilla-gb-erloschen-gesamt",
+  "groesse": "Anteil erloschener Küchenschellen-Bestände 1968 bis 2004–2006",
+  "wert": 48.5,
+  "einheit": "%",
+  "bezugsjahr": 2006,
+  "geltung": "England",
+  "quelle": "walker-pinches-2011-pulsatilla-beweidung",
+  "fundstelle": "S. 3101, Tab. 1",
+  "status": "belegt",
+  "anmerkung": "16 von 33 Beständen; Anteil selbst gerechnet; rund 38 Jahre"
+ },
+ {
+  "id": "zg-pfl-pulsatilla-gb-erloschen-unbeweidet",
+  "groesse": "Anteil erloschener Küchenschellen-Bestände bei über 40 Jahren ohne Weide",
+  "wert": 100,
+  "einheit": "%",
+  "bezugsjahr": 2006,
+  "geltung": "England",
+  "quelle": "walker-pinches-2011-pulsatilla-beweidung",
+  "fundstelle": "S. 3102, Tab. 2",
+  "status": "belegt",
+  "anmerkung": "7 von 7; kleine Zahl"
+ },
+ {
+  "id": "zg-pfl-pulsatilla-gb-erloschen-winterweide",
+  "groesse": "Anteil erloschener Küchenschellen-Bestände bei regelmäßiger Winterweide",
+  "wert": 0,
+  "einheit": "%",
+  "bezugsjahr": 2006,
+  "geltung": "England",
+  "quelle": "walker-pinches-2011-pulsatilla-beweidung",
+  "fundstelle": "S. 3102, Tab. 2",
+  "status": "belegt",
+  "anmerkung": "0 von 8; 5 gewachsen, 3 stabil; kleine Zahl"
+ },
+ {
+  "id": "zg-pfl-pulsatilla-ueberleben-10a-schatten-ohne",
+  "groesse": "Überleben junger Küchenschellen nach 10 Jahren, ohne Schatten",
+  "wert": 69.4,
+  "einheit": "%",
+  "bezugsjahr": 1980,
+  "geltung": "England, Versuch 1970–1980",
+  "quelle": "walker-pinches-2011-pulsatilla-beweidung",
+  "fundstelle": "S. 3101, Abb. 4a",
+  "status": "belegt",
+  "anmerkung": "drei Wiederholungen zu 12 Pflanzen; Verlauf verzögert, keine gleichmäßige Jahresrate"
+ },
+ {
+  "id": "zg-pfl-pulsatilla-ueberleben-10a-schatten-leicht",
+  "groesse": "Überleben junger Küchenschellen nach 10 Jahren, leichter Schatten",
+  "wert": 44.4,
+  "einheit": "%",
+  "bezugsjahr": 1980,
+  "geltung": "England, Versuch 1970–1980",
+  "quelle": "walker-pinches-2011-pulsatilla-beweidung",
+  "fundstelle": "S. 3101, Abb. 4a",
+  "status": "belegt",
+  "anmerkung": "drei Wiederholungen zu 12 Pflanzen; Verlauf verzögert, keine gleichmäßige Jahresrate"
+ },
+ {
+  "id": "zg-pfl-pulsatilla-ueberleben-10a-schatten-mittel",
+  "groesse": "Überleben junger Küchenschellen nach 10 Jahren, mittlerer Schatten",
+  "wert": 11.1,
+  "einheit": "%",
+  "bezugsjahr": 1980,
+  "geltung": "England, Versuch 1970–1980",
+  "quelle": "walker-pinches-2011-pulsatilla-beweidung",
+  "fundstelle": "S. 3101, Abb. 4a",
+  "status": "belegt",
+  "anmerkung": "drei Wiederholungen zu 12 Pflanzen; Verlauf verzögert, keine gleichmäßige Jahresrate"
+ },
+ {
+  "id": "zg-pfl-pulsatilla-ueberleben-10a-schatten-dicht",
+  "groesse": "Überleben junger Küchenschellen nach 10 Jahren, dichter Schatten",
+  "wert": 0,
+  "einheit": "%",
+  "bezugsjahr": 1980,
+  "geltung": "England, Versuch 1970–1980",
+  "quelle": "walker-pinches-2011-pulsatilla-beweidung",
+  "fundstelle": "S. 3101, Abb. 4a",
+  "status": "belegt",
+  "anmerkung": "drei Wiederholungen zu 12 Pflanzen; Verlauf verzögert, keine gleichmäßige Jahresrate"
+ },
+ {
+  "id": "zg-pfl-pulsatilla-verzoegerung-schatten",
+  "groesse": "Jahre fast ohne Verlust nach Beginn der Beschattung, Küchenschelle",
+  "spanne": [
+   4,
+   5
+  ],
+  "einheit": "Jahre",
+  "bezugsjahr": 1980,
+  "geltung": "England, Versuch 1970–1980",
+  "quelle": "walker-pinches-2011-pulsatilla-beweidung",
+  "fundstelle": "S. 3101, Abb. 4a (Ablesung)",
+  "status": "belegt",
+  "anmerkung": "danach steiler Abfall unter mittlerem und dichtem Schatten"
+ },
+ {
+  "id": "zg-pfl-pulsatilla-rasenhoehe-empfohlen",
+  "groesse": "Empfohlene Rasenhöhe für die Küchenschelle",
+  "spanne": [
+   5,
+   10
+  ],
+  "einheit": "cm",
+  "bezugsjahr": 2011,
+  "geltung": "England",
+  "quelle": "walker-pinches-2011-pulsatilla-beweidung",
+  "fundstelle": "S. 3104",
+  "status": "belegt",
+  "anmerkung": "Empfehlung der Autoren; gewachsene Bestände 2006 im Mittel 4,3 cm, geschrumpfte 13,9 cm (Tab. 3)"
+ },
+ {
+  "id": "zg-pfl-fransenenzian-mindestalter",
+  "groesse": "Lebensdauer des Fransenenzians, mindestens",
+  "wert": 10,
+  "einheit": "Jahre",
+  "bezugsjahr": 2000,
+  "geltung": "Südlimburg (Niederlande)",
+  "quelle": "oostermeijer-2002-herbstenziane-niederlande",
+  "fundstelle": "S. 344–345",
+  "status": "belegt",
+  "anmerkung": "ausdauernd, mehrfach blühend, vermutlich ohne Samenbank; Untergrenze"
+ },
+ {
+  "id": "zg-pfl-herbstenziane-mahd-ungemaeht-anteil",
+  "groesse": "Ungemähter Anteil bei Mahd vor der Fruchtreife der Herbstenziane",
+  "spanne": [
+   25,
+   30
+  ],
+  "einheit": "%",
+  "bezugsjahr": 2002,
+  "geltung": "Kalkrasen, Südlimburg",
+  "quelle": "oostermeijer-2002-herbstenziane-niederlande",
+  "fundstelle": "S. 347",
+  "status": "belegt",
+  "anmerkung": "Empfehlung der Autoren, jährlich wechselnd; sonst Mahd erst ab etwa Mitte Oktober"
+ },
+ {
+  "id": "zg-pfl-trollblume-mv-erloschen-45a",
+  "groesse": "Erloschene Trollblumen-Vorkommen in 45 Jahren, mindestens",
+  "wert": 68,
+  "einheit": "%",
+  "bezugsjahr": 2006,
+  "geltung": "Raum Neukloster, Mecklenburg-Vorpommern",
+  "quelle": "lemke-2011-trollius-mitteleuropa",
+  "fundstelle": "S. 223",
+  "status": "belegt",
+  "anmerkung": "30 von 44 Vorkommen; 7 nicht besucht; im Mittel etwa 2,5–3,6 % je Jahr (eigene Rechnung)"
+ },
+ {
+  "id": "zg-pfl-trollblume-ost-erloschen-10a",
+  "groesse": "Erloschene Trollblumen-Bestände in zehn Jahren",
+  "spanne": [
+   11,
+   18
+  ],
+  "einheit": "%",
+  "bezugsjahr": 2006,
+  "geltung": "Ostteil des Untersuchungsgebiets, nordöstliches Mitteleuropa",
+  "quelle": "lemke-2011-trollius-mitteleuropa",
+  "fundstelle": "S. 225",
+  "status": "belegt",
+  "anmerkung": "auch in Schutzgebieten"
+ },
+ {
+  "id": "zg-pfl-trollblume-restbestaende-unter-50",
+  "groesse": "Anteil der Trollblumen-Restbestände mit weniger als 50 Pflanzen",
+  "wert": 50,
+  "einheit": "%",
+  "bezugsjahr": 2006,
+  "geltung": "Nordöstliches Mitteleuropa",
+  "quelle": "lemke-2011-trollius-mitteleuropa",
+  "fundstelle": "S. 224, Abb. 1",
+  "status": "belegt",
+  "anmerkung": "16 von 32 Beständen"
  }
 ]

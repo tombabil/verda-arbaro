@@ -762,5 +762,35 @@
     "fundstelle": "S. 4–6, Kriterien 2.1, 3.4, 4.2",
     "status": "belegt",
     "anmerkung": "in der Regel 10, ausnahmsweise bis 30 Jahre; Managementplan bis 5 Jahre nach Einrichtung, gültig 10 Jahre (Kriterium 3.2)"
+  },
+  {
+    "id": "rewilding-mosaik-zeitfenster-hartholz",
+    "groesse": "Zeitfenster ohne starken Verbiss, damit Hartholzbäume aufkommen",
+    "spanne": [
+      5,
+      10
+    ],
+    "einheit": "Jahre",
+    "bezugsjahr": 1999,
+    "geltung": "Weidelandschaften Mitteleuropas, Modell",
+    "quelle": "olff-1999-shifting-mosaics-grazed-woodlands",
+    "fundstelle": "S. 129",
+    "status": "schaetzung",
+    "anmerkung": "Annahme eines Gedankenmodells, nicht gemessen"
+  },
+  {
+    "id": "rewilding-mosaik-eiche-ueberwaechst-strauch",
+    "groesse": "Zeit, bis eine Eiche den schützenden Strauch überwächst",
+    "spanne": [
+      5,
+      10
+    ],
+    "einheit": "Jahre",
+    "bezugsjahr": 1999,
+    "geltung": "Weidelandschaften Mitteleuropas, Modell",
+    "quelle": "olff-1999-shifting-mosaics-grazed-woodlands",
+    "fundstelle": "S. 131",
+    "status": "schaetzung",
+    "anmerkung": "Autorenaussage ohne eigene Messung"
   }
 ]

@@ -1500,5 +1500,17 @@
   "fundstelle": "Kapitel Fische und Rundmäuler, S. 88–89, Liste S. 91",
   "status": "belegt",
   "anmerkung": "zwei mehr als 2011 (Aland, Rapfen); darunter Lachs, Stör, Flussneunauge"
+ },
+ {
+  "id": "wta-bsal-thueringen-feuersalamander-getestet",
+  "groesse": "Auf Bsal getestete Feuersalamander in Thüringen (alle negativ)",
+  "wert": 37,
+  "einheit": "Tiere",
+  "bezugsjahr": 2017,
+  "geltung": "Thüringen, Waldecker Schlossgrund (Saale-Holzland-Kreis), 2015 und 2017",
+  "quelle": "loetters-2020-bsal-hotspot",
+  "fundstelle": "Anhang, Tab. 2",
+  "status": "belegt",
+  "anmerkung": "22 (2015) und 15 (2017) Tiere; obere Grenze des wahren Befalls 15 bzw. 19 %"
  }
 ]

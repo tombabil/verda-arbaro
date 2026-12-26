@@ -19,7 +19,7 @@ Diese Liste nennt alle Werke, die für die Wissensbasis gebraucht werden, dem Pr
 
 ## Zählung
 
-**Werke gesamt: 693**, davon 218 mit Vorrang; 206 mit DOI, 84 mit ISBN, 94 mit freier Fassung.
+**Werke gesamt: 670**, davon 212 mit Vorrang; 185 mit DOI, 83 mit ISBN, 93 mit freier Fassung.
 
 | Abschnitt | Werke | davon Vorrang |
 |---|---:|---:|
@@ -30,21 +30,21 @@ Diese Liste nennt alle Werke, die für die Wissensbasis gebraucht werden, dem Pr
 | Wild, Jagd, Verbiss und Schäle | 149 | 56 |
 | Wolf, Luchs, Muffelwild und weitere Wildarten | 71 | 25 |
 | Vögel, Klanglandschaft und akustisches Monitoring | 21 | 5 |
-| Arten, Totholz, Naturschutz und Rewilding | 106 | 32 |
+| Arten, Totholz, Naturschutz und Rewilding | 83 | 26 |
 | Recht, Betrieb, Ökonomie und Holzernte | 98 | 15 |
 | Amtliche Dokumente, Daten und Landesrecht | 77 | 32 |
 
 | Nachweis | Werke |
 |---|---:|
-| verifiziert | 311 |
-| teilweise bestätigt | 287 |
+| verifiziert | 289 |
+| teilweise bestätigt | 286 |
 | unbestätigt | 95 |
 
 | Hindernis | Werke |
 |---|---:|
-| Bezahlschranke | 161 |
-| nur gedruckt | 188 |
-| frei, von Hand abrufbar | 220 |
+| Bezahlschranke | 142 |
+| nur gedruckt | 187 |
+| frei, von Hand abrufbar | 217 |
 | nicht veröffentlicht | 60 |
 | Zugang ungeklärt | 64 |
 
@@ -52,12 +52,12 @@ Diese Liste nennt alle Werke, die für die Wissensbasis gebraucht werden, dem Pr
 |---|---:|
 | amtlich | 117 |
 | bericht | 79 |
-| buch | 88 |
+| buch | 87 |
 | buchkapitel | 21 |
 | datensatz | 20 |
 | dissertation | 21 |
 | sonstiges | 49 |
-| zeitschriftenartikel | 298 |
+| zeitschriftenartikel | 276 |
 
 ## Legende
 
@@ -869,43 +869,23 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Hindernis: nur gedruckt. Wofür: Einzige gefundene Thüringer Langzeitreihe einer Orchidee auf Dauerflächen; Schwankung, Ruhephasen und Pflegewirkung für die Orchideen der Kalkrasen.
   Nachweis: teilweise bestätigt – Literaturverzeichnis in Heinrich, Marstaller & Voigt 2016, Veröffentlichungen des Naturkundemuseums Erfurt 35.
   Suche: `Heinrich 2007 Helm-Knabenkraut Leutratal Journal Europäischer Orchideen 39 (2)` · Kennung: `heinrich-2007-orchis-militaris-leutratal`
-- **Meyer, Stefan; Wesche, Karsten; Krause, Benjamin; Leuschner, Christoph (2013):** Dramatic losses of specialist arable plants in Central Germany since the 1950s/60s – a cross-regional analysis. *Diversity and Distributions* 19(9): 1175–1187.
-  DOI [10.1111/ddi.12102](<https://doi.org/10.1111/ddi.12102>)
-  Hindernis: Bezahlschranke. Wofür: Ausführliche Auswertung der Ackerwiederholungsaufnahmen einschließlich der Thüringer Kalkäcker; Verlust je Art (Adonisröschen, Frauenspiegel) und Rolle von Düngung und Herbizid.
-  Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.1111/ddi.12102.
-  Suche: `Meyer Wesche Krause Leuschner 2013 specialist arable plants Diversity and Distributions 19` · Kennung: `meyer-2013-ackerarten-verluste`
 - **Müller, Roland (2019):** Die Fischfauna Thüringens: Verbreitungsgeschichte, Beschreibung und Schutz der Fische (Pisces) und Rundmäuler (Cyclostomata) in Thüringen. Jena: Thüringer Landesamt für Umwelt, Bergbau und Naturschutz. (Naturschutzreport, Heft 29).
   DNB <https://d-nb.info/1193066522>
   Hindernis: nur gedruckt (Festeinband (DNB, 223 S.); Seiten des Landesamts hinter Bot-Prüfung (Link11), freie PDF nicht gefunden.). Wofür: Verbreitung der Bachfische (Bachforelle, Groppe, Bachneunauge, Elritze, Äsche) nach Naturräumen und Fischregionen in Thüringen; Grundlage für Besiedlungswahrscheinlichkeiten der Bachabschnitte in der Simulation.
   Nachweis: verifiziert – DNB https://d-nb.info/1193066522.
   Anmerkung: 220 S. laut Literaturangabe der Roten Liste.
   Suche: `Müller 2019 "Die Fischfauna Thüringens" Naturschutzreport 29` · Kennung: `mueller-2019-fischfauna-thueringens`
-- **Novák, Jan; Prach, Karel (2003):** Vegetation succession in basalt quarries: Pattern on a landscape scale. *Applied Vegetation Science* 6(2): 111–116.
-  DOI [10.1111/j.1654-109x.2003.tb00570.x](<https://doi.org/10.1111/j.1654-109x.2003.tb00570.x>) · ISSN 1402-2001 · Fundort <https://doi.org/10.1111/j.1654-109x.2003.tb00570.x>
-  Hindernis: Bezahlschranke (Wiley, laut OpenAlex keine freie Fassung; Verlagsseite mit Bot-Schutz). Wofür: Sukzession in 56 Basaltbrüchen eines warm-trockenen Gebiets (Wald oder verbuschtes Grasland als Endstadium): Gegenstück zu den Silikatbrüchen bei Trnková et al. 2010 für trockene Brüche, z. B. Basalt der Rhön.
-  Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.1111/j.1654-109x.2003.tb00570.x.
-  Suche: `"Vegetation succession in basalt quarries" Novák Prach 2003 Applied Vegetation Science` · Kennung: `novak-prach-2003-basalt-quarries`
 - **Nöllert, A. (2004):** Verbreitung, Lebensraum und Bestandssituation der Kreuzotter Vipera berus berus (Linnaeus, 1758) im Freistaat Thüringen. In: Joger, U.; Wollesen, R. (Hrsg.): *Verbreitung, Ökologie und Schutz der Kreuzotter (Vipera berus)*. Rheinbach, S. 52–90.
   ISBN 3-9806577-6-0 · DNB <https://d-nb.info/974319821>
   Hindernis: nur gedruckt (Tagungsband der DGHT; Bibliothek oder Antiquariat). Wofür: Thüringer Lebensräume (Moore, Bergwiesen, Lichtungen, Kahlflächen) und Höhenverbreitung der Kreuzotter als Grundlage für Zeigerbedingungen.
   Nachweis: verifiziert – Band: DNB-Katalog IDN 974319821; Beitrag laut Literaturverzeichnis in: Rote Listen Thüringen 2021 (Naturschutzreport 30), Kapitel Kriechtiere.
   Suche: `Mertensiella 15 Kreuzotter Thüringen Nöllert 2004` · Kennung: `noellert-2004-kreuzotter-thueringen`
-- **Olff, H.; Vera, F. W. M.; Bokdam, J.; Bakker, E. S.; Gleichman, J. M.; de Maeyer, K.; Smit, R. (1999):** Shifting Mosaics in Grazed Woodlands Driven by the Alternation of Plant Facilitation and Competition. *Plant Biology* 1(2): 127–137.
-  DOI [10.1111/j.1438-8677.1999.tb00236.x](<https://doi.org/10.1111/j.1438-8677.1999.tb00236.x>) · ISSN 1435-8603 · Fundort <https://doi.org/10.1111/j.1438-8677.1999.tb00236.x>
-  Hindernis: Bezahlschranke (Wiley; laut OpenAlex keine freie Fassung (25.12.2026)). Wofür: Grundmodell der zyklischen Abfolge Weiderasen – Dornstrauch – Baumgruppe – Lichtung unter Großherbivoren; Gerüst für die Mosaikdynamik in der Simulation.
-  Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.1111/j.1438-8677.1999.tb00236.x.
-  Suche: `"Shifting mosaics in grazed woodlands driven by the alternation of plant facilitation and competition" Olff 1999 Plant Biology` · Kennung: `olff-1999-shifting-mosaics-grazed-woodlands`
 - **Poschlod, Peter (Hrsg.) (2025):** 50 Jahre Offenhaltungsversuche in Baden-Württemberg: Landnutzungsgeschichte, Landschaftspflege und Renaturierung von artenreichem Grünland.
   DOI [10.3813/9783777635927](<https://doi.org/10.3813/9783777635927>) · ISBN 9783777635927
-  Hindernis: Bezahlschranke (Frei ist nur das Inhaltsverzeichnis bei der DNB (d-nb.info/1363205684/04).). Wofür: Aktuelle 50-Jahres-Bilanz der Brache- und Pflegeversuche (Kapitel Vegetationsentwicklung S. 40 ff., Renaturierung nach Verbuschung S. 113 ff.): Gehölzdeckung und Höhen je Parzelle nach 50 Jahren für die Simulationsübergänge Grünlandbrache → Gebüsch → Vorwald und Kosten/Wirkung von Mulchen, Beweidung, Brennen.
+  Hindernis: Bezahlschranke (Frei ist nur das Inhaltsverzeichnis bei der DNB (d-nb.info/1363205684/04); gebraucht wird das Buch selbst, vor allem S. 40–76 und S. 113–141.). Wofür: Aktuelle 50-Jahres-Bilanz der Brache- und Pflegeversuche (Kapitel Vegetationsentwicklung S. 40 ff., Renaturierung nach Verbuschung S. 113 ff.): Gehölzdeckung und Höhen je Parzelle nach 50 Jahren für die Simulationsübergänge Grünlandbrache → Gebüsch → Vorwald und Kosten/Wirkung von Mulchen, Beweidung, Brennen.
   Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.3813/9783777635927 und OpenAlex https://openalex.org/W7208759535; Inhaltsverzeichnis https://d-nb.info/1363205684/04.
   Anmerkung: Verlag laut Crossref „DAV“; Verlagsname nicht weiter geprüft.
   Suche: `"50 Jahre Offenhaltungsversuche in Baden-Württemberg" Poschlod 2025` · Kennung: `poschlod-2025-50-jahre-offenhaltungsversuche`
-- **Prach, Karel; Lencová, Kamila; Řehounková, Klára; Dvořáková, Helena; Jírová, Alena; Konvalinková, Petra; Mudrák, Ondřej; Novák, Jan; Trnková, Romana (2013):** Spontaneous vegetation succession at different central European mining sites: a comparison across seres. *Environmental Science and Pollution Research* 20(11): 7680–7685.
-  DOI [10.1007/s11356-013-1563-7](<https://doi.org/10.1007/s11356-013-1563-7>) · ISSN 0944-1344 · Fundort <https://doi.org/10.1007/s11356-013-1563-7>
-  Hindernis: Bezahlschranke (Springer, laut OpenAlex keine freie Fassung). Wofür: Vergleich von 19 Sukzessionsreihen auf Bergbauflächen (Halden, Steinbrüche, Sand-/Kiesgruben, Torf): Zeitpunkt der Gehölzdominanz (sekundär: Wald meist nach etwa 20 Jahren) am Original prüfen.
-  Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.1007/s11356-013-1563-7; OpenAlex (is_oa false).
-  Suche: `"Spontaneous vegetation succession at different central European mining sites: a comparison across seres" Prach 2013` · Kennung: `prach-2013-mining-sites-seres`
 - **Pschonny, Sandra; Leidinger, Jan; Leitl, Rudolf; Weisser, Wolfgang W. (2022):** What makes a good bat box? How box occupancy depends on box characteristics and landscape-level variables. *Ecological Solutions and Evidence* 3(1): e12136.
   DOI [10.1002/2688-8319.12136](<https://doi.org/10.1002/2688-8319.12136>) · ISSN 2688-8319 · Fundort <https://doi.org/10.1002/2688-8319.12136>
   Hindernis: frei, von Hand abrufbar (Open Access (CC BY 4.0), aber Verlagsseite beim Prüfabruf hinter einer Browser-Prüfung; Universitätsrepositorium ebenfalls mit Zugangsprüfung). Wofür: Peer-reviewte Belegungsraten von Fledermauskästen in bayerischen Wäldern nach Kastentyp, Gruppengröße und Landschaft; ergänzt Zahn & Hammer 2017.
@@ -957,17 +937,6 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Hindernis: nur gedruckt (Pappband (DNB, 654 S.); ob das Landesamt eine PDF anbietet, ist wegen der Bot-Sperre nicht prüfbar.). Wofür: Landesweite Zahl und Typen der bekannten Fledermaus-Winterquartiere (Höhlen, Stollen, Keller), Winterbestände von Mausohr, Bechstein- und Mopsfledermaus, Schutzmaßnahmen an Winterquartieren in Thüringen.
   Nachweis: verifiziert – DNB SRU https://services.dnb.de/sru/dnb (IDN 1034365517); Reihenangabe nach Literaturverzeichnis in Sauerbier & Petrat 2019 und Biedermann et al. 2018.
   Suche: `"Fledermäuse in Thüringen" Naturschutzreport 27 Tress 2012` · Kennung: `tress-2012-fledermaeuse-thueringen`
-- **Tyler, G. A.; Green, R. E.; Casey, C. (1998):** Survival and behaviour of Corncrake Crex crex chicks during the mowing of agricultural grassland. *Bird Study* 45(1): 35–50.
-  DOI [10.1080/00063659809461076](<https://doi.org/10.1080/00063659809461076>) · ISSN 0006-3657
-  Hindernis: frei, von Hand abrufbar (Als frei zugänglich verzeichnet, Verlagsseite verweigert automatischen Abruf; im Browser von Hand laden). Wofür: Primärbeleg für Kükenverluste des Wachtelkönigs bei der Mahd und für wildtierfreundliche Mähweise (von innen nach außen); Grundlage der Mahdregel im Spiel.
-  Nachweis: verifiziert – Crossref-Eintrag https://api.crossref.org/works?query.bibliographic=Survival+and+behaviour+of+Corncrake+chicks+mowing.
-  Anmerkung: Im Aktionsplan Koffijberg & Schäffer 2006 als Quelle der Verlustraten zitiert.
-  Suche: `"Survival and behaviour of Corncrake Crex crex chicks during the mowing" Bird Study 1998` · Kennung: `tyler-1998-wachtelkoenig-kueken-mahd`
-- **Walker, Kevin J.; Pinches, Clare E. (2011):** Reduced grazing and the decline of Pulsatilla vulgaris Mill. (Ranunculaceae) in England, UK. *Biological Conservation* 144(12): 3098–3105.
-  DOI [10.1016/j.biocon.2011.10.006](<https://doi.org/10.1016/j.biocon.2011.10.006>)
-  Hindernis: Bezahlschranke. Wofür: Rückgang der Küchenschelle bei nachlassender Beweidung, mit Zeitreihe und Grasnarbenhöhe; quantitative Abgangsrate nach Weideende für die Simulation.
-  Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.1016/j.biocon.2011.10.006.
-  Suche: `Walker Pinches 2011 Pulsatilla vulgaris reduced grazing Biological Conservation 144` · Kennung: `walker-pinches-2011-pulsatilla-beweidung`
 - **Zimmermann, Wolfgang; Petzold, Frank; Fritzlar, Frank (2005):** Verbreitungsatlas der Libellen (Odonata) im Freistaat Thüringen. Thüringer Landesanstalt für Umwelt und Geologie (TLUG). Jena: Thüringer Landesanstalt für Umwelt und Geologie. (Naturschutzreport H. 22).
   DNB <https://d-nb.info/97859147X>
   Hindernis: nur gedruckt (Schriftenreihe der Landesanstalt, Bibliothek oder antiquarisch). Wofür: Verbreitung, Häufigkeit und Lebensräume der Thüringer Libellen (Moosjungfern, Helm-Azurjungfer, Quell- und Flussjungfern) als Landesgrundlage für die Zeigerarten.
@@ -2330,11 +2299,6 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Hindernis: nur gedruckt. Wofür: Kennarten, Verbreitung und Standorte der Steppen- und Kalkmagerrasen am Kyffhäuser (FFH 6240/6210) für den Steckbrief Steppenrasen.
   Nachweis: teilweise bestätigt – Literaturverzeichnis von Roscher & Heinrich 2001, Tuexenia 21, https://www.tuexenia.de/publications/tuexenia/Tuexenia_2001_NS_021_0113-0131.pdf; zitiert auch in Hiekel et al. 2004, S. 341.
   Suche: `Jandt 1999 "Kalkmagerrasen am Südharzrand und im Kyffhäuser" Dissertationes Botanicae 322` · Kennung: `jandt-1999-kalkmagerrasen-suedharz-kyffhaeuser`
-- **Lemke, Tristan (2011):** The situation of Trollius europaeus L. (Ranunculaceae) in the north-east of Central Europe — history, current changes and conservation. *Plant Diversity and Evolution* 129(3-4): 219–228.
-  DOI [10.1127/1869-6155/2011/0129-0039](<https://doi.org/10.1127/1869-6155/2011/0129-0039>)
-  Hindernis: Bezahlschranke. Wofür: Rückgangsgeschichte der Trollblume mit Ursachen (Entwässerung, Brache, Düngung).
-  Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.1127/1869-6155/2011/0129-0039.
-  Suche: `Lemke 2011 Trollius europaeus Plant Diversity and Evolution 129` · Kennung: `lemke-2011-trollius-mitteleuropa`
 - **Lemke, Tristan; Janßen, Anne; Porembski, Stefan (2014):** Multiple limitations to the persistence of Trollius europaeus in a fragmented agricultural landscape in the context of metapopulation theory. *Plant Ecology* 216(2): 319–330.
   DOI [10.1007/s11258-014-0439-3](<https://doi.org/10.1007/s11258-014-0439-3>)
   Hindernis: Bezahlschranke. Wofür: Aussterbe- und Besiedlungsraten der Trollblume in einer fragmentierten Landschaft; Zeitspanne bis zum Erlöschen nach Brache.
@@ -2346,27 +2310,12 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Nachweis: teilweise bestätigt – Leseprobe (NABU Gera-Greiz) https://nabu-gera-greiz.de/media/pages/aktuelles/landschaftspflege-und-naturschutz-in-thuringen-2-2014-erschienen/43c0b6fdf6-1606125332/140812-leseprobe.pdf; ISSN der Zeitschrift laut DNB.
   Anmerkung: Steckbrief lux-2014-ehz-ffh-thueringen beruht nur auf der Leseprobe (S. 51–54). Endseite 66 nach Steckbrief, nicht am Heft bestätigt.
   Suche: `"Der Erhaltungszustand der Arten und Lebensraumtypen der Fauna-Flora-Habitat-Richtlinie in Thüringen 2007 bis 2012" Lux 2014` · Kennung: `lux-2014-ehz-ffh-thueringen`
-- **Menard, Catherine; Duncan, Patrick; Fleurance, Geraldine; Georges, Jean-Yves; Lila, Marc (2002):** Comparative foraging and nutrition of horses and cattle in European wetlands. *Journal of Applied Ecology* 39(1): 120–133.
-  DOI [10.1046/j.1365-2664.2002.00693.x](<https://doi.org/10.1046/j.1365-2664.2002.00693.x>) · ISSN 0021-8901
-  Hindernis: Bezahlschranke. Wofür: Vergleich der Nahrungswahl von Pferden und Rindern in Feuchtgebieten (Gräser, Seggen, Röhricht); Grundlage für unterschiedliche Fraßparameter der beiden Arten auf Nassflächen.
-  Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.1046/j.1365-2664.2002.00693.x.
-  Suche: `Menard 2002 "Comparative foraging and nutrition of horses and cattle in European wetlands"` · Kennung: `menard-2002-horses-cattle-wetlands`
 - **Meschede, Angelika; Heller, Klaus-Gerhard (2000):** Ökologie und Schutz von Fledermäusen in Wäldern unter besonderer Berücksichtigung wandernder Arten: Teil 1. Deutscher Verband für Landschaftspflege e. V. im Auftrag des Bundesamtes für Naturschutz. Münster: BfN-Schriftenvertrieb im Landwirtschaftsverlag. (Schriftenreihe für Landschaftspflege und Naturschutz, H. 66).
   ISBN 978-3-7843-3605-3 · DNB <https://d-nb.info/960481710>
   Hindernis: nur gedruckt (BfN-Schriftenreihe, 374 S.). Wofür: Herleitung des Zielwerts Baumhöhlen/Höhlenbäume je ha für Waldfledermäuse.
   Nachweis: verifiziert – DNB https://d-nb.info/960481710.
   Anmerkung: Unter Mitarbeit von Rudolf Leitl. Das Praxisheft (dvl-2001-fledermaeuse-im-wald) ist bereits ausgewertet, enthält aber die Herleitung nicht. Teil II erschien 2002 als Heft 71 (DNB 96509684X).
   Suche: `"Ökologie und Schutz von Fledermäusen in Wäldern" Meschede Heller 2000 Heft 66` · Kennung: `meschede-2000-fledermaeuse-waelder`
-- **Moog, D.; Poschlod, P.; Kahmen, S.; Schreiber, K.-F. (2002):** Comparison of species composition between different grassland management treatments after 25 years. *Applied Vegetation Science* 5: 99–106.
-  Hindernis: Bezahlschranke (Verlagsangebot (Wiley); freie Fassung nicht geprüft.). Wofür: Artenzusammensetzung unter Mulchen, Brennen, Beweidung und Brache nach 25 Jahren (Offenhaltungsversuche) für die Wirkungstabelle der Pflegeaktionen.
-  Nachweis: teilweise bestätigt – Zitiert in Schreiber 2009, ANLIEGEN NATUR 33 (Steckbrief schreiber-2009-weinbergsbrachen-offenhaltung).
-  Suche: `Moog Poschlod Kahmen Schreiber 2002 Applied Vegetation Science 5 99-106` · Kennung: `moog-2002-grassland-management-25-years`
-- **Moss, R.; Picozzi, N.; Summers, R. W.; Baines, D. (2000):** Capercaillie Tetrao urogallus in Scotland – demography of a declining population. *Ibis* 142(2): 259–267.
-  DOI [10.1111/j.1474-919x.2000.tb04865.x](<https://doi.org/10.1111/j.1474-919x.2000.tb04865.x>) · ISSN 0019-1019
-  Hindernis: Bezahlschranke (Wiley; laut OpenAlex keine freie Fassung (25.12.2026)). Wofür: Anteil der Zaunkollisionen an der Sterblichkeit einer Auerhuhnpopulation im Verhältnis zu Bruterfolg und anderen Ursachen; Gewicht der Zaunmortalität in einem Populationsmodell.
-  Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.1111/j.1474-919X.2000.tb04865.x.
-  Anmerkung: Zitiert in nopp-mayr-2016-kollisionen-raufusshuehner als Beleg, dass Wildzäune eine bedeutende Todesursache waldbewohnender Raufußhühner sind.
-  Suche: `Moss Picozzi Summers Baines 2000 "Capercaillie Tetrao urogallus in Scotland" demography Ibis 142` · Kennung: `moss-2000-auerhuhn-demografie-schottland`
 - **Müller, Jörg; Hothorn, Torsten; Yuan, Ye; Seibold, Sebastian; Mitesser, Oliver; Rothacher, Julia; Freund, Julia; Wild, Clara; Wolz, Marina; Menzel, Annette (2024):** Weather explains the decline and rise of insect biomass over 34 years. *Nature* 628(8007): 349–354.
   DOI [10.1038/s41586-023-06402-z](<https://doi.org/10.1038/s41586-023-06402-z>) · ISSN 0028-0836 · Fundort <https://doi.org/10.1038/s41586-023-06402-z>
   Hindernis: Bezahlschranke (Nature, nur über Lizenz). Wofür: Gegenposition zur Ursache des Insektenrückgangs (Wetter statt Landnutzung).
@@ -2388,27 +2337,6 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Hindernis: nur gedruckt (Tagungsband der DGHT; Bibliothek oder Antiquariat). Wofür: Thüringer Lebensräume, Laichgewässertypen und Höhenverbreitung der Wechselkröte.
   Nachweis: verifiziert – Band: DNB-Katalog IDN 968543057; Beitrag laut Literaturverzeichnis in: Rote Listen Thüringen 2021 (Naturschutzreport 30), Kapitel Lurche.
   Suche: `Mertensiella 14 Wechselkröte Thüringen Nöllert Naumann Scheidt 2003` · Kennung: `noellert-2003-wechselkroete-thueringen`
-- **Oostermeijer, J. G. B.; Luijten, S. H.; Ellis-Adam, A. C.; den Nijs, J. C. M. (2002):** Future prospects for the rare, late-flowering Gentianella germanica and Gentianopsis ciliata in Dutch nutrient-poor calcareous grasslands. *Biological Conservation* 104(3): 339–350.
-  DOI [10.1016/S0006-3207(01)00199-9](<https://doi.org/10.1016/S0006-3207(01)00199-9>)
-  Hindernis: Bezahlschranke. Wofür: Populationsmodelle beider Herbstenziane mit Wirkung von Pflege und Witterung; Aussterbewahrscheinlichkeit je Jahr.
-  Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.1016/S0006-3207(01)00199-9.
-  Suche: `Oostermeijer 2002 Gentianella germanica Gentianopsis ciliata Biological Conservation 104` · Kennung: `oostermeijer-2002-herbstenziane-niederlande`
-- **Rannap, R.; Lõhmus, A.; Briggs, L. (2009):** Restoring ponds for amphibians: a success story. *Hydrobiologia* 634: 87–95.
-  DOI [10.1007/s10750-009-9884-8](<https://doi.org/10.1007/s10750-009-9884-8>)
-  Hindernis: Bezahlschranke (Springer, laut OpenAlex nicht frei). Wofür: Erfolgskontrolle von Teichneuanlage und -wiederherstellung für Amphibien in Estland; erwartet werden Angaben, wie schnell neue Gewässer besiedelt werden (Grundlage für Besiedlungsraten im Spiel).
-  Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.1007/s10750-009-9884-8.
-  Anmerkung: Inhalt nur nach Titel eingeschätzt; Zusammenfassung nicht gelesen.
-  Suche: `Rannap Lõhmus Briggs 2009 Restoring ponds for amphibians a success story Hydrobiologia` · Kennung: `rannap-2009-restoring-ponds-amphibians`
-- **Rivers, N. M.; Butlin, R. K.; Altringham, J. D. (2006):** Autumn swarming behaviour of Natterer's bats in the UK: Population size, catchment area and dispersal. *Biological Conservation* 127: 215–226.
-  DOI [10.1016/j.biocon.2005.08.010](<https://doi.org/10.1016/j.biocon.2005.08.010>)
-  Hindernis: Bezahlschranke (Verlagsseite Elsevier). Wofür: Einzugsgebiet und Größe von Schwärmquartieren der Fransenfledermaus.
-  Nachweis: verifiziert – https://api.crossref.org/works/10.1016/j.biocon.2005.08.010.
-  Suche: `"Autumn swarming behaviour of Natterer's bats"` · Kennung: `rivers-2006-schwaermen-fransenfledermaus`
-- **Rueegger, Niels (2016):** Bat Boxes — A Review of Their Use and Application, Past, Present and Future. *Acta Chiropterologica* 18(1): 279–299.
-  DOI [10.3161/15081109ACC2016.18.1.017](<https://doi.org/10.3161/15081109ACC2016.18.1.017>) · ISSN 1508-1109 · Fundort <https://doi.org/10.3161/15081109ACC2016.18.1.017>
-  Hindernis: Bezahlschranke. Wofür: Internationaler Überblick über Belegungsraten, Lebensdauer und Wartung von Fledermauskästen.
-  Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.3161/15081109acc2016.18.1.017.
-  Suche: `"Bat Boxes" "A Review of Their Use and Application" Rueegger 2016` · Kennung: `rueegger-2016-bat-boxes-review`
 - **Rupp, Mattias; Michiels, Hans-Gerhard (2020):** Waldweide im Waldnaturschutz. *standort.wald (Mitteilungen des Vereins für Forstliche Standortskunde und Forstpflanzenzüchtung)* 51: 153–172.
   Hindernis: nur gedruckt (Vereinsmitteilungen; keine Online-Fassung gefunden). Wofür: Übersicht zu Waldweideprojekten in Baden-Württemberg und Richtwerten der Besatzstärke für lichte Wälder (0,15–0,2 GVE/ha, sekundär zitiert).
   Nachweis: teilweise bestätigt – Zitiert in Mölder u. a. 2021, Fußnote 5 und 25, https://www.nw-fva.de/fileadmin/nwfva/publikationen/pdf/moelder_2021_forschung_und_monitoring_im_hutewald_reiherbachtal-4SHCECI2.pdf.
@@ -2436,11 +2364,6 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Hindernis: nur gedruckt (Kein freier Volltext gefunden.). Wofür: Gehölzhöhen und Deckungsgrade je Versuchsfläche über gut 20 Jahre für die Sukzessionszeiten Grünlandbrache → Vorwald.
   Nachweis: teilweise bestätigt – Zitiert in Schreiber 2009, ANLIEGEN NATUR 33, S. 32.
   Suche: `Schreiber 1997 Sukzessionen Bilanz Grünland-Bracheversuche Baden-Württemberg PAÖ 23` · Kennung: `schreiber-1997-sukzessionen-bracheversuche`
-- **Stampfli, Andreas; Zeiter, Michaela (1999):** Plant species decline due to abandonment of meadows cannot easily be reversed by mowing. *Journal of Vegetation Science* 10(2): 151–164.
-  DOI [10.2307/3237137](<https://doi.org/10.2307/3237137>)
-  Hindernis: Bezahlschranke (Wiley; OpenAlex nennt einen Eintrag im Repositorium BORIS der Universität Bern (https://doi.org/10.7892/boris.82780), dort war am 25.12.2026 keine Datei zu erkennen.). Wofür: Wie dauerhaft der Artenverlust nach Wiesenbrache ist und wie langsam Mahd ihn rückgängig macht (Rückweg Brache → artenreiche Wiese).
-  Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.2307/3237137.
-  Suche: `Stampfli Zeiter 1999 abandonment of meadows mowing Journal of Vegetation Science` · Kennung: `stampfli-zeiter-1999-meadow-abandonment`
 - **Sternberg, Klaus; Buchwald, Rainer (1999):** Die Libellen Baden-Württembergs, Bd. 1: Allgemeiner Teil; Kleinlibellen (Zygoptera). Stuttgart (Hohenheim): Ulmer.
   ISBN 3-8001-3508-6 · DNB <https://d-nb.info/956320171>
   Hindernis: nur gedruckt (Bibliothek oder antiquarisch). Wofür: Messbare Habitatansprüche, Flugzeiten und Ausbreitung der Helm- und Speer-Azurjungfer sowie der Prachtlibellen.
@@ -2458,19 +2381,9 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Suche: `Summers Dugan 2001 "mark fences to reduce bird collisions in pinewoods" Scottish Forestry 55` · Kennung: `summers-2001-zaunmarkierung-kiefernwaelder`
 - **Thiesmeier, Burkhard (2004):** Der Feuersalamander. 1. Auflage. Bielefeld: Laurenti. (Zeitschrift für Feldherpetologie, Supplement 4).
   ISBN 978-3-933066-21-3 · DNB <https://d-nb.info/992699223>
-  Hindernis: nur gedruckt (Buch, Laurenti-Verlag). Wofür: Larvenzahl, Larvenzeit und Höchstalter des Feuersalamanders.
+  Hindernis: nur gedruckt (Buch, Laurenti-Verlag. Nicht verwechseln mit dem kurzen Zeitschriftenaufsatz desselben Autors „Der Feuersalamander: Waldbewohner mit Bachanschluß“.). Wofür: Larvenzahl, Larvenzeit und Höchstalter des Feuersalamanders.
   Nachweis: verifiziert – DNB https://d-nb.info/992699223.
   Suche: `"Der Feuersalamander" Thiesmeier 2004 Laurenti` · Kennung: `thiesmeier-2004-feuersalamander`
-- **Thomas, D. W. (1995):** Hibernating bats are sensitive to nontactile human disturbance. *Journal of Mammalogy* 76: 940.
-  DOI [10.2307/1382764](<https://doi.org/10.2307/1382764>)
-  Hindernis: Bezahlschranke (Verlagsseite Oxford University Press / JSTOR). Wofür: Messung, wie stark Besuche im Winterquartier Fledermäuse wecken (Zeiträume für die Störwirkung im Spiel).
-  Nachweis: verifiziert – https://api.crossref.org/works/10.2307/1382764.
-  Suche: `"Hibernating bats are sensitive to nontactile human disturbance"` · Kennung: `thomas-1995-stoerung-winterschlaf`
-- **Thomas, J. A.; Simcox, D. J.; Clarke, R. T. (2009):** Successful Conservation of a Threatened Maculinea Butterfly. *Science* 325(5936): 80–83.
-  DOI [10.1126/science.1175726](<https://doi.org/10.1126/science.1175726>)
-  Hindernis: Bezahlschranke (Verlagsseite kostenpflichtig). Wofür: Zeitraum der Erholung des Thymian-Ameisenbläulings nach Wiederaufnahme der Beweidung; Schwellen für Rasenhöhe und Wirtsameise.
-  Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.1126/science.1175726.
-  Suche: `doi:10.1126/science.1175726` · Kennung: `thomas-2009-maculinea-arion-schutz`
 - **ThüringenForst AöR (o. J.):** Raufußhühner in Thüringen – Jahresberichte zu den Artenschutzprojekten (ab Berichtsjahr 2017).
   Hindernis: nicht veröffentlicht (Folgeberichte nach 2016 öffentlich nicht auffindbar; Anfrage bei ThüringenForst). Wofür: Auerhuhnbestand und Auswilderung in Thüringen (aktuelle Jahre).
   Nachweis: teilweise bestätigt – Jahresbericht 2016 (ThüringenForst, 2017) https://nhz24.de/wp-content/uploads/2017/10/Auerhuhnbericht-2016_web.pdf.
@@ -2481,24 +2394,13 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Hindernis: Bezahlschranke. Wofür: Praxisangaben von Tierhaltern zu Waldweide: Besatz, Weidezeiten, Zufütterung, Aufwand, Hindernisse – für Arbeitszeit- und Risikoannahmen.
   Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.1399/NuL.150551.
   Suche: `Tielkes 2025 "Beweidungsprojekten im Wald" Naturschutz und Landschaftsplanung` · Kennung: `tielkes-2025-beweidungsprojekte-wald-interviews`
-- **Tree, Isabella (2018):** Wilding: The Return of Nature to a British Farm. London: Picador.
-  ISBN 978-1-5098-0509-9
-  Hindernis: nur gedruckt (Buch im Handel). Wofür: Erfahrungsbericht des Knepp-Rewilding-Projekts.
-  Nachweis: verifiziert – Open Library https://openlibrary.org/isbn/9781509805099.
-  Anmerkung: 365 S. Taschenbuch 2019 (Pan Macmillan, ISBN 978-1-5098-0510-5). Deutsche Ausgabe: „Wildes Land. Die Rückkehr der Natur auf unser Landgut“, DuMont, Köln 2022 (DNB https://d-nb.info/1245310534).
-  Suche: `"Wilding" "Return of Nature to a British Farm" Isabella Tree 2018 Picador` · Kennung: `tree-2018-wilding`
 - **Trout, R.; Quine, C.; Dugan, D.; Summers, R. (2001):** Alternative deer fences in core Capercaillie and Black Grouse habitats. An interim best guidance note. Forestry Commission Forest Research; Royal Society for the Protection of Birds (RSPB). S. 10 S.
   Hindernis: Zugang ungeklärt (graue Literatur, online nicht gefunden. Titelsuche am 25.12.2026 in Crossref, DNB ohne passenden Treffer.). Wofür: Primärangabe zur Wirkung von Holzlatten-Markierung (sekundär: über 24 Monate keine Kollisionen an markierten Abschnitten); Wirkungsgrad hölzerner Markierung.
   Nachweis: teilweise bestätigt – Literaturliste in Nopp-Mayr et al. 2016, BOKU-Berichte zur Wildtierforschung 21 https://boku.ac.at/fileadmin/data/H03000/H83000/H83200/Publikationen/BOKU_BerichteWildtierforschung21_2016.pdf; zitiert auch in Trout & Pepper 2006 (Forest Fencing, S. 17).
   Suche: `Trout Quine Dugan Summers 2001 "Alternative deer fences in core Capercaillie and Black Grouse habitats"` · Kennung: `trout-2001-alternative-wildzaeune-auerhuhn`
-- **Utzinger, J.; Roth, C.; Peter, A. (1998):** Effects of environmental parameters on the distribution of bullhead Cottus gobio with particular consideration of the effects of obstructions. *Journal of Applied Ecology* 35(6): 882–892.
-  DOI [10.1111/j.1365-2664.1998.tb00006.x](<https://doi.org/10.1111/j.1365-2664.1998.tb00006.x>)
-  Hindernis: Bezahlschranke (Verlagsseite Wiley, kein freier Volltext gefunden). Wofür: Passierbare Absturzhöhen und Ausbreitung der Groppe oberhalb von Hindernissen (Zeigerbedingung Groppe).
-  Nachweis: verifiziert – https://api.crossref.org/works/10.1111/j.1365-2664.1998.tb00006.x.
-  Suche: `"Effects of environmental parameters on the distribution of bullhead" Utzinger 1998` · Kennung: `utzinger-1998-groppe-wanderhindernisse`
 - **Vera, Frans W. M. (2000):** Grazing Ecology and Forest History. CABI Publishing.
   DOI [10.1079/9780851994420.0000](<https://doi.org/10.1079/9780851994420.0000>) · ISBN 978-0-85199-442-0 · Fundort <https://doi.org/10.1079/9780851994420.0000>
-  Hindernis: nur gedruckt (Buch bzw. CABI-E-Book nur über Lizenz). Wofür: Primärquelle der Großherbivoren-Hypothese.
+  Hindernis: nur gedruckt (Buch bzw. CABI-E-Book nur über Lizenz; gebraucht wird die ganze Monografie.). Wofür: Primärquelle der Großherbivoren-Hypothese.
   Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.1079/9780851994420.0000.
   Anmerkung: Crossref führt Vera als Herausgeber; tatsächlich Verfasser (Monografie).
   Suche: `"Grazing Ecology and Forest History" Vera 2000 CABI` · Kennung: `vera-2000-grazing-ecology`
@@ -2508,21 +2410,11 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Nachweis: teilweise bestätigt – Crossref https://api.crossref.org/works/10.1017/cbo9780511617461.009.
   Anmerkung: Herausgeber des Sammelbands (Danell, Bergström, Duncan, Pastor) in Crossref nicht angegeben, nicht geprüft.
   Suche: `"Large herbivores: missing partners of western European light-demanding tree and shrub species" Vera Bakker Olff` · Kennung: `vera-2006-large-herbivores-missing-partners`
-- **Warren, R. D.; Waters, D. A.; Altringham, J. D.; Bullock, D. J. (2000):** The distribution of Daubenton's bats (Myotis daubentonii) and pipistrelle bats (Pipistrellus pipistrellus) (Vespertilionidae) in relation to small-scale variation in riverine habitat. *Biological Conservation* 92: 85–91.
-  DOI [10.1016/s0006-3207(99)00062-2](<https://doi.org/10.1016/s0006-3207(99)00062-2>)
-  Hindernis: Bezahlschranke (Verlagsseite Elsevier). Wofür: Primärbeleg für die Bindung der Wasserfledermaus an glatte, gehölzgesäumte Wasserflächen (bisher nur sekundär zitiert).
-  Nachweis: verifiziert – https://api.crossref.org/works/10.1016/s0006-3207(99)00062-2.
-  Suche: `"distribution of Daubenton's bats" Warren 2000 riverine habitat` · Kennung: `warren-2000-wasserfledermaus-ufergehoelz`
 - **Weigel, Andreas; Apfel, Wolfgang (2011):** Käfer im Nationalpark Hainich: eine Käferfauna unter besonderer Berücksichtigung der Holzkäfer (Insecta: Coleoptera); Thüringen (Unstrut-Hainich-Kreis, Wartburgkreis). Nationalpark-Verwaltung Hainich. Bad Langensalza: Nationalpark-Verwaltung Hainich. (Erforschen, Bd. 2).
   ISBN 978-3-9817221-1-6 · DNB <https://d-nb.info/1036608050>
   Hindernis: nur gedruckt (212 S., Bezug über die Nationalparkverwaltung). Wofür: vollständige Holzkäferliste des Nationalparks Hainich mit Rote-Liste-Status.
   Nachweis: verifiziert – DNB https://d-nb.info/1036608050.
   Suche: `"Käfer im Nationalpark Hainich" Weigel Apfel 2011 Erforschen 2` · Kennung: `weigel-2011-kaefer-hainich`
-- **Řehounková, Klára; Prach, Karel (2006):** Spontaneous vegetation succession in disused gravel-sand pits: Role of local site and landscape factors. *Journal of Vegetation Science* 17(5): 583–590.
-  DOI [10.1111/j.1654-1103.2006.tb02482.x](<https://doi.org/10.1111/j.1654-1103.2006.tb02482.x>) · ISSN 1100-9233 · Fundort <https://doi.org/10.1111/j.1654-1103.2006.tb02482.x>
-  Hindernis: Bezahlschranke (Wiley, laut OpenAlex keine freie Fassung). Wofür: Sukzessionszeiten in Sand- und Kiesgruben nach Nässe und Umgebung (Kiefer früh, Weiden/Erlen nass): Parameter für Kiesgruben im Thüringer Becken und an der Saale.
-  Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.1111/j.1654-1103.2006.tb02482.x.
-  Suche: `"Spontaneous vegetation succession in disused gravel-sand pits" Řehounková Prach 2006` · Kennung: `rehounkova-prach-2006-gravel-sand-pits`
 
 ## 10. Recht, Betrieb, Ökonomie und Holzernte
 
@@ -3500,7 +3392,7 @@ Diese Werke und Dokumente sind öffentlich, liegen aber hinter einer Zugangsprü
   Suche: `Kowarsch 2022 Trollblume Naturschutz und Landschaftsplanung 54 (5)` · Kennung: `kowarsch-2022-trollblume-erhaltung`
 - **Lötters, S.; Wagner, N.; Albaladejo, G.; Böning, P.; Dalbeck, L.; Düssel, H.; Feldmeier, S.; Guschal, M.; Kirst, K.; Ohlhoff, D.; Preissler, K.; Reinhardt, T.; Schlüpmann, M.; Schulte, U.; Schulz, V.; Steinfartz, S.; Twietmeyer, S.; Veith, M.; Vences, M.; Wegge, J. (2020):** The amphibian pathogen Batrachochytrium salamandrivorans in the hotspot of its European invasive range: past – present – future. *Salamandra* 56(3): 173–188.
   freie Fassung <https://www.salamandra-journal.com/index.php/contents/2020-vol-56/1979-loetters-s-n-wagner-g-albaladejo-p-boening-l-dalbeck-h-duessel-s-feldmeier-m-guschal-k-kirst-d-ohl-hoff-k-preissler-t-reinhardt-m-schluepmann-u-schulte-v-schulz-s-steinfartz-s-twietmeyer-m-veith-m-vences-j-wegge>
-  Hindernis: frei, von Hand abrufbar (Open-Access-Zeitschrift der DGHT; Artikelseite leitete beim Abruf auf die Startseite um). Wofür: Übersicht zu Bsal in Deutschland (Ausbreitung, Wirte, Folgen für den Feuersalamander).
+  Hindernis: frei, von Hand abrufbar (Frei in der Zeitschrift, Artikelseite leitete beim Abruf auf die Startseite um. Ausgewertet ist nur der Online-Anhang (S. I–XXVIII); es fehlt der Aufsatz selbst, S. 173–188.). Wofür: Übersicht zu Bsal in Deutschland (Ausbreitung, Wirte, Folgen für den Feuersalamander).
   Nachweis: teilweise bestätigt – Salamandra, Inhaltsverzeichnis Bd. 56 (2020) https://www.salamandra-journal.com/index.php/contents/2020-vol-56 (über Websuche bestätigt).
   Anmerkung: Bisheriger Titel war eine Umschreibung. Titel, Heft 3 und S. 173–188 über die Zeitschriftenseite (Suchmaschinenauszug) bestätigt; Autoren nur mit Initialen aus der Artikeladresse.
   Suche: `"The amphibian pathogen Batrachochytrium salamandrivorans in the hotspot of its European invasive range" Lötters 2020 Salamandra` · Kennung: `loetters-2020-bsal-hotspot`
@@ -3528,7 +3420,7 @@ Diese Werke und Dokumente sind öffentlich, liegen aber hinter einer Zugangsprü
   Suche: `doi 10.1007/s10342-023-01645-x` · Kennung: `pakkala-2024-spechthoehlen-bildung`
 - **Rosenthal, Gert; Mengel, Andreas; Reif, Albert; Opitz, Stefanie; Schoof, Nicolas; Reppin, Nicole (2015):** Umsetzung des 2 % - Ziels für Wildnisgebiete aus der Nationalen Biodiversitätsstrategie: Abschlussbericht des gleichnamigen F+E-Vorhabens (FKZ 3512 85 0300 unter Integration von Zusatzauswertungen, FKZ 3515 85 0900). Bundesamt für Naturschutz (BfN). Bonn: Bundesamt für Naturschutz. (BfN-Skripten 422).
   ISBN 978-3-89624-158-0 · URN urn:nbn:de:101:1-201602123251 · DNB <https://d-nb.info/1082431079> · freie Fassung <http://www.bfn.de/fileadmin/BfN/service/Dokumente/skripten/Skript422.pdf>
-  Hindernis: frei, von Hand abrufbar (freies PDF beim BfN; bfn.de mit Zeitüberschreitungen). Wofür: Wildnis- und Rewilding-Ziele in Deutschland (bisher als Bewertung extensiver Beweidung geführt).
+  Hindernis: frei, von Hand abrufbar (Freies PDF beim BfN; die alte Adresse führt auf die Suchseite der neuen Website, nicht zum PDF. Gebraucht wird BfN-Skript 422 als PDF.). Wofür: Wildnis- und Rewilding-Ziele in Deutschland (bisher als Bewertung extensiver Beweidung geführt).
   Nachweis: verifiziert – DNB https://d-nb.info/1082431079.
   Anmerkung: Bisheriger Titel falsch: BfN-Skripten 422 behandelt das 2-%-Wildnisziel, nicht die Beweidung. Falls ein Werk zur extensiven Beweidung gemeint war, kommt in Frage: Rosenthal, G.; Schrautzer, J.; Eichberg, C.: Low-intensity grazing with domestic herbivores: a tool for maintaining and restoring plant diversity in temperate Europe (online frei, DNB https://d-nb.info/1095769944; Zeitschrift und Jahr nicht bestätigt).
   Suche: `"Umsetzung des 2%-Ziels für Wildnisgebiete" BfN-Skripten 422 Rosenthal 2015` · Kennung: `rosenthal-2015-wildnisgebiete-2-prozent`
@@ -3537,22 +3429,12 @@ Diese Werke und Dokumente sind öffentlich, liegen aber hinter einer Zugangsprü
   Nachweis: unbestätigt – Literaturverzeichnis der Biber-Praxisfibel (Hölzler & Parz-Gollner 2018), Literaturverzeichnis.
   Anmerkung: Titelsuche am 25.12.2026 in Crossref, DNB ohne passenden Treffer.
   Suche: `"Handbuch für den Biberberater" Schwab 2014` · Kennung: `schwab-2014-handbuch-biberberater`
-- **Stone, E. L.; Jones, G.; Harris, S. (2009):** Street lighting disturbs commuting bats. *Current Biology* 19: 1123–1127.
-  DOI [10.1016/j.cub.2009.05.058](<https://doi.org/10.1016/j.cub.2009.05.058>) · freie Fassung <https://www.cell.com/article/S0960982209011932/pdf>
-  Hindernis: frei, von Hand abrufbar (Laut OpenAlex frei lesbar beim Verlag (ohne offene Lizenz); nicht abgerufen.). Wofür: Wirkung von Beleuchtung auf Flugwege lichtscheuer Fledermäuse (Lichtschwellen für Gewässer und Wege).
-  Nachweis: verifiziert – https://api.crossref.org/works/10.1016/j.cub.2009.05.058.
-  Suche: `"Street lighting disturbs commuting bats"` · Kennung: `stone-2009-strassenlicht-fledermaeuse`
 - **Thünen-Institut für Lebensverhältnisse in ländlichen Räumen (Projekt CatchHedge) (2024):** Hackschnitzel aus (Feld-)Hecken – Möglichkeiten und Grenzen.
   freie Fassung <https://thuenen.de/media/institute/lv/Projekt-Downloads-pdf/CatchHedge/2024-04a__Hackschnitzel_aus__Feld-_Hecken-Moeglichkeiten_und_Grenzen.pdf>
   Hindernis: frei, von Hand abrufbar (Server antwortete automatisierten Abrufen mit HTTP 429 bzw. Weiterleitungsschleife; im Browser vermutlich frei.). Wofür: Hackschnitzelertrag je 100 m Hecke (Suchauszug nennt 20 srm und Literaturwerte bis 80 srm), Energiegehalt und Erlös €/srm als bundesweiter Vergleich zu den Werten aus Vogelsberg (35 srm) und Münsterland (1 m³/a je 100 m); dazu das Schwesterblatt 2024-01 „Rechtlicher Status von Hecken“.
   Nachweis: teilweise bestätigt – Suchmaschinentreffer mit Dateipfad auf thuenen.de (Abruf 21.12.2026 fehlgeschlagen).
   Anmerkung: Autorenschaft und genaues Datum nicht ermittelt.
   Suche: `Thünen CatchHedge "Hackschnitzel aus (Feld-) Hecken" 2024` · Kennung: `thuenen-2024-catchhedge-hackschnitzel-hecken`
-- **Tropek, Robert; Kadlec, Tomas; Karesova, Petra; Spitzer, Lukas; Kocarek, Petr; Malenovsky, Igor; Banar, Petr; Tuf, Ivan H.; Hejda, Martin; Konvicka, Martin (2010):** Spontaneous succession in limestone quarries as an effective restoration tool for endangered arthropods and plants. *Journal of Applied Ecology* 47(1): 139–147.
-  DOI [10.1111/j.1365-2664.2009.01746.x](<https://doi.org/10.1111/j.1365-2664.2009.01746.x>) · ISSN 0021-8901 · Fundort <https://doi.org/10.1111/j.1365-2664.2009.01746.x>
-  Hindernis: frei, von Hand abrufbar (laut OpenAlex frei lesbar (bronze) bei Wiley, PDF-Abruf scheiterte an Cloudflare-Prüfung; nicht umgangen). Wofür: Kalksteinbrüche Böhmischer Karst: Anteil gefährdeter Arten in unrekultivierten gegenüber rekultivierten Brüchen, Rolle offener Sukzessionsstadien; Beleg für Muschelkalkbrüche in Thüringen.
-  Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.1111/j.1365-2664.2009.01746.x; OpenAlex oa_status bronze.
-  Suche: `"Spontaneous succession in limestone quarries as an effective restoration tool" Tropek 2010` · Kennung: `tropek-2010-limestone-quarries-restoration`
 
 ### Recht, Betrieb, Ökonomie und Holzernte
 

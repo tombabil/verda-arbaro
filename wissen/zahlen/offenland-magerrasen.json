@@ -694,5 +694,17 @@
     "fundstelle": "S. 326–327, Anhang A, eigene Auszählung",
     "status": "belegt",
     "anmerkung": "Anfang 1975: 41 Arten; eine Fläche ohne Wiederholung, Unterschiede nicht abgesichert"
+  },
+  {
+    "id": "olm-fiederzwenke-anteil-10a-mahd-2x",
+    "groesse": "Anteil der Fiederzwenke an der Pflanzendecke nach zehn Jahren zweimaliger Mahd",
+    "wert": 78,
+    "einheit": "%",
+    "bezugsjahr": 1997,
+    "geltung": "Monte Generoso (Tessin), 990 m, bodensauer; eine Fläche ohne Wiederholung",
+    "quelle": "stampfli-zeiter-1999-meadow-abandonment",
+    "fundstelle": "S. 156",
+    "status": "belegt",
+    "anmerkung": "Anfang 89 %"
   }
 ]

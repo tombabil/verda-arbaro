@@ -3,8 +3,8 @@ titel: Tümpel, Kleingewässer und Altwasser in und an Thüringer Wäldern – L
 thema: wasser-landschaft
 status: schaetzung
 stand: 2026-12-26
-geltung: Thüringen (Gefährdung, Recht, Verbreitung); Bayern (Lebensraumbeschreibung, Verlandung)
-quellen: [tlubn-2021-rote-listen-thueringen, bnatschg-2026, thuernatg-2019, ffh-richtlinie-2025, lfu-2007-lrt-stillgewaesser-bayern, anl-1994-lpk-stehende-kleingewaesser, anl-1995-lpk-teiche-pflegekonzept, tlt-2022-drs-7-6221-altarme, tlt-2022-drs-7-6322-verschlammung, tls-2025-pm-211-flaechennutzung, planetwissen-2020-erdfaelle-thueringen, dpa-2026-trockenheit-amphibien-fische, tmuen-2024-lage-der-natur-thueringen, lfu-2018-biber-wasserrueckhalt, hlnug-2025-lrt-vergleich-he-de, opitz-2019-kleingewaesser-freiberg, bfn-2025-ffh-bericht-binnengewaesser-kon]
+geltung: Thüringen (Gefährdung, Recht, Verbreitung); Bayern (Lebensraumbeschreibung, Verlandung); Estland (Fische und Lurche)
+quellen: [tlubn-2021-rote-listen-thueringen, bnatschg-2026, thuernatg-2019, ffh-richtlinie-2025, lfu-2007-lrt-stillgewaesser-bayern, anl-1994-lpk-stehende-kleingewaesser, anl-1995-lpk-teiche-pflegekonzept, tlt-2022-drs-7-6221-altarme, tlt-2022-drs-7-6322-verschlammung, tls-2025-pm-211-flaechennutzung, planetwissen-2020-erdfaelle-thueringen, dpa-2026-trockenheit-amphibien-fische, tmuen-2024-lage-der-natur-thueringen, lfu-2018-biber-wasserrueckhalt, hlnug-2025-lrt-vergleich-he-de, opitz-2019-kleingewaesser-freiberg, bfn-2025-ffh-bericht-binnengewaesser-kon, rannap-2009-restoring-ponds-amphibians]
 ---
 
 # Tümpel, Kleingewässer und Altwasser
@@ -79,6 +79,7 @@ Rote-Liste-Status Thüringen 2021 in Klammern [tlubn-2021-rote-listen-thueringen
 ## Zustand
 
 - Rote Liste: siehe Tabelle; Ursachen sind vor allem Beseitigung und Eutrophierung der Laichgewässer, auch durch Sukzession, und Fischbesatz [tlubn-2021-rote-listen-thueringen, Lurche S. 79].
+- Wie selten gute Laichgewässer selbst in extensiver Landschaft sind, zeigt Estland: Von 405 Gewässern waren nur 22 % gut geeignet; 48 % hatten Fische, 15 % waren zugewachsen, 10 % überdüngt oder verschlammt, 5 % ganz beschattet [rannap-2009-restoring-ponds-amphibians, S. 92]. In Gewässern mit Fischen waren Kammmolch, Moorfrosch und Grasfrosch etwa halb so häufig wie in fischfreien, die Knoblauchkröte fehlte; die Erdkröte war dort häufiger (eigene Rechnung aus Tab. 3) [ebd., S. 92]. Thüringer Zahlen dazu fehlen.
 - Dürre: Belegte Thüringer Zahlen zu ausgetrockneten Tümpeln 2018–2020 und 2022 fanden sich nicht. Aus Sachsen gibt es eine Kartierung: Von 77 Waldgewässern bei Freiberg waren 2018 je rund 30 % schon bis Ende Mai und bis Ende Juni trocken; der Grasfrosch verlor 8 von 21 Laichgewässern [opitz-2019-kleingewaesser-freiberg, S. 13, 25–26]. Eine Natura-2000-Station berichtete 2026 laut Presse, dass bei früh austrocknenden Flachgewässern ganze Jahrgänge der Pionierarten ausfallen [dpa-2026-trockenheit-amphibien-fische]. Im Dürrejahr 2018 musste an den Unstrut-Altarmen ein Bagger aushelfen [tlt-2022-drs-7-6221-altarme, Antwort 8].
 
 ## Wechselwirkung mit dem Wald
